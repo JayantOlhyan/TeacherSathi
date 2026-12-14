@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Explain how adding successive odd numbers builds square numbers and predict the next layer.",
+    "revision": [
+      "Describe a sequence by stating its starting value and its rule.",
+      "The Virahānka sequence begins with 1, 2. Each next term is the sum of the two before it.",
+      "Triangular arrays add rows of 1, 2, 3 and so on.",
+      "A square of side n dots contains n × n dots. Its new L-shaped layer adds n + (n − 1) dots."
+    ],
+    "misconception": "The square total counts all the dots. The odd number counts only the newly added layer.",
+    "activity": "Draw a dot square one stage at a time on grid paper. Circle each new L-shaped layer. Partners record the number added and the total separately, then compare the two lists.",
+    "example": "How many new dots grow a 3-by-3 square into a 4-by-4 square?",
+    "steps": [
+      "Start with 3 × 3 = 9 dots.",
+      "Add four dots in a new row and three more in a new column. Count the shared corner once.",
+      "The new layer has 4 + 3 = 7 dots. The total is 9 + 7 = 16."
+    ],
+    "exit": "A square grows from four dots on each side to five. How many new dots are needed and how many are there altogether?",
+    "answer": "Add 5 + 4 = 9 dots. The new total is 16 + 9 = 25."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Use a constant difference. Extend 16, 21, 26, … by two terms and state the rule.",
+      "solution": "Add 5. The next two terms are 31 and 36.",
+      "rubric": [
+        "Add 5",
+        "The next two terms are 31 and 36"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Extend 2, 6, 18, … by two terms, assuming a fixed multiplier.",
+      "solution": "Multiply by 3. Next are 54 and 162.",
+      "rubric": [
+        "Multiply by 3",
+        "Next are 54 and 162"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Using the Virahānka rule, extend 1, 2, 3, 5, 8, 13 by two terms. Explain the step.",
+      "solution": "Add the previous two terms. Next are 21 and 34.",
+      "rubric": [
+        "Add the previous two terms",
+        "Next are 21 and 34"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "A square grows from 7 by 7 dots to 8 by 8 dots. How many dots are there now? How many were added?",
+      "solution": "8 × 8 = 64. Increase from 49 is 15.",
+      "rubric": [
+        "8 × 8 = 64",
+        "Increase from 49 is 15"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A triangular array has rows of lengths 1, 2, 3, 4, 5, 6. Give the total and newest row length.",
+      "solution": "1 + 2 + 3 + 4 + 5 + 6 = 21. New row length is 6.",
+      "rubric": [
+        "1 + 2 + 3 + 4 + 5 + 6 = 21",
+        "New row length is 6"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Find the fourth cube number and explain what each factor counts.",
+      "solution": "4 × 4 × 4 = 64. Four layers of four rows of four cubes.",
+      "rubric": [
+        "4 × 4 × 4 = 64",
+        "Four layers of four rows of four cubes"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Use a constant difference. Extend 43, 37, 31, … by two terms and state the rule.",
+      "solution": "Subtract 6. Next are 25 and 19.",
+      "rubric": [
+        "Subtract 6",
+        "Next are 25 and 19"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "An initial Koch triangle has three segments. How many segments are in the first update, and why?",
+      "solution": "12. Each of the three original segments becomes four.",
+      "rubric": [
+        "12",
+        "Each of the three original segments becomes four"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Give the next two regular polygons after the triangle, square and pentagon sequence. State the rule.",
+      "solution": "Hexagon and heptagon. Increase the side count by one.",
+      "rubric": [
+        "Hexagon and heptagon",
+        "Increase the side count by one"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Add the first seven positive odd numbers. Represent the total as a square array.",
+      "solution": "49 objects. Represent them as a 7-by-7 square.",
+      "rubric": [
+        "49 objects",
+        "Represent them as a 7-by-7 square"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "P starts at 6 and adds 6 each time. Q starts at 6 and doubles. Find the fourth term of each. Why do the first two terms fail to distinguish the rules?",
+      "solution": "P gives 24 by adding 6. Q gives 48 by doubling. Both rules take 6 to 12, then diverge.",
+      "rubric": [
+        "P gives 24 by adding 6",
+        "Q gives 48 by doubling",
+        "Both rules take 6 to 12, then diverge"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Arrange 15 dots into five rows to show a triangular number. Add the next row and describe the growth.",
+      "solution": "Rows of 1 through 5. Add a row of 6. Total becomes 21 and the number added grows by one each time.",
+      "rubric": [
+        "Rows of 1 through 5",
+        "Add a row of 6",
+        "Total becomes 21 and the number added grows by one each time"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A complete graph joins every pair of vertices once. Count its segments for five vertices and then six. Show your method.",
+      "solution": "Count each segment as its later-numbered endpoint arrives. Five vertices give 1 + 2 + 3 + 4 = 10. The sixth adds 5, giving 15.",
+      "rubric": [
+        "Count each segment as its later-numbered endpoint arrives",
+        "Five vertices give 1 + 2 + 3 + 4 = 10",
+        "The sixth adds 5, giving 15"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Split a 5-by-5 dot square along a diagonal. Give the two triangular totals when the diagonal belongs to one half. Check that every dot is accounted for.",
+      "solution": "Count rows on the side including the diagonal to get 1 + 2 + 3 + 4 + 5 = 15. The remainder counts 1 + 2 + 3 + 4 = 10. Together they fill all 25 dots.",
+      "rubric": [
+        "Count rows on the side including the diagonal to get 1 + 2 + 3 + 4 + 5 = 15",
+        "The remainder counts 1 + 2 + 3 + 4 = 10",
+        "Together they fill all 25 dots"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "For a stacked triangle model with 1, 3, 5, … little triangles per row, find the size of its fifth row and the cumulative number through that row. Explain.",
+      "solution": "Row five adds 9. Sum is 25. The stages add odd counts and the fifth total equals 5 × 5.",
+      "rubric": [
+        "Row five adds 9",
+        "Sum is 25",
+        "The stages add odd counts and the fifth total equals 5 × 5"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A Koch-style design starts with a four-sided outline. Every segment becomes four. Give the totals for the starting design and the first two updates.",
+      "solution": "Start 4. First update 16. Second update 64 from 16 × 4.",
+      "rubric": [
+        "Start 4",
+        "First update 16",
+        "Second update 64 from 16 × 4"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Explain why 1 + 2 + 3 + 4 + 5 + 4 + 3 + 2 + 1 equals 25 using a picture or grouping.",
+      "solution": "Group the first five terms as 1 + 2 + 3 + 4 + 5 = 15. The remaining 4 + 3 + 2 + 1 = 10 leave the middle 5 counted just once. Thus the sum is 15 + 10 = 25.",
+      "rubric": [
+        "Draw diagonals of a 5-by-5 grid or split into 15 and 10",
+        "Show the middle row/diagonal is counted once",
+        "Total 25"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A pattern doubles from 1. Add its first six terms, then increase the sum by one. What do you notice?",
+      "solution": "Terms 1, 2, 4, 8, 16, 32. Sum 63. Adding 1 gives 64, the next power of 2.",
+      "rubric": [
+        "Terms 1, 2, 4, 8, 16, 32",
+        "Sum 63",
+        "Adding 1 gives 64, the next power of 2"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "For a square growing from 6-by-6 to 7-by-7, explain the change without subtracting both square totals.",
+      "solution": "Add a row of 7. Add six other dots in the column. The change is 13.",
+      "rubric": [
+        "Add a row of 7",
+        "Add six other dots in the column",
+        "The change is 13"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Let T be a triangular number. Evaluate 6T + 1 for T = 1, 3, 6. Describe the differences.",
+      "solution": "The values are 7, 19 and 37. Differences are 12 and 18. They increase by 6.",
+      "rubric": [
+        "The values are 7, 19 and 37",
+        "Differences are 12 and 18",
+        "They increase by 6. Allow consistent follow-through after an arithmetic slip"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Start with one dot at stage 1. At each step add one row and one column to form the next larger square. Find the total and newest layer at stage 9. Explain the general method using rows and columns.",
+      "solution": "Stage 9 contains 81. The newest layer has 17. One row of nine plus a column of eight. A square of side n adds a row of n and a column of n−1, counting the shared corner once.",
+      "rubric": [
+        "Stage 9 contains 81",
+        "The newest layer has 17",
+        "One row of nine plus a column of eight",
+        "A square of side n adds a row of n and a column of n−1, counting the shared corner once"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A club joins every pair of participants with one segment in a drawing. The drawings start with four participants and grow to seven. Give the totals for all four stages and justify the growth rule.",
+      "solution": "Four gives 6 and five gives 10. Six gives 15 and seven gives 21. The new vertex joins each prior vertex. Each pair is counted once when its newer endpoint arrives.",
+      "rubric": [
+        "Four gives 6 and five gives 10",
+        "Six gives 15 and seven gives 21",
+        "The new vertex joins each prior vertex",
+        "Each pair is counted once when its newer endpoint arrives"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Compare a square dot array and a triangular dot arrangement at stage 7. Give each total, compare them, and state how each grows from stage 6.",
+      "solution": "Square 49. Triangular 28. Square exceeds the triangular count by 21. The new square layer adds 13 and the new triangular row adds 7.",
+      "rubric": [
+        "Square 49",
+        "Triangular 28",
+        "Square exceeds the triangular count by 21",
+        "The new square layer adds 13 and the new triangular row adds 7"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "At stage 0 a Koch snowflake is a triangle. List counts through stage 4. One learner claims the count grows by nine at each stage. Explain the claim's mistake.",
+      "solution": "Stage 0 and 1 are 3 and 12. Stage 2 and 3 are 48 and 192. Stage 4 is 768. Nine is the first increase, but each original segment is replaced by four at every stage.",
+      "rubric": [
+        "Stage 0 and 1 are 3 and 12",
+        "Stage 2 and 3 are 48 and 192",
+        "Stage 4 is 768",
+        "Nine is the first increase, but each original segment is replaced by four at every stage"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A 6-by-6 dot square is partitioned into adjacent triangular totals. Name those totals. Show how to obtain the same 36 dots by counting the diagonals.",
+      "solution": "Totals 21 and 15. Count 1 through 6 up and 5 through 1 down. Middle diagonal counted once. Total 36.",
+      "rubric": [
+        "Totals 21 and 15",
+        "Count 1 through 6 up and 5 through 1 down",
+        "Middle diagonal counted once",
+        "Total 36"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A stacked triangle starts with one little triangle and adds rows of 3, 5, 7 and so on. Give the first five cumulative totals. Find the eighth row length and total through row eight. What pattern does it share with square arrays?",
+      "solution": "First five totals 1, 4, 9, 16, 25. Eighth row contains 15 triangles. Eighth total 64. Both shapes add the next odd number each time.",
+      "rubric": [
+        "First five totals 1, 4, 9, 16, 25",
+        "Eighth row contains 15 triangles",
+        "Eighth total 64",
+        "Both shapes add the next odd number each time"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Begin with 1 and repeatedly double. Demonstrate by grouping or a short argument why the sum of the first five terms plus 1 equals the next term. Test the argument for six terms.",
+      "solution": "Five terms sum to 31. 31 + 1 = 32. Six terms sum to 63 and 63 + 1 = 64. Combine the extra 1 with the first 1, then pair equal numbers to get 2, 4, 8, 16 and 32 in turn.",
+      "rubric": [
+        "Five terms sum to 31",
+        "31 + 1 = 32",
+        "Six terms sum to 63 and 63 + 1 = 64",
+        "Combine the extra 1 with the first 1, then pair equal numbers to get 2, 4, 8, 16 and 32 in turn"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Create two different rules for the list 3, 6, … and extend each rule by three terms. Explain why both rules fit 3, 6. Give a clue that distinguishes your two rules.",
+      "solution": "Adding 3 gives 3, 6, 9, 12, 15. Doubling gives 3, 6, 12, 24, 48. Both work because 3 + 3 = 3 × 2 = 6. A third term of 9 would select addition over doubling.",
+      "rubric": [
+        "Valid rule one and its extension, e.g. add 3 gives 9, 12, 15",
+        "Different rule and consistent extension, e.g. double gives 12, 24, 48",
+        "Explain why both rules fit the first two terms",
+        "Give a distinguishing term or diagram, for example a third term of 9 selects addition over doubling"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "After measuring a board, a group finds room for no more than 50 segments. It wants to draw the latest Koch stage (each segment becomes four at each update) starting with a triangle. The triangle is stage 0. Which stage fits last? Explain why the next stage and all later stages cannot fit.",
+      "solution": "Counts 3, 12, 48, 192. Stage 2 fits. Stage 3 needs 192, beyond 50. Later stages have still more segments because each multiplies by four.",
+      "rubric": [
+        "Counts 3, 12, 48, 192",
+        "Stage 2 fits",
+        "Stage 3 needs 192, beyond 50",
+        "Later stages have still more segments because each multiplies by four"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A learner starts with 1, 1 and says the eighth Virahānka term is 34. Compare this with the chapter sequence starting with 1, 2. Find both eighth terms and explain the difference.",
+      "solution": "Add the previous two terms each time. Starting with 1, 1 gives 1, 1, 2, 3, 5, 8, 13, 21. Starting with 1, 2 gives 1, 2, 3, 5, 8, 13, 21, 34. The extra initial 1 shifts 34 from eighth to ninth.",
+      "rubric": [
+        "Add the previous two terms each time",
+        "Starting with 1, 1 gives 1, 1, 2, 3, 5, 8, 13, 21",
+        "Starting with 1, 2 gives 1, 2, 3, 5, 8, 13, 21, 34",
+        "The extra initial 1 shifts 34 from eighth to ninth"
+      ]
+    }
+  ]
+}

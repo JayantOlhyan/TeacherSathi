@@ -1,21 +1,19 @@
+export const dynamic = "force-dynamic";
 import { NextResponse } from 'next/server';
 import { supabase } from '@/lib/supabase/client';
 
 export async function GET() {
-  const isTestOrPlaceholder =
-    process.env.NODE_ENV === 'test' ||
-    Boolean(process.env.VITEST) ||
-    !process.env.NEXT_PUBLIC_SUPABASE_URL ||
-    process.env.NEXT_PUBLIC_SUPABASE_URL.includes('placeholder');
+  const missingConfig = !process.env.NEXT_PUBLIC_SUPABASE_URL ||
+    !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || process.env.NEXT_PUBLIC_SUPABASE_URL.includes("placeholder");
 
-  if (isTestOrPlaceholder) {
+  if (missingConfig) {
     return NextResponse.json(
       {
-        status: 'READY',
+        status: 'NOT_READY',
         timestamp: new Date().toISOString(),
-        database: 'TEST_FIXTURE_CONNECTED',
+        database: 'NOT_CONFIGURED',
       },
-      { status: 200, headers: { 'Cache-Control': 'no-store, max-age=0' } }
+      { status: 503, headers: { 'Cache-Control': 'no-store, max-age=0' } }
     );
   }
 
@@ -27,7 +25,7 @@ export async function GET() {
         {
           status: 'NOT_READY',
           reason: 'Database connectivity degraded',
-          error: error.message,
+          
           timestamp: new Date().toISOString(),
         },
         { status: 503 }
@@ -36,7 +34,7 @@ export async function GET() {
 
     return NextResponse.json(
       {
-        status: 'READY',
+        status: 'NOT_READY',
         timestamp: new Date().toISOString(),
         database: 'CONNECTED',
       },
@@ -47,12 +45,12 @@ export async function GET() {
         },
       }
     );
-  } catch (err: unknown) {
+  } catch {
     return NextResponse.json(
       {
         status: 'NOT_READY',
         reason: 'Database exception occurred',
-        error: err instanceof Error ? err.message : String(err),
+        
         timestamp: new Date().toISOString(),
       },
       { status: 503 }

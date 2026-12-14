@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which figure has exactly two endpoints?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Line segment"
+        },
+        {
+          "id": "B",
+          "text": "Line"
+        },
+        {
+          "id": "C",
+          "text": "Ray"
+        },
+        {
+          "id": "D",
+          "text": "Circle"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A line segment starts and ends at fixed points.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "What is the vertex of ∠MNP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "M"
+        },
+        {
+          "id": "C",
+          "text": "MP"
+        },
+        {
+          "id": "D",
+          "text": "N"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The middle letter names the common endpoint of the two arms.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which angle is obtuse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90°"
+        },
+        {
+          "id": "B",
+          "text": "85°"
+        },
+        {
+          "id": "C",
+          "text": "180°"
+        },
+        {
+          "id": "D",
+          "text": "115°"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "An obtuse angle is greater than 90° and less than 180°.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "A ray starts at A and passes through B. Which statement is true?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It ends at B"
+        },
+        {
+          "id": "B",
+          "text": "It extends beyond B"
+        },
+        {
+          "id": "C",
+          "text": "It extends behind A as well"
+        },
+        {
+          "id": "D",
+          "text": "It has no endpoint"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A is the only endpoint. The ray continues beyond B.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "A clock shows 4 o’clock. What is the smaller angle between its hands?",
+      "options": [
+        {
+          "id": "A",
+          "text": "240°"
+        },
+        {
+          "id": "B",
+          "text": "90°"
+        },
+        {
+          "id": "C",
+          "text": "120°"
+        },
+        {
+          "id": "D",
+          "text": "150°"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Twelve equal gaps share 360°. Four gaps give 4 × 30° = 120°.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "One arm of an angle lies on the right-hand zero of a protractor. The other meets 52° on the scale starting at that zero and 128° on the other. What is the angle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "76°"
+        },
+        {
+          "id": "B",
+          "text": "128°"
+        },
+        {
+          "id": "C",
+          "text": "52°"
+        },
+        {
+          "id": "D",
+          "text": "180°"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Read the scale that begins at the zero aligned with the first arm.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "Two roads meet at a right angle. A path between them divides that angle into 37° and another angle. Find the other angle.",
+      "options": [
+        {
+          "id": "A",
+          "text": "53°"
+        },
+        {
+          "id": "B",
+          "text": "143°"
+        },
+        {
+          "id": "C",
+          "text": "127°"
+        },
+        {
+          "id": "D",
+          "text": "63°"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The two parts total 90°, so subtract 37° to get 53°.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "Starting north, Ria turns clockwise through three right angles, then anticlockwise through one right angle. Which direction does she face?",
+      "options": [
+        {
+          "id": "A",
+          "text": "West"
+        },
+        {
+          "id": "B",
+          "text": "East"
+        },
+        {
+          "id": "C",
+          "text": "North"
+        },
+        {
+          "id": "D",
+          "text": "South"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The net turn is two right angles clockwise, a half-turn from north.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "Three adjacent angles fill one side of a straight line. One is 46° and the other two are equal. How large is each equal angle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "134°"
+        },
+        {
+          "id": "B",
+          "text": "67°"
+        },
+        {
+          "id": "C",
+          "text": "77°"
+        },
+        {
+          "id": "D",
+          "text": "57°"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The equal angles share 180° − 46° = 134°. Each measures 67°.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "Three rays from O divide a full turn into three regions. Two measure 85° and 112°. How much larger is the remaining angle than a right angle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "17°"
+        },
+        {
+          "id": "B",
+          "text": "163°"
+        },
+        {
+          "id": "C",
+          "text": "73°"
+        },
+        {
+          "id": "D",
+          "text": "107°"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The remaining angle is 360° − 85° − 112° = 163°. Subtracting 90° gives 73°.",
+      "difficulty": "Hard"
+    }
+  ]
+}

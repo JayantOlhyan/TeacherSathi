@@ -1,392 +1,754 @@
-[
-  {
-    "id": 1,
-    "question": "Who were the Marathas historically?",
-    "options": [
-      "A community native to the Himalayas",
-      "A group of people native to the Deccan plateau, united by the Marathi language",
-      "A dynasty from Central Asia",
-      "Traders from the Malabar coast"
-    ],
-    "answer": 1,
-    "difficulty": "easy",
-    "rationale": "Establishes the geographic and linguistic origins of the Maratha people in present-day Maharashtra."
-  },
-  {
-    "id": 2,
-    "question": "Who were the parents of the great Maratha leader Chhatrapati Shivaji?",
-    "options": [
-      "Harihara and Bukka",
-      "Shahji and Jijabai",
-      "Rajaram and Tarabai",
-      "Babur and Humayun"
-    ],
-    "answer": 1,
-    "difficulty": "easy",
-    "rationale": "Tests foundational biographical knowledge regarding the origins of the Maratha Empire's founder."
-  },
-  {
-    "id": 3,
-    "question": "What was Shivaji's grand vision of an independent, sovereign kingdom called?",
-    "options": [
-      "Khalsa",
-      "Swarajya",
-      "Mansabdari",
-      "Jagirdari"
-    ],
-    "answer": 1,
-    "difficulty": "easy",
-    "rationale": "Identifies the core ideological concept of self-rule that drove Maratha expansion."
-  },
-  {
-    "id": 4,
-    "question": "What concealed weapon did Shivaji famously use to defeat the Bijapur general Afzal Khan?",
-    "options": [
-      "Wagh nakh (tiger's claw)",
-      "Cannon",
-      "Musket",
-      "Bow and arrow"
-    ],
-    "answer": 0,
-    "difficulty": "easy",
-    "rationale": "Recalls a famous historical event demonstrating Shivaji's tactical ingenuity in close combat."
-  },
-  {
-    "id": 5,
-    "question": "In which year was Shivaji formally coronated as Chhatrapati?",
-    "options": [
-      "1630",
-      "1657",
-      "1674",
-      "1680"
-    ],
-    "answer": 2,
-    "difficulty": "easy",
-    "rationale": "Marks the formal declaration of Maratha sovereignty at the fortress of Raigad."
-  },
-  {
-    "id": 6,
-    "question": "Which famous female Maratha leader organized massive armies to preserve independence while Aurangzeb occupied the Deccan?",
-    "options": [
-      "Jijabai",
-      "Ahilyabai Holkar",
-      "Tarabai",
-      "Rani Lakshmibai"
-    ],
-    "answer": 2,
-    "difficulty": "easy",
-    "rationale": "Highlights the crucial leadership of Queen Tarabai during the most dangerous period of Mughal-Maratha wars."
-  },
-  {
-    "id": 7,
-    "question": "Which Bhakti saint composed devotional poetry called abhangs and emphasized equality and humility?",
-    "options": [
-      "Tukaram",
-      "Dnyaneshwar",
-      "Ramdas",
-      "Kabir"
-    ],
-    "answer": 0,
-    "difficulty": "easy",
-    "rationale": "Connects the cultural/spiritual history of Maharashtra to the later political unity of the Marathas."
-  },
-  {
-    "id": 8,
-    "question": "Who was the legendary leader of the Maratha Navy in the 18th century?",
-    "options": [
-      "Shahji",
-      "Kanhoji Angre",
-      "Bajirao I",
-      "Mahadji Shinde"
-    ],
-    "answer": 1,
-    "difficulty": "easy",
-    "rationale": "Identifies the commander who successfully challenged European maritime supremacy along the western coast."
-  },
-  {
-    "id": 9,
-    "question": "The Maratha Empire was the largest pan-Indian power immediately prior to the takeover by which foreign power?",
-    "options": [
-      "The Portuguese",
-      "The Dutch",
-      "The French",
-      "The British"
-    ],
-    "answer": 3,
-    "difficulty": "easy",
-    "rationale": "Contextualizes the Marathas as the primary indigenous power that the British had to defeat to control India."
-  },
-  {
-    "id": 10,
-    "question": "What script did Shivaji deliberately use to mint coins, asserting Indian cultural identity?",
-    "options": [
-      "Persian",
-      "Arabic",
-      "Devanagari",
-      "Roman"
-    ],
-    "answer": 2,
-    "difficulty": "easy",
-    "rationale": "Shows how cultural symbols like language and script were used to assert political independence."
-  },
-  {
-    "id": 11,
-    "question": "How did the Bhakti movement act as a catalyst for the rise of the Marathas?",
-    "options": [
-      "It provided advanced European weaponry",
-      "Saints translating texts into Marathi fostered social unity, egalitarianism, and political awareness",
-      "It taught guerrilla warfare",
-      "It encouraged migration to the north"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Evaluates the understanding of how religious and social reform movements lay the groundwork for political mobilization."
-  },
-  {
-    "id": 12,
-    "question": "In the Maratha revenue system, what were the Chauth and Sardeshmukhi?",
-    "options": [
-      "Titles given to generals",
-      "Types of naval ships",
-      "Taxes levied by the Marathas on neighboring provinces in exchange for protection and non-interference",
-      "Weapons"
-    ],
-    "answer": 2,
-    "difficulty": "medium",
-    "rationale": "Tests knowledge of the economic strategies used by the Marathas to fund their expanding military state."
-  },
-  {
-    "id": 13,
-    "question": "Why was Shivaji's establishment of the Maratha Navy considered a truly \"revolutionary step\" in Indian history?",
-    "options": [
-      "They used steamships",
-      "Contemporary Indian powers like the Mughals and Bijapur relied only on merchant ships and had no dedicated naval combat force to protect the coast",
-      "It was purchased from the British",
-      "It was built of iron"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Highlights Shivaji's unique strategic foresight regarding coastal defense and the threat of European powers."
-  },
-  {
-    "id": 14,
-    "question": "The military campaign known as the Dakshina-digvijaya refers to:",
-    "options": [
-      "Shivaji's escape from Agra",
-      "The coronation at Raigad",
-      "Shivaji's strategic conquest of the South, providing crucial geographical depth against Mughal invasions",
-      "The treaty with the British"
-    ],
-    "answer": 2,
-    "difficulty": "medium",
-    "rationale": "Analyzes the strategic importance of expanding into Tamil Nadu and Karnataka for defensive posturing."
-  },
-  {
-    "id": 15,
-    "question": "Ahilyabai Holkar is highly revered in Indian history primarily for:",
-    "options": [
-      "Leading the navy",
-      "Rebuilding major temples like Kashi Vishwanath, promoting trade, and providing decades of wise, caring governance",
-      "Assassinating Afzal Khan",
-      "Signing the Treaty of Purandar"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Recognizes the profound cultural and administrative legacy of Maratha women leaders across India."
-  },
-  {
-    "id": 16,
-    "question": "What was the Ashta Pradhana Mandala in the Maratha Empire?",
-    "options": [
-      "A centralized council of eight ministers managing different departments of the state under Shivaji",
-      "A group of eight forts",
-      "A tax system",
-      "The holy books of the Marathas"
-    ],
-    "answer": 0,
-    "difficulty": "medium",
-    "rationale": "Tests knowledge of the sophisticated, decentralized yet coordinated administrative structure created by Shivaji."
-  },
-  {
-    "id": 17,
-    "question": "The famous raid on Shaista Khan's camp in Pune is best described in modern military terminology as a:",
-    "options": [
-      "Long-term naval blockade",
-      "Surgical strike utilizing stealth and surprise",
-      "Trench warfare campaign",
-      "Diplomatic negotiation"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Connects historical guerrilla tactics to modern military concepts of targeted, high-impact, low-collateral attacks."
-  },
-  {
-    "id": 18,
-    "question": "What was the primary purpose of the Rajya-Vyavahara-Kosha commissioned by Shivaji?",
-    "options": [
-      "To translate the Quran",
-      "To provide Sanskrit equivalents for Persian words used in diplomacy, reducing foreign linguistic dominance in state affairs",
-      "To map the coast",
-      "To record taxes"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Evaluates understanding of cultural revivalism and the deliberate effort to de-Persianize Indian administration."
-  },
-  {
-    "id": 19,
-    "question": "Why were forts considered the absolute core of Maratha military power?",
-    "options": [
-      "They were prisons for Europeans",
-      "They controlled critical trade routes, provided shelter during guerrilla warfare, and were highly defensible against massive armies",
-      "They housed the navy",
-      "They were solely temples"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Analyzes how the Marathas leveraged the rugged Deccan topography to neutralize the Mughal army's size advantage."
-  },
-  {
-    "id": 20,
-    "question": "After Shivaji's death in 1680, what was the outcome of the protracted Mughal-Maratha wars?",
-    "options": [
-      "The Marathas immediately surrendered",
-      "Leaders like Sambhaji, Rajaram, and Tarabai mounted a fierce, decentralized resistance that ultimately exhausted Aurangzeb's resources",
-      "The empire fractured permanently",
-      "The British took over immediately"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Demonstrates the resilience of the Maratha state structure even after the loss of its founding visionary."
-  },
-  {
-    "id": 21,
-    "question": "Which statement accurately reflects the progressive Maratha policy on European slave trading?",
-    "options": [
-      "They actively sold war prisoners",
-      "Shivaji strictly forbade European powers like the Dutch from trading slaves in his territory, showing concern for human welfare regardless of religion",
-      "They taxed the slave trade",
-      "They relied on European slaves"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Highlights a rare and progressive human rights stance taken by an Indian ruler against European colonial practices."
-  },
-  {
-    "id": 22,
-    "question": "The military structure of the Maratha cavalry was uniquely organized into which two distinct wings?",
-    "options": [
-      "Infantry and artillery",
-      "Mansabdars and Jagirdars",
-      "Bargirs (equipped and funded by the state) and Shiledars (self-funded mercenaries)",
-      "Paiks and Ahoms"
-    ],
-    "answer": 2,
-    "difficulty": "hard",
-    "rationale": "Tests precise knowledge of Maratha military organization and logistics."
-  },
-  {
-    "id": 23,
-    "question": "How did the Maratha's mastery of guerrilla warfare successfully neutralize the Mughal army's vast numerical superiority?",
-    "options": [
-      "By engaging in massive open-field battles",
-      "By exploiting the rocky Deccan terrain to launch rapid, surprise attacks on supply lines and retreating to impenetrable hill forts",
-      "By hiring European mercenaries",
-      "By destroying all agricultural land"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Analyzes the asymmetrical warfare tactics that allowed a regional power to bleed a massive empire dry."
-  },
-  {
-    "id": 24,
-    "question": "Beyond military conquests, what was the broader, long-lasting cultural legacy of the Maratha Empire across India?",
-    "options": [
-      "Enforcing a single language",
-      "The revival of indigenous traditions, promotion of regional languages, and proving psychologically that Indian rulers could defeat foreign powers",
-      "The destruction of Islamic architecture",
-      "Isolation from global trade"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Synthesizes the geopolitical and cultural impact of the Marathas on the broader Indian consciousness."
-  },
-  {
-    "id": 25,
-    "question": "In the 18th century, the Maratha Empire underwent a structural political shift where real executive power transitioned significantly to:",
-    "options": [
-      "The British East India Company",
-      "The Chhatrapati exclusively",
-      "The Peshwas (prime ministers) and prominent military commanders who expanded the empire into a confederacy",
-      "The Nizam of Hyderabad"
-    ],
-    "answer": 2,
-    "difficulty": "hard",
-    "rationale": "Evaluates the understanding of how the Maratha state evolved from a centralized kingdom into a sprawling confederacy."
-  },
-  {
-    "id": 26,
-    "question": "Which catastrophic event in 1761 temporarily halted Maratha expansion in North India and severely depleted their leadership?",
-    "options": [
-      "The Battle of Plassey",
-      "The Third Battle of Panipat against the invading Afghans",
-      "The First Anglo-Maratha War",
-      "The Battle of Haldighati"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Identifies a critical turning point that altered the balance of power in North India, allowing the British room to expand."
-  },
-  {
-    "id": 27,
-    "question": "The Thanjavur Marathas, a southern branch of the empire, are highly noted by historians for their deep patronage of:",
-    "options": [
-      "The creation of the Indian steam engine",
-      "Fine arts, Carnatic music, literature, and Bharatanatyam",
-      "European architecture",
-      "Islamic calligraphy"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Highlights the cultural synthesis and immense contributions to South Indian heritage by a Deccan warrior class."
-  },
-  {
-    "id": 28,
-    "question": "Mahadji Shinde's most significant strategic contribution to the Maratha Empire in the late 18th century was:",
-    "options": [
-      "Surrendering Delhi to the British",
-      "Recapturing Delhi in 1771, re-establishing Maratha dominance in the north, and protecting the Mughal Emperor",
-      "Dissolving the Maratha Navy",
-      "Converting the empire to a democracy"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Recognizes the resurgence of Maratha power post-Panipat through brilliant military and diplomatic maneuvering."
-  },
-  {
-    "id": 29,
-    "question": "Which of the following best explains why the early Maratha administration under Shivaji systematically replaced hereditary posts with state-paid officials?",
-    "options": [
-      "To appease the Mughal Emperor",
-      "To centralize administration, prevent local landlords (deshmukhs) from becoming too powerful, and ensure loyalty and efficiency",
-      "Because they ran out of land",
-      "To follow the European model"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Analyzes the administrative genius required to build a centralized state out of a fractured feudal society."
-  },
-  {
-    "id": 30,
-    "question": "The ideological concept of \"Swarajya,\" as initially utilized by the Marathas, later became a foundational rallying cry for:",
-    "options": [
-      "The East India Company's trade policies",
-      "India's 20th-century nationalist freedom movement against British colonial rule",
-      "The expansion of the Mughal Empire",
-      "The caste system"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Connects medieval political ideology to modern Indian history, demonstrating the long-term inspirational legacy of the Marathas."
-  }
-]
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Who were the Marathas historically?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A dynasty from Central Asia"
+        },
+        {
+          "id": "B",
+          "text": "A community native to the Himalayas"
+        },
+        {
+          "id": "C",
+          "text": "A group of people native to the Deccan plateau, united by the Marathi language"
+        },
+        {
+          "id": "D",
+          "text": "Traders from the Malabar coast"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "C",
+      "explanation": "Establishes the geographic and linguistic origins of the Maratha people in present-day Maharashtra."
+    },
+    {
+      "id": "2",
+      "question": "Who were the parents of the great Maratha leader Chhatrapati Shivaji?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Harihara and Bukka"
+        },
+        {
+          "id": "B",
+          "text": "Babur and Humayun"
+        },
+        {
+          "id": "C",
+          "text": "Rajaram and Tarabai"
+        },
+        {
+          "id": "D",
+          "text": "Shahji and Jijabai"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "D",
+      "explanation": "Tests foundational biographical knowledge regarding the origins of the Maratha Empire's founder."
+    },
+    {
+      "id": "3",
+      "question": "What was Shivaji's grand vision of an independent, sovereign kingdom called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khalsa"
+        },
+        {
+          "id": "B",
+          "text": "Mansabdari"
+        },
+        {
+          "id": "C",
+          "text": "Jagirdari"
+        },
+        {
+          "id": "D",
+          "text": "Swarajya"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "D",
+      "explanation": "Identifies the core ideological concept of self-rule that drove Maratha expansion."
+    },
+    {
+      "id": "4",
+      "question": "What concealed weapon did Shivaji famously use to defeat the Bijapur general Afzal Khan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wagh nakh (tiger's claw)"
+        },
+        {
+          "id": "B",
+          "text": "Musket"
+        },
+        {
+          "id": "C",
+          "text": "Cannon"
+        },
+        {
+          "id": "D",
+          "text": "Bow and arrow"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "A",
+      "explanation": "Recalls a famous historical event demonstrating Shivaji's tactical ingenuity in close combat."
+    },
+    {
+      "id": "5",
+      "question": "In which year was Shivaji formally coronated as Chhatrapati?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1657"
+        },
+        {
+          "id": "B",
+          "text": "1630"
+        },
+        {
+          "id": "C",
+          "text": "1674"
+        },
+        {
+          "id": "D",
+          "text": "1680"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "C",
+      "explanation": "Marks the formal declaration of Maratha sovereignty at the fortress of Raigad."
+    },
+    {
+      "id": "6",
+      "question": "Which famous female Maratha leader organized massive armies to preserve independence while Aurangzeb occupied the Deccan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ahilyabai Holkar"
+        },
+        {
+          "id": "B",
+          "text": "Jijabai"
+        },
+        {
+          "id": "C",
+          "text": "Rani Lakshmibai"
+        },
+        {
+          "id": "D",
+          "text": "Tarabai"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "D",
+      "explanation": "Highlights the crucial leadership of Queen Tarabai during the most dangerous period of Mughal-Maratha wars."
+    },
+    {
+      "id": "7",
+      "question": "Which Bhakti saint composed devotional poetry called abhangs and emphasized equality and humility?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ramdas"
+        },
+        {
+          "id": "B",
+          "text": "Kabir"
+        },
+        {
+          "id": "C",
+          "text": "Dnyaneshwar"
+        },
+        {
+          "id": "D",
+          "text": "Tukaram"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "D",
+      "explanation": "Connects the cultural/spiritual history of Maharashtra to the later political unity of the Marathas."
+    },
+    {
+      "id": "8",
+      "question": "Who was the legendary leader of the Maratha Navy in the 18th century?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mahadji Shinde"
+        },
+        {
+          "id": "B",
+          "text": "Bajirao I"
+        },
+        {
+          "id": "C",
+          "text": "Shahji"
+        },
+        {
+          "id": "D",
+          "text": "Kanhoji Angre"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "D",
+      "explanation": "Identifies the commander who successfully challenged European maritime supremacy along the western coast."
+    },
+    {
+      "id": "9",
+      "question": "The Maratha Empire was the largest pan-Indian power immediately prior to the takeover by which foreign power?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Dutch"
+        },
+        {
+          "id": "B",
+          "text": "The British"
+        },
+        {
+          "id": "C",
+          "text": "The French"
+        },
+        {
+          "id": "D",
+          "text": "The Portuguese"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "B",
+      "explanation": "Contextualizes the Marathas as the primary indigenous power that the British had to defeat to control India."
+    },
+    {
+      "id": "10",
+      "question": "What script did Shivaji deliberately use to mint coins, asserting Indian cultural identity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Persian"
+        },
+        {
+          "id": "B",
+          "text": "Devanagari"
+        },
+        {
+          "id": "C",
+          "text": "Arabic"
+        },
+        {
+          "id": "D",
+          "text": "Roman"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "B",
+      "explanation": "Shows how cultural symbols like language and script were used to assert political independence."
+    },
+    {
+      "id": "11",
+      "question": "How did the Bhakti movement act as a catalyst for the rise of the Marathas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Saints translating texts into Marathi fostered social unity, egalitarianism, and political awareness"
+        },
+        {
+          "id": "B",
+          "text": "It provided advanced European weaponry"
+        },
+        {
+          "id": "C",
+          "text": "It encouraged migration to the north"
+        },
+        {
+          "id": "D",
+          "text": "It taught guerrilla warfare"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "A",
+      "explanation": "Evaluates the understanding of how religious and social reform movements lay the groundwork for political mobilization."
+    },
+    {
+      "id": "12",
+      "question": "In the Maratha revenue system, what were the Chauth and Sardeshmukhi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Types of naval ships"
+        },
+        {
+          "id": "B",
+          "text": "Taxes levied by the Marathas on neighboring provinces in exchange for protection and non-interference"
+        },
+        {
+          "id": "C",
+          "text": "Weapons"
+        },
+        {
+          "id": "D",
+          "text": "Titles given to generals"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "B",
+      "explanation": "Tests knowledge of the economic strategies used by the Marathas to fund their expanding military state."
+    },
+    {
+      "id": "13",
+      "question": "Why was Shivaji's establishment of the Maratha Navy considered a truly \"revolutionary step\" in Indian history?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They used steamships"
+        },
+        {
+          "id": "B",
+          "text": "It was purchased from the British"
+        },
+        {
+          "id": "C",
+          "text": "It was built of iron"
+        },
+        {
+          "id": "D",
+          "text": "Contemporary Indian powers like the Mughals and Bijapur relied only on merchant ships and had no dedicated naval combat force to protect the coast"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "D",
+      "explanation": "Highlights Shivaji's unique strategic foresight regarding coastal defense and the threat of European powers."
+    },
+    {
+      "id": "14",
+      "question": "The military campaign known as the Dakshina-digvijaya refers to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Shivaji's escape from Agra"
+        },
+        {
+          "id": "B",
+          "text": "Shivaji's strategic conquest of the South, providing crucial geographical depth against Mughal invasions"
+        },
+        {
+          "id": "C",
+          "text": "The coronation at Raigad"
+        },
+        {
+          "id": "D",
+          "text": "The treaty with the British"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "B",
+      "explanation": "Analyzes the strategic importance of expanding into Tamil Nadu and Karnataka for defensive posturing."
+    },
+    {
+      "id": "15",
+      "question": "Ahilyabai Holkar is highly revered in Indian history primarily for:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Signing the Treaty of Purandar"
+        },
+        {
+          "id": "B",
+          "text": "Leading the navy"
+        },
+        {
+          "id": "C",
+          "text": "Rebuilding major temples like Kashi Vishwanath, promoting trade, and providing decades of wise, caring governance"
+        },
+        {
+          "id": "D",
+          "text": "Assassinating Afzal Khan"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "C",
+      "explanation": "Recognizes the profound cultural and administrative legacy of Maratha women leaders across India."
+    },
+    {
+      "id": "16",
+      "question": "What was the Ashta Pradhana Mandala in the Maratha Empire?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A tax system"
+        },
+        {
+          "id": "B",
+          "text": "The holy books of the Marathas"
+        },
+        {
+          "id": "C",
+          "text": "A group of eight forts"
+        },
+        {
+          "id": "D",
+          "text": "A centralized council of eight ministers managing different departments of the state under Shivaji"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "D",
+      "explanation": "Tests knowledge of the sophisticated, decentralized yet coordinated administrative structure created by Shivaji."
+    },
+    {
+      "id": "17",
+      "question": "The famous raid on Shaista Khan's camp in Pune is best described in modern military terminology as a:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trench warfare campaign"
+        },
+        {
+          "id": "B",
+          "text": "Surgical strike utilizing stealth and surprise"
+        },
+        {
+          "id": "C",
+          "text": "Long-term naval blockade"
+        },
+        {
+          "id": "D",
+          "text": "Diplomatic negotiation"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "B",
+      "explanation": "Connects historical guerrilla tactics to modern military concepts of targeted, high-impact, low-collateral attacks."
+    },
+    {
+      "id": "18",
+      "question": "What was the primary purpose of the Rajya-Vyavahara-Kosha commissioned by Shivaji?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To provide Sanskrit equivalents for Persian words used in diplomacy, reducing foreign linguistic dominance in state affairs"
+        },
+        {
+          "id": "B",
+          "text": "To record taxes"
+        },
+        {
+          "id": "C",
+          "text": "To map the coast"
+        },
+        {
+          "id": "D",
+          "text": "To translate the Quran"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "A",
+      "explanation": "Evaluates understanding of cultural revivalism and the deliberate effort to de-Persianize Indian administration."
+    },
+    {
+      "id": "19",
+      "question": "Why were forts considered the absolute core of Maratha military power?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They were prisons for Europeans"
+        },
+        {
+          "id": "B",
+          "text": "They were solely temples"
+        },
+        {
+          "id": "C",
+          "text": "They controlled critical trade routes, provided shelter during guerrilla warfare, and were highly defensible against massive armies"
+        },
+        {
+          "id": "D",
+          "text": "They housed the navy"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "C",
+      "explanation": "Analyzes how the Marathas leveraged the rugged Deccan topography to neutralize the Mughal army's size advantage."
+    },
+    {
+      "id": "20",
+      "question": "After Shivaji's death in 1680, what was the outcome of the protracted Mughal-Maratha wars?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Leaders like Sambhaji, Rajaram, and Tarabai mounted a fierce, decentralized resistance that ultimately exhausted Aurangzeb's resources"
+        },
+        {
+          "id": "B",
+          "text": "The empire fractured permanently"
+        },
+        {
+          "id": "C",
+          "text": "The Marathas immediately surrendered"
+        },
+        {
+          "id": "D",
+          "text": "The British took over immediately"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "A",
+      "explanation": "Demonstrates the resilience of the Maratha state structure even after the loss of its founding visionary."
+    },
+    {
+      "id": "21",
+      "question": "Which statement accurately reflects the progressive Maratha policy on European slave trading?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They taxed the slave trade"
+        },
+        {
+          "id": "B",
+          "text": "They relied on European slaves"
+        },
+        {
+          "id": "C",
+          "text": "They actively sold war prisoners"
+        },
+        {
+          "id": "D",
+          "text": "Shivaji strictly forbade European powers like the Dutch from trading slaves in his territory, showing concern for human welfare regardless of religion"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "D",
+      "explanation": "Highlights a rare and progressive human rights stance taken by an Indian ruler against European colonial practices."
+    },
+    {
+      "id": "22",
+      "question": "The military structure of the Maratha cavalry was uniquely organized into which two distinct wings?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bargirs (equipped and funded by the state) and Shiledars (self-funded mercenaries)"
+        },
+        {
+          "id": "B",
+          "text": "Paiks and Ahoms"
+        },
+        {
+          "id": "C",
+          "text": "Infantry and artillery"
+        },
+        {
+          "id": "D",
+          "text": "Mansabdars and Jagirdars"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "A",
+      "explanation": "Tests precise knowledge of Maratha military organization and logistics."
+    },
+    {
+      "id": "23",
+      "question": "How did the Maratha's mastery of guerrilla warfare successfully neutralize the Mughal army's vast numerical superiority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "By engaging in massive open-field battles"
+        },
+        {
+          "id": "B",
+          "text": "By hiring European mercenaries"
+        },
+        {
+          "id": "C",
+          "text": "By destroying all agricultural land"
+        },
+        {
+          "id": "D",
+          "text": "By exploiting the rocky Deccan terrain to launch rapid, surprise attacks on supply lines and retreating to impenetrable hill forts"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "D",
+      "explanation": "Analyzes the asymmetrical warfare tactics that allowed a regional power to bleed a massive empire dry."
+    },
+    {
+      "id": "24",
+      "question": "Beyond military conquests, what was the broader, long-lasting cultural legacy of the Maratha Empire across India?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Enforcing a single language"
+        },
+        {
+          "id": "B",
+          "text": "The revival of indigenous traditions, promotion of regional languages, and proving psychologically that Indian rulers could defeat foreign powers"
+        },
+        {
+          "id": "C",
+          "text": "Isolation from global trade"
+        },
+        {
+          "id": "D",
+          "text": "The destruction of Islamic architecture"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "B",
+      "explanation": "Synthesizes the geopolitical and cultural impact of the Marathas on the broader Indian consciousness."
+    },
+    {
+      "id": "25",
+      "question": "In the 18th century, the Maratha Empire underwent a structural political shift where real executive power transitioned significantly to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Nizam of Hyderabad"
+        },
+        {
+          "id": "B",
+          "text": "The Peshwas (prime ministers) and prominent military commanders who expanded the empire into a confederacy"
+        },
+        {
+          "id": "C",
+          "text": "The British East India Company"
+        },
+        {
+          "id": "D",
+          "text": "The Chhatrapati exclusively"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "B",
+      "explanation": "Evaluates the understanding of how the Maratha state evolved from a centralized kingdom into a sprawling confederacy."
+    },
+    {
+      "id": "26",
+      "question": "Which catastrophic event in 1761 temporarily halted Maratha expansion in North India and severely depleted their leadership?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Battle of Haldighati"
+        },
+        {
+          "id": "B",
+          "text": "The Battle of Plassey"
+        },
+        {
+          "id": "C",
+          "text": "The First Anglo-Maratha War"
+        },
+        {
+          "id": "D",
+          "text": "The Third Battle of Panipat against the invading Afghans"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "D",
+      "explanation": "Identifies a critical turning point that altered the balance of power in North India, allowing the British room to expand."
+    },
+    {
+      "id": "27",
+      "question": "The Thanjavur Marathas, a southern branch of the empire, are highly noted by historians for their deep patronage of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The creation of the Indian steam engine"
+        },
+        {
+          "id": "B",
+          "text": "Fine arts, Carnatic music, literature, and Bharatanatyam"
+        },
+        {
+          "id": "C",
+          "text": "Islamic calligraphy"
+        },
+        {
+          "id": "D",
+          "text": "European architecture"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "B",
+      "explanation": "Highlights the cultural synthesis and immense contributions to South Indian heritage by a Deccan warrior class."
+    },
+    {
+      "id": "28",
+      "question": "Mahadji Shinde's most significant strategic contribution to the Maratha Empire in the late 18th century was:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recapturing Delhi in 1771, re-establishing Maratha dominance in the north, and protecting the Mughal Emperor"
+        },
+        {
+          "id": "B",
+          "text": "Surrendering Delhi to the British"
+        },
+        {
+          "id": "C",
+          "text": "Dissolving the Maratha Navy"
+        },
+        {
+          "id": "D",
+          "text": "Converting the empire to a democracy"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "A",
+      "explanation": "Recognizes the resurgence of Maratha power post-Panipat through brilliant military and diplomatic maneuvering."
+    },
+    {
+      "id": "29",
+      "question": "Which of the following best explains why the early Maratha administration under Shivaji systematically replaced hereditary posts with state-paid officials?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To appease the Mughal Emperor"
+        },
+        {
+          "id": "B",
+          "text": "Because they ran out of land"
+        },
+        {
+          "id": "C",
+          "text": "To follow the European model"
+        },
+        {
+          "id": "D",
+          "text": "To centralize administration, prevent local landlords (deshmukhs) from becoming too powerful, and ensure loyalty and efficiency"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "D",
+      "explanation": "Analyzes the administrative genius required to build a centralized state out of a fractured feudal society."
+    },
+    {
+      "id": "30",
+      "question": "The ideological concept of \"Swarajya,\" as initially utilized by the Marathas, later became a foundational rallying cry for:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The caste system"
+        },
+        {
+          "id": "B",
+          "text": "India's 20th-century nationalist freedom movement against British colonial rule"
+        },
+        {
+          "id": "C",
+          "text": "The expansion of the Mughal Empire"
+        },
+        {
+          "id": "D",
+          "text": "The East India Company's trade policies"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "B",
+      "explanation": "Connects medieval political ideology to modern Indian history, demonstrating the long-term inspirational legacy of the Marathas."
+    }
+  ]
+}

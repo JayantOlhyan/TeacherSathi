@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which activity belongs to manufacturing?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selling finished shirts"
+        },
+        {
+          "id": "B",
+          "text": "Making cloth from yarn"
+        },
+        {
+          "id": "C",
+          "text": "Growing cotton"
+        },
+        {
+          "id": "D",
+          "text": "Mining iron ore"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Weaving transforms an input into a new product.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which industry uses sugarcane as its main raw material?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Steel production"
+        },
+        {
+          "id": "B",
+          "text": "Aluminium smelting"
+        },
+        {
+          "id": "C",
+          "text": "Sugar manufacture"
+        },
+        {
+          "id": "D",
+          "text": "Cement production"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Sugar mills process cane to extract sugar.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which industry supplies a basic input to machinery, construction and transport?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iron and steel"
+        },
+        {
+          "id": "B",
+          "text": "Tea processing"
+        },
+        {
+          "id": "C",
+          "text": "Leather tanning"
+        },
+        {
+          "id": "D",
+          "text": "Sugar refining"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Steel is an intermediate input for many industries.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "Why are sugar mills commonly located near cane-growing areas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cane is imported exclusively by air"
+        },
+        {
+          "id": "B",
+          "text": "Finished sugar cannot travel"
+        },
+        {
+          "id": "C",
+          "text": "Cane grows only in cities"
+        },
+        {
+          "id": "D",
+          "text": "Cut cane is bulky and loses sugar content with delay"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Short journeys reduce handling costs and deterioration of harvested cane.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "Which location factor is especially important for aluminium smelting?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reliable and affordable electricity"
+        },
+        {
+          "id": "B",
+          "text": "Proximity to tea plantations"
+        },
+        {
+          "id": "C",
+          "text": "Abundant cotton fields"
+        },
+        {
+          "id": "D",
+          "text": "Nearby fishing grounds"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The conversion of alumina into aluminium requires substantial electricity.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "What is an agglomeration economy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The absence of transport links"
+        },
+        {
+          "id": "B",
+          "text": "Cost advantages from firms sharing services and infrastructure in a cluster"
+        },
+        {
+          "id": "C",
+          "text": "A tax on every factory"
+        },
+        {
+          "id": "D",
+          "text": "An increase in costs from isolation"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Nearby firms can share labour markets, suppliers and support services.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "Which measure directly reduces industrial water pollution?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increasing chimney height"
+        },
+        {
+          "id": "B",
+          "text": "Installing noise barriers"
+        },
+        {
+          "id": "C",
+          "text": "Treating effluents before discharge"
+        },
+        {
+          "id": "D",
+          "text": "Replacing lamps with efficient bulbs"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Treatment removes pollutants from wastewater before it enters water bodies.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "Why could cotton textile mills develop away from the earliest coastal centres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "New mills required seawater"
+        },
+        {
+          "id": "B",
+          "text": "All markets moved to one port"
+        },
+        {
+          "id": "C",
+          "text": "Raw cotton became unnecessary"
+        },
+        {
+          "id": "D",
+          "text": "Improved transport and power access widened location choices"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Access to electricity, labour and transport allowed production in more regions.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A factory buys inputs worth ₹70,000 and sells its processed output for ₹1,00,000. Assuming no other intermediate inputs, what is its gross value added?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹1,00,000"
+        },
+        {
+          "id": "B",
+          "text": "₹30,000"
+        },
+        {
+          "id": "C",
+          "text": "₹70,000"
+        },
+        {
+          "id": "D",
+          "text": "₹1,70,000"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Subtract intermediate consumption from output value. ₹1,00,000 − ₹70,000 gives ₹30,000.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "A mill recirculates cooling water and treats the remainder before discharge. Which two effects follow most directly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "More freshwater demand and higher pollutant concentrations by necessity"
+        },
+        {
+          "id": "B",
+          "text": "Zero electricity use and zero emissions"
+        },
+        {
+          "id": "C",
+          "text": "Elimination of all solid waste and noise"
+        },
+        {
+          "id": "D",
+          "text": "Lower freshwater demand and less pollution in discharged water"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Reuse reduces fresh intake while treatment lowers the pollutant load of discharged water.",
+      "difficulty": "Hard"
+    }
+  ]
+}

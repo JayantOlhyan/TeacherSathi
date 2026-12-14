@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which transport mode usually provides door-to-door delivery?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Waterways"
+        },
+        {
+          "id": "B",
+          "text": "Roadways"
+        },
+        {
+          "id": "C",
+          "text": "Railways"
+        },
+        {
+          "id": "D",
+          "text": "Airways"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Road vehicles can reach individual homes and shops directly.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which activity counts as an export from India?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selling Indian tea to Japan"
+        },
+        {
+          "id": "B",
+          "text": "Moving wheat between states"
+        },
+        {
+          "id": "C",
+          "text": "Buying oil from abroad"
+        },
+        {
+          "id": "D",
+          "text": "Delivering books within Delhi"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "An export is a sale to a buyer in another country.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which medium is primarily a form of mass communication?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Personal phone call"
+        },
+        {
+          "id": "B",
+          "text": "Radio broadcast"
+        },
+        {
+          "id": "C",
+          "text": "Private letter"
+        },
+        {
+          "id": "D",
+          "text": "One-to-one message"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A broadcast can reach many listeners at once.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "Which four cities are linked by the Golden Quadrilateral?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delhi, Jaipur, Patna and Kochi"
+        },
+        {
+          "id": "B",
+          "text": "Chennai, Bengaluru, Hyderabad and Pune"
+        },
+        {
+          "id": "C",
+          "text": "Delhi, Mumbai, Chennai and Kolkata"
+        },
+        {
+          "id": "D",
+          "text": "Mumbai, Pune, Goa and Kochi"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The corridor links the four major metropolitan cities of Delhi, Mumbai, Chennai and Kolkata.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "Why are rail lines generally easier to build on plains than in steep mountains?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mountain routes need no bridges"
+        },
+        {
+          "id": "B",
+          "text": "Plains lack rivers"
+        },
+        {
+          "id": "C",
+          "text": "Plains have fewer passengers"
+        },
+        {
+          "id": "D",
+          "text": "Gentle gradients reduce tunnelling needs"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Steep terrain requires more engineering work to maintain safe gradients.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "Which transport system suits a continuous flow of crude oil to an inland refinery?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pipeline"
+        },
+        {
+          "id": "B",
+          "text": "Air freight"
+        },
+        {
+          "id": "C",
+          "text": "Ferry service"
+        },
+        {
+          "id": "D",
+          "text": "Passenger train"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Pipelines can move fluids continuously along a fixed route.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "Which mode is generally economical for bulky, non-urgent cargo between ports?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Express courier"
+        },
+        {
+          "id": "B",
+          "text": "Air freight"
+        },
+        {
+          "id": "C",
+          "text": "Passenger coach"
+        },
+        {
+          "id": "D",
+          "text": "Sea transport"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Large ships carry heavy loads at low cost per tonne.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "A country exports goods worth ₹720 crore and imports goods worth ₹850 crore. What is its merchandise trade balance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Balanced trade"
+        },
+        {
+          "id": "B",
+          "text": "₹1,570 crore surplus"
+        },
+        {
+          "id": "C",
+          "text": "₹130 crore deficit"
+        },
+        {
+          "id": "D",
+          "text": "₹130 crore surplus"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Exports minus imports gives 720 − 850 = −130 crore.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A village road connects farms to a rail terminal, and trains carry grain across the country. What best describes the arrangement?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Railways remove the need for local roads"
+        },
+        {
+          "id": "B",
+          "text": "Roads and railways complement each other"
+        },
+        {
+          "id": "C",
+          "text": "Roads serve only long-distance freight"
+        },
+        {
+          "id": "D",
+          "text": "Both modes provide identical services"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Roads collect small loads locally while rail handles long-distance bulk movement.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "A foreign visitor pays for a hotel stay in India. Why can tourism earn foreign exchange without a physical export?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only imported goods earn foreign exchange"
+        },
+        {
+          "id": "B",
+          "text": "The payment counts as a domestic goods shipment"
+        },
+        {
+          "id": "C",
+          "text": "The building moves overseas"
+        },
+        {
+          "id": "D",
+          "text": "A service is sold to a non-resident"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Services bought by international visitors can earn foreign exchange.",
+      "difficulty": "Hard"
+    }
+  ]
+}

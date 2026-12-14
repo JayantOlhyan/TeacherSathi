@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Locate points at equal distances from two fixed points using a compass and verify the line through them.",
+    "revision": [
+      "A circle consists of points at a fixed distance from its centre.",
+      "The compass opening gives the radius.",
+      "A common point of two circles satisfies both distance requirements.",
+      "A perpendicular bisector crosses a segment at its midpoint at a right angle."
+    ],
+    "misconception": "One arc alone sets the distance from just one centre. A second arc is needed to check the other distance.",
+    "activity": "In pairs, draw a 6 cm segment. Use equal compass openings of 5 cm from both ends. One pupil labels the common points and the other checks the four distances.",
+    "example": "A and B are 6 cm apart. Where can a point lie if it must be 5 cm from both?",
+    "steps": [
+      "Draw AB = 6 cm. Set the compass opening to 5 cm.",
+      "With centres A and B draw two circles. Label their two intersections P and Q.",
+      "Both P and Q are 5 cm from each centre. Joining P and Q gives a line that crosses AB at its midpoint M at a right angle."
+    ],
+    "exit": "If M is where PQ crosses AB, find AM and MB. What angle does PM make with MB?",
+    "answer": "AM = MB = 3 cm because M halves AB. The angle PMB is 90°."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Draw a circle with centre O and radius 3 cm. Mark a point A on it and state OA.",
+      "solution": "Set the compass to 3 cm and draw the circle about O. Mark A anywhere on the circle. OA is 3 cm because it is a radius.",
+      "rubric": [
+        "Draw the circle with correct centre and radius",
+        "Mark A and state OA"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "A circle has diameter 10 cm. What compass opening will draw it? Explain.",
+      "solution": "The radius is half the diameter. Open the compass to 10 ÷ 2 = 5 cm.",
+      "rubric": [
+        "Relate radius to diameter",
+        "Find the opening"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "In a circle of radius 4 cm, points P and Q are respectively 3 cm and 5 cm from the centre. Locate each relative to the circle.",
+      "solution": "P is inside because 3 < 4. Q is outside because 5 > 4.",
+      "rubric": [
+        "Locate P with reason",
+        "Locate Q with reason"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Draw a line segment AB of length 8 cm. Mark its midpoint M and label both halves.",
+      "solution": "Draw AB using a ruler. Mark M 4 cm from A. Then AM = MB = 4 cm.",
+      "rubric": [
+        "Construct AB to length",
+        "Mark and label the equal halves"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Draw a right angle at one end of a 5 cm segment using a protractor. Mark its size.",
+      "solution": "Draw AB of length 5 cm. Centre the protractor at A with its baseline along AB. Mark 90° and draw the ray through the mark.",
+      "rubric": [
+        "Construct and label the specified segment",
+        "Draw and mark the right angle"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Which two measurements of sides are needed to draw a rectangle whose perimeter is 18 cm and whose shorter side is 4 cm?",
+      "solution": "One long and one short side total 18 ÷ 2 = 9 cm. Use 9 − 4 = 5 cm and 4 cm.",
+      "rubric": [
+        "Find the sum of adjacent sides",
+        "Give both dimensions"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "A square is turned so one corner points upwards. Give two properties that remain unchanged.",
+      "solution": "All four sides are still equal. All four angles are still right angles.",
+      "rubric": [
+        "Identify preserved side equality",
+        "Identify preserved right angles"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "In rectangle ABCD, with corners named in order, name the two diagonals and explain what distinguishes them from sides.",
+      "solution": "AC and BD are the diagonals. Each joins opposite corners while a side joins adjacent ones.",
+      "rubric": [
+        "Name both diagonals",
+        "Explain opposite versus adjacent vertices"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "A rectangle has one diagonal 9 cm long. Its two diagonals meet at O. Find the other diagonal’s length and the distance from O to any corner.",
+      "solution": "The diagonals are equal, so the other is 9 cm. They halve each other, so each corner is 4.5 cm from O.",
+      "rubric": [
+        "Use equality of diagonals",
+        "Use halving at the intersection"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "A point P lies on two circles, one centred at A and one at B, both of radius 5 cm. Find PA and PB and explain.",
+      "solution": "PA is 5 cm because P lies on the first circle. PB is also 5 cm because P lies on the second.",
+      "rubric": [
+        "Explain PA using the first radius",
+        "Explain PB using the second radius"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Construct a square ABCD of side 4 cm using a ruler and set square. State a check on your drawing.",
+      "solution": "Draw AB = 4 cm. On the same side draw perpendiculars at A and B and mark AD = BC = 4 cm. Join C to D and check that CD also measures 4 cm.",
+      "rubric": [
+        "Draw the base to length",
+        "Make equal perpendicular sides on the same side",
+        "Close and check the square"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Construct a rectangle PQRS with PQ = 6 cm and QR = 3 cm. Explain how you establish the right angles at P and Q.",
+      "solution": "Draw PQ = 6 cm. Align a set square with PQ and draw perpendiculars at both ends towards the same side. Mark PS and QR each 3 cm, then join S to R.",
+      "rubric": [
+        "Draw PQ",
+        "Use correct perpendiculars",
+        "Mark heights and finish the rectangle"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Draw two circles with centre O and radii 2 cm and 5 cm. A ray from O meets them at X and Y respectively. Find XY.",
+      "solution": "Keep O fixed and draw both circles. Draw the ray, marking X at 2 cm and Y at 5 cm. The gap XY is 5 − 2 = 3 cm.",
+      "rubric": [
+        "Draw concentric circles to size",
+        "Mark the two intersections on one ray",
+        "Subtract to find the gap"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Construct a circle with a given 8 cm segment AB as diameter. Explain the choice of centre and compass opening.",
+      "solution": "Mark O halfway along AB, 4 cm from either end. Use OA = 4 cm as the opening. Draw around O and check the circle passes through A and B.",
+      "rubric": [
+        "Find the midpoint",
+        "Set the radius",
+        "Draw and check both endpoints"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Draw AB = 6 cm. Locate a point P above AB exactly 4 cm from each end. How can you check both lengths?",
+      "solution": "Draw AB to size and an arc of radius 4 cm about A. With the same opening draw an arc about B meeting the first above AB at P. Measure PA and PB to confirm both are 4 cm.",
+      "rubric": [
+        "Construct base and first arc",
+        "Intersect the second arc correctly",
+        "Check both lengths"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A pupil draws a four-sided figure with each side 5 cm and claims it must be a square. Explain what to check and give a counterexample.",
+      "solution": "A square must have right angles as well as four equal sides. Check the angles with a set square. A slanted rhombus with equal sides and an angle of 60° is not a square.",
+      "rubric": [
+        "Identify the missing condition",
+        "Describe a right-angle check",
+        "Give a valid counterexample"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Divide a 9 cm by 3 cm rectangle into three equal squares using two straight segments. Describe the placement and verify the shape of each part.",
+      "solution": "Construct the rectangle. Mark 3 cm and 6 cm along a long side and draw perpendiculars across to the opposite side. Each part is 3 cm by 3 cm with right angles, so it is a square.",
+      "rubric": [
+        "Draw the rectangle",
+        "Place both perpendicular cuts",
+        "Verify square dimensions and angles"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A square ABCD has diagonals meeting at O. If AC = 8 cm, find AO, BD and BO. Give reasons.",
+      "solution": "The diagonals halve each other, so AO = 4 cm. They are equal, so BD = 8 cm. Thus BO is half of BD, or 4 cm.",
+      "rubric": [
+        "Find AO by halving",
+        "Use equal diagonals for BD",
+        "Find BO"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Draw a rectangle 8 cm by 4 cm and join one pair of opposite vertices. How many triangles result and why do they match?",
+      "solution": "Draw the rectangle and one diagonal. It divides the rectangle into two triangles. Each has sides of 8 cm and 4 cm meeting at a right angle with the same diagonal opposite, so one fits exactly on the other after a half-turn about the centre.",
+      "rubric": [
+        "Construct the rectangle and diagonal",
+        "Count two triangles",
+        "Explain why they match"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Points A and B are 8 cm apart. Can a point be 3 cm from both? Show this with circles and explain.",
+      "solution": "Draw AB = 8 cm. Draw a circle of radius 3 cm about each end. They leave a 2 cm gap along AB because 3 + 3 < 8, so there is no common point.",
+      "rubric": [
+        "Draw the given separation",
+        "Draw the two circles",
+        "Explain the gap and impossibility"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Draw AB = 6 cm and locate both points 5 cm from A and B. Join the points and describe how this line meets AB. Verify by measurement.",
+      "solution": "Draw AB and circles of radius 5 cm about its endpoints. Label their intersections P and Q. Join PQ and call its crossing with AB point M. A ruler gives AM = MB = 3 cm and a protractor gives a 90° crossing.",
+      "rubric": [
+        "Construct correct circles and base",
+        "Identify both intersections",
+        "Draw the crossing line",
+        "Check equal halves and right angle"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Draw a square of side 6 cm. Construct a circle inside it that touches all four sides. Explain the centre and radius.",
+      "solution": "Construct the square with four right angles. Its diagonals meet at centre O. The distance from O to each side is half of 6 cm, or 3 cm. Draw the circle with this radius and check contact at all four side midpoints.",
+      "rubric": [
+        "Construct the square",
+        "Locate the centre",
+        "Justify the radius",
+        "Draw and verify the circle"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Construct a rectangle of dimensions 6 cm by 4 cm. Draw one circle passing through all its corners without calculating its radius. Why does this work?",
+      "solution": "Draw the rectangle and both diagonals. Their intersection O halves each diagonal. Since the diagonals are equal, OA, OB, OC and OD are equal for corners A, B, C and D. Use OA as the compass opening and draw the circle about O.",
+      "rubric": [
+        "Draw rectangle and diagonals",
+        "Locate the common midpoint",
+        "Explain equal distances",
+        "Draw through all corners"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A square has a diagonal of 8 cm. Construct it starting from that diagonal, using a ruler and a set square. Give a check.",
+      "solution": "Draw diagonal AC = 8 cm and mark its midpoint O. Draw a perpendicular through O. On opposite sides of O mark B and D each 4 cm away. Join A, B, C and D in order and check equal sides and right angles.",
+      "rubric": [
+        "Mark the midpoint of the given diagonal",
+        "Construct the perpendicular",
+        "Place opposite endpoints correctly",
+        "Complete and check the square"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Draw a rectangle from two intersecting diagonal segments of length 10 cm each. Let the smaller angle between them be 60°. Explain where their intersection must lie and verify the result.",
+      "solution": "Draw AC = 10 cm and mark its midpoint O. Draw a line through O making 60° with AC. Put B and D 5 cm from O on opposite sides so the diagonals have a common midpoint. Join the four endpoints around the outside and check that the corners are right angles.",
+      "rubric": [
+        "Construct the first diagonal and midpoint",
+        "Set the crossing angle",
+        "Place the other endpoints symmetrically",
+        "Join and check the rectangle"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Draw two circles of radius 3 cm whose centres A and B are 6 cm apart. Identify every common point and explain the result. What changes if the centres are 7 cm apart?",
+      "solution": "Draw AB = 6 cm and both circles. The midpoint M lies 3 cm from each end. The radii add to exactly 6 cm so the circles just touch at M. At 7 cm the centres are farther apart than the sum of the radii, leaving no common point.",
+      "rubric": [
+        "Draw both circles correctly",
+        "Identify the midpoint",
+        "Justify one common point",
+        "Explain the 7 cm case"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Draw a 10 cm by 6 cm rectangle. Remove the largest square that fits flush against a short side using one straight cut. Then remove the largest square against a short side of the remaining rectangle. Give both square sizes and the final dimensions.",
+      "solution": "Draw the rectangle and mark 6 cm along its length. A perpendicular cut removes a 6 cm square and leaves 4 cm by 6 cm. The next square has side 4 cm. Cutting it off leaves 4 cm by 2 cm.",
+      "rubric": [
+        "Construct the rectangle and first cut",
+        "Identify the first square and remainder",
+        "Find the second square",
+        "Give the final dimensions"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A pupil marks a 7 cm base, constructs perpendiculars at its ends on the same side and marks heights of 3 cm and 5 cm. Explain why joining their tops fails to make a rectangle. Give two fixes that keep the base and check the result.",
+      "solution": "The upright sides would be opposite sides but have unequal lengths. Reduce the longer height to 3 cm to form a 7 cm by 3 cm rectangle. Alternatively extend the shorter height to 5 cm to form a 7 cm by 5 cm rectangle. In either case check that the top edge is 7 cm and both upper angles are right angles.",
+      "rubric": [
+        "Explain the unequal opposite sides",
+        "Describe the first valid fix",
+        "Describe another valid fix",
+        "Give a practical check"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Use a ruler and compass to draw a flower of four equal circles. Start with a horizontal and a vertical line meeting at O at right angles. Put one centre 2 cm from O on each of the four rays. Choose the radius so all four circles pass through O. Find the distance between opposite centres.",
+      "solution": "Mark the four centres at the specified 2 cm distances. Set the radius to 2 cm since each centre is that far from O. Draw all four circles and check that each passes through O. Opposite centres lie 2 + 2 = 4 cm apart.",
+      "rubric": [
+        "Place four centres accurately",
+        "Justify the common radius",
+        "Draw and check the four circles",
+        "Find the distance between opposite centres"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Draw AB = 8 cm. Use a compass to locate points P and Q on opposite sides of AB with AP = AQ = 5 cm and BP = BQ = 5 cm. Join A, P, B and Q in that order. Is the figure a square? Check using its diagonals.",
+      "solution": "Draw the two circles of radius 5 cm about A and B, and label the intersections P and Q. Joining the vertices gives four equal sides. Measuring gives PQ = 6 cm while AB = 8 cm. A square must have equal diagonals, so this figure is not a square.",
+      "rubric": [
+        "Find the correct intersections",
+        "Construct the equal-sided figure",
+        "Compare the measured diagonals",
+        "Use the square property to decide"
+      ]
+    }
+  ]
+}

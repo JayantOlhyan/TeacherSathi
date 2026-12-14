@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which tool draws a circle of a fixed radius?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Protractor"
+        },
+        {
+          "id": "B",
+          "text": "Straightedge alone"
+        },
+        {
+          "id": "C",
+          "text": "Set square"
+        },
+        {
+          "id": "D",
+          "text": "Compass"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A compass keeps its pencil tip at a fixed distance from its centre point.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "A circle has centre O and passes through P. What is OP called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Radius"
+        },
+        {
+          "id": "B",
+          "text": "Arc"
+        },
+        {
+          "id": "C",
+          "text": "Chord"
+        },
+        {
+          "id": "D",
+          "text": "Diameter"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A radius joins the centre to a point on the circle.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which angle should you construct where two adjacent sides of a rectangle meet?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90°"
+        },
+        {
+          "id": "B",
+          "text": "60°"
+        },
+        {
+          "id": "C",
+          "text": "180°"
+        },
+        {
+          "id": "D",
+          "text": "45°"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Every corner of a rectangle is a right angle.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "A compass is set to 4 cm. What is the diameter of the circle it draws?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 cm"
+        },
+        {
+          "id": "B",
+          "text": "2 cm"
+        },
+        {
+          "id": "C",
+          "text": "16 cm"
+        },
+        {
+          "id": "D",
+          "text": "4 cm"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The compass opening gives the radius. The diameter is twice this, or 8 cm.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "A segment AB is 9 cm long. Its midpoint is M. What is AM?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 cm"
+        },
+        {
+          "id": "B",
+          "text": "5 cm"
+        },
+        {
+          "id": "C",
+          "text": "18 cm"
+        },
+        {
+          "id": "D",
+          "text": "4.5 cm"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The midpoint divides the segment into equal halves, so AM is half of 9 cm.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "Which construction step copies the length of PQ from point A along a given ray starting at A?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Draw an arc centred at P with arbitrary radius"
+        },
+        {
+          "id": "B",
+          "text": "Set the compass to PQ and draw an arc centred at A"
+        },
+        {
+          "id": "C",
+          "text": "Draw any line parallel to PQ"
+        },
+        {
+          "id": "D",
+          "text": "Set the compass to half of PQ and draw an arc centred at A"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A compass set to PQ marks a point exactly PQ away from its centre A on the ray.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "A rectangle ABCD has vertices in order. AB is 7 cm and BC is 4 cm. Which lengths must be used for CD and DA respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 cm and 7 cm"
+        },
+        {
+          "id": "B",
+          "text": "7 cm and 4 cm"
+        },
+        {
+          "id": "C",
+          "text": "7 cm and 7 cm"
+        },
+        {
+          "id": "D",
+          "text": "4 cm and 4 cm"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Opposite sides are equal. CD matches AB and DA matches BC.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "To construct the perpendicular bisector of a 10 cm segment, draw arcs from its endpoints with the same radius. Which opening gives two intersection points?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 cm"
+        },
+        {
+          "id": "B",
+          "text": "5 cm"
+        },
+        {
+          "id": "C",
+          "text": "6 cm"
+        },
+        {
+          "id": "D",
+          "text": "3 cm"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The radius must exceed half the segment length. At 5 cm the circles touch only once, while 6 cm gives two intersections.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A point P is 3 cm from A and 4 cm from B. AB is 8 cm. How many such points can you mark using circles centred at A and B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The radii add to only 7 cm. The two circles cannot reach each other across an 8 cm gap.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "A square ABCD is constructed with AB fixed. You can choose either side of line AB for the rest of the square. How many possible positions of C are there?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "At B draw the perpendicular to AB. A point one side length from B can be marked in each of its two directions.",
+      "difficulty": "Hard"
+    }
+  ]
+}

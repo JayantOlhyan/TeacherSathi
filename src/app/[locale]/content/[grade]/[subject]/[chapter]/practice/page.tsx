@@ -6,7 +6,7 @@ import { getChapterDetails } from "@/lib/data/chapters"
 import { PrintButton, Board } from "./Controls"
 import "./print.css"
 
-export const metadata = {title: "Class 10 teaching materials", robots: {index: false}}
+export const metadata = {title: "Teaching materials", robots: {index: false}}
 
 type Props = {
   params: {grade: string; subject: string; chapter: string}
@@ -46,11 +46,11 @@ export default function Practice({params, searchParams}: Props) {
       <Link className="font-bold text-emerald-900" href={base}>← Chapter overview</Link>
       <div className="flex flex-wrap items-center gap-5">
         <Link className="font-bold text-emerald-900" href={base+"/quiz"}>Start quiz</Link>
-        <a className="font-bold text-emerald-900 underline" href={`/api/teaching/${subject}/${chapter}`} download>Download PPTX</a>
+        <a className="font-bold text-emerald-900 underline" href={`/api/teaching/${subject}/${chapter}?grade=${grade}`} download>Download PPTX</a>
         {view!=="board" && <PrintButton/>}
       </div>
     </div>
-    <p className="mt-8 text-sm font-bold uppercase tracking-wider text-emerald-800">Teacher Sathi · Class 10 · {subject} · Chapter {chapter.slice(8)}</p>
+    <p className="mt-8 text-sm font-bold uppercase tracking-wider text-emerald-800">Teacher Sathi · Class {grade.slice(6)} · {subject} · Chapter {chapter.slice(8)}</p>
     <h1 className="mb-4 mt-2 text-3xl font-extrabold sm:text-4xl">{title}</h1>
     <nav aria-label="Teaching materials" className="mb-6 flex flex-wrap gap-2 print:hidden">
       {tabs.map(([v,name]) => <Link key={v} scroll={false} aria-current={v===view?"page":undefined} href={base+"/practice?view="+v}
@@ -59,7 +59,7 @@ export default function Practice({params, searchParams}: Props) {
     {view==="board" && <Board key={base} slides={slides}/>}
     {view==="lesson" && <>
       <h2 className={heading}>40-minute lesson · Learning goal</h2><p>{l.objective}</p>
-      <h3 className={heading}>5 min · Recall</h3><p>{l.revision[0]} Ask for an example and a counterexample.</p>
+      <h3 className={heading}>5 min · Recall</h3><p>{l.revision[0]} Ask for an example and have a partner explain why it fits.</p>
       <h3 className={heading}>10 min · Model the method</h3><p>{l.example}</p>
       <ol className="list-decimal pl-6">{l.steps.map(s=><li key={s}>{s}</li>)}</ol>
       <h3 className={heading}>10 min · Pair activity</h3><p>{l.activity}</p>
@@ -72,7 +72,7 @@ export default function Practice({params, searchParams}: Props) {
     {view==="revision" && <>
       <h2 className={heading}>Four ideas to remember</h2>
       <ul className="list-disc space-y-3 pl-5">{l.revision.map(s=><li key={s}>{s}</li>)}</ul>
-      <Image unoptimized className="my-6 w-full rounded-xl border" width={900} height={420} src={`/teaching/${subject==="mathematics"?"math":"science"}-${chapter.slice(8)}.svg`} alt={title+" concept diagram"}/>
+      <Image unoptimized className="my-6 w-full rounded-xl border" width={900} height={420} src={`/teaching/${grade==="class-6"?"g6-":""}${subject==="mathematics"?"math":"science"}-${chapter.slice(8)}.svg`} alt={title+" concept diagram"}/>
       <h3 className={heading}>Worked example</h3><p>{l.example}</p>
       <ol className="list-decimal pl-6">{l.steps.map(s=><li key={s}>{s}</li>)}</ol>
       <h3 className={heading}>Common mistake</h3><p>{l.misconception}</p>

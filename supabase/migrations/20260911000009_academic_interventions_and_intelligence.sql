@@ -46,7 +46,7 @@ CREATE TABLE IF NOT EXISTS interventions (
   student_id UUID REFERENCES profiles(id) ON DELETE SET NULL,
   title TEXT NOT NULL,
   type intervention_type NOT NULL DEFAULT 'REMEDIATION_PLAN',
-  resource_id UUID REFERENCES ai_resources(id) ON DELETE SET NULL,
+  resource_id UUID REFERENCES resources(id) ON DELETE SET NULL,
   content JSONB NOT NULL DEFAULT '{}'::JSONB,
   status intervention_status NOT NULL DEFAULT 'DRAFT',
   assignment_id UUID REFERENCES assignments(id) ON DELETE SET NULL,
@@ -123,3 +123,6 @@ CREATE POLICY "interventions_delete_policy" ON interventions
     is_super_admin()
     OR teacher_id = auth.uid()
   );
+
+-- PostgreSQL requires a commit before the policies in 010 can use this label.
+ALTER TYPE resource_status ADD VALUE IF NOT EXISTS 'PUBLISHED';

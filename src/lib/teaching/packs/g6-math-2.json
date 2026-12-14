@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Identify the arms and vertex of an angle, measure its opening and classify the smaller angle between two rays.",
+    "revision": [
+      "A line extends in both directions. A ray has one endpoint. A segment has two.",
+      "The middle letter in ∠ABC names the vertex B. Its arms are the rays BA and BC.",
+      "An acute angle is smaller than 90°. A right angle is 90°. An obtuse angle lies between 90° and 180°.",
+      "A straight angle is 180°. A complete turn is 360°."
+    ],
+    "misconception": "A longer drawn arm does not make an angle larger. Its measure depends on the turn between the rays.",
+    "activity": "Join two paper strips at one end with a paper fastener. Open them to an acute angle, a right angle and an obtuse angle. Trace each position, then compare the openings using a protractor.",
+    "example": "A ray splits a straight angle into two parts. One measures 60°. Find and classify the other.",
+    "steps": [
+      "The two opposite rays form a straight angle of 180°.",
+      "Subtract the known part to get 180° − 60° = 120°.",
+      "The other angle is obtuse because 90° < 120° < 180°."
+    ],
+    "exit": "One part of a straight angle measures 105°. Find and classify the other part.",
+    "answer": "180° − 105° = 75°, an acute angle."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Name the vertex and both arms of ∠PQR.",
+      "solution": "Q is the middle letter, so it is the vertex. The arms are rays QP and QR.",
+      "rubric": [
+        "Q is the middle letter, so it is the vertex",
+        "The arms are rays QP and QR"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "How does a ray differ from a line segment in endpoints and extent?",
+      "solution": "A ray starts at one endpoint and continues indefinitely in one direction. A line segment has two endpoints and a fixed length.",
+      "rubric": [
+        "A ray starts at one endpoint and continues indefinitely in one direction",
+        "A line segment has two endpoints and a fixed length"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Draw a line through two distinct points A and B. How do you show that it continues beyond both points?",
+      "solution": "Mark A and B on one straight path and draw through them. Extend beyond A and B with arrows at both ends.",
+      "rubric": [
+        "Mark A and B on one straight path and draw through them",
+        "Extend beyond A and B with arrows at both ends"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "A, B and C lie in that order on a straight line. AB is 4 cm and BC is 7 cm. Find AC and explain.",
+      "solution": "B is between A and C, so AC = AB + BC. AC = 4 + 7 = 11 cm.",
+      "rubric": [
+        "B is between A and C, so AC = AB + BC",
+        "AC = 4 + 7 = 11 cm"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Classify angles of 89° and 91°. Give reasons.",
+      "solution": "89° is acute because it is less than 90°. 91° is obtuse because it lies between 90° and 180°.",
+      "rubric": [
+        "89° is acute because it is less than 90°",
+        "91° is obtuse because it lies between 90° and 180°"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "What angle does the minute hand turn through in 15 minutes? Name its type.",
+      "solution": "Fifteen minutes is a quarter of an hour, so the turn is 360° ÷ 4 = 90°. It is a right angle.",
+      "rubric": [
+        "Fifteen minutes is a quarter of an hour, so the turn is 360° ÷ 4 = 90°",
+        "It is a right angle"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "How many straight lines pass through one point? How many pass through two distinct points?",
+      "solution": "Infinitely many lines can turn about a single point. Exactly one straight line passes through two distinct points.",
+      "rubric": [
+        "Infinitely many lines can turn about a single point",
+        "Exactly one straight line passes through two distinct points"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Two lines cross at O and form four equal angles. Find each angle and name the relation between the lines.",
+      "solution": "Each angle is 360° ÷ 4 = 90°. The two lines are perpendicular.",
+      "rubric": [
+        "Each angle is 360° ÷ 4 = 90°",
+        "The two lines are perpendicular"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "A right angle is split into a 26° angle and another angle. Find and classify the second angle.",
+      "solution": "The missing part is 90° − 26° = 64°. Since 64° is less than 90°, it is acute.",
+      "rubric": [
+        "The missing part is 90° − 26° = 64°",
+        "Since 64° is less than 90°, it is acute"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "What is the smaller angle between clock hands at 6 o’clock? Explain.",
+      "solution": "One hand points to 12 and the other to 6, so they point in opposite directions. The opening is a straight angle of 180°.",
+      "rubric": [
+        "One hand points to 12 and the other to 6, so they point in opposite directions",
+        "The opening is a straight angle of 180°"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Explain how to measure ∠ABC with a protractor when the smaller angle is required.",
+      "solution": "Place the centre mark at B. Align the zero line along arm BA and start on the scale showing zero there. Read the point where ray BC meets that scale, extending the drawn arm if needed.",
+      "rubric": [
+        "Place the centre mark at B",
+        "Align the zero line along arm BA and start on the scale showing zero there",
+        "Read the point where ray BC meets that scale, extending the drawn arm if needed"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A protractor shows 68° and 112° at the same mark. The angle looks wider than a right angle. Which reading is correct and how can you check?",
+      "solution": "The angle is obtuse, so the reading must exceed 90°. The correct reading is 112°. Check that the chosen scale starts at zero along the first arm.",
+      "rubric": [
+        "The angle is obtuse, so the reading must exceed 90°",
+        "The correct reading is 112°",
+        "Check that the chosen scale starts at zero along the first arm"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Draw an angle of 55° and label it ∠XYZ. Describe the construction.",
+      "solution": "Draw the first ray YX. Centre the protractor at Y, align zero with YX and mark 55°. Draw YZ through that mark with Y as the vertex.",
+      "rubric": [
+        "Draw the first ray YX",
+        "Centre the protractor at Y, align zero with YX and mark 55°",
+        "Draw YZ through that mark with Y as the vertex"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A pupil doubles the drawn lengths of both arms of a 42° angle without changing directions. What is its measure now? Explain how to check with tracing paper.",
+      "solution": "The angle remains 42°. Its size depends on direction rather than arm length. Trace the first opening and align the vertices and one arm. The other arms coincide too.",
+      "rubric": [
+        "The angle remains 42°",
+        "Its size depends on direction rather than arm length",
+        "Trace the first opening and align the vertices and one arm. The other arms coincide too"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A minute hand moves clockwise from 12 to 8 without completing a turn. Find its turn, the smaller angle between the start and end rays, and classify the clockwise turn.",
+      "solution": "Each gap is 360° ÷ 12 = 30°, so eight gaps give 240°. The smaller angle is 360° − 240° = 120°. The clockwise turn is reflex because it exceeds 180° but is less than 360°.",
+      "rubric": [
+        "Each gap is 360° ÷ 12 = 30°, so eight gaps give 240°",
+        "The smaller angle is 360° − 240° = 120°",
+        "The clockwise turn is reflex because it exceeds 180° but is less than 360°"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Four distinct points A, B, C and D lie in order on a line. List all segments whose two endpoints are among these points. Explain your count.",
+      "solution": "Starting at A gives AB, AC and AD. Starting at B adds BC and BD. Starting at C adds CD. There are 3 + 2 + 1 = 6 segments because reversing endpoints gives the same segment.",
+      "rubric": [
+        "Starting at A gives AB, AC and AD",
+        "Starting at B adds BC and BD. Starting at C adds CD",
+        "There are 3 + 2 + 1 = 6 segments because reversing endpoints gives the same segment"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A runner faces east, turns clockwise 90° and then turns another 180° clockwise. State both new directions and the single smaller turn that would give the final direction from east.",
+      "solution": "The first turn points south. A half-turn from south points north. From east a 90° anticlockwise turn reaches north.",
+      "rubric": [
+        "The first turn points south",
+        "A half-turn from south points north",
+        "From east a 90° anticlockwise turn reaches north"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A line passes through O. Three rays on one side divide the straight angle there into four equal parts. Find one part and the angle covered by three consecutive parts. Classify the latter.",
+      "solution": "Each part is 180° ÷ 4 = 45°. Three parts give 3 × 45° = 135°. That is obtuse because 90° < 135° < 180°.",
+      "rubric": [
+        "Each part is 180° ÷ 4 = 45°",
+        "Three parts give 3 × 45° = 135°",
+        "That is obtuse because 90° < 135° < 180°"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Two distinct rays at O form a smaller angle of 145°. Calculate the larger angle and say how much it exceeds a straight angle.",
+      "solution": "Both openings together form a 360° turn. The larger angle is 360° − 145° = 215°. It exceeds 180° by 35°.",
+      "rubric": [
+        "Both openings together form a 360° turn",
+        "The larger angle is 360° − 145° = 215°",
+        "It exceeds 180° by 35°"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Two measured angles are 35° and 125°. Compare how far each is from a right angle. Which is closer and by how much?",
+      "solution": "35° is 90° − 35° = 55° away. 125° is 125° − 90° = 35° away. The 125° angle is closer by 55° − 35° = 20°.",
+      "rubric": [
+        "35° is 90° − 35° = 55° away",
+        "125° is 125° − 90° = 35° away",
+        "The 125° angle is closer by 55° − 35° = 20°"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A line AOB is straight. Rays OC and OD lie on the same side in the order OA, OC, OD, OB. If ∠AOC = 38° and ∠DOB = 57°, find ∠COD and ∠AOD. Classify both.",
+      "solution": "The known outer angles total 38° + 57° = 95°. The middle angle COD is 180° − 95° = 85°. Angle AOD is 38° + 85° = 123°. The first is acute and the second is obtuse.",
+      "rubric": [
+        "The known outer angles total 38° + 57° = 95°",
+        "The middle angle COD is 180° − 95° = 85°",
+        "Angle AOD is 38° + 85° = 123°",
+        "The first is acute and the second is obtuse"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A clock shows 8 o’clock. Count the gaps along each route from 12 to 8. Find both angles and check their sum.",
+      "solution": "Each hour gap is 360° ÷ 12 = 30°. Clockwise there are eight gaps, giving 240°. Anticlockwise there are four gaps, giving 120°. Together 240° + 120° = 360°, one full turn.",
+      "rubric": [
+        "Each hour gap is 360° ÷ 12 = 30°",
+        "Clockwise there are eight gaps, giving 240°",
+        "Anticlockwise there are four gaps, giving 120°",
+        "Together 240° + 120° = 360°, one full turn"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Draw two intersecting lines AB and CD meeting at O so that ∠AOC is 65°. Find all three remaining angles without measuring.",
+      "solution": "Draw AB through O and mark ray OC at 65° to OA. Extend CO beyond O to D. Angle COB is 180° − 65° = 115°. Angle BOD is 180° − 115° = 65°. Angle DOA is 180° − 65° = 115°.",
+      "rubric": [
+        "Draw AB through O and mark ray OC at 65° to OA. Extend CO beyond O to D",
+        "Angle COB is 180° − 65° = 115°",
+        "Angle BOD is 180° − 115° = 65°",
+        "Angle DOA is 180° − 65° = 115°"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Three angles around a point fill a complete turn. One is a right angle and the other two are equal. Find all three measures, classify the equal angles and check the total.",
+      "solution": "The right angle takes 90°, leaving 360° − 90° = 270°. The equal angles are each 270° ÷ 2 = 135°. Both are obtuse since each lies between 90° and 180°. The check is 90° + 135° + 135° = 360°.",
+      "rubric": [
+        "The right angle takes 90°, leaving 360° − 90° = 270°",
+        "The equal angles are each 270° ÷ 2 = 135°",
+        "Both are obtuse since each lies between 90° and 180°",
+        "The check is 90° + 135° + 135° = 360°"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A robot faces north, turns 135° clockwise and then 45° anticlockwise. It then makes a half-turn. Give its direction after each turn and the shortest turn back to north.",
+      "solution": "A 135° clockwise turn from north points south-east. Turning back 45° points east. A half-turn from east points west. A 90° clockwise turn from west points north.",
+      "rubric": [
+        "A 135° clockwise turn from north points south-east",
+        "Turning back 45° points east",
+        "A half-turn from east points west",
+        "A 90° clockwise turn from west points north"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A fan has five equally spaced blades. Treat each as a ray from the centre. Find the angle between neighbours, the smaller and larger angles from blade 1 to blade 3 in circular order, and classify the smaller one.",
+      "solution": "Adjacent blades are 360° ÷ 5 = 72° apart. The route via blade 2 covers 2 × 72° = 144°. The longer route covers 360° − 144° = 216°. The smaller angle of 144° is obtuse.",
+      "rubric": [
+        "Adjacent blades are 360° ÷ 5 = 72° apart",
+        "The route via blade 2 covers 2 × 72° = 144°",
+        "The longer route covers 360° − 144° = 216°",
+        "The smaller angle of 144° is obtuse"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A straight angle is divided into three parts. The first is 40°. The second is twice the first. Find and classify the last part and verify the sum.",
+      "solution": "The second part is 2 × 40° = 80°. The third is 180° − 40° − 80° = 60°. It is acute because it is less than 90°. The check is 40° + 80° + 60° = 180°.",
+      "rubric": [
+        "The second part is 2 × 40° = 80°",
+        "The third is 180° − 40° − 80° = 60°",
+        "It is acute because it is less than 90°",
+        "The check is 40° + 80° + 60° = 180°"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Draw a 120° angle named ∠PQR. Inside it draw ray QS making a 35° angle with QP. Find and classify ∠SQR.",
+      "solution": "Draw ray QP and construct QR at 120° using a protractor centred at Q. Mark 35° from QP towards QR and draw QS through the mark. The remaining angle SQR is 120° − 35° = 85°. It is acute since 85° is smaller than a right angle.",
+      "rubric": [
+        "Draw ray QP and construct QR at 120° using a protractor centred at Q",
+        "Mark 35° from QP towards QR and draw QS through the mark",
+        "The remaining angle SQR is 120° − 35° = 85°",
+        "It is acute since 85° is smaller than a right angle"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A, B, C and D are consecutive points on a straight path. AD = 30 cm, AC = 19 cm and BD = 23 cm. Find AB, BC and CD, then check their total.",
+      "solution": "AB = AD − BD = 30 − 23 = 7 cm. BC = AC − AB = 19 − 7 = 12 cm. CD = AD − AC = 30 − 19 = 11 cm. The three lengths add to 7 + 12 + 11 = 30 cm, matching AD.",
+      "rubric": [
+        "AB = AD − BD = 30 − 23 = 7 cm",
+        "BC = AC − AB = 19 − 7 = 12 cm",
+        "CD = AD − AC = 30 − 19 = 11 cm",
+        "The three lengths add to 7 + 12 + 11 = 30 cm, matching AD"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Three distinct rays OA, OB and OC lie within a right angle with OA and OC as the outer arms. The angle between OA and OB is twice the angle between OB and OC. Find both angles and the reflex angle formed by OA and OB.",
+      "solution": "The right angle contains three equal shares, two in ∠AOB and one in ∠BOC. Each share is 90° ÷ 3 = 30°, giving ∠BOC = 30°. Angle AOB equals 2 × 30° = 60°. The reflex angle between OA and OB is 360° − 60° = 300°.",
+      "rubric": [
+        "The right angle contains three equal shares, two in ∠AOB and one in ∠BOC",
+        "Each share is 90° ÷ 3 = 30°, giving ∠BOC = 30°",
+        "Angle AOB equals 2 × 30° = 60°",
+        "The reflex angle between OA and OB is 360° − 60° = 300°"
+      ]
+    }
+  ]
+}

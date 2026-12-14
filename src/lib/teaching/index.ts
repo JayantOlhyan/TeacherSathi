@@ -1,3 +1,13 @@
+import g6_1 from "./packs/g6-math-1.json"
+import g6_2 from "./packs/g6-math-2.json"
+import g6_3 from "./packs/g6-math-3.json"
+import g6_4 from "./packs/g6-math-4.json"
+import g6_5 from "./packs/g6-math-5.json"
+import g6_6 from "./packs/g6-math-6.json"
+import g6_7 from "./packs/g6-math-7.json"
+import g6_8 from "./packs/g6-math-8.json"
+import g6_9 from "./packs/g6-math-9.json"
+import g6_10 from "./packs/g6-math-10.json"
 import math1 from "./packs/math-1.json"
 import math2 from "./packs/math-2.json"
 import math3 from "./packs/math-3.json"
@@ -30,38 +40,48 @@ import type { Lesson } from "./pptx"
 export type Question = { id: string; marks: number; question: string; solution: string; rubric: string[] }
 export type Pack = { lesson: Lesson; questions: Question[] }
 const packs: Record<string, Pack> = {
-  "mathematics/chapter-1": math1,
-  "mathematics/chapter-2": math2,
-  "mathematics/chapter-3": math3,
-  "mathematics/chapter-4": math4,
-  "mathematics/chapter-5": math5,
-  "mathematics/chapter-6": math6,
-  "mathematics/chapter-7": math7,
-  "mathematics/chapter-8": math8,
-  "mathematics/chapter-9": math9,
-  "mathematics/chapter-10": math10,
-  "mathematics/chapter-11": math11,
-  "mathematics/chapter-12": math12,
-  "mathematics/chapter-13": math13,
-  "mathematics/chapter-14": math14,
-  "science/chapter-1": science1,
-  "science/chapter-2": science2,
-  "science/chapter-3": science3,
-  "science/chapter-4": science4,
-  "science/chapter-5": science5,
-  "science/chapter-6": science6,
-  "science/chapter-7": science7,
-  "science/chapter-8": science8,
-  "science/chapter-9": science9,
-  "science/chapter-10": science10,
-  "science/chapter-11": science11,
-  "science/chapter-12": science12,
-  "science/chapter-13": science13,
+  "class-6/mathematics/chapter-1": g6_1,
+  "class-6/mathematics/chapter-2": g6_2,
+  "class-6/mathematics/chapter-3": g6_3,
+  "class-6/mathematics/chapter-4": g6_4,
+  "class-6/mathematics/chapter-5": g6_5,
+  "class-6/mathematics/chapter-6": g6_6,
+  "class-6/mathematics/chapter-7": g6_7,
+  "class-6/mathematics/chapter-8": g6_8,
+  "class-6/mathematics/chapter-9": g6_9,
+  "class-6/mathematics/chapter-10": g6_10,
+  "class-10/mathematics/chapter-1": math1,
+  "class-10/mathematics/chapter-2": math2,
+  "class-10/mathematics/chapter-3": math3,
+  "class-10/mathematics/chapter-4": math4,
+  "class-10/mathematics/chapter-5": math5,
+  "class-10/mathematics/chapter-6": math6,
+  "class-10/mathematics/chapter-7": math7,
+  "class-10/mathematics/chapter-8": math8,
+  "class-10/mathematics/chapter-9": math9,
+  "class-10/mathematics/chapter-10": math10,
+  "class-10/mathematics/chapter-11": math11,
+  "class-10/mathematics/chapter-12": math12,
+  "class-10/mathematics/chapter-13": math13,
+  "class-10/mathematics/chapter-14": math14,
+  "class-10/science/chapter-1": science1,
+  "class-10/science/chapter-2": science2,
+  "class-10/science/chapter-3": science3,
+  "class-10/science/chapter-4": science4,
+  "class-10/science/chapter-5": science5,
+  "class-10/science/chapter-6": science6,
+  "class-10/science/chapter-7": science7,
+  "class-10/science/chapter-8": science8,
+  "class-10/science/chapter-9": science9,
+  "class-10/science/chapter-10": science10,
+  "class-10/science/chapter-11": science11,
+  "class-10/science/chapter-12": science12,
+  "class-10/science/chapter-13": science13,
 }
 
 export function getPack(grade: string, subject: string, chapter: string): Pack | undefined {
-  if (grade !== "class-10" || !["science", "mathematics"].includes(subject) || !/^chapter-[1-9]\d?$/.test(chapter)) return
-  return packs[subject + "/" + chapter]
+  if (!["class-6", "class-10"].includes(grade) || !["science", "mathematics"].includes(subject) || !/^chapter-[1-9]\d?$/.test(chapter)) return
+  return packs[grade + "/" + subject + "/" + chapter]
 }
 
 // Three non-overlapping practice papers and one short revision worksheet.

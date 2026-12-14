@@ -1,3 +1,5 @@
+import { getVideoId } from "@/lib/data/verifiedVideos";
+import { hasQuiz } from "@/lib/data/availableQuizzes";
 import { getPack } from "@/lib/teaching";
 import React from "react";
 import type { Metadata } from "next";
@@ -164,7 +166,7 @@ export default function ChapterHubPage({ params }: { params: ChapterPageParams }
 
       {getPack(grade, subject, chapter) && (
         <section className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5">
-          <h2 className="font-bold text-lg text-emerald-950">Class 10 practice · English</h2>
+          <h2 className="font-bold text-lg text-emerald-950">Class {grade.slice(6)} practice · English</h2>
           <p className="mt-1 text-sm text-emerald-900">10 quiz questions, 30 written questions, lesson slides and printable papers</p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link className="rounded-xl bg-emerald-900 px-5 py-3 font-bold text-white" href={`/content/${grade}/${subject}/${chapter}/practice`}>Open teaching materials</Link>
@@ -173,6 +175,14 @@ export default function ChapterHubPage({ params }: { params: ChapterPageParams }
         </section>
       )}
 
+      <div className="flex flex-wrap gap-3">
+        {!getPack(grade, subject, chapter) && hasQuiz(grade, subject, chapter) && (
+          <Link href={`/content/${grade}/${subject}/${chapter}/quiz`} className="rounded-xl bg-emerald-900 px-5 py-3 font-bold text-white">Start chapter quiz</Link>
+        )}
+        {getVideoId(grade, subject, chapter) && (
+          <Link href={`/content/${grade}/${subject}/${chapter}/video`} className="rounded-xl border border-emerald-800 bg-white px-5 py-3 font-bold text-emerald-900">Watch lesson · English Chatterbox</Link>
+        )}
+      </div>
       {/* Table of Contents Jump Links */}
       <TableOfContents items={tocItems} />
 

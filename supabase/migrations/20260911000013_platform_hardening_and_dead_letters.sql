@@ -6,9 +6,7 @@
 -- 1. High-Frequency Composite Indexes for 10M+ Scale Performance
 -- -----------------------------------------------------------------------------
 
--- Attempt answers composite index for point lookups during autosave & grading
-CREATE INDEX IF NOT EXISTS idx_attempt_answers_attempt_question 
-  ON attempt_answers(attempt_id, question_id);
+-- Migration 006 already indexes (attempt_id, assessment_question_id) via uq_attempt_question.
 
 -- Assessment attempts composite index for student single-attempt checks
 CREATE INDEX IF NOT EXISTS idx_assessment_attempts_student_assessment_status 

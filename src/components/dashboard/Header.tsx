@@ -11,7 +11,7 @@ export function Header() {
   const [displayName, setDisplayName] = useState("Teacher");
   const [isSyncing, setIsSyncing] = useState(false);
   const [showNotifications, setShowNotifications] = useState(false);
-  const [hasUnread, setHasUnread] = useState(true);
+  const [hasUnread, setHasUnread] = useState(false);
   const [showProfileMenu, setShowProfileMenu] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
   const [isAdmin, setIsAdmin] = useState(false);
@@ -32,11 +32,7 @@ export function Header() {
   const [activeFaq, setActiveFaq] = useState<number | null>(null);
   const [supportMessage, setSupportMessage] = useState("");
 
-  const [notifications, setNotifications] = useState([
-    { id: 1, text: "Class 10-A Science has 24 active students logged in.", read: false },
-    { id: 2, text: "MCQ Quiz 7 on Laws of Reflection completed successfully.", read: false },
-    { id: 3, text: "AI Lesson Plan for Reflection and Refraction updated.", read: true },
-  ]);
+  const [notifications, setNotifications] = useState<{id: number; text: string; read: boolean}[]>([]);
 
   const profileRef = useRef<HTMLDivElement>(null);
   const notificationsRef = useRef<HTMLDivElement>(null);
@@ -92,8 +88,8 @@ export function Header() {
     window.addEventListener("open-search", handleOpenSearch);
     window.addEventListener("keydown", handleGlobalKeyDown);
 
-    if (!supabase) return;
-    supabase.auth.getUser().then(({ data: { user } }) => {
+    supabase?.auth.getUser().then(({ data: { user } }) => {
+      setIsAdmin(["ADMIN","SUPER_ADMIN"].includes(user?.app_metadata?.role));
       if (user?.user_metadata?.full_name && !storedName) {
         setDisplayName(user.user_metadata.full_name);
         setProfileName(user.user_metadata.full_name);
@@ -103,14 +99,6 @@ export function Header() {
         setProfileName(fallbackName);
       }
     });
-    const isMockAdmin = localStorage.getItem("is_admin_user") === "true" || 
-                        (storedName && (
-                          storedName.toLowerCase().includes("admin") || 
-                          storedName.toLowerCase().includes("founder")
-                        )) ||
-                        (typeof window !== "undefined" && window.location.hostname === "localhost");
-    setIsAdmin(!!isMockAdmin);
-
     return () => {
       window.removeEventListener("open-help", handleOpenHelp);
       window.removeEventListener("open-settings", handleOpenSettings);

@@ -1,0 +1,36 @@
+# Curriculum inventory and local queue
+
+Use Python 3.9 or later with the standard library including sqlite3. No installs, network access, API keys or web server are needed. Run from this directory.
+
+## Observe files
+
+    python3 curriculum.py audit --summary
+    python3 curriculum.py audit
+    python3 curriculum.py deps
+    python3 -B -m unittest -v test_curriculum
+
+Both audit commands are read-only. They never open the queue. The second prints JSON for each catalogue row. The tests use memory and temporary fixtures.
+
+The snapshot preserves the original Swarm catalogue order, beginning at 1 after the header. Only class, subject, chapter, title, and initial hold flags were copied. The 62 edition checks and two legacy exclusions remain initial holds regardless of files found.
+
+Quiz paths follow public/quizzes/class-N-subject-chapter-N.json. Only Class 10 Mathematics and Science use the unqualified math-N and science-N files in src/lib/teaching/packs and public/teaching. Class 6 Mathematics uses the g6-math-N prefix. A missing pack does not rule out material elsewhere. Files outside the 345 catalogue routes are excluded. A route match does not establish a title or edition match.
+
+Present means a JSON object with a questions array. Raw arrays are counted separately as raw_array. Both contribute to entry totals. Invalid means an unexpected JSON structure. Unreadable means JSON decoding or file reading failed. Counts measure array lengths, lesson objects and SVG file existence only. No scoring, rendering, answer verification, deployment or editorial approval is inferred.
+
+## Coordinate local work
+
+    python3 curriculum.py status
+    python3 curriculum.py status --state ready
+    python3 curriculum.py status --row 1
+    python3 curriculum.py claim 1/edition researcher
+    python3 curriculum.py fail 1/edition researcher "Missing edition footer"
+    python3 curriculum.py hold 1/edition lead "Conflicting print runs"
+    python3 curriculum.py release 1/edition lead "Documented resolution reference"
+    python3 curriculum.py claim 1/edition researcher
+    python3 curriculum.py pass 1/edition researcher "Verified textbook reference"
+
+These examples change the local queue. Use real evidence for actual jobs. Status initialises the ignored jobs.sqlite on first use. Share one local database among workers in the same checkout. It is independent of any older rehearsal database. Do not commit, sync or deploy the database.
+
+The deps command prints the role prerequisites. Only ready jobs can be claimed. Only the named owner can pass or fail a busy job. The third failure holds it. A ready job or the owner's busy job can also be held explicitly. The coordinator should release holds only after documenting the resolution. Release resets retries and makes the job ready for a new claim. It never marks a job complete. Passing a job unlocks dependent work only when every prerequisite is done.
+
+The events table records transitions, UTC times and evidence. Worker names are labels, with no authentication or claim timeout. No automated action publishes content. If the catalogue or dependency graph changes, stop all workers and archive the old database outside the checkout before initialising a new one. Reconcile outstanding claims separately.

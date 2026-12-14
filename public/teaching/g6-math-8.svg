@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+<title id="title">Two points equally far from A and B</title><desc id="desc">Two circles each have a radius of 5 cm. Their centres A and B are 6 cm apart. Intersections P and Q define the perpendicular bisector through midpoint M.</desc>
+<rect width="900" height="420" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#122c32" font-size="24">
+<text x="40" y="48" font-size="30" font-weight="bold">Two points equally far from A and B</text>
+<g fill="none" stroke-width="3">
+<circle cx="194" cy="234" r="150" stroke="#195e78"/><circle cx="374" cy="234" r="150" stroke="#9b5714"/>
+<path d="M194 234H374 M194 234L284 114L374 234" stroke="#152e38"/>
+<path d="M284 69V400" stroke="#152e38" stroke-dasharray="7 6"/>
+<path d="M284 219h15v15" stroke="#152e38"/>
+</g>
+<g fill="#152e38"><circle cx="194" cy="234" r="5"/><circle cx="374" cy="234" r="5"/><circle cx="284" cy="114" r="5"/><circle cx="284" cy="354" r="5"/><circle cx="284" cy="234" r="5"/></g>
+<g font-weight="bold"><text x="165" y="243">A</text><text x="385" y="243">B</text><text x="295" y="102">P</text><text x="297" y="380">Q</text><text x="270" y="268">M</text></g>
+<g font-size="23"><text x="558" y="136" font-weight="bold">Compass opening</text><text x="558" y="174">AP = BP = 5 cm</text><text x="558" y="210">AQ = BQ = 5 cm</text><text x="558" y="274" font-weight="bold">Midpoint check</text><text x="558" y="312">AM = MB = 3 cm</text><text x="558" y="348">PQ meets AB at 90°.</text></g>
+</g></svg>

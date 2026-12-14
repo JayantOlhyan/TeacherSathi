@@ -1,3 +1,4 @@
+export const dynamic = "force-dynamic";
 import { NextResponse } from 'next/server';
 import { supabase } from '@/lib/supabase/client';
 import { telemetry } from '@/lib/observability/metrics';
@@ -16,16 +17,13 @@ export async function GET(request: Request) {
 
   // 1. Check database connectivity
   const dbStart = Date.now();
-  const isTestOrPlaceholder =
-    process.env.NODE_ENV === 'test' ||
-    Boolean(process.env.VITEST) ||
-    !process.env.NEXT_PUBLIC_SUPABASE_URL ||
-    process.env.NEXT_PUBLIC_SUPABASE_URL.includes('placeholder');
+  const missingConfig = !process.env.NEXT_PUBLIC_SUPABASE_URL ||
+    !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || process.env.NEXT_PUBLIC_SUPABASE_URL.includes("placeholder");
 
-  if (isTestOrPlaceholder) {
+  if (missingConfig) {
     dependencies.database = {
-      status: 'HEALTHY',
-      latencyMs: 1,
+      status: 'DOWN',
+      message: 'Database is not configured',
     };
   } else {
     try {
@@ -33,20 +31,22 @@ export async function GET(request: Request) {
       dependencies.database = {
         status: error ? 'DEGRADED' : 'HEALTHY',
         latencyMs: Date.now() - dbStart,
-        message: error ? error.message : undefined,
+        message: error ? "Database check failed" : undefined,
       };
-    } catch (err: unknown) {
+    } catch {
       dependencies.database = {
         status: 'DOWN',
         latencyMs: Date.now() - dbStart,
-        message: err instanceof Error ? err.message : String(err),
+        message: "Database check failed",
       };
     }
   }
 
   // 2. Check AI provider readiness
   const aiProvider = process.env.AI_PROVIDER || 'mock';
-  if (aiProvider === 'gemini' && !process.env.GEMINI_API_KEY) {
+  if (aiProvider === 'mock') {
+    dependencies.aiProvider = {status: 'DEGRADED', message: 'Mock provider'};
+  } else if (aiProvider === 'gemini' && !process.env.GEMINI_API_KEY) {
     dependencies.aiProvider = { status: 'DOWN', message: 'GEMINI_API_KEY is not configured' };
   } else if (aiProvider === 'anthropic' && !process.env.ANTHROPIC_API_KEY) {
     dependencies.aiProvider = { status: 'DOWN', message: 'ANTHROPIC_API_KEY is not configured' };
@@ -56,9 +56,9 @@ export async function GET(request: Request) {
 
   // Determine overall status
   let overallStatus: 'LIVE' | 'READY' | 'DEGRADED' = 'READY';
-  if (dependencies.database.status === 'DOWN') {
+  if (dependencies.database.status !== 'HEALTHY') {
     overallStatus = 'DEGRADED';
-  } else if (dependencies.aiProvider.status === 'DOWN') {
+  } else if (dependencies.aiProvider.status !== 'HEALTHY') {
     overallStatus = 'DEGRADED';
   }
 

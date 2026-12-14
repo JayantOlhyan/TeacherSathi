@@ -121,3 +121,18 @@ it("builds editable widescreen slides and reveals the answer separately", () => 
     if (i < slides.length - 1) expect(xml).not.toContain("Hidden result")
   })
 })
+
+describe.each(Array.from({length:10}, (_,i)=>"chapter-"+(i+1)))("Class 6 Mathematics %s", chapter=>{
+  it("selects only this grade and serves an editable deck",async()=>{
+    const subject="mathematics"
+    const pack=getPack("class-6",subject,chapter)
+    if(!pack) throw Error(chapter)
+    expect(pack.lesson.objective).not.toEqual(getPack("class-10",subject,chapter)?.lesson.objective)
+    expect(pack.questions).toHaveLength(30)
+    expect(pack.questions.every(q=>q.rubric.length===q.marks)).toBe(true)
+    for(const m of [2,3,4])expect(pack.questions.filter(q=>q.marks===m)).toHaveLength(10)
+    const r=await GET(new Request("http://localhost/api/teaching/mathematics/"+chapter+"?grade=class-6"),{params:{subject,chapter}})
+    expect(r.headers.get("content-disposition")).toContain("class-6-mathematics-"+chapter)
+    expect(r.status).toBe(200)
+  })
+})

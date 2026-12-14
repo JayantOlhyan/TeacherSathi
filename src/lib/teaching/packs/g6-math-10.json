@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Represent positive and negative integers on a number line and use movements to explain addition and subtraction.",
+    "revision": [
+      "Zero is neither positive nor negative.",
+      "On a horizontal number line with values increasing to the right, the number farther right is greater.",
+      "An integer and its opposite add to zero.",
+      "Subtracting an integer has the same effect as adding its opposite."
+    ],
+    "misconception": "The greater distance of −8 from zero makes it farther left than −3. Therefore −8 is smaller.",
+    "activity": "Mark a floor number line from −8 to +8. One learner calls out a starting point and two signed moves. A partner walks the moves and explains the final position. Reverse each move to check.",
+    "example": "The temperature is −3 °C. It rises 7 °C and then drops 5 °C. What is the final reading?",
+    "steps": [
+      "Start at −3 on the number line.",
+      "Move 7 spaces right to reach +4.",
+      "Move 5 spaces left from +4 to reach −1. The final reading is −1 °C."
+    ],
+    "exit": "A lift starts at floor −2, rises six floors and descends three. Where does it finish? Count ground as 0.",
+    "answer": "Floor +1. The two stops are −2 + 6 = 4 and 4 − 3 = 1."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Write signed integers for a height of 14 m above sea level and a depth of 8 m below it.",
+      "solution": "Above sea level is positive, giving +14. Below sea level is negative, giving −8.",
+      "rubric": [
+        "Above sea level is positive, giving +14.",
+        "Below sea level is negative, giving −8."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Which is greater, −9 or −4? Use a number line to explain.",
+      "solution": "The point −4 lies to the right of −9. Therefore −4 > −9.",
+      "rubric": [
+        "The point −4 lies to the right of −9.",
+        "Therefore −4 > −9."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Write the opposite of +17 and explain how to check it.",
+      "solution": "Its opposite is −17. The sum +17 + (−17) is zero.",
+      "rubric": [
+        "Its opposite is −17.",
+        "The sum +17 + (−17) is zero."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "List the integers strictly between −3 and 2. How many are there?",
+      "solution": "Moving right gives −2, −1, 0 and 1. There are four integers.",
+      "rubric": [
+        "Moving right gives −2, −1, 0 and 1.",
+        "There are four integers."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Start at −5 and move eight unit steps right. Write the addition and the result.",
+      "solution": "The move is −5 + 8. Five steps reach 0 and three more reach +3.",
+      "rubric": [
+        "The move is −5 + 8.",
+        "Five steps reach 0 and three more reach +3."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "What are the integers immediately before and after −12 in increasing order?",
+      "solution": "One less than −12 is −13. One more than −12 is −11.",
+      "rubric": [
+        "One less than −12 is −13.",
+        "One more than −12 is −11."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "A player has 6 points and loses 10. Express the change and give the new score.",
+      "solution": "Losing 10 points is a change of −10. The new score is 6 + (−10) = −4.",
+      "rubric": [
+        "Losing 10 points is a change of −10.",
+        "The new score is 6 + (−10) = −4."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Which two integers lie exactly six units from zero? Explain.",
+      "solution": "Six units to the right gives +6. Six units to the left gives −6.",
+      "rubric": [
+        "Six units to the right gives +6.",
+        "Six units to the left gives −6."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Find −7 + (−5) and describe the direction of movement.",
+      "solution": "Adding −5 means moving five units left from −7. The result is −12.",
+      "rubric": [
+        "Adding −5 means moving five units left from −7.",
+        "The result is −12."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Fill the blank in −8 + □ = 0. What is special about this pair?",
+      "solution": "The missing integer is +8. The numbers are opposites, equally far from zero on different sides.",
+      "rubric": [
+        "The missing integer is +8.",
+        "The numbers are opposites, equally far from zero on different sides."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Arrange 0, −6, +3, −1 and +8 in increasing order and explain the placement of the negatives.",
+      "solution": "Both negative integers come before zero. −6 lies farther left than −1, so it comes first. The order is −6, −1, 0, +3, +8.",
+      "rubric": [
+        "Both negative integers come before zero.",
+        "−6 lies farther left than −1, so it comes first.",
+        "The order is −6, −1, 0, +3, +8."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "At sunrise it is −6 °C. By noon it is +5 °C. Find the rise by splitting the movement at zero.",
+      "solution": "From −6 °C to 0 °C the rise is 6 °C. From 0 °C to +5 °C the rise is 5 °C. The total rise is 6 + 5 = 11 °C.",
+      "rubric": [
+        "From −6 °C to 0 °C the rise is 6 °C.",
+        "From 0 °C to +5 °C the rise is 5 °C.",
+        "The total rise is 6 + 5 = 11 °C."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A lift starts on floor +3, goes down seven floors and rises two floors. Ground is floor 0. Find both stops and the net change.",
+      "solution": "The first stop is 3 − 7 = −4. The second is −4 + 2 = −2. The net change is −7 + 2 = −5 floors.",
+      "rubric": [
+        "The first stop is 3 − 7 = −4.",
+        "The second is −4 + 2 = −2.",
+        "The net change is −7 + 2 = −5 floors."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Explain −4 − (−7) by adding the opposite. Check by reversing the operation.",
+      "solution": "Subtracting −7 means adding +7. Thus −4 + 7 = 3. Check by adding back −7 to get 3 + (−7) = −4.",
+      "rubric": [
+        "Subtracting −7 means adding +7.",
+        "Thus −4 + 7 = 3.",
+        "Check by adding back −7 to get 3 + (−7) = −4."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A counter board has nine positive counters and fourteen negative counters. Each opposite pair cancels. Find the value and the number of uncancelled counters.",
+      "solution": "Pair each positive counter with a negative one to form nine zero pairs. Fourteen minus nine leaves five negative counters. The represented integer is −5.",
+      "rubric": [
+        "Pair each positive counter with a negative one to form nine zero pairs.",
+        "Fourteen minus nine leaves five negative counters.",
+        "The represented integer is −5."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A diver starts 12 m below sea level and ascends 7 m. Give the two signed positions and the final depth.",
+      "solution": "The start is −12 m. Ascending 7 m gives −12 + 7 = −5 m. The diver is now 5 m below sea level.",
+      "rubric": [
+        "The start is −12 m.",
+        "Ascending 7 m gives −12 + 7 = −5 m.",
+        "The diver is now 5 m below sea level."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Calculate 16 + (−23) + 7 by grouping terms that simplify the work. Explain your choice.",
+      "solution": "Group the two positive terms 16 and 7. Their sum is 23, the opposite of −23. The result is 23 + (−23) = 0.",
+      "rubric": [
+        "Group the two positive terms 16 and 7.",
+        "Their sum is 23, the opposite of −23.",
+        "The result is 23 + (−23) = 0."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A number line has five equally spaced marks including both endpoints, labelled −10 and +6 at the ends. Find the three missing labels.",
+      "solution": "There are four gaps covering 6 − (−10) = 16 units. Each gap represents 16 ÷ 4 = 4 units. Starting at −10 gives −6, −2 and +2.",
+      "rubric": [
+        "There are four gaps covering 6 − (−10) = 16 units.",
+        "Each gap represents 16 ÷ 4 = 4 units.",
+        "Starting at −10 gives −6, −2 and +2."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A learner claims −15 is greater than −5 because 15 is greater than 5. Locate both numbers relative to zero and correct the claim.",
+      "solution": "−15 is fifteen spaces left of zero. −5 is only five spaces left of zero. −15 is farther left, so −15 < −5.",
+      "rubric": [
+        "−15 is fifteen spaces left of zero.",
+        "−5 is only five spaces left of zero.",
+        "−15 is farther left, so −15 < −5."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A player finishes with −3 points after gaining 11. Find the starting score, write the equation and verify it.",
+      "solution": "If the initial score is s, then s + 11 = −3. Subtract 11 to get s = −14. Check −14 + 11 = −3.",
+      "rubric": [
+        "If the initial score is s, then s + 11 = −3.",
+        "Subtract 11 to get s = −14.",
+        "Check −14 + 11 = −3."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A hilltop is at +35 m and a tunnel entrance at −12 m relative to a reference level. A walker descends from the hilltop to the entrance, then climbs 20 m. Find the descent, final position and net change.",
+      "solution": "Descending to the reference level takes 35 m. Another 12 m gives a total descent of 47 m. Climbing 20 m from −12 m gives a final position of +8 m. The net change is 8 − 35 = −27 m.",
+      "rubric": [
+        "Descending to the reference level takes 35 m.",
+        "Another 12 m gives a total descent of 47 m.",
+        "Climbing 20 m from −12 m gives a final position of +8 m.",
+        "The net change is 8 − 35 = −27 m."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "An account begins with a balance of −₹90. A payment of ₹140 enters it, ₹75 is spent and another ₹30 is deposited. Find the balance after each change and the total change.",
+      "solution": "After the first payment, −90 + 140 = ₹50. Spending ₹75 leaves 50 − 75 = −₹25. The last deposit gives −25 + 30 = ₹5. The total change is 5 − (−90) = +₹95.",
+      "rubric": [
+        "After the first payment, −90 + 140 = ₹50.",
+        "Spending ₹75 leaves 50 − 75 = −₹25.",
+        "The last deposit gives −25 + 30 = ₹5.",
+        "The total change is 5 − (−90) = +₹95."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Temperatures recorded at four times are −2 °C, 5 °C, 1 °C and −6 °C in that order. Find the three signed changes and the difference between the highest and lowest readings.",
+      "solution": "The first change is 5 − (−2) = +7 °C. The second is 1 − 5 = −4 °C. The third is −6 − 1 = −7 °C. The highest and lowest differ by 5 − (−6) = 11 °C.",
+      "rubric": [
+        "The first change is 5 − (−2) = +7 °C.",
+        "The second is 1 − 5 = −4 °C.",
+        "The third is −6 − 1 = −7 °C.",
+        "The highest and lowest differ by 5 − (−6) = 11 °C."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Use positive and negative counters to explain how to subtract five negative counters from a board showing only two positive counters. Give the final value.",
+      "solution": "Begin with two positive counters representing +2. Add five opposite pairs without changing the value, giving seven positive and five negative counters. Remove the five negative counters. Seven positive counters remain, so 2 − (−5) = 7.",
+      "rubric": [
+        "Begin with two positive counters representing +2.",
+        "Add five opposite pairs without changing the value, giving seven positive and five negative counters.",
+        "Remove the five negative counters.",
+        "Seven positive counters remain, so 2 − (−5) = 7."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A quiz gives 4 points for each correct answer, deducts 3 for each incorrect answer and awards zero for a skip. A team starts at −5 and records three correct, four incorrect and one skipped. Find the net round change and final score.",
+      "solution": "Three correct answers earn 4 + 4 + 4 = 12 points. Four wrong answers cost 3 + 3 + 3 + 3 = 12 points. The skipped question adds zero, giving net change 12 − 12 + 0 = 0. The team finishes at −5 + 0 = −5.",
+      "rubric": [
+        "Three correct answers earn 4 + 4 + 4 = 12 points.",
+        "Four wrong answers cost 3 + 3 + 3 + 3 = 12 points.",
+        "The skipped question adds zero, giving net change 12 − 12 + 0 = 0.",
+        "The team finishes at −5 + 0 = −5."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A frog starts at −3 on a number line. Each round it hops five units right and two units left. Find its position after each of three rounds and the total movement to the right after accounting for left hops.",
+      "solution": "Each round changes the position by 5 − 2 = +3. Round one ends at −3 + 3 = 0. Rounds two and three end at +3 and +6 respectively. The net movement is 6 − (−3) = 9 units right.",
+      "rubric": [
+        "Each round changes the position by 5 − 2 = +3.",
+        "Round one ends at −3 + 3 = 0.",
+        "Rounds two and three end at +3 and +6 respectively.",
+        "The net movement is 6 − (−3) = 9 units right."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Find two integers equally far from −2 whose distance apart is 14 units. Check that both are equally far from −2.",
+      "solution": "The distance from the centre to each end is 14 ÷ 2 = 7. The left integer is −2 − 7 = −9. The right integer is −2 + 7 = 5. Check −2 − (−9) = 7 and 5 − (−2) = 7.",
+      "rubric": [
+        "The distance from the centre to each end is 14 ÷ 2 = 7.",
+        "The left integer is −2 − 7 = −9.",
+        "The right integer is −2 + 7 = 5.",
+        "Check −2 − (−9) = 7 and 5 − (−2) = 7."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Compare (−8 − 3) − 2 with −8 − (3 − 2). Evaluate each and explain what the result tells you about regrouping subtraction.",
+      "solution": "The first bracket gives −8 − 3 = −11. Thus the first result is −11 − 2 = −13. The second expression is −8 − 1 = −9. Since −13 and −9 differ, regrouping subtraction can change the result.",
+      "rubric": [
+        "The first bracket gives −8 − 3 = −11.",
+        "Thus the first result is −11 − 2 = −13.",
+        "The second expression is −8 − 1 = −9.",
+        "Since −13 and −9 differ, regrouping subtraction can change the result."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Create two different pairs of integers with sum −6. Use two negative integers for one pair and numbers of opposite signs for the other. Verify both.",
+      "solution": "For two negatives choose −1 and −5. Check −1 + (−5) = −6. For opposite signs choose +4 and −10. Check 4 + (−10) = −6. Other valid pairs also work.",
+      "rubric": [
+        "For two negatives choose −1 and −5.",
+        "Check −1 + (−5) = −6.",
+        "For opposite signs choose +4 and −10.",
+        "Check 4 + (−10) = −6. Other valid pairs also work."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A lift starts on an unknown floor, descends six floors, rises nine and then descends four to finish at floor −3. Find the starting floor by undoing the moves and verify. Ground is floor 0.",
+      "solution": "Undo the last descent to get −3 + 4 = 1. Undo the rise to get 1 − 9 = −8. Undo the first descent to get −8 + 6 = −2, the starting floor. Check −2 − 6 + 9 − 4 = −3.",
+      "rubric": [
+        "Undo the last descent to get −3 + 4 = 1.",
+        "Undo the rise to get 1 − 9 = −8.",
+        "Undo the first descent to get −8 + 6 = −2, the starting floor.",
+        "Check −2 − 6 + 9 − 4 = −3."
+      ]
+    }
+  ]
+}

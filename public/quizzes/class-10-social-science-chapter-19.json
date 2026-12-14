@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which activity belongs to the primary sector?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Spinning cotton yarn"
+        },
+        {
+          "id": "B",
+          "text": "Selling shirts"
+        },
+        {
+          "id": "C",
+          "text": "Growing cotton"
+        },
+        {
+          "id": "D",
+          "text": "Transporting garments"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Growing cotton obtains a product directly from nature.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which activity belongs to the secondary sector?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Making sugar from sugarcane"
+        },
+        {
+          "id": "B",
+          "text": "Selling sugar at a shop"
+        },
+        {
+          "id": "C",
+          "text": "Insuring a warehouse"
+        },
+        {
+          "id": "D",
+          "text": "Growing sugarcane"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Manufacturing changes raw material into another product.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which activity provides a tertiary service?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Harvesting wheat"
+        },
+        {
+          "id": "B",
+          "text": "Making cement"
+        },
+        {
+          "id": "C",
+          "text": "Transporting vegetables"
+        },
+        {
+          "id": "D",
+          "text": "Mining coal"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Transport helps goods reach buyers and is a service.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "Which criterion separates public and private sector enterprises?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Number of customers"
+        },
+        {
+          "id": "B",
+          "text": "Ownership of assets"
+        },
+        {
+          "id": "C",
+          "text": "Colour of products"
+        },
+        {
+          "id": "D",
+          "text": "Distance to the nearest city"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Public enterprises are government-owned while private ones are owned by individuals or businesses.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "Why are final goods counted in GDP without adding their intermediate inputs again?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The final value already includes the inputs"
+        },
+        {
+          "id": "B",
+          "text": "Intermediate goods are always free"
+        },
+        {
+          "id": "C",
+          "text": "All inputs are produced abroad"
+        },
+        {
+          "id": "D",
+          "text": "Only imported inputs have value"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Adding input values again would count part of production twice.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "Six people work on a farm where four could produce the same harvest. What does this illustrate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A fall in crop prices"
+        },
+        {
+          "id": "B",
+          "text": "Joblessness caused solely by winter"
+        },
+        {
+          "id": "C",
+          "text": "Disguised unemployment"
+        },
+        {
+          "id": "D",
+          "text": "Full use of all six workers"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Two workers could leave without reducing total farm output.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "Which feature most clearly distinguishes an organised workplace from an unorganised one?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Making only industrial products"
+        },
+        {
+          "id": "B",
+          "text": "Providing only unpaid work"
+        },
+        {
+          "id": "C",
+          "text": "Being located in a city"
+        },
+        {
+          "id": "D",
+          "text": "Registration and adherence to prescribed employment rules"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Organised establishments are registered and governed by formal employment conditions.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "Wheat sells for ₹200 to a mill, flour for ₹300 to a bakery and the final bread for ₹450 to consumers. What is the total value added along this chain if the wheat is the initial output?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹150"
+        },
+        {
+          "id": "B",
+          "text": "₹750"
+        },
+        {
+          "id": "C",
+          "text": "₹950"
+        },
+        {
+          "id": "D",
+          "text": "₹450"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The contributions are ₹200, ₹100 and ₹150, giving ₹450 in total.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A sector produces 30% of output with 60% of workers. How does its output per worker compare with the economy-wide average?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Half the average"
+        },
+        {
+          "id": "B",
+          "text": "Three times the average"
+        },
+        {
+          "id": "C",
+          "text": "Twice the average"
+        },
+        {
+          "id": "D",
+          "text": "Equal to the average"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Dividing the output share by the worker share gives 30/60 = 0.5.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "A government-owned bus service hires drivers on insecure short contracts. Which distinction explains why ownership alone cannot settle questions about job security?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Transport cannot be a public service"
+        },
+        {
+          "id": "B",
+          "text": "Ownership and employment conditions are separate classifications"
+        },
+        {
+          "id": "C",
+          "text": "All short contracts transfer ownership to drivers"
+        },
+        {
+          "id": "D",
+          "text": "All public services are primary activities"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Public or private concerns ownership. Job security depends on employment arrangements.",
+      "difficulty": "Hard"
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Identify mirror lines and the smallest turn that makes a shape match itself.",
+    "revision": [
+      "A line of symmetry is a fold along which the two halves match exactly.",
+      "A point and its reflection lie at equal distances on opposite sides of the mirror line, unless the point is on the line.",
+      "One complete turn is 360°. A half-turn is 180° and a quarter-turn is 90°.",
+      "The order of rotational symmetry counts matches during one complete turn, counting the final match and omitting the start."
+    ],
+    "misconception": "Dividing a shape into equal areas does not guarantee a mirror line. Check that the outlines fit when folded.",
+    "activity": "Give pairs a paper square and a longer rectangle. Fold each along its diagonals and through opposite side midpoints. Trace each outline and turn the paper about its centre in quarter-turns. Record each match.",
+    "example": "A plain rectangular card is 8 cm long and 4 cm wide. Find its mirror lines and its smallest positive matching turn.",
+    "steps": [
+      "The horizontal and vertical folds through the centre each match opposite edges.",
+      "Diagonal folds cannot match an 8 cm side with a 4 cm side. There are two mirror lines.",
+      "A quarter-turn swaps the long and short edges. A half-turn restores the outline, so the smallest turn is 180°."
+    ],
+    "exit": "How many mirror lines does a plain square have, and what is its smallest positive matching turn?",
+    "answer": "Four mirror lines, including both diagonals. Its smallest matching turn is 90°."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "What is a line of symmetry? Describe one way to check it using paper.",
+      "solution": "It is a line across which the two parts are mirror images. Fold along the line and check that both parts coincide exactly.",
+      "rubric": [
+        "It is a line across which the two parts are mirror images.",
+        "Fold along the line and check that both parts coincide exactly."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "A dot is three grid spaces left of a vertical mirror line. Describe where to draw its reflection.",
+      "solution": "Place it three spaces to the right of the line. Keep it on the same horizontal row.",
+      "rubric": [
+        "Place it three spaces to the right of the line.",
+        "Keep it on the same horizontal row."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "How many mirror lines does a plain square have? Describe their positions.",
+      "solution": "Two lines join the midpoints of opposite sides. The two diagonals give two more, for four altogether.",
+      "rubric": [
+        "Two lines join the midpoints of opposite sides.",
+        "The two diagonals give two more, for four altogether."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "What happens to a point exactly on a mirror line when reflected? Explain.",
+      "solution": "The point stays in its original position. Its distance from the line is zero, so its reflected distance is also zero.",
+      "rubric": [
+        "The point stays in its original position.",
+        "Its distance from the line is zero, so its reflected distance is also zero."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Find the angles for a quarter-turn and a three-quarter-turn.",
+      "solution": "A quarter of 360° is 90°. Three quarters give 3 × 90° = 270°.",
+      "rubric": [
+        "A quarter of 360° is 90°.",
+        "Three quarters give 3 × 90° = 270°."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "A plain equilateral triangle is turned about its centre. Give its two positive matching angles below 360°.",
+      "solution": "A turn through 120° moves each vertex to the next. A second such turn gives 240°.",
+      "rubric": [
+        "A turn through 120° moves each vertex to the next.",
+        "A second such turn gives 240°."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Does a circle have exactly two mirror lines? Explain.",
+      "solution": "Every line through the centre is a mirror line. There are infinitely many such lines, so the claim is false.",
+      "rubric": [
+        "Every line through the centre is a mirror line.",
+        "There are infinitely many such lines, so the claim is false."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "A triangle has sides 4 cm, 5 cm and 6 cm. Can it have a mirror line? Give a reason.",
+      "solution": "A mirror line of a triangle must match two sides of equal length. All three sides differ, so it has no mirror line.",
+      "rubric": [
+        "A mirror line of a triangle must match two sides of equal length.",
+        "All three sides differ, so it has no mirror line."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "A design matches itself at exactly 180° and 360° in one positive turn. Give the smallest matching angle and the order.",
+      "solution": "The first positive match is 180°. There are two matches, so the order is 2.",
+      "rubric": [
+        "The first positive match is 180°.",
+        "There are two matches, so the order is 2."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "A right-pointing arrow is reflected across a vertical line. Which way does it point, and does its length change?",
+      "solution": "Left and right swap, so the arrow points left. Its length stays the same because reflection preserves distances.",
+      "rubric": [
+        "Left and right swap, so the arrow points left.",
+        "Its length stays the same because reflection preserves distances."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Draw an 8 cm by 5 cm rectangle with the long edges horizontal. Mark all mirror lines and explain why neither diagonal works.",
+      "solution": "Draw the rectangle with horizontal sides 8 cm and vertical sides 5 cm. Mark the horizontal and vertical lines through the centre. A diagonal fold would have to match unequal adjacent sides, so neither diagonal is a mirror line.",
+      "rubric": [
+        "Draw the rectangle with horizontal sides 8 cm and vertical sides 5 cm.",
+        "Mark the horizontal and vertical lines through the centre.",
+        "A diagonal fold would have to match unequal adjacent sides, so neither diagonal is a mirror line."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "An isosceles triangle has sides 5 cm, 5 cm and 6 cm. Describe its mirror line and find the lengths into which it divides the base.",
+      "solution": "The base is the 6 cm side opposite the meeting point of the equal sides. The mirror line runs from that meeting point to the midpoint of the base. It divides the base into 3 cm and 3 cm.",
+      "rubric": [
+        "The base is the 6 cm side opposite the meeting point of the equal sides.",
+        "The mirror line runs from that meeting point to the midpoint of the base.",
+        "It divides the base into 3 cm and 3 cm."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A windmill has five identical blades equally spaced about a hub with no other markings. Find its smallest turn, its order and its second positive matching angle.",
+      "solution": "Each blade moves to the next after 360° ÷ 5 = 72°. There are five matches in one full turn, so the order is 5. The second matching angle is 2 × 72° = 144°.",
+      "rubric": [
+        "Each blade moves to the next after 360° ÷ 5 = 72°.",
+        "There are five matches in one full turn, so the order is 5.",
+        "The second matching angle is 2 × 72° = 144°."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A dot and its reflection are 14 cm apart. How far is each from the mirror line? How does that line meet their joining segment?",
+      "solution": "The mirror line passes through the middle of the joining segment. Each dot is 14 ÷ 2 = 7 cm from the line. The mirror line crosses the segment at a right angle.",
+      "rubric": [
+        "The mirror line passes through the middle of the joining segment.",
+        "Each dot is 14 ÷ 2 = 7 cm from the line.",
+        "The mirror line crosses the segment at a right angle."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A plain square is turned clockwise through 45°, then another 45°, then another 90°. At which stages does it match its starting outline?",
+      "solution": "After the first turn the angle is 45°, so the outline does not match. After the second turn the total is 90°, giving a match. After the third the total is 180°, also a match.",
+      "rubric": [
+        "After the first turn the angle is 45°, so the outline does not match.",
+        "After the second turn the total is 90°, giving a match.",
+        "After the third the total is 180°, also a match."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A shape has rotational order 6. Find the smallest positive matching angle. Do 120° and 150° give matches?",
+      "solution": "The smallest positive turn is 360° ÷ 6 = 60°. 120° equals two such turns and gives a match. 150° is not a whole multiple of 60°, so it fails.",
+      "rubric": [
+        "The smallest positive turn is 360° ÷ 6 = 60°.",
+        "120° equals two such turns and gives a match.",
+        "150° is not a whole multiple of 60°, so it fails."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Give one shape with exactly one mirror line and describe the line. Does the shape match after half a turn?",
+      "solution": "One example is a triangle with sides 5 cm, 5 cm and 8 cm. Its only mirror line joins the top vertex to the midpoint of the 8 cm base. A half-turn places the top vertex on the opposite side, so the outline does not match.",
+      "rubric": [
+        "One example is a triangle with sides 5 cm, 5 cm and 8 cm.",
+        "Its only mirror line joins the top vertex to the midpoint of the 8 cm base.",
+        "A half-turn places the top vertex on the opposite side, so the outline does not match."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A pattern has a red dot two spaces above a horizontal mirror line and a blue dot one space below the line in another column. Add the fewest dots to make the pattern symmetric, preserving colours.",
+      "solution": "Add a red dot two spaces below the line in the red dot’s column. Add a blue dot one space above in the blue dot’s column. Two dots are necessary because neither original dot has a matching partner.",
+      "rubric": [
+        "Add a red dot two spaces below the line in the red dot’s column.",
+        "Add a blue dot one space above in the blue dot’s column.",
+        "Two dots are necessary because neither original dot has a matching partner."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Does a line joining opposite corners of a non-square rectangle divide it into equal areas? Is it a mirror line? Explain both.",
+      "solution": "The diagonal divides the rectangle into two identical right triangles. Their areas are therefore equal. The unequal adjacent sides do not coincide on folding along the diagonal, so it is not a mirror line.",
+      "rubric": [
+        "The diagonal divides the rectangle into two identical right triangles.",
+        "Their areas are therefore equal.",
+        "The unequal adjacent sides do not coincide on folding along the diagonal, so it is not a mirror line."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A square tile has a single round spot at the midpoint of its top edge. How many mirror lines remain, and why?",
+      "solution": "The vertical centre line preserves the spot and the square. The horizontal centre line moves the spot to the bottom, and each diagonal moves it to a side. Thus only one mirror line remains.",
+      "rubric": [
+        "The vertical centre line preserves the spot and the square.",
+        "The horizontal centre line moves the spot to the bottom, and each diagonal moves it to a side.",
+        "Thus only one mirror line remains."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Compare a plain square and a plain non-square rectangle. Give the number of mirror lines and smallest positive matching turn of each.",
+      "solution": "The square has four mirror lines, two diagonals and two midpoint lines. Its smallest positive matching turn is 90°. The non-square rectangle has only the two midpoint lines. Its smallest positive matching turn is 180° because a quarter-turn swaps unequal sides.",
+      "rubric": [
+        "The square has four mirror lines, two diagonals and two midpoint lines.",
+        "Its smallest positive matching turn is 90°.",
+        "The non-square rectangle has only the two midpoint lines.",
+        "Its smallest positive matching turn is 180° because a quarter-turn swaps unequal sides."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A regular hexagon has six equal sides and six equal angles. Describe every mirror line and find its smallest positive matching turn and order.",
+      "solution": "Three mirror lines run through pairs of opposite vertices. Three more join midpoints of opposite sides, making six. The smallest turn moves one vertex to the next, through 360° ÷ 6 = 60°. The order is 6.",
+      "rubric": [
+        "Three mirror lines run through pairs of opposite vertices.",
+        "Three more join midpoints of opposite sides, making six.",
+        "The smallest turn moves one vertex to the next, through 360° ÷ 6 = 60°.",
+        "The order is 6."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A plain square has red dots at its top-left and bottom-right corners only. Which mirror lines remain? Which turns up to 360° give matches? Ignore the starting position.",
+      "solution": "The diagonal through the dots leaves both fixed. The other diagonal swaps them, while horizontal and vertical folds fail. A quarter-turn or three-quarter-turn takes them to unmarked corners. A half-turn swaps the dots and a full turn restores them, so the matches are 180° and 360°.",
+      "rubric": [
+        "The diagonal through the dots leaves both fixed.",
+        "The other diagonal swaps them, while horizontal and vertical folds fail.",
+        "A quarter-turn or three-quarter-turn takes them to unmarked corners.",
+        "A half-turn swaps the dots and a full turn restores them, so the matches are 180° and 360°."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A square has a red dot at the top-left corner and a blue dot at the bottom-right corner. Find all mirror lines and the smallest positive matching turn, keeping colours distinct.",
+      "solution": "The diagonal through the two dots fixes each dot. The other diagonal swaps their colours, so it fails. The two midpoint lines move dots to blank corners, leaving only one mirror line. No turn below 360° fixes the red corner, so the smallest matching turn is 360°.",
+      "rubric": [
+        "The diagonal through the two dots fixes each dot.",
+        "The other diagonal swaps their colours, so it fails.",
+        "The two midpoint lines move dots to blank corners, leaving only one mirror line.",
+        "No turn below 360° fixes the red corner, so the smallest matching turn is 360°."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A paper square is folded in half vertically, then in half horizontally. One small hole is punched through all layers away from edges and folds. Describe the unfolded pattern and justify its symmetry.",
+      "solution": "Both folds together create four layers, so there are four holes. Opening one fold gives two reflected positions. Opening the second gives a matching pair on the opposite side. Both original fold lines are mirror lines, with one hole in each quarter.",
+      "rubric": [
+        "Both folds together create four layers, so there are four holes.",
+        "Opening one fold gives two reflected positions.",
+        "Opening the second gives a matching pair on the opposite side.",
+        "Both original fold lines are mirror lines, with one hole in each quarter."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A wheel has eight identical equally spaced spokes. Exactly one spoke is painted blue. Compare the smallest matching turn and order before and after painting.",
+      "solution": "Before painting, the smallest turn is 360° ÷ 8 = 45°. The unpainted order is 8. After painting, the blue spoke can only return to its own position after 360° within one turn. The painted wheel has order 1.",
+      "rubric": [
+        "Before painting, the smallest turn is 360° ÷ 8 = 45°.",
+        "The unpainted order is 8.",
+        "After painting, the blue spoke can only return to its own position after 360° within one turn.",
+        "The painted wheel has order 1."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A border of twelve equally spaced dots follows a circle. Red and blue alternate all the way around. Find the angle between adjacent dots, smallest matching turn, order and whether 90° works.",
+      "solution": "The angle between neighbours is 360° ÷ 12 = 30°. One step swaps colours. Two steps preserve them, so the smallest turn is 60°. The order is 360° ÷ 60° = 6. 90° is three steps, swapping colours, so it fails.",
+      "rubric": [
+        "The angle between neighbours is 360° ÷ 12 = 30°.",
+        "One step swaps colours. Two steps preserve them, so the smallest turn is 60°.",
+        "The order is 360° ÷ 60° = 6.",
+        "90° is three steps, swapping colours, so it fails."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A pupil says any shape that matches at 120° must have order 3. Use a regular hexagon to assess the claim.",
+      "solution": "A regular hexagon has its six vertices equally spaced around the centre. Its smallest matching turn is 60°. 120° is two steps and therefore also works. The order is 6, so a matching angle of 120° alone does not prove order 3.",
+      "rubric": [
+        "A regular hexagon has its six vertices equally spaced around the centre.",
+        "Its smallest matching turn is 60°.",
+        "120° is two steps and therefore also works.",
+        "The order is 6, so a matching angle of 120° alone does not prove order 3."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A plain circular disc has a straight black diameter drawn across it. Find the mirror lines and the positive matching turns up to 360°.",
+      "solution": "The black diameter itself is a mirror line. The perpendicular diameter also preserves the black line, giving two mirror lines. A half-turn exchanges the ends of the black diameter and matches the disc. The only positive matches up to one full turn are 180° and 360°.",
+      "rubric": [
+        "The black diameter itself is a mirror line.",
+        "The perpendicular diameter also preserves the black line, giving two mirror lines.",
+        "A half-turn exchanges the ends of the black diameter and matches the disc.",
+        "The only positive matches up to one full turn are 180° and 360°."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "On a grid, A is one space left of a vertical mirror line and B is four spaces left on the same row. Draw their reflections A′ and B′. Compare AB with A′B′ and find BB′.",
+      "solution": "A′ goes one space right on the same row. B′ goes four spaces right on that row. AB and A′B′ each measure 4 − 1 = 3 spaces. BB′ measures 4 + 4 = 8 spaces.",
+      "rubric": [
+        "A′ goes one space right on the same row.",
+        "B′ goes four spaces right on that row.",
+        "AB and A′B′ each measure 4 − 1 = 3 spaces.",
+        "BB′ measures 4 + 4 = 8 spaces."
+      ]
+    }
+  ]
+}

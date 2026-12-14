@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is rainwater harvesting?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Generating wind energy"
+        },
+        {
+          "id": "B",
+          "text": "Removing salt from seawater"
+        },
+        {
+          "id": "C",
+          "text": "Collecting rainfall for storage or recharge"
+        },
+        {
+          "id": "D",
+          "text": "Deepening ocean channels"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Rainfall is captured for later use or groundwater recharge.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "What is a tanka in traditional Rajasthan water harvesting?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An irrigation pump"
+        },
+        {
+          "id": "B",
+          "text": "A natural glacier"
+        },
+        {
+          "id": "C",
+          "text": "An underground storage tank"
+        },
+        {
+          "id": "D",
+          "text": "A river delta"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Tankas store collected rainwater, often from rooftops.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which river is associated with the Hirakud Dam?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Godavari"
+        },
+        {
+          "id": "B",
+          "text": "Yamuna"
+        },
+        {
+          "id": "C",
+          "text": "Narmada"
+        },
+        {
+          "id": "D",
+          "text": "Mahanadi"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Hirakud is built across the Mahanadi in Odisha.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "Why can a high-rainfall city still face water scarcity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pollution and high demand limit usable supply"
+        },
+        {
+          "id": "B",
+          "text": "Rain always becomes groundwater"
+        },
+        {
+          "id": "C",
+          "text": "Rainfall guarantees safe supply"
+        },
+        {
+          "id": "D",
+          "text": "Population has no effect on demand"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The availability of clean water depends on demand, storage and quality.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "What makes a river project multipurpose?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It lies beside a town"
+        },
+        {
+          "id": "B",
+          "text": "It serves several needs such as irrigation and power generation"
+        },
+        {
+          "id": "C",
+          "text": "It stores only drinking water"
+        },
+        {
+          "id": "D",
+          "text": "It has several gates"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The term refers to the range of functions served.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "How does paving open land often affect groundwater recharge?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It prevents surface runoff"
+        },
+        {
+          "id": "B",
+          "text": "Less water infiltrates the ground"
+        },
+        {
+          "id": "C",
+          "text": "It increases soil permeability"
+        },
+        {
+          "id": "D",
+          "text": "All runoff becomes groundwater"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Impermeable surfaces reduce infiltration and increase runoff.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "Which traditional practice carries water through channels made from bamboo in Meghalaya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bamboo drip irrigation"
+        },
+        {
+          "id": "B",
+          "text": "Canal flooding"
+        },
+        {
+          "id": "C",
+          "text": "Sea reclamation"
+        },
+        {
+          "id": "D",
+          "text": "Tank desilting"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Bamboo channels distribute small quantities of water to plants.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "A 100 m² roof receives 50 mm of rain. What volume falls on it before losses?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5,000 L"
+        },
+        {
+          "id": "B",
+          "text": "500 L"
+        },
+        {
+          "id": "C",
+          "text": "50 L"
+        },
+        {
+          "id": "D",
+          "text": "50,000 L"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "50 mm is 0.05 m. Multiplying by 100 m² gives 5 m³ or 5,000 L.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A dam traps much of a river’s sediment. Which downstream effect is most directly linked to this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Greater river discharge in every season"
+        },
+        {
+          "id": "B",
+          "text": "Unchanged sediment movement"
+        },
+        {
+          "id": "C",
+          "text": "Reduced deposition of fresh silt"
+        },
+        {
+          "id": "D",
+          "text": "Higher sediment supply to floodplains"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Sediment retained in the reservoir is unavailable for downstream deposition.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "Two villages receive equal rain. One pumps groundwater faster than recharge for many years. What result is most likely there, other factors equal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An end to seasonal demand"
+        },
+        {
+          "id": "B",
+          "text": "A permanent rise in the water table"
+        },
+        {
+          "id": "C",
+          "text": "Greater rainfall caused by pumping"
+        },
+        {
+          "id": "D",
+          "text": "A falling water table"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Persistent withdrawals above replenishment reduce stored groundwater.",
+      "difficulty": "Hard"
+    }
+  ]
+}

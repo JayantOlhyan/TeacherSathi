@@ -1,61 +1,51 @@
-import { createServerClient, type CookieOptions } from '@supabase/ssr';
-import { NextResponse, type NextRequest } from 'next/server';
+import {createServerClient, type CookieOptions} from '@supabase/ssr';
+import type {User} from '@supabase/supabase-js';
+import type {NextRequest, NextResponse} from 'next/server';
 
-export async function updateSession(request: NextRequest, response?: NextResponse) {
-  let res = response || NextResponse.next({
-    request: {
-      headers: request.headers,
-    },
-  });
+export function adminRole(user: User | null) {
+  const role: unknown = user?.app_metadata?.role;
+  return role === 'ADMIN' || role === 'SUPER_ADMIN' ? role : null;
+}
 
-  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co';
-  const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'placeholder-anon-key';
+export async function updateSession(request: NextRequest) {
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  const writes: {name: string; value: string; options: CookieOptions}[] = [];
+  const headers = new Headers();
+  let user: User | null = null;
 
-  const supabase = createServerClient(supabaseUrl, supabaseAnonKey, {
-    cookies: {
-      get(name: string) {
-        return request.cookies.get(name)?.value;
-      },
-      set(name: string, value: string, options: CookieOptions) {
-        request.cookies.set({
-          name,
-          value,
-          ...options,
-        });
-        res = NextResponse.next({
-          request: {
-            headers: request.headers,
+  if (url && key) {
+    try {
+      const supabase = createServerClient(url, key, {
+        cookies: {
+          getAll: () => request.cookies.getAll(),
+          setAll(changes, cacheHeaders) {
+            for (const change of changes) {
+              request.cookies.set(change.name, change.value);
+              writes.push(change);
+            }
+            for (const [name, value] of Object.entries(cacheHeaders ?? {})) {
+              headers.set(name, value);
+            }
           },
-        });
-        res.cookies.set({
-          name,
-          value,
-          ...options,
-        });
-      },
-      remove(name: string, options: CookieOptions) {
-        request.cookies.set({
-          name,
-          value: '',
-          ...options,
-        });
-        res = NextResponse.next({
-          request: {
-            headers: request.headers,
-          },
-        });
-        res.cookies.set({
-          name,
-          value: '',
-          ...options,
-        });
-      },
-    },
-  });
+        },
+      });
+      const {data, error} = await supabase.auth.getUser();
+      if (!error && data.user?.id) user = data.user;
+    } catch {
+      // An unavailable identity provider cannot establish a session.
+      user = null;
+    }
+  }
 
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  // Apply every refreshed cookie to the final rewrite or redirect.
+  function finish(response: NextResponse) {
+    for (const {name, value, options} of writes) {
+      response.cookies.set(name, value, options);
+    }
+    headers.forEach((value, name) => response.headers.set(name, value));
+    return response;
+  }
 
-  return { res, user, supabase };
+  return {user, finish};
 }

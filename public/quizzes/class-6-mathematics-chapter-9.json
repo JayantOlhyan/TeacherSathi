@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "How many lines of symmetry does a square have?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Both diagonals and both lines joining opposite side midpoints are symmetry lines.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which shape has infinitely many lines of symmetry?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non-square rectangle"
+        },
+        {
+          "id": "B",
+          "text": "Circle"
+        },
+        {
+          "id": "C",
+          "text": "Equilateral triangle"
+        },
+        {
+          "id": "D",
+          "text": "Square"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Every diameter of a circle is a symmetry line.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "How many degrees are in a half-turn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90°"
+        },
+        {
+          "id": "B",
+          "text": "270°"
+        },
+        {
+          "id": "C",
+          "text": "180°"
+        },
+        {
+          "id": "D",
+          "text": "360°"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A full turn is 360°. Half of that is 180°.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "What is the smallest positive rotation about the centre that matches a non-square rectangle to itself?",
+      "options": [
+        {
+          "id": "A",
+          "text": "360°"
+        },
+        {
+          "id": "B",
+          "text": "180°"
+        },
+        {
+          "id": "C",
+          "text": "90°"
+        },
+        {
+          "id": "D",
+          "text": "45°"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A half-turn swaps opposite sides. A quarter-turn would swap unequal side lengths.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "How many lines of symmetry does a triangle with exactly two equal sides have?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The line through the vertex between the equal sides and the midpoint of the base is its only symmetry line.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "A dot lies 3 squares to the left of a vertical mirror line. How far apart are the dot and its reflection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9 squares"
+        },
+        {
+          "id": "B",
+          "text": "1 square"
+        },
+        {
+          "id": "C",
+          "text": "6 squares"
+        },
+        {
+          "id": "D",
+          "text": "3 squares"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The reflection is 3 squares to the right of the line at the same height. The total distance is 6 squares.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "A regular hexagon is rotated about its centre. What is its smallest positive angle of rotational symmetry?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90°"
+        },
+        {
+          "id": "B",
+          "text": "60°"
+        },
+        {
+          "id": "C",
+          "text": "30°"
+        },
+        {
+          "id": "D",
+          "text": "120°"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Its six equal sides divide a full rotation into six matching turns, each 360° ÷ 6 = 60°.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "A square has just one corner marked with a dot. How many lines of symmetry remain if the dot must match itself?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Of the four original symmetry lines, only the diagonal through the marked corner leaves the dot fixed.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A wheel has eight equally spaced identical spokes coloured red and blue alternately. What is the smallest positive rotation that matches both spokes and colours?",
+      "options": [
+        {
+          "id": "A",
+          "text": "180°"
+        },
+        {
+          "id": "B",
+          "text": "45°"
+        },
+        {
+          "id": "C",
+          "text": "22.5°"
+        },
+        {
+          "id": "D",
+          "text": "90°"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "One step of 45° changes red to blue. Two steps of 45° restore the colours, giving 90°.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "A design matches itself after every 72° turn and no smaller positive turn. How many matching positions occur after starting and strictly before completing one full turn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The matching turns are 72°, 144°, 216° and 288°. The question excludes 0° and 360°.",
+      "difficulty": "Hard"
+    }
+  ]
+}

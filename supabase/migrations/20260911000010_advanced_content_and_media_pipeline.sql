@@ -13,12 +13,12 @@ ALTER TYPE resource_type ADD VALUE IF NOT EXISTS 'IMAGE';
 ALTER TYPE resource_type ADD VALUE IF NOT EXISTS 'AUDIO';
 ALTER TYPE resource_type ADD VALUE IF NOT EXISTS 'LINK';
 
--- 2. Extend resource_status enum with PUBLISHED state
-ALTER TYPE resource_status ADD VALUE IF NOT EXISTS 'PUBLISHED';
+-- 2. The PUBLISHED label used in policies below was committed in 009.
+
 
 -- 3. Enhance resources table with curriculum provenance and validation tracking
-ALTER TABLE resources ADD COLUMN IF NOT EXISTS grade_id UUID REFERENCES grades(id) ON DELETE SET NULL;
-ALTER TABLE resources ADD COLUMN IF NOT EXISTS subject_id UUID REFERENCES subjects(id) ON DELETE SET NULL;
+ALTER TABLE resources ADD COLUMN IF NOT EXISTS grade_id TEXT REFERENCES grades(id) ON DELETE SET NULL;
+ALTER TABLE resources ADD COLUMN IF NOT EXISTS subject_id TEXT REFERENCES subjects(id) ON DELETE SET NULL;
 ALTER TABLE resources ADD COLUMN IF NOT EXISTS book_id UUID REFERENCES books(id) ON DELETE SET NULL;
 ALTER TABLE resources ADD COLUMN IF NOT EXISTS concept_ids UUID[] DEFAULT '{}'::UUID[];
 ALTER TABLE resources ADD COLUMN IF NOT EXISTS language TEXT NOT NULL DEFAULT 'en';
@@ -148,13 +148,13 @@ CREATE POLICY rv_school_admin_select ON resource_versions
       JOIN profiles p ON p.id = auth.uid()
       WHERE r.id = resource_versions.resource_id
         AND r.school_id = p.school_id
-        AND p.role = 'school_admin'
+        AND p.role = 'SCHOOL_ADMIN'
     )
   );
 
 CREATE POLICY rv_superadmin_all ON resource_versions
   FOR ALL TO authenticated
-  USING (EXISTS (SELECT 1 FROM profiles WHERE id = auth.uid() AND role = 'superadmin'));
+  USING (EXISTS (SELECT 1 FROM profiles WHERE id = auth.uid() AND role = 'SUPER_ADMIN'));
 
 CREATE POLICY rv_service_role_all ON resource_versions
   FOR ALL TO service_role
@@ -177,7 +177,7 @@ CREATE POLICY ru_teacher_select ON resource_usage
 
 CREATE POLICY ru_superadmin_all ON resource_usage
   FOR ALL TO authenticated
-  USING (EXISTS (SELECT 1 FROM profiles WHERE id = auth.uid() AND role = 'superadmin'));
+  USING (EXISTS (SELECT 1 FROM profiles WHERE id = auth.uid() AND role = 'SUPER_ADMIN'));
 
 CREATE POLICY ru_service_role_all ON resource_usage
   FOR ALL TO service_role
@@ -195,14 +195,14 @@ CREATE POLICY ma_school_admin_select ON media_assets
     EXISTS (
       SELECT 1 FROM profiles p
       WHERE p.id = auth.uid()
-        AND p.role = 'school_admin'
+        AND p.role = 'SCHOOL_ADMIN'
         AND p.school_id = media_assets.school_id
     )
   );
 
 CREATE POLICY ma_superadmin_all ON media_assets
   FOR ALL TO authenticated
-  USING (EXISTS (SELECT 1 FROM profiles WHERE id = auth.uid() AND role = 'superadmin'));
+  USING (EXISTS (SELECT 1 FROM profiles WHERE id = auth.uid() AND role = 'SUPER_ADMIN'));
 
 CREATE POLICY ma_service_role_all ON media_assets
   FOR ALL TO service_role
@@ -221,8 +221,17 @@ CREATE POLICY mj_owner_select ON media_jobs
 
 CREATE POLICY mj_superadmin_all ON media_jobs
   FOR ALL TO authenticated
-  USING (EXISTS (SELECT 1 FROM profiles WHERE id = auth.uid() AND role = 'superadmin'));
+  USING (EXISTS (SELECT 1 FROM profiles WHERE id = auth.uid() AND role = 'SUPER_ADMIN'));
 
 CREATE POLICY mj_service_role_all ON media_jobs
   FOR ALL TO service_role
   USING (true);
+
+-- Commit these roles before 011 uses them as membership defaults.
+ALTER TYPE user_role ADD VALUE IF NOT EXISTS 'STATE_ADMIN';
+ALTER TYPE user_role ADD VALUE IF NOT EXISTS 'DISTRICT_ADMIN';
+ALTER TYPE user_role ADD VALUE IF NOT EXISTS 'ORG_ADMIN';
+
+ALTER TYPE membership_role ADD VALUE IF NOT EXISTS 'STATE_ADMIN';
+ALTER TYPE membership_role ADD VALUE IF NOT EXISTS 'DISTRICT_ADMIN';
+ALTER TYPE membership_role ADD VALUE IF NOT EXISTS 'ORG_ADMIN';

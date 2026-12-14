@@ -5,6 +5,7 @@ import { useParams } from "next/navigation";
 import { useRouter } from "@/i18n/routing";
 import { ArrowRight, Check, X, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/Button";
+import { SavePractice } from "@/components/dashboard/LastPractice";
 import { QuizData } from "@/lib/data/quizData";
 
 export default function QuickQuizPage() {
@@ -51,7 +52,7 @@ export default function QuickQuizPage() {
   }, [grade, subject, chapter]);
 
   const handleQuit = () => {
-    if (typeof window !== "undefined" && window.confirm("Are you sure you want to quit this quiz? Your current score will not be saved.")) {
+    if (typeof window !== "undefined" && window.confirm("Are you sure you want to quit this quiz? Any unsaved progress will be lost.")) {
       router.push(`/content/${grade}/${subject}/${chapter}`);
     }
   };
@@ -112,7 +113,7 @@ export default function QuickQuizPage() {
           TeacherSathi NCERT Classroom Interactive Quiz
         </h1>
         <p className="text-xs text-[#B9C7B6] mt-1">
-          Live CBSE competency-based assessment formatted for Indian government school smart classrooms.
+          Personal practice only. Scores are never used for grading or student assessment.
         </p>
       </div>
       
@@ -237,7 +238,9 @@ export default function QuickQuizPage() {
               </Button>
             )}
           </div>
-
+          <SavePractice key={`${grade}/${subject}/${chapter}`}
+            result={isFinished ? { grade, subject, chapter, score, total: quizData.questions.length } : null}
+          />
         </div>
       </div>
     </div>

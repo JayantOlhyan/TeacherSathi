@@ -4,14 +4,7 @@
 --              Districts, States, Administration Roles, Scoped RLS, Settings & Invitations.
 -- =============================================================================
 
--- 1. EXTEND ROLES ENUMS
-ALTER TYPE user_role ADD VALUE IF NOT EXISTS 'STATE_ADMIN';
-ALTER TYPE user_role ADD VALUE IF NOT EXISTS 'DISTRICT_ADMIN';
-ALTER TYPE user_role ADD VALUE IF NOT EXISTS 'ORG_ADMIN';
-
-ALTER TYPE membership_role ADD VALUE IF NOT EXISTS 'STATE_ADMIN';
-ALTER TYPE membership_role ADD VALUE IF NOT EXISTS 'DISTRICT_ADMIN';
-ALTER TYPE membership_role ADD VALUE IF NOT EXISTS 'ORG_ADMIN';
+-- 1. Admin enum labels were committed in 010 before the membership defaults below.
 
 -- 2. CREATE NEW ENUMS
 DO $$ 

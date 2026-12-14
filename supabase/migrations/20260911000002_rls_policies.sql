@@ -109,22 +109,13 @@ CREATE POLICY "profiles_select_policy" ON profiles
     )
   );
 
--- Users can insert their own profile upon registration
-CREATE POLICY "profiles_insert_policy" ON profiles
-  FOR INSERT WITH CHECK (
-    id = auth.uid()
-    OR public.is_super_admin()
-  );
-
--- Users can update their own non-role profile details; super admin can update anything
+-- Signup trigger creates teacher profiles. Administrative fields are server-owned.
+REVOKE INSERT, UPDATE ON public.profiles FROM anon, authenticated;
+GRANT UPDATE (full_name, preferred_language, avatar_url, phone, updated_at)
+  ON public.profiles TO authenticated;
 CREATE POLICY "profiles_update_policy" ON profiles
-  FOR UPDATE USING (
-    id = auth.uid()
-    OR public.is_super_admin()
-  ) WITH CHECK (
-    (id = auth.uid() AND role = (SELECT p.role FROM profiles p WHERE p.id = auth.uid()))
-    OR public.is_super_admin()
-  );
+  FOR UPDATE TO authenticated USING (id = auth.uid() AND is_active)
+  WITH CHECK (id = auth.uid() AND is_active);
 
 -- Only Super Admins can delete profiles
 CREATE POLICY "profiles_delete_policy" ON profiles

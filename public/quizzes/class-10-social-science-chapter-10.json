@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which mineral is the principal ore of aluminium?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Manganese"
+        },
+        {
+          "id": "B",
+          "text": "Bauxite"
+        },
+        {
+          "id": "C",
+          "text": "Mica"
+        },
+        {
+          "id": "D",
+          "text": "Limestone"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Aluminium is extracted mainly from bauxite.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which energy source is non-renewable on a human timescale?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sunlight"
+        },
+        {
+          "id": "B",
+          "text": "Tides"
+        },
+        {
+          "id": "C",
+          "text": "Wind"
+        },
+        {
+          "id": "D",
+          "text": "Coal"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Coal forms over geological time.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which of these is a ferrous mineral containing iron?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hematite"
+        },
+        {
+          "id": "B",
+          "text": "Mica"
+        },
+        {
+          "id": "C",
+          "text": "Bauxite"
+        },
+        {
+          "id": "D",
+          "text": "Gypsum"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Hematite is an important iron ore.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "How are mineral deposits in cracks of igneous and metamorphic rocks commonly described?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sand dunes"
+        },
+        {
+          "id": "B",
+          "text": "Coal seams only"
+        },
+        {
+          "id": "C",
+          "text": "Veins and lodes"
+        },
+        {
+          "id": "D",
+          "text": "Floodplains and deltas"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Minerals deposited in fractures form smaller veins and larger lodes.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "Why is mica valued in electrical applications?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It dissolves rapidly in water"
+        },
+        {
+          "id": "B",
+          "text": "It is a liquid fuel"
+        },
+        {
+          "id": "C",
+          "text": "It conducts better than copper"
+        },
+        {
+          "id": "D",
+          "text": "It provides electrical insulation"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Mica combines insulating properties with the ability to split into thin sheets.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "What distinguishes placer deposits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Heavy minerals accumulate in alluvial sediments"
+        },
+        {
+          "id": "B",
+          "text": "They form only in deep coal seams"
+        },
+        {
+          "id": "C",
+          "text": "They form exclusively in volcanic gases"
+        },
+        {
+          "id": "D",
+          "text": "They contain only plant remains"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Dense resistant minerals can become concentrated in river sediments.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "Which process explains the formation of many bauxite deposits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Freezing seawater"
+        },
+        {
+          "id": "B",
+          "text": "Evaporation of petroleum"
+        },
+        {
+          "id": "C",
+          "text": "Intense weathering and leaching of aluminium-rich rocks"
+        },
+        {
+          "id": "D",
+          "text": "Burial of forest vegetation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Weathering can remove soluble substances and leave aluminium-rich residues.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "Why can a mineral deposit remain unworked despite a high concentration of metal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Concentration alone fixes the sale price"
+        },
+        {
+          "id": "B",
+          "text": "Depth and transport costs may outweigh its value"
+        },
+        {
+          "id": "C",
+          "text": "Transport costs cannot affect mining"
+        },
+        {
+          "id": "D",
+          "text": "Every rich deposit is automatically profitable"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Economic feasibility depends on extraction, processing and transport costs as well as grade.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "Which combination reduces demand for newly mined metal while continuing to supply manufactured goods?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Shortening product life and increasing waste"
+        },
+        {
+          "id": "B",
+          "text": "Replacing repairs with frequent disposal"
+        },
+        {
+          "id": "C",
+          "text": "Discarding scrap and using virgin metal"
+        },
+        {
+          "id": "D",
+          "text": "Recycling scrap and reducing production waste"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Recycling recovers existing metal and material efficiency reduces inputs per product.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "Two regions generate equal electricity, one from coal and one from flowing water. What difference remains?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both have identical environmental effects"
+        },
+        {
+          "id": "B",
+          "text": "One consumes a finite fuel and the other relies on a replenished water cycle"
+        },
+        {
+          "id": "C",
+          "text": "Both require coal in equal amounts"
+        },
+        {
+          "id": "D",
+          "text": "Neither depends on local resources"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Hydropower uses renewed water flows, while coal generation consumes a finite stock.",
+      "difficulty": "Hard"
+    }
+  ]
+}

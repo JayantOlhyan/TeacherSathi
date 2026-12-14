@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Use rectangular arrays to find factor pairs and decide whether a number is prime or composite.",
+    "revision": [
+      "A factor divides a number without a remainder.",
+      "A multiple of a number is obtained by multiplying it by a whole number.",
+      "A prime has exactly two positive factors. A composite number has more than two.",
+      "Two numbers are coprime when their only common positive factor is 1."
+    ],
+    "misconception": "An odd number can be composite. For example, 15 makes three rows of five.",
+    "activity": "Draw 12 dots in every possible rectangular arrangement, counting a turned rectangle only once. Repeat with 13 dots and compare the lists of row lengths.",
+    "example": "Can 12 and 13 each form a rectangle with at least two rows and two columns?",
+    "steps": [
+      "For 12 dots, the factor pairs are 1 × 12, 2 × 6 and 3 × 4.",
+      "For 13 dots, only 1 × 13 works. Rows of 2 or 3 leave a dot over, and 4 × 4 is too large.",
+      "So 12 is composite and allows such a rectangle. The prime number 13 does not."
+    ],
+    "exit": "Write the factor pairs of 15 and decide whether 15 is prime.",
+    "answer": "1 × 15 and 3 × 5. Its four factors make 15 composite."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Write all positive factors of 14.",
+      "solution": "The pairs are 1 × 14 and 2 × 7. The factors are 1, 2, 7 and 14.",
+      "rubric": [
+        "The pairs are 1 × 14 and 2 × 7.",
+        "The factors are 1, 2, 7 and 14."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Write the first four positive multiples of 7. Which is the first above 20?",
+      "solution": "Multiplying 7 by 1, 2, 3 and 4 gives 7, 14, 21 and 28. The first above 20 is 21.",
+      "rubric": [
+        "Multiplying 7 by 1, 2, 3 and 4 gives 7, 14, 21 and 28.",
+        "The first above 20 is 21."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Is 1 prime, composite or neither? Explain.",
+      "solution": "The only positive factor of 1 is 1. It has fewer than two factors, so it is neither prime nor composite.",
+      "rubric": [
+        "The only positive factor of 1 is 1.",
+        "It has fewer than two factors, so it is neither prime nor composite."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Can 35 children sit in equal rows of 6 with no one left out? Explain.",
+      "solution": "35 = 6 × 5 + 5. Five children remain after five full rows, so the answer is no.",
+      "rubric": [
+        "35 = 6 × 5 + 5.",
+        "Five children remain after five full rows, so the answer is no."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Show that 27 is composite although it is odd.",
+      "solution": "27 = 3 × 9. It has factors other than 1 and 27, so it is composite.",
+      "rubric": [
+        "27 = 3 × 9.",
+        "It has factors other than 1 and 27, so it is composite."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Which of 318 and 319 is divisible by 2? Give a reason.",
+      "solution": "318 ends in the even digit 8, so 2 divides it. 319 ends in the odd digit 9, so 2 does not divide it.",
+      "rubric": [
+        "318 ends in the even digit 8, so 2 divides it.",
+        "319 ends in the odd digit 9, so 2 does not divide it."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Use the digit sum to test whether 534 is divisible by 3.",
+      "solution": "The digits add to 5 + 3 + 4 = 12. Since 12 is divisible by 3, so is 534.",
+      "rubric": [
+        "The digits add to 5 + 3 + 4 = 12.",
+        "Since 12 is divisible by 3, so is 534."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "A number is divisible by both 5 and 10. What must its last digit be? Why?",
+      "solution": "Multiples of 5 end in 0 or 5. Multiples of 10 end in 0, so only 0 works.",
+      "rubric": [
+        "Multiples of 5 end in 0 or 5.",
+        "Multiples of 10 end in 0, so only 0 works."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Write 21 as a product of prime numbers. Explain why you can stop.",
+      "solution": "21 = 3 × 7. Both 3 and 7 are prime, so the factorisation is complete.",
+      "rubric": [
+        "21 = 3 × 7.",
+        "Both 3 and 7 are prime, so the factorisation is complete."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Identify the only even prime and explain why it is unique.",
+      "solution": "2 has just two positive factors, 1 and 2. Every greater even number also has 2 as a factor besides 1 and itself.",
+      "rubric": [
+        "2 has just two positive factors, 1 and 2.",
+        "Every greater even number also has 2 as a factor besides 1 and itself."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "List all positive factors of 24 and state how many there are.",
+      "solution": "The factor pairs are 1 × 24, 2 × 12, 3 × 8 and 4 × 6. The factors in order are 1, 2, 3, 4, 6, 8, 12 and 24. There are eight different factors.",
+      "rubric": [
+        "The factor pairs are 1 × 24, 2 × 12, 3 × 8 and 4 × 6.",
+        "The factors in order are 1, 2, 3, 4, 6, 8, 12 and 24.",
+        "There are eight different factors."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Find the common positive factors of 16 and 28. Name the greatest.",
+      "solution": "The factors of 16 are 1, 2, 4, 8 and 16. The factors of 28 are 1, 2, 4, 7, 14 and 28. The shared factors are 1, 2 and 4. The greatest is 4.",
+      "rubric": [
+        "The factors of 16 are 1, 2, 4, 8 and 16.",
+        "The factors of 28 are 1, 2, 4, 7, 14 and 28.",
+        "The shared factors are 1, 2 and 4. The greatest is 4."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Are 8 and 15 coprime even though neither is prime?",
+      "solution": "The factors of 8 are 1, 2, 4 and 8. The factors of 15 are 1, 3, 5 and 15. Their only common factor is 1, so they are coprime.",
+      "rubric": [
+        "The factors of 8 are 1, 2, 4 and 8.",
+        "The factors of 15 are 1, 3, 5 and 15.",
+        "Their only common factor is 1, so they are coprime."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Find all prime numbers strictly between 20 and 30. Explain the checks.",
+      "solution": "The even numbers exceed 2, so consider 21, 23, 25, 27 and 29. Remove 21 and 27 as multiples of 3 and 25 as a multiple of 5. Neither 23 nor 29 has a factor from 2 through 5. Since 6 × 6 exceeds 30, these two are prime.",
+      "rubric": [
+        "The even numbers exceed 2, so consider 21, 23, 25, 27 and 29.",
+        "Remove 21 and 27 as multiples of 3 and 25 as a multiple of 5.",
+        "Neither 23 nor 29 has a factor from 2 through 5. Since 6 × 6 exceeds 30, these two are prime."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Find the smallest positive common multiple of 6 and 8 by listing multiples.",
+      "solution": "For 6, the list begins 6, 12, 18, 24. For 8, the list begins 8, 16, 24. The first shared number is 24.",
+      "rubric": [
+        "For 6, the list begins 6, 12, 18, 24.",
+        "For 8, the list begins 8, 16, 24.",
+        "The first shared number is 24."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Use a factor tree to break 84 into prime factors and check your result.",
+      "solution": "Start with 84 = 7 × 12. Split 12 into 3 × 4 and then 4 into 2 × 2. The prime factors multiply back to 2 × 2 × 3 × 7 = 84.",
+      "rubric": [
+        "Start with 84 = 7 × 12.",
+        "Split 12 into 3 × 4 and then 4 into 2 × 2.",
+        "The prime factors multiply back to 2 × 2 × 3 × 7 = 84."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Find all digits that can replace the box in 4□2 to make a multiple of 9.",
+      "solution": "The known digits add to 6. The digit sum lies between 6 and 15, so it must equal 9. The missing digit is 9 − 6 = 3, giving 432.",
+      "rubric": [
+        "The known digits add to 6.",
+        "The digit sum lies between 6 and 15, so it must equal 9.",
+        "The missing digit is 9 − 6 = 3, giving 432."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Which numbers from 50 through 80 are divisible by both 4 and 6?",
+      "solution": "The multiples of 6 in range are 54, 60, 66, 72 and 78. Among these, 60 = 4 × 15 and 72 = 4 × 18. The others leave remainder 2. The required numbers are 60 and 72.",
+      "rubric": [
+        "The multiples of 6 in range are 54, 60, 66, 72 and 78.",
+        "Among these, 60 = 4 × 15 and 72 = 4 × 18. The others leave remainder 2.",
+        "The required numbers are 60 and 72."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Give two different pairs of twin primes below 20 and justify them. Twin primes differ by 2.",
+      "solution": "One pair is 3 and 5, each having only 1 and itself as factors. Another is 11 and 13, neither divisible by 2 or 3. Both gaps equal 2, so both are twin prime pairs.",
+      "rubric": [
+        "One pair is 3 and 5, each having only 1 and itself as factors.",
+        "Another is 11 and 13, neither divisible by 2 or 3.",
+        "Both gaps equal 2, so both are twin prime pairs."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A pupil lists the factors of 36 as 1, 2, 3, 4, 9, 12, 18 and 36. Find the missing factor and explain why it is listed only once.",
+      "solution": "The outer pairs are 1 × 36, 2 × 18, 3 × 12 and 4 × 9. The remaining pair is 6 × 6. The missing factor is 6, listed once because both entries are equal.",
+      "rubric": [
+        "The outer pairs are 1 × 36, 2 × 18, 3 × 12 and 4 × 9.",
+        "The remaining pair is 6 × 6.",
+        "The missing factor is 6, listed once because both entries are equal."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A teacher has 30 red cards and 42 blue cards. Make the greatest number of identical packs with no leftovers. Find each pack’s contents and check.",
+      "solution": "The pack count must divide both totals. Factors of 30 are 1, 2, 3, 5, 6, 10, 15 and 30. The factors of 42 are 1, 2, 3, 6, 7, 14, 21 and 42. The greatest common factor is 6. Each of six packs has 30 ÷ 6 = 5 red and 42 ÷ 6 = 7 blue cards. Check that 6 × 5 = 30 and 6 × 7 = 42.",
+      "rubric": [
+        "The pack count must divide both totals. Factors of 30 are 1, 2, 3, 5, 6, 10, 15 and 30.",
+        "The factors of 42 are 1, 2, 3, 6, 7, 14, 21 and 42. The greatest common factor is 6.",
+        "Each of six packs has 30 ÷ 6 = 5 red and 42 ÷ 6 = 7 blue cards.",
+        "Check that 6 × 5 = 30 and 6 × 7 = 42."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Two lights blink together at 9 a.m. One blinks every 9 minutes and the other every 12 minutes. When is their next shared blink and how many shared blinks occur after 9 a.m. through 10 a.m.?",
+      "solution": "The first positive multiples of 9 are 9, 18, 27 and 36. The first positive multiples of 12 are 12, 24 and 36, so the first match is 36 minutes. The next shared blink is at 9:36 a.m. A second match needs 72 minutes, so just one occurs in the given interval.",
+      "rubric": [
+        "The first positive multiples of 9 are 9, 18, 27 and 36.",
+        "The first positive multiples of 12 are 12, 24 and 36, so the first match is 36 minutes.",
+        "The next shared blink is at 9:36 a.m.",
+        "A second match needs 72 minutes, so just one occurs in the given interval."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Find every positive number below 60 that leaves remainder 1 on division by both 4 and 6. Remember to check 1 itself.",
+      "solution": "Subtract 1 to get a common multiple of 4 and 6. The first positive common multiple is 12, since 6 is not divisible by 4 but 12 is. The common multiples below 59, including zero, are 0, 12, 24, 36 and 48. Adding 1 gives 1, 13, 25, 37 and 49.",
+      "rubric": [
+        "Subtract 1 to get a common multiple of 4 and 6.",
+        "The first positive common multiple is 12, since 6 is not divisible by 4 but 12 is.",
+        "The common multiples below 59, including zero, are 0, 12, 24, 36 and 48.",
+        "Adding 1 gives 1, 13, 25, 37 and 49."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Arrange 48 counters in equal rectangular rows. List the different rectangles ignoring rotations, then find the arrangement whose side counts are closest.",
+      "solution": "Test row counts up to 6, since 7 × 7 exceeds 48. The pairs are 1 × 48, 2 × 24, 3 × 16, 4 × 12 and 6 × 8. Their differences are 47, 22, 13, 8 and 2. Six rows of eight have the smallest difference, 2.",
+      "rubric": [
+        "Test row counts up to 6, since 7 × 7 exceeds 48.",
+        "The pairs are 1 × 48, 2 × 24, 3 × 16, 4 × 12 and 6 × 8.",
+        "Their differences are 47, 22, 13, 8 and 2.",
+        "Six rows of eight have the smallest difference, 2."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A number between 40 and 70 is divisible by 5 and 3 but not by 2. Find it and verify all conditions.",
+      "solution": "Multiples of 5 strictly inside the range are 45, 50, 55, 60 and 65. Removing even numbers leaves 45, 55 and 65. Their digit sums are 9, 10 and 11, so only 45 is divisible by 3. Check that 45 = 5 × 9 = 3 × 15 and 45 is odd.",
+      "rubric": [
+        "Multiples of 5 strictly inside the range are 45, 50, 55, 60 and 65.",
+        "Removing even numbers leaves 45, 55 and 65.",
+        "Their digit sums are 9, 10 and 11, so only 45 is divisible by 3.",
+        "Check that 45 = 5 × 9 = 3 × 15 and 45 is odd."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Make two factor trees for 60, starting with 6 × 10 and 4 × 15. Compare their prime factors.",
+      "solution": "In the first tree 6 = 2 × 3 and 10 = 2 × 5. The first leaves are 2, 3, 2 and 5. In the second tree 4 = 2 × 2 and 15 = 3 × 5. Both trees give two 2s, one 3 and one 5. Only the order differs.",
+      "rubric": [
+        "In the first tree 6 = 2 × 3 and 10 = 2 × 5.",
+        "The first leaves are 2, 3, 2 and 5.",
+        "In the second tree 4 = 2 × 2 and 15 = 3 × 5.",
+        "Both trees give two 2s, one 3 and one 5. Only the order differs."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Find the smallest two-digit multiple of 7 that is also a multiple of 3. Is it divisible by 6? Give reasons.",
+      "solution": "Two-digit multiples of 7 begin with 14 and 21. The digit sum of 14 is 5, so 3 does not divide it. The digit sum of 21 is 3, so 21 is the first match. It is odd, so it cannot be divisible by 6.",
+      "rubric": [
+        "Two-digit multiples of 7 begin with 14 and 21.",
+        "The digit sum of 14 is 5, so 3 does not divide it.",
+        "The digit sum of 21 is 3, so 21 is the first match.",
+        "It is odd, so it cannot be divisible by 6."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A pupil says every pair of consecutive whole numbers greater than 1 contains a prime. Test the pairs (8, 9) and (14, 15) and decide.",
+      "solution": "8 = 2 × 4 and 9 = 3 × 3, so both are composite. 14 = 2 × 7 and 15 = 3 × 5, so these are also composite. Each pair contains consecutive whole numbers and no prime. Even one counterexample disproves the claim, so it is false.",
+      "rubric": [
+        "8 = 2 × 4 and 9 = 3 × 3, so both are composite.",
+        "14 = 2 × 7 and 15 = 3 × 5, so these are also composite.",
+        "Each pair contains consecutive whole numbers and no prime.",
+        "Even one counterexample disproves the claim, so it is false."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Three ribbons measure 18 cm, 27 cm and 45 cm. Cut them into equal pieces of the greatest possible whole-centimetre length with no waste. How many pieces result?",
+      "solution": "The possible lengths for 18 cm are 1, 2, 3, 6, 9 and 18 cm. Of these, 1, 3 and 9 divide 27, and all three divide 45. The greatest possible length is 9 cm. The ribbons give 2, 3 and 5 pieces, totalling 10.",
+      "rubric": [
+        "The possible lengths for 18 cm are 1, 2, 3, 6, 9 and 18 cm.",
+        "Of these, 1, 3 and 9 divide 27, and all three divide 45.",
+        "The greatest possible length is 9 cm.",
+        "The ribbons give 2, 3 and 5 pieces, totalling 10."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Find all pairs of different primes whose sum is 24. Count reversed pairs only once.",
+      "solution": "The smaller prime must be less than 12, giving 2, 3, 5, 7 or 11. Subtracting from 24 gives 22, 21, 19, 17 and 13 respectively. Reject 22 and 21 as composite. The other three are prime. The pairs are (5, 19), (7, 17) and (11, 13).",
+      "rubric": [
+        "The smaller prime must be less than 12, giving 2, 3, 5, 7 or 11.",
+        "Subtracting from 24 gives 22, 21, 19, 17 and 13 respectively.",
+        "Reject 22 and 21 as composite. The other three are prime.",
+        "The pairs are (5, 19), (7, 17) and (11, 13)."
+      ]
+    }
+  ]
+}

@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { Search, UserCheck, Edit, CheckCircle2, UserX
 } from "lucide-react";
+import { useAdminRole } from "@/components/admin/AdminSidebarLayout";
 import { adminStore, User } from "@/lib/adminStore";
 
 export default function AdminUsersPage() {
@@ -14,14 +15,12 @@ export default function AdminUsersPage() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [editingUserId, setEditingUserId] = useState<string | null>(null);
   const [selectedRoles, setSelectedRoles] = useState<string[]>([]);
-  const [activeAdminRole, setActiveAdminRole] = useState("SUPER_ADMIN");
+  const activeAdminRole = useAdminRole();
 
   const [feedback, setFeedback] = useState<string | null>(null);
 
   useEffect(() => {
     loadData();
-    const adminRole = localStorage.getItem("ts_admin_active_role") || "SUPER_ADMIN";
-    setActiveAdminRole(adminRole);
   }, []);
 
   const loadData = () => {
@@ -52,7 +51,7 @@ export default function AdminUsersPage() {
     e.preventDefault();
     if (!editingUserId) return;
 
-    // Enforce security rule: Non-SUPER_ADMIN cannot grant SUPER_ADMIN privileges
+    // This local directory does not grant permissions in Supabase.
     if (selectedRoles.includes("SUPER_ADMIN") && activeAdminRole !== "SUPER_ADMIN") {
       alert("Security Violation: Only SUPER_ADMIN can delegate SUPER_ADMIN privileges.");
       return;
@@ -61,7 +60,7 @@ export default function AdminUsersPage() {
     adminStore.updateUserRole(editingUserId, selectedRoles);
     loadData();
     setIsModalOpen(false);
-    showFeedback("User roles permissions updated successfully.");
+    showFeedback("Local directory updated. Account permissions are unchanged.");
   };
 
   const showFeedback = (msg: string) => {
@@ -206,6 +205,7 @@ export default function AdminUsersPage() {
                         type="checkbox"
                         id={`role-${role}`}
                         checked={isChecked}
+                        disabled={role === "SUPER_ADMIN" && activeAdminRole !== "SUPER_ADMIN"}
                         onChange={() => handleRoleCheckboxChange(role)}
                         className="rounded border-slate-800 bg-slate-950 text-emerald-600 focus:ring-0"
                       />

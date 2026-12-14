@@ -88,21 +88,6 @@ export default function Navbar() {
     if (storedSubject) setProfileSubject(storedSubject);
     if (storedLang) setProfileLang(storedLang);
 
-    const isMockAuth = localStorage.getItem("mock_authenticated") === "true";
-    if (isMockAuth) {
-      setIsAuthenticated(true);
-      document.cookie = "ts_auth=true; path=/; max-age=2592000; SameSite=Lax";
-      document.cookie = "mock_authenticated=true; path=/; max-age=2592000; SameSite=Lax";
-    }
-
-    const isMockAdmin = localStorage.getItem("is_admin_user") === "true" || 
-                        (storedName && (
-                          storedName.toLowerCase().includes("admin") || 
-                          storedName.toLowerCase().includes("founder")
-                        )) ||
-                        (typeof window !== "undefined" && window.location.hostname === "localhost");
-    setIsAdmin(!!isMockAdmin);
-
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 15);
     };
@@ -125,7 +110,7 @@ export default function Navbar() {
     document.addEventListener("mousedown", handleClickOutside);
 
     if (!supabase) {
-      if (!isMockAuth) setIsAuthenticated(false);
+      setIsAuthenticated(false);
       return () => {
         window.removeEventListener("open-auth-modal", handleOpenAuth);
         window.removeEventListener("scroll", handleScroll);
@@ -137,9 +122,8 @@ export default function Navbar() {
     supabase.auth.getSession().then(({ data: { session } }) => {
       if (session) {
         setIsAuthenticated(true);
-        document.cookie = "ts_auth=true; path=/; max-age=2592000; SameSite=Lax";
-        document.cookie = "mock_authenticated=true; path=/; max-age=2592000; SameSite=Lax";
         const user = session.user;
+        setIsAdmin(["SUPER_ADMIN","ADMIN"].includes(user.app_metadata?.role));
         if (user?.user_metadata?.full_name && !storedName) {
           setDisplayName(user.user_metadata.full_name);
           setProfileName(user.user_metadata.full_name);
@@ -148,7 +132,7 @@ export default function Navbar() {
           setDisplayName(fallbackName);
           setProfileName(fallbackName);
         }
-      } else if (!isMockAuth) {
+      } else {
         setIsAuthenticated(false);
       }
     });
@@ -158,13 +142,14 @@ export default function Navbar() {
       if (session) {
         setIsAuthenticated(true);
         const user = session.user;
+        setIsAdmin(["SUPER_ADMIN","ADMIN"].includes(user.app_metadata?.role));
         if (user?.user_metadata?.full_name && !storedName) {
           setDisplayName(user.user_metadata.full_name);
           setProfileName(user.user_metadata.full_name);
         }
       } else {
-        const stillMock = localStorage.getItem("mock_authenticated") === "true";
-        setIsAuthenticated(stillMock);
+        setIsAuthenticated(false);
+        setIsAdmin(false);
       }
     });
 
@@ -243,10 +228,6 @@ export default function Navbar() {
   };
 
   const handleSuccessLogin = () => {
-    localStorage.setItem("mock_authenticated", "true");
-    document.cookie = "ts_auth=true; path=/; max-age=2592000; SameSite=Lax";
-    document.cookie = "mock_authenticated=true; path=/; max-age=2592000; SameSite=Lax";
-    setIsAuthenticated(true);
     window.location.reload();
   };
 

@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Use place value and reversal to investigate patterns in whole numbers.",
+    "revision": [
+      "The first digit of a multi-digit number cannot be zero.",
+      "A digit sum adds the digits without their place values.",
+      "A palindrome reads the same forwards and backwards.",
+      "A supercell is strictly larger than every neighbouring cell specified in the puzzle."
+    ],
+    "misconception": "Rearranging digits keeps their sum unchanged, even though the number usually changes.",
+    "activity": "Give each pair cards marked 0, 3, 5 and 8. Ask them to form the smallest and largest four-digit numbers, then compare the digit sums.",
+    "example": "Use 2, 0 and 7 once each to make the largest and smallest three-digit numbers. Find their difference.",
+    "steps": [
+      "Descending order gives 720.",
+      "Place the smallest non-zero digit first, then the remaining digits in increasing order to make 207.",
+      "Subtract 720 − 207 = 513."
+    ],
+    "exit": "Use 1, 0 and 9 once each to form the smallest three-digit number. What is its digit sum?",
+    "answer": "109. Its digit sum is 1 + 0 + 9 = 10."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Find the digit sum of 4,608. Does reversing its digits change that sum?",
+      "solution": "4 + 6 + 0 + 8 = 18. Reversal gives 8,064 with the same digits and sum.",
+      "rubric": [
+        "Compute 18",
+        "Explain unchanged sum"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Which of 3,433 and 3,443 is a palindrome? Show the reverse of each.",
+      "solution": "3,433 reverses to 3,343. The reverse of 3,443 is 3,443, so only the second is a palindrome.",
+      "rubric": [
+        "Reverse 3,433 correctly",
+        "Identify 3,443 by reversal"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Use 0, 4 and 6 once each to write the smallest and largest three-digit numbers.",
+      "solution": "A leading zero is not allowed, so the smallest is 406. Descending order gives 640.",
+      "rubric": [
+        "Form 406",
+        "Form 640"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "A number line has 100 and 160 at the ends of six equal intervals. What is one interval worth and which number is four intervals after 100?",
+      "solution": "Each interval is (160 − 100) ÷ 6 = 10. Four intervals give 100 + 40 = 140.",
+      "rubric": [
+        "Find step 10",
+        "Locate 140"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "What digit replaces the box in 5□2 if the digit sum is 14? Write the completed number.",
+      "solution": "The missing digit is 14 − 5 − 2 = 7. The number is 572.",
+      "rubric": [
+        "Find 7",
+        "Write 572"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "A row reads 12, 19, 17, 25, 14. Which numbers exceed every immediate neighbour in the row?",
+      "solution": "19 exceeds 12 and 17. Also 25 exceeds 17 and 14. Neither endpoint beats its neighbour.",
+      "rubric": [
+        "Identify 19",
+        "Identify 25"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Estimate 393 + 612 by rounding each number to the nearest hundred. Is the estimate above or below the actual sum?",
+      "solution": "400 + 600 = 1,000. The actual sum is 1,005, so the estimate is below it.",
+      "rubric": [
+        "Round and add",
+        "Compare with 1,005"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Find the next two palindromes after 232 in increasing order.",
+      "solution": "The outside digits stay 2 while the middle increases. The next two are 242 and 252.",
+      "rubric": [
+        "Give 242",
+        "Give 252"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "In the rule that halves even numbers and replaces odd numbers by three times the number plus one, give the first two results starting from 7.",
+      "solution": "7 is odd, so 3 × 7 + 1 = 22. Then 22 is even, so 22 ÷ 2 = 11.",
+      "rubric": [
+        "Apply odd rule",
+        "Apply even rule"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "How many times does the digit 2 occur when writing the numbers 20 through 29? Explain.",
+      "solution": "All ten numbers have 2 in the tens place. The units digit of 22 adds one occurrence, making 11.",
+      "rubric": [
+        "Count tens digits",
+        "Include extra 2"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "List all two-digit numbers with digit sum 5. How do you know the list is complete?",
+      "solution": "The tens digit can be 1, 2, 3, 4 or 5. The units digit must be 5 minus the tens digit. The list is 14, 23, 32, 41 and 50.",
+      "rubric": [
+        "Bound the tens digit",
+        "Use complementary digits",
+        "List all five"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Starting with 57, reverse its digits and add the two numbers. Repeat with the new sum until the first palindrome appears. Show each step.",
+      "solution": "57 + 75 = 132. Then 132 + 231 = 363. It reads the same both ways, unlike 132.",
+      "rubric": [
+        "Compute 132",
+        "Compute 363",
+        "Check first palindrome"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Find the largest three-digit number with digit sum 12. Explain both digit choices after deciding the hundreds digit.",
+      "solution": "Choose 9 hundreds. This leaves a sum of 3, all of which should go in the tens place. The units digit is 0, so the largest number is 930.",
+      "rubric": [
+        "Maximise hundreds",
+        "Maximise tens from remainder",
+        "Conclude 930"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Which is closer to 5,000, the number 4,862 or the number 5,125? By how much is it closer?",
+      "solution": "The distances are 5,000 − 4,862 = 138 and 5,125 − 5,000 = 125. Thus 5,125 is closer by 13.",
+      "rubric": [
+        "Compute 138",
+        "Compute 125",
+        "Compare and give gap"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Find three consecutive whole numbers that add to 96. Explain how you found them and check.",
+      "solution": "The middle number equals one third of the sum, 96 ÷ 3 = 32, since the outer differences cancel. Its neighbours are 31 and 33. Check 31 + 32 + 33 = 96.",
+      "rubric": [
+        "Explain middle 32",
+        "Form three numbers",
+        "Verify sum"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A clock uses a 24-hour display HH:MM. Ignore the colon. Find the first palindromic display after 13:31 and the waiting time in minutes.",
+      "solution": "Within hour 13 only minute 31 mirrors the hour. Hour 14 needs minute 41, giving 14:41. From 13:31 the wait is 60 + 10 = 70 minutes.",
+      "rubric": [
+        "Exclude a later match in hour 13",
+        "Find 14:41",
+        "Compute 70 minutes"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "In the row 8, □, 13, 18, list every whole number below 17 that can fill the box so it exceeds both neighbours. Explain.",
+      "solution": "It must exceed both 8 and 13, so it must be at least 14. It cannot exceed 16. The possibilities are 14, 15 and 16.",
+      "rubric": [
+        "Use larger neighbour 13",
+        "Apply upper limit",
+        "List all possibilities"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Four buses carry 49, 52, 48 and 51 pupils. Estimate the total by rounding to tens. Then find the exact total and explain the match.",
+      "solution": "The estimate is 4 × 50 = 200. The exact total is 49 + 52 + 48 + 51 = 200. The deviations −1, +2, −2 and +1 cancel.",
+      "rubric": [
+        "Find rounded estimate",
+        "Compute exact total",
+        "Explain cancelling differences"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Find the smallest four-digit palindrome greater than 3,800. Explain why the preceding palindrome fails.",
+      "solution": "A four-digit palindrome beginning with 38 ends with 83, giving 3,883. The preceding one is 3,773, which is below 3,800.",
+      "rubric": [
+        "Use mirrored digit pairs",
+        "Find 3,883",
+        "Compare with 3,773"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Apply the rule “halve if even, triple and add 1 if odd” to 5 until you reach 1. How many changes were needed?",
+      "solution": "The first change gives 16. The sequence continues 8, 4, 2, 1. There are five changes from 5 to 1.",
+      "rubric": [
+        "Reach 16",
+        "Complete the halvings",
+        "Count five changes"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Each of 1, 2 and 4 must appear once in a three-digit number. List all possible numbers, find the greatest and least, then calculate their difference.",
+      "solution": "Starting with 1 gives 124 and 142. Starting with 2 gives 214 and 241. Starting with 4 gives 412 and 421. The difference is 421 − 124 = 297.",
+      "rubric": [
+        "List both starting with 1",
+        "List both starting with 2",
+        "List both starting with 4",
+        "Subtract correct extremes"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "In a row of seven distinct numbers a supercell exceeds all its immediate neighbours. Endpoints have one neighbour. What is the greatest possible number of supercells? Explain and show an arrangement using 1 to 7.",
+      "solution": "Adjacent cells cannot both exceed each other. At most one in each pair of positions (1,2), (3,4) and (5,6) qualifies, plus position 7. The maximum is four. The row 7, 1, 6, 2, 5, 3, 4 achieves it.",
+      "rubric": [
+        "Rule out adjacent peaks",
+        "Explain upper bound by grouping",
+        "Give maximum four",
+        "Show valid row"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A three-digit palindrome has digit sum 10. List all possibilities and justify that you have them all.",
+      "solution": "The outer digits agree and cannot be zero. They can only be 1 to 5 because twice 6 already exceeds 10. The middle digits are 8, 6, 4, 2 and 0 respectively. The numbers are 181, 262, 343, 424 and 505.",
+      "rubric": [
+        "Use repeated outer digit",
+        "Bound it from 1 to 5",
+        "Compute matching middle digits",
+        "List five palindromes"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "How many times is digit 1 printed in page numbers 1 through 120? Count separately for each place.",
+      "solution": "In the units place it occurs on 1, 11, …, 111, giving 12. In the tens place it occurs on 10–19 and 110–119, giving 20. In the hundreds place it occurs on 100–120, giving 21. Total = 12 + 20 + 21 = 53.",
+      "rubric": [
+        "Count 12 units",
+        "Count 20 tens",
+        "Count 21 hundreds",
+        "Total 53"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Use the digits of 3,521 to form the largest and smallest numbers, subtract the smaller, then repeat the process once with the result. Keep all four digits, allowing a leading zero in the smaller arrangement. Where do you arrive?",
+      "solution": "5,321 − 1,235 = 4,086. The next arrangements are 8,640 and 0,468, keeping zero as a placeholder. Subtraction gives 8,640 − 468 = 8,172.",
+      "rubric": [
+        "Form 5,321 and 1,235",
+        "Subtract to 4,086",
+        "Form 8,640 and 0,468",
+        "Subtract to 8,172"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A two-digit number has digit sum 9. Its reverse is 27 greater than the original. Find the number by checking possibilities. Explain why it is unique.",
+      "solution": "The units digit must exceed the tens digit. The candidates are 18, 27, 36 and 45. Their reversals increase them by 63, 45, 27 and 9 respectively. Only 36 works, since 63 − 36 = 27.",
+      "rubric": [
+        "Order the digits",
+        "List all candidates",
+        "Evaluate increases",
+        "Identify unique 36"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A ticket office sold 198 tickets on Friday, 302 on Saturday and 495 on Sunday. Round each to hundreds, find the estimate and exact total, then explain the size and direction of the error.",
+      "solution": "The rounded values are 200, 300 and 500. Their total is 1,000. The exact total is 995. The first two changes cancel and Sunday adds 5, giving an overestimate of 5.",
+      "rubric": [
+        "Round all counts",
+        "Compute 1,000",
+        "Compute 995",
+        "Explain excess of 5"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A number line from 2,400 to 3,600 has eight equal intervals. Find the size of a step, the third mark after 2,400 and the two marks enclosing 3,100. Which is nearer?",
+      "solution": "The step is 1,200 ÷ 8 = 150. Three steps give 2,850. The next marks 3,000 and 3,150 enclose 3,100. The distances are 100 and 50, so 3,150 is nearer.",
+      "rubric": [
+        "Find 150",
+        "Locate 2,850",
+        "Give enclosing marks",
+        "Compare distances"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A pupil claims that adding 1 always raises the digit sum by 1. Test 246 and 299, decide whether the claim holds and explain the role of carrying.",
+      "solution": "246 has sum 12 and 247 has sum 13. But 299 has sum 20 and 300 has sum 3. The claim fails. Carrying across the two nines replaces them with zeros while the hundreds digit rises by one.",
+      "rubric": [
+        "Check 246 and 247",
+        "Check 299 and 300",
+        "Reject universal claim",
+        "Explain carrying"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "There are 16 pupils in a line with positions numbered 1 to 16. A pupil says the sum of all position numbers is 128. Use pairs from opposite ends to check and explain the error if each pair was counted as 16.",
+      "solution": "The first and last give 1 + 16 = 17. Each next pair also gives 17 because one term rises while the other falls. Eight pairs give 8 × 17 = 136. Counting 16 per pair misses 1 on each of eight pairs, so 128 is short by 8.",
+      "rubric": [
+        "Find first pair sum",
+        "Explain fixed pair sum",
+        "Calculate 136 from eight pairs",
+        "Explain shortfall of 8"
+      ]
+    }
+  ]
+}

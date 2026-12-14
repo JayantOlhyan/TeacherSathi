@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Distinguish a boundary length from a covered area using rectangles on a square grid.",
+    "revision": [
+      "Perimeter measures the full distance around a closed shape.",
+      "Area measures how much surface a shape covers.",
+      "A rectangle with length l and width w has perimeter 2 × (l + w).",
+      "Its area is l × w square units when both lengths use the same unit."
+    ],
+    "misconception": "Adding the side lengths gives a perimeter in length units. Counting unit squares gives an area in square units.",
+    "activity": "On centimetre graph paper draw a 6 by 4 rectangle and an 8 by 3 rectangle. Count the squares inside each, then trace the edges and compare the distances.",
+    "example": "What are the area and perimeter of a rectangle 6 cm long and 4 cm wide?",
+    "steps": [
+      "Each row has 6 unit squares and there are 4 rows.",
+      "The area is 6 × 4 = 24 cm².",
+      "The four edges measure 6 + 4 + 6 + 4 = 20 cm altogether."
+    ],
+    "exit": "An 8 cm by 3 cm rectangle also covers 24 cm². Does it have the same perimeter as the 6 cm by 4 cm rectangle?",
+    "answer": "No. Its perimeter is 2 × (8 + 3) = 22 cm, which is 2 cm longer."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "A triangular sign has sides 5 cm, 6 cm and 8 cm. Find the length of its border.",
+      "solution": "Add all three side lengths: 5 + 6 + 8. The border measures 19 cm.",
+      "rubric": [
+        "Add all three side lengths: 5 + 6 + 8.",
+        "The border measures 19 cm."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "A square tile has side 9 cm. Find its perimeter.",
+      "solution": "A square has four equal sides. The perimeter is 4 × 9 = 36 cm.",
+      "rubric": [
+        "A square has four equal sides.",
+        "The perimeter is 4 × 9 = 36 cm."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "A rectangular card is 11 cm long and 5 cm wide. Find its area.",
+      "solution": "Each of five rows contains eleven 1 cm squares. The area is 11 × 5 = 55 cm².",
+      "rubric": [
+        "Each of five rows contains eleven 1 cm squares.",
+        "The area is 11 × 5 = 55 cm²."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "A square has perimeter 28 m. Find its side length.",
+      "solution": "The four equal sides together measure 28 m. One side measures 28 ÷ 4 = 7 m.",
+      "rubric": [
+        "The four equal sides together measure 28 m.",
+        "One side measures 28 ÷ 4 = 7 m."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A rectangular playground measures 30 m by 18 m. How far is one complete lap?",
+      "solution": "The two long sides total 60 m and the short sides total 36 m. One lap measures 60 + 36 = 96 m.",
+      "rubric": [
+        "The two long sides total 60 m and the short sides total 36 m.",
+        "One lap measures 60 + 36 = 96 m."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "A grid pattern covers 10 full unit squares and four half squares without overlap. Find its area.",
+      "solution": "Four half squares make two whole squares. The area is 10 + 2 = 12 square units.",
+      "rubric": [
+        "Four half squares make two whole squares.",
+        "The area is 10 + 2 = 12 square units."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "A rectangle has area 48 cm² and width 6 cm. Find its length.",
+      "solution": "Length × 6 cm = 48 cm². The length is 48 ÷ 6 = 8 cm.",
+      "rubric": [
+        "Length × 6 cm = 48 cm².",
+        "The length is 48 ÷ 6 = 8 cm."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Choose between m and m² to measure the amount of grass covering a field. Explain.",
+      "solution": "The grass covers a surface, so the required measure is area. Area is measured in square metres, written m².",
+      "rubric": [
+        "The grass covers a surface, so the required measure is area.",
+        "Area is measured in square metres, written m²."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "A regular hexagon has sides of 4 cm each. Find its perimeter.",
+      "solution": "A regular hexagon has six equal sides. The perimeter is 6 × 4 = 24 cm.",
+      "rubric": [
+        "A regular hexagon has six equal sides.",
+        "The perimeter is 6 × 4 = 24 cm."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "A square is made from 25 equal unit squares in a 5 by 5 grid. Find its side length and perimeter.",
+      "solution": "Each side spans 5 units. The perimeter is 4 × 5 = 20 units.",
+      "rubric": [
+        "Each side spans 5 units.",
+        "The perimeter is 4 × 5 = 20 units."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A rectangle has perimeter 42 cm and length 13 cm. Find its width and area.",
+      "solution": "One length plus one width is 42 ÷ 2 = 21 cm. The width is 21 − 13 = 8 cm. The area is 13 × 8 = 104 cm².",
+      "rubric": [
+        "One length plus one width is 42 ÷ 2 = 21 cm.",
+        "The width is 21 − 13 = 8 cm.",
+        "The area is 13 × 8 = 104 cm²."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "How many metres of fencing are needed for a 25 m by 16 m plot with a 3 m gate? Find the cost at ₹40 per metre.",
+      "solution": "The full perimeter is 2 × (25 + 16) = 82 m. Leaving out the gate requires 82 − 3 = 79 m of fencing. The cost is 79 × 40 = ₹3,160.",
+      "rubric": [
+        "The full perimeter is 2 × (25 + 16) = 82 m.",
+        "Leaving out the gate requires 82 − 3 = 79 m of fencing.",
+        "The cost is 79 × 40 = ₹3,160."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A square sheet has area 81 cm². Find its side, perimeter and the length of ribbon for two complete borders with no overlap.",
+      "solution": "Since 9 × 9 = 81, the side is 9 cm. One border measures 4 × 9 = 36 cm. Two borders require 2 × 36 = 72 cm.",
+      "rubric": [
+        "Since 9 × 9 = 81, the side is 9 cm.",
+        "One border measures 4 × 9 = 36 cm.",
+        "Two borders require 2 × 36 = 72 cm."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A piece of wire 36 cm long is bent into an equilateral triangle and then a square. Compare their side lengths.",
+      "solution": "The triangle has side 36 ÷ 3 = 12 cm. The square has side 36 ÷ 4 = 9 cm. The triangle’s side is 12 − 9 = 3 cm longer.",
+      "rubric": [
+        "The triangle has side 36 ÷ 3 = 12 cm.",
+        "The square has side 36 ÷ 4 = 9 cm.",
+        "The triangle’s side is 12 − 9 = 3 cm longer."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A table measures 2 m by 75 cm. Find its perimeter in centimetres and its area in square centimetres.",
+      "solution": "Convert 2 m to 200 cm. Perimeter = 2 × (200 + 75) = 550 cm. Area = 200 × 75 = 15,000 cm².",
+      "rubric": [
+        "Convert 2 m to 200 cm.",
+        "Perimeter = 2 × (200 + 75) = 550 cm.",
+        "Area = 200 × 75 = 15,000 cm²."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A rectangular floor is 6 m by 4 m. Square tiles have side 50 cm. How many tiles fit along each direction and in total?",
+      "solution": "The floor measures 600 cm by 400 cm. The counts are 600 ÷ 50 = 12 and 400 ÷ 50 = 8. The floor takes 12 × 8 = 96 tiles.",
+      "rubric": [
+        "The floor measures 600 cm by 400 cm.",
+        "The counts are 600 ÷ 50 = 12 and 400 ÷ 50 = 8.",
+        "The floor takes 12 × 8 = 96 tiles."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "An isosceles triangle has perimeter 37 cm and a base of 13 cm. Find the two equal sides and check.",
+      "solution": "The equal sides together measure 37 − 13 = 24 cm. Each side measures 24 ÷ 2 = 12 cm. Check that 12 + 12 + 13 = 37 cm.",
+      "rubric": [
+        "The equal sides together measure 37 − 13 = 24 cm.",
+        "Each side measures 24 ÷ 2 = 12 cm.",
+        "Check that 12 + 12 + 13 = 37 cm."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A 10 cm by 8 cm card has a rectangular corner of 4 cm by 3 cm removed. Find the remaining area.",
+      "solution": "The full card covers 10 × 8 = 80 cm². The removed corner covers 4 × 3 = 12 cm². The remaining area is 80 − 12 = 68 cm².",
+      "rubric": [
+        "The full card covers 10 × 8 = 80 cm².",
+        "The removed corner covers 4 × 3 = 12 cm².",
+        "The remaining area is 80 − 12 = 68 cm²."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A rectangle 12 cm by 8 cm is cut along a diagonal. Find the area of each triangle and explain why they are equal.",
+      "solution": "The rectangle covers 12 × 8 = 96 cm². The two triangles match exactly when one is turned through half a turn. Each area is 96 ÷ 2 = 48 cm².",
+      "rubric": [
+        "The rectangle covers 12 × 8 = 96 cm².",
+        "The two triangles match exactly when one is turned through half a turn.",
+        "Each area is 96 ÷ 2 = 48 cm²."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A regular polygon has perimeter 56 cm and each side measures 7 cm. Find the number of sides, name the shape and check.",
+      "solution": "There are 56 ÷ 7 = 8 sides. A polygon with eight sides is an octagon. Check that 8 × 7 = 56 cm.",
+      "rubric": [
+        "There are 56 ÷ 7 = 8 sides.",
+        "A polygon with eight sides is an octagon.",
+        "Check that 8 × 7 = 56 cm."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "List every rectangle of area 18 cm² with whole-centimetre sides, ignoring rotations. Which has the least perimeter?",
+      "solution": "The factor pairs of 18 are 1 × 18, 2 × 9 and 3 × 6. The first rectangle has perimeter 2 × 19 = 38 cm. The other perimeters are 2 × 11 = 22 cm and 2 × 9 = 18 cm. The 3 cm by 6 cm rectangle has the least perimeter, 18 cm.",
+      "rubric": [
+        "The factor pairs of 18 are 1 × 18, 2 × 9 and 3 × 6.",
+        "The first rectangle has perimeter 2 × 19 = 38 cm.",
+        "The other perimeters are 2 × 11 = 22 cm and 2 × 9 = 18 cm.",
+        "The 3 cm by 6 cm rectangle has the least perimeter, 18 cm."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A 12 m by 8 m garden has a 1 m wide path all around its inside edge. Find the area of the path and the cost of paving it at ₹50 per m².",
+      "solution": "The garden covers 12 × 8 = 96 m². Removing 1 m on each side leaves a 10 m by 6 m centre of area 60 m². The path covers 96 − 60 = 36 m². The cost is 36 × 50 = ₹1,800.",
+      "rubric": [
+        "The garden covers 12 × 8 = 96 m².",
+        "Removing 1 m on each side leaves a 10 m by 6 m centre of area 60 m².",
+        "The path covers 96 − 60 = 36 m².",
+        "The cost is 36 × 50 = ₹1,800."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A square of side 6 cm and a rectangle of length 8 cm have equal perimeters. Find the rectangle’s width and compare their areas.",
+      "solution": "The square perimeter is 4 × 6 = 24 cm. The rectangle width is 24 ÷ 2 − 8 = 4 cm. The areas are 6 × 6 = 36 cm² and 8 × 4 = 32 cm². The square covers 4 cm² more despite the equal perimeters.",
+      "rubric": [
+        "The square perimeter is 4 × 6 = 24 cm.",
+        "The rectangle width is 24 ÷ 2 − 8 = 4 cm.",
+        "The areas are 6 × 6 = 36 cm² and 8 × 4 = 32 cm².",
+        "The square covers 4 cm² more despite the equal perimeters."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Two 5 cm by 3 cm rectangles are joined along one entire 5 cm edge, with no overlap. Find the new dimensions, area and perimeter. Explain why adding the old perimeters gives too much.",
+      "solution": "The shared edge stays 5 cm wide and the other sides combine to 6 cm. The combined area is 5 × 6 = 30 cm². The new perimeter is 2 × (5 + 6) = 22 cm. Adding the original perimeters gives 32 cm because it counts the hidden 5 cm edge twice.",
+      "rubric": [
+        "The shared edge stays 5 cm wide and the other sides combine to 6 cm.",
+        "The combined area is 5 × 6 = 30 cm².",
+        "The new perimeter is 2 × (5 + 6) = 22 cm.",
+        "Adding the original perimeters gives 32 cm because it counts the hidden 5 cm edge twice."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A room has a wall 8 m long and 3 m high. A 2 m by 1 m door and two 1 m by 1 m windows are left unpainted. Find the painted area and its cost at ₹65 per m².",
+      "solution": "The entire wall covers 8 × 3 = 24 m². The door and windows cover 2 + 1 + 1 = 4 m². The painted area is 24 − 4 = 20 m². The cost is 20 × 65 = ₹1,300.",
+      "rubric": [
+        "The entire wall covers 8 × 3 = 24 m².",
+        "The door and windows cover 2 + 1 + 1 = 4 m².",
+        "The painted area is 24 − 4 = 20 m².",
+        "The cost is 20 × 65 = ₹1,300."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Four square tiles of side 3 cm form a single row. Rearrange them into a 2 by 2 square. Compare the two outside perimeters and areas.",
+      "solution": "The row measures 12 cm by 3 cm, so its perimeter is 30 cm. The square has side 6 cm and perimeter 24 cm. The perimeter decreases by 30 − 24 = 6 cm. Both arrangements cover four tiles of 9 cm², giving 36 cm² each.",
+      "rubric": [
+        "The row measures 12 cm by 3 cm, so its perimeter is 30 cm.",
+        "The square has side 6 cm and perimeter 24 cm.",
+        "The perimeter decreases by 30 − 24 = 6 cm.",
+        "Both arrangements cover four tiles of 9 cm², giving 36 cm² each."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A runner completes three laps of a 50 m by 30 m rectangle. Another runner completes four laps of a square of side 28 m. Who travels farther and by how much?",
+      "solution": "One rectangular lap is 2 × (50 + 30) = 160 m. Three such laps total 480 m. One square lap is 4 × 28 = 112 m, so four total 448 m. The first runner travels 480 − 448 = 32 m farther.",
+      "rubric": [
+        "One rectangular lap is 2 × (50 + 30) = 160 m.",
+        "Three such laps total 480 m.",
+        "One square lap is 4 × 28 = 112 m, so four total 448 m.",
+        "The first runner travels 480 − 448 = 32 m farther."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A rectangle 9 cm by 5 cm is enlarged by doubling each side. Compare the new and original perimeters and areas.",
+      "solution": "The original perimeter is 28 cm and area is 45 cm². The new sides are 18 cm and 10 cm. The new perimeter is 56 cm, twice the original. The new area is 180 cm², four times the original.",
+      "rubric": [
+        "The original perimeter is 28 cm and area is 45 cm².",
+        "The new sides are 18 cm and 10 cm.",
+        "The new perimeter is 56 cm, twice the original.",
+        "The new area is 180 cm², four times the original."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A rectangular 10 m by 6 m lawn has a 2 m wide strip added along one full 10 m side. Find the extra area, new total area and change in perimeter.",
+      "solution": "The strip covers 10 × 2 = 20 m². The new lawn measures 10 m by 8 m and covers 80 m². The old perimeter was 2 × (10 + 6) = 32 m. The new perimeter is 36 m, an increase of 4 m.",
+      "rubric": [
+        "The strip covers 10 × 2 = 20 m².",
+        "The new lawn measures 10 m by 8 m and covers 80 m².",
+        "The old perimeter was 2 × (10 + 6) = 32 m.",
+        "The new perimeter is 36 m, an increase of 4 m."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A square courtyard has side 9 m. A square pond of side 3 m lies in the centre. Find the area left for paving, the number of 1 m² tiles needed without waste and the total length of edging around both boundaries.",
+      "solution": "The courtyard covers 81 m² and the pond covers 9 m². The paving covers 81 − 9 = 72 m². At 1 m² per tile, 72 tiles are needed. The outer edge is 36 m and the pond edge is 12 m, giving 48 m altogether.",
+      "rubric": [
+        "The courtyard covers 81 m² and the pond covers 9 m².",
+        "The paving covers 81 − 9 = 72 m².",
+        "At 1 m² per tile, 72 tiles are needed.",
+        "The outer edge is 36 m and the pond edge is 12 m, giving 48 m altogether."
+      ]
+    }
+  ]
+}

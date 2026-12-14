@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which unit measures area?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Square metre"
+        },
+        {
+          "id": "B",
+          "text": "Metre"
+        },
+        {
+          "id": "C",
+          "text": "Kilometre"
+        },
+        {
+          "id": "D",
+          "text": "Centimetre"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Area counts unit squares, so a square metre is an area unit.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "A square has side 7 cm. Find its perimeter.",
+      "options": [
+        {
+          "id": "A",
+          "text": "49 cm"
+        },
+        {
+          "id": "B",
+          "text": "28 cm"
+        },
+        {
+          "id": "C",
+          "text": "14 cm"
+        },
+        {
+          "id": "D",
+          "text": "21 cm"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Its four sides total 4 × 7 = 28 cm.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "How many 1 cm squares cover an 8 cm by 3 cm rectangle exactly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "22"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Three rows of eight squares give 24 squares.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "A triangular park has sides 13 m, 14 m and 15 m. How far is one lap along its boundary?",
+      "options": [
+        {
+          "id": "A",
+          "text": "41 m"
+        },
+        {
+          "id": "B",
+          "text": "42 m"
+        },
+        {
+          "id": "C",
+          "text": "43 m"
+        },
+        {
+          "id": "D",
+          "text": "84 m"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Add the three lengths to get 13 + 14 + 15 = 42 m.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "A rectangle has perimeter 38 cm and length 12 cm. Find its width.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14 cm"
+        },
+        {
+          "id": "B",
+          "text": "26 cm"
+        },
+        {
+          "id": "C",
+          "text": "7 cm"
+        },
+        {
+          "id": "D",
+          "text": "19 cm"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Half the perimeter is 19 cm. Subtract the length of 12 cm to get 7 cm.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "A 48 m² rectangular floor is 6 m wide. How long is it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9 m"
+        },
+        {
+          "id": "B",
+          "text": "42 m"
+        },
+        {
+          "id": "C",
+          "text": "8 m"
+        },
+        {
+          "id": "D",
+          "text": "12 m"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Length equals area divided by width, so 48 ÷ 6 = 8 m.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "A square garden has perimeter 36 m. Find its area.",
+      "options": [
+        {
+          "id": "A",
+          "text": "64 m²"
+        },
+        {
+          "id": "B",
+          "text": "144 m²"
+        },
+        {
+          "id": "C",
+          "text": "81 m²"
+        },
+        {
+          "id": "D",
+          "text": "36 m²"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Each side is 36 ÷ 4 = 9 m. The area is 9 × 9 = 81 m².",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "Two squares of side 6 cm are joined along one entire side without overlap. What is the outer perimeter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "48 cm"
+        },
+        {
+          "id": "B",
+          "text": "24 cm"
+        },
+        {
+          "id": "C",
+          "text": "42 cm"
+        },
+        {
+          "id": "D",
+          "text": "36 cm"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The joined shape is a 12 cm by 6 cm rectangle, with perimeter 2 × (12 + 6) = 36 cm.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A 2 m wide path runs inside all four edges of a 14 m by 10 m rectangular garden. What is the area of the path?",
+      "options": [
+        {
+          "id": "A",
+          "text": "80 m²"
+        },
+        {
+          "id": "B",
+          "text": "56 m²"
+        },
+        {
+          "id": "C",
+          "text": "60 m²"
+        },
+        {
+          "id": "D",
+          "text": "44 m²"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The centre measures 10 m by 6 m. Subtract its 60 m² from 140 m² to get 80 m².",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "A wire forms a rectangle 15 cm by 9 cm. It is reshaped into a square without changing length. How much larger is the square’s area?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 cm²"
+        },
+        {
+          "id": "B",
+          "text": "15 cm²"
+        },
+        {
+          "id": "C",
+          "text": "6 cm²"
+        },
+        {
+          "id": "D",
+          "text": "9 cm²"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The wire measures 48 cm, so the square has side 12 cm. The areas differ by 144 − 135 = 9 cm².",
+      "difficulty": "Hard"
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 "use client";
+import { supabase } from "@/lib/supabase";
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
@@ -49,16 +50,9 @@ export function Sidebar() {
   const [isAdmin, setIsAdmin] = useState(false);
 
   useEffect(() => {
-    if (typeof window !== "undefined") {
-      const storedName = localStorage.getItem("last_sathi_teacher_name");
-      const isMockAdmin = localStorage.getItem("is_admin_user") === "true" || 
-                          (storedName && (
-                            storedName.toLowerCase().includes("admin") || 
-                            storedName.toLowerCase().includes("founder")
-                          )) ||
-                          window.location.hostname === "localhost";
-      setIsAdmin(!!isMockAdmin);
-    }
+    supabase?.auth.getUser().then(({data: {user}}) => {
+      setIsAdmin(["SUPER_ADMIN", "ADMIN"].includes(user?.app_metadata?.role));
+    });
   }, []);
 
   const navItems = isAdmin ? [...coreNavItems, ...adminNavItems] : coreNavItems;

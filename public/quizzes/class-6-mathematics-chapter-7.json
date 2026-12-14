@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Three pieces of a cake cut into eight equal pieces are eaten. What fraction is eaten?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/8"
+        },
+        {
+          "id": "B",
+          "text": "5/8"
+        },
+        {
+          "id": "C",
+          "text": "3/5"
+        },
+        {
+          "id": "D",
+          "text": "8/3"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Three of the eight equal parts were eaten.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which is a unit fraction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/7"
+        },
+        {
+          "id": "B",
+          "text": "7/1"
+        },
+        {
+          "id": "C",
+          "text": "2/7"
+        },
+        {
+          "id": "D",
+          "text": "7/7"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A unit fraction has numerator 1.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which fraction is equivalent to 3/5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6/15"
+        },
+        {
+          "id": "B",
+          "text": "9/15"
+        },
+        {
+          "id": "C",
+          "text": "5/7"
+        },
+        {
+          "id": "D",
+          "text": "9/10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Multiply both 3 and 5 by 3 to get 9/15.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "Write 17/5 as a mixed number.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 and 2/5"
+        },
+        {
+          "id": "B",
+          "text": "4 and 2/5"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3/5"
+        },
+        {
+          "id": "D",
+          "text": "3 and 1/5"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "17 = 3 × 5 + 2, giving three wholes and two fifths.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "Which fraction is greatest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/3"
+        },
+        {
+          "id": "B",
+          "text": "5/6"
+        },
+        {
+          "id": "C",
+          "text": "7/12"
+        },
+        {
+          "id": "D",
+          "text": "3/4"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The fractions in descending order are 10/12, 9/12, 8/12 and 7/12. The greatest is 10/12 = 5/6.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "What is 3/8 + 1/4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4/8"
+        },
+        {
+          "id": "B",
+          "text": "7/8"
+        },
+        {
+          "id": "C",
+          "text": "5/8"
+        },
+        {
+          "id": "D",
+          "text": "4/12"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "One quarter equals 2/8. Adding 3/8 gives 5/8.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "A ribbon is 7/10 m long. If 1/5 m is cut off, how much remains?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/10 m"
+        },
+        {
+          "id": "B",
+          "text": "4/10 m"
+        },
+        {
+          "id": "C",
+          "text": "6/10 m"
+        },
+        {
+          "id": "D",
+          "text": "1/2 m"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Subtract 2/10 from 7/10 to get 5/10, equal to 1/2.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "A jug holds 2 litres when full. Maya pours in 3/4 litre and then 2/3 litre. How much more will fill the empty space if the jug started empty?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11/12 litre"
+        },
+        {
+          "id": "B",
+          "text": "1/12 litre"
+        },
+        {
+          "id": "C",
+          "text": "5/12 litre"
+        },
+        {
+          "id": "D",
+          "text": "7/12 litre"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The jug contains 9/12 + 8/12 = 17/12 litres. Its capacity is 24/12 litres, so 7/12 litre is needed.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A runner covers 2/5 of a route before breakfast and another 1/3 of the whole route later. What fraction remains?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/8"
+        },
+        {
+          "id": "B",
+          "text": "2/15"
+        },
+        {
+          "id": "C",
+          "text": "4/15"
+        },
+        {
+          "id": "D",
+          "text": "11/15"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The runner covers 6/15 + 5/15 = 11/15. Subtract from 15/15 to get 4/15.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "The interval from 1/2 to 1 is divided into four equal steps. Which number is three steps to the right of 1/2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/8"
+        },
+        {
+          "id": "B",
+          "text": "3/4"
+        },
+        {
+          "id": "C",
+          "text": "5/8"
+        },
+        {
+          "id": "D",
+          "text": "7/8"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Each step is 1/8. Starting at 4/8 and moving three steps gives 7/8.",
+      "difficulty": "Hard"
+    }
+  ]
+}

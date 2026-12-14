@@ -1,392 +1,754 @@
-[
-  {
-    "id": 1,
-    "question": "What are materials occurring in nature that humans use for survival or economic gain called?",
-    "options": [
-      "Synthetic materials",
-      "Natural resources",
-      "Capital assets",
-      "Human-made goods"
-    ],
-    "answer": 1,
-    "difficulty": "easy",
-    "rationale": "Foundational definition establishing that elements of nature become natural resources when utilized by humans for sustenance."
-  },
-  {
-    "id": 2,
-    "question": "Which of the following is an example of a renewable resource?",
-    "options": [
-      "Coal",
-      "Petroleum",
-      "Solar energy",
-      "Iron ore"
-    ],
-    "answer": 2,
-    "difficulty": "easy",
-    "rationale": "Solar energy is abundantly replenished naturally, distinguishing it from fossil fuels."
-  },
-  {
-    "id": 3,
-    "question": "Which natural resource is primarily used to produce timber for building furniture?",
-    "options": [
-      "Soil",
-      "Forests",
-      "Water",
-      "Sunlight"
-    ],
-    "answer": 1,
-    "difficulty": "easy",
-    "rationale": "Forests and trees exist independently in nature but become a material resource when harvested for wood."
-  },
-  {
-    "id": 4,
-    "question": "Resources that take millions of years to form and cannot be replaced once exhausted are known as:",
-    "options": [
-      "Biotic resources",
-      "Renewable resources",
-      "Non-renewable resources",
-      "Abiotic resources"
-    ],
-    "answer": 2,
-    "difficulty": "easy",
-    "rationale": "This tests the basic classification of resources based on their inability to regenerate within a human timescale."
-  },
-  {
-    "id": 5,
-    "question": "What does the term \"conservation\" mean regarding natural resources?",
-    "options": [
-      "Rapid extraction for profit",
-      "Careful management and protection to prevent depletion",
-      "Selling resources internationally",
-      "Creating artificial resources"
-    ],
-    "answer": 1,
-    "difficulty": "easy",
-    "rationale": "Defines the core ethical approach required to maintain resource availability for future generations."
-  },
-  {
-    "id": 6,
-    "question": "Which resource is considered absolutely essential for respiration in living beings?",
-    "options": [
-      "Breathable air",
-      "Soil",
-      "Gold",
-      "Timber"
-    ],
-    "answer": 0,
-    "difficulty": "easy",
-    "rationale": "Identifies air (oxygen) as a fundamental, life-sustaining natural resource derived from the atmosphere."
-  },
-  {
-    "id": 7,
-    "question": "The process of returning a damaged ecosystem to its original healthy state is called:",
-    "options": [
-      "Exploitation",
-      "Extraction",
-      "Restoration",
-      "Deforestation"
-    ],
-    "answer": 2,
-    "difficulty": "easy",
-    "rationale": "Assesses the basic understanding of nature's healing mechanisms, such as a forest recovering after a fire."
-  },
-  {
-    "id": 8,
-    "question": "Resources obtained from living organisms, such as plants and animals, are called:",
-    "options": [
-      "Abiotic resources",
-      "Mineral resources",
-      "Biotic resources",
-      "Energy resources"
-    ],
-    "answer": 2,
-    "difficulty": "easy",
-    "rationale": "Distinguishes biological (biotic) resources from non-living geological resources."
-  },
-  {
-    "id": 9,
-    "question": "Which of the following is utilized primarily as an energy resource?",
-    "options": [
-      "Marble",
-      "Cotton",
-      "Coal",
-      "Sand"
-    ],
-    "answer": 2,
-    "difficulty": "easy",
-    "rationale": "Coal powers buildings and production processes, serving as a cornerstone of modern energy."
-  },
-  {
-    "id": 10,
-    "question": "The uneven distribution of natural resources across the Earth is primarily caused by:",
-    "options": [
-      "Human population growth",
-      "Geological history, climate, and topography",
-      "Agricultural practices",
-      "Government laws"
-    ],
-    "answer": 1,
-    "difficulty": "easy",
-    "rationale": "Highlights that resource availability is dictated by diverse natural and geological factors."
-  },
-  {
-    "id": 11,
-    "question": "When does a natural element officially transition into a \"resource\" in economic terms?",
-    "options": [
-      "When it is discovered underground",
-      "When humans use it for sustenance or create new things from it",
-      "When animals utilize it",
-      "When it remains untouched"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Tests the conceptual shift from mere environmental existence to human economic utility."
-  },
-  {
-    "id": 12,
-    "question": "The overexploitation of groundwater in states like Punjab occurs specifically when:",
-    "options": [
-      "Farmers plant too many trees",
-      "The extraction rate exceeds the natural replenishment rate",
-      "Rainwater harvesting is overused",
-      "Rivers overflow"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Evaluates the understanding of sustainability equations; using a resource faster than nature restores it creates a deficit."
-  },
-  {
-    "id": 13,
-    "question": "Sustainable development is best described as an approach that:",
-    "options": [
-      "Stops all economic activities to save nature",
-      "Meets present needs without compromising the ability of future generations to meet theirs",
-      "Maximizes industrial growth",
-      "Relies solely on non-renewable resources"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Assesses the balance between immediate economic growth and long-term environmental protection."
-  },
-  {
-    "id": 14,
-    "question": "What is the primary difference between abiotic and biotic resources?",
-    "options": [
-      "Abiotic are living, biotic are non-living",
-      "Abiotic are derived from non-living things, while biotic come from the biosphere",
-      "Abiotic are always renewable",
-      "Abiotic exist only in water"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Differentiates the two major origins of resources within the environment."
-  },
-  {
-    "id": 15,
-    "question": "Why must a natural element be \"technologically accessible\" to be deemed a resource?",
-    "options": [
-      "Because resources are created in laboratories",
-      "Because if we lack the technology to extract it safely and affordably, it holds no practical utility",
-      "Because technology makes resources renewable",
-      "Because only computers use resources"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Explains that geographical existence (e.g., deep-ocean oil) is meaningless without the technological means to extract it."
-  },
-  {
-    "id": 16,
-    "question": "What does nature's principle of \"regeneration\" involve, beyond simple restoration?",
-    "options": [
-      "Destroying ecosystems for housing",
-      "Nature's ability to create new life and the optimal conditions for an ecosystem to thrive",
-      "Extracting fossil fuels",
-      "Producing synthetic materials"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Explores the advanced concept of nature actively fostering new cycles of life, not just repairing damage."
-  },
-  {
-    "id": 17,
-    "question": "Which statement best explains the \"zero-waste cycle\" observed in a natural forest?",
-    "options": [
-      "Humans clean the forest",
-      "A fallen tree decomposes, enriching the soil to help new plants grow seamlessly",
-      "Animals eat human waste",
-      "Forests do not produce dead leaves"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Illustrates ecological efficiency where every decaying element becomes a nutrient for the next cycle."
-  },
-  {
-    "id": 18,
-    "question": "How can citizens actively participate in the conservation of natural resources?",
-    "options": [
-      "By leaving taps running",
-      "By employing practices like rainwater harvesting, reducing waste, and recycling",
-      "By burning plastic",
-      "By cutting trees for immediate use"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Translates theoretical conservation into practical, everyday civic responsibilities."
-  },
-  {
-    "id": 19,
-    "question": "Unequal distribution of resources across the planet often directly leads to:",
-    "options": [
-      "Equal wealth globally",
-      "Complex trade patterns, international relations, and occasionally conflicts or resource wars",
-      "A decrease in global population",
-      "The automatic regeneration of minerals"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Connects geographical resource distribution to human geopolitical and economic relationships."
-  },
-  {
-    "id": 20,
-    "question": "Why might a society choose not to utilize a technologically accessible resource, demonstrating \"cultural acceptability\"?",
-    "options": [
-      "Because the resource is ugly",
-      "Because cultural or religious beliefs, such as protecting sacred groves, dictate that the resource should remain untouched",
-      "Because it is too cheap",
-      "Because it is synthetic"
-    ],
-    "answer": 1,
-    "difficulty": "medium",
-    "rationale": "Shows that economic extraction is sometimes halted by indigenous or cultural respect for nature."
-  },
-  {
-    "id": 21,
-    "question": "The \"Natural Resource Curse\" is a geopolitical paradox referring to situations where:",
-    "options": [
-      "Countries with abundant resources always become global superpowers",
-      "Regions rich in natural resources experience slower economic growth and poor governance due to elite exploitation",
-      "Renewable resources become toxic",
-      "Solar energy depletes rapidly"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Analyzes the socioeconomic vulnerability of resource-rich nations failing to develop value-added industries."
-  },
-  {
-    "id": 22,
-    "question": "How do \"ecosystem functions\" differ conceptually from \"ecosystem services\"?",
-    "options": [
-      "They are identical",
-      "Functions are nature's inherent biological processes, while services are the specific, measurable benefits humans derive from those processes",
-      "Services are government-provided",
-      "Functions apply only to rocks"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Differentiates the biological reality (a forest filtering water) from the human economic benefit (clean drinking water)."
-  },
-  {
-    "id": 23,
-    "question": "Which of the following actions best demonstrates the concept of \"stewardship\" regarding natural resources?",
-    "options": [
-      "Extracting coal rapidly for immediate GDP spikes",
-      "Balancing short-term economic gains with long-term sustainability by respecting nature's regenerative limits",
-      "Ignoring traditional knowledge",
-      "Monopolizing water resources"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Applies the ethical framework of stewardship, emphasizing responsible, forward-thinking resource management."
-  },
-  {
-    "id": 24,
-    "question": "The International Solar Alliance (ISA), launched by India and France in 2015, primarily aims to:",
-    "options": [
-      "Share petroleum reserves",
-      "Harness solar power collectively among sunshine-rich developing nations to promote affordable renewable energy",
-      "Build nuclear reactors",
-      "Ban coal mining"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Connects natural resource management to modern international climate coalitions and energy transitions."
-  },
-  {
-    "id": 25,
-    "question": "Why is the rapid melting of Himalayan glaciers a critical concern for the management of otherwise renewable resources?",
-    "options": [
-      "It makes the weather too cold",
-      "It disrupts the natural, long-term rhythm of river replenishment, eventually threatening downstream water availability",
-      "It creates too much hydroelectric power",
-      "It turns water into a non-renewable fossil fuel"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Evaluates the cascading effects of climate change on the delicate cycles that make resources renewable."
-  },
-  {
-    "id": 26,
-    "question": "Vrikshayurveda, an ancient Indian text, highlights early indigenous understanding of resource management by focusing on:",
-    "options": [
-      "The mining of precious metals",
-      "The botanical science of studying and caring for plants, specific soil types, and seed collection",
-      "The extraction of petroleum",
-      "Building large dams"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Integrates India's cultural heritage and traditional knowledge systems into modern scientific resource care."
-  },
-  {
-    "id": 27,
-    "question": "The shift from relying purely on natural elements to creating a dense \"built environment\" often disrupts:",
-    "options": [
-      "The creation of synthetic materials",
-      "Nature's restorative zero-waste cycle, leading to long-term pollution and habitat loss",
-      "The amount of sunlight reaching the earth",
-      "The Earth's magnetic field"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Analyzes the environmental cost of urbanization and human intervention on natural ecosystems."
-  },
-  {
-    "id": 28,
-    "question": "How does the concept of the \"Fairness Challenge\" apply to the distribution of natural resources within a society?",
-    "options": [
-      "It means all countries should have equal coal",
-      "It highlights that access to basic resources like clean air and drinking water is often unequal, disproportionately harming vulnerable populations",
-      "It dictates equal pricing for electricity",
-      "It refers to fair trade"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Explores the intersection of sociology and geography, showing how pollution and scarcity affect the poor worst."
-  },
-  {
-    "id": 29,
-    "question": "If a developing nation possesses vast reserves of a non-renewable mineral, what is the most sustainable macroeconomic strategy?",
-    "options": [
-      "Rapid extraction to maximize current political popularity",
-      "Heavy reliance on this single resource for all national income",
-      "Utilizing the resource judiciously while investing revenue heavily into renewable alternatives and human capital",
-      "Stopping all extraction"
-    ],
-    "answer": 2,
-    "difficulty": "hard",
-    "rationale": "Synthesizes resource management with economic planning to prevent the resource curse and ensure longevity."
-  },
-  {
-    "id": 30,
-    "question": "Which combination of factors interacting has most directly accelerated the depletion of renewable forest resources globally?",
-    "options": [
-      "Traditional farming and rainwater harvesting",
-      "Fossil fuel-driven industrialization combined with aggressive land clearing for mass agriculture",
-      "The creation of sacred groves",
-      "The use of solar panels"
-    ],
-    "answer": 1,
-    "difficulty": "hard",
-    "rationale": "Assesses the multifaceted human activities driving climate change and outstripping natural regeneration rates."
-  }
-]
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What are materials occurring in nature that humans use for survival or economic gain called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Capital assets"
+        },
+        {
+          "id": "B",
+          "text": "Human-made goods"
+        },
+        {
+          "id": "C",
+          "text": "Natural resources"
+        },
+        {
+          "id": "D",
+          "text": "Synthetic materials"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "C",
+      "explanation": "Foundational definition establishing that elements of nature become natural resources when utilized by humans for sustenance."
+    },
+    {
+      "id": "2",
+      "question": "Which of the following is an example of a renewable resource?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iron ore"
+        },
+        {
+          "id": "B",
+          "text": "Petroleum"
+        },
+        {
+          "id": "C",
+          "text": "Solar energy"
+        },
+        {
+          "id": "D",
+          "text": "Coal"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "C",
+      "explanation": "Solar energy is abundantly replenished naturally, distinguishing it from fossil fuels."
+    },
+    {
+      "id": "3",
+      "question": "Which natural resource is primarily used to produce timber for building furniture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Forests"
+        },
+        {
+          "id": "B",
+          "text": "Soil"
+        },
+        {
+          "id": "C",
+          "text": "Water"
+        },
+        {
+          "id": "D",
+          "text": "Sunlight"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "A",
+      "explanation": "Forests and trees exist independently in nature but become a material resource when harvested for wood."
+    },
+    {
+      "id": "4",
+      "question": "Resources that take millions of years to form and cannot be replaced once exhausted are known as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non-renewable resources"
+        },
+        {
+          "id": "B",
+          "text": "Renewable resources"
+        },
+        {
+          "id": "C",
+          "text": "Biotic resources"
+        },
+        {
+          "id": "D",
+          "text": "Abiotic resources"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "A",
+      "explanation": "This tests the basic classification of resources based on their inability to regenerate within a human timescale."
+    },
+    {
+      "id": "5",
+      "question": "What does the term \"conservation\" mean regarding natural resources?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rapid extraction for profit"
+        },
+        {
+          "id": "B",
+          "text": "Selling resources internationally"
+        },
+        {
+          "id": "C",
+          "text": "Creating artificial resources"
+        },
+        {
+          "id": "D",
+          "text": "Careful management and protection to prevent depletion"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "D",
+      "explanation": "Defines the core ethical approach required to maintain resource availability for future generations."
+    },
+    {
+      "id": "6",
+      "question": "Which resource is considered absolutely essential for respiration in living beings?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Timber"
+        },
+        {
+          "id": "B",
+          "text": "Soil"
+        },
+        {
+          "id": "C",
+          "text": "Gold"
+        },
+        {
+          "id": "D",
+          "text": "Breathable air"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "D",
+      "explanation": "Identifies air (oxygen) as a fundamental, life-sustaining natural resource derived from the atmosphere."
+    },
+    {
+      "id": "7",
+      "question": "The process of returning a damaged ecosystem to its original healthy state is called:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deforestation"
+        },
+        {
+          "id": "B",
+          "text": "Extraction"
+        },
+        {
+          "id": "C",
+          "text": "Exploitation"
+        },
+        {
+          "id": "D",
+          "text": "Restoration"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "D",
+      "explanation": "Assesses the basic understanding of nature's healing mechanisms, such as a forest recovering after a fire."
+    },
+    {
+      "id": "8",
+      "question": "Resources obtained from living organisms, such as plants and animals, are called:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Energy resources"
+        },
+        {
+          "id": "B",
+          "text": "Abiotic resources"
+        },
+        {
+          "id": "C",
+          "text": "Mineral resources"
+        },
+        {
+          "id": "D",
+          "text": "Biotic resources"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "D",
+      "explanation": "Distinguishes biological (biotic) resources from non-living geological resources."
+    },
+    {
+      "id": "9",
+      "question": "Which of the following is utilized primarily as an energy resource?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Marble"
+        },
+        {
+          "id": "B",
+          "text": "Sand"
+        },
+        {
+          "id": "C",
+          "text": "Coal"
+        },
+        {
+          "id": "D",
+          "text": "Cotton"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "C",
+      "explanation": "Coal powers buildings and production processes, serving as a cornerstone of modern energy."
+    },
+    {
+      "id": "10",
+      "question": "The uneven distribution of natural resources across the Earth is primarily caused by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Government laws"
+        },
+        {
+          "id": "B",
+          "text": "Geological history, climate, and topography"
+        },
+        {
+          "id": "C",
+          "text": "Human population growth"
+        },
+        {
+          "id": "D",
+          "text": "Agricultural practices"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "B",
+      "explanation": "Highlights that resource availability is dictated by diverse natural and geological factors."
+    },
+    {
+      "id": "11",
+      "question": "When does a natural element officially transition into a \"resource\" in economic terms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "When animals utilize it"
+        },
+        {
+          "id": "B",
+          "text": "When it is discovered underground"
+        },
+        {
+          "id": "C",
+          "text": "When humans use it for sustenance or create new things from it"
+        },
+        {
+          "id": "D",
+          "text": "When it remains untouched"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "C",
+      "explanation": "Tests the conceptual shift from mere environmental existence to human economic utility."
+    },
+    {
+      "id": "12",
+      "question": "The overexploitation of groundwater in states like Punjab occurs specifically when:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Farmers plant too many trees"
+        },
+        {
+          "id": "B",
+          "text": "Rainwater harvesting is overused"
+        },
+        {
+          "id": "C",
+          "text": "The extraction rate exceeds the natural replenishment rate"
+        },
+        {
+          "id": "D",
+          "text": "Rivers overflow"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "C",
+      "explanation": "Evaluates the understanding of sustainability equations; using a resource faster than nature restores it creates a deficit."
+    },
+    {
+      "id": "13",
+      "question": "Sustainable development is best described as an approach that:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meets present needs without compromising the ability of future generations to meet theirs"
+        },
+        {
+          "id": "B",
+          "text": "Maximizes industrial growth"
+        },
+        {
+          "id": "C",
+          "text": "Relies solely on non-renewable resources"
+        },
+        {
+          "id": "D",
+          "text": "Stops all economic activities to save nature"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "A",
+      "explanation": "Assesses the balance between immediate economic growth and long-term environmental protection."
+    },
+    {
+      "id": "14",
+      "question": "What is the primary difference between abiotic and biotic resources?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Abiotic are living, biotic are non-living"
+        },
+        {
+          "id": "B",
+          "text": "Abiotic exist only in water"
+        },
+        {
+          "id": "C",
+          "text": "Abiotic are derived from non-living things, while biotic come from the biosphere"
+        },
+        {
+          "id": "D",
+          "text": "Abiotic are always renewable"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "C",
+      "explanation": "Differentiates the two major origins of resources within the environment."
+    },
+    {
+      "id": "15",
+      "question": "Why must a natural element be \"technologically accessible\" to be deemed a resource?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because only computers use resources"
+        },
+        {
+          "id": "B",
+          "text": "Because technology makes resources renewable"
+        },
+        {
+          "id": "C",
+          "text": "Because if we lack the technology to extract it safely and affordably, it holds no practical utility"
+        },
+        {
+          "id": "D",
+          "text": "Because resources are created in laboratories"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "C",
+      "explanation": "Explains that geographical existence (e.g., deep-ocean oil) is meaningless without the technological means to extract it."
+    },
+    {
+      "id": "16",
+      "question": "What does nature's principle of \"regeneration\" involve, beyond simple restoration?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nature's ability to create new life and the optimal conditions for an ecosystem to thrive"
+        },
+        {
+          "id": "B",
+          "text": "Destroying ecosystems for housing"
+        },
+        {
+          "id": "C",
+          "text": "Extracting fossil fuels"
+        },
+        {
+          "id": "D",
+          "text": "Producing synthetic materials"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "A",
+      "explanation": "Explores the advanced concept of nature actively fostering new cycles of life, not just repairing damage."
+    },
+    {
+      "id": "17",
+      "question": "Which statement best explains the \"zero-waste cycle\" observed in a natural forest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Animals eat human waste"
+        },
+        {
+          "id": "B",
+          "text": "Humans clean the forest"
+        },
+        {
+          "id": "C",
+          "text": "Forests do not produce dead leaves"
+        },
+        {
+          "id": "D",
+          "text": "A fallen tree decomposes, enriching the soil to help new plants grow seamlessly"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "D",
+      "explanation": "Illustrates ecological efficiency where every decaying element becomes a nutrient for the next cycle."
+    },
+    {
+      "id": "18",
+      "question": "How can citizens actively participate in the conservation of natural resources?",
+      "options": [
+        {
+          "id": "A",
+          "text": "By cutting trees for immediate use"
+        },
+        {
+          "id": "B",
+          "text": "By employing practices like rainwater harvesting, reducing waste, and recycling"
+        },
+        {
+          "id": "C",
+          "text": "By burning plastic"
+        },
+        {
+          "id": "D",
+          "text": "By leaving taps running"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "B",
+      "explanation": "Translates theoretical conservation into practical, everyday civic responsibilities."
+    },
+    {
+      "id": "19",
+      "question": "Unequal distribution of resources across the planet often directly leads to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A decrease in global population"
+        },
+        {
+          "id": "B",
+          "text": "The automatic regeneration of minerals"
+        },
+        {
+          "id": "C",
+          "text": "Complex trade patterns, international relations, and occasionally conflicts or resource wars"
+        },
+        {
+          "id": "D",
+          "text": "Equal wealth globally"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "C",
+      "explanation": "Connects geographical resource distribution to human geopolitical and economic relationships."
+    },
+    {
+      "id": "20",
+      "question": "Why might a society choose not to utilize a technologically accessible resource, demonstrating \"cultural acceptability\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because it is synthetic"
+        },
+        {
+          "id": "B",
+          "text": "Because it is too cheap"
+        },
+        {
+          "id": "C",
+          "text": "Because the resource is ugly"
+        },
+        {
+          "id": "D",
+          "text": "Because cultural or religious beliefs, such as protecting sacred groves, dictate that the resource should remain untouched"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "D",
+      "explanation": "Shows that economic extraction is sometimes halted by indigenous or cultural respect for nature."
+    },
+    {
+      "id": "21",
+      "question": "The \"Natural Resource Curse\" is a geopolitical paradox referring to situations where:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Regions rich in natural resources experience slower economic growth and poor governance due to elite exploitation"
+        },
+        {
+          "id": "B",
+          "text": "Countries with abundant resources always become global superpowers"
+        },
+        {
+          "id": "C",
+          "text": "Solar energy depletes rapidly"
+        },
+        {
+          "id": "D",
+          "text": "Renewable resources become toxic"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "A",
+      "explanation": "Analyzes the socioeconomic vulnerability of resource-rich nations failing to develop value-added industries."
+    },
+    {
+      "id": "22",
+      "question": "How do \"ecosystem functions\" differ conceptually from \"ecosystem services\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Functions are nature's inherent biological processes, while services are the specific, measurable benefits humans derive from those processes"
+        },
+        {
+          "id": "B",
+          "text": "Functions apply only to rocks"
+        },
+        {
+          "id": "C",
+          "text": "Services are government-provided"
+        },
+        {
+          "id": "D",
+          "text": "They are identical"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "A",
+      "explanation": "Differentiates the biological reality (a forest filtering water) from the human economic benefit (clean drinking water)."
+    },
+    {
+      "id": "23",
+      "question": "Which of the following actions best demonstrates the concept of \"stewardship\" regarding natural resources?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Extracting coal rapidly for immediate GDP spikes"
+        },
+        {
+          "id": "B",
+          "text": "Ignoring traditional knowledge"
+        },
+        {
+          "id": "C",
+          "text": "Monopolizing water resources"
+        },
+        {
+          "id": "D",
+          "text": "Balancing short-term economic gains with long-term sustainability by respecting nature's regenerative limits"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "D",
+      "explanation": "Applies the ethical framework of stewardship, emphasizing responsible, forward-thinking resource management."
+    },
+    {
+      "id": "24",
+      "question": "The International Solar Alliance (ISA), launched by India and France in 2015, primarily aims to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Harness solar power collectively among sunshine-rich developing nations to promote affordable renewable energy"
+        },
+        {
+          "id": "B",
+          "text": "Build nuclear reactors"
+        },
+        {
+          "id": "C",
+          "text": "Ban coal mining"
+        },
+        {
+          "id": "D",
+          "text": "Share petroleum reserves"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "A",
+      "explanation": "Connects natural resource management to modern international climate coalitions and energy transitions."
+    },
+    {
+      "id": "25",
+      "question": "Why is the rapid melting of Himalayan glaciers a critical concern for the management of otherwise renewable resources?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It turns water into a non-renewable fossil fuel"
+        },
+        {
+          "id": "B",
+          "text": "It disrupts the natural, long-term rhythm of river replenishment, eventually threatening downstream water availability"
+        },
+        {
+          "id": "C",
+          "text": "It creates too much hydroelectric power"
+        },
+        {
+          "id": "D",
+          "text": "It makes the weather too cold"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "B",
+      "explanation": "Evaluates the cascading effects of climate change on the delicate cycles that make resources renewable."
+    },
+    {
+      "id": "26",
+      "question": "Vrikshayurveda, an ancient Indian text, highlights early indigenous understanding of resource management by focusing on:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The mining of precious metals"
+        },
+        {
+          "id": "B",
+          "text": "The botanical science of studying and caring for plants, specific soil types, and seed collection"
+        },
+        {
+          "id": "C",
+          "text": "Building large dams"
+        },
+        {
+          "id": "D",
+          "text": "The extraction of petroleum"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "B",
+      "explanation": "Integrates India's cultural heritage and traditional knowledge systems into modern scientific resource care."
+    },
+    {
+      "id": "27",
+      "question": "The shift from relying purely on natural elements to creating a dense \"built environment\" often disrupts:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The creation of synthetic materials"
+        },
+        {
+          "id": "B",
+          "text": "The amount of sunlight reaching the earth"
+        },
+        {
+          "id": "C",
+          "text": "Nature's restorative zero-waste cycle, leading to long-term pollution and habitat loss"
+        },
+        {
+          "id": "D",
+          "text": "The Earth's magnetic field"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "C",
+      "explanation": "Analyzes the environmental cost of urbanization and human intervention on natural ecosystems."
+    },
+    {
+      "id": "28",
+      "question": "How does the concept of the \"Fairness Challenge\" apply to the distribution of natural resources within a society?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It means all countries should have equal coal"
+        },
+        {
+          "id": "B",
+          "text": "It dictates equal pricing for electricity"
+        },
+        {
+          "id": "C",
+          "text": "It refers to fair trade"
+        },
+        {
+          "id": "D",
+          "text": "It highlights that access to basic resources like clean air and drinking water is often unequal, disproportionately harming vulnerable populations"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "D",
+      "explanation": "Explores the intersection of sociology and geography, showing how pollution and scarcity affect the poor worst."
+    },
+    {
+      "id": "29",
+      "question": "If a developing nation possesses vast reserves of a non-renewable mineral, what is the most sustainable macroeconomic strategy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rapid extraction to maximize current political popularity"
+        },
+        {
+          "id": "B",
+          "text": "Utilizing the resource judiciously while investing revenue heavily into renewable alternatives and human capital"
+        },
+        {
+          "id": "C",
+          "text": "Stopping all extraction"
+        },
+        {
+          "id": "D",
+          "text": "Heavy reliance on this single resource for all national income"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "B",
+      "explanation": "Synthesizes resource management with economic planning to prevent the resource curse and ensure longevity."
+    },
+    {
+      "id": "30",
+      "question": "Which combination of factors interacting has most directly accelerated the depletion of renewable forest resources globally?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The use of solar panels"
+        },
+        {
+          "id": "B",
+          "text": "Traditional farming and rainwater harvesting"
+        },
+        {
+          "id": "C",
+          "text": "The creation of sacred groves"
+        },
+        {
+          "id": "D",
+          "text": "Fossil fuel-driven industrialization combined with aggressive land clearing for mass agriculture"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "D",
+      "explanation": "Assesses the multifaceted human activities driving climate change and outstripping natural regeneration rates."
+    }
+  ]
+}

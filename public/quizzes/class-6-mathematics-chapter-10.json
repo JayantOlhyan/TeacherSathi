@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which integer represents 6 metres below sea level?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "−1"
+        },
+        {
+          "id": "D",
+          "text": "−6"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Sea level is zero. Moving six metres below it gives −6.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which number is greatest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−5"
+        },
+        {
+          "id": "B",
+          "text": "−2"
+        },
+        {
+          "id": "C",
+          "text": "−9"
+        },
+        {
+          "id": "D",
+          "text": "−11"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Of these negative numbers, −2 lies farthest to the right on the number line.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "What is the opposite of −13?",
+      "options": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "−13"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The opposite is equally far from zero on the other side, giving 13.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "The temperature is −4°C and rises by 9°C. What is the new temperature?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5°C"
+        },
+        {
+          "id": "B",
+          "text": "−5°C"
+        },
+        {
+          "id": "C",
+          "text": "13°C"
+        },
+        {
+          "id": "D",
+          "text": "−13°C"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Move 9 units right from −4 to reach 5.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "How many unit steps separate −7 and 3 on a number line?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−4"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "It takes 7 steps to reach zero and 3 more to reach 3.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "A lift starts at level 2 and goes down 6 levels. The ground floor is 0. Where does it stop?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−3"
+        },
+        {
+          "id": "B",
+          "text": "−4"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Moving down 6 from 2 gives 2 − 6 = −4.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "What is −8 − (−3)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "−11"
+        },
+        {
+          "id": "C",
+          "text": "−5"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Subtracting −3 moves three steps to the right from −8, giving −5.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "At noon a town is at 3°C. It gets 11°C colder, then 4°C warmer and finally 2°C colder. What is the final temperature?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−10°C"
+        },
+        {
+          "id": "B",
+          "text": "6°C"
+        },
+        {
+          "id": "C",
+          "text": "−4°C"
+        },
+        {
+          "id": "D",
+          "text": "−6°C"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The readings are 3 − 11 = −8, then −8 + 4 = −4 and finally −4 − 2 = −6°C.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "An integer is 7 units away from −2 and lies to the left of zero. What is the integer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "−5"
+        },
+        {
+          "id": "D",
+          "text": "−9"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Moving 7 units from −2 gives either −9 or 5. Only −9 lies left of zero.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "What is the sum of all integers from −7 to 5, including both endpoints?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "−2"
+        },
+        {
+          "id": "C",
+          "text": "−13"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Each pair from −5 and 5 down to −1 and 1 cancels. Zero contributes nothing, leaving −7 − 6 = −13.",
+      "difficulty": "Hard"
+    }
+  ]
+}

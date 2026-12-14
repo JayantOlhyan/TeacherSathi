@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Organise observations into a frequency table and interpret a bar graph using its scale.",
+    "revision": [
+      "A frequency counts how often a value or category occurs.",
+      "A tally group of five has four upright strokes crossed by the fifth.",
+      "A pictograph key tells the value of one symbol.",
+      "Bar graphs use equal-width bars and a consistent numerical scale."
+    ],
+    "misconception": "The tallest bar shows the largest frequency. Its value depends on the scale, so count units before comparing bars.",
+    "activity": "Ask each pupil to choose one favourite game. Tally votes by game, check the total against attendance, then draw a labelled bar graph.",
+    "example": "A class chose 12 votes for cricket, 8 for kho-kho and 6 for football. If each grid interval is 2 votes, how tall are the bars?",
+    "steps": [
+      "Label the categories and mark the vertical axis 0, 2, 4, 6, 8, 10, 12.",
+      "Divide each count by 2 to get 6, 4 and 3 intervals.",
+      "Check that the bars represent 12 + 8 + 6 = 26 votes."
+    ],
+    "exit": "A bar rises five intervals on a scale of 3 books per interval. How many books does it show?",
+    "answer": "5 × 3 = 15 books."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "The colours chosen by five pupils are red, blue, red, green and red. Find the frequency of red and the total number of choices.",
+      "solution": "Red appears three times. All five entries count, giving five choices.",
+      "rubric": [
+        "Count three red entries",
+        "Find total five"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "A tally row has three complete groups of five and two extra strokes. How many items does it show?",
+      "solution": "Three groups represent 3 × 5 = 15. The two extra strokes give 17.",
+      "rubric": [
+        "Count complete groups",
+        "Add two to get 17"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "A pictograph uses one circle for 6 trees. How many trees do four circles and a half-circle represent together?",
+      "solution": "Four circles give 24 trees. Half a circle adds 3, giving 27 trees.",
+      "rubric": [
+        "Find 24",
+        "Interpret half and total 27"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "A bar graph has marks 0, 5, 10, 15 and 20. What is the scale per interval and how many intervals show 15 pupils?",
+      "solution": "Each interval means 5 pupils. A count of 15 uses 15 ÷ 5 = 3 intervals.",
+      "rubric": [
+        "Read scale 5",
+        "Calculate three intervals"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A fruit stall sold 18 apples and 11 oranges. How many fruits were sold altogether and how many more apples than oranges?",
+      "solution": "The total is 18 + 11 = 29. The difference is 18 − 11 = 7.",
+      "rubric": [
+        "Find total 29",
+        "Find difference 7"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Book loans on Monday, Tuesday and Wednesday were 14, 19 and 19. Which days shared the highest count and what was it?",
+      "solution": "Tuesday and Wednesday both recorded 19 loans. This exceeds Monday’s 14.",
+      "rubric": [
+        "Name both days",
+        "Give 19"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "A class has 32 pupils. Each chose one of two games. If 14 chose chess, how many chose carrom? Check the total.",
+      "solution": "32 − 14 = 18 chose carrom. The check is 14 + 18 = 32.",
+      "rubric": [
+        "Find 18",
+        "Check total"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "A chart shows six stars for 30 prizes. How many prizes does each star represent and how many would two stars represent?",
+      "solution": "Each star represents 30 ÷ 6 = 5 prizes. Two represent 10.",
+      "rubric": [
+        "Determine key 5",
+        "Compute 10"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Name the two axes you would label on a vertical bar graph of numbers of pupils travelling by bus, foot or bicycle.",
+      "solution": "The horizontal axis lists travel modes. The vertical axis shows the number of pupils.",
+      "rubric": [
+        "Name category axis",
+        "Name frequency axis"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "A tally of lunch choices gives rice 9, roti 7 and idli 4. What is the least frequent choice and how far below the most frequent is it?",
+      "solution": "Idli has the fewest votes. Rice has the most, so the gap is 9 − 4 = 5.",
+      "rubric": [
+        "Identify idli",
+        "Find gap five"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Organise these goals per match into a frequency table and check its total. The data are 2, 1, 0, 2, 3, 1, 2, 0.",
+      "solution": "The categories are 0, 1, 2 and 3 goals. Their frequencies are 2, 2, 3 and 1. The sum 2 + 2 + 3 + 1 = 8 matches the eight matches.",
+      "rubric": [
+        "Include zero through three",
+        "Record four frequencies",
+        "Check total eight"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A pictograph uses one leaf for 4 plants. Specify the symbols needed for gardens with 16, 10 and 6 plants. Half-symbols are allowed.",
+      "solution": "16 ÷ 4 = 4 leaves. The second needs 2½ leaves because 10 = 8 + 2. The third needs 1½ leaves because 6 = 4 + 2.",
+      "rubric": [
+        "Represent 16",
+        "Represent 10",
+        "Represent 6"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A bar graph uses 1 cm for 5 notebooks. Two bars are 4 cm and 7 cm high. Find the two counts and their difference.",
+      "solution": "The bars represent 4 × 5 = 20 and 7 × 5 = 35 notebooks. The gap is 35 − 20 = 15 notebooks.",
+      "rubric": [
+        "Convert 4 cm",
+        "Convert 7 cm",
+        "Compute difference"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A club recorded 13 votes for art, 9 for music and an unknown number for drama. Each of 36 members voted once. Find drama votes, rank the clubs by votes and check the total.",
+      "solution": "Drama received 36 − 13 − 9 = 14 votes. The descending order is drama, art, music. The total is 14 + 13 + 9 = 36.",
+      "rubric": [
+        "Find 14",
+        "Rank all choices",
+        "Verify 36"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A bookshop sold 28, 32 and 40 books on three days. Choose a scale of 4 or 10 books per symbol so every count uses whole symbols. Explain and give all symbol counts.",
+      "solution": "Choose 4 books per symbol. Ten does not divide 28 or 32 exactly. The symbol counts are 7, 8 and 10.",
+      "rubric": [
+        "Choose 4",
+        "Explain rejection of 10",
+        "Find all symbol counts"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A school records 22 walkers, 17 bus users and 11 cyclists, counting each child once. A pupil says exactly half the children walk. Check the claim.",
+      "solution": "There are 22 + 17 + 11 = 50 children. Half is 25. Only 22 walk, so the claim is short by 3 walkers.",
+      "rubric": [
+        "Calculate 50",
+        "Find half 25",
+        "Reject claim with gap"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "On a graph, marks at equal intervals are labelled 0, 10, 20 and 40. Explain the mistake, correct the final label while keeping the first three, and give the next label.",
+      "solution": "The last jump is 20 while the others are 10. The fourth label should be 30 and the next 40.",
+      "rubric": [
+        "Identify uneven jump",
+        "Correct to 30",
+        "Extend to 40"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "The frequencies of shoe sizes 4, 5 and 6 are 6, 9 and 5. One size 6 entry was incorrectly counted as size 5. Give the corrected frequencies and check the total.",
+      "solution": "Size 5 falls to 8 and size 6 rises to 6. Size 4 stays at 6. The total is still 6 + 8 + 6 = 20.",
+      "rubric": [
+        "Correct size 5",
+        "Correct size 6 and retain size 4",
+        "Check unchanged total"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A pupil surveyed only the school cricket team to find the favourite sport of the entire school. State one problem, a better sampling approach and a fair question.",
+      "solution": "Cricket team members may favour cricket more often than other pupils. Select pupils randomly from different classes. Ask which one sport they like best, allowing any answer.",
+      "rubric": [
+        "Explain selection bias",
+        "Suggest broader sample",
+        "Give neutral question"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Library visits over three days are shown by bars of heights 3, 6 and 4 intervals. The total is 65 visits and each interval has the same value. Find that value and the daily counts.",
+      "solution": "There are 3 + 6 + 4 = 13 intervals altogether. Each is 65 ÷ 13 = 5 visits. The counts are 15, 30 and 20.",
+      "rubric": [
+        "Find total 13 intervals",
+        "Infer scale 5",
+        "Convert all three counts"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Twelve replies about fruit are mango, pear, apple, mango, pear, mango, apple, pear, apple, mango, mango, pear. Make a frequency table, check the total and compare the most and least popular fruits.",
+      "solution": "The counts are mango 5, pear 4 and apple 3. They total 5 + 4 + 3 = 12. Mango is highest and apple lowest. The gap is 5 − 3 = 2.",
+      "rubric": [
+        "Record three correct frequencies",
+        "Check total",
+        "Identify extremes",
+        "Compute gap"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Draw a vertical bar graph for pencils sold on Monday, Tuesday and Wednesday, with counts 8, 14 and 10. Use 2 pencils per interval and state which day had the highest sales.",
+      "solution": "Title the graph Pencils sold. Label days horizontally and pencil counts vertically from zero in twos. Draw equally wide, separated bars 4, 7 and 5 intervals high. Tuesday has the highest sales.",
+      "rubric": [
+        "Provide title and axis labels",
+        "Use consistent zero-based scale",
+        "Plot three correct bars with gaps",
+        "Identify Tuesday"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A pictograph shows 6 full icons for Class A, 4½ for B and 3½ for C. Each icon means 8 library books. Calculate the class totals and the overall total.",
+      "solution": "A borrowed 6 × 8 = 48 books. B borrowed 4 × 8 + 4 = 36. C borrowed 3 × 8 + 4 = 28. Together they borrowed 112 books.",
+      "rubric": [
+        "Calculate 48",
+        "Calculate 36",
+        "Calculate 28",
+        "Add to 112"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Each of 48 pupils chose one game. Chess received 12 votes, kho-kho 16 and badminton the rest. Find the missing count, then represent all three counts in a pictograph with one star per 4 votes and check the total stars.",
+      "solution": "Badminton received 48 − 12 − 16 = 20. Use a key of one star for 4 votes. The rows need 3, 4 and 5 stars respectively. The 12 stars represent 12 × 4 = 48 votes.",
+      "rubric": [
+        "Find 20",
+        "Give key",
+        "Show all three rows correctly",
+        "Check 12 stars"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A chart shows books read in June and July as 40 and 50. Its vertical axis begins at 35 with a scale of 5 per interval. Compare the visible heights, explain the misleading impression, and suggest a better scale.",
+      "solution": "The visible heights are (40 − 35)/5 = 1 and (50 − 35)/5 = 3 intervals. July appears three times as high, yet 50 is only 10 more than 40. Begin at zero and keep 5 books per interval to show heights 8 and 10.",
+      "rubric": [
+        "Compute June height",
+        "Compute July height",
+        "Explain misleading comparison",
+        "Give zero-based correction"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A counter recorded 5 buses, 12 cars and 8 bicycles. Later, 3 cars and 4 bicycles were added. Give the updated table, total count, most frequent category and difference between largest and smallest counts.",
+      "solution": "The updated counts are 5 buses, 15 cars and 12 bicycles. The total is 32. Cars are most frequent and the gap from buses is 15 − 5 = 10.",
+      "rubric": [
+        "Update all counts",
+        "Compute 32",
+        "Identify cars",
+        "Compute gap 10"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A school garden has roses, lilies and marigolds. A graph uses one square for 5 plants. Roses occupy 6 squares, lilies 4 and marigolds 2. How many of each are there? How many extra marigolds are needed to equal roses?",
+      "solution": "There are 30 roses, 20 lilies and 10 marigolds. To equal roses requires 30 − 10 = 20 more marigolds.",
+      "rubric": [
+        "Compute 30 roses",
+        "Compute 20 lilies",
+        "Compute 10 marigolds",
+        "Find 20 additional plants"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Two graphs show 6 intervals for Class A and 8 for Class B. A uses 5 books per interval and B uses 3. Decide which class borrowed more, find the difference and explain why comparing heights alone fails.",
+      "solution": "Class A borrowed 6 × 5 = 30 books. Class B borrowed 8 × 3 = 24. A borrowed 6 more. The graphs use different scales, so raw heights cannot be compared directly.",
+      "rubric": [
+        "Calculate 30",
+        "Calculate 24",
+        "Compare with difference",
+        "Explain scale issue"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A canteen sold 45 snacks. It sold 15 sandwiches and twice as many idlis as rolls. Find the three counts and choose a pictograph key greater than 1 giving whole symbols for all. Give the symbol counts.",
+      "solution": "After sandwiches, 30 snacks remain. Two equal shares for idlis and one for rolls make each share 10. Counts are 15 sandwiches, 20 idlis and 10 rolls. One symbol for 5 snacks gives 3, 4 and 2 symbols.",
+      "rubric": [
+        "Find remaining 30",
+        "Divide into three shares",
+        "Give all counts",
+        "Give valid key and rows"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A pupil asks 25 classmates to tick every fruit they like. Apple gets 14 ticks, banana 12 and mango 10. Find the total ticks, explain why it exceeds 25, decide if the exact number liking both apple and banana is known, and suggest one way to collect that number.",
+      "solution": "There are 36 ticks. Pupils could choose several fruits. The totals do not identify exactly which pupils chose both apple and banana. Count the response sheets with both boxes ticked or ask a separate yes-or-no question.",
+      "rubric": [
+        "Add to 36",
+        "Explain multiple responses",
+        "Recognise unknown overlap",
+        "Suggest how to measure overlap"
+      ]
+    }
+  ]
+}
