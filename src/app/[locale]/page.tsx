@@ -1,130 +1,189 @@
-import { ArrowRight, ChevronDown, BookOpen, Presentation, Files, ListChecks } from "lucide-react";
-import { Link } from "@/i18n/routing";
-import PatternBoard from "@/components/landing/PatternBoard";
-import ChapterPicker from "@/components/landing/ChapterPicker";
+"use client";
 
-const lesson = "/content/class-6/mathematics/chapter-1";
-const wrap = "mx-auto w-[90%] max-w-[1320px]";
-const heading = "font-editorial text-[clamp(2rem,3.5vw,3.5rem)] font-bold leading-[1.15] tracking-[-.035em]";
-const primary = "inline-flex min-h-14 items-center justify-center rounded-lg bg-[#FBBF24] px-7 py-3 text-lg font-semibold text-[#1A2E20] transition-colors hover:bg-[#F59E0B]";
-const underline = "inline-flex min-h-12 items-center gap-2 text-lg font-medium underline decoration-1 underline-offset-[6px] hover:text-[#0F5B38]";
+import React, { useEffect, useRef } from "react";
+import { gsap } from "gsap";
+import { 
+  ArrowRight, 
+  PlayCircle,
+  CheckCircle2,
+  Heart,
+  Monitor,
+  BookOpen,
+  Star
+} from "lucide-react";
+import JungleBackground from "@/components/landing/JungleBackground";
+import SmartboardFrame from "@/components/landing/SmartboardFrame";
+import HeroSmartboardSurface from "@/components/landing/HeroSmartboardSurface";
+import TensionComparison from "@/components/landing/TensionComparison";
+import MetamorphicBoardConsole from "@/components/landing/MetamorphicBoardConsole";
+import TrustStrip from "@/components/landing/TrustStrip";
+import HowItWorksSteps from "@/components/landing/HowItWorksSteps";
+import TestimonialGrid from "@/components/landing/TestimonialGrid";
+import SampleResourcesExplorer from "@/components/landing/SampleResourcesExplorer";
+import CurriculumCoverage from "@/components/landing/CurriculumCoverage";
+import TimeSavedCalculator from "@/components/landing/TimeSavedCalculator";
+import FooterMission from "@/components/landing/FooterMission";
 
-export default function Home({params}:{params:{locale:string}}) {
-  const hi = params.locale === "hi";
-  const t = (en:string, hn:string) => hi ? hn : en;
-  const steps = [
-    [t("Open the lesson", "पाठ खोलें"), t("Start with a 40-minute plan and a question to ask the class.", "40 मिनट की पाठ योजना और एक सवाल से कक्षा शुरू करें।"), "/practice?view=lesson"],
-    [t("Teach on the board", "बोर्ड पर पढ़ाएँ"), t("Show the worked example one step at a time.", "हल किए गए उदाहरण को एक-एक चरण में दिखाएँ।"), "/practice?view=board"],
-    [t("Check understanding", "समझ परखें"), t("Use the practice quiz or print a worksheet for each desk.", "अभ्यास प्रश्नोत्तरी खोलें या बच्चों के लिए कार्यपत्रक छापें।"), "/quiz"],
-  ];
-  const questions = [
-    [t("Can I try a lesson without signing in?", "क्या बिना लॉग इन किए पाठ देख सकते हैं?"), t("Yes. Open the sample lesson above, try the quiz or print the worksheet without an account.", "हाँ। ऊपर दिया गया पाठ खोलें, प्रश्नोत्तरी आज़माएँ या बिना खाते के कार्यपत्रक छापें।")],
-    [t("What if my classroom has no internet?", "अगर कक्षा में इंटरनेट न हो तो क्या करें?"), t("While connected, open a lesson and download its PowerPoint file or save the worksheet as a PDF. You can use those files offline.", "इंटरनेट उपलब्ध होने पर पाठ खोलें और PowerPoint डाउनलोड करें या कार्यपत्रक को PDF के रूप में सहेजें। ये फ़ाइलें बिना इंटरनेट के भी खुलेंगी।")],
-    [t("Can students see the marking guide on a printed worksheet?", "क्या छपे हुए कार्यपत्रक पर उत्तर दिखते हैं?"), t("The student copy contains only the questions. Open the marking guide separately for solutions and marks.", "विद्यार्थी प्रति में सिर्फ़ सवाल हैं। हल और अंक देखने के लिए अलग से मूल्यांकन मार्गदर्शिका खोलें।")],
-    [t("Are all resources available in Hindi?", "क्या सभी संसाधन हिंदी में हैं?"), t("You can browse chapters in Hindi or English. The language of each resource depends on the chapter.", "आप अध्याय हिंदी या अंग्रेज़ी में खोज सकते हैं। सामग्री की भाषा अध्याय के अनुसार अलग हो सकती है।")],
-  ];
+export default function Home() {
+  const heroRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    
+    const ctx = gsap.context(() => {
+      // Hero text entrance
+      gsap.fromTo(".hero-element", 
+        { y: 30, opacity: 0 },
+        { y: 0, opacity: 1, duration: 0.8, stagger: 0.12, ease: "power3.out", delay: 0.15 }
+      );
+
+      // Smartboard UI entrance
+      gsap.fromTo(".sb-animate",
+        { y: 20, opacity: 0, scale: 0.98 },
+        { y: 0, opacity: 1, scale: 1, duration: 0.8, ease: "power2.out", delay: 0.4 }
+      );
+    }, heroRef);
+
+    return () => ctx.revert();
+  }, []);
 
   return (
-    <div className="overflow-clip bg-[#F8FAFC] text-[#14532D]">
-      <section aria-labelledby="home-heading" className="relative isolate bg-[#E8F3EA]">
-        <div aria-hidden className="absolute inset-0 -z-20 bg-[url('/jungle-bg.webp')] bg-cover bg-center" />
-        <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(248,250,240,.96),rgba(232,243,234,.92)_40%,rgba(20,83,45,.12))] lg:bg-[linear-gradient(100deg,rgba(248,250,240,.97)_5%,rgba(244,249,231,.91)_34%,rgba(232,243,234,.38)_61%,rgba(20,83,45,.06))]" />
-        <div className={wrap+" grid items-center gap-10 py-12 sm:py-16 lg:grid-cols-[46%_50%] lg:justify-between lg:gap-0 lg:py-[clamp(4rem,6vw,7rem)]"}>
-          <div>
-            <p className="mb-5 flex items-center gap-3 font-semibold text-[#0F5B38]">
-              <BookOpen size={21} aria-hidden/>{t("NCERT · Classes 6–10 · English & Hindi", "एनसीईआरटी · कक्षा 6–10 · हिंदी और अंग्रेज़ी")}
-            </p>
-            <h1 id="home-heading" className={"font-editorial font-bold text-[#1A2E20] "+(hi ? "text-[clamp(2.6rem,5vw,5rem)] leading-[1.28]" : "text-[clamp(2.55rem,10vw,4.7rem)] leading-[1.04] tracking-[-.045em] lg:text-[clamp(3rem,5vw,4.9rem)]")}>
-              {t("From chapter to", "अध्याय से")}<br/><span className="text-[#0F5B38]">{t("classroom.", "कक्षा तक।")}</span>
-            </h1>
-            <p className="mt-5 max-w-[25em] text-lg leading-relaxed text-[#1A2E20] sm:text-xl">
-              {t("Choose a chapter, teach it on the smartboard and print a worksheet for your class.", "अध्याय चुनें, स्मार्टबोर्ड पर पढ़ाएँ और बच्चों के लिए कार्यपत्रक प्रिंट करें।")}
-            </p>
-            <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2">
-              <Link href={lesson+"/practice"} className={primary+" gap-3 shadow-md"}>{t("Try a lesson", "एक पाठ आज़माएँ")} <ArrowRight size={19} aria-hidden/></Link>
-              <Link href="/assistant" className={underline}>{t("Ask the assistant", "सहायक से पूछें")}</Link>
+    <div className="relative min-h-screen flex flex-col font-sans text-ink overflow-x-hidden selection:bg-brand selection:text-white">
+      
+      {/* 1. Global Atmospheric Mesh Background */}
+      <JungleBackground />
+
+      <main className="relative flex-1 w-full z-10 pt-16 sm:pt-20 pb-24 px-4 sm:px-6 lg:px-8 max-w-[1400px] mx-auto">
+
+        {/* 2. Act 1: Dimensional Hero Surface */}
+        <section ref={heroRef} className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center min-h-[85vh] mb-12">
+          
+          {/* Hero Left Content */}
+          <div className="lg:col-span-5 space-y-7 z-20 relative">
+            <div className="flex flex-wrap items-center gap-2">
+              <div className="hero-element inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FAFAFA]/90 backdrop-blur-md border border-brand-200/60 text-brand-900 font-extrabold text-[11px] uppercase tracking-widest shadow-sm">
+                <Heart className="w-3.5 h-3.5 fill-brand text-brand" /> 🇮🇳 NEP 2020 Aligned AI for Teachers
+              </div>
+              <div className="hero-element inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-900 font-extrabold text-[11px] uppercase tracking-widest shadow-sm">
+                <span>द्विभाषी हिंदी &amp; English</span>
+              </div>
             </div>
-            <p className="mt-5 text-base text-[#1A2E20]">
-              <Link href="/signup" className="font-semibold underline underline-offset-4">{t("Sign up", "खाता बनाएँ")}</Link>
-              {t(" with ", " और ")}<strong className="font-mono tracking-wide">FREE100</strong>{t(" for lifetime teacher access.", " लिखकर आजीवन शिक्षक सुविधाएँ पाएँ।")}
-            </p>
-          </div>
-          <div id="resources" className="min-w-0 scroll-mt-6 rounded-[1.6rem] border border-white/30 bg-[#101e18] p-2 shadow-[0_25px_60px_-15px_rgba(0,33,18,.55)] sm:p-3">
-            <div className="rounded-[1.1rem] border border-white/15 bg-[radial-gradient(ellipse_at_top_right,#14532D,#1A2E20_80%)] px-4 py-6 text-white sm:p-8">
-              <h2 className="mb-5 flex items-center gap-3 text-2xl font-semibold sm:text-3xl"><Presentation className="shrink-0 text-[#FBBF24]" aria-hidden/>{t("Find your chapter","अपना अध्याय खोजें")}</h2>
-              <ChapterPicker hi={hi}/>
+
+            <div className="space-y-5">
+              <h1 className="hero-element text-4xl sm:text-5xl md:text-6xl font-black text-[#1A2E20] tracking-tighter leading-[1.08]">
+                NCERT AI Lesson Plan Generator <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0F5B38] to-[#1a935b]">&amp; CBSE Worksheet Creator</span>
+              </h1>
+              
+              <p className="hero-element text-base sm:text-lg text-[#2C4A35] font-semibold leading-relaxed max-w-lg">
+                Instantly convert any NCERT Class 6 to 10 chapter into bilingual 75-inch smartboard slide decks, HD explainer videos, interactive mind maps, quizzes, and print-ready worksheets in 30 seconds.
+              </p>
+            </div>
+
+            <div className="hero-element space-y-2 pt-1">
+              <div className="flex flex-col sm:flex-row items-center gap-4">
+                <a 
+                  href="/signup"
+                  className="group relative w-full sm:w-auto px-7 py-4 rounded-full bg-amber-500 hover:bg-amber-600 text-slate-950 font-black text-sm shadow-[0_8px_25px_-5px_rgba(217,119,6,0.5)] hover:shadow-[0_12px_30px_-5px_rgba(217,119,6,0.6)] hover:-translate-y-0.5 transition-all duration-300 flex items-center justify-center gap-2 overflow-hidden cursor-pointer border border-amber-400"
+                >
+                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-[150%] group-hover:translate-x-[150%] transition-transform duration-700 ease-in-out"></div>
+                  <span className="relative z-10">Generate Free NCERT Lesson Kit Now 🚀</span> 
+                  <ArrowRight className="relative z-10 w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                </a>
+
+                <a 
+                  href="#metamorphic-console"
+                  className="w-full sm:w-auto px-6 py-4 rounded-full bg-white/90 backdrop-blur-md border border-brand-950/10 text-brand-950 font-extrabold text-sm hover:bg-white hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 flex items-center justify-center gap-2 shadow-sm cursor-pointer"
+                >
+                  Explore Live Console <PlayCircle className="w-4 h-4 text-brand" />
+                </a>
+              </div>
+
+              {/* Trust Statement (Free Forever) */}
+              <p className="text-[11px] font-bold text-emerald-800 flex items-center gap-1.5 pl-2 pt-1">
+                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                100% Free Forever for Individual Teachers (No Credit Card Required)
+              </p>
+            </div>
+
+            {/* Social Proof Avatars & Active Teacher Count */}
+            <div className="hero-element flex items-center gap-4 pt-2">
+              <div className="flex -space-x-3">
+                <div className="w-10 h-10 rounded-full border-2 border-white bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center text-blue-700 font-black text-[10px] shadow-sm z-30">AR</div>
+                <div className="w-10 h-10 rounded-full border-2 border-white bg-gradient-to-br from-emerald-100 to-emerald-200 flex items-center justify-center text-emerald-700 font-black text-[10px] shadow-sm z-20">SK</div>
+                <div className="w-10 h-10 rounded-full border-2 border-white bg-gradient-to-br from-amber-100 to-amber-200 flex items-center justify-center text-amber-700 font-black text-[10px] shadow-sm z-10">MJ</div>
+                <div className="w-10 h-10 rounded-full border-2 border-white bg-brand-50 flex items-center justify-center text-brand font-black text-[10px] shadow-sm z-0">+9k</div>
+              </div>
+              <div className="flex flex-col">
+                <div className="flex items-center gap-0.5">
+                  {[1,2,3,4,5].map(i => <Star key={i} className="w-3 h-3 fill-amber-400 text-amber-400" />)}
+                </div>
+                <span className="text-xs font-bold text-[#2C4A35]">Join 10,000+ Teachers across CBSE, KVS &amp; State Boards</span>
+              </div>
+            </div>
+
+            {/* Hardware Compatibility & Low Bandwidth Micro-copy */}
+            <div className="hero-element flex flex-wrap items-center gap-x-4 gap-y-2 pt-4 border-t border-brand-900/10 text-xs font-bold text-[#1A2E20]">
+              <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-brand" /> NCERT &amp; NEP 2020 Aligned</span>
+              <span className="flex items-center gap-1.5"><BookOpen className="w-4 h-4 text-brand" /> Bilingual (Hindi &amp; English)</span>
+              <span className="flex items-center gap-1.5 bg-emerald-100/70 text-emerald-950 px-2.5 py-1 rounded-full border border-emerald-300/60">
+                <Monitor className="w-3.5 h-3.5 text-emerald-700" /> Works natively on any 75-inch Smart Screen, Laptop, or Mobile device
+              </span>
             </div>
           </div>
-        </div>
-      </section>
-      <section className="border-b border-[#14532D]/15 bg-white">
-        <div className={wrap+" flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-6"}>
-          <h2 className="text-lg font-semibold">{t("Free to try without signing in", "बिना लॉग इन किए मुफ़्त आज़माएँ")}</h2>
-          <div className="flex flex-wrap gap-x-7 gap-y-1">
-            {([
-              [BookOpen, t("Lesson plan","पाठ योजना"), "/practice"],
-              [Presentation, t("Smartboard","स्मार्टबोर्ड"), "/practice?view=board"],
-              [Files, t("Worksheet","कार्यपत्रक"), "/practice?view=worksheet"],
-              [ListChecks, t("Quiz","प्रश्नोत्तरी"), "/quiz"],
-            ] as const).map(([Icon,label,path])=><Link key={path} href={lesson+path} prefetch={false} className="inline-flex min-h-11 items-center gap-2 font-semibold underline-offset-4 hover:underline"><Icon size={20} aria-hidden/>{label}</Link>)}
+
+          {/* Hero Right: 75-inch Smartboard Hardware Live Surface */}
+          <div className="lg:col-span-7 z-10 relative sb-animate">
+            <SmartboardFrame>
+              <HeroSmartboardSurface />
+            </SmartboardFrame>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section id="how-it-works" className={wrap+" grid scroll-mt-20 items-center gap-10 py-16 sm:py-24 lg:grid-cols-[45%_47%] lg:justify-between"}>
-        <div id="features" className="scroll-mt-24">
-          <h2 className={heading}>{t("One chapter, one class period", "एक अध्याय, एक पीरियड")}</h2>
-          <ol className="mt-7">
-            {steps.map(([title,body,path],i) => (
-              <li key={path} className="border-t border-[#c9d2c4]">
-                <Link href={lesson+path} prefetch={false} className="group flex gap-4 py-5 sm:gap-6">
-                  <span className="font-editorial text-xl text-[#57745a]">0{i+1}</span>
-                  <div className="flex-1">
-                    <h3 className="text-xl font-semibold group-hover:underline">{title}</h3>
-                    <p className="mt-1 text-[1.0625rem] leading-relaxed text-[#394c3f]">{body}</p>
-                  </div>
-                  <ArrowRight size={20} aria-hidden className="mt-1.5"/>
-                </Link>
-              </li>
-            ))}
-          </ol>
-        </div>
-        <div id="metamorphic-console" className="scroll-mt-24 rounded-2xl bg-[#14532D] p-6 text-[#fffdf3] sm:p-9">
-          <div className="mx-auto mb-6 w-[88%]"><PatternBoard hi={hi}/></div>
-          <h3 className="font-editorial mb-4 text-3xl font-semibold">{t("What comes next?", "अगली संख्या क्या है?")}</h3>
-          <details className="group border-t border-white/30">
-            <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between text-lg font-semibold text-[#ffda80] [&::-webkit-details-marker]:hidden">
-              <span className="group-open:hidden">{t("Reveal the answer", "उत्तर देखें")}</span>
-              <span className="hidden group-open:block">{t("Hide the answer", "उत्तर छिपाएँ")}</span>
-              <ChevronDown aria-hidden className="group-open:rotate-180"/>
-            </summary>
-            <p className="pb-4 text-lg leading-relaxed">{t("15. Each new row adds one more dot than the last. Add a row of 5 to the 10 dots already there.", "15। हर नई पंक्ति में पिछली पंक्ति से एक बिंदु ज़्यादा है। 10 बिंदुओं में 5 और जोड़ें।")}</p>
-          </details>
-          <Link href={lesson+"/practice?view=worksheet"} prefetch={false} className="mt-2 inline-flex min-h-11 items-center gap-3 underline underline-offset-4">{t("Open the worksheet", "कार्यपत्रक खोलें")} <ArrowRight size={18} aria-hidden/></Link>
-        </div>
-      </section>
+        {/* 3. Verified Boards & Trust Strip */}
+        <section id="about" className="mb-14 relative z-20">
+          <TrustStrip />
+        </section>
 
-      <section id="faq" className="scroll-mt-20 border-t border-[#d5dacd] bg-white">
-        <div className={wrap+" grid gap-8 py-14 sm:py-20 lg:grid-cols-[1fr_1.65fr]"}>
-          <h2 className={heading}>{t("Before class", "कक्षा से पहले")}</h2>
-          <div>
-            {questions.map(([question,answer]) => <details key={question} className="group border-b border-[#d6dfd2]">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-lg font-semibold sm:text-xl [&::-webkit-details-marker]:hidden">
-                {question}<ChevronDown aria-hidden className="shrink-0 group-open:rotate-180"/>
-              </summary>
-              <p className="max-w-prose pb-6 text-lg leading-relaxed text-[#364d3d]">{answer}</p>
-            </details>)}
-          </div>
-        </div>
-      </section>
+        {/* 4. Act 2: The Honest Tension (Empirical Manual vs AI Comparison) */}
+        <section className="mb-16 relative z-20">
+          <TensionComparison />
+        </section>
 
-      <section id="about" className="relative isolate scroll-mt-20 overflow-hidden bg-[#14532D] px-6 py-16 text-center text-white sm:py-20">
-        <div aria-hidden className="absolute inset-0 -z-10 bg-[url('/jungle-bg.webp')] bg-cover bg-[center_80%] opacity-45"/>
-        <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,transparent,#14532D_34%,#14532D_66%,transparent)]"/>
-        <h2 id="mission" className={heading}>{t("Ready for your next class?", "अगली कक्षा के लिए तैयार हैं?")}</h2>
-        <p className="mx-auto mb-7 mt-4 max-w-xl text-lg leading-relaxed">{t("Choose a chapter and let the guided assistant find the materials you can use today.", "अध्याय चुनें और सहायक की मदद से आज की कक्षा के लिए सामग्री खोजें।")}</p>
-        <Link href="/assistant" className={primary}>{t("Open assistant", "सहायक खोलें")}</Link>
-      </section>
+        {/* 5. Act 3: The Engineered Peak (The Metamorphic Live Smartboard Console) */}
+        <div id="features" className="mb-20">
+          <MetamorphicBoardConsole />
+        </div>
+
+        {/* 6. Act 4: How It Works (Pedagogical Workflow Steps) */}
+        <section id="how-it-works" className="mb-24 relative z-20">
+          <HowItWorksSteps />
+        </section>
+
+        {/* 7. Act 5: Real Verified Educator Feedback */}
+        <section id="teacher-tested" className="mb-24 relative z-20">
+          <TestimonialGrid />
+        </section>
+
+        {/* 8. Act 6: Interactive Sample Resources Explorer */}
+        <section id="resources" className="mb-24 relative z-20">
+          <SampleResourcesExplorer />
+        </section>
+
+        {/* 9. Act 7: Full Curriculum Coverage */}
+        <section className="mb-16 relative z-20">
+          <CurriculumCoverage />
+        </section>
+
+        {/* 10. Act 8: Interactive Time Saved Calculator */}
+        <section className="mb-24 relative z-20">
+          <TimeSavedCalculator />
+        </section>
+
+      </main>
+
+      {/* 11. Resolved Mission & Free Commitment Close */}
+      <FooterMission />
     </div>
   );
 }
+
