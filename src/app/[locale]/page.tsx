@@ -1,10 +1,10 @@
-import { ArrowRight, ChevronDown } from "lucide-react";
+import { ArrowRight, ChevronDown, BookOpen, Presentation, Files, ListChecks } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import PatternBoard from "@/components/landing/PatternBoard";
 import ChapterPicker from "@/components/landing/ChapterPicker";
 
 const lesson = "/content/class-6/mathematics/chapter-1";
-const wrap = "mx-auto w-[90%] max-w-[1440px]";
+const wrap = "mx-auto w-[90%] max-w-[1320px]";
 const heading = "font-editorial text-[clamp(2rem,3.5vw,3.5rem)] font-bold leading-[1.15] tracking-[-.035em]";
 const primary = "inline-flex min-h-14 items-center justify-center rounded-lg bg-[#FBBF24] px-7 py-3 text-lg font-semibold text-[#1A2E20] transition-colors hover:bg-[#F59E0B]";
 const underline = "inline-flex min-h-12 items-center gap-2 text-lg font-medium underline decoration-1 underline-offset-[6px] hover:text-[#0F5B38]";
@@ -26,26 +26,48 @@ export default function Home({params}:{params:{locale:string}}) {
 
   return (
     <div className="overflow-clip bg-[#F8FAFC] text-[#14532D]">
-      <section aria-labelledby="home-heading" className={wrap+" grid items-center gap-y-14 pb-16 pt-12 sm:pb-24 sm:pt-16 lg:grid-cols-[47%_49%] lg:justify-between lg:pb-[clamp(5rem,8vw,9rem)] lg:pt-[clamp(4.5rem,7vw,8rem)]"}>
-        <div className="relative z-10">
-          <h1 id="home-heading" className={"font-editorial font-bold text-[#14532D] "+(hi ? "text-[clamp(2.6rem,5vw,5rem)] leading-[1.27]" : "text-[clamp(2.45rem,10.5vw,4.7rem)] leading-[1.03] tracking-[-.05em] lg:text-[clamp(3rem,5.35vw,5.35rem)]")}>
-            {t("From chapter to", "अध्याय से")}<br/>{t("classroom.", "कक्षा तक।")}
-          </h1>
-          <p className="mt-6 max-w-[30em] text-[clamp(1.125rem,1.72vw,1.65rem)] leading-snug text-[#222c23]">
-            {t("Find a lesson, worksheet or quiz for Classes 6–10.", "कक्षा 6 से 10 तक के लिए पाठ, कार्यपत्रक या प्रश्नोत्तरी खोजें।")}
-          </p>
-          <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-2">
-            <Link href={lesson+"/practice"} className={primary}>{t("Try a lesson", "एक पाठ आज़माएँ")}</Link>
-            <a href="#resources" className={underline}>{t("Browse chapters", "अध्याय देखें")}</a>
+      <section aria-labelledby="home-heading" className="relative isolate bg-[#E8F3EA]">
+        <div aria-hidden className="absolute inset-0 -z-20 bg-[url('/jungle-bg.webp')] bg-cover bg-center" />
+        <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(248,250,240,.96),rgba(232,243,234,.92)_40%,rgba(20,83,45,.12))] lg:bg-[linear-gradient(100deg,rgba(248,250,240,.97)_5%,rgba(244,249,231,.91)_34%,rgba(232,243,234,.38)_61%,rgba(20,83,45,.06))]" />
+        <div className={wrap+" grid items-center gap-10 py-12 sm:py-16 lg:grid-cols-[46%_50%] lg:justify-between lg:gap-0 lg:py-[clamp(4rem,6vw,7rem)]"}>
+          <div>
+            <p className="mb-5 flex items-center gap-3 font-semibold text-[#0F5B38]">
+              <BookOpen size={21} aria-hidden/>{t("NCERT · Classes 6–10 · English & Hindi", "एनसीईआरटी · कक्षा 6–10 · हिंदी और अंग्रेज़ी")}
+            </p>
+            <h1 id="home-heading" className={"font-editorial font-bold text-[#1A2E20] "+(hi ? "text-[clamp(2.6rem,5vw,5rem)] leading-[1.28]" : "text-[clamp(2.55rem,10vw,4.7rem)] leading-[1.04] tracking-[-.045em] lg:text-[clamp(3rem,5vw,4.9rem)]")}>
+              {t("From chapter to", "अध्याय से")}<br/><span className="text-[#0F5B38]">{t("classroom.", "कक्षा तक।")}</span>
+            </h1>
+            <p className="mt-5 max-w-[25em] text-lg leading-relaxed text-[#1A2E20] sm:text-xl">
+              {t("Choose a chapter, teach it on the smartboard and print a worksheet for your class.", "अध्याय चुनें, स्मार्टबोर्ड पर पढ़ाएँ और बच्चों के लिए कार्यपत्रक प्रिंट करें।")}
+            </p>
+            <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2">
+              <Link href={lesson+"/practice"} className={primary+" gap-3 shadow-md"}>{t("Try a lesson", "एक पाठ आज़माएँ")} <ArrowRight size={19} aria-hidden/></Link>
+              <Link href="/assistant" className={underline}>{t("Ask the assistant", "सहायक से पूछें")}</Link>
+            </div>
+            <p className="mt-5 text-base text-[#1A2E20]">
+              <Link href="/signup" className="font-semibold underline underline-offset-4">{t("Sign up", "खाता बनाएँ")}</Link>
+              {t(" with ", " और ")}<strong className="font-mono tracking-wide">FREE100</strong>{t(" for lifetime teacher access.", " लिखकर आजीवन शिक्षक सुविधाएँ पाएँ।")}
+            </p>
+          </div>
+          <div id="resources" className="min-w-0 scroll-mt-6 rounded-[1.6rem] border border-white/30 bg-[#101e18] p-2 shadow-[0_25px_60px_-15px_rgba(0,33,18,.55)] sm:p-3">
+            <div className="rounded-[1.1rem] border border-white/15 bg-[radial-gradient(ellipse_at_top_right,#14532D,#1A2E20_80%)] px-4 py-6 text-white sm:p-8">
+              <h2 className="mb-5 flex items-center gap-3 text-2xl font-semibold sm:text-3xl"><Presentation className="shrink-0 text-[#FBBF24]" aria-hidden/>{t("Find your chapter","अपना अध्याय खोजें")}</h2>
+              <ChapterPicker hi={hi}/>
+            </div>
           </div>
         </div>
-        <div className="mx-auto w-[91%] max-w-[710px] lg:w-full"><PatternBoard hi={hi}/></div>
       </section>
-
-      <section id="resources" className="scroll-mt-20 border-y border-[#cedac9] bg-[#E8F3EA] py-12 sm:py-16">
-        <div className={wrap}>
-          <h2 className={heading+" mb-7"}>{t("Find your chapter", "अपना अध्याय खोजें")}</h2>
-          <ChapterPicker hi={hi}/>
+      <section className="border-b border-[#14532D]/15 bg-white">
+        <div className={wrap+" flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-6"}>
+          <h2 className="text-lg font-semibold">{t("Free to try without signing in", "बिना लॉग इन किए मुफ़्त आज़माएँ")}</h2>
+          <div className="flex flex-wrap gap-x-7 gap-y-1">
+            {([
+              [BookOpen, t("Lesson plan","पाठ योजना"), "/practice"],
+              [Presentation, t("Smartboard","स्मार्टबोर्ड"), "/practice?view=board"],
+              [Files, t("Worksheet","कार्यपत्रक"), "/practice?view=worksheet"],
+              [ListChecks, t("Quiz","प्रश्नोत्तरी"), "/quiz"],
+            ] as const).map(([Icon,label,path])=><Link key={path} href={lesson+path} prefetch={false} className="inline-flex min-h-11 items-center gap-2 font-semibold underline-offset-4 hover:underline"><Icon size={20} aria-hidden/>{label}</Link>)}
+          </div>
         </div>
       </section>
 
@@ -67,12 +89,9 @@ export default function Home({params}:{params:{locale:string}}) {
             ))}
           </ol>
         </div>
-        <div id="metamorphic-console" className="scroll-mt-24 rounded-2xl bg-[#14532D] p-6 text-[#fffdf3] sm:p-12">
-          <p className="text-lg text-[#d2e6d5]">{t("Class 6 · Patterns in Mathematics", "कक्षा 6 · गणित में पैटर्न")}</p>
-          <h3 className="font-editorial mt-5 text-3xl font-semibold sm:text-4xl">{t("What comes next?", "अगली संख्या क्या है?")}</h3>
-          <p className="font-editorial my-8 flex justify-between text-[clamp(2rem,4vw,4rem)] font-semibold tabular-nums" dir="ltr">
-            {[1,3,6,10].map(n => <span key={n}>{n}</span>)}<span className="text-[#FBBF24]">?</span>
-          </p>
+        <div id="metamorphic-console" className="scroll-mt-24 rounded-2xl bg-[#14532D] p-6 text-[#fffdf3] sm:p-9">
+          <div className="mx-auto mb-6 w-[88%]"><PatternBoard hi={hi}/></div>
+          <h3 className="font-editorial mb-4 text-3xl font-semibold">{t("What comes next?", "अगली संख्या क्या है?")}</h3>
           <details className="group border-t border-white/30">
             <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between text-lg font-semibold text-[#ffda80] [&::-webkit-details-marker]:hidden">
               <span className="group-open:hidden">{t("Reveal the answer", "उत्तर देखें")}</span>

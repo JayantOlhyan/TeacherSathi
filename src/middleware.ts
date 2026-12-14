@@ -15,6 +15,14 @@ export default async function middleware(request: NextRequest) {
     return finish(NextResponse.next({request: {headers: request.headers}}));
   }
 
+  // Decide before rendering so returning teachers never see the public hero.
+  if (user && (path === '' || path === '/')) {
+    const prefix = /^\/hi(?:\/|$)/.test(request.nextUrl.pathname) ? '/hi' : '';
+    const response = NextResponse.redirect(new URL(prefix + '/dashboard', request.url));
+    response.headers.set('Cache-Control', 'private, no-store');
+    return finish(response);
+  }
+
   const admin = /^\/(?:dashboard\/)?admin(?:\/|$)/.test(path);
   const protectedPath = admin || /^\/dashboard(?:\/|$)/.test(path);
 

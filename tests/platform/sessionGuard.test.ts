@@ -40,6 +40,22 @@ describe('server route access', () => {
       const response = await middleware(request(path));
       expect(new URL(response.headers.get('location')!).pathname).toBe('/login');
     });
+  it.each([['/', '/dashboard'], ['/hi', '/hi/dashboard'], ['/hi/', '/hi/dashboard'], ['/en', '/dashboard']])(
+    'opens the teacher workspace at %s for a verified session', async (path, dashboard) => {
+      getUser.mockResolvedValueOnce(verified('TEACHER'));
+      const res = await middleware(request(path));
+      expect(res.status).toBe(307);
+      expect(res.headers.get('location')).toBe('https://example.test' + dashboard);
+      expect(res.headers.get('cache-control')).toContain('no-store');
+    });
+  it.each(['/', '/hi', '/assistant', '/content/class-6/mathematics/chapter-1/practice'])(
+    'keeps guest access to %s', async path => {
+      expect((await middleware(request(path))).headers.has('location')).toBe(false);
+    });
+  it('keeps a signed-in teacher on a free resource deep link', async () => {
+    getUser.mockResolvedValueOnce(verified('TEACHER'));
+    expect((await middleware(request('/content/class-6'))).headers.has('location')).toBe(false);
+  });
   it('fails closed on missing configuration or provider failure', async () => {
     getUser.mockRejectedValueOnce(new Error('offline'));
     expect((await middleware(request('/api/admin/operations/jobs'))).status).toBe(401);

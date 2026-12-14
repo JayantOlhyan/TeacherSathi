@@ -212,8 +212,10 @@ export default function TeacherAuthForm({ mode, onSuccess, onNavigate }: {
         <form method="post" onSubmit={submit} aria-busy={busy} className="space-y-3.5">
           {(login || signup) && !sentTo && <>
             {signup && <label className="block text-[0.9375rem] font-semibold">{hi ? "प्रोमो कोड (वैकल्पिक)" : "Promo code (optional)"}
-              <input className={field} value={promo} onChange={event => setPromo(event.target.value)} maxLength={64} autoComplete="off" spellCheck={false} disabled={disabled} />
-              {promo.trim() && <span className="mt-1.5 block text-sm font-normal leading-5 text-[#405C4C]">{hi ? "खाता सत्यापन के बाद मान्य कोड से आजीवन शिक्षक सुविधाएँ मिलेंगी।" : "A valid code unlocks lifetime teacher access after verification. Complete signup here within 24 hours."}</span>}
+              <input placeholder="FREE100" className={field+" placeholder:text-[#67816e]/70"} value={promo} onChange={event => setPromo(event.target.value)} maxLength={64} autoComplete="off" spellCheck={false} disabled={disabled} />
+              {!promo.trim() ? <span className="mt-1.5 block text-sm font-normal leading-5 text-[#405C4C]">
+                {hi ? "आजीवन शिक्षक सुविधाओं के लिए FREE100 लिखें।" : "Enter FREE100 for lifetime teacher access."}
+              </span> : <span className="mt-1.5 block text-sm font-normal leading-5 text-[#405C4C]">{hi ? "खाता सत्यापन के बाद मान्य कोड से आजीवन शिक्षक सुविधाएँ मिलेंगी।" : "A valid code unlocks lifetime teacher access after verification. Complete signup here within 24 hours."}</span>}
             </label>}
             {process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED !== "false" && <button type="button" disabled={disabled} onClick={google} className={action + " border border-[#14532D] bg-[#14532D] text-white hover:bg-[#1A5135]"}>{hi ? "Google से जारी रखें" : "Continue with Google"}</button>}
             {!numeric && <p className="text-sm leading-5 text-[#485C4C]">{hi ? "नए खातों के लिए Google चुनें। ईमेल अभी केवल प्रोजेक्ट टीम के लिए उपलब्ध है।" : "New here? Choose Google. Email delivery is currently limited to the project team."}</p>}

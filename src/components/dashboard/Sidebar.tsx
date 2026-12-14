@@ -51,7 +51,7 @@ export function Sidebar() {
   const menu = (
     <>
       <div className="flex min-h-[76px] items-center justify-between gap-2 px-5">
-        <Link href="/" onClick={close} className="inline-flex items-center gap-2 text-[#14532D]">
+        <Link href="/dashboard" onClick={close} className="inline-flex items-center gap-2 text-[#14532D]">
           <BrandLogo className="w-[182px]" />
         </Link>
         <button type="button" className="grid size-11 place-items-center rounded-lg hover:bg-[#E8F3EA] lg:hidden" aria-label={hi ? "मेन्यू बंद करें" : "Close menu"} onClick={close}>

@@ -9,7 +9,7 @@ import { Wordmark } from "./Navbar";
 const settings = ["light_mode", "high_contrast", "large_text", "readable_font", "highlight_links", "text_to_speech"] as const;
 type Setting = typeof settings[number];
 const key = "teachersathi-reading";
-export default function Footer() {
+export default function Footer({signedIn = false}: {signedIn?:boolean}) {
   const t = useTranslations("Footer");
   const hi = useLocale() === "hi";
   const dialog = useRef<HTMLDialogElement>(null);
@@ -39,14 +39,14 @@ export default function Footer() {
     return ()=>{document.removeEventListener("mouseover",read); window.speechSynthesis.cancel();};
   },[active]);
   const sections = [
-    {title:t("resources"), items:[["/#resources",hi ? "अध्याय खोजें":"Find a chapter"],["/assistant",hi ? "सहायक":"Guided assistant"],["/dashboard",hi ? "डैशबोर्ड":"Dashboard"]]},
-    {title:t("support_heading"), items:[["/#faq",hi ? "आम सवाल":"Common questions"],["/support/contact",t("contact_support")],["/pricing",hi ? "योजनाएँ":"Plans"]]},
+    {title:t("resources"), items:[[signedIn ? "/content" : "/#resources",hi ? "अध्याय खोजें":"Find a chapter"],["/assistant",hi ? "सहायक":"Guided assistant"],["/dashboard",hi ? "डैशबोर्ड":"Dashboard"]]},
+    {title:t("support_heading"), items:[...(signedIn ? [] : [["/#faq",hi ? "आम सवाल":"Common questions"]]),["/support/contact",t("contact_support")],["/pricing",hi ? "योजनाएँ":"Plans"]]},
   ];
   return <footer className="bg-[#14532D] text-[#F8FAFC]">
     <div className="mx-auto w-[90%] max-w-[1440px] py-10 lg:py-14">
       <div className="grid grid-cols-2 gap-x-5 gap-y-8 md:grid-cols-[2fr_1fr_1fr]">
         <div className="col-span-2 md:col-span-1">
-          <div className="inline-flex"><Wordmark dark/></div>
+          <div className="inline-flex"><Wordmark dark signedIn={signedIn}/></div>
           <p className="mt-3 max-w-sm text-lg leading-relaxed text-[#dceadd]">{hi ? "कक्षा 6 से 10 के लिए अध्याय के अनुसार शिक्षण सामग्री।" : "Classroom materials, organised by chapter for Classes 6–10."}</p>
         </div>
         {sections.map(({title,items})=><div key={title}>
