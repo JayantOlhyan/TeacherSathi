@@ -1,5 +1,6 @@
 "use client";
 
+import BrandLogo from "@/components/BrandLogo";
 import { useEffect, useRef, useState } from "react";
 import { useLocale } from "next-intl";
 import { CircleHelp, LogOut, Search, Settings, Shield, User } from "lucide-react";
@@ -72,11 +73,11 @@ export function Header() {
   const search = hi ? "अध्याय खोजें" : "Find a chapter";
   const name = hi ? "शिक्षक खाता" : "Teacher account";
   return (
-    <header className="relative z-20 flex min-h-[68px] shrink-0 items-center justify-between gap-2 pl-16 pr-3 text-[#18221c] sm:pr-6 lg:min-h-[76px] lg:px-9 print:hidden">
+    <header className="relative z-20 flex min-h-[68px] shrink-0 items-center justify-between gap-2 pl-16 pr-3 text-[#1A2E20] sm:pr-6 lg:min-h-[76px] lg:px-9 print:hidden">
       {here
         ? <h1 className="text-[26px] font-bold sm:text-[32px]">{hi ? "आज" : "Today"}</h1>
-        : <Link className="truncate font-editorial text-lg font-bold text-[#103d28] lg:font-sans" href="/dashboard">
-            <span className="lg:hidden">TeacherSathi</span>
+        : <Link className="truncate font-editorial text-lg font-bold text-[#14532D] lg:font-sans" href="/dashboard">
+            <BrandLogo className="w-[144px] lg:hidden" />
             <span className="hidden lg:inline">{hi ? "आज की कक्षा" : "Today"}</span>
           </Link>}
       <div className="flex shrink-0 items-center gap-1 sm:gap-4">

@@ -19,17 +19,20 @@ function Leaves({ transform }: { transform: string }) {
 }
 
 export default function PatternBoard({hi}: {hi:boolean}) {
+  // Server-rendered once. Only the foliage moves between page loads.
+  const left = Math.floor(Math.random() * 111);
+  const right = Math.floor(Math.random() * 111);
   return (
     <div className="relative isolate">
       <svg aria-hidden="true" viewBox="0 0 660 360" className="absolute inset-0 h-full w-full overflow-visible">
-        <Leaves transform="translate(-58 -6)" />
-        <Leaves transform="translate(718 355) rotate(180)" />
+        <Leaves transform={`translate(-58 ${left - 6})`} />
+        <Leaves transform={`translate(718 ${355 - right}) rotate(180)`} />
       </svg>
       <svg role="img" aria-label={hi ? "कक्षा 6, गणित में पैटर्न। त्रिभुजों में क्रम से 1, 3, 6 और 10 बिंदु हैं।" : "Class 6, Patterns in Mathematics. Four triangles made of 1, 3, 6 and 10 dots."}
         viewBox="0 0 660 360" className="relative block w-full overflow-visible drop-shadow-[0_14px_10px_rgba(55,37,14,.17)]">
         <defs>
           <radialGradient id="slate" cx=".37" cy=".36" r=".72">
-            <stop stopColor="#20513d"/><stop offset=".8" stopColor="#0b3627"/><stop offset="1" stopColor="#062b1e"/>
+            <stop stopColor="#0F5B38"/><stop offset=".8" stopColor="#14532D"/><stop offset="1" stopColor="#1A2E20"/>
           </radialGradient>
           <linearGradient id="teak" x2="0" y2="1">
             <stop stopColor="#f6d18d"/><stop offset=".17" stopColor="#c88743"/><stop offset=".48" stopColor="#d99e59"/><stop offset=".81" stopColor="#9c5a28"/><stop offset="1" stopColor="#593716"/>
@@ -70,7 +73,7 @@ export default function PatternBoard({hi}: {hi:boolean}) {
                   {Array.from({length:row+1}, (_,k) => <circle key={k} cx={(k-row/2)*28} r="8.4"/>)}
                 </g>
               ))}
-              <text y="53" fontSize="34" fontWeight="600" fill="#ffcf61">{n*(n+1)/2}</text>
+              <text y="53" fontSize="34" fontWeight="600" fill="#FBBF24">{n*(n+1)/2}</text>
             </g>
           ))}
         </g>

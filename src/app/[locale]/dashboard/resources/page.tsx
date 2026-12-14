@@ -230,7 +230,7 @@ export default function ResourcesLibraryPage() {
       </WorkspaceHeading>
 
       {/* Active Teaching Context Hero Banner (Mockup Screen 2) */}
-      <div className="bg-[#E7F1DF] border border-[#d5e4d2] rounded-2xl p-5 sm:p-6 shadow-2xs flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="bg-[#E8F3EA] border border-[#d5e4d2] rounded-2xl p-5 sm:p-6 shadow-2xs flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1">
           <div className="flex items-center gap-2 text-sm font-semibold text-emerald-800">
             <span className="w-2 h-2 rounded-full bg-emerald-700" />

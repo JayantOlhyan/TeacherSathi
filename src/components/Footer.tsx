@@ -42,11 +42,11 @@ export default function Footer() {
     {title:t("resources"), items:[["/#resources",hi ? "अध्याय खोजें":"Find a chapter"],["/assistant",hi ? "सहायक":"Guided assistant"],["/dashboard",hi ? "डैशबोर्ड":"Dashboard"]]},
     {title:t("support_heading"), items:[["/#faq",hi ? "आम सवाल":"Common questions"],["/support/contact",t("contact_support")],["/pricing",hi ? "योजनाएँ":"Plans"]]},
   ];
-  return <footer className="bg-[#103d28] text-[#faf8f2]">
+  return <footer className="bg-[#14532D] text-[#F8FAFC]">
     <div className="mx-auto w-[90%] max-w-[1440px] py-10 lg:py-14">
       <div className="grid grid-cols-2 gap-x-5 gap-y-8 md:grid-cols-[2fr_1fr_1fr]">
         <div className="col-span-2 md:col-span-1">
-          <div className="inline-flex"><Wordmark/></div>
+          <div className="inline-flex"><Wordmark dark/></div>
           <p className="mt-3 max-w-sm text-lg leading-relaxed text-[#dceadd]">{hi ? "कक्षा 6 से 10 के लिए अध्याय के अनुसार शिक्षण सामग्री।" : "Classroom materials, organised by chapter for Classes 6–10."}</p>
         </div>
         {sections.map(({title,items})=><div key={title}>
@@ -61,17 +61,17 @@ export default function Footer() {
         <button type="button" className="flex min-h-11 items-center gap-2 hover:underline" onClick={()=>dialog.current?.showModal()}><Accessibility size={19}/>{t("access_title")}</button>
       </div>
     </div>
-    <dialog ref={dialog} aria-labelledby="reading-title" className="m-auto max-h-[85dvh] w-[92%] max-w-md rounded-2xl bg-white p-6 text-[#103d28] backdrop:bg-black/40">
+    <dialog ref={dialog} aria-labelledby="reading-title" className="m-auto max-h-[85dvh] w-[92%] max-w-md rounded-2xl bg-white p-6 text-[#14532D] backdrop:bg-black/40">
       <div className="mb-3 flex items-center justify-between">
         <h2 id="reading-title" className="text-xl font-semibold">{t("access_title")}</h2>
         <button type="button" className="grid size-11 place-items-center" aria-label={t("done")} onClick={()=>dialog.current?.close()}><X/></button>
       </div>
       {settings.map(s=><label key={s} className="flex min-h-14 cursor-pointer items-center justify-between gap-3 border-t border-[#dceadd]">
-        {t(s)}<input type="checkbox" className="size-5 accent-[#103d28]" checked={active.includes(s)} onChange={e=>apply(e.target.checked ? [...active,s] : active.filter(k=>k!==s))}/>
+        {t(s)}<input type="checkbox" className="size-5 accent-[#14532D]" checked={active.includes(s)} onChange={e=>apply(e.target.checked ? [...active,s] : active.filter(k=>k!==s))}/>
       </label>)}
       <div className="mt-4 flex justify-between gap-2">
         <button className="underline" type="button" onClick={()=>apply([])}>{t("reset")}</button>
-        <button className="min-h-11 rounded-lg bg-[#103d28] px-5 text-white" type="button" onClick={()=>dialog.current?.close()}>{t("done")}</button>
+        <button className="min-h-11 rounded-lg bg-[#14532D] px-5 text-white" type="button" onClick={()=>dialog.current?.close()}>{t("done")}</button>
       </div>
     </dialog>
   </footer>;

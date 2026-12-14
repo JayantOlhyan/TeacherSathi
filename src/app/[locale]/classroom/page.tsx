@@ -576,7 +576,7 @@ export default function ClassroomKioskPage() {
 
   if (isInitializing) {
     return (
-      <div className="min-h-screen bg-[#0C211C] text-slate-100 flex items-center justify-center font-sans">
+      <div className="min-h-screen bg-[#1A2E20] text-slate-100 flex items-center justify-center font-sans">
         <div className="flex flex-col items-center gap-4">
           <div className="w-14 h-14 border-4 border-emerald-400 border-t-transparent rounded-full animate-spin"></div>
           <p className="text-emerald-300 font-semibold text-base tracking-wide">
@@ -590,7 +590,7 @@ export default function ClassroomKioskPage() {
   return (
     <div
       className={`min-h-screen flex flex-col font-sans select-none overflow-hidden relative transition-colors duration-200 ${
-        isDark ? "bg-[#0C211C] text-slate-100" : "bg-[#FAF8F2] text-slate-900"
+        isDark ? "bg-[#1A2E20] text-slate-100" : "bg-[#F8FAFC] text-slate-900"
       }`}
     >
       {/* Reconnection Alert Banner */}
@@ -762,7 +762,7 @@ export default function ClassroomKioskPage() {
             <div className="flex items-center gap-4">
               <a
                 href={returnUrl}
-                className="min-h-[64px] bg-[#155537] hover:bg-[#103d28] text-white font-semibold text-base px-8 rounded-2xl transition-all shadow-lg active:scale-95 cursor-pointer flex items-center justify-center"
+                className="min-h-[64px] bg-[#0F5B38] hover:bg-[#14532D] text-white font-semibold text-base px-8 rounded-2xl transition-all shadow-lg active:scale-95 cursor-pointer flex items-center justify-center"
               >
                 Return to Chapter Workspace
               </a>
@@ -814,7 +814,7 @@ export default function ClassroomKioskPage() {
                 {/* Primary Standalone Start Button (>= 64px, Prominent Action) */}
                 <button
                   onClick={handleStartOnDisplay}
-                  className="min-h-[64px] px-8 sm:px-10 rounded-2xl bg-[#155537] hover:bg-[#103d28] active:bg-emerald-700 text-white font-semibold text-lg sm:text-xl shadow-sm flex items-center justify-center gap-3 transition-all active:scale-95 cursor-pointer border-2 border-emerald-400/50"
+                  className="min-h-[64px] px-8 sm:px-10 rounded-2xl bg-[#0F5B38] hover:bg-[#14532D] active:bg-emerald-700 text-white font-semibold text-lg sm:text-xl shadow-sm flex items-center justify-center gap-3 transition-all active:scale-95 cursor-pointer border-2 border-emerald-400/50"
                 >
                   <Play className="w-6 h-6 fill-current" />
                   <span>Start class</span>
@@ -835,7 +835,7 @@ export default function ClassroomKioskPage() {
                       onClick={() => handleSelectPresetChapter(idx)}
                       className={`p-4 rounded-2xl border text-left transition-all cursor-pointer ${
                         activePresetIndex === idx
-                          ? "bg-[#155537] text-white border-emerald-400 ring-2 ring-emerald-400/40 shadow-md"
+                          ? "bg-[#0F5B38] text-white border-emerald-400 ring-2 ring-emerald-400/40 shadow-md"
                           : isDark
                           ? "bg-slate-900/60 hover:bg-slate-800 text-slate-200 border-slate-700"
                           : "bg-slate-50 hover:bg-slate-100 text-slate-800 border-slate-200"

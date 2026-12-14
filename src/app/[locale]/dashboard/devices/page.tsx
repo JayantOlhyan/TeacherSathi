@@ -77,12 +77,12 @@ export default function SmartboardDevicesPage() {
         title={["Smartboards", "स्मार्टबोर्ड"]}
         description={["Preview mode. These sample displays reset when you refresh. No hardware is paired.", "पूर्वावलोकन। रीफ़्रेश करने पर उदाहरण फिर से दिखेंगे। कोई असली बोर्ड नहीं जुड़ता।"]}
       >
-        <button onClick={() => setIsModalOpen(true)} className="inline-flex items-center gap-2 rounded-xl bg-[#103D28] px-5 py-2 text-white hover:bg-green-900">
+        <button onClick={() => setIsModalOpen(true)} className="inline-flex items-center gap-2 rounded-xl bg-[#14532D] px-5 py-2 text-white hover:bg-green-900">
           <Plus className="size-5" /> Add sample board
         </button>
       </WorkspaceHeading>
 
-      <dl className="grid grid-cols-2 gap-3 rounded-2xl bg-[#E7F1DF] p-5 text-[#103D28] sm:grid-cols-4">
+      <dl className="grid grid-cols-2 gap-3 rounded-2xl bg-[#E8F3EA] p-5 text-[#14532D] sm:grid-cols-4">
         {[
           ["Displays", devices.length],
           ["In use", devices.filter(board => board.status === "in_use").length],

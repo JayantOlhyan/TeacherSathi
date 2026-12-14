@@ -30,7 +30,7 @@ export default function Directory({books, grade, subject, hi}: {
 
   return <>
     <div className="my-6 flex flex-col gap-3 sm:flex-row">
-      <label className="flex min-h-12 flex-1 items-center gap-3 rounded-xl border border-[#b4c4b4] bg-white px-4 focus-within:ring-2 focus-within:ring-[#103d28]">
+      <label className="flex min-h-12 flex-1 items-center gap-3 rounded-xl border border-[#b4c4b4] bg-white px-4 focus-within:ring-2 focus-within:ring-[#14532D]">
         <Search aria-hidden size={19}/><span className="sr-only">{searchLabel}</span>
         <input type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder={searchLabel}
           className="min-w-0 flex-1 bg-transparent py-3 text-base outline-none placeholder:text-[#516556]"/>
@@ -53,8 +53,8 @@ export default function Directory({books, grade, subject, hi}: {
       {showBooks ? books.map(book=>{
         const Icon = icons[book.name] || BookOpen;
         return <li key={book.subject}>
-          <Link href={`/content/${grade}/${book.subject}`} prefetch={false} className="flex items-center gap-4 p-4 hover:bg-[#f4f8f1] focus-visible:-outline-offset-4 sm:p-5">
-            <span className="rounded-xl bg-[#e7f1df] p-3"><Icon size={24} aria-hidden strokeWidth={1.7}/></span>
+          <Link href={`/content/${grade}/${book.subject}`} prefetch={false} className="flex items-center gap-4 p-4 hover:bg-[#E8F3EA] focus-visible:-outline-offset-4 sm:p-5">
+            <span className="rounded-xl bg-[#E8F3EA] p-3"><Icon size={24} aria-hidden strokeWidth={1.7}/></span>
             <span className="flex flex-1 flex-col justify-between gap-1 sm:flex-row sm:items-center">
               <span className="text-xl font-semibold">{hi?book.hindi:book.name}<span className="ml-3 hidden font-normal text-[#506456] sm:inline">{hi?book.name:book.hindi}</span></span>
               <span className="tabular-nums text-[#43574a]">{book.chapters.length} {hi?"अध्याय":"chapters"}</span>
@@ -68,7 +68,7 @@ export default function Directory({books, grade, subject, hi}: {
         const alt = hi?c.en:c.hi;
         return <li key={book.subject+c.id}>
           <Link href={`/content/${grade}/${book.subject}/chapter-${c.id}`} prefetch={false}
-            className="flex items-center gap-3 px-3 py-5 hover:bg-[#f4f8f1] focus-visible:-outline-offset-4 sm:gap-5 sm:px-6">
+            className="flex items-center gap-3 px-3 py-5 hover:bg-[#E8F3EA] focus-visible:-outline-offset-4 sm:gap-5 sm:px-6">
             <span className="self-start font-editorial text-xl tabular-nums text-[#436448]">{String(c.id).padStart(2,"0")}</span>
             <span className="flex min-w-0 flex-1 flex-col justify-between gap-2 lg:flex-row lg:items-center">
               <span>

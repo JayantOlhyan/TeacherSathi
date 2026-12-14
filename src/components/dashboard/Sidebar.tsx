@@ -1,9 +1,10 @@
 "use client";
 
+import BrandLogo from "@/components/BrandLogo";
 import { useEffect, useRef, useState } from "react";
 import { useLocale } from "next-intl";
 import {
-  Home, Library, Users, ClipboardCheck, ChartNoAxesColumn, Settings, BookOpen,
+  Home, Library, Users, ClipboardCheck, ChartNoAxesColumn, Settings,
   Menu, X, PenLine, FolderOpen, Building2, CreditCard, Files, Compass,
 } from "lucide-react";
 import { Link, usePathname } from "@/i18n/routing";
@@ -50,11 +51,10 @@ export function Sidebar() {
   const menu = (
     <>
       <div className="flex min-h-[76px] items-center justify-between gap-2 px-5">
-        <Link href="/" onClick={close} className="inline-flex items-center gap-2 text-[#103D28]">
-          <BookOpen size={32} strokeWidth={1.8} aria-hidden />
-          <span className="font-editorial text-[23px] font-bold tracking-tight">TeacherSathi</span>
+        <Link href="/" onClick={close} className="inline-flex items-center gap-2 text-[#14532D]">
+          <BrandLogo className="w-[182px]" />
         </Link>
-        <button type="button" className="grid size-11 place-items-center rounded-lg hover:bg-[#edf4e8] lg:hidden" aria-label={hi ? "मेन्यू बंद करें" : "Close menu"} onClick={close}>
+        <button type="button" className="grid size-11 place-items-center rounded-lg hover:bg-[#E8F3EA] lg:hidden" aria-label={hi ? "मेन्यू बंद करें" : "Close menu"} onClick={close}>
           <X aria-hidden />
         </button>
       </div>
@@ -66,7 +66,7 @@ export function Sidebar() {
               return <Link key={href} href={href} onClick={close} prefetch={false}
                 aria-current={active ? "page" : undefined}
                 className={"flex min-h-12 items-center gap-3.5 rounded-lg px-4 py-2 text-[17px] " +
-                  (active ? "bg-[#e5f0df] font-semibold text-[#103d28]" : "font-medium text-[#303b34] hover:bg-[#f3f6f1]")}>
+                  (active ? "bg-[#e5f0df] font-semibold text-[#14532D]" : "font-medium text-[#303b34] hover:bg-[#f3f6f1]")}>
                 <Icon size={21} strokeWidth={1.8} aria-hidden />
                 {hi ? hindi : en}
               </Link>;
@@ -80,7 +80,7 @@ export function Sidebar() {
     <aside className="hidden h-full w-60 shrink-0 flex-col border-r border-[#dde4db] bg-white lg:flex print:!hidden">{menu}</aside>
     <button type="button" aria-label={hi ? "मेन्यू खोलें" : "Open menu"} aria-haspopup="dialog"
       onClick={() => drawer.current?.showModal()}
-      className="absolute left-3 top-3 z-30 grid size-11 place-items-center rounded-lg text-[#103d28] hover:bg-[#edf4e8] lg:hidden print:hidden">
+      className="absolute left-3 top-3 z-30 grid size-11 place-items-center rounded-lg text-[#14532D] hover:bg-[#E8F3EA] lg:hidden print:hidden">
       <Menu aria-hidden />
     </button>
     <dialog ref={drawer} aria-label={label} onClick={event => { if (event.target === drawer.current) close(); }}

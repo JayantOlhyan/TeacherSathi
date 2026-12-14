@@ -6,8 +6,8 @@ import ChapterPicker from "@/components/landing/ChapterPicker";
 const lesson = "/content/class-6/mathematics/chapter-1";
 const wrap = "mx-auto w-[90%] max-w-[1440px]";
 const heading = "font-editorial text-[clamp(2rem,3.5vw,3.5rem)] font-bold leading-[1.15] tracking-[-.035em]";
-const primary = "inline-flex min-h-14 items-center justify-center rounded-lg bg-[#ffb800] px-7 py-3 text-lg font-semibold text-[#102716] transition-colors hover:bg-[#f9c643]";
-const underline = "inline-flex min-h-12 items-center gap-2 text-lg font-medium underline decoration-1 underline-offset-[6px] hover:text-[#28664a]";
+const primary = "inline-flex min-h-14 items-center justify-center rounded-lg bg-[#FBBF24] px-7 py-3 text-lg font-semibold text-[#1A2E20] transition-colors hover:bg-[#F59E0B]";
+const underline = "inline-flex min-h-12 items-center gap-2 text-lg font-medium underline decoration-1 underline-offset-[6px] hover:text-[#0F5B38]";
 
 export default function Home({params}:{params:{locale:string}}) {
   const hi = params.locale === "hi";
@@ -25,10 +25,10 @@ export default function Home({params}:{params:{locale:string}}) {
   ];
 
   return (
-    <div className="overflow-clip bg-[#faf8f2] text-[#103d28]">
+    <div className="overflow-clip bg-[#F8FAFC] text-[#14532D]">
       <section aria-labelledby="home-heading" className={wrap+" grid items-center gap-y-14 pb-16 pt-12 sm:pb-24 sm:pt-16 lg:grid-cols-[47%_49%] lg:justify-between lg:pb-[clamp(5rem,8vw,9rem)] lg:pt-[clamp(4.5rem,7vw,8rem)]"}>
         <div className="relative z-10">
-          <h1 id="home-heading" className={"font-editorial font-bold text-[#0b371e] "+(hi ? "text-[clamp(2.6rem,5vw,5rem)] leading-[1.27]" : "text-[clamp(2.45rem,10.5vw,4.7rem)] leading-[1.03] tracking-[-.05em] lg:text-[clamp(3rem,5.35vw,5.35rem)]")}>
+          <h1 id="home-heading" className={"font-editorial font-bold text-[#14532D] "+(hi ? "text-[clamp(2.6rem,5vw,5rem)] leading-[1.27]" : "text-[clamp(2.45rem,10.5vw,4.7rem)] leading-[1.03] tracking-[-.05em] lg:text-[clamp(3rem,5.35vw,5.35rem)]")}>
             {t("From chapter to", "अध्याय से")}<br/>{t("classroom.", "कक्षा तक।")}
           </h1>
           <p className="mt-6 max-w-[30em] text-[clamp(1.125rem,1.72vw,1.65rem)] leading-snug text-[#222c23]">
@@ -42,7 +42,7 @@ export default function Home({params}:{params:{locale:string}}) {
         <div className="mx-auto w-[91%] max-w-[710px] lg:w-full"><PatternBoard hi={hi}/></div>
       </section>
 
-      <section id="resources" className="scroll-mt-20 border-y border-[#cedac9] bg-[#eaf1e5] py-12 sm:py-16">
+      <section id="resources" className="scroll-mt-20 border-y border-[#cedac9] bg-[#E8F3EA] py-12 sm:py-16">
         <div className={wrap}>
           <h2 className={heading+" mb-7"}>{t("Find your chapter", "अपना अध्याय खोजें")}</h2>
           <ChapterPicker hi={hi}/>
@@ -67,11 +67,11 @@ export default function Home({params}:{params:{locale:string}}) {
             ))}
           </ol>
         </div>
-        <div id="metamorphic-console" className="scroll-mt-24 rounded-2xl bg-[#123f30] p-6 text-[#fffdf3] sm:p-12">
+        <div id="metamorphic-console" className="scroll-mt-24 rounded-2xl bg-[#14532D] p-6 text-[#fffdf3] sm:p-12">
           <p className="text-lg text-[#d2e6d5]">{t("Class 6 · Patterns in Mathematics", "कक्षा 6 · गणित में पैटर्न")}</p>
           <h3 className="font-editorial mt-5 text-3xl font-semibold sm:text-4xl">{t("What comes next?", "अगली संख्या क्या है?")}</h3>
           <p className="font-editorial my-8 flex justify-between text-[clamp(2rem,4vw,4rem)] font-semibold tabular-nums" dir="ltr">
-            {[1,3,6,10].map(n => <span key={n}>{n}</span>)}<span className="text-[#ffcf61]">?</span>
+            {[1,3,6,10].map(n => <span key={n}>{n}</span>)}<span className="text-[#FBBF24]">?</span>
           </p>
           <details className="group border-t border-white/30">
             <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between text-lg font-semibold text-[#ffda80] [&::-webkit-details-marker]:hidden">
@@ -99,9 +99,9 @@ export default function Home({params}:{params:{locale:string}}) {
         </div>
       </section>
 
-      <section id="about" className="relative isolate scroll-mt-20 overflow-hidden bg-[#103d28] px-6 py-16 text-center text-white sm:py-20">
+      <section id="about" className="relative isolate scroll-mt-20 overflow-hidden bg-[#14532D] px-6 py-16 text-center text-white sm:py-20">
         <div aria-hidden className="absolute inset-0 -z-10 bg-[url('/jungle-bg.webp')] bg-cover bg-[center_80%] opacity-45"/>
-        <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,transparent,#103d28_34%,#103d28_66%,transparent)]"/>
+        <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,transparent,#14532D_34%,#14532D_66%,transparent)]"/>
         <h2 id="mission" className={heading}>{t("Ready for your next class?", "अगली कक्षा के लिए तैयार हैं?")}</h2>
         <p className="mx-auto mb-7 mt-4 max-w-xl text-lg leading-relaxed">{t("Choose a chapter and let the guided assistant find the materials you can use today.", "अध्याय चुनें और सहायक की मदद से आज की कक्षा के लिए सामग्री खोजें।")}</p>
         <Link href="/assistant" className={primary}>{t("Open assistant", "सहायक खोलें")}</Link>

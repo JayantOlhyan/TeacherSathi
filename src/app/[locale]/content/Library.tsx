@@ -32,7 +32,7 @@ export function Sprig() {
       {[[62,138,-72],[79,120,22],[107,94,-69],[127,75,20],[144,60,-60],[158,49,3],[170,39,-35]].map(([x,y,a],i)=>(
         <g key={x} transform={`translate(${x} ${y}) rotate(${a}) scale(${1-i*.066})`}>
           <path d="M0 0Q19 -31 75 -12Q39 16 0 0Z" fill="currentColor" fillOpacity={i%2 ? .66 : 1}/>
-          <path d="M0 0Q37 -10 68 -11M23 -5l8 -10M33 -7l7 7M44 -9l8 -6" stroke="#e7f1df" strokeWidth="1.1"/>
+          <path d="M0 0Q37 -10 68 -11M23 -5l8 -10M33 -7l7 7M44 -9l8 -6" stroke="#E8F3EA" strokeWidth="1.1"/>
         </g>
       ))}
     </svg>
@@ -52,9 +52,9 @@ export function Library({grade, subject, locale}:LibraryParams) {
   const selected = books.find(book=>book.subject===subject);
   if (subject && !selected) notFound();
 
-  return <div className="min-h-[70vh] bg-[#faf8f2] text-[#103d28]">
+  return <div className="min-h-[70vh] bg-[#F8FAFC] text-[#14532D]">
     <div className="mx-auto max-w-6xl px-4 pb-20 pt-6 sm:px-8 sm:pt-10">
-      <header className="relative overflow-hidden rounded-2xl bg-[#e7f1df] px-5 py-6 sm:p-8 md:pr-60">
+      <header className="relative overflow-hidden rounded-2xl bg-[#E8F3EA] px-5 py-6 sm:p-8 md:pr-60">
         <Sprig/>
         <p className="mb-2 font-medium">
           {selected ? <Link href={`/content/${grade}`} className="underline underline-offset-4">{hi?"सभी विषय":"All subjects"}</Link> : "NCERT"}
@@ -67,7 +67,7 @@ export function Library({grade, subject, locale}:LibraryParams) {
           {grades.map(item=><Link key={item} prefetch={false}
             href={`/content/${slug(item)}${subject?"/"+subject:""}`}
             aria-current={item===name?"page":undefined}
-            className={`inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg px-3 font-semibold ${item===name?"bg-[#103d28] text-white":"bg-white/90 hover:underline"}`}>
+            className={`inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg px-3 font-semibold ${item===name?"bg-[#14532D] text-white":"bg-white/90 hover:underline"}`}>
               <span className="sr-only sm:not-sr-only">{hi?"कक्षा":"Class"}&nbsp;</span>{item.slice(6)}
           </Link>)}
         </nav>

@@ -49,7 +49,7 @@ export default function ReportsPage() {
         title={["Assessment reports", "मूल्यांकन रिपोर्ट"]}
         description={["Review results by class or look at individual questions.", "कक्षा के परिणाम देखें या प्रत्येक प्रश्न का विश्लेषण करें।"]}
       >
-        <Link href="/dashboard/analytics" className="inline-flex items-center gap-2 rounded-xl bg-[#103D28] px-5 py-2 text-white hover:bg-green-900">
+        <Link href="/dashboard/analytics" className="inline-flex items-center gap-2 rounded-xl bg-[#14532D] px-5 py-2 text-white hover:bg-green-900">
           <BrainCircuit className="size-5" /> Class insights
         </Link>
       </WorkspaceHeading>
@@ -97,7 +97,7 @@ export default function ReportsPage() {
               </thead>
               <tbody className="divide-y divide-gray-50 text-sm">
                 {assessments.map((a) => (
-                  <tr key={a.id} className="hover:bg-[#FDFBF7] transition-all">
+                  <tr key={a.id} className="hover:bg-[#F8FAFC] transition-all">
                     <td className="py-4 px-4 font-bold text-gray-800">
                       {a.title}
                     </td>

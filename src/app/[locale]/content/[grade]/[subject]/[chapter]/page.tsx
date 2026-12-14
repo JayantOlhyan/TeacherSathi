@@ -67,7 +67,7 @@ export default function ChapterPage({params}:{params:Params}){
   const adjacent = NCERT_SYLLABUS[className][subjectName].filter(c=>Math.abs(c.id-info.id)===1);
   const schema = {"@context":"https://schema.org","@type":"LearningResource",name:title,description,url,educationalLevel:className,about:subjectName,
     hasPart:resources.map(r=>({"@type":"LearningResource",name:r.label,url:"https://teacher-sathi.online"+r.href}))};
-  return <article className="min-h-[70vh] bg-[#faf8f2] text-[#103d28]">
+  return <article className="min-h-[70vh] bg-[#F8FAFC] text-[#14532D]">
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,"\\u003c")}}/>
     <div className="mx-auto max-w-5xl px-4 pb-20 pt-3 sm:px-8 sm:pt-6">
       <div className="mb-4 flex flex-wrap items-center justify-between gap-x-5">
@@ -78,13 +78,13 @@ export default function ChapterPage({params}:{params:Params}){
         </nav>
         <ChapterActions course={course} hi={hi}/>
       </div>
-      <header className="relative overflow-hidden rounded-2xl bg-[#e7f1df] p-5 sm:p-8 md:pr-60">
+      <header className="relative overflow-hidden rounded-2xl bg-[#E8F3EA] p-5 sm:p-8 md:pr-60">
         <Sprig/>
         <h1 className="font-editorial text-3xl font-semibold leading-tight sm:text-5xl">{heading}</h1>
         {heading!==otherTitle && <p className="mt-2 text-xl leading-relaxed text-[#415e49]">{otherTitle}</p>}
         <p className="mt-3 max-w-2xl text-base leading-relaxed sm:text-lg">{description}</p>
         {pack && <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2">
-          <Link className="rounded-xl bg-[#103d28] px-5 py-3 font-semibold text-white hover:bg-[#245638]" href={base+"/practice"}>{t("Open teaching materials","शिक्षण सामग्री खोलें")}</Link>
+          <Link className="rounded-xl bg-[#14532D] px-5 py-3 font-semibold text-white hover:bg-[#245638]" href={base+"/practice"}>{t("Open teaching materials","शिक्षण सामग्री खोलें")}</Link>
           <a href={slides} download className="inline-flex min-h-11 items-center gap-2 font-semibold hover:underline"><Download aria-hidden size={18}/>{t("Download PPTX","PPTX डाउनलोड करें")}</a>
         </div>}
       </header>
@@ -93,7 +93,7 @@ export default function ChapterPage({params}:{params:Params}){
       {pack && hi && <p className="mb-3">पाठ योजना, लिखित अभ्यास और स्लाइड अंग्रेज़ी में हैं।</p>}
       {resources.length ? <ul className="divide-y divide-[#dce4da] overflow-hidden rounded-xl border border-[#dce4da] bg-white">
         {resources.map(({icon:Icon,href,label,detail})=><li key={href}>
-          <Link href={href} prefetch={false} className="flex items-center gap-4 px-4 py-4 hover:bg-[#f4f8f1] focus-visible:-outline-offset-4 sm:px-6">
+          <Link href={href} prefetch={false} className="flex items-center gap-4 px-4 py-4 hover:bg-[#E8F3EA] focus-visible:-outline-offset-4 sm:px-6">
             <Icon size={22} strokeWidth={1.7} aria-hidden/>
             <span className="flex flex-1 flex-col justify-between gap-1 sm:flex-row sm:items-center">
               <span className="text-lg font-semibold">{label}</span>

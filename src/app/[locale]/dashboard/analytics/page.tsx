@@ -430,7 +430,7 @@ export default function TeacherAnalyticsPage() {
         description={["See which topics need another lesson and plan follow-up practice.", "देखें किन विषयों को दोबारा पढ़ाना है और अभ्यास की योजना बनाएँ।"]}
       />
 
-      <div className="rounded-2xl bg-[#E7F1DF] p-4 sm:p-5">
+      <div className="rounded-2xl bg-[#E8F3EA] p-4 sm:p-5">
         {/* Filters and Actions */}
         <div className="flex flex-wrap items-center gap-3">
           {/* Class Selector */}
@@ -438,7 +438,7 @@ export default function TeacherAnalyticsPage() {
             <select
               value={selectedClassId}
               onChange={(e) => setSelectedClassId(e.target.value)}
-              className="appearance-none bg-[#FDFBF7] border border-gray-200 rounded-xl px-4 py-2.5 pr-9 text-sm font-semibold text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#14532D]/20 cursor-pointer shadow-sm"
+              className="appearance-none bg-[#F8FAFC] border border-gray-200 rounded-xl px-4 py-2.5 pr-9 text-sm font-semibold text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#14532D]/20 cursor-pointer shadow-sm"
             >
               {classes.map((c) => (
                 <option key={c.id} value={c.id}>
@@ -454,7 +454,7 @@ export default function TeacherAnalyticsPage() {
             <select
               value={selectedChapterId}
               onChange={(e) => setSelectedChapterId(e.target.value)}
-              className="appearance-none bg-[#FDFBF7] border border-gray-200 rounded-xl px-4 py-2.5 pr-9 text-sm font-semibold text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#14532D]/20 cursor-pointer shadow-sm"
+              className="appearance-none bg-[#F8FAFC] border border-gray-200 rounded-xl px-4 py-2.5 pr-9 text-sm font-semibold text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#14532D]/20 cursor-pointer shadow-sm"
             >
               <option value="">All Syllabus Chapters</option>
               {chapters.map((ch) => (
@@ -523,7 +523,7 @@ export default function TeacherAnalyticsPage() {
           </p>
           <div className="pt-2">
             <Link href="/dashboard/assessments/create">
-              <Button className="bg-[#14532D] hover:bg-[#0f4022] text-white text-sm font-semibold px-6 py-2.5 rounded-xl shadow-sm">
+              <Button className="bg-[#14532D] hover:bg-[#14532D] text-white text-sm font-semibold px-6 py-2.5 rounded-xl shadow-sm">
                 Create & Assign Assessment
               </Button>
             </Link>
@@ -673,7 +673,7 @@ export default function TeacherAnalyticsPage() {
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse">
                   <thead>
-                    <tr className="border-b border-gray-100 text-xs font-semibold text-gray-600 bg-[#FDFBF7]">
+                    <tr className="border-b border-gray-100 text-xs font-semibold text-gray-600 bg-[#F8FAFC]">
                       <th className="py-3 px-4">Intervention Title</th>
                       <th className="py-3 px-4">Concept</th>
                       <th className="py-3 px-4">Status</th>
@@ -772,7 +772,7 @@ export default function TeacherAnalyticsPage() {
               ).map((student) => (
                 <div
                   key={student.studentId}
-                  className="p-4 rounded-2xl border border-gray-100 bg-[#FDFBF7] flex items-center justify-between"
+                  className="p-4 rounded-2xl border border-gray-100 bg-[#F8FAFC] flex items-center justify-between"
                 >
                   <div>
                     <h5 className="text-sm font-semibold text-gray-900">{student.fullName}</h5>
@@ -806,7 +806,7 @@ export default function TeacherAnalyticsPage() {
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse">
                 <thead>
-                  <tr className="border-b border-gray-100 text-xs font-semibold text-gray-600 bg-[#FDFBF7]">
+                  <tr className="border-b border-gray-100 text-xs font-semibold text-gray-600 bg-[#F8FAFC]">
                     <th className="py-3.5 px-4">Concept Name</th>
                     <th className="py-3.5 px-4">Chapter</th>
                     <th className="py-3.5 px-4">Mastery Score</th>
@@ -818,7 +818,7 @@ export default function TeacherAnalyticsPage() {
                 </thead>
                 <tbody className="divide-y divide-gray-50 text-sm">
                   {report.conceptMasteries.map((c) => (
-                    <tr key={c.conceptId} className="hover:bg-[#FDFBF7] transition-all">
+                    <tr key={c.conceptId} className="hover:bg-[#F8FAFC] transition-all">
                       <td className="py-4 px-4 font-bold text-gray-800">
                         <div>{c.conceptNameEn}</div>
                         {c.conceptNameHi && <div className="text-xs text-gray-600 font-normal">{c.conceptNameHi}</div>}
@@ -895,7 +895,7 @@ export default function TeacherAnalyticsPage() {
                           <Button
                             onClick={() => handleOpenRemediation(c)}
                             size="sm"
-                            className="bg-[#14532D] hover:bg-[#0f4022] text-white text-sm font-semibold px-3 py-1.5 rounded-xl shadow-xs inline-flex items-center gap-1.5"
+                            className="bg-[#14532D] hover:bg-[#14532D] text-white text-sm font-semibold px-3 py-1.5 rounded-xl shadow-xs inline-flex items-center gap-1.5"
                           >
                             <Sparkles className="w-3.5 h-3.5 text-amber-300" />
                             Remediate
@@ -972,7 +972,7 @@ export default function TeacherAnalyticsPage() {
                   setInspectingConcept(null);
                   handleOpenRemediation(c);
                 }}
-                className="bg-[#14532D] hover:bg-[#0f4022] text-white text-sm font-semibold px-4 py-2 rounded-xl flex items-center gap-1.5"
+                className="bg-[#14532D] hover:bg-[#14532D] text-white text-sm font-semibold px-4 py-2 rounded-xl flex items-center gap-1.5"
               >
                 <Sparkles className="w-3.5 h-3.5 text-amber-300" /> Generate Remediation
               </Button>
@@ -1088,7 +1088,7 @@ export default function TeacherAnalyticsPage() {
                     </h4>
                     <div className="space-y-3">
                       {remediationArtifact.practice_questions.map((q) => (
-                        <div key={q.question_number} className="bg-[#FDFBF7] p-4 rounded-2xl border border-gray-100 text-xs">
+                        <div key={q.question_number} className="bg-[#F8FAFC] p-4 rounded-2xl border border-gray-100 text-xs">
                           <p className="font-bold text-gray-800">
                             Q{q.question_number}. {q.question_text}
                           </p>
@@ -1137,7 +1137,7 @@ export default function TeacherAnalyticsPage() {
                 <Button
                   onClick={handleAssignIntervention}
                   disabled={assigningIntervention || currentInterventionStatus === "ASSIGNED"}
-                  className="bg-[#14532D] hover:bg-[#0f4022] text-white text-sm font-semibold px-5 py-2 rounded-xl flex items-center gap-2 shadow-xs"
+                  className="bg-[#14532D] hover:bg-[#14532D] text-white text-sm font-semibold px-5 py-2 rounded-xl flex items-center gap-2 shadow-xs"
                 >
                   <Send className="w-3.5 h-3.5" />
                   {assigningIntervention

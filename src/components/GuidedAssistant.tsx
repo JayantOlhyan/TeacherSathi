@@ -21,8 +21,8 @@ const subjectNames: Record<string, string> = {
   Mathematics: 'गणित', Science: 'विज्ञान', Hindi: 'हिंदी', English: 'अंग्रेज़ी', 'Social Science': 'सामाजिक विज्ञान',
 };
 const slug = (name: string) => name.toLowerCase().replace(/\s+/g, '-');
-const focus = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#103D28]';
-const field = 'mt-2 block min-h-12 w-full min-w-0 rounded-lg border border-[#87978A] bg-white px-3 py-2 text-base font-normal text-[#17291E] ' + focus;
+const focus = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#14532D]';
+const field = 'mt-2 block min-h-12 w-full min-w-0 rounded-lg border border-[#87978A] bg-white px-3 py-2 text-base font-normal text-[#1A2E20] ' + focus;
 
 export default function GuidedAssistant() {
   const hi = useLocale() === 'hi';
@@ -47,14 +47,14 @@ export default function GuidedAssistant() {
   }
 
   return (
-    <section className="mx-auto w-full max-w-5xl px-3 py-6 text-[#17291E] sm:px-6 sm:py-10" aria-labelledby="guide-title">
-      <header className="relative isolate overflow-hidden rounded-t-2xl border border-b-0 border-[#D0DDCA] bg-[#E7F1DF] px-5 py-6 sm:px-8 sm:py-8">
+    <section className="mx-auto w-full max-w-5xl px-3 py-6 text-[#1A2E20] sm:px-6 sm:py-10" aria-labelledby="guide-title">
+      <header className="relative isolate overflow-hidden rounded-t-2xl border border-b-0 border-[#D0DDCA] bg-[#E8F3EA] px-5 py-6 sm:px-8 sm:py-8">
         <div aria-hidden="true" className="absolute inset-y-0 right-0 -z-10 hidden w-[28%] bg-[url('/jungle-bg.webp')] bg-cover bg-center opacity-80 [mask-image:linear-gradient(to_right,transparent,black_85%)] md:block" />
         <div className="md:w-[76%]">
           <p className="mb-2 flex items-center gap-2 text-base font-medium text-[#385C42]">
             <BookOpen size={20} aria-hidden />{hi ? 'शिक्षण सामग्री · कक्षा ६–१०' : 'Resource finder · Classes 6–10'}
           </p>
-          <h1 id="guide-title" className="text-balance font-editorial text-3xl font-semibold leading-tight text-[#103D28] sm:text-[2.625rem]">
+          <h1 id="guide-title" className="text-balance font-editorial text-3xl font-semibold leading-tight text-[#14532D] sm:text-[2.625rem]">
             {hi ? 'आज क्या पढ़ाना है?' : 'What are you teaching today?'}
           </h1>
           <p className="mt-2 max-w-xl text-base leading-relaxed text-[#344D3B]">
@@ -97,7 +97,7 @@ export default function GuidedAssistant() {
               <label key={en} className="relative min-w-0 cursor-pointer">
                 <input className="peer sr-only" type="radio" name="resource" checked={!prompt.trim() && task === i}
                   onChange={() => { setTask(i); setPrompt(''); }} />
-                <span className="flex h-full min-h-14 flex-col items-center justify-center gap-1 rounded-lg text-center sm:flex-row sm:justify-start sm:gap-2 sm:text-left border border-[#ADBEA9] bg-white px-2 py-2 text-base font-medium text-[#103D28] hover:border-[#103D28] peer-checked:border-[#103D28] peer-checked:bg-[#E7F1DF] peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[#103D28] sm:px-3">
+                <span className="flex h-full min-h-14 flex-col items-center justify-center gap-1 rounded-lg text-center sm:flex-row sm:justify-start sm:gap-2 sm:text-left border border-[#ADBEA9] bg-white px-2 py-2 text-base font-medium text-[#14532D] hover:border-[#14532D] peer-checked:border-[#14532D] peer-checked:bg-[#E8F3EA] peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[#14532D] sm:px-3">
                   <Icon className="shrink-0" size={19} aria-hidden="true" /><span className="min-w-0 [overflow-wrap:anywhere]">{hi ? hindi : en}</span>
                   {!prompt.trim() && task === i && <Check aria-hidden className="absolute right-2 top-2 ml-auto shrink-0 sm:static" size={16} />}
                 </span>
@@ -115,18 +115,18 @@ export default function GuidedAssistant() {
           <p className="max-w-md text-sm leading-relaxed text-[#485C4C]">
             {hi ? 'आपका सवाल इसी डिवाइस पर रहता है।' : 'Your question stays on this device.'}
           </p>
-          <button className={'inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-lg bg-[#103D28] px-6 py-3 font-semibold text-white hover:bg-[#1A5135] sm:w-auto ' + focus} type="submit">
+          <button className={'inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-lg bg-[#14532D] px-6 py-3 font-semibold text-white hover:bg-[#1A5135] sm:w-auto ' + focus} type="submit">
             {hi ? 'सामग्री खोजें' : 'Find resources'} <ArrowRight size={19} aria-hidden="true" />
           </button>
         </div>
       </form>
       <div aria-live="polite" aria-atomic="true">
-        {result && <div className="mt-5 rounded-2xl border border-[#D0DDCA] bg-[#FAF8F2] p-5 sm:p-8">
-          <h2 ref={resultTitle} tabIndex={-1} className="scroll-mt-28 text-2xl font-semibold text-[#103D28]">{hi ? current.hi : current.en}</h2>
+        {result && <div className="mt-5 rounded-2xl border border-[#D0DDCA] bg-[#F8FAFC] p-5 sm:p-8">
+          <h2 ref={resultTitle} tabIndex={-1} className="scroll-mt-28 text-2xl font-semibold text-[#14532D]">{hi ? current.hi : current.en}</h2>
           <p dir="auto" className="mt-2 whitespace-pre-line break-words leading-7">{result.message}</p>
           {result.links.length > 0 && <ul className="mt-4 space-y-2">
             {result.links.map(({href, label}) => <li key={href + label}>
-              <Link href={href} className={'flex min-h-14 items-center justify-between gap-4 rounded-lg border border-[#ADBEA9] bg-white px-4 py-3 font-semibold text-[#103D28] hover:bg-[#E7F1DF] ' + focus}>
+              <Link href={href} className={'flex min-h-14 items-center justify-between gap-4 rounded-lg border border-[#ADBEA9] bg-white px-4 py-3 font-semibold text-[#14532D] hover:bg-[#E8F3EA] ' + focus}>
                 {label}<ArrowRight className="shrink-0" size={18} aria-hidden="true" />
               </Link>
             </li>)}

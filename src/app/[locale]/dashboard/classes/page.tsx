@@ -244,9 +244,9 @@ export default function MyClassPage() {
             </div>
 
             {/* Header Section */}
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-[#E7F1DF] p-5 rounded-2xl">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-[#E8F3EA] p-5 rounded-2xl">
               <div>
-                <h1 className="text-2xl font-semibold text-[#103D28] sm:text-3xl">{activeClass.name} · {activeClass.subject}</h1>
+                <h1 className="text-2xl font-semibold text-[#14532D] sm:text-3xl">{activeClass.name} · {activeClass.subject}</h1>
                 <p className="mt-2 text-base text-[#41584A]">
                   Preview roster. Student records and pairing are simulated. Use sample data only.
                 </p>

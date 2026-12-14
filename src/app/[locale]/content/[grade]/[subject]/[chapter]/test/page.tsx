@@ -119,7 +119,7 @@ export default function ChapterTestPage() {
     <button className="min-h-12 underline" onClick={()=>router.push(`/content/${grade}/${subject}/${chapter}`)}>Back to chapter</button>
   </div>;
   return (
-    <div className="min-h-screen bg-[#faf8f2] font-sans text-[#103d28] flex flex-col">
+    <div className="min-h-screen bg-[#F8FAFC] font-sans text-[#14532D] flex flex-col">
       {/* Top Navigation Bar */}
       <header className="bg-white border-b border-line px-4 sm:px-8 py-4 flex flex-wrap items-center justify-between gap-3">
         <div className="flex-1">
@@ -276,7 +276,7 @@ export default function ChapterTestPage() {
         <div className="flex justify-center pb-12">
           <button
             onClick={handleSubmitTest}
-            className="bg-[#103d28] hover:bg-[#245638] text-white px-6 py-3 rounded-2xl font-bold shadow-lg flex items-center gap-2 transition-transform hover:scale-105 cursor-pointer text-base"
+            className="bg-[#14532D] hover:bg-[#245638] text-white px-6 py-3 rounded-2xl font-bold shadow-lg flex items-center gap-2 transition-transform hover:scale-105 cursor-pointer text-base"
           >
             Finish practice <CheckCircle2 className="w-4 h-4" />
           </button>

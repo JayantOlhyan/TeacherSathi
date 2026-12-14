@@ -47,7 +47,7 @@ export default function ChapterPicker({hi}: {hi:boolean}) {
             {chapters.map(item => <option key={item.id} value={item.id}>{item.id}. {hi ? item.hi : item.en}</option>)}
           </select>
         </label>
-        <Link className="inline-flex min-h-14 items-center justify-center gap-3 rounded-lg bg-[#103d28] px-6 text-lg text-white hover:bg-[#215840] sm:col-span-2 lg:col-span-1"
+        <Link className="inline-flex min-h-14 items-center justify-center gap-3 rounded-lg bg-[#14532D] px-6 text-lg text-white hover:bg-[#215840] sm:col-span-2 lg:col-span-1"
           href={`/content/${route.grade}/${route.subject}/${route.chapter}`} prefetch={false}>
           {hi ? "अध्याय खोलें" : "Open chapter"} <ArrowRight size={19} aria-hidden/>
         </Link>

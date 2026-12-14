@@ -90,11 +90,11 @@ export default function QuickQuizPage() {
   }, [currentQuestionIndex, isAnswerRevealed]);
 
   const back = () => router.push(`/content/${grade}/${subject}/${chapter}`);
-  const primary = "inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-lg bg-[#103D28] px-5 py-3 text-lg font-semibold text-white hover:bg-brand";
+  const primary = "inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-lg bg-[#14532D] px-5 py-3 text-lg font-semibold text-white hover:bg-brand";
 
   if (loading) {
     return (
-      <div role="status" className="flex min-h-[90dvh] items-center justify-center gap-3 text-lg text-[#103D28]">
+      <div role="status" className="flex min-h-[90dvh] items-center justify-center gap-3 text-lg text-[#14532D]">
         <Loader2 className="motion-safe:animate-spin" aria-hidden />{hi ? "क्विज़ खुल रहा है…" : "Loading quiz…"}
       </div>
     );
@@ -102,12 +102,12 @@ export default function QuickQuizPage() {
 
   if (!quizData || quizData.questions.length === 0) {
     return (
-      <div className="flex min-h-[90dvh] flex-col items-center justify-center gap-4 px-4 text-center text-[#103D28]">
+      <div className="flex min-h-[90dvh] flex-col items-center justify-center gap-4 px-4 text-center text-[#14532D]">
         <h1 className="font-editorial text-3xl font-semibold">{hi ? "क्विज़ उपलब्ध नहीं है" : "Quiz unavailable"}</h1>
         <p className="max-w-md text-lg">{hi ? "अभी प्रश्न नहीं मिल सके। कनेक्शन जाँचें या अध्याय पर लौटें।" : "We couldn’t load these questions. Check your connection or return to the chapter."}</p>
         <div className="flex flex-wrap justify-center gap-4">
           <button onClick={() => window.location.reload()} className={primary}>{hi ? "फिर से प्रयास करें" : "Try again"}</button>
-          <button onClick={back} className="rounded-lg border border-[#103D28] px-4 py-3 font-semibold">{hi ? "अध्याय पर लौटें" : "Go Back"}</button>
+          <button onClick={back} className="rounded-lg border border-[#14532D] px-4 py-3 font-semibold">{hi ? "अध्याय पर लौटें" : "Go Back"}</button>
         </div>
       </div>
     );
@@ -124,12 +124,12 @@ export default function QuickQuizPage() {
   const shortAnswers = currentQuestion.options.every(o => o.text.length < 64);
 
   return (
-    <div className="min-h-[100dvh] bg-[#FAF8F2] px-4 py-5 text-[#152D21] sm:px-8 sm:py-8">
+    <div className="min-h-[100dvh] bg-[#F8FAFC] px-4 py-5 text-[#152D21] sm:px-8 sm:py-8">
       <div className="mx-auto max-w-5xl">
         <div className="flex items-start justify-between gap-4">
           <div>
             <p className="font-medium text-[#3A624B]">TeacherSathi · {hi ? "कक्षा" : "Class"} {grade.slice(6)} · {hi ? "अभ्यास क्विज़" : "Practice quiz"}</p>
-            <h1 className="font-editorial mt-1 text-2xl font-semibold leading-tight text-[#103D28] sm:text-4xl">{hi && details.titleHi ? details.titleHi : details.title}</h1>
+            <h1 className="font-editorial mt-1 text-2xl font-semibold leading-tight text-[#14532D] sm:text-4xl">{hi && details.titleHi ? details.titleHi : details.title}</h1>
           </div>
           <button type="button" onClick={handleQuit} className="inline-flex min-h-11 shrink-0 items-center gap-1 rounded-lg border border-[#9FB2A6] px-3 font-medium hover:bg-white">
             <X size={18} aria-hidden />{hi ? "बाहर जाएँ" : "Quit Quiz"}
@@ -140,7 +140,7 @@ export default function QuickQuizPage() {
             {difficulty && <span className="text-[#42604E]"> · {hi ? ({Easy:"सरल",Medium:"मध्यम",Hard:"कठिन"}[difficulty] || difficulty) : difficulty}</span>}
           </p>
           <p className="flex gap-4">
-            <span className="text-[#155635]">{score} {hi ? "सही" : "correct"}</span>
+            <span className="text-[#14532D]">{score} {hi ? "सही" : "correct"}</span>
             <span className="text-[#863722]">{incorrect} {hi ? "गलत" : "incorrect"}</span>
           </p>
         </div>
@@ -157,12 +157,12 @@ export default function QuickQuizPage() {
               const isSelected = selectedAnswerId === option.id;
               const isCorrect = option.id === currentQuestion.correctAnswerId;
               const state = !isAnswerRevealed ? "border-[#BBCCBF] hover:border-[#285A40] hover:bg-[#F3F8EF]"
-                : isCorrect ? "border-[#285A40] bg-[#E7F1DF] text-[#103D28]"
+                : isCorrect ? "border-[#285A40] bg-[#E8F3EA] text-[#14532D]"
                 : isSelected ? "border-[#A44829] bg-[#FFF1EA] text-[#76321C]" : "border-brand-border text-[#485B50]";
               return (
                 <button type="button" key={option.id} disabled={isAnswerRevealed} onClick={() => handleOptionClick(option.id)}
                   className={`flex min-h-16 w-full items-center gap-3 rounded-xl border p-3 text-left text-lg font-medium leading-snug sm:min-h-20 sm:gap-4 sm:p-4 sm:text-xl lg:text-2xl ${state}`}>
-                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-[#F0F3EE] text-lg font-semibold text-[#103D28]">{option.id}</span>
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-[#F0F3EE] text-lg font-semibold text-[#14532D]">{option.id}</span>
                   <span className="min-w-0 flex-1 whitespace-pre-line [overflow-wrap:anywhere]" lang={language}>{option.text}</span>
                   {isAnswerRevealed && isCorrect && <Check aria-label={hi ? "सही" : "Correct"} className="shrink-0" />}
                   {isAnswerRevealed && isSelected && !isCorrect && <X aria-label={hi ? "गलत" : "Incorrect"} className="shrink-0" />}
@@ -172,7 +172,7 @@ export default function QuickQuizPage() {
           </div>
           {isAnswerRevealed && <div className="mt-6 border-t border-brand-border pt-5">
             <div role="status" ref={feedback} tabIndex={-1} className="scroll-my-6 space-y-2 text-lg sm:text-xl">
-              <p className={"font-semibold " + (right ? "text-[#155635]" : "text-[#863722]")}>
+              <p className={"font-semibold " + (right ? "text-[#14532D]" : "text-[#863722]")}>
                 {right ? (hi ? "सही उत्तर!" : "Correct!") : (hi ? "गलत। सही उत्तर है " : "Incorrect. The correct answer is ")}
                 {!right && <span lang={language}>{correct?.id} · {correct?.text}</span>}
               </p>
@@ -185,7 +185,7 @@ export default function QuickQuizPage() {
               </button>
             </div>
           </div>}
-          <div className="[&:not(:empty)]:mt-5 [&:not(:empty)]:rounded-xl [&:not(:empty)]:bg-[#103D28] [&:not(:empty)]:p-5 [&>div]:mt-0">
+          <div className="[&:not(:empty)]:mt-5 [&:not(:empty)]:rounded-xl [&:not(:empty)]:bg-[#14532D] [&:not(:empty)]:p-5 [&>div]:mt-0">
             <SavePractice key={`${grade}/${subject}/${chapter}`} result={isFinished ? {grade, subject, chapter, score, total:quizData.questions.length} : null} />
           </div>
         </section>

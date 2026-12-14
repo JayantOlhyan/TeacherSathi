@@ -61,10 +61,10 @@ export default function AdminDashboard() {
     <div className="space-y-8 animate-fadeIn">
       <header className="flex flex-wrap items-center justify-between gap-4 border-b border-[#d9e4db] pb-6">
         <div>
-          <h1 className="text-3xl font-semibold tracking-tight text-[#103D28]">Administration</h1>
+          <h1 className="text-3xl font-semibold tracking-tight text-[#14532D]">Administration</h1>
           <p className="mt-2 text-base text-slate-600">These catalogue totals and activity records come from the local preview.</p>
         </div>
-        <Link href="/admin/operations" className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-[#103D28] px-5 py-3 font-semibold text-white hover:bg-green-900">
+        <Link href="/admin/operations" className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-[#14532D] px-5 py-3 font-semibold text-white hover:bg-green-900">
           <Activity className="size-5" /> Platform operations
         </Link>
       </header>
@@ -75,17 +75,17 @@ export default function AdminDashboard() {
           <Link
             key={idx}
             href={card.href}
-            className="bg-white hover:bg-[#E7F1DF] border border-[#d9e4db] rounded-xl p-3 sm:p-5 block transition-colors hover:border-[#103D28] "
+            className="bg-white hover:bg-[#E8F3EA] border border-[#d9e4db] rounded-xl p-3 sm:p-5 block transition-colors hover:border-[#14532D] "
           >
             <div className="flex flex-wrap gap-1 items-center justify-between mb-3">
               <span className="text-sm font-bold text-slate-600">
                 {card.title}
               </span>
-              <div className="p-1.5 rounded-lg bg-[#E7F1DF] text-[#103D28]">
+              <div className="p-1.5 rounded-lg bg-[#E8F3EA] text-[#14532D]">
                 <card.icon className="w-3.5 h-3.5" />
               </div>
             </div>
-            <p className="text-2xl font-bold text-[#103D28]">{card.value}</p>
+            <p className="text-2xl font-bold text-[#14532D]">{card.value}</p>
           </Link>
         ))}
       </div>
@@ -94,7 +94,7 @@ export default function AdminDashboard() {
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {/* Quick Actions Panel */}
         <div className="bg-white border border-[#d9e4db] rounded-xl p-4 sm:p-6 space-y-4">
-          <h3 className="text-sm font-bold text-[#103D28] flex items-center gap-2 border-b border-[#d9e4db] pb-3">
+          <h3 className="text-sm font-bold text-[#14532D] flex items-center gap-2 border-b border-[#d9e4db] pb-3">
             <Activity className="w-4 h-4 text-green-800" /> Quick actions
           </h3>
           <div className="grid grid-cols-1 gap-2.5">
@@ -105,7 +105,7 @@ export default function AdminDashboard() {
                 className={`bg-[#fcfcf9] border border-[#d9e4db] p-3.5 rounded-xl flex items-center justify-between transition-all ${action.color} group`}
               >
                 <div>
-                  <h4 className="text-sm font-bold text-[#103D28] group-hover:text-green-800 transition-colors">
+                  <h4 className="text-sm font-bold text-[#14532D] group-hover:text-green-800 transition-colors">
                     {action.title}
                   </h4>
                   <p className="text-sm text-slate-600 mt-0.5">{action.desc}</p>
@@ -119,7 +119,7 @@ export default function AdminDashboard() {
         {/* Recent Platform Operations / Audit log */}
         <div className="lg:col-span-2 bg-white border border-[#d9e4db] rounded-xl p-4 sm:p-6 space-y-4">
           <div className="flex flex-wrap gap-3 justify-between items-center border-b border-[#d9e4db] pb-3">
-            <h3 className="text-sm font-bold text-[#103D28] flex items-center gap-2">
+            <h3 className="text-sm font-bold text-[#14532D] flex items-center gap-2">
               <Terminal className="w-4 h-4 text-green-800" /> Recent activity
             </h3>
             <Link href="/admin/audit-logs" className="text-sm text-green-800 hover:text-green-900 font-bold flex items-center gap-1">
@@ -139,10 +139,10 @@ export default function AdminDashboard() {
               </thead>
               <tbody className="divide-y divide-slate-200">
                 {recentLogs.map((log) => (
-                  <tr key={log.id} className="hover:bg-[#E7F1DF]">
+                  <tr key={log.id} className="hover:bg-[#E8F3EA]">
                     <td className="py-3 font-semibold text-slate-800 max-w-[150px] truncate">{log.admin_email}</td>
                     <td className="py-3">
-                      <span className="px-2 py-0.5 rounded-full bg-[#E7F1DF] border border-[#d9e4db] text-sm text-slate-600 font-semibold font-mono">
+                      <span className="px-2 py-0.5 rounded-full bg-[#E8F3EA] border border-[#d9e4db] text-sm text-slate-600 font-semibold font-mono">
                         {log.action}
                       </span>
                     </td>

@@ -21,6 +21,6 @@
   font-weight: 600;
 }
 .heading :is(button, a):focus-visible {
-  outline: 3px solid #103d28;
+  outline: 3px solid #14532D;
   outline-offset: 3px;
 }

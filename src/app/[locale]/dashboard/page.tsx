@@ -40,7 +40,7 @@ type ClassRow = {id:string; name:string; section?:string};
 
 function Triangles() {
   return (
-    <svg aria-hidden viewBox="0 0 204 68" className="hidden w-[18%] max-w-52 shrink-0 text-[#155133] md:block">
+    <svg aria-hidden viewBox="0 0 204 68" className="hidden w-[18%] max-w-52 shrink-0 text-[#14532D] md:block">
       {[1,2,3,4].map((size, i) => <g key={size}>
         {Array.from({length:size}, (_,row) =>
           Array.from({length:row+1}, (_,col) => (
@@ -160,7 +160,7 @@ export default function DashboardPage() {
         </div>
         {path === first.path && <Triangles />}
         <div className="shrink-0 md:border-l md:border-[#b9cfb1] md:py-3 md:pl-5 xl:pl-8">
-          <Link href={practice+"board"} className="flex min-h-14 items-center justify-center gap-3 rounded-xl bg-[#103d28] px-6 py-3 text-lg font-semibold text-white hover:bg-[#205c3d]">
+          <Link href={practice+"board"} className="flex min-h-14 items-center justify-center gap-3 rounded-xl bg-[#14532D] px-6 py-3 text-lg font-semibold text-white hover:bg-[#205c3d]">
             {hi ? "कक्षा शुरू करें" : "Start class"} <ArrowRight aria-hidden size={20}/>
           </Link>
         </div>
@@ -169,7 +169,7 @@ export default function DashboardPage() {
       <section aria-labelledby="materials-title">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-x-4">
           <h2 id="materials-title" className="text-2xl font-semibold sm:text-[28px]">{hi ? "पाठ की सामग्री" : "Lesson materials"}</h2>
-          <Link className="inline-flex min-h-11 items-center gap-2 font-semibold text-[#155133] hover:underline" href={base}>
+          <Link className="inline-flex min-h-11 items-center gap-2 font-semibold text-[#14532D] hover:underline" href={base}>
             {hi ? "पूरा अध्याय" : "Chapter overview"} <ArrowRight size={18} aria-hidden/>
           </Link>
         </div>
@@ -206,12 +206,12 @@ export default function DashboardPage() {
           : classes === null ? <p role="status">{hi ? "कक्षाएँ खुल रही हैं…" : "Loading classes…"}</p>
           : classes.length === 0 ? <p>{hi ? "अभी कोई कक्षा नहीं जुड़ी है।" : "No classes linked yet."}</p>
           : <ul>{classes.map(row => <li key={row.id}>
-              <Link className="inline-flex min-h-12 items-center gap-2 font-semibold text-[#155133] hover:underline" href={"/dashboard/classes?classId="+encodeURIComponent(row.id)}>
+              <Link className="inline-flex min-h-12 items-center gap-2 font-semibold text-[#14532D] hover:underline" href={"/dashboard/classes?classId="+encodeURIComponent(row.id)}>
                 <Users size={18} aria-hidden/>{row.name}{row.section && " · "+row.section}
               </Link></li>)}</ul>}
         <Link href="/dashboard/classes" className={secondary}>{hi ? "कक्षाएँ प्रबंधित करें" : "Manage classes"}<ArrowRight size={18} aria-hidden/></Link>
       </section>
-      {attention && <div role="status" className="pointer-events-none fixed inset-0 z-50 grid place-items-center bg-[#103d28] px-6 text-center text-5xl font-bold text-white sm:text-7xl">
+      {attention && <div role="status" className="pointer-events-none fixed inset-0 z-50 grid place-items-center bg-[#14532D] px-6 text-center text-5xl font-bold text-white sm:text-7xl">
         {hi ? "कृपया ध्यान दें" : "Attention, please"}
       </div>}
       {pair && <SmartboardQRAuthModal isOpen onClose={() => setPair(false)} onSuccess={setSession}/>}

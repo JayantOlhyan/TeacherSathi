@@ -33,7 +33,7 @@ export default function Practice({params, searchParams}: Props) {
   ]
   const label = tabs.find(([v]) => v===view)?.[hi ? 2 : 1]
   if (!label) notFound()
-  const heading = "mb-2 mt-7 text-xl font-semibold text-[#103D28] sm:text-2xl"
+  const heading = "mb-2 mt-7 text-xl font-semibold text-[#14532D] sm:text-2xl"
   const slides = [
     {heading:hi?"सीखने का लक्ष्य":"Learning goal",lines:[l.objective]},
     {heading:hi?"मुख्य बातें":"Key ideas",lines:l.revision.slice(0,2)},
@@ -60,28 +60,28 @@ export default function Practice({params, searchParams}: Props) {
 
   return <article className="teaching mx-auto max-w-6xl px-4 pb-16 pt-5 leading-relaxed text-[#182F24] sm:px-8">
     <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-b border-brand-border pb-4 print:hidden">
-      <Link className="inline-flex min-h-11 items-center gap-2 font-medium text-[#103D28] hover:underline" href={base}><ArrowLeft size={18} aria-hidden/>{hi?"अध्याय पर लौटें":"Chapter overview"}</Link>
+      <Link className="inline-flex min-h-11 items-center gap-2 font-medium text-[#14532D] hover:underline" href={base}><ArrowLeft size={18} aria-hidden/>{hi?"अध्याय पर लौटें":"Chapter overview"}</Link>
       <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-        <Link className="inline-flex min-h-11 items-center gap-2 font-semibold text-[#103D28] hover:underline" href={base+"/quiz"}><Play size={17} aria-hidden/>{hi?"क्विज़ शुरू करें":"Start quiz"}</Link>
-        <a className="inline-flex min-h-11 items-center gap-2 font-semibold text-[#103D28] hover:underline" href={`/api/teaching/${subject}/${chapter}?grade=${grade}`} download><Download size={18} aria-hidden/>{hi?"PPTX डाउनलोड करें":"Download PPTX"}</a>
+        <Link className="inline-flex min-h-11 items-center gap-2 font-semibold text-[#14532D] hover:underline" href={base+"/quiz"}><Play size={17} aria-hidden/>{hi?"क्विज़ शुरू करें":"Start quiz"}</Link>
+        <a className="inline-flex min-h-11 items-center gap-2 font-semibold text-[#14532D] hover:underline" href={`/api/teaching/${subject}/${chapter}?grade=${grade}`} download><Download size={18} aria-hidden/>{hi?"PPTX डाउनलोड करें":"Download PPTX"}</a>
         {view!=="board" && <PrintButton/>}
       </div>
     </div>
     <p className="mt-7 flex items-center gap-2 text-base font-medium text-[#365C47]"><Sprout aria-hidden size={20} className="print:hidden"/>{hi?"कक्षा":"Class"} {grade.slice(6)} · {course} · {hi?"अध्याय":"Chapter"} {chapter.slice(8)}{hi && " · सामग्री अंग्रेज़ी में"}</p>
-    <h1 className="font-editorial mb-6 mt-2 text-3xl font-semibold leading-tight text-[#103D28] sm:text-5xl">{title}</h1>
+    <h1 className="font-editorial mb-6 mt-2 text-3xl font-semibold leading-tight text-[#14532D] sm:text-5xl">{title}</h1>
     <nav aria-label={hi?"शिक्षण सामग्री":"Teaching materials"} className="mb-6 flex flex-wrap gap-1.5 print:hidden">
       {tabs.map(([v,name,hindi]) => <Link key={v} scroll={false} aria-current={v===view?"page":undefined} href={base+"/practice?view="+v}
-        className={"inline-flex min-h-11 items-center rounded-lg border px-3 py-2 font-medium "+(v===view?"border-[#103D28] bg-[#103D28] text-white":"border-brand-border bg-white hover:bg-[#E7F1DF]")}>{hi ? hindi : name}</Link>)}
+        className={"inline-flex min-h-11 items-center rounded-lg border px-3 py-2 font-medium "+(v===view?"border-[#14532D] bg-[#14532D] text-white":"border-brand-border bg-white hover:bg-[#E8F3EA]")}>{hi ? hindi : name}</Link>)}
     </nav>
     {view==="board" ? <Board key={base} slides={slides} title={title}/> : <div className="teaching-paper rounded-2xl border border-brand-border bg-white px-5 py-7 text-[1.125rem] [overflow-wrap:anywhere] sm:px-10 lg:px-16 lg:py-10">
     {view==="lesson" && <>
-      <div className="rounded-xl bg-[#E7F1DF] p-5 sm:p-7">
-        <h2 className="mb-2 font-semibold text-[#103D28]">{hi?"40 मिनट का पाठ · सीखने का लक्ष्य":"40-minute lesson · Learning goal"}</h2>
+      <div className="rounded-xl bg-[#E8F3EA] p-5 sm:p-7">
+        <h2 className="mb-2 font-semibold text-[#14532D]">{hi?"40 मिनट का पाठ · सीखने का लक्ष्य":"40-minute lesson · Learning goal"}</h2>
         <p lang="en" className="text-xl font-medium leading-snug sm:text-2xl">{l.objective}</p>
       </div>
       {stages.map(([mins, name, body]) => <section key={name} className="grid gap-1 border-b border-brand-border py-6 last:border-0 sm:grid-cols-[7rem_1fr] sm:gap-6">
         <p className="font-semibold tabular-nums text-[#42604E]">{mins} {hi?"मिनट":"min"}</p>
-        <div><h3 className="mb-2 text-xl font-semibold text-[#103D28] sm:text-2xl">{name}</h3>{body}</div>
+        <div><h3 className="mb-2 text-xl font-semibold text-[#14532D] sm:text-2xl">{name}</h3>{body}</div>
       </section>)}
     </>}
     {view==="revision" && <>
@@ -94,7 +94,7 @@ export default function Practice({params, searchParams}: Props) {
       <h3 className={heading}>{hi?"स्वयं जाँचें":"Self-check"}</h3><p lang="en">{l.exit}</p><details><summary>{hi?"उत्तर देखें":"Show answer"}</summary><p lang="en">{l.answer}</p></details>
     </>}
     {view==="bank" && [2,3,4].map(m=><section key={m}>
-      <h2 className="mb-2 rounded-lg bg-[#E7F1DF] px-4 py-3 text-xl font-semibold">{m}{hi?" अंक के प्रश्न":"-mark questions"}</h2>
+      <h2 className="mb-2 rounded-lg bg-[#E8F3EA] px-4 py-3 text-xl font-semibold">{m}{hi?" अंक के प्रश्न":"-mark questions"}</h2>
       {questions.filter(q=>q.marks===m).map((q,i)=><details key={q.id} lang="en" className="border-b border-brand-border py-3 last:mb-6 last:border-0">
         <summary>{i+1}. {q.question}</summary>
         <p className="my-3 whitespace-pre-line">{q.solution}</p>
@@ -104,7 +104,7 @@ export default function Practice({params, searchParams}: Props) {
     {sheets.length>0 && <>
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-brand-border pb-4">
         <h2 className="text-xl font-semibold">{label} · {key?(hi?"अंक योजना":"Marking guide"):(hi?"विद्यार्थी प्रति":"Student copy")} · {sheets.reduce((a,q)=>a+q.marks,0)} {hi?"अंक":"marks"}</h2>
-        <Link className="inline-flex min-h-11 items-center font-semibold text-[#103D28] underline underline-offset-4 print:hidden" href={base+"/practice?view="+view+(key?"":"&key=1")}>{key?(hi?"विद्यार्थी प्रति खोलें":"Open student copy"):(hi?"अंक योजना खोलें":"Open marking guide")}</Link>
+        <Link className="inline-flex min-h-11 items-center font-semibold text-[#14532D] underline underline-offset-4 print:hidden" href={base+"/practice?view="+view+(key?"":"&key=1")}>{key?(hi?"विद्यार्थी प्रति खोलें":"Open student copy"):(hi?"अंक योजना खोलें":"Open marking guide")}</Link>
       </div>
       {!key && <p className="my-5">{hi?"नाम":"Name"} ____________________ &nbsp; {hi?"दिनांक":"Date"} __________<br/>{hi?"सभी प्रश्नों के उत्तर अलग कागज़ पर लिखें।":"Attempt all questions. Write your answers on separate paper."}</p>}
       {sheets.map((q,i)=><section key={q.id} lang="en" className="break-inside-avoid border-b border-brand-border py-5 last:border-0">

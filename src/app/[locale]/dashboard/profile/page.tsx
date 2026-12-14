@@ -55,7 +55,7 @@ export default function ProfilePage() {
         title={["Teacher profile", "शिक्षक प्रोफ़ाइल"]}
         description={["Your teaching details are saved in this browser. Leave shared devices free of personal information.", "आपकी जानकारी इस ब्राउज़र में सहेजी जाती है। साझा डिवाइस पर निजी जानकारी न भरें।"]}
       >
-        <span aria-hidden className="grid size-14 shrink-0 place-items-center rounded-full bg-[#E7F1DF] text-2xl font-semibold text-[#103D28]">{name.charAt(0)}</span>
+        <span aria-hidden className="grid size-14 shrink-0 place-items-center rounded-full bg-[#E8F3EA] text-2xl font-semibold text-[#14532D]">{name.charAt(0)}</span>
       </WorkspaceHeading>
 
       {isSaved && (

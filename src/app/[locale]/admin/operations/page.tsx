@@ -238,14 +238,14 @@ export default function AdminOperationsPage() {
             ].map(([name, value]) => (
               <div key={name} className="rounded-xl border border-[#dce5de] bg-white p-4 sm:p-6">
                 <dt className="text-sm font-medium text-slate-600">{name}</dt>
-                <dd className="mt-2 text-base font-semibold tabular-nums tracking-tight text-[#103D28] sm:text-xl">
+                <dd className="mt-2 text-base font-semibold tabular-nums tracking-tight text-[#14532D] sm:text-xl">
                   {value ?? (loading ? "Checking…" : "Unavailable")}
                 </dd>
               </div>
             ))}
           </dl>
           <section className="overflow-hidden rounded-xl border border-[#dce5de] bg-white">
-            <h2 className="bg-[#E7F1DF] px-5 py-4 text-lg font-semibold text-[#103D28]">Services</h2>
+            <h2 className="bg-[#E8F3EA] px-5 py-4 text-lg font-semibold text-[#14532D]">Services</h2>
             <ul className="divide-y divide-[#dce5de]">
               {services.map(([key, name, Icon]) => {
                 const service = health?.dependencies?.[key];
@@ -254,7 +254,7 @@ export default function AdminOperationsPage() {
                 return (
                   <li key={key} className="flex flex-wrap items-center justify-between gap-3 px-5 py-4">
                     <div className="flex items-center gap-3">
-                      <Icon aria-hidden className="size-5 shrink-0 text-[#103D28]" />
+                      <Icon aria-hidden className="size-5 shrink-0 text-[#14532D]" />
                       <div>
                         <h3 className="font-semibold text-slate-900">{name}</h3>
                         {service?.message && <p className="text-sm text-slate-600">{service.message}</p>}

@@ -109,7 +109,7 @@ export default function ShortLongQAPage() {
   const cleanChapterNum = chapter.replace("chapter-", "");
 
   return (
-    <div className="min-h-screen bg-[#faf8f2] font-sans pb-24 text-slate-800 relative">
+    <div className="min-h-screen bg-[#F8FAFC] font-sans pb-24 text-slate-800 relative">
       
       <div className="max-w-5xl mx-auto pt-10 px-4 relative z-10 print:pt-2 print:px-0">
         
@@ -149,7 +149,7 @@ export default function ShortLongQAPage() {
         </div>
 
         {/* Header Banner */}
-        <div className="mb-8 bg-[#e7f1df] p-5 sm:p-8 rounded-2xl relative overflow-hidden print:shadow-none print:border-none print:p-0 print:mb-4">
+        <div className="mb-8 bg-[#E8F3EA] p-5 sm:p-8 rounded-2xl relative overflow-hidden print:shadow-none print:border-none print:p-0 print:mb-4">
           <div className="absolute top-0 right-0 w-44 h-44 bg-emerald-800/5 rounded-bl-full pointer-events-none" />
 
           <div className="space-y-3">
@@ -162,7 +162,7 @@ export default function ShortLongQAPage() {
               {qaData?.chapterTitle || `Chapter ${cleanChapterNum} Question Bank`}
             </h1>
             {qaData?.chapterTitleHi && (
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#103d28] font-editorial">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#14532D] font-editorial">
                 {qaData.chapterTitleHi} — लघु एवं दीर्घ प्रश्नोत्तर
               </h2>
             )}
@@ -288,7 +288,7 @@ export default function ShortLongQAPage() {
                         <span className={`text-[10px] font-bold uppercase px-2.5 py-0.5 rounded-md border ${
                           q.type === "short" ? "bg-blue-50 text-blue-700 border-blue-200" :
                           q.type === "long" ? "bg-purple-50 text-purple-700 border-purple-200" :
-                          "bg-amber-50 text-[#103d28] border-amber-200"
+                          "bg-amber-50 text-[#14532D] border-amber-200"
                         }`}>
                           {q.type === "short" ? "लघु उत्तरीय (Short Answer)" :
                            q.type === "long" ? "दीर्घ उत्तरीय (Long Answer)" :
