@@ -1,0 +1,26 @@
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  padding-block: .25rem 1.5rem;
+  border-bottom: 1px solid #d9e4db;
+}
+.heading > :first-child {
+  flex-basis: min(100%, 24rem);
+}
+.heading > * {
+  max-width: 100%;
+}
+.heading :is(button, select, a) {
+  min-height: 44px;
+  max-width: 100%;
+  font-size: .9375rem;
+  line-height: 1.4;
+  font-weight: 600;
+}
+.heading :is(button, a):focus-visible {
+  outline: 3px solid #103d28;
+  outline-offset: 3px;
+}

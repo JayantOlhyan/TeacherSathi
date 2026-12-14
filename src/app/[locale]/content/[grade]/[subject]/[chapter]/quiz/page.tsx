@@ -1,14 +1,18 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useParams } from "next/navigation";
 import { useRouter } from "@/i18n/routing";
 import { ArrowRight, Check, X, Loader2 } from "lucide-react";
-import { Button } from "@/components/ui/Button";
+import { useLocale } from "next-intl";
+import { getChapterDetails } from "@/lib/data/chapters";
 import { SavePractice } from "@/components/dashboard/LastPractice";
 import { QuizData } from "@/lib/data/quizData";
 
 export default function QuickQuizPage() {
+  const hi = useLocale() === "hi";
+  const prompt = useRef<HTMLHeadingElement>(null);
+  const feedback = useRef<HTMLDivElement>(null);
   const params = useParams();
   const router = useRouter();
   const grade = params.grade as string;
@@ -52,7 +56,7 @@ export default function QuickQuizPage() {
   }, [grade, subject, chapter]);
 
   const handleQuit = () => {
-    if (typeof window !== "undefined" && window.confirm("Are you sure you want to quit this quiz? Any unsaved progress will be lost.")) {
+    if (typeof window !== "undefined" && window.confirm(hi ? "क्विज़ छोड़ें? बिना सहेजी हुई प्रगति मिट जाएगी।" : "Quit this quiz? Unsaved progress will be lost.")) {
       router.push(`/content/${grade}/${subject}/${chapter}`);
     }
   };
@@ -77,27 +81,34 @@ export default function QuickQuizPage() {
     }
   };
 
+  useEffect(() => {
+    if (isAnswerRevealed) feedback.current?.focus();
+    else if (currentQuestionIndex > 0) {
+      prompt.current?.focus({ preventScroll: true });
+      prompt.current?.scrollIntoView({ block: "nearest" });
+    }
+  }, [currentQuestionIndex, isAnswerRevealed]);
+
+  const back = () => router.push(`/content/${grade}/${subject}/${chapter}`);
+  const primary = "inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-lg bg-[#103D28] px-5 py-3 text-lg font-semibold text-white hover:bg-brand";
+
   if (loading) {
     return (
-      <div className="min-h-screen bg-dark-bg text-[#F4F8F1] flex items-center justify-center">
-        <Loader2 className="w-8 h-8 animate-spin text-[#16A34A]" />
+      <div role="status" className="flex min-h-[90dvh] items-center justify-center gap-3 text-lg text-[#103D28]">
+        <Loader2 className="motion-safe:animate-spin" aria-hidden />{hi ? "क्विज़ खुल रहा है…" : "Loading quiz…"}
       </div>
     );
   }
 
   if (!quizData || quizData.questions.length === 0) {
     return (
-      <div className="min-h-screen bg-dark-bg text-[#F4F8F1] flex flex-col items-center justify-center py-10 px-4">
-        <h2 className="text-2xl font-bold mb-4">Quiz coming soon!</h2>
-        <p className="text-[#B9C7B6] mb-8 text-center max-w-md">
-          The quiz for this chapter is currently being prepared. Check back later or create your own custom test.
-        </p>
-        <button 
-          onClick={() => router.push(`/content/${grade}/${subject}/${chapter}`)}
-          className="bg-white/10 hover:bg-white/20 border border-white/20 px-6 py-3 rounded-xl transition-all"
-        >
-          Go Back
-        </button>
+      <div className="flex min-h-[90dvh] flex-col items-center justify-center gap-4 px-4 text-center text-[#103D28]">
+        <h1 className="font-editorial text-3xl font-semibold">{hi ? "क्विज़ उपलब्ध नहीं है" : "Quiz unavailable"}</h1>
+        <p className="max-w-md text-lg">{hi ? "अभी प्रश्न नहीं मिल सके। कनेक्शन जाँचें या अध्याय पर लौटें।" : "We couldn’t load these questions. Check your connection or return to the chapter."}</p>
+        <div className="flex flex-wrap justify-center gap-4">
+          <button onClick={() => window.location.reload()} className={primary}>{hi ? "फिर से प्रयास करें" : "Try again"}</button>
+          <button onClick={back} className="rounded-lg border border-[#103D28] px-4 py-3 font-semibold">{hi ? "अध्याय पर लौटें" : "Go Back"}</button>
+        </div>
       </div>
     );
   }
@@ -105,143 +116,82 @@ export default function QuickQuizPage() {
   const currentQuestion = quizData.questions[currentQuestionIndex];
   const progressPercent = Math.round(((currentQuestionIndex + Number(isAnswerRevealed)) / quizData.questions.length) * 100);
   const isFinished = isAnswerRevealed && currentQuestionIndex === quizData.questions.length - 1;
+  const details = getChapterDetails(grade, subject, chapter);
+  const correct = currentQuestion.options.find(o => o.id === currentQuestion.correctAnswerId);
+  const right = currentQuestion.correctAnswerId === selectedAnswerId;
+  const language = /[\u0900-\u097f]/.test(currentQuestion.question) ? "hi" : "en";
+  const difficulty = currentQuestion.difficulty;
+  const shortAnswers = currentQuestion.options.every(o => o.text.length < 64);
 
   return (
-    <div className="min-h-screen bg-dark-bg text-[#F4F8F1] font-sans flex flex-col items-center py-10 px-4">
-      <div className="w-full max-w-4xl mb-6 text-center sm:text-left">
-        <h1 className="text-xl sm:text-2xl font-black text-white">
-          TeacherSathi NCERT Classroom Interactive Quiz
-        </h1>
-        <p className="text-xs text-[#B9C7B6] mt-1">
-          Personal practice only. Scores are never used for grading or student assessment.
-        </p>
-      </div>
-      
-      {/* Top Header Bar with Quit Button */}
-      <div className="w-full max-w-4xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
-        <button 
-          onClick={handleQuit}
-          className="flex items-center justify-center gap-2 text-[#B9C7B6] hover:text-white hover:bg-white/10 transition-all font-bold text-sm bg-white/5 border border-white/10 px-4 py-2.5 rounded-xl cursor-pointer w-fit active:scale-95"
-        >
-          <X className="w-4 h-4" /> Quit Quiz
-        </button>
-        <div className="flex items-center justify-between sm:justify-end gap-6 text-sm font-semibold flex-1">
-          <span className="text-[#B9C7B6]">Progress {progressPercent}%</span>
-          <span className="text-[#B9C7B6]">Q {currentQuestionIndex + 1} of {quizData.questions.length}</span>
-          <div className="bg-[#14532D] border border-white/10 px-3 py-1 rounded-xl flex items-center gap-2">
-            <span className="text-[#B9C7B6]">Live score</span>
-            <span className="flex items-center text-success"><span className="font-bold mr-0.5">{score}</span><Check className="w-3 h-3 stroke-[3]" /></span>
-            <span className="flex items-center text-danger"><span className="font-bold mr-0.5">{incorrect}</span><X className="w-3 h-3 stroke-[3]" /></span>
+    <div className="min-h-[100dvh] bg-[#FAF8F2] px-4 py-5 text-[#152D21] sm:px-8 sm:py-8">
+      <div className="mx-auto max-w-5xl">
+        <div className="flex items-start justify-between gap-4">
+          <div>
+            <p className="font-medium text-[#3A624B]">TeacherSathi · {hi ? "कक्षा" : "Class"} {grade.slice(6)} · {hi ? "अभ्यास क्विज़" : "Practice quiz"}</p>
+            <h1 className="font-editorial mt-1 text-2xl font-semibold leading-tight text-[#103D28] sm:text-4xl">{hi && details.titleHi ? details.titleHi : details.title}</h1>
           </div>
+          <button type="button" onClick={handleQuit} className="inline-flex min-h-11 shrink-0 items-center gap-1 rounded-lg border border-[#9FB2A6] px-3 font-medium hover:bg-white">
+            <X size={18} aria-hidden />{hi ? "बाहर जाएँ" : "Quit Quiz"}
+          </button>
         </div>
-      </div>
-      <div className="w-full max-w-4xl h-2 bg-[#14532D] rounded-full overflow-hidden mb-12">
-        <div className="h-full bg-[#16A34A] rounded-full transition-all duration-300" style={{ width: `${progressPercent}%` }}></div>
-      </div>
-
-      {/* Quiz Card */}
-      <div className="w-full max-w-3xl relative">
-        {/* Floating Q Badge */}
-        <div className="absolute -top-6 left-1/2 -translate-x-1/2 bg-brand text-white text-xl font-bold px-6 py-2 rounded-full border-4 border-dark-bg z-10 shadow-lg">
-          Q{(currentQuestionIndex + 1).toString().padStart(2, '0')}
+        <div className="mb-3 mt-6 flex flex-wrap items-center justify-between gap-x-3 gap-y-2 text-base font-medium tabular-nums sm:text-lg">
+          <p>{hi ? `प्रश्न ${currentQuestionIndex + 1} / ${quizData.questions.length}` : `Q ${currentQuestionIndex + 1} of ${quizData.questions.length}`}
+            {difficulty && <span className="text-[#42604E]"> · {hi ? ({Easy:"सरल",Medium:"मध्यम",Hard:"कठिन"}[difficulty] || difficulty) : difficulty}</span>}
+          </p>
+          <p className="flex gap-4">
+            <span className="text-[#155635]">{score} {hi ? "सही" : "correct"}</span>
+            <span className="text-[#863722]">{incorrect} {hi ? "गलत" : "incorrect"}</span>
+          </p>
+        </div>
+        <div role="progressbar" aria-label={hi ? "प्रगति" : "Progress"} aria-valuenow={progressPercent} className="mb-6 h-2 overflow-hidden rounded-full bg-[#DCE6D9]">
+          <div className="h-full rounded-full bg-[#255D41] motion-safe:transition-[width]" style={{ width: `${progressPercent}%` }} />
         </div>
 
-        <div className="bg-[#14532D] border border-white/5 rounded-3xl p-8 sm:p-12 shadow-2xl relative">
-          
-          {/* Difficulty Badge */}
-          {currentQuestion.difficulty && (
-            <div className={`absolute top-6 right-8 text-xs font-bold px-3 py-1 rounded-full ${
-              currentQuestion.difficulty === 'Easy' ? 'bg-success/20 text-success' : 
-              currentQuestion.difficulty === 'Medium' ? 'bg-[#D97706]/20 text-[#D97706]' : 
-              'bg-danger/20 text-danger'
-            }`}>
-              {currentQuestion.difficulty}
-            </div>
-          )}
-
-          <h2 className="text-2xl sm:text-3xl font-bold text-center mt-6 mb-10 text-balance">
+        <section aria-labelledby="quiz-prompt" className="rounded-2xl border border-brand-border bg-white p-4 sm:p-8 lg:p-10">
+          <h2 ref={prompt} tabIndex={-1} id="quiz-prompt" lang={language} className="mb-6 scroll-mt-8 whitespace-pre-line text-[clamp(1.375rem,2.45vw,2.375rem)] font-semibold leading-snug [overflow-wrap:anywhere]">
             {currentQuestion.question}
           </h2>
-
-          <div className="space-y-4 mb-8">
-            {currentQuestion.options.map((option) => {
+          <div className={"grid gap-3 " + (shortAnswers ? "md:grid-cols-2" : "")}>
+            {currentQuestion.options.map(option => {
               const isSelected = selectedAnswerId === option.id;
               const isCorrect = option.id === currentQuestion.correctAnswerId;
-              
-              let containerClass = "bg-white/5 border border-white/10 hover:bg-white/10";
-              let badgeClass = "bg-white/10 text-gray-300";
-              let textClass = "text-gray-300";
-              
-              if (isAnswerRevealed) {
-                if (isCorrect) {
-                  containerClass = "bg-success/10 border border-success relative overflow-hidden";
-                  badgeClass = "bg-success text-white shadow-sm";
-                  textClass = "text-white";
-                } else if (isSelected && !isCorrect) {
-                  containerClass = "bg-danger/10 border border-danger";
-                  badgeClass = "bg-danger/20 text-danger";
-                  textClass = "text-danger";
-                } else {
-                  containerClass = "bg-white/5 border border-white/5 opacity-50";
-                }
-              }
-
+              const state = !isAnswerRevealed ? "border-[#BBCCBF] hover:border-[#285A40] hover:bg-[#F3F8EF]"
+                : isCorrect ? "border-[#285A40] bg-[#E7F1DF] text-[#103D28]"
+                : isSelected ? "border-[#A44829] bg-[#FFF1EA] text-[#76321C]" : "border-brand-border text-[#485B50]";
               return (
-                <div key={option.id}>
-                  <button type="button" disabled={isAnswerRevealed}
-                    onClick={() => handleOptionClick(option.id)}
-                    className={`relative w-full text-left flex items-center gap-4 p-4 rounded-2xl cursor-pointer transition-colors ${containerClass}`}
-                  >
-                    {isAnswerRevealed && isCorrect && (
-                      <div className="absolute right-0 top-0 w-32 h-32 bg-[url('https://cdn-icons-png.flaticon.com/512/3253/3253018.png')] bg-contain bg-no-repeat bg-right opacity-20 pointer-events-none"></div>
-                    )}
-                    <div className={`w-8 h-8 rounded-full flex items-center justify-center font-bold shrink-0 relative z-10 ${badgeClass}`}>
-                      {option.id}
-                    </div>
-                    <div className={`font-medium text-lg relative z-10 ${textClass}`}>
-                      {option.text}
-                    </div>
-                  </button>
-                  
-                  {isAnswerRevealed && isSelected && !isCorrect && (
-                    <div className="text-danger font-medium text-sm flex items-center gap-1 mt-2 ml-2">
-                      <X className="w-4 h-4 stroke-[3]" /> Incorrect
-                    </div>
-                  )}
-                  {isAnswerRevealed && isCorrect && (
-                    <div className="text-success font-medium text-sm flex items-center gap-1 mt-2 ml-2">
-                      <Check className="w-4 h-4 stroke-[3]" /> {isSelected ? "Correct! Well done 🎉" : "This is the correct answer"}
-                    </div>
-                  )}
-                </div>
+                <button type="button" key={option.id} disabled={isAnswerRevealed} onClick={() => handleOptionClick(option.id)}
+                  className={`flex min-h-16 w-full items-center gap-3 rounded-xl border p-3 text-left text-lg font-medium leading-snug sm:min-h-20 sm:gap-4 sm:p-4 sm:text-xl lg:text-2xl ${state}`}>
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-[#F0F3EE] text-lg font-semibold text-[#103D28]">{option.id}</span>
+                  <span className="min-w-0 flex-1 whitespace-pre-line [overflow-wrap:anywhere]" lang={language}>{option.text}</span>
+                  {isAnswerRevealed && isCorrect && <Check aria-label={hi ? "सही" : "Correct"} className="shrink-0" />}
+                  {isAnswerRevealed && isSelected && !isCorrect && <X aria-label={hi ? "गलत" : "Incorrect"} className="shrink-0" />}
+                </button>
               );
             })}
           </div>
-
-          <div aria-hidden={!isAnswerRevealed} className={`flex flex-col sm:flex-row sm:items-center justify-between gap-6 pt-6 border-t border-white/10 transition-opacity duration-300 ${isAnswerRevealed ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}>
-            <p className="text-[#B9C7B6] text-sm flex-1 leading-relaxed">
-              {currentQuestion.explanation}
-            </p>
-            {isFinished ? (
-              <Button 
-                onClick={() => router.push(`/content/${grade}/${subject}/${chapter}`)}
-                className="bg-[#16A34A] hover:bg-[#128A3E] text-white px-6 py-4 rounded-xl text-lg font-bold shrink-0 flex items-center gap-2 shadow-brand"
-              >
-                Finish Quiz <Check className="w-5 h-5" />
-              </Button>
-            ) : (
-              <Button 
-                disabled={!isAnswerRevealed} onClick={handleNextQuestion}
-                className="bg-[#16A34A] hover:bg-[#128A3E] text-white px-6 py-4 rounded-xl text-lg font-bold shrink-0 flex items-center gap-2 shadow-brand"
-              >
-                Next Question <ArrowRight className="w-5 h-5" />
-              </Button>
-            )}
+          {isAnswerRevealed && <div className="mt-6 border-t border-brand-border pt-5">
+            <div role="status" ref={feedback} tabIndex={-1} className="scroll-my-6 space-y-2 text-lg sm:text-xl">
+              <p className={"font-semibold " + (right ? "text-[#155635]" : "text-[#863722]")}>
+                {right ? (hi ? "सही उत्तर!" : "Correct!") : (hi ? "गलत। सही उत्तर है " : "Incorrect. The correct answer is ")}
+                {!right && <span lang={language}>{correct?.id} · {correct?.text}</span>}
+              </p>
+              <p lang={language} className="whitespace-pre-line leading-relaxed [overflow-wrap:anywhere]">{currentQuestion.explanation}</p>
+            </div>
+            <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
+              {isFinished && <p className="text-xl font-semibold">{hi ? "कुल अंक" : "Final score"} · {score} / {quizData.questions.length}</p>}
+              <button type="button" onClick={isFinished ? back : handleNextQuestion} className={primary + " ml-auto"}>
+                {isFinished ? <>{hi ? "क्विज़ समाप्त करें" : "Finish Quiz"} <Check aria-hidden /></> : <>{hi ? "अगला प्रश्न" : "Next Question"} <ArrowRight aria-hidden /></>}
+              </button>
+            </div>
+          </div>}
+          <div className="[&:not(:empty)]:mt-5 [&:not(:empty)]:rounded-xl [&:not(:empty)]:bg-[#103D28] [&:not(:empty)]:p-5 [&>div]:mt-0">
+            <SavePractice key={`${grade}/${subject}/${chapter}`} result={isFinished ? {grade, subject, chapter, score, total:quizData.questions.length} : null} />
           </div>
-          <SavePractice key={`${grade}/${subject}/${chapter}`}
-            result={isFinished ? { grade, subject, chapter, score, total: quizData.questions.length } : null}
-          />
-        </div>
+        </section>
+        <p className="mt-5 text-base text-[#45614E]">
+          {hi ? "केवल अभ्यास के लिए। अंक विद्यार्थी के मूल्यांकन में इस्तेमाल नहीं होते।" : "Personal practice only. Scores are never used for grading or student assessment."}
+        </p>
       </div>
     </div>
   );

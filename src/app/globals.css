@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-  --background: #F6F4EE;
+  --background: #FAF8F2;
   --foreground: #0A2A1A;
 }
 
@@ -14,7 +14,7 @@ html {
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: var(--font-plus-jakarta-sans), var(--font-mukta), system-ui, sans-serif;
+  font-family: var(--font-plex), var(--font-hindi), system-ui, sans-serif;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
@@ -88,7 +88,7 @@ body {
 }
 
 /* Devanagari Hindi Text Line-Height Safeguard (Addressing Bilingual UX) */
-:lang(hi), .font-hindi {
+:lang(hi):is(h1,h2,h3,p,button,label), .font-hindi {
   line-height: 1.6 !important;
   letter-spacing: 0.01em;
 }
@@ -212,3 +212,22 @@ body {
 }
 
 
+
+/* Reading controls for shared classroom displays. */
+@media screen {
+  html[data-reading~="large_text"] { font-size: 115%; }
+  html[data-reading~="readable_font"] body :is(h1,h2,h3,h4,p,a,label,button,li,span) {
+    font-family: Arial, var(--font-hindi), sans-serif;
+    letter-spacing: .015em;
+  }
+  html[data-reading~="highlight_links"] a {
+    text-decoration: underline 2px;
+    text-underline-offset: .2em;
+  }
+  html[data-reading~="light_mode"] { --background: #fff; }
+  html[data-reading~="light_mode"] #main-content > div { background-color: white; }
+  html[data-reading~="high_contrast"] { filter: contrast(1.23); }
+  #main-content:focus { outline: none !important; }
+  :lang(hi):is(h1,h2,h3,label,button) { letter-spacing: normal; }
+  :is(button,select,summary,a) { touch-action: manipulation; }
+}

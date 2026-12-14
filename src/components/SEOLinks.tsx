@@ -9,7 +9,7 @@ export default function SEOLinks() {
   // Strip leading /en or /hi if present to get clean route path
   const cleanPath = pathname.replace(/^\/(en|hi)(?=\/|$)/, "") || "";
 
-  const enUrl = `${baseUrl}/en${cleanPath}`;
+  const enUrl = `${baseUrl}${cleanPath || "/"}`;
   const hiUrl = `${baseUrl}/hi${cleanPath}`;
   const currentUrl = `${baseUrl}${pathname}`;
 

@@ -1,12 +1,12 @@
 "use client";
 
+import { WorkspaceHeading } from "../activity/WorkspaceHeading";
 import React, { useState } from "react";
 import WhiteboardCanvas from "@/components/whiteboard/WhiteboardCanvas";
 import {
   BookOpen,
   ChevronRight,
   ChevronLeft,
-  Sparkles,
   Info,
   Layers,
   Ruler,
@@ -18,25 +18,17 @@ export default function InteractiveWhiteboardPage() {
   const [activeTab, setActiveTab] = useState<"cheatsheet" | "lessons" | "formulas">("cheatsheet");
 
   return (
-    <div className="space-y-4 flex flex-col h-[calc(100vh-6rem)]">
-      {/* Title Header Card */}
-      <div className="bg-white p-4 sm:p-5 rounded-2xl shadow-sm border border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4 flex-shrink-0">
-        <div>
-          <h1 className="text-xl sm:text-2xl font-black text-gray-900 tracking-tight flex items-center gap-2">
-            <Sparkles className="w-5 h-5 text-indigo-600 animate-pulse" />
-            Interactive Classroom Whiteboard
-          </h1>
-          <p className="text-gray-500 text-xs sm:text-sm mt-0.5">
-            Sketch diagrams, teach math and science, and conduct visual lessons in Indian government schools.
-          </p>
-        </div>
-        
+    <div className="space-y-4 flex flex-col h-full min-h-[32rem]">
+      <WorkspaceHeading
+        title={["Whiteboard", "श्वेतपट"]}
+        description={["Use the toolkit for lesson ideas, formulas and keyboard shortcuts.", "पाठ के सुझाव, सूत्र और कीबोर्ड शॉर्टकट टूलकिट में देखें।"]}
+      >
         {/* Toggle Toolkit Button */}
         <button
-          onClick={() => setIsSidebarOpen(!isSidebarOpen)}
-          className={`flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all shadow-sm border ${
+          aria-expanded={isSidebarOpen} aria-controls="board-toolkit" onClick={() => setIsSidebarOpen(!isSidebarOpen)}
+          className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold transition-all shadow-sm border ${
             isSidebarOpen
-              ? "bg-indigo-50 border-indigo-200 text-indigo-700 hover:bg-indigo-100"
+              ? "bg-green-50 border-green-200 text-green-700 hover:bg-green-100"
               : "bg-white border-gray-200 text-gray-700 hover:bg-gray-50"
           }`}
         >
@@ -48,7 +40,7 @@ export default function InteractiveWhiteboardPage() {
             <ChevronLeft className="w-3.5 h-3.5" />
           )}
         </button>
-      </div>
+      </WorkspaceHeading>
 
       {/* Main Board Workspace Area */}
       <div className="flex-1 flex gap-4 overflow-hidden min-h-0 relative">
@@ -59,21 +51,23 @@ export default function InteractiveWhiteboardPage() {
 
         {/* Collapsible Teacher's Toolkit Panel (Right Column) */}
         <div
-          className={`absolute lg:relative right-0 top-0 bottom-0 z-30 lg:z-auto bg-white border border-gray-200 shadow-xl lg:shadow-none rounded-2xl w-80 flex flex-col overflow-hidden transition-all duration-300 transform ${
+          id="board-toolkit"
+          hidden={!isSidebarOpen}
+          className={`absolute lg:relative right-0 top-0 bottom-0 z-30 lg:z-auto bg-white border border-gray-200 shadow-xl lg:shadow-none rounded-2xl w-80 max-w-full flex-col overflow-hidden transition-all duration-300 transform ${
             isSidebarOpen
-              ? "translate-x-0 opacity-100"
-              : "translate-x-full lg:hidden opacity-0"
+              ? "flex translate-x-0 opacity-100"
+              : "hidden"
           }`}
         >
           {/* Toolkit Header */}
           <div className="p-4 bg-gray-50 border-b border-gray-200 flex justify-between items-center">
-            <h3 className="font-bold text-gray-800 flex items-center gap-2 text-sm uppercase tracking-wider">
-              <Compass className="w-4.5 h-4.5 text-indigo-600" />
+            <h3 className="font-bold text-gray-800 flex items-center gap-2 text-sm">
+              <Compass className="w-4.5 h-4.5 text-green-600" />
               {"Teacher's Toolkit"}
             </h3>
             <button
               onClick={() => setIsSidebarOpen(false)}
-              className="lg:hidden p-1 text-gray-400 hover:text-gray-600 rounded-lg hover:bg-gray-150 transition-all"
+              aria-label="Close toolkit" className="lg:hidden p-2 text-gray-600 hover:text-gray-600 rounded-lg hover:bg-gray-150 transition-all"
             >
               <ChevronRight className="w-5 h-5" />
             </button>
@@ -85,7 +79,7 @@ export default function InteractiveWhiteboardPage() {
               onClick={() => setActiveTab("cheatsheet")}
               className={`flex-1 py-3 text-center border-b-2 transition-all ${
                 activeTab === "cheatsheet"
-                  ? "border-indigo-600 text-indigo-600 bg-white"
+                  ? "border-green-600 text-green-600 bg-white"
                   : "border-transparent text-gray-500 hover:text-gray-800"
               }`}
             >
@@ -95,7 +89,7 @@ export default function InteractiveWhiteboardPage() {
               onClick={() => setActiveTab("lessons")}
               className={`flex-1 py-3 text-center border-b-2 transition-all ${
                 activeTab === "lessons"
-                  ? "border-indigo-600 text-indigo-600 bg-white"
+                  ? "border-green-600 text-green-600 bg-white"
                   : "border-transparent text-gray-500 hover:text-gray-800"
               }`}
             >
@@ -105,7 +99,7 @@ export default function InteractiveWhiteboardPage() {
               onClick={() => setActiveTab("formulas")}
               className={`flex-1 py-3 text-center border-b-2 transition-all ${
                 activeTab === "formulas"
-                  ? "border-indigo-600 text-indigo-600 bg-white"
+                  ? "border-green-600 text-green-600 bg-white"
                   : "border-transparent text-gray-500 hover:text-gray-800"
               }`}
             >
@@ -117,43 +111,43 @@ export default function InteractiveWhiteboardPage() {
           <div className="flex-1 overflow-y-auto p-4 space-y-4">
             {activeTab === "cheatsheet" && (
               <div className="space-y-3.5">
-                <h4 className="text-xs font-bold text-indigo-700 uppercase tracking-wide">
+                <h4 className="text-sm font-semibold text-green-700 uppercase tracking-wide">
                   Canvas Navigation Shortcuts
                 </h4>
                 <ul className="space-y-2.5 text-xs text-gray-600">
                   <li className="flex justify-between items-center py-1 border-b border-gray-100">
                     <span>Draw / Sketch</span>
-                    <span className="px-1.5 py-0.5 bg-gray-100 rounded text-[10px] font-mono border font-bold">Pointer / Touch</span>
+                    <span className="px-1.5 py-0.5 bg-gray-100 rounded text-xs font-mono border font-bold">Pointer / Touch</span>
                   </li>
                   <li className="flex justify-between items-center py-1 border-b border-gray-100">
                     <span>Zoom In/Out</span>
-                    <span className="px-1.5 py-0.5 bg-gray-100 rounded text-[10px] font-mono border font-bold">Scroll / Pinch</span>
+                    <span className="px-1.5 py-0.5 bg-gray-100 rounded text-xs font-mono border font-bold">Scroll / Pinch</span>
                   </li>
                   <li className="flex justify-between items-center py-1 border-b border-gray-100">
                     <span>Pan Canvas</span>
-                    <span className="px-1.5 py-0.5 bg-gray-100 rounded text-[10px] font-mono border font-bold">Hold Space + Drag</span>
+                    <span className="px-1.5 py-0.5 bg-gray-100 rounded text-xs font-mono border font-bold">Hold Space + Drag</span>
                   </li>
                   <li className="flex justify-between items-center py-1 border-b border-gray-100">
                     <span>Edit Text box</span>
-                    <span className="px-1.5 py-0.5 bg-gray-100 rounded text-[10px] font-mono border font-bold">Double Click text</span>
+                    <span className="px-1.5 py-0.5 bg-gray-100 rounded text-xs font-mono border font-bold">Double Click text</span>
                   </li>
                   <li className="flex justify-between items-center py-1 border-b border-gray-100">
                     <span>Delete Selected</span>
-                    <span className="px-1.5 py-0.5 bg-gray-100 rounded text-[10px] font-mono border font-bold">Backspace / Del</span>
+                    <span className="px-1.5 py-0.5 bg-gray-100 rounded text-xs font-mono border font-bold">Backspace / Del</span>
                   </li>
                   <li className="flex justify-between items-center py-1 border-b border-gray-100">
                     <span>Undo</span>
-                    <span className="px-1.5 py-0.5 bg-gray-100 rounded text-[10px] font-mono border font-bold">Ctrl/Cmd + Z</span>
+                    <span className="px-1.5 py-0.5 bg-gray-100 rounded text-xs font-mono border font-bold">Ctrl/Cmd + Z</span>
                   </li>
                   <li className="flex justify-between items-center py-1 border-b border-gray-100">
                     <span>Redo</span>
-                    <span className="px-1.5 py-0.5 bg-gray-100 rounded text-[10px] font-mono border font-bold">Ctrl/Cmd + Y</span>
+                    <span className="px-1.5 py-0.5 bg-gray-100 rounded text-xs font-mono border font-bold">Ctrl/Cmd + Y</span>
                   </li>
                 </ul>
 
-                <div className="bg-indigo-50/75 border border-indigo-100 p-3 rounded-xl flex gap-2 mt-4">
-                  <Info className="w-4 h-4 text-indigo-500 flex-shrink-0 mt-0.5" />
-                  <p className="text-[11px] leading-relaxed text-indigo-800">
+                <div className="bg-green-50/75 border border-green-100 p-3 rounded-xl flex gap-2 mt-4">
+                  <Info className="w-4 h-4 text-green-500 flex-shrink-0 mt-0.5" />
+                  <p className="text-xs leading-relaxed text-green-800">
                     <strong>Touchscreen tip:</strong> Teachers using tablets can pinch to zoom and drag with two fingers to navigate elements easily!
                   </p>
                 </div>
@@ -168,10 +162,10 @@ export default function InteractiveWhiteboardPage() {
                     <Layers className="w-3.5 h-3.5 text-emerald-600" />
                     Geometry Construction
                   </h4>
-                  <p className="text-gray-500 mb-2 leading-relaxed text-[11px]">
+                  <p className="text-gray-500 mb-2 leading-relaxed text-xs">
                     Build circles, tangents, and polygons to visually demonstrate theorems.
                   </p>
-                  <div className="bg-white p-2 rounded border border-gray-100 text-[11px] text-gray-600">
+                  <div className="bg-white p-2 rounded border border-gray-100 text-xs text-gray-600">
                     <span className="font-semibold text-gray-800">Visual Hint:</span> Use <strong>Crimson Red</strong> for highlight lines/arcs, and <strong>Charcoal</strong> for original shapes.
                   </div>
                 </div>
@@ -182,10 +176,10 @@ export default function InteractiveWhiteboardPage() {
                     <Ruler className="w-3.5 h-3.5 text-blue-600" />
                     Coordinate Graphs
                   </h4>
-                  <p className="text-gray-500 mb-2 leading-relaxed text-[11px]">
+                  <p className="text-gray-500 mb-2 leading-relaxed text-xs">
                     Draw straight x and y axes with the Ruler tool, then use the Pen to sketch parabolas or linear equations.
                   </p>
-                  <div className="bg-white p-2 rounded border border-gray-100 text-[11px] text-gray-600">
+                  <div className="bg-white p-2 rounded border border-gray-100 text-xs text-gray-600">
                     Toggle <strong>Infinity Mode</strong> grid for perfectly spaced coordinate points!
                   </div>
                 </div>
@@ -196,7 +190,7 @@ export default function InteractiveWhiteboardPage() {
                     <BookOpen className="w-3.5 h-3.5 text-amber-600" />
                     Labeled Diagrams
                   </h4>
-                  <p className="text-gray-500 mb-2 leading-relaxed text-[11px]">
+                  <p className="text-gray-500 mb-2 leading-relaxed text-xs">
                     Upload a base diagram image (like a plant cell), then use the Text tool to type label overlays dynamically in class.
                   </p>
                 </div>
@@ -205,13 +199,13 @@ export default function InteractiveWhiteboardPage() {
 
             {activeTab === "formulas" && (
               <div className="space-y-3.5">
-                <h4 className="text-xs font-bold text-indigo-700 uppercase tracking-wide">
+                <h4 className="text-sm font-semibold text-green-700 uppercase tracking-wide">
                   Quick Mathematical Formulas
                 </h4>
                 
                 <div className="space-y-3">
                   <div className="border-b pb-2">
-                    <span className="text-[10px] font-bold text-gray-400 uppercase">Circle</span>
+                    <span className="text-sm font-semibold text-gray-600 uppercase">Circle</span>
                     <div className="flex justify-between text-xs font-semibold text-gray-700 mt-0.5">
                       <span>Area: \(A = \pi r^2\)</span>
                       <span>Circumference: \(C = 2\pi r\)</span>
@@ -219,7 +213,7 @@ export default function InteractiveWhiteboardPage() {
                   </div>
 
                   <div className="border-b pb-2">
-                    <span className="text-[10px] font-bold text-gray-400 uppercase">Rectangle</span>
+                    <span className="text-sm font-semibold text-gray-600 uppercase">Rectangle</span>
                     <div className="flex justify-between text-xs font-semibold text-gray-700 mt-0.5">
                       <span>Area: \(A = l \times w\)</span>
                       <span>Perimeter: \(P = 2(l + w)\)</span>
@@ -227,7 +221,7 @@ export default function InteractiveWhiteboardPage() {
                   </div>
 
                   <div className="border-b pb-2">
-                    <span className="text-[10px] font-bold text-gray-400 uppercase">Triangle</span>
+                    <span className="text-sm font-semibold text-gray-600 uppercase">Triangle</span>
                     <div className="flex justify-between text-xs font-semibold text-gray-700 mt-0.5">
                       <span>Area: \(A = \frac{1}{2} b h\)</span>
                       <span>Pythagoras: \(a^2 + b^2 = c^2\)</span>
@@ -235,7 +229,7 @@ export default function InteractiveWhiteboardPage() {
                   </div>
 
                   <div className="border-b pb-2">
-                    <span className="text-[10px] font-bold text-gray-400 uppercase">Sphere</span>
+                    <span className="text-sm font-semibold text-gray-600 uppercase">Sphere</span>
                     <div className="flex justify-between text-xs font-semibold text-gray-700 mt-0.5">
                       <span>Volume: \(V = \frac{4}{3} \pi r^3\)</span>
                       <span>Surf. Area: \(S = 4\pi r^2\)</span>
@@ -243,7 +237,7 @@ export default function InteractiveWhiteboardPage() {
                   </div>
                 </div>
 
-                <p className="text-[10px] text-gray-400 text-center italic mt-4">
+                <p className="text-xs text-gray-600 text-center italic mt-4">
                   Formulas render dynamically for reference during construction lessons.
                 </p>
               </div>

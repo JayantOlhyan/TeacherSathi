@@ -1,15 +1,16 @@
 "use client";
 
+import { WorkspaceHeading } from "../activity/WorkspaceHeading";
 import { useState, useEffect } from "react";
-import { User, School, Save, CheckCircle2, Award } from "lucide-react";
+import { User, School, Save, CheckCircle2 } from "lucide-react";
 import { supabase } from "@/lib/supabase";
 
 export default function ProfilePage() {
   const [name, setName] = useState("Teacher");
-  const [email, setEmail] = useState("teacher@school.edu.in");
-  const [phone, setPhone] = useState("+91 98765 43210");
-  const [schoolName, setSchoolName] = useState("Government Senior Secondary School");
-  const [udiseCode, setUdiseCode] = useState("UDISE-060201");
+  const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState("");
+  const [schoolName, setSchoolName] = useState("");
+  const [udiseCode, setUdiseCode] = useState("");
   const [postType, setPostType] = useState("tgt");
   const [subject, setSubject] = useState("science");
   const [isSaved, setIsSaved] = useState(false);
@@ -31,7 +32,7 @@ export default function ProfilePage() {
     supabase.auth.getUser().then(({ data: { user } }) => {
       if (user?.email) setEmail(user.email);
       if (user?.phone) setPhone(user.phone);
-      if (user?.user_metadata?.full_name) setName(user.user_metadata.full_name);
+      if (!storedName && user?.user_metadata?.full_name) setName(user.user_metadata.full_name);
     });
   }, []);
 
@@ -50,42 +51,32 @@ export default function ProfilePage() {
   return (
     <div className="max-w-4xl mx-auto space-y-8 pb-16">
       
-      {/* Header Banner */}
-      <div className="bg-gradient-to-br from-[#14532D] to-[#15803D] text-white p-8 rounded-3xl shadow-lg relative overflow-hidden flex items-center justify-between">
-        <div className="space-y-2 relative z-10">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-xs font-semibold backdrop-blur-md">
-            <Award className="w-3.5 h-3.5 text-amber-300" />
-            Verified Indian Educator Profile
-          </div>
-          <h1 className="text-3xl font-black font-serif">{name}</h1>
-          <p className="text-white/80 text-sm font-medium">
-            {schoolName} • {udiseCode}
-          </p>
-        </div>
-        <div className="w-20 h-20 bg-white/10 rounded-full border-2 border-white/20 flex items-center justify-center text-3xl font-bold font-serif shadow-inner">
-          {name.charAt(0)}
-        </div>
-      </div>
+      <WorkspaceHeading
+        title={["Teacher profile", "शिक्षक प्रोफ़ाइल"]}
+        description={["Your teaching details are saved in this browser. Leave shared devices free of personal information.", "आपकी जानकारी इस ब्राउज़र में सहेजी जाती है। साझा डिवाइस पर निजी जानकारी न भरें।"]}
+      >
+        <span aria-hidden className="grid size-14 shrink-0 place-items-center rounded-full bg-[#E7F1DF] text-2xl font-semibold text-[#103D28]">{name.charAt(0)}</span>
+      </WorkspaceHeading>
 
       {isSaved && (
         <div className="bg-emerald-50 border border-emerald-200 text-emerald-800 p-4 rounded-2xl flex items-center gap-3 animate-fadeIn">
           <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
-          <span className="text-sm font-bold">Profile & School binding saved successfully!</span>
+          <span className="text-sm font-bold">Saved on this device.</span>
         </div>
       )}
 
       {/* Profile Details Form */}
-      <form onSubmit={handleSaveProfile} className="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm space-y-6">
+      <form onSubmit={handleSaveProfile} className="bg-white rounded-2xl p-8 border border-gray-200 shadow-sm space-y-6">
         <h2 className="text-xl font-bold text-gray-900 border-b border-gray-100 pb-3 flex items-center gap-2">
           <User className="w-5 h-5 text-emerald-700" /> Educator Personal Details
         </h2>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
           <div>
-            <label className="block text-xs font-bold text-gray-500 uppercase mb-1">
+            <label htmlFor="profile-name" className="block text-sm font-semibold text-gray-500 uppercase mb-1">
               Full Name
             </label>
-            <input
+            <input id="profile-name"
               type="text"
               value={name}
               onChange={(e) => setName(e.target.value)}
@@ -95,10 +86,10 @@ export default function ProfilePage() {
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-gray-500 uppercase mb-1">
+            <label htmlFor="profile-email" className="block text-sm font-semibold text-gray-500 uppercase mb-1">
               Email Address
             </label>
-            <input
+            <input id="profile-email"
               type="email"
               value={email}
               disabled
@@ -107,22 +98,22 @@ export default function ProfilePage() {
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-gray-500 uppercase mb-1">
-              Mobile Number (WhatsApp)
+            <label htmlFor="profile-phone" className="block text-sm font-semibold text-gray-500 uppercase mb-1">
+              Linked mobile number
             </label>
-            <input
+            <input id="profile-phone"
               type="text"
               value={phone}
-              onChange={(e) => setPhone(e.target.value)}
+              readOnly placeholder="Not linked"
               className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-600 text-sm font-semibold text-gray-800"
             />
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-gray-500 uppercase mb-1">
+            <label htmlFor="profile-postType" className="block text-sm font-semibold text-gray-500 uppercase mb-1">
               Teacher Cadre / Post
             </label>
-            <select
+            <select id="profile-postType"
               value={postType}
               onChange={(e) => setPostType(e.target.value)}
               className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-600 text-sm font-semibold text-gray-800 bg-white"
@@ -140,10 +131,10 @@ export default function ProfilePage() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
           <div>
-            <label className="block text-xs font-bold text-gray-500 uppercase mb-1">
+            <label htmlFor="profile-schoolName" className="block text-sm font-semibold text-gray-500 uppercase mb-1">
               School Name
             </label>
-            <input
+            <input id="profile-schoolName"
               type="text"
               value={schoolName}
               onChange={(e) => setSchoolName(e.target.value)}
@@ -153,10 +144,10 @@ export default function ProfilePage() {
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-gray-500 uppercase mb-1">
+            <label htmlFor="profile-udiseCode" className="block text-sm font-semibold text-gray-500 uppercase mb-1">
               UDISE Code (11 Digits)
             </label>
-            <input
+            <input id="profile-udiseCode"
               type="text"
               value={udiseCode}
               onChange={(e) => setUdiseCode(e.target.value)}
@@ -166,10 +157,10 @@ export default function ProfilePage() {
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-gray-500 uppercase mb-1">
+            <label htmlFor="profile-subject" className="block text-sm font-semibold text-gray-500 uppercase mb-1">
               Primary Subject Taught
             </label>
-            <select
+            <select id="profile-subject"
               value={subject}
               onChange={(e) => setSubject(e.target.value)}
               className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-600 text-sm font-semibold text-gray-800 bg-white"

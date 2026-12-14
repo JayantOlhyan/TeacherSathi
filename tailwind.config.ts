@@ -41,7 +41,7 @@ const config: Config = {
           hover: "#0C4B2E",
         },
         warm: {
-          bg: "#F6F4EE",
+          bg: "#FAF8F2",
           sunken: "#EEECE4",
           surface: "#FFFFFF",
           card: "#F4F6F2",
@@ -55,7 +55,7 @@ const config: Config = {
           3: "#3D5849",
           4: "#6B8576",
         },
-        cream: "#F6F4EE",
+        cream: "#FAF8F2",
         "dark-bg": "#062E1E",
         "dark-card": "#083220",
         "dark-surface": "#052417",
@@ -132,7 +132,8 @@ const config: Config = {
         elevated: "0 12px 36px -8px rgba(14, 42, 30, 0.12)",
       },
       fontFamily: {
-        sans: ["var(--font-plus-jakarta-sans)", "var(--font-mukta)", "sans-serif"],
+        sans: ["var(--font-plex)", "var(--font-hindi)", "system-ui", "sans-serif"],
+        editorial: ["var(--font-editorial)", "var(--font-hindi)", "Georgia", "serif"],
         serif: ["Georgia", "Cambria", "Times New Roman", "serif"],
       },
       keyframes: {

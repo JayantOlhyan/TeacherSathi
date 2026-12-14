@@ -1,5 +1,6 @@
 "use client";
 
+import { WorkspaceHeading } from "../activity/WorkspaceHeading";
 import { useState, useEffect, useCallback, useMemo } from "react";
 import { Link } from "@/i18n/routing";
 import { 
@@ -206,46 +207,36 @@ export default function ResourcesLibraryPage() {
   const createAiUrl = `/dashboard/create?grade=${activeGrade}&subject=${activeSubject}&chapter=${activeChapter}&returnUrl=/dashboard/resources`;
 
   return (
-    <div className="p-4 sm:p-6 md:p-10 max-w-7xl mx-auto space-y-6 sm:space-y-8 animate-fadeIn">
+    <div className="max-w-7xl mx-auto space-y-6 sm:space-y-8 animate-fadeIn">
       
-      {/* Top Header Row */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-gray-200 pb-6">
-        <div>
-          <div className="inline-flex items-center gap-2 bg-emerald-50 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full mb-2 border border-emerald-200">
-            <BookOpen className="w-3.5 h-3.5" /> Teaching Resources Studio
-          </div>
-          <h1 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight font-serif">
-            Curriculum Resources &amp; Materials
-          </h1>
-          <p className="text-xs sm:text-sm text-gray-600 mt-1">
-            Discover, preview, adapt, and launch classroom-ready resources organized around your teaching intent.
-          </p>
-        </div>
-
-        <div className="flex items-center gap-3">
+      <WorkspaceHeading
+        title={["Teaching resources", "शिक्षण सामग्री"]}
+        description={["Find and open materials for your current chapter.", "अपने अध्याय की सामग्री खोजें और खोलें।"]}
+      >
+        <div className="flex flex-wrap items-center gap-3">
           <Link
             href={createAiUrl}
             className="px-4 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs flex items-center gap-2 shadow-sm transition-all active:scale-95 cursor-pointer whitespace-nowrap"
           >
-            <Sparkles className="w-4 h-4 text-amber-300" /> Create with Saathi AI
+            <Sparkles className="w-4 h-4 text-amber-300" /> Guided assistant
           </Link>
           <Link
             href={`/content/${activeGrade}/${activeSubject}/${activeChapter}`}
             className="px-4 py-2.5 rounded-xl bg-white hover:bg-gray-50 border border-gray-300 text-gray-700 font-bold text-xs flex items-center gap-2 shadow-2xs transition-all cursor-pointer whitespace-nowrap"
           >
-            <Compass className="w-4 h-4 text-emerald-600" /> Chapter Workspace
+            <Compass className="w-4 h-4 text-emerald-600" /> Open chapter
           </Link>
         </div>
-      </div>
+      </WorkspaceHeading>
 
       {/* Active Teaching Context Hero Banner (Mockup Screen 2) */}
-      <div className="bg-gradient-to-r from-emerald-50/70 via-white to-emerald-50/40 border border-emerald-200/80 rounded-2xl p-5 sm:p-6 shadow-2xs flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="bg-[#E7F1DF] border border-[#d5e4d2] rounded-2xl p-5 sm:p-6 shadow-2xs flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1">
-          <div className="flex items-center gap-2 text-xs font-bold text-emerald-800 uppercase tracking-wider">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            Active Teaching Context (Inherited)
+          <div className="flex items-center gap-2 text-sm font-semibold text-emerald-800">
+            <span className="w-2 h-2 rounded-full bg-emerald-700" />
+            Current chapter
           </div>
-          <h2 className="text-xl sm:text-2xl font-black text-gray-900 font-serif">
+          <h2 className="text-xl sm:text-2xl font-semibold text-gray-900">
             Resources for {activeChapterTitle}
           </h2>
           <p className="text-xs text-gray-600">
@@ -256,13 +247,13 @@ export default function ResourcesLibraryPage() {
         <div className="flex items-center gap-2">
           <Link
             href={`/content/${activeGrade}/${activeSubject}/${activeChapter}`}
-            className="px-3.5 py-2 rounded-xl bg-white border border-emerald-200 text-emerald-800 hover:bg-emerald-50 text-xs font-bold transition-colors cursor-pointer"
+            className="px-3.5 py-2 rounded-xl bg-white border border-emerald-200 text-emerald-800 hover:bg-emerald-50 text-sm font-semibold transition-colors cursor-pointer"
           >
             Change Chapter
           </Link>
           <Link
             href={`/classroom?grade=${activeGrade}&subject=${activeSubject}&chapter=${activeChapter}&title=${encodeURIComponent(activeChapterTitle)}`}
-            className="px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition-all shadow-2xs cursor-pointer flex items-center gap-1.5"
+            className="px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold transition-all shadow-2xs cursor-pointer flex items-center gap-1.5"
           >
             Teach This Chapter <ArrowRight className="w-3.5 h-3.5" />
           </Link>
@@ -273,7 +264,7 @@ export default function ResourcesLibraryPage() {
       <div className="flex items-center gap-2 sm:gap-4 border-b border-gray-200 overflow-x-auto pb-1">
         <button
           onClick={() => { setActiveTab("chapter"); setCategoryFilter("ALL"); }}
-          className={`pb-3 text-xs font-black uppercase tracking-wider transition-all relative whitespace-nowrap cursor-pointer ${
+          className={`pb-3 text-xs font-semibold transition-all relative whitespace-nowrap cursor-pointer ${
             activeTab === "chapter"
               ? "text-emerald-800 border-b-2 border-emerald-700"
               : "text-gray-500 hover:text-gray-800"
@@ -283,7 +274,7 @@ export default function ResourcesLibraryPage() {
         </button>
         <button
           onClick={() => { setActiveTab("recent"); setCategoryFilter("ALL"); }}
-          className={`pb-3 text-xs font-black uppercase tracking-wider transition-all relative whitespace-nowrap cursor-pointer flex items-center gap-1.5 ${
+          className={`pb-3 text-xs font-semibold transition-all relative whitespace-nowrap cursor-pointer flex items-center gap-1.5 ${
             activeTab === "recent"
               ? "text-emerald-800 border-b-2 border-emerald-700"
               : "text-gray-500 hover:text-gray-800"
@@ -293,7 +284,7 @@ export default function ResourcesLibraryPage() {
         </button>
         <button
           onClick={() => { setActiveTab("saved"); setCategoryFilter("ALL"); }}
-          className={`pb-3 text-xs font-black uppercase tracking-wider transition-all relative whitespace-nowrap cursor-pointer flex items-center gap-1.5 ${
+          className={`pb-3 text-xs font-semibold transition-all relative whitespace-nowrap cursor-pointer flex items-center gap-1.5 ${
             activeTab === "saved"
               ? "text-emerald-800 border-b-2 border-emerald-700"
               : "text-gray-500 hover:text-gray-800"
@@ -303,7 +294,7 @@ export default function ResourcesLibraryPage() {
         </button>
         <button
           onClick={() => { setActiveTab("all"); setCategoryFilter("ALL"); }}
-          className={`pb-3 text-xs font-black uppercase tracking-wider transition-all relative whitespace-nowrap cursor-pointer flex items-center gap-1.5 ${
+          className={`pb-3 text-xs font-semibold transition-all relative whitespace-nowrap cursor-pointer flex items-center gap-1.5 ${
             activeTab === "all"
               ? "text-emerald-800 border-b-2 border-emerald-700"
               : "text-gray-500 hover:text-gray-800"
@@ -317,7 +308,7 @@ export default function ResourcesLibraryPage() {
       <div className="space-y-4">
         {/* Search Input */}
         <div className="relative">
-          <Search className="w-4 h-4 text-gray-400 absolute left-4 top-3.5" />
+          <Search className="w-4 h-4 text-gray-600 absolute left-4 top-3.5" />
           <input
             type="text"
             placeholder='Search resources (e.g., "worksheet", "activity", "photosynthesis", "quiz")...'
@@ -331,7 +322,7 @@ export default function ResourcesLibraryPage() {
         <div className="flex items-center gap-2 overflow-x-auto pb-1">
           <button
             onClick={() => setCategoryFilter("ALL")}
-            className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
+            className={`px-3 py-1.5 rounded-full text-sm font-semibold transition-all cursor-pointer whitespace-nowrap ${
               categoryFilter === "ALL"
                 ? "bg-emerald-700 text-white shadow-2xs"
                 : "bg-white border border-gray-200 text-gray-600 hover:bg-gray-50"
@@ -341,7 +332,7 @@ export default function ResourcesLibraryPage() {
           </button>
           <button
             onClick={() => setCategoryFilter("LESSON")}
-            className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
+            className={`px-3 py-1.5 rounded-full text-sm font-semibold transition-all cursor-pointer whitespace-nowrap ${
               categoryFilter === "LESSON"
                 ? "bg-emerald-700 text-white shadow-2xs"
                 : "bg-white border border-gray-200 text-gray-600 hover:bg-gray-50"
@@ -351,7 +342,7 @@ export default function ResourcesLibraryPage() {
           </button>
           <button
             onClick={() => setCategoryFilter("WORKSHEET")}
-            className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
+            className={`px-3 py-1.5 rounded-full text-sm font-semibold transition-all cursor-pointer whitespace-nowrap ${
               categoryFilter === "WORKSHEET"
                 ? "bg-emerald-700 text-white shadow-2xs"
                 : "bg-white border border-gray-200 text-gray-600 hover:bg-gray-50"
@@ -361,7 +352,7 @@ export default function ResourcesLibraryPage() {
           </button>
           <button
             onClick={() => setCategoryFilter("QUIZ")}
-            className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
+            className={`px-3 py-1.5 rounded-full text-sm font-semibold transition-all cursor-pointer whitespace-nowrap ${
               categoryFilter === "QUIZ"
                 ? "bg-emerald-700 text-white shadow-2xs"
                 : "bg-white border border-gray-200 text-gray-600 hover:bg-gray-50"
@@ -371,7 +362,7 @@ export default function ResourcesLibraryPage() {
           </button>
           <button
             onClick={() => setCategoryFilter("ACTIVITY")}
-            className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
+            className={`px-3 py-1.5 rounded-full text-sm font-semibold transition-all cursor-pointer whitespace-nowrap ${
               categoryFilter === "ACTIVITY"
                 ? "bg-emerald-700 text-white shadow-2xs"
                 : "bg-white border border-gray-200 text-gray-600 hover:bg-gray-50"
@@ -381,7 +372,7 @@ export default function ResourcesLibraryPage() {
           </button>
           <button
             onClick={() => setCategoryFilter("VIDEO")}
-            className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
+            className={`px-3 py-1.5 rounded-full text-sm font-semibold transition-all cursor-pointer whitespace-nowrap ${
               categoryFilter === "VIDEO"
                 ? "bg-emerald-700 text-white shadow-2xs"
                 : "bg-white border border-gray-200 text-gray-600 hover:bg-gray-50"
@@ -394,12 +385,12 @@ export default function ResourcesLibraryPage() {
 
       {/* Resources Card Grid */}
       {loading && activeTab === "all" ? (
-        <div className="flex flex-col items-center justify-center py-16 text-gray-400 space-y-3">
+        <div className="flex flex-col items-center justify-center py-16 text-gray-600 space-y-3">
           <div className="w-8 h-8 border-4 border-emerald-600 border-t-transparent rounded-full animate-spin" />
-          <p className="text-xs font-bold uppercase tracking-wider text-gray-500">Loading resources library...</p>
+          <p className="text-sm font-semibold text-gray-500">Loading resources library...</p>
         </div>
       ) : displayedItems.length === 0 ? (
-        <div className="bg-white border border-gray-200 rounded-3xl p-12 text-center space-y-4 max-w-xl mx-auto my-8">
+        <div className="bg-white border border-gray-200 rounded-2xl p-12 text-center space-y-4 max-w-xl mx-auto my-8">
           <div className="w-14 h-14 bg-emerald-50 text-emerald-700 rounded-2xl flex items-center justify-center mx-auto">
             <BookOpen className="w-7 h-7" />
           </div>
@@ -418,9 +409,9 @@ export default function ResourcesLibraryPage() {
           <div className="pt-2">
             <Link
               href={createAiUrl}
-              className="px-5 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold inline-flex items-center gap-2 shadow-sm transition-all"
+              className="px-5 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold inline-flex items-center gap-2 shadow-sm transition-all"
             >
-              <Sparkles className="w-4 h-4 text-amber-300" /> Create Resource for {activeChapterTitle}
+              <Sparkles className="w-4 h-4 text-amber-300" /> Find materials
             </Link>
           </div>
         </div>

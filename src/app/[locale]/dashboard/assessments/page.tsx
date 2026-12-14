@@ -1,5 +1,6 @@
 "use client";
 
+import { WorkspaceHeading } from "../activity/WorkspaceHeading";
 import { useState, useEffect } from "react";
 import { Link } from "@/i18n/routing";
 import { 
@@ -133,18 +134,10 @@ export default function TeacherAssessmentsListPage() {
 
   return (
     <div className="max-w-6xl mx-auto space-y-6 pb-20">
-      {/* Top Header */}
-      <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
-        <div>
-          <h1 className="text-xl sm:text-2xl font-extrabold text-gray-800 flex items-center gap-2">
-            <CheckSquare className="w-6 h-6 text-[#14532D]" />
-            Assessments & Class Tests
-          </h1>
-          <p className="text-gray-500 text-xs font-medium mt-1">
-            Create, assign, and track student tests, MCQ quizzes, and CBSE chapter assessments.
-          </p>
-        </div>
-
+      <WorkspaceHeading
+        title={["Assessments", "मूल्यांकन"]}
+        description={["Create a test, assign it to a class and review responses.", "परीक्षा बनाएँ, कक्षा को सौंपें और उत्तर देखें।"]}
+      >
         <div className="flex items-center gap-3">
           <Link
             href="/dashboard/assessments/create"
@@ -154,15 +147,15 @@ export default function TeacherAssessmentsListPage() {
             Create Assessment
           </Link>
         </div>
-      </div>
+      </WorkspaceHeading>
 
       {/* Filter Tabs */}
-      <div className="flex items-center gap-2">
+      <div className="flex flex-wrap items-center gap-2">
         {(["ALL", "PUBLISHED", "DRAFT", "CLOSED"] as const).map((tab) => (
           <button
             key={tab}
             onClick={() => setFilter(tab)}
-            className={`px-4 py-2 rounded-xl text-xs font-bold transition-all ${
+            className={`px-4 py-2 rounded-xl text-sm font-semibold transition-all ${
               filter === tab
                 ? "bg-[#14532D] text-white shadow-sm"
                 : "bg-white border border-gray-200 text-gray-600 hover:bg-gray-50"
@@ -175,7 +168,7 @@ export default function TeacherAssessmentsListPage() {
 
       {/* List */}
       {loading ? (
-        <div className="bg-white p-12 rounded-2xl border text-center text-xs font-bold text-gray-400">
+        <div className="bg-white p-12 rounded-2xl border text-center text-sm font-semibold text-gray-600">
           Loading assessments...
         </div>
       ) : filteredAssessments.length === 0 ? (
@@ -185,7 +178,7 @@ export default function TeacherAssessmentsListPage() {
           </div>
           <div>
             <h3 className="text-sm font-bold text-gray-800">No assessments found</h3>
-            <p className="text-xs text-gray-400 mt-1 max-w-sm mx-auto">
+            <p className="text-xs text-gray-600 mt-1 max-w-sm mx-auto">
               You haven&apos;t created any assessments under this filter yet. Use the assessment builder to create your first test.
             </p>
           </div>
@@ -207,7 +200,7 @@ export default function TeacherAssessmentsListPage() {
               <div>
                 <div className="flex justify-between items-start mb-2">
                   <span
-                    className={`text-[10px] font-extrabold px-2.5 py-0.5 rounded-full uppercase ${
+                    className={`text-xs font-semibold px-2.5 py-0.5 rounded-full uppercase ${
                       a.status === "PUBLISHED"
                         ? "bg-emerald-50 text-emerald-700 border border-emerald-100"
                         : a.status === "CLOSED"
@@ -217,32 +210,32 @@ export default function TeacherAssessmentsListPage() {
                   >
                     {a.status}
                   </span>
-                  <span className="text-[10px] font-bold text-gray-400">
+                  <span className="text-sm font-semibold text-gray-600">
                     {a.assessment_type.replace("_", " ")}
                   </span>
                 </div>
 
-                <h3 className="font-extrabold text-gray-800 text-sm leading-snug line-clamp-2">
+                <h3 className="font-semibold text-gray-800 text-sm leading-snug line-clamp-2">
                   {a.title}
                 </h3>
                 {a.description && (
-                  <p className="text-xs text-gray-400 mt-1 line-clamp-2">{a.description}</p>
+                  <p className="text-xs text-gray-600 mt-1 line-clamp-2">{a.description}</p>
                 )}
 
                 <div className="grid grid-cols-3 gap-2 mt-4 py-2 border-y border-gray-50 text-center">
                   <div>
-                    <div className="text-[10px] font-bold text-gray-400 uppercase">Marks</div>
-                    <div className="text-xs font-black text-[#14532D]">{a.total_marks}</div>
+                    <div className="text-sm font-semibold text-gray-600 uppercase">Marks</div>
+                    <div className="text-xs font-semibold text-[#14532D]">{a.total_marks}</div>
                   </div>
                   <div>
-                    <div className="text-[10px] font-bold text-gray-400 uppercase">Questions</div>
-                    <div className="text-xs font-black text-gray-800">
+                    <div className="text-sm font-semibold text-gray-600 uppercase">Questions</div>
+                    <div className="text-xs font-semibold text-gray-800">
                       {a.questions?.length || 0}
                     </div>
                   </div>
                   <div>
-                    <div className="text-[10px] font-bold text-gray-400 uppercase">Duration</div>
-                    <div className="text-xs font-black text-gray-800">{a.duration_minutes}m</div>
+                    <div className="text-sm font-semibold text-gray-600 uppercase">Duration</div>
+                    <div className="text-xs font-semibold text-gray-800">{a.duration_minutes}m</div>
                   </div>
                 </div>
               </div>
@@ -253,7 +246,7 @@ export default function TeacherAssessmentsListPage() {
                   <>
                     <button
                       onClick={() => handlePublish(a.id)}
-                      className="flex-1 bg-[#14532D] text-white py-2 rounded-xl text-xs font-bold hover:bg-green-800 transition-all flex items-center justify-center gap-1.5"
+                      className="flex-1 bg-[#14532D] text-white py-2 rounded-xl text-sm font-semibold hover:bg-green-800 transition-all flex items-center justify-center gap-1.5"
                     >
                       <CheckCircle2 className="w-3.5 h-3.5" />
                       Publish
@@ -270,14 +263,14 @@ export default function TeacherAssessmentsListPage() {
                   <>
                     <button
                       onClick={() => setAssignModalAssessmentId(a.id)}
-                      className="flex-1 bg-emerald-50 text-emerald-800 border border-emerald-200 py-2 rounded-xl text-xs font-bold hover:bg-emerald-100 transition-all flex items-center justify-center gap-1.5"
+                      className="flex-1 bg-emerald-50 text-emerald-800 border border-emerald-200 py-2 rounded-xl text-sm font-semibold hover:bg-emerald-100 transition-all flex items-center justify-center gap-1.5"
                     >
                       <Send className="w-3.5 h-3.5" />
                       Assign
                     </button>
                     <Link
                       href={`/dashboard/assessments/${a.id}/results`}
-                      className="flex-1 bg-gray-100 text-gray-800 py-2 rounded-xl text-xs font-bold hover:bg-gray-200 transition-all flex items-center justify-center gap-1.5"
+                      className="flex-1 bg-gray-100 text-gray-800 py-2 rounded-xl text-sm font-semibold hover:bg-gray-200 transition-all flex items-center justify-center gap-1.5"
                     >
                       <BarChart2 className="w-3.5 h-3.5" />
                       Results
@@ -293,15 +286,15 @@ export default function TeacherAssessmentsListPage() {
       {/* Assign to Class Modal */}
       {assignModalAssessmentId && (
         <div className="fixed inset-0 bg-black/40 backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <div className="bg-white rounded-3xl p-6 max-w-md w-full shadow-2xl space-y-4">
-            <h3 className="text-base font-extrabold text-gray-800 flex items-center gap-2">
+          <div className="bg-white rounded-2xl p-6 max-w-md w-full shadow-2xl space-y-4">
+            <h3 className="text-base font-semibold text-gray-800 flex items-center gap-2">
               <Users className="w-5 h-5 text-[#14532D]" />
               Assign Assessment to Class Section
             </h3>
 
             <div className="space-y-3">
               <div className="space-y-1">
-                <label className="text-xs font-bold text-gray-700">Select Enrolled Class</label>
+                <label className="text-sm font-semibold text-gray-700">Select Enrolled Class</label>
                 <select
                   value={selectedClassId}
                   onChange={(e) => setSelectedClassId(e.target.value)}
@@ -316,7 +309,7 @@ export default function TeacherAssessmentsListPage() {
               </div>
 
               <div className="space-y-1">
-                <label className="text-xs font-bold text-gray-700">Due Date (Optional)</label>
+                <label className="text-sm font-semibold text-gray-700">Due Date (Optional)</label>
                 <input
                   type="datetime-local"
                   value={dueDate}
@@ -329,14 +322,14 @@ export default function TeacherAssessmentsListPage() {
             <div className="flex justify-end gap-2 pt-3 border-t">
               <button
                 onClick={() => setAssignModalAssessmentId(null)}
-                className="px-4 py-2 text-xs font-bold text-gray-500 hover:text-gray-700 rounded-xl"
+                className="px-4 py-2 text-sm font-semibold text-gray-500 hover:text-gray-700 rounded-xl"
               >
                 Cancel
               </button>
               <button
                 disabled={isAssigning}
                 onClick={handleAssign}
-                className="bg-[#14532D] text-white px-5 py-2 rounded-xl text-xs font-bold hover:bg-green-800 transition-all flex items-center gap-2"
+                className="bg-[#14532D] text-white px-5 py-2 rounded-xl text-sm font-semibold hover:bg-green-800 transition-all flex items-center gap-2"
               >
                 <Send className="w-3.5 h-3.5" />
                 {isAssigning ? "Assigning..." : "Assign Assessment"}

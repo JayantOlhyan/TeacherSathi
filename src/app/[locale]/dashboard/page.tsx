@@ -1,756 +1,220 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import { Link } from "@/i18n/routing";
-import { 
-  Bell, 
-  BookOpen, 
-  PlusCircle, 
-  MessageSquare, 
-  Users, 
-  X, 
-  ArrowRight, 
-  Sparkles,
-  FileText,
-  Calendar,
-  Lightbulb,
-  QrCode,
-  Compass,
-  Tv,
-  Search,
-  PenTool,
-  CheckSquare
+import { useEffect, useRef, useState } from "react";
+import { useLocale } from "next-intl";
+import {
+  ArrowRight, Bell, BookOpen, ChevronDown, ClipboardCheck, FileText,
+  NotebookPen, PenLine, Presentation, QrCode, ScrollText, Users,
 } from "lucide-react";
+import { Link } from "@/i18n/routing";
 import ClassroomSessionHeader from "@/components/dashboard/ClassroomSessionHeader";
 import SmartboardQRAuthModal from "@/components/auth/SmartboardQRAuthModal";
 import ClassroomControlPanel from "@/components/classroom/ClassroomControlPanel";
-import { useTeachingContext } from "@/lib/context/teachingContext";
+import { getTeachingContext, setTeachingContext } from "@/lib/context/teachingContext";
+import { NCERT_SYLLABUS } from "@/lib/data/ncertSyllabus";
+import { getGuidance } from "@/lib/guidance";
+
+const slug = (s: string) => s.toLowerCase().replace(/\s+/g, "-");
+const courses = Object.entries(NCERT_SYLLABUS).flatMap(([gradeName, subjects]) =>
+  Object.entries(subjects).map(([subjectName, entries]) => {
+    const grade = slug(gradeName);
+    const subject = slug(subjectName);
+    const chapters = entries.map(item => {
+      const chapter = "chapter-" + item.id;
+      const path = [grade,subject,chapter].join("/");
+      const packed = getGuidance({grade,subject,chapter,prompt:"lesson plan"}).links.length > 0;
+      return { gradeName, subjectName, grade, subject, chapter, path, packed, item };
+    });
+    const subjectHi = subject === "science" ? "विज्ञान" : "गणित";
+    return {name: gradeName + " · " + subjectName, hindi:"कक्षा " + grade.slice(6) + " · " + subjectHi, chapters};
+  })
+);
+const catalogue = courses.flatMap(course => course.chapters);
+const available = courses.map(course => ({ ...course, chapters:course.chapters.filter(ch => ch.packed) }))
+  .filter(course => course.chapters.length);
+const first = catalogue.find(row => row.path === "class-6/mathematics/chapter-1")!;
+const secondary = "inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-[#bdccbc] bg-white px-4 py-2 text-base font-semibold text-[#143e29] hover:bg-[#eff5ec]";
+
+type Session = {sessionId:string; durationMins:number; className:string};
+type ClassRow = {id:string; name:string; section?:string};
+
+function Triangles() {
+  return (
+    <svg aria-hidden viewBox="0 0 204 68" className="hidden w-[18%] max-w-52 shrink-0 text-[#155133] md:block">
+      {[1,2,3,4].map((size, i) => <g key={size}>
+        {Array.from({length:size}, (_,row) =>
+          Array.from({length:row+1}, (_,col) => (
+            <circle key={row+"-"+col} fill="currentColor" r="5.4"
+              cx={[9,48,101,171][i] + 16 * (col-row/2)} cy={58 - (size-row-1)*15} />
+          )))}
+      </g>)}
+    </svg>
+  );
+}
 
 export default function DashboardPage() {
+  const hi = useLocale() === "hi";
+  const [lesson, setLesson] = useState(first);
+  const [recent, setRecent] = useState<typeof first | null>(null);
   const [promoFailed, setPromoFailed] = useState(false);
+  const [classes, setClasses] = useState<ClassRow[] | null>(null);
+  const [classError, setClassError] = useState(false);
+  const [session, setSession] = useState<Session | null>(null);
+  const [pair, setPair] = useState(false);
+  const [attention, setAttention] = useState(false);
+  const timer = useRef<number>();
+
   useEffect(() => {
+    const last = getTeachingContext();
+    const match = last && catalogue.find(ch => ch.path === [last.grade,last.subject,last.chapter].join("/"));
+    if (match?.packed) setLesson(match);
+    else if (match) setRecent(match);
     setPromoFailed(new URLSearchParams(window.location.search).get("promo") === "unavailable");
-  }, []);
-  // Overlays & Stateful Dialogs
-  const [isAttentionBellActive, setIsAttentionBellActive] = useState(false);
-  const [isUserGuideOpen, setIsUserGuideOpen] = useState(false);
-  const [isQRModalOpen, setIsQRModalOpen] = useState(false);
-  const [activeSession, setActiveSession] = useState<{ sessionId?: string; durationMins: number; className: string } | null>(null);
-  const [teacherName, setTeacherName] = useState("Teacher");
-  
-  const { context: teachingCtx } = useTeachingContext();
-
-  const [classesList, setClassesList] = useState([
-    { id: "cls-8a", name: "Class 8-A", grade_id: "class-8", section: "A", subject: "Science", count: 42, activeTopic: "Crop Production & Management" },
-    { id: "cls-9b", name: "Class 9-B", grade_id: "class-9", section: "B", subject: "Science", count: 38, activeTopic: "Matter in Our Surroundings" },
-    { id: "cls-10a", name: "Class 10-A", grade_id: "class-10", section: "A", subject: "Science", count: 40, activeTopic: "Light - Reflection & Refraction" },
-    { id: "cls-7a", name: "Class 7-A", grade_id: "class-7", section: "A", subject: "Science", count: 35, activeTopic: "Nutrition in Plants" },
-  ]);
-
-  const [selectedClassId, setSelectedClassId] = useState<string>("cls-8a");
-
-  const classChapterMeta: Record<string, {
-    gradeSlug: string;
-    gradeName: string;
-    subjectSlug: string;
-    subjectName: string;
-    chapterSlug: string;
-    chapterNum: number;
-    title: string;
-    titleHi: string;
-    totalTopics: number;
-    completedTopics: number;
-  }> = {
-    "cls-8a": {
-      gradeSlug: "class-8",
-      gradeName: "Class 8",
-      subjectSlug: "science",
-      subjectName: "Science",
-      chapterSlug: "chapter-1",
-      chapterNum: 1,
-      title: "Crop Production and Management",
-      titleHi: "फसल उत्पादन एवं प्रबंध",
-      totalTopics: 7,
-      completedTopics: 4,
-    },
-    "cls-9b": {
-      gradeSlug: "class-9",
-      gradeName: "Class 9",
-      subjectSlug: "science",
-      subjectName: "Science",
-      chapterSlug: "chapter-1",
-      chapterNum: 1,
-      title: "Matter in Our Surroundings",
-      titleHi: "हमारे आस-पास के पदार्थ",
-      totalTopics: 6,
-      completedTopics: 3,
-    },
-    "cls-10a": {
-      gradeSlug: "class-10",
-      gradeName: "Class 10",
-      subjectSlug: "science",
-      subjectName: "Science",
-      chapterSlug: "chapter-10",
-      chapterNum: 10,
-      title: "Light - Reflection & Refraction",
-      titleHi: "प्रकाश - परावर्तन तथा अपवर्तन",
-      totalTopics: 8,
-      completedTopics: 5,
-    },
-    "cls-7a": {
-      gradeSlug: "class-7",
-      gradeName: "Class 7",
-      subjectSlug: "science",
-      subjectName: "Science",
-      chapterSlug: "chapter-1",
-      chapterNum: 1,
-      title: "Nutrition in Plants",
-      titleHi: "पादपों में पोषण",
-      totalTopics: 5,
-      completedTopics: 2,
-    },
-  };
-
-  const [classAnalytics, setClassAnalytics] = useState<{
-    overallClassMastery: number;
-    needsSupportCount: number;
-    onTrackCount: number;
-    className: string;
-  } | null>(null);
-
-  useEffect(() => {
-    async function fetchDashboardAnalytics() {
-      try {
-        const cRes = await fetch("/api/classes");
-        if (cRes.ok) {
-          const cJson = await cRes.json();
-          if (Array.isArray(cJson.data) && cJson.data.length > 0) {
-            const mapped = cJson.data.map((c: { id?: string; name?: string; grade_id?: string; section?: string; count?: number; subject?: string; activeTopic?: string }, idx: number) => ({
-              id: c.id || `cls-${idx}`,
-              name: c.name || `Class ${idx + 6}`,
-              grade_id: c.grade_id || `class-${idx + 6}`,
-              section: c.section || "A",
-              count: c.count || 36 + (idx * 2),
-              subject: c.subject || "Science",
-              activeTopic: c.activeTopic || (idx === 0 ? "Crop Production & Management" : "NCERT Curriculum Pack"),
-            }));
-            setClassesList(mapped);
-
-            const firstClass = cJson.data[0];
-            const aRes = await fetch(`/api/analytics/class/${firstClass.id}`);
-            if (aRes.ok) {
-              const aJson = await aRes.json();
-              if (aJson.data && aJson.data.studentCount > 0) {
-                setClassAnalytics({
-                  overallClassMastery: aJson.data.overallClassMastery,
-                  needsSupportCount: aJson.data.studentGroupings.needsSupport.length,
-                  onTrackCount: aJson.data.studentGroupings.onTrack.length,
-                  className: `${firstClass.name} (${firstClass.section})`,
-                });
-              }
-            }
-          }
-        }
-      } catch (err) {
-        console.error("Failed to load dashboard analytics:", err);
-      }
-    }
-    fetchDashboardAnalytics();
+    const cancel = new AbortController();
+    fetch("/api/classes",{signal:cancel.signal,cache:"no-store"}).then(async response => {
+      if (!response.ok) throw new Error();
+      const {data} = await response.json();
+      if (!Array.isArray(data)) throw new Error();
+      setClasses(data.filter(row => row?.name && row.id));
+    }).catch(() => { if (!cancel.signal.aborted) setClassError(true); });
+    return () => { cancel.abort(); window.clearTimeout(timer.current); };
   }, []);
 
-  useEffect(() => {
-    const storedName = localStorage.getItem("last_sathi_teacher_name");
-    if (storedName && storedName.trim() !== "" && storedName !== "null" && storedName !== "undefined") {
-      setTeacherName(storedName.trim().split(" ")[0]);
-    }
-  }, []);
+  function choose(path:string) {
+    const next = catalogue.find(ch => ch.path === path && ch.packed);
+    if (!next) return;
+    setLesson(next);
+    setRecent(null);
+    setTeachingContext(() => ({
+      grade:next.grade, gradeName:next.gradeName, subject:next.subject, subjectName:next.subjectName,
+      chapter:next.chapter, chapterNumber:next.item.id, chapterTitle:next.item.en,
+      chapterTitleHi:next.item.hi, lastAccessedAt:new Date().toISOString(), currentSlide:1,
+    }));
+  }
 
-  // Self-closing timer for Attention Bell overlay
-  useEffect(() => {
-    if (isAttentionBellActive) {
-      const timer = setTimeout(() => {
-        setIsAttentionBellActive(false);
-      }, 2500);
-      return () => clearTimeout(timer);
-    }
-  }, [isAttentionBellActive]);
-
-  const playAttentionBellSound = () => {
-    setIsAttentionBellActive(true);
-    if (typeof window === "undefined") return;
+  function chime() {
+    setAttention(true);
+    window.clearTimeout(timer.current);
+    timer.current = window.setTimeout(() => setAttention(false), 2500);
     try {
-      const Ctx = window.AudioContext || (window as unknown as Window & { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
-      if (!Ctx) return;
-      const ctx = new Ctx();
-      [523.25, 659.25].forEach((freq, i) => {
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
+      const audio = new AudioContext();
+      [523.25,659.25].forEach((hz,i) => {
+        const osc = audio.createOscillator();
+        const gain = audio.createGain();
+        const start = audio.currentTime + i * 0.2;
+        osc.frequency.value = hz;
         osc.connect(gain);
-        gain.connect(ctx.destination);
-        osc.frequency.setValueAtTime(freq, ctx.currentTime + i * 0.2);
-        gain.gain.setValueAtTime(0.3, ctx.currentTime + i * 0.2);
-        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.2 + 1.2);
-        osc.start(ctx.currentTime + i * 0.2);
-        osc.stop(ctx.currentTime + i * 0.2 + 1.2);
+        gain.connect(audio.destination);
+        gain.gain.setValueAtTime(0.15,start);
+        gain.gain.exponentialRampToValueAtTime(0.001,start+1.2);
+        if (i === 1) osc.onended = () => { void audio.close(); };
+        osc.start(start);
+        osc.stop(start+1.2);
       });
-    } catch {
-      // AudioContext fallback
-    }
-  };
+    } catch { /* The visual cue also works on muted or older panels. */ }
+  }
+
+  const {item, grade, subject, chapter, path} = lesson;
+  const course = available.find(c => c.chapters.some(row => row.path === path))!;
+  const base = "/content/" + path;
+  const practice = base + "/practice?view=";
+  const materials = [
+    [BookOpen, "Lesson plan", "पाठ योजना", "40 min", "40 मिनट", "Open", "खोलें", practice+"lesson"],
+    [FileText, "Worksheet", "कार्यपत्रक", "9 marks", "9 अंक", "View & print", "देखें व छापें", practice+"worksheet"],
+    [ClipboardCheck, "Quiz", "प्रश्नोत्तरी", "10 questions", "10 प्रश्न", "Start", "शुरू करें", base+"/quiz"],
+    [Presentation, "Presentation", "प्रस्तुति", "PowerPoint", "पावरपॉइंट", "Download", "डाउनलोड", "/api/teaching/"+subject+"/"+chapter+"?grade="+grade],
+    [NotebookPen, "Written questions", "लिखित प्रश्न", "30 questions", "30 प्रश्न", "Open", "खोलें", practice+"bank"],
+    [ScrollText, "Revision", "पुनरावृत्ति", "Key ideas", "मुख्य बिंदु", "Review", "दोहराएँ", practice+"revision"],
+  ] as const;
 
   return (
-    <div className="max-w-7xl mx-auto space-y-8 pb-16 relative">
-      
+    <div className="mx-auto max-w-[1400px] space-y-7 pb-10">
       {promoFailed && <p role="alert" className="rounded-xl bg-amber-50 p-4 text-amber-950">
-        We couldn’t confirm your lifetime access. Sign in through the same signup browser or <Link href="/support/contact" className="underline">contact support</Link>.
+        {hi ? "आजीवन सदस्यता की पुष्टि नहीं हुई। " : "We couldn’t confirm your lifetime access. "}
+        <Link href="/support/contact" className="underline">{hi ? "सहायता लें" : "Contact support"}</Link>
       </p>}
-      {/* Smart Classroom Session Header Bar */}
-      {activeSession && (
-        <ClassroomSessionHeader
-          sessionId={activeSession.sessionId}
-          initialMinutes={activeSession.durationMins}
-          classNameTitle={activeSession.className}
-          onEndSession={() => setActiveSession(null)}
-        />
-      )}
+      {session && <>
+        <ClassroomSessionHeader sessionId={session.sessionId} initialMinutes={session.durationMins}
+          classNameTitle={session.className} onEndSession={() => setSession(null)}/>
+        <ClassroomControlPanel sessionId={session.sessionId} onSessionEnded={() => setSession(null)}/>
+      </>}
+      {recent && <Link href={"/content/"+recent.path} className="inline-flex min-h-11 items-center gap-2 text-[#164d31] underline underline-offset-4">
+        {hi ? "फिर से खोलें · "+recent.item.hi : "Reopen · "+recent.item.en}<ArrowRight size={18} aria-hidden />
+      </Link>}
 
-      {/* Live Classroom Remote Control Panel */}
-      {activeSession?.sessionId && (
-        <ClassroomControlPanel
-          sessionId={activeSession.sessionId}
-          onSessionEnded={() => setActiveSession(null)}
-        />
-      )}
-
-      {/* Top Banner: Greeting, Guidance, and Primary Action */}
-      <div className="bg-gradient-to-br from-[#14532D] to-[#15803D] text-white p-8 rounded-2xl shadow-lg relative overflow-hidden flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
-        <div className="relative z-10 space-y-2">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-xs font-semibold backdrop-blur-md">
-            <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-            Classroom Assistant Active
-          </div>
-          <h1 className="text-3xl font-extrabold tracking-tight">Good day, {teacherName}! 👋</h1>
-          <p className="text-white/80 max-w-xl text-sm font-medium">
-            Continue preparing for your next session. Use your smart classroom features, launch student clickers, or create resources with AI.
-          </p>
-        </div>
-        <div className="relative z-10 flex gap-3 flex-wrap">
-          <button
-            onClick={() => setIsQRModalOpen(true)}
-            className="inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-300 text-gray-950 font-black px-4 py-3 rounded-xl transition-all shadow-md active:scale-95 text-sm cursor-pointer"
-          >
-            <QrCode className="w-4 h-4" />
-            Smartboard 75&quot; QR Auth
-          </button>
-          <Link 
-            href="/dashboard/create" 
-            className="inline-flex items-center gap-2 bg-white text-[#14532D] hover:bg-green-50 font-bold px-5 py-3 rounded-xl transition-all shadow-sm active:scale-95 text-sm cursor-pointer"
-          >
-            <PlusCircle className="w-4 h-4" />
-            Create with AI
-          </Link>
-          <button 
-            onClick={playAttentionBellSound}
-            title="Sound gentle classroom attention chime"
-            className="inline-flex items-center gap-2 bg-emerald-700/80 hover:bg-emerald-600 text-white font-bold px-4 py-3 rounded-xl transition-all shadow-sm active:scale-95 text-sm cursor-pointer border border-emerald-500/40"
-          >
-            <Bell className="w-4 h-4" />
-            Attention Chime
-          </button>
-        </div>
-        <div className="absolute right-0 bottom-0 top-0 w-1/3 bg-[radial-gradient(circle_at_right,rgba(255,255,255,0.08),transparent_70%)] pointer-events-none" />
-      </div>
-
-      {/* Sahaj Global Search Trigger (1-Tap Jump to any of 345 NCERT Chapters & Tools) */}
-      <div 
-        onClick={() => window.dispatchEvent(new Event("open-search"))}
-        className="bg-white hover:bg-emerald-50/50 border border-emerald-100 hover:border-emerald-300 p-3 sm:p-4 rounded-2xl shadow-xs transition-all cursor-pointer flex items-center justify-between gap-4 group"
-        role="button"
-        tabIndex={0}
-        onKeyDown={(e) => {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            window.dispatchEvent(new Event("open-search"));
-          }
-        }}
-        aria-label="Search all 345 NCERT chapters and tools"
-      >
-        <div className="flex items-center gap-3.5 min-w-0">
-          <div className="w-10 h-10 rounded-xl bg-emerald-100/70 text-emerald-800 flex items-center justify-center shrink-0 group-hover:bg-emerald-800 group-hover:text-white transition-colors">
-            <Search className="w-5 h-5 stroke-[2.5]" />
-          </div>
-          <div className="min-w-0">
-            <p className="font-extrabold text-gray-800 text-sm group-hover:text-emerald-950 truncate">
-              Search any NCERT chapter, topic, or quiz... (e.g. &ldquo;Class 8 Force&rdquo;, &ldquo;फसल&rdquo;, &ldquo;Light&rdquo;)
-            </p>
-            <p className="text-gray-400 text-xs font-semibold truncate hidden sm:block">
-              Jump immediately to 75&quot; slides, quizzes, worksheets, or whiteboard without navigating
-            </p>
-          </div>
-        </div>
-        <div className="flex items-center gap-2 shrink-0">
-          <span className="text-xs font-bold text-emerald-800 hidden md:inline">Quick Jump</span>
-          <kbd className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-black text-gray-600 bg-gray-100 border border-gray-300 rounded-lg shadow-2xs">
-            ⌘K
-          </kbd>
-        </div>
-      </div>
-
-      {/* Got a Doubt Banner - Standardized Saathi Assistant Callout */}
-      <div className="bg-white rounded-2xl border border-gray-100 p-5 shadow-sm flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
-        <div className="space-y-1">
-          <h2 className="text-base font-extrabold text-gray-800 flex items-center gap-2">
-            <Lightbulb className="w-5 h-5 text-amber-500 shrink-0" />
-            Find teaching materials for your next lesson
+      <section aria-labelledby="lesson-title" className="flex flex-col gap-5 rounded-2xl bg-[#e6f1df] p-5 text-[#153f2a] md:flex-row md:items-center sm:p-7 xl:p-9">
+        <div className="min-w-0 flex-1">
+          <label className="relative inline-flex min-h-11 max-w-full items-center gap-2 rounded-lg font-semibold hover:underline focus-within:outline focus-within:outline-2 focus-within:outline-[#164d31]">
+            <span>{hi ? course.hindi : course.name}</span><ChevronDown size={18} aria-hidden/>
+            <select className="absolute inset-0 h-full w-full cursor-pointer opacity-0" aria-label={hi ? "पाठ बदलें" : "Change lesson"}
+              value={path} onChange={event => choose(event.target.value)}>
+              {available.map(group => <optgroup key={group.name} label={hi ? group.hindi : group.name}>
+                {group.chapters.map(ch => <option key={ch.path} value={ch.path}>{ch.item.id}. {hi ? ch.item.hi : ch.item.en}</option>)}
+              </optgroup>)}
+            </select>
+          </label>
+          <h2 id="lesson-title" aria-live="polite" className="my-2 text-balance text-3xl font-bold leading-tight text-[#19251e] sm:text-4xl xl:text-[40px]">
+            {hi ? item.hi : item.en}
           </h2>
-          <p className="text-gray-500 text-xs font-medium">
-            Use the guided assistant to explore available classroom resources.
-          </p>
+          <p className="text-base text-[#36493c] sm:text-lg">{hi ? "अध्याय "+item.id+" · 40 मिनट" : "Chapter "+item.id+" · 40 min"}</p>
         </div>
-        <Link
-          href="/assistant"
-          className="bg-[#0F5B38] hover:bg-[#0C4B2E] text-white font-bold px-5 py-2.5 rounded-xl transition-all active:scale-95 text-xs shadow-sm cursor-pointer flex items-center gap-2 shrink-0"
-        >
-          <MessageSquare className="w-4 h-4" />
-          Open assistant
-        </Link>
-      </div>
-
-      {/* Quick Actions Toolbar */}
-      <section className="space-y-3">
-        <h3 className="text-sm font-bold text-gray-400 uppercase tracking-wider">Quick Creation Shortcuts</h3>
-        <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
-          {[
-            { label: "Create Assessment", href: "/dashboard/assessments/create", bg: "from-[#14532D] to-emerald-800", shadow: "shadow-emerald-900/10" },
-            { label: "Create Quiz", href: "/dashboard/create?type=quiz", bg: "from-blue-500 to-blue-600", shadow: "shadow-blue-500/10" },
-            { label: "Create PPT", href: "/dashboard/create?type=smart-classroom", bg: "from-emerald-500 to-teal-500", shadow: "shadow-emerald-500/10" },
-            { label: "Create Test", href: "/dashboard/create?type=test-paper", bg: "from-purple-500 to-purple-600", shadow: "shadow-purple-500/10" },
-            { label: "Create Lesson Plan", href: "/dashboard/create?type=lesson-plan", bg: "from-amber-500 to-orange-500", shadow: "shadow-amber-500/10" },
-          ].map((action, idx) => (
-            <Link 
-              key={idx}
-              href={action.href} 
-              className={`bg-gradient-to-br ${action.bg} p-4 rounded-xl text-white shadow-lg ${action.shadow} hover:-translate-y-0.5 transition-all flex flex-col justify-between min-h-[100px] cursor-pointer`}
-            >
-              <span className="font-extrabold text-sm leading-snug">{action.label}</span>
-              <div className="self-end bg-white/20 p-1.5 rounded-lg">
-                <PlusCircle className="w-3.5 h-3.5" />
-              </div>
-            </Link>
-          ))}
+        {path === first.path && <Triangles />}
+        <div className="shrink-0 md:border-l md:border-[#b9cfb1] md:py-3 md:pl-5 xl:pl-8">
+          <Link href={practice+"board"} className="flex min-h-14 items-center justify-center gap-3 rounded-xl bg-[#103d28] px-6 py-3 text-lg font-semibold text-white hover:bg-[#205c3d]">
+            {hi ? "कक्षा शुरू करें" : "Start class"} <ArrowRight aria-hidden size={20}/>
+          </Link>
         </div>
       </section>
 
-      {/* Main Grid: Left (Continue, Classes, Work), Right (Performance, Resources) */}
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-        
-        {/* Left Column (Span 2) */}
-        <div className="lg:col-span-2 space-y-8">
-          
-          {/* Today's Teaching Cockpit (UX-002, UX-018 - Project Sahaj) */}
-          {(() => {
-            const activeClass = classesList.find((c) => c.id === selectedClassId) || classesList[0];
-            const activeMeta = classChapterMeta[selectedClassId] || {
-              gradeSlug: teachingCtx.grade || "class-8",
-              gradeName: teachingCtx.gradeName || "Class 8",
-              subjectSlug: teachingCtx.subject || "science",
-              subjectName: teachingCtx.subjectName || "Science",
-              chapterSlug: teachingCtx.chapter || "chapter-1",
-              chapterNum: teachingCtx.chapterNumber || 1,
-              title: teachingCtx.chapterTitle || "Crop Production and Management",
-              titleHi: teachingCtx.chapterTitleHi || "फसल उत्पादन एवं प्रबंध",
-              totalTopics: teachingCtx.totalTopics || 7,
-              completedTopics: teachingCtx.completedTopics || 4,
-            };
-
-            const classroomUrl = `/classroom?grade=${activeMeta.gradeSlug}&subject=${activeMeta.subjectSlug}&chapter=${activeMeta.chapterSlug}&title=${encodeURIComponent(
-              activeMeta.title
-            )}&returnUrl=${encodeURIComponent(`/content/${activeMeta.gradeSlug}/${activeMeta.subjectSlug}/${activeMeta.chapterSlug}`)}`;
-
-            const workspaceUrl = `/content/${activeMeta.gradeSlug}/${activeMeta.subjectSlug}/${activeMeta.chapterSlug}`;
-            const quizUrl = `${workspaceUrl}/quiz`;
-            const whiteboardUrl = `/dashboard/whiteboard`;
-            const worksheetUrl = `/dashboard/create?type=test-paper&grade=${activeMeta.gradeSlug}&subject=${activeMeta.subjectSlug}&chapter=${activeMeta.chapterSlug}`;
-
-            return (
-              <section className="space-y-3">
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                  <div>
-                    <h3 className="text-sm font-black text-gray-800 uppercase tracking-wider flex items-center gap-2">
-                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                      Today&apos;s Teaching Cockpit
-                    </h3>
-                    <p className="text-xs text-gray-400 font-medium">Select your current period to launch class materials in 1 tap</p>
-                  </div>
-
-                  {/* Class Switcher Tabs */}
-                  <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5">
-                    {classesList.map((cls) => {
-                      const isSelected = cls.id === selectedClassId;
-                      return (
-                        <button
-                          key={cls.id}
-                          onClick={() => setSelectedClassId(cls.id)}
-                          className={`px-3 py-1.5 rounded-xl font-black text-xs transition-all whitespace-nowrap cursor-pointer ${
-                            isSelected 
-                              ? "bg-emerald-800 text-white shadow-xs" 
-                              : "bg-gray-100 hover:bg-gray-200 text-gray-600"
-                          }`}
-                        >
-                          {cls.name}
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-
-                <div className="bg-white border-2 border-emerald-100 hover:border-emerald-200 p-6 rounded-2xl shadow-xs transition-all space-y-5">
-                  <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
-                    <div className="flex gap-4 items-center">
-                      <div className="w-16 h-16 bg-emerald-50 text-[#14532D] rounded-2xl flex flex-col items-center justify-center font-black shrink-0 border border-emerald-200 shadow-2xs">
-                        <span className="text-[10px] uppercase font-bold text-emerald-600">Ch</span>
-                        <span className="text-xl leading-none">{activeMeta.chapterNum}</span>
-                      </div>
-                      <div>
-                        <div className="flex items-center gap-2 flex-wrap">
-                          <span className="text-xs font-black uppercase px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">
-                            {activeClass.name} &bull; {activeMeta.subjectName}
-                          </span>
-                          <span className="text-xs text-gray-400 font-semibold">
-                            {activeMeta.completedTopics}/{activeMeta.totalTopics} topics &bull; {activeClass.count} students
-                          </span>
-                        </div>
-                        <h4 className="font-black text-gray-900 text-lg sm:text-xl mt-1 leading-snug">
-                          {activeMeta.title}
-                        </h4>
-                        {activeMeta.titleHi && (
-                          <p className="text-sm font-serif text-amber-800 font-medium mt-0.5">
-                            {activeMeta.titleHi}
-                          </p>
-                        )}
-                      </div>
-                    </div>
-
-                    <div className="w-full sm:w-auto">
-                      <Link 
-                        href={classroomUrl}
-                        className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-[#14532D] hover:bg-emerald-900 text-white font-black px-6 py-3.5 rounded-xl text-sm transition-all shadow-md active:scale-95 cursor-pointer whitespace-nowrap"
-                      >
-                        <Tv className="w-5 h-5 text-amber-300" />
-                        Launch 75&quot; Smartboard Class
-                      </Link>
-                    </div>
-                  </div>
-
-                  {/* Fast Action Row */}
-                  <div className="pt-3 border-t border-gray-100 grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
-                    <Link
-                      href={workspaceUrl}
-                      className="flex items-center justify-center gap-1.5 p-2 rounded-xl bg-gray-50 hover:bg-emerald-50 text-gray-700 hover:text-emerald-900 font-bold transition-colors border border-gray-200"
-                    >
-                      <BookOpen className="w-3.5 h-3.5" />
-                      Workspace
-                    </Link>
-                    <Link
-                      href={quizUrl}
-                      className="flex items-center justify-center gap-1.5 p-2 rounded-xl bg-blue-50/70 hover:bg-blue-100 text-blue-800 font-bold transition-colors border border-blue-200"
-                    >
-                      <CheckSquare className="w-3.5 h-3.5" />
-                      Quick Quiz
-                    </Link>
-                    <Link
-                      href={whiteboardUrl}
-                      className="flex items-center justify-center gap-1.5 p-2 rounded-xl bg-purple-50/70 hover:bg-purple-100 text-purple-800 font-bold transition-colors border border-purple-200"
-                    >
-                      <PenTool className="w-3.5 h-3.5" />
-                      Whiteboard
-                    </Link>
-                    <Link
-                      href={worksheetUrl}
-                      className="flex items-center justify-center gap-1.5 p-2 rounded-xl bg-amber-50/70 hover:bg-amber-100 text-amber-800 font-bold transition-colors border border-amber-200"
-                    >
-                      <FileText className="w-3.5 h-3.5" />
-                      Worksheet
-                    </Link>
-                  </div>
-                </div>
-              </section>
-            );
-          })()}
-
-          {/* NCERT Curriculum Quick Explorer (UX-002) */}
-          <section className="space-y-3">
-            <div className="flex justify-between items-center">
-              <h3 className="text-sm font-bold text-gray-400 uppercase tracking-wider flex items-center gap-2">
-                <Compass className="w-4 h-4 text-[#14532D]" />
-                Browse Curriculum
-              </h3>
-              <Link href="/content" className="text-xs font-bold text-[#14532D] hover:underline">
-                View All NCERT Syllabi &rarr;
-              </Link>
-            </div>
-            <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
-              {[
-                { grade: "Class 6", id: "class-6" },
-                { grade: "Class 7", id: "class-7" },
-                { grade: "Class 8", id: "class-8" },
-                { grade: "Class 9", id: "class-9" },
-                { grade: "Class 10", id: "class-10" },
-              ].map((c) => (
-                <Link
-                  key={c.id}
-                  href={`/content/${c.id}`}
-                  className="p-3 bg-white border border-gray-150 hover:border-emerald-300 hover:shadow-xs rounded-xl transition-all group block text-center"
-                >
-                  <div className="text-xs font-black text-gray-800 group-hover:text-[#14532D] transition-colors">{c.grade}</div>
-                  <div className="text-[10px] text-gray-400 font-semibold mt-0.5">Syllabus &rarr;</div>
-                </Link>
-              ))}
-            </div>
-          </section>
-
-          {/* My Classes (UX-018) */}
-          <section className="space-y-3">
-            <div className="flex justify-between items-center">
-              <h3 className="text-sm font-bold text-gray-400 uppercase tracking-wider">My Classes</h3>
-              <Link href="/dashboard/classes" className="text-xs font-bold text-[#14532D] hover:underline">
-                Manage All Classes
-              </Link>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {classesList.map((c) => (
-                <div key={c.id} className="bg-white border border-gray-100 p-5 rounded-2xl space-y-4 hover:shadow-sm transition-all">
-                  <div className="flex justify-between items-start">
-                    <div>
-                      <h4 className="font-extrabold text-gray-800 text-sm">{c.name}</h4>
-                      <p className="text-gray-400 text-xs font-semibold">{c.subject} &bull; Section {c.section}</p>
-                    </div>
-                    <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-gray-50 border border-gray-100 text-gray-600 flex items-center gap-1">
-                      <Users className="w-3.5 h-3.5" /> {c.count}
-                    </span>
-                  </div>
-                  <div className="pt-3 border-t border-gray-50 flex items-center justify-between text-xs">
-                    <Link 
-                      href={`/content/${c.grade_id}`} 
-                      className="text-[#14532D] font-bold hover:underline inline-flex items-center gap-1"
-                    >
-                      Teach / Curriculum &rarr;
-                    </Link>
-                    <Link 
-                      href={`/dashboard/classes?classId=${c.id}`} 
-                      className="text-gray-500 hover:text-gray-800 font-semibold"
-                    >
-                      Roster &bull; Code
-                    </Link>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          {/* Upcoming Work */}
-          <section className="space-y-3">
-            <h3 className="text-sm font-bold text-gray-400 uppercase tracking-wider">Upcoming Work & Schedules</h3>
-            <div className="bg-white border border-gray-100 rounded-2xl divide-y divide-gray-50 overflow-hidden">
-              {[
-                { title: "Weekly Homework: Ray Diagrams", date: "Due Tomorrow, 4 PM", type: "Homework", tagColor: "bg-amber-50 text-amber-700 border-amber-100" },
-                { title: "Chapter Test: Light Concept Check", date: "Monday, 10 AM", type: "Quiz", tagColor: "bg-emerald-50 text-emerald-700 border-emerald-100" },
-              ].map((w, idx) => (
-                <div key={idx} className="p-4 flex items-center justify-between gap-4">
-                  <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 bg-gray-50 border border-gray-100 rounded-xl flex items-center justify-center shrink-0">
-                      <Calendar className="w-4 h-4 text-gray-400" />
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-gray-800 text-xs leading-snug">{w.title}</h4>
-                      <p className="text-gray-400 text-[10px] font-semibold mt-0.5">{w.date}</p>
-                    </div>
-                  </div>
-                  <span className={`text-[10px] font-bold px-2 py-0.5 rounded-md border ${w.tagColor} shrink-0`}>
-                    {w.type}
-                  </span>
-                </div>
-              ))}
-            </div>
-          </section>
-
+      <section aria-labelledby="materials-title">
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-x-4">
+          <h2 id="materials-title" className="text-2xl font-semibold sm:text-[28px]">{hi ? "पाठ की सामग्री" : "Lesson materials"}</h2>
+          <Link className="inline-flex min-h-11 items-center gap-2 font-semibold text-[#155133] hover:underline" href={base}>
+            {hi ? "पूरा अध्याय" : "Chapter overview"} <ArrowRight size={18} aria-hidden/>
+          </Link>
         </div>
-
-        {/* Right Column (Span 1) */}
-        <div className="space-y-8">
-          
-          {/* Class Performance (Analytics) */}
-          <section className="space-y-3">
-            <h3 className="text-sm font-bold text-gray-400 uppercase tracking-wider">Class Performance</h3>
-            <div className="bg-white border border-gray-100 p-5 rounded-2xl space-y-4">
-              {classAnalytics ? (
-                <>
-                  <div className="flex justify-between items-center">
-                    <span className="text-xs font-bold text-gray-500 uppercase">Class Mastery ({classAnalytics.className})</span>
-                    <span className="text-lg font-black text-emerald-700">{classAnalytics.overallClassMastery}%</span>
-                  </div>
-                  
-                  <div className="space-y-2">
-                    <div className="flex justify-between text-xs font-semibold">
-                      <span className="text-gray-500">On Track / Strong</span>
-                      <span className="text-gray-800">{classAnalytics.onTrackCount} Students</span>
-                    </div>
-                    <div className="w-full bg-gray-100 h-1.5 rounded-full overflow-hidden">
-                      <div
-                        className="bg-emerald-600 h-full rounded-full"
-                        style={{
-                          width: `${Math.min(100, (classAnalytics.onTrackCount / Math.max(1, classAnalytics.onTrackCount + classAnalytics.needsSupportCount)) * 100)}%`
-                        }}
-                      />
-                    </div>
-                  </div>
-
-                  <div className="space-y-2">
-                    <div className="flex justify-between text-xs font-semibold">
-                      <span className="text-gray-500">Needs Support</span>
-                      <span className="text-amber-700">{classAnalytics.needsSupportCount} Students</span>
-                    </div>
-                    <div className="w-full bg-gray-100 h-1.5 rounded-full overflow-hidden">
-                      <div
-                        className="bg-amber-500 h-full rounded-full"
-                        style={{
-                          width: `${Math.min(100, (classAnalytics.needsSupportCount / Math.max(1, classAnalytics.onTrackCount + classAnalytics.needsSupportCount)) * 100)}%`
-                        }}
-                      />
-                    </div>
-                  </div>
-                </>
-              ) : (
-                <div className="text-center py-2">
-                  <p className="text-xs text-gray-500 font-medium">No assessment evidence recorded yet.</p>
-                  <p className="text-[11px] text-gray-400 mt-1">Assign assessments to view diagnostics.</p>
-                </div>
-              )}
-
-              <div className="pt-3 border-t border-gray-50 text-center">
-                <Link href="/dashboard/analytics" className="inline-flex items-center gap-1 text-xs font-bold text-[#14532D] hover:underline">
-                  Open Diagnostic Analytics Hub
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
+        <ul className="divide-y divide-[#dfe5db] border-y border-[#dfe5db]">
+          {materials.map(([Icon,en,hindi,detail,detailHi,action,actionHi,href]) => {
+            const text = hi ? actionHi : action;
+            const title = hi ? hindi : en;
+            const label = text+" · "+title;
+            const style = secondary+" col-start-3 row-span-2 row-start-1 sm:row-span-1 sm:min-w-32 justify-self-end";
+            return <li key={en} className="grid grid-cols-[auto_1fr_auto] items-center gap-x-3 py-3.5 sm:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)_auto] sm:px-3">
+              <div className="col-span-2 flex items-center gap-3 text-base font-semibold sm:col-span-1 sm:text-lg">
+                <Icon className="shrink-0 text-[#31553c]" size={22} strokeWidth={1.7} aria-hidden />{title}
               </div>
-            </div>
-          </section>
+              <span className="col-span-2 pl-[34px] text-sm text-[#49574e] sm:col-span-1 sm:pl-0 sm:text-base">{hi ? detailHi : detail}</span>
+              {href.startsWith("/api/") ? <a className={style} aria-label={label} href={href} download>{text}</a>
+                : <Link className={style} aria-label={label} href={href} prefetch={false}>{text}</Link>}
+            </li>;
+          })}
+        </ul>
+      </section>
 
-          {/* Recent Resources */}
-          <section className="space-y-3">
-            <h3 className="text-sm font-bold text-gray-400 uppercase tracking-wider">Recently Created Resources</h3>
-            <div className="bg-white border border-gray-100 rounded-2xl divide-y divide-gray-50 overflow-hidden">
-              {[
-                { name: "Reflection_Quiz_v2.json", type: "Quiz", size: "12 KB" },
-                { name: "Ch10_Refraction_LessonPlan.pdf", type: "Lesson Plan", size: "142 KB" },
-                { name: "Light_Summary_MindMap.jpg", type: "Mind Map", size: "2.1 MB" },
-              ].map((res, idx) => (
-                <div key={idx} className="p-4 flex items-center justify-between gap-3 hover:bg-gray-50/50 transition-colors">
-                  <div className="flex items-center gap-3 overflow-hidden">
-                    <FileText className="w-4 h-4 text-[#14532D] shrink-0" />
-                    <div className="overflow-hidden">
-                      <h4 className="font-bold text-gray-800 text-xs truncate">{res.name}</h4>
-                      <p className="text-gray-400 text-[10px] font-semibold mt-0.5">{res.type} • {res.size}</p>
-                    </div>
-                  </div>
-                  <Link href="/dashboard/resources" className="text-[10px] font-bold text-[#0F5B38] hover:underline shrink-0">
-                    Open
-                  </Link>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          {/* Saved Custom Kits Empty State */}
-          <section className="space-y-3">
-            <h3 className="text-sm font-bold text-slate-400 uppercase tracking-wider">My Custom Kits &amp; Drafts</h3>
-            <div className="bg-white border border-dashed border-slate-300 rounded-2xl p-6 text-center space-y-3">
-              <div className="w-10 h-10 rounded-full bg-emerald-50 text-emerald-700 flex items-center justify-center mx-auto">
-                <BookOpen className="w-5 h-5" />
-              </div>
-              <div>
-                <h4 className="font-extrabold text-slate-800 text-sm">No Saved Drafts Yet</h4>
-                <p className="text-slate-500 text-xs font-semibold mt-1">Generate your first NCERT Class 6–10 teaching pack to see saved kits here.</p>
-              </div>
-              <Link 
-                href="/content/class-8" 
-                className="inline-flex items-center gap-1.5 px-4 py-2 bg-[#14532D] text-white font-extrabold text-xs rounded-xl shadow-sm hover:bg-emerald-900 transition-colors"
-              >
-                <span>Browse NCERT Syllabus Library 📚</span>
-              </Link>
-            </div>
-          </section>
+      <section className="space-y-3">
+        <h2 className="text-2xl font-semibold">{hi ? "कक्षा के उपकरण" : "Classroom tools"}</h2>
+        <div className="flex flex-wrap gap-3">
+          <Link className={secondary} href="/dashboard/whiteboard"><PenLine size={19} aria-hidden/>{hi ? "व्हाइटबोर्ड" : "Whiteboard"}</Link>
+          <button type="button" className={secondary} onClick={chime}><Bell size={19} aria-hidden/>{hi ? "ध्यान घंटी" : "Attention bell"}</button>
+          {!session && <button type="button" className={secondary} onClick={() => setPair(true)}><QrCode size={19} aria-hidden/>{hi ? "बोर्ड जोड़ें · कक्षा 8 विज्ञान (बीटा)" : "Pair board · Class 8 Science (beta)"}</button>}
         </div>
+      </section>
 
-      </div>
-
-      {/* Flashing overlay for Attention Bell */}
-      {isAttentionBellActive && (
-        <div className="fixed inset-0 z-[100] bg-red-600/95 flex flex-col items-center justify-center text-white p-6 animate-pulse select-none">
-          <div className="text-8xl animate-bounce mb-6">🔔</div>
-          <h2 className="text-5xl sm:text-6xl font-black tracking-wider text-center leading-tight drop-shadow-md">
-            SILENCE, PLEASE!<br />
-          </h2>
-          <p className="text-white/80 mt-8 text-sm font-semibold tracking-wider uppercase">Attention Alarm Active • Closing in 2s</p>
-        </div>
-      )}
-
-      {/* User Guide Modal Dialog */}
-      {isUserGuideOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-xs p-4">
-          <div className="w-full max-w-lg bg-white border border-gray-150 rounded-2xl shadow-xl p-8 relative text-gray-700 animate-fadeIn">
-            <button 
-              onClick={() => setIsUserGuideOpen(false)}
-              className="absolute top-4 right-4 text-gray-400 hover:text-gray-650 cursor-pointer"
-            >
-              <X className="w-5 h-5" />
-            </button>
-
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-9 h-9 bg-purple-50 border border-purple-100 rounded-lg flex items-center justify-center">
-                <BookOpen className="w-5 h-5 text-purple-700" />
-              </div>
-              <h3 className="text-xl font-extrabold text-gray-800 leading-tight">TeacherSathi User Manual</h3>
-            </div>
-
-            <div className="space-y-4 py-2 text-xs leading-relaxed overflow-y-auto max-h-96 pr-2">
-              <div className="space-y-1">
-                <h4 className="font-extrabold text-gray-800 text-sm">Step 1: Select Classroom Subject</h4>
-                <p className="text-gray-500">Pick standard NCERT chapters (e.g. Science, Class 10) from the main Content Hub categories inside the Nav bar.</p>
-              </div>
-              <div className="space-y-1">
-                <h4 className="font-extrabold text-gray-800 text-sm">Step 2: Generate AI Worksheets & Lesson Plans</h4>
-                <p className="text-gray-500">Click the **Create** action to generate comprehensive bilingual worksheets and lesson planning blocks instantly using early teacher frameworks.</p>
-              </div>
-              <div className="space-y-1">
-                <h4 className="font-extrabold text-gray-800 text-sm">Step 3: Present in Smart Screen Mode</h4>
-                <p className="text-gray-500">Load high-quality AI instructional videos or live MCQ quizzes on your 75-inch smart display screen by choosing the **Play** shortcuts.</p>
-              </div>
-              <div className="space-y-1">
-                <h4 className="font-extrabold text-gray-800 text-sm">Step 4: Register & Assess Clickers</h4>
-                <p className="text-gray-500">Go to **Roll Call**, click **Register Clickers**, and pair your student clicker hardware devices in seconds. Run tests to receive immediate, automatic diagnostic results.</p>
-              </div>
-            </div>
-
-            <button 
-              onClick={() => setIsUserGuideOpen(false)}
-              className="w-full bg-[#14532D] hover:bg-green-800 text-white py-3 rounded-xl font-bold transition-all shadow-md active:scale-98 cursor-pointer mt-6"
-            >
-              Get Started
-            </button>
-          </div>
-        </div>
-      )}
-
-      {/* Smartboard 75" QR Auth Modal */}
-      <SmartboardQRAuthModal
-        isOpen={isQRModalOpen}
-        onClose={() => setIsQRModalOpen(false)}
-        onSuccess={(sessionData) => {
-          setActiveSession(sessionData);
-        }}
-      />
-
+      <section className="space-y-3">
+        <h2 className="text-2xl font-semibold">{hi ? "मेरी कक्षाएँ" : "My classes"}</h2>
+        {classError ? <p role="status">{hi ? "कक्षाएँ लोड नहीं हुईं।" : "Classes could not be loaded."}</p>
+          : classes === null ? <p role="status">{hi ? "कक्षाएँ खुल रही हैं…" : "Loading classes…"}</p>
+          : classes.length === 0 ? <p>{hi ? "अभी कोई कक्षा नहीं जुड़ी है।" : "No classes linked yet."}</p>
+          : <ul>{classes.map(row => <li key={row.id}>
+              <Link className="inline-flex min-h-12 items-center gap-2 font-semibold text-[#155133] hover:underline" href={"/dashboard/classes?classId="+encodeURIComponent(row.id)}>
+                <Users size={18} aria-hidden/>{row.name}{row.section && " · "+row.section}
+              </Link></li>)}</ul>}
+        <Link href="/dashboard/classes" className={secondary}>{hi ? "कक्षाएँ प्रबंधित करें" : "Manage classes"}<ArrowRight size={18} aria-hidden/></Link>
+      </section>
+      {attention && <div role="status" className="pointer-events-none fixed inset-0 z-50 grid place-items-center bg-[#103d28] px-6 text-center text-5xl font-bold text-white sm:text-7xl">
+        {hi ? "कृपया ध्यान दें" : "Attention, please"}
+      </div>}
+      {pair && <SmartboardQRAuthModal isOpen onClose={() => setPair(false)} onSuccess={setSession}/>}
     </div>
   );
 }

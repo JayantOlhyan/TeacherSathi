@@ -1,224 +1,124 @@
-import { getVideoId } from "@/lib/data/verifiedVideos";
-import { hasQuiz } from "@/lib/data/availableQuizzes";
-import { getPack } from "@/lib/teaching";
-import React from "react";
-import type { Metadata } from "next";
-import { Link } from "@/i18n/routing";
-import { getChapterDetails } from "@/lib/data/chapters";
-import { NCERT_SYLLABUS } from "@/lib/data/ncertSyllabus";
-import { ChevronRight, Clock, Download } from "lucide-react";
-import TableOfContents from "@/components/TableOfContents";
-import InternalContextualLinks from "@/components/InternalContextualLinks";
-import ChapterWorkspaceClient from "@/components/chapter/ChapterWorkspaceClient";
+import {notFound} from "next/navigation";
+import {Link} from "@/i18n/routing";
+import {NCERT_SYLLABUS} from "@/lib/data/ncertSyllabus";
+import {getVideoChapter} from "@/lib/data/verifiedVideos";
+import {ArrowLeft, ArrowRight, BookOpen, ChevronRight, ClipboardList, Clock, Download, FileText, Monitor, NotebookPen, Play, RotateCcw} from "lucide-react";
+import {availability, slug, Sprig, subjectLabel} from "../../../Library";
+import ChapterActions from "../../../ChapterActions";
 
-interface ChapterPageParams {
-  grade: string;
-  subject: string;
-  chapter: string;
-  locale: string;
+type Params = {grade:string;subject:string;chapter:string;locale:string};
+
+export function generateStaticParams() {
+  return Object.entries(NCERT_SYLLABUS).flatMap(([name,subjects])=>
+    Object.entries(subjects).flatMap(([title,chapters])=>chapters.map(c=>({
+      grade:slug(name),subject:slug(title),chapter:"chapter-"+c.id,
+    }))));
 }
 
-export async function generateStaticParams() {
-  const params: Array<{ grade: string; subject: string; chapter: string }> = [];
-
-  Object.keys(NCERT_SYLLABUS).forEach((className) => {
-    const gradeSlug = className.toLowerCase().replace(/\s+/g, '-');
-    const subjects = NCERT_SYLLABUS[className];
-
-    Object.keys(subjects).forEach((subjectName) => {
-      const subjectSlug = subjectName.toLowerCase().replace(/\s+/g, '-');
-      const chapters = subjects[subjectName];
-
-      chapters.forEach((ch) => {
-        params.push({
-          grade: gradeSlug,
-          subject: subjectSlug,
-          chapter: `chapter-${ch.id}`,
-        });
-      });
-    });
-  });
-
-  return params;
+function chapterInfo({grade,subject,chapter,locale}:Params){
+  const entry = getVideoChapter(grade,subject,chapter);
+  if (!entry) notFound();
+  const hi = locale === "hi";
+  const {className,subjectName,info} = entry;
+  const base = `/content/${grade}/${subject}/${chapter}`;
+  const url = "https://teacher-sathi.online"+base;
+  const classLabel = hi ? "कक्षा "+grade.slice(6) : className;
+  const name = subjectLabel(subjectName,hi);
+  const number = (hi?"अध्याय ":"Chapter ")+info.id;
+  const heading = hi ? info.hi : info.en;
+  const description = hi ? info.descHi : info.descEn;
+  const title = `NCERT ${classLabel} ${name} · ${number} · ${heading}`;
+  return {hi,info,base,url,className,subjectName,classLabel,name,number,heading,description,title};
 }
 
-export async function generateMetadata({ params }: { params: ChapterPageParams }): Promise<Metadata> {
-  const chapterDetails = getChapterDetails(params.grade, params.subject, params.chapter);
-  const cleanGrade = params.grade.replace("-", " ").toUpperCase();
-  const cleanSubjectName = params.subject.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-  const cleanChapterNum = params.chapter.replace("chapter-", "");
-
-  const title = `NCERT ${cleanGrade} ${cleanSubjectName} Ch ${cleanChapterNum}: ${chapterDetails.title} | TeacherSathi`;
-  const description = `Free NCERT ${cleanGrade} ${cleanSubjectName} Chapter ${cleanChapterNum} (${chapterDetails.title}) AI lesson plans, mind maps, quizzes, and 75-inch smartboard presentations.`;
-
+export function generateMetadata({params}:{params:Params}) {
+  const {title,description,url,heading,name,className} = chapterInfo(params);
   return {
-    title,
-    description,
-    keywords: [
-      `ncert ${cleanGrade.toLowerCase()} ${params.subject} chapter ${cleanChapterNum} lesson plan pdf`,
-      `${chapterDetails.title.toLowerCase()} class ${cleanGrade} ncert mind map`,
-      `teachersathi ncert ${cleanGrade.toLowerCase()} ${params.subject} chapter ${cleanChapterNum}`,
-    ],
-    alternates: {
-      canonical: `https://teacher-sathi.online/content/${params.grade}/${params.subject}/${params.chapter}`,
-    },
-    openGraph: {
-      title,
-      description,
-      url: `https://teacher-sathi.online/content/${params.grade}/${params.subject}/${params.chapter}`,
-      siteName: 'TeacherSathi',
-      type: 'article',
-    },
+    title,description,keywords:["NCERT",className,name,heading,"TeacherSathi"],
+    alternates:{canonical:url},
+    openGraph:{title, description, url, siteName:"TeacherSathi",type:"article"},
   };
 }
 
-export default function ChapterHubPage({ params }: { params: ChapterPageParams }) {
-  const grade = params.grade || "class-10";
-  const subject = params.subject || "science";
-  const chapter = params.chapter || "chapter-10";
-
-  const chapterDetails = getChapterDetails(grade, subject, chapter);
-
-  const cleanGrade = grade.replace("-", " ").toUpperCase();
-  const cleanSubjectName = subject.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-  const cleanChapterNum = chapter.replace("chapter-", "");
-
-  const tocItems = [
-    { id: "overview", title: "Chapter Overview & Syllabus Context" },
-    { id: "interactive-tools", title: "Smartboard & Interactive Tools" },
-    { id: "contextual-links", title: "Related AI Generators & Resources" },
-    { id: "faq", title: "Frequently Asked Questions & Voice Search" },
-  ];
-
-  const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": `How to make a question paper for NCERT ${cleanGrade} ${cleanSubjectName} Chapter ${cleanChapterNum}?`,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": `Use TeacherSathi's AI Assessment generator below to generate a formatted printable CBSE test paper for Chapter ${cleanChapterNum} (${chapterDetails.title}) with answer keys in 30 seconds.`
-        }
-      },
-      {
-        "@type": "Question",
-        "name": `Where can I get NCERT ${cleanGrade} ${cleanSubjectName} Chapter ${cleanChapterNum} mind maps in Hindi?`,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": `TeacherSathi provides bilingual Devanagari Hindi and English high-resolution mind maps for NCERT ${cleanGrade} ${cleanSubjectName} Chapter ${cleanChapterNum} ready for smartboard presentation.`
-        }
-      }
-    ]
-  };
-
-  return (
-    <div className="max-w-7xl mx-auto space-y-8 pb-16 relative px-4 sm:px-6">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
-      {/* Top Breadcrumb Context (UX-016) */}
-      <div className="flex items-center gap-2 text-xs font-bold text-gray-500 pt-4 flex-wrap">
-        <Link href="/dashboard" className="hover:text-emerald-800 transition-colors">Dashboard</Link>
-        <ChevronRight className="w-3.5 h-3.5 text-gray-400" />
-        <Link href="/content" className="hover:text-emerald-800 transition-colors">Curriculum</Link>
-        <ChevronRight className="w-3.5 h-3.5 text-gray-400" />
-        <Link href={`/content/${grade}`} className="hover:text-emerald-800 transition-colors">{cleanGrade}</Link>
-        <ChevronRight className="w-3.5 h-3.5 text-gray-400" />
-        <Link href={`/content/${grade}/${subject}`} className="hover:text-emerald-800 transition-colors">{cleanSubjectName}</Link>
-        <ChevronRight className="w-3.5 h-3.5 text-gray-400" />
-        <span className="text-gray-800 font-extrabold">Ch {cleanChapterNum}</span>
-      </div>
-
-      {/* Chapter Workspace Main Title Card */}
-      <div id="overview" className="bg-white p-6 sm:p-8 rounded-2xl border border-gray-100 shadow-sm space-y-4">
-        <div className="flex flex-col sm:flex-row justify-between items-start gap-4">
-          <div className="space-y-1">
-            <span className="text-xs font-extrabold uppercase text-[#14532D] tracking-wider bg-green-50 px-2.5 py-0.5 rounded border border-green-100">NCERT Chapter Hub</span>
-            <h1 className="text-2xl sm:text-3xl font-extrabold text-gray-900 mt-2 leading-tight">
-              Ch {cleanChapterNum}. {chapterDetails.title}
-            </h1>
-            {chapterDetails.titleHi && (
-              <h2 className="text-lg sm:text-xl font-bold text-amber-800 font-serif">
-                {chapterDetails.titleHi}
-              </h2>
-            )}
-          </div>
-          
-          <button className="bg-emerald-50 hover:bg-emerald-100 text-[#14532D] font-bold px-4 py-2.5 rounded-xl text-xs flex items-center gap-1.5 transition-all shadow-sm active:scale-95 cursor-pointer shrink-0">
-            <Download className="w-4 h-4" /> Download Chapter Pack
-          </button>
-        </div>
-
-        <p className="text-gray-600 text-sm leading-relaxed max-w-4xl font-medium">
-          {chapterDetails.description}
-        </p>
-
-        <div className="flex items-center gap-4 pt-2 text-xs font-bold text-gray-500 border-t border-gray-100">
-          <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-gray-400" /> Estimated Time: {chapterDetails.studyTime || "2 Hours"}</span>
-          <span>&bull;</span>
-          <span className="text-[#14532D]">Smartboard &amp; Printable PDF Ready</span>
-        </div>
-      </div>
-
-      {getPack(grade, subject, chapter) && (
-        <section className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5">
-          <h2 className="font-bold text-lg text-emerald-950">Class {grade.slice(6)} practice · English</h2>
-          <p className="mt-1 text-sm text-emerald-900">10 quiz questions, 30 written questions, lesson slides and printable papers</p>
-          <div className="mt-4 flex flex-wrap gap-3">
-            <Link className="rounded-xl bg-emerald-900 px-5 py-3 font-bold text-white" href={`/content/${grade}/${subject}/${chapter}/practice`}>Open teaching materials</Link>
-            <Link className="rounded-xl bg-white px-5 py-3 font-bold text-emerald-900" href={`/content/${grade}/${subject}/${chapter}/quiz`}>Start quiz</Link>
-          </div>
-        </section>
-      )}
-
-      <div className="flex flex-wrap gap-3">
-        {!getPack(grade, subject, chapter) && hasQuiz(grade, subject, chapter) && (
-          <Link href={`/content/${grade}/${subject}/${chapter}/quiz`} className="rounded-xl bg-emerald-900 px-5 py-3 font-bold text-white">Start chapter quiz</Link>
-        )}
-        {getVideoId(grade, subject, chapter) && (
-          <Link href={`/content/${grade}/${subject}/${chapter}/video`} className="rounded-xl border border-emerald-800 bg-white px-5 py-3 font-bold text-emerald-900">Watch lesson · English Chatterbox</Link>
-        )}
-      </div>
-      {/* Table of Contents Jump Links */}
-      <TableOfContents items={tocItems} />
-
-      {/* Interactive Tools Section */}
-      <div id="interactive-tools">
-        <ChapterWorkspaceClient
-          grade={grade}
-          subject={subject}
-          chapter={chapter}
-          chapterDetails={chapterDetails}
-        />
-      </div>
-
-      {/* Contextual Internal Links Section */}
-      <div id="contextual-links">
-        <InternalContextualLinks
-          grade={cleanGrade}
-          subject={cleanSubjectName}
-          chapterTitle={chapterDetails.title}
-        />
-      </div>
-
-      {/* FAQ & Voice Search Section */}
-      <div id="faq" className="bg-white rounded-2xl p-6 sm:p-8 border border-gray-100 shadow-sm space-y-4">
-        <h3 className="text-lg font-bold text-gray-900">Frequently Asked Questions — {cleanGrade} {cleanSubjectName} Ch {cleanChapterNum}</h3>
-        <div className="space-y-3 text-xs sm:text-sm text-gray-600">
-          <div>
-            <h4 className="font-bold text-gray-800">Q: How to make a question paper for {cleanGrade} {cleanSubjectName} Chapter {cleanChapterNum}?</h4>
-            <p className="mt-0.5">A: Click on &quot;Generate Test Paper&quot; above to instantly export a formatted printable CBSE test with answer keys tailored to this chapter.</p>
-          </div>
-          <div>
-            <h4 className="font-bold text-gray-800">Q: Are these teaching materials available in Devanagari Hindi?</h4>
-            <p className="mt-0.5">A: Yes, all TeacherSathi NCERT slide decks, mind maps, and quiz questions support bilingual Devanagari Hindi and English.</p>
-          </div>
-        </div>
-      </div>
-    </div>
+export default function ChapterPage({params}:{params:Params}){
+  const {grade,subject,chapter}=params;
+  const {hi,info,base,url,className,subjectName,classLabel,name,number,heading,description,title} = chapterInfo(params);
+  const {quiz,video,pack,qa}=availability(grade,subject,chapter);
+  const otherTitle = hi ? info.en : info.hi;
+  const subjectUrl = `/content/${grade}/${subject}`;
+  const t = (en:string,hindi:string) => hi ? hindi : en;
+  const course = {grade,subject,chapter,gradeName:className,subjectName,chapterNumber:info.id,chapterTitle:info.en,chapterTitleHi:info.hi};
+  const slides = `/api/teaching/${subject}/${chapter}?grade=${grade}`;
+  const resources: {icon:typeof BookOpen;label:string;href:string;detail:string}[] = [];
+  if (pack) resources.push(
+    {icon:BookOpen,label:t("Lesson plan","पाठ योजना"),detail:t("40 min · Pair activity","40 मिनट · जोड़ी गतिविधि"),href:base+"/practice?view=lesson"},
+    {icon:Monitor,label:t("Smartboard","स्मार्टबोर्ड"),detail:t("Present in class","कक्षा में दिखाएँ"),href:base+"/practice?view=board"},
+    {icon:FileText,label:t("Worksheet","कार्यपत्रक"),detail:t("Print or save PDF","प्रिंट या PDF"),href:base+"/practice?view=worksheet"},
+    {icon:RotateCcw,label:t("Revision","पुनरावृत्ति"),detail:t("Key ideas","मुख्य बिंदु"),href:base+"/practice?view=revision"},
+    {icon:NotebookPen,label:t("Written questions","लिखित प्रश्न"),detail:t("30 questions","30 प्रश्न"),href:base+"/practice?view=bank"},
+    {icon:ClipboardList,label:t("Practice papers","अभ्यास प्रश्नपत्र"),detail:"A · B · C",href:base+"/practice?view=A"},
   );
+  if (quiz) resources.push(
+    {icon:ClipboardList,label:t("Start quiz","प्रश्नोत्तरी शुरू करें"),detail:t("Instant feedback","तुरंत प्रतिक्रिया"),href:base+"/quiz"},
+    {icon:Clock,label:t("Timed practice","समयबद्ध अभ्यास"),detail:t("30 min","30 मिनट"),href:base+"/test"},
+  );
+  if (video) resources.push({icon:Play,label:t("Watch lesson","वीडियो पाठ"),detail:"English Chatterbox",href:base+"/video"});
+  if (qa) resources.push({icon:BookOpen,label:t("Questions and answers","प्रश्न और उत्तर"),detail:t("Read or present","पढ़ें या दिखाएँ"),href:base+"/qa"});
+  const adjacent = NCERT_SYLLABUS[className][subjectName].filter(c=>Math.abs(c.id-info.id)===1);
+  const schema = {"@context":"https://schema.org","@type":"LearningResource",name:title,description,url,educationalLevel:className,about:subjectName,
+    hasPart:resources.map(r=>({"@type":"LearningResource",name:r.label,url:"https://teacher-sathi.online"+r.href}))};
+  return <article className="min-h-[70vh] bg-[#faf8f2] text-[#103d28]">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,"\\u003c")}}/>
+    <div className="mx-auto max-w-5xl px-4 pb-20 pt-3 sm:px-8 sm:pt-6">
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-x-5">
+        <nav className="flex flex-wrap items-center gap-2 font-medium" aria-label={t("Chapter path","अध्याय का पथ")}>
+          <Link className="py-3 hover:underline" href={`/content/${grade}`}>{classLabel}</Link>
+          <ChevronRight size={16} aria-hidden/><Link className="py-3 hover:underline" href={subjectUrl}>{name}</Link>
+          <ChevronRight size={16} aria-hidden/>{number}
+        </nav>
+        <ChapterActions course={course} hi={hi}/>
+      </div>
+      <header className="relative overflow-hidden rounded-2xl bg-[#e7f1df] p-5 sm:p-8 md:pr-60">
+        <Sprig/>
+        <h1 className="font-editorial text-3xl font-semibold leading-tight sm:text-5xl">{heading}</h1>
+        {heading!==otherTitle && <p className="mt-2 text-xl leading-relaxed text-[#415e49]">{otherTitle}</p>}
+        <p className="mt-3 max-w-2xl text-base leading-relaxed sm:text-lg">{description}</p>
+        {pack && <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2">
+          <Link className="rounded-xl bg-[#103d28] px-5 py-3 font-semibold text-white hover:bg-[#245638]" href={base+"/practice"}>{t("Open teaching materials","शिक्षण सामग्री खोलें")}</Link>
+          <a href={slides} download className="inline-flex min-h-11 items-center gap-2 font-semibold hover:underline"><Download aria-hidden size={18}/>{t("Download PPTX","PPTX डाउनलोड करें")}</a>
+        </div>}
+      </header>
+
+      <h2 className="mb-3 mt-8 text-2xl font-semibold">{t("Lesson materials","पाठ की सामग्री")}</h2>
+      {pack && hi && <p className="mb-3">पाठ योजना, लिखित अभ्यास और स्लाइड अंग्रेज़ी में हैं।</p>}
+      {resources.length ? <ul className="divide-y divide-[#dce4da] overflow-hidden rounded-xl border border-[#dce4da] bg-white">
+        {resources.map(({icon:Icon,href,label,detail})=><li key={href}>
+          <Link href={href} prefetch={false} className="flex items-center gap-4 px-4 py-4 hover:bg-[#f4f8f1] focus-visible:-outline-offset-4 sm:px-6">
+            <Icon size={22} strokeWidth={1.7} aria-hidden/>
+            <span className="flex flex-1 flex-col justify-between gap-1 sm:flex-row sm:items-center">
+              <span className="text-lg font-semibold">{label}</span>
+              <span className="text-[#526456]">{detail}</span>
+            </span>
+            <ChevronRight size={19} aria-hidden/>
+          </Link>
+        </li>)}
+      </ul> : <p className="rounded-xl border border-[#dce4da] bg-white p-5">
+        {t("Only the syllabus is available for this chapter. ","इस अध्याय के लिए अभी केवल पाठ्यक्रम उपलब्ध है। ")}
+        <Link href={subjectUrl} className="font-semibold underline">{t("Browse other chapters","दूसरे अध्याय देखें")}</Link>
+      </p>}
+      <nav aria-label={t("Classroom tools","कक्षा के साधन")} className="mt-5 flex flex-wrap gap-x-6 font-semibold">
+        {[
+          [`/classroom?grade=${grade}&subject=${subject}&chapter=${chapter}&title=${encodeURIComponent(info.en)}&returnUrl=${encodeURIComponent(base)}`,t("Classroom","कक्षा")],
+          ["/dashboard/whiteboard",t("Whiteboard","व्हाइटबोर्ड")],
+          ["/assistant",t("Guided assistant","शिक्षक सहायक")],
+          [`/dashboard/analytics?grade=${grade}&subject=${subject}`,t("Analytics","विश्लेषण")],
+        ].map(([href,label])=><Link key={href} href={href} prefetch={false} className="py-3 underline underline-offset-4">{label}</Link>)}
+      </nav>
+      <nav className="mt-5 flex flex-col justify-between gap-4 border-t border-[#cbd6cb] pt-4 sm:flex-row" aria-label={t("More chapters","अन्य अध्याय")}>
+        {adjacent.map(c=><Link key={c.id} href={subjectUrl+"/chapter-"+c.id} className="inline-flex items-center gap-2 py-3 font-medium hover:underline">
+          {c.id<info.id && <ArrowLeft size={18} className="shrink-0"/>}{c.id}. {hi?c.hi:c.en}{c.id>info.id && <ArrowRight size={18} className="shrink-0"/>}
+        </Link>)}
+      </nav>
+    </div>
+  </article>;
 }

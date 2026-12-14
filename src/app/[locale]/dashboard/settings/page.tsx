@@ -1,13 +1,14 @@
 "use client";
 
+import { WorkspaceHeading } from "../activity/WorkspaceHeading";
 import { useState, useEffect } from "react";
-import { User, Settings, Save, CheckCircle2, Monitor } from "lucide-react";
+import { User, Save, CheckCircle2, Monitor } from "lucide-react";
 import { Button, Card, CardHeader, CardTitle, CardDescription, CardContent, Input } from "@/components/ui";
 
 export default function SettingsPage() {
   const [name, setName] = useState("Teacher");
-  const [schoolName, setSchoolName] = useState("Government Senior Secondary School");
-  const [udiseCode, setUdiseCode] = useState("UDISE-060201");
+  const [schoolName, setSchoolName] = useState("");
+  const [udiseCode, setUdiseCode] = useState("");
   const [language, setLanguage] = useState("en");
   const [classroomTheme, setClassroomTheme] = useState("dark");
   const [isSaved, setIsSaved] = useState(false);
@@ -21,6 +22,8 @@ export default function SettingsPage() {
     if (storedName) setName(storedName);
     if (storedSchool) setSchoolName(storedSchool);
     if (storedUdise) setUdiseCode(storedUdise);
+    const theme = localStorage.getItem("classroom_display_theme");
+    if (theme === "dark" || theme === "light") setClassroomTheme(theme);
     if (storedLang) setLanguage(storedLang);
   }, []);
 
@@ -38,18 +41,10 @@ export default function SettingsPage() {
 
   return (
     <div className="max-w-4xl mx-auto space-y-8 pb-16">
-      <div className="bg-gradient-to-br from-[#14532D] to-[#15803D] text-white p-8 rounded-3xl shadow-lg flex items-center justify-between">
-        <div className="space-y-1">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-xs font-semibold backdrop-blur-md">
-            <Settings className="w-3.5 h-3.5 text-amber-300" />
-            Educator Preferences
-          </div>
-          <h1 className="text-2xl sm:text-3xl font-black font-serif">Account &amp; Display Settings</h1>
-          <p className="text-emerald-100 text-xs sm:text-sm font-medium">
-            Configure your teaching profile, school affiliation, and 75-inch smartboard display options.
-          </p>
-        </div>
-      </div>
+      <WorkspaceHeading
+        title={["Display settings", "डिस्प्ले सेटिंग"]}
+        description={["Set your teaching language, school details and board theme on this device.", "इस डिवाइस पर शिक्षण भाषा, स्कूल का विवरण और बोर्ड की थीम चुनें।"]}
+      />
 
       <form onSubmit={handleSave} className="space-y-6">
         <Card>
@@ -90,7 +85,7 @@ export default function SettingsPage() {
           <CardHeader>
             <CardTitle className="flex items-center gap-2">
               <Monitor className="w-5 h-5 text-[#0F5B38]" />
-              75-inch Classroom Display Preferences
+              Classroom display
             </CardTitle>
             <CardDescription>
               Adjust high-contrast settings to reduce glare in your school classroom.
@@ -99,10 +94,10 @@ export default function SettingsPage() {
           <CardContent className="space-y-4">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-xs font-bold text-gray-700 mb-1.5">
+                <label htmlFor="profile-classroomTheme" className="block text-sm font-semibold text-gray-700 mb-1.5">
                   Default Smartboard Theme
                 </label>
-                <select
+                <select id="profile-classroomTheme"
                   value={classroomTheme}
                   onChange={(e) => setClassroomTheme(e.target.value)}
                   className="w-full rounded-xl border border-gray-200 bg-white px-3.5 py-2.5 text-sm font-medium text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-600/20"
@@ -113,10 +108,10 @@ export default function SettingsPage() {
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-gray-700 mb-1.5">
+                <label htmlFor="profile-language" className="block text-sm font-semibold text-gray-700 mb-1.5">
                   Primary Teaching Language
                 </label>
-                <select
+                <select id="profile-language"
                   value={language}
                   onChange={(e) => setLanguage(e.target.value)}
                   className="w-full rounded-xl border border-gray-200 bg-white px-3.5 py-2.5 text-sm font-medium text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-600/20"
@@ -131,9 +126,9 @@ export default function SettingsPage() {
 
         <div className="flex items-center justify-between pt-2">
           {isSaved ? (
-            <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 animate-fadeIn">
+            <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 animate-fadeIn">
               <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-              Settings saved successfully!
+              Saved on this device.
             </span>
           ) : (
             <span />

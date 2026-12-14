@@ -1,0 +1,32 @@
+/* Legacy CMS tools use dark data panels. Keep their captions on an opaque surface. */
+.screen {
+  background: #fcfcf9;
+  color: #183729;
+  font-variant-numeric: tabular-nums;
+}
+.screen > :has(> div:first-child h2[class~="text-white"]),
+.screen > :global(.text-slate-100) {
+  border-radius: 1rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  background: #123b2e;
+  color: #fff;
+}
+.screen > :has(> div:first-child h2[class~="text-white"]) > div:first-child p {
+  color: #dcece2;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.screen :is(button,a,input,select,textarea):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.screen table {
+  font-variant-numeric: tabular-nums;
+}
+.screen :is(th,td,label,button):not([class*="text-lg"]) {
+  font-size: max(.875rem, 1em);
+  line-height: 1.45;
+}
+.screen :is(button,input:not([type="checkbox"]):not([type="radio"]),select) {
+  min-height: 2.75rem;
+}

@@ -1,7 +1,8 @@
 "use client";
 
+import { WorkspaceHeading } from "../activity/WorkspaceHeading";
 import { useState } from "react";
-import { Tv, Plus, CheckCircle, ShieldCheck, AlertCircle } from "lucide-react";
+import { Plus, CheckCircle, ShieldCheck, AlertCircle } from "lucide-react";
 import { AlertDialog } from "@/components/ui/Dialog";
 
 interface SmartboardDevice {
@@ -72,62 +73,41 @@ export default function SmartboardDevicesPage() {
   return (
     <div className="max-w-6xl mx-auto space-y-8 pb-16">
       
-      {/* Header Banner */}
-      <div className="bg-gradient-to-br from-[#14532D] to-[#15803D] text-white p-8 rounded-3xl shadow-lg relative overflow-hidden flex flex-col sm:flex-row justify-between items-start sm:items-center gap-6">
-        <div className="space-y-2 relative z-10">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-xs font-semibold backdrop-blur-md">
-            <Tv className="w-3.5 h-3.5 text-amber-300" />
-            Classroom Hardware Registry (Step 1.2)
-          </div>
-          <h1 className="text-3xl font-black font-serif">Smartboard 75&quot; Device Registry</h1>
-          <p className="text-white/80 text-sm font-medium max-w-xl">
-            Register and manage classroom smartboards, unique Device IDs, school UDISE bindings, and active room pairings.
-          </p>
-        </div>
-
-        <button
-          onClick={() => setIsModalOpen(true)}
-          className="flex items-center gap-2 bg-amber-400 hover:bg-amber-300 text-gray-950 font-black px-5 py-3 rounded-xl shadow-md transition-all active:scale-95 text-sm cursor-pointer shrink-0"
-        >
-          <Plus className="w-4 h-4" /> Register New Smartboard
+      <WorkspaceHeading
+        title={["Smartboards", "स्मार्टबोर्ड"]}
+        description={["Preview mode. These sample displays reset when you refresh. No hardware is paired.", "पूर्वावलोकन। रीफ़्रेश करने पर उदाहरण फिर से दिखेंगे। कोई असली बोर्ड नहीं जुड़ता।"]}
+      >
+        <button onClick={() => setIsModalOpen(true)} className="inline-flex items-center gap-2 rounded-xl bg-[#103D28] px-5 py-2 text-white hover:bg-green-900">
+          <Plus className="size-5" /> Add sample board
         </button>
-      </div>
+      </WorkspaceHeading>
 
-      {/* Phase 11 & 12 Board Overview Stats */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-        <div className="bg-white p-5 rounded-2xl border border-gray-200 shadow-xs space-y-1">
-          <span className="text-xs font-bold text-gray-500 uppercase">Total Displays</span>
-          <div className="text-2xl font-black text-gray-900">25 Boards</div>
-        </div>
-
-        <div className="bg-emerald-50 border border-emerald-200 p-5 rounded-2xl space-y-1">
-          <span className="text-xs font-bold text-emerald-800 uppercase">Active In-Use</span>
-          <div className="text-2xl font-black text-emerald-700">20 Active 🟢</div>
-        </div>
-
-        <div className="bg-amber-50 border border-amber-200 p-5 rounded-2xl space-y-1">
-          <span className="text-xs font-bold text-amber-800 uppercase">Idle Displays</span>
-          <div className="text-2xl font-black text-amber-700">3 Idle 🟡</div>
-        </div>
-
-        <div className="bg-red-50 border border-red-200 p-5 rounded-2xl space-y-1">
-          <span className="text-xs font-bold text-red-800 uppercase">Offline Displays</span>
-          <div className="text-2xl font-black text-red-700">2 Offline 🔴</div>
-        </div>
-      </div>
+      <dl className="grid grid-cols-2 gap-3 rounded-2xl bg-[#E7F1DF] p-5 text-[#103D28] sm:grid-cols-4">
+        {[
+          ["Displays", devices.length],
+          ["In use", devices.filter(board => board.status === "in_use").length],
+          ["Idle", devices.filter(board => board.status === "online").length],
+          ["Offline", devices.filter(board => board.status === "offline").length],
+        ].map(([label, count]) => (
+          <div key={label}>
+            <dt className="text-sm">{label}</dt>
+            <dd className="text-2xl font-semibold tabular-nums">{count}</dd>
+          </div>
+        ))}
+      </dl>
 
       {/* Device List Table */}
-      <div className="bg-white rounded-3xl border border-gray-200 shadow-sm overflow-hidden">
+      <div className="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden">
         <div className="p-6 border-b border-gray-100 flex items-center justify-between">
           <h2 className="text-lg font-bold text-gray-900 flex items-center gap-2">
-            <ShieldCheck className="w-5 h-5 text-emerald-600" /> Registered Classroom Displays ({devices.length})
+            <ShieldCheck className="w-5 h-5 text-emerald-600" /> Sample displays ({devices.length})
           </h2>
-          <span className="text-xs text-gray-500 font-bold">UDISE School: UDISE-060201</span>
+
         </div>
 
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm text-gray-700">
-            <thead className="bg-gray-50/80 text-xs uppercase font-extrabold text-gray-500 border-b border-gray-100">
+            <thead className="bg-gray-50/80 text-xs uppercase font-semibold text-gray-500 border-b border-gray-100">
               <tr>
                 <th className="px-6 py-4">Device ID</th>
                 <th className="px-6 py-4">Device Name</th>
@@ -154,18 +134,18 @@ export default function SmartboardDevicesPage() {
                   </td>
                   <td className="px-6 py-4">
                     {device.status === "in_use" && (
-                      <span className="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full border border-emerald-200">
+                      <span className="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-sm font-semibold px-3 py-1 rounded-full border border-emerald-200">
                         <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span> Active • CPU 14% • RAM 2.1GB
                       </span>
                     )}
                     {device.status === "online" && (
-                      <span className="inline-flex items-center gap-1.5 bg-blue-50 text-blue-700 text-xs font-bold px-3 py-1 rounded-full border border-blue-200">
+                      <span className="inline-flex items-center gap-1.5 bg-blue-50 text-blue-700 text-sm font-semibold px-3 py-1 rounded-full border border-blue-200">
                         <CheckCircle className="w-3.5 h-3.5 text-blue-500" /> Ready • CPU 4% • Last sync 10s
                       </span>
                     )}
                     {device.status === "offline" && (
-                      <span className="inline-flex items-center gap-1.5 bg-gray-100 text-gray-600 text-xs font-bold px-3 py-1 rounded-full">
-                        <AlertCircle className="w-3.5 h-3.5 text-gray-400" /> Offline
+                      <span className="inline-flex items-center gap-1.5 bg-gray-100 text-gray-600 text-sm font-semibold px-3 py-1 rounded-full">
+                        <AlertCircle className="w-3.5 h-3.5 text-gray-600" /> Offline
                       </span>
                     )}
                   </td>
@@ -181,7 +161,7 @@ export default function SmartboardDevicesPage() {
                           e.target.value = "";
                         }
                       }}
-                      className="text-xs font-bold bg-gray-100 hover:bg-gray-200 text-gray-800 px-3 py-1.5 rounded-lg border border-gray-300 focus:outline-none cursor-pointer"
+                      className="text-sm font-semibold bg-gray-100 hover:bg-gray-200 text-gray-800 px-3 py-1.5 rounded-lg border border-gray-300 focus:outline-none cursor-pointer"
                     >
                       <option value="">Admin Actions ▼</option>
                       <option value="restart">🔄 Restart Board</option>
@@ -196,7 +176,7 @@ export default function SmartboardDevicesPage() {
                       href={`/classroom?board_id=${device.deviceId}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 hover:text-emerald-900 bg-emerald-50 px-3 py-1.5 rounded-lg border border-emerald-200 transition-colors"
+                      className="inline-flex items-center gap-1 text-sm font-semibold text-emerald-700 hover:text-emerald-900 bg-emerald-50 px-3 py-1.5 rounded-lg border border-emerald-200 transition-colors"
                     >
                       Kiosk ↗
                     </a>
@@ -208,36 +188,36 @@ export default function SmartboardDevicesPage() {
         </div>
       </div>
       {/* Phase 13 — Security Architecture Grid */}
-      <div className="bg-[#14532D] text-white p-6 sm:p-8 rounded-3xl space-y-4 shadow-lg">
+      <div className="bg-[#14532D] text-white p-6 sm:p-8 rounded-2xl space-y-4 shadow-lg">
         <div className="flex items-center justify-between border-b border-white/20 pb-3">
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-6 h-6 text-amber-400" />
-            <h3 className="text-lg font-black font-serif">Hardware Security & Encryption Architecture</h3>
+            <h3 className="text-lg font-semibold">Hardware Security & Encryption Architecture</h3>
           </div>
           <span className="text-xs font-mono font-bold bg-amber-400 text-gray-950 px-3 py-1 rounded-full">
             Zero-Trust Protected
           </span>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-bold">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm font-semibold">
           <div className="bg-white/10 p-3 rounded-xl border border-white/10 space-y-1">
             <span className="text-emerald-300">Auth Engine</span>
-            <p className="text-white text-[11px] font-normal">JWT + Automatic Token Rotation</p>
+            <p className="text-white text-xs font-normal">JWT + Automatic Token Rotation</p>
           </div>
 
           <div className="bg-white/10 p-3 rounded-xl border border-white/10 space-y-1">
             <span className="text-emerald-300">Session Handshake</span>
-            <p className="text-white text-[11px] font-normal">Redis Session Store + WSS Encryption</p>
+            <p className="text-white text-xs font-normal">Redis Session Store + WSS Encryption</p>
           </div>
 
           <div className="bg-white/10 p-3 rounded-xl border border-white/10 space-y-1">
             <span className="text-emerald-300">Hardware Security</span>
-            <p className="text-white text-[11px] font-normal">Device Fingerprinting & Audit Logs</p>
+            <p className="text-white text-xs font-normal">Device Fingerprinting & Audit Logs</p>
           </div>
 
           <div className="bg-white/10 p-3 rounded-xl border border-white/10 space-y-1">
             <span className="text-emerald-300">QR Protection</span>
-            <p className="text-white text-[11px] font-normal">1-Time 2-min Expiring Tokens</p>
+            <p className="text-white text-xs font-normal">1-Time 2-min Expiring Tokens</p>
           </div>
         </div>
       </div>
@@ -245,12 +225,12 @@ export default function SmartboardDevicesPage() {
       {/* Register Device Modal */}
       {isModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4">
-          <div className="bg-white rounded-3xl p-6 sm:p-8 max-w-md w-full border border-gray-200 shadow-2xl space-y-6">
-            <h3 className="text-xl font-extrabold text-gray-900">Register New Smartboard</h3>
+          <div className="bg-white rounded-2xl p-6 sm:p-8 max-w-md w-full border border-gray-200 shadow-2xl space-y-6">
+            <h3 className="text-xl font-semibold text-gray-900">Register New Smartboard</h3>
             
             <form onSubmit={handleRegisterDevice} className="space-y-4">
               <div>
-                <label className="block text-xs font-bold text-gray-500 uppercase mb-1">
+                <label className="block text-sm font-semibold text-gray-500 uppercase mb-1">
                   Device Name
                 </label>
                 <input
@@ -264,7 +244,7 @@ export default function SmartboardDevicesPage() {
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-gray-500 uppercase mb-1">
+                <label className="block text-sm font-semibold text-gray-500 uppercase mb-1">
                   Room Number / Lab
                 </label>
                 <input
@@ -278,7 +258,7 @@ export default function SmartboardDevicesPage() {
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-gray-500 uppercase mb-1">
+                <label className="block text-sm font-semibold text-gray-500 uppercase mb-1">
                   School UDISE ID
                 </label>
                 <input

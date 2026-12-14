@@ -1,5 +1,6 @@
 "use client";
 
+import { WorkspaceHeading } from "../activity/WorkspaceHeading";
 import { useState, useEffect } from "react";
 import { Link } from "@/i18n/routing";
 import {
@@ -412,35 +413,24 @@ export default function TeacherAnalyticsPage() {
   const getConfidenceBadge = (confidence: string) => {
     switch (confidence) {
       case "HIGH":
-        return <span className="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">High Confidence</span>;
+        return <span className="text-sm font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">High Confidence</span>;
       case "MEDIUM":
-        return <span className="text-[11px] font-bold text-blue-700 bg-blue-50 px-2 py-0.5 rounded-full">Medium Confidence</span>;
+        return <span className="text-sm font-semibold text-blue-700 bg-blue-50 px-2 py-0.5 rounded-full">Medium Confidence</span>;
       case "LOW":
-        return <span className="text-[11px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full">Low Confidence</span>;
+        return <span className="text-sm font-semibold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full">Low Confidence</span>;
       default:
-        return <span className="text-[11px] font-bold text-gray-500 bg-gray-100 px-2 py-0.5 rounded-full">Insufficient Data</span>;
+        return <span className="text-sm font-semibold text-gray-500 bg-gray-100 px-2 py-0.5 rounded-full">Insufficient Data</span>;
     }
   };
 
   return (
     <div className="max-w-7xl mx-auto space-y-8 pb-16">
-      {/* Header & Controls */}
-      <div className="bg-white p-6 sm:p-8 rounded-3xl border border-gray-100 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6">
-        <div>
-          <div className="flex items-center gap-2">
-            <span className="bg-emerald-50 text-emerald-800 text-xs font-black uppercase tracking-wider px-3 py-1 rounded-lg border border-emerald-200/60">
-              Academic Intelligence
-            </span>
-            <span className="text-xs font-bold text-emerald-700">Real-Time Insights</span>
-          </div>
-          <h1 className="text-2xl sm:text-3xl font-black text-gray-900 mt-2">
-            Class Diagnostic, Concept Mastery & Intervention Hub
-          </h1>
-          <p className="text-gray-600 text-sm mt-1 max-w-2xl">
-            Evidence-based pedagogical intelligence. Pinpoint which concepts are causing difficulty across the classroom and assign teacher-approved interventions.
-          </p>
-        </div>
+      <WorkspaceHeading
+        title={["Class insights", "कक्षा विश्लेषण"]}
+        description={["See which topics need another lesson and plan follow-up practice.", "देखें किन विषयों को दोबारा पढ़ाना है और अभ्यास की योजना बनाएँ।"]}
+      />
 
+      <div className="rounded-2xl bg-[#E7F1DF] p-4 sm:p-5">
         {/* Filters and Actions */}
         <div className="flex flex-wrap items-center gap-3">
           {/* Class Selector */}
@@ -448,7 +438,7 @@ export default function TeacherAnalyticsPage() {
             <select
               value={selectedClassId}
               onChange={(e) => setSelectedClassId(e.target.value)}
-              className="appearance-none bg-[#FDFBF7] border border-gray-200 rounded-xl px-4 py-2.5 pr-9 text-xs font-bold text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#14532D]/20 cursor-pointer shadow-sm"
+              className="appearance-none bg-[#FDFBF7] border border-gray-200 rounded-xl px-4 py-2.5 pr-9 text-sm font-semibold text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#14532D]/20 cursor-pointer shadow-sm"
             >
               {classes.map((c) => (
                 <option key={c.id} value={c.id}>
@@ -464,7 +454,7 @@ export default function TeacherAnalyticsPage() {
             <select
               value={selectedChapterId}
               onChange={(e) => setSelectedChapterId(e.target.value)}
-              className="appearance-none bg-[#FDFBF7] border border-gray-200 rounded-xl px-4 py-2.5 pr-9 text-xs font-bold text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#14532D]/20 cursor-pointer shadow-sm"
+              className="appearance-none bg-[#FDFBF7] border border-gray-200 rounded-xl px-4 py-2.5 pr-9 text-sm font-semibold text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#14532D]/20 cursor-pointer shadow-sm"
             >
               <option value="">All Syllabus Chapters</option>
               {chapters.map((ch) => (
@@ -481,7 +471,7 @@ export default function TeacherAnalyticsPage() {
             onClick={handleRecompute}
             disabled={recomputing || loading}
             variant="outline"
-            className="text-xs font-bold border-gray-200 hover:bg-gray-50 flex items-center gap-2 rounded-xl py-2.5"
+            className="text-sm font-semibold border-gray-200 hover:bg-gray-50 flex items-center gap-2 rounded-xl py-2.5"
           >
             <RefreshCw className={`w-3.5 h-3.5 ${recomputing ? "animate-spin text-emerald-600" : "text-gray-600"}`} />
             {recomputing ? "Syncing..." : "Sync Analytics"}
@@ -499,7 +489,7 @@ export default function TeacherAnalyticsPage() {
 
       {/* Plan Entitlement Gate Banner */}
       {entitlementBlocked && (
-        <div className="bg-amber-50 border border-amber-200 p-6 rounded-3xl shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="bg-amber-50 border border-amber-200 p-6 rounded-2xl shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <ShieldAlert className="w-8 h-8 text-amber-600 shrink-0" />
             <div>
@@ -510,7 +500,7 @@ export default function TeacherAnalyticsPage() {
             </div>
           </div>
           <Link href="/pricing">
-            <Button className="bg-amber-700 hover:bg-amber-800 text-white text-xs font-bold px-5 py-2 rounded-xl">
+            <Button className="bg-amber-700 hover:bg-amber-800 text-white text-sm font-semibold px-5 py-2 rounded-xl">
               Upgrade School Plan
             </Button>
           </Link>
@@ -518,12 +508,12 @@ export default function TeacherAnalyticsPage() {
       )}
 
       {loading ? (
-        <div className="bg-white rounded-3xl p-12 border border-gray-100 shadow-sm text-center">
+        <div className="bg-white rounded-2xl p-12 border border-gray-100 shadow-sm text-center">
           <div className="inline-block animate-spin w-8 h-8 border-4 border-emerald-600 border-t-transparent rounded-full mb-3" />
           <p className="text-sm font-bold text-gray-600">Calculating deterministic concept masteries...</p>
         </div>
       ) : !report || report.studentCount === 0 ? (
-        <div className="bg-white rounded-3xl p-12 border border-gray-100 shadow-sm text-center space-y-4">
+        <div className="bg-white rounded-2xl p-12 border border-gray-100 shadow-sm text-center space-y-4">
           <div className="w-16 h-16 bg-emerald-50 text-emerald-700 rounded-2xl flex items-center justify-center mx-auto">
             <BookOpen className="w-8 h-8" />
           </div>
@@ -533,7 +523,7 @@ export default function TeacherAnalyticsPage() {
           </p>
           <div className="pt-2">
             <Link href="/dashboard/assessments/create">
-              <Button className="bg-[#14532D] hover:bg-[#0f4022] text-white text-xs font-bold px-6 py-2.5 rounded-xl shadow-sm">
+              <Button className="bg-[#14532D] hover:bg-[#0f4022] text-white text-sm font-semibold px-6 py-2.5 rounded-xl shadow-sm">
                 Create & Assign Assessment
               </Button>
             </Link>
@@ -543,13 +533,13 @@ export default function TeacherAnalyticsPage() {
         <>
           {/* Executive Diagnostic Summary Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-            <div className="bg-white p-6 rounded-3xl border border-gray-100 shadow-sm flex items-start gap-4">
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm flex items-start gap-4">
               <div className="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
                 <BrainCircuit className="w-6 h-6" />
               </div>
               <div>
-                <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider">Class Mastery Score</p>
-                <h3 className="text-3xl font-black text-gray-900 mt-0.5">
+                <p className="text-xs font-semibold text-gray-600">Class Mastery Score</p>
+                <h3 className="text-3xl font-semibold text-gray-900 mt-0.5">
                   {report.overallClassMastery}%
                 </h3>
                 <p className="text-xs text-emerald-700 font-medium mt-1">
@@ -558,14 +548,14 @@ export default function TeacherAnalyticsPage() {
               </div>
             </div>
 
-            <div className="bg-white p-6 rounded-3xl border border-gray-100 shadow-sm flex items-start gap-4">
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm flex items-start gap-4">
               <div className="w-12 h-12 rounded-2xl bg-red-50 text-red-600 flex items-center justify-center shrink-0">
                 <AlertTriangle className="w-6 h-6" />
               </div>
               <div>
-                <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider">Students Needing Support</p>
-                <h3 className="text-3xl font-black text-red-600 mt-0.5">
-                  {report.studentGroupings.needsSupport.length} <span className="text-sm text-gray-400 font-normal">/ {report.studentCount}</span>
+                <p className="text-xs font-semibold text-gray-600">Students Needing Support</p>
+                <h3 className="text-3xl font-semibold text-red-600 mt-0.5">
+                  {report.studentGroupings.needsSupport.length} <span className="text-sm text-gray-600 font-normal">/ {report.studentCount}</span>
                 </h3>
                 <p className="text-xs text-red-700 font-medium mt-1">
                   Scored &lt;60% across current chapter concepts
@@ -573,13 +563,13 @@ export default function TeacherAnalyticsPage() {
               </div>
             </div>
 
-            <div className="bg-white p-6 rounded-3xl border border-gray-100 shadow-sm flex items-start gap-4">
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm flex items-start gap-4">
               <div className="w-12 h-12 rounded-2xl bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
                 <TrendingUp className="w-6 h-6" />
               </div>
               <div>
-                <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider">Active Interventions</p>
-                <h3 className="text-3xl font-black text-blue-900 mt-0.5">
+                <p className="text-xs font-semibold text-gray-600">Active Interventions</p>
+                <h3 className="text-3xl font-semibold text-blue-900 mt-0.5">
                   {classInterventions.length}
                 </h3>
                 <p className="text-xs text-blue-700 font-medium mt-1">
@@ -591,10 +581,10 @@ export default function TeacherAnalyticsPage() {
 
           {/* Top Class Learning Gaps */}
           {report.topGaps.length > 0 && (
-            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-gray-100 shadow-sm space-y-4">
+            <div className="bg-white p-6 sm:p-8 rounded-2xl border border-gray-100 shadow-sm space-y-4">
               <div className="flex items-center justify-between">
                 <div>
-                  <h3 className="text-base font-extrabold text-gray-900">
+                  <h3 className="text-base font-semibold text-gray-900">
                     Highest-Priority Concept Learning Gaps
                   </h3>
                   <p className="text-xs text-gray-500 mt-0.5">
@@ -611,10 +601,10 @@ export default function TeacherAnalyticsPage() {
                   >
                     <div>
                       <div className="flex items-center justify-between">
-                        <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-md bg-red-100 text-red-800">
+                        <span className="text-xs font-semibold px-2 py-0.5 rounded-md bg-red-100 text-red-800">
                           Priority #{idx + 1}
                         </span>
-                        <span className="text-xs font-black text-red-600">
+                        <span className="text-xs font-semibold text-red-600">
                           {gap.averageMasteryScore}% Mastery
                         </span>
                       </div>
@@ -634,7 +624,7 @@ export default function TeacherAnalyticsPage() {
                         }}
                         size="sm"
                         variant="outline"
-                        className="text-[11px] font-bold border-red-200 text-red-800 hover:bg-red-100/50 rounded-xl px-2 py-1"
+                        className="text-sm font-semibold border-red-200 text-red-800 hover:bg-red-100/50 rounded-xl px-2 py-1"
                       >
                         <Users className="w-3 h-3 mr-1" /> Students
                       </Button>
@@ -642,7 +632,7 @@ export default function TeacherAnalyticsPage() {
                       <Button
                         onClick={() => handleOpenSaathiOnGap(gap)}
                         size="sm"
-                        className="bg-purple-600 hover:bg-purple-700 text-white text-[11px] font-bold px-2.5 py-1 rounded-xl shadow-xs flex items-center gap-1 cursor-pointer"
+                        className="bg-purple-600 hover:bg-purple-700 text-white text-sm font-semibold px-2.5 py-1 rounded-xl shadow-xs flex items-center gap-1 cursor-pointer"
                       >
                         <Sparkles className="w-3 h-3 text-purple-200" />
                         Ask Saathi
@@ -654,7 +644,7 @@ export default function TeacherAnalyticsPage() {
                           if (concept) handleOpenRemediation(concept);
                         }}
                         size="sm"
-                        className="bg-red-600 hover:bg-red-700 text-white text-[11px] font-bold px-2.5 py-1 rounded-xl shadow-xs flex items-center gap-1"
+                        className="bg-red-600 hover:bg-red-700 text-white text-sm font-semibold px-2.5 py-1 rounded-xl shadow-xs flex items-center gap-1"
                       >
                         <Sparkles className="w-3 h-3 text-amber-200" />
                         Remediate
@@ -668,10 +658,10 @@ export default function TeacherAnalyticsPage() {
 
           {/* Active Class Interventions Ledger */}
           {classInterventions.length > 0 && (
-            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-gray-100 shadow-sm space-y-4">
+            <div className="bg-white p-6 sm:p-8 rounded-2xl border border-gray-100 shadow-sm space-y-4">
               <div className="flex items-center justify-between">
                 <div>
-                  <h3 className="text-base font-extrabold text-gray-900">
+                  <h3 className="text-base font-semibold text-gray-900">
                     Active Class Interventions & Reassessment Status
                   </h3>
                   <p className="text-xs text-gray-500 mt-0.5">
@@ -683,7 +673,7 @@ export default function TeacherAnalyticsPage() {
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse">
                   <thead>
-                    <tr className="border-b border-gray-100 text-[11px] font-black uppercase tracking-wider text-gray-400 bg-[#FDFBF7]">
+                    <tr className="border-b border-gray-100 text-xs font-semibold text-gray-600 bg-[#FDFBF7]">
                       <th className="py-3 px-4">Intervention Title</th>
                       <th className="py-3 px-4">Concept</th>
                       <th className="py-3 px-4">Status</th>
@@ -702,7 +692,7 @@ export default function TeacherAnalyticsPage() {
                         </td>
                         <td className="py-3.5 px-4">
                           <span
-                            className={`px-2.5 py-1 rounded-md text-[10px] font-black uppercase tracking-wider ${
+                            className={`px-2.5 py-1 rounded-md text-xs font-semibold ${
                               item.status === "ASSIGNED"
                                 ? "bg-blue-100 text-blue-800"
                                 : item.status === "COMPLETED"
@@ -721,12 +711,12 @@ export default function TeacherAnalyticsPage() {
                         <td className="py-3.5 px-4 text-right">
                           {item.assignmentId ? (
                             <Link href="/dashboard/reports">
-                              <Button size="sm" variant="outline" className="text-[11px] font-bold rounded-xl py-1 px-3">
+                              <Button size="sm" variant="outline" className="text-sm font-semibold rounded-xl py-1 px-3">
                                 View Submissions <ArrowRight className="w-3 h-3 ml-1" />
                               </Button>
                             </Link>
                           ) : (
-                            <span className="text-gray-400 text-[11px]">Draft</span>
+                            <span className="text-gray-600 text-xs">Draft</span>
                           )}
                         </td>
                       </tr>
@@ -738,10 +728,10 @@ export default function TeacherAnalyticsPage() {
           )}
 
           {/* Student Cohort Segmentations */}
-          <div className="bg-white p-6 sm:p-8 rounded-3xl border border-gray-100 shadow-sm space-y-4">
+          <div className="bg-white p-6 sm:p-8 rounded-2xl border border-gray-100 shadow-sm space-y-4">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
-                <h3 className="text-base font-extrabold text-gray-900">
+                <h3 className="text-base font-semibold text-gray-900">
                   Student Mastery Cohort Groupings
                 </h3>
                 <p className="text-xs text-gray-500 mt-0.5">
@@ -750,7 +740,7 @@ export default function TeacherAnalyticsPage() {
               </div>
 
               {/* Grouping Tabs */}
-              <div className="flex bg-gray-50 p-1 rounded-2xl border border-gray-100 text-xs font-bold">
+              <div className="flex bg-gray-50 p-1 rounded-2xl border border-gray-100 text-sm font-semibold">
                 <button
                   onClick={() => setActiveGroupTab("NEEDS_SUPPORT")}
                   className={`px-3 py-1.5 rounded-xl transition-all ${activeGroupTab === "NEEDS_SUPPORT" ? "bg-red-600 text-white shadow-xs" : "text-gray-600 hover:text-gray-900"}`}
@@ -785,13 +775,13 @@ export default function TeacherAnalyticsPage() {
                   className="p-4 rounded-2xl border border-gray-100 bg-[#FDFBF7] flex items-center justify-between"
                 >
                   <div>
-                    <h5 className="text-xs font-bold text-gray-900">{student.fullName}</h5>
-                    <p className="text-[11px] text-gray-500 mt-0.5">
+                    <h5 className="text-sm font-semibold text-gray-900">{student.fullName}</h5>
+                    <p className="text-xs text-gray-500 mt-0.5">
                       {student.evaluatedConceptsCount} concepts • {student.weakConceptsCount} weak
                     </p>
                   </div>
                   <div className="text-right">
-                    <span className="text-xs font-black text-gray-800">
+                    <span className="text-xs font-semibold text-gray-800">
                       {student.averageMasteryScore}%
                     </span>
                   </div>
@@ -801,10 +791,10 @@ export default function TeacherAnalyticsPage() {
           </div>
 
           {/* Granular Concept Mastery Matrix */}
-          <div className="bg-white p-6 sm:p-8 rounded-3xl border border-gray-100 shadow-sm space-y-4">
+          <div className="bg-white p-6 sm:p-8 rounded-2xl border border-gray-100 shadow-sm space-y-4">
             <div className="flex items-center justify-between">
               <div>
-                <h3 className="text-base font-extrabold text-gray-900">
+                <h3 className="text-base font-semibold text-gray-900">
                   Atomic Concept Mastery Matrix
                 </h3>
                 <p className="text-xs text-gray-500 mt-0.5">
@@ -816,7 +806,7 @@ export default function TeacherAnalyticsPage() {
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse">
                 <thead>
-                  <tr className="border-b border-gray-100 text-[11px] font-black uppercase tracking-wider text-gray-400 bg-[#FDFBF7]">
+                  <tr className="border-b border-gray-100 text-xs font-semibold text-gray-600 bg-[#FDFBF7]">
                     <th className="py-3.5 px-4">Concept Name</th>
                     <th className="py-3.5 px-4">Chapter</th>
                     <th className="py-3.5 px-4">Mastery Score</th>
@@ -831,23 +821,23 @@ export default function TeacherAnalyticsPage() {
                     <tr key={c.conceptId} className="hover:bg-[#FDFBF7] transition-all">
                       <td className="py-4 px-4 font-bold text-gray-800">
                         <div>{c.conceptNameEn}</div>
-                        {c.conceptNameHi && <div className="text-xs text-gray-400 font-normal">{c.conceptNameHi}</div>}
+                        {c.conceptNameHi && <div className="text-xs text-gray-600 font-normal">{c.conceptNameHi}</div>}
                       </td>
                       <td className="py-4 px-4 text-xs font-semibold text-gray-600">
                         {c.chapterTitleEn}
                       </td>
                       <td className="py-4 px-4">
                         <div className="flex items-center gap-2">
-                          <span className={`text-xs font-black px-2.5 py-1 rounded-lg border ${getStatusColor(c.status)}`}>
+                          <span className={`text-xs font-semibold px-2.5 py-1 rounded-lg border ${getStatusColor(c.status)}`}>
                             {c.averageMasteryScore}%
                           </span>
-                          <span className="text-xs text-gray-400">({c.status})</span>
+                          <span className="text-xs text-gray-600">({c.status})</span>
                         </div>
                       </td>
                       <td className="py-4 px-4">
                         {getConfidenceBadge(c.confidence)}
                       </td>
-                      <td className="py-4 px-4 text-xs font-bold">
+                      <td className="py-4 px-4 text-sm font-semibold">
                         {c.studentsNeedingSupportCount > 0 ? (
                           <button
                             onClick={() => setInspectingConcept(c)}
@@ -862,7 +852,7 @@ export default function TeacherAnalyticsPage() {
                           </span>
                         )}
                       </td>
-                      <td className="py-4 px-4 text-xs font-bold text-gray-700">
+                      <td className="py-4 px-4 text-sm font-semibold text-gray-700">
                         <span className="capitalize">{c.observedDifficulty.toLowerCase()}</span>
                       </td>
                       <td className="py-4 px-4 text-right">
@@ -897,7 +887,7 @@ export default function TeacherAnalyticsPage() {
                             }}
                             size="sm"
                             variant="outline"
-                            className="border-purple-200 text-purple-800 hover:bg-purple-50 text-xs font-bold px-2.5 py-1.5 rounded-xl inline-flex items-center gap-1 cursor-pointer"
+                            className="border-purple-200 text-purple-800 hover:bg-purple-50 text-sm font-semibold px-2.5 py-1.5 rounded-xl inline-flex items-center gap-1 cursor-pointer"
                           >
                             <Sparkles className="w-3 h-3 text-purple-600" />
                             Saathi
@@ -905,7 +895,7 @@ export default function TeacherAnalyticsPage() {
                           <Button
                             onClick={() => handleOpenRemediation(c)}
                             size="sm"
-                            className="bg-[#14532D] hover:bg-[#0f4022] text-white text-xs font-bold px-3 py-1.5 rounded-xl shadow-xs inline-flex items-center gap-1.5"
+                            className="bg-[#14532D] hover:bg-[#0f4022] text-white text-sm font-semibold px-3 py-1.5 rounded-xl shadow-xs inline-flex items-center gap-1.5"
                           >
                             <Sparkles className="w-3.5 h-3.5 text-amber-300" />
                             Remediate
@@ -924,13 +914,13 @@ export default function TeacherAnalyticsPage() {
       {/* Affected Students Inspector Modal */}
       {inspectingConcept && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs">
-          <div className="bg-white w-full max-w-lg rounded-3xl shadow-xl border border-gray-100 overflow-hidden flex flex-col max-h-[85vh]">
+          <div className="bg-white w-full max-w-lg rounded-2xl shadow-xl border border-gray-100 overflow-hidden flex flex-col max-h-[85vh]">
             <div className="p-6 border-b border-gray-100 flex items-center justify-between bg-cream">
               <div>
-                <span className="text-[11px] font-black uppercase text-red-700 tracking-wider">
+                <span className="text-xs font-semibold uppercase text-red-700 tracking-wider">
                   Students Needing Support
                 </span>
-                <h3 className="text-lg font-black text-gray-900 mt-0.5">
+                <h3 className="text-lg font-semibold text-gray-900 mt-0.5">
                   {inspectingConcept.conceptNameEn}
                 </h3>
                 <p className="text-xs text-gray-500">
@@ -953,10 +943,10 @@ export default function TeacherAnalyticsPage() {
                     className="p-3.5 rounded-2xl border border-red-100 bg-red-50/40 flex items-center justify-between"
                   >
                     <div>
-                      <p className="text-xs font-bold text-gray-900">{st.studentName}</p>
-                      <p className="text-[11px] text-red-600">Requires targeted intervention</p>
+                      <p className="text-sm font-semibold text-gray-900">{st.studentName}</p>
+                      <p className="text-xs text-red-600">Requires targeted intervention</p>
                     </div>
-                    <span className="text-xs font-black text-red-700 bg-white border border-red-200 px-2 py-0.5 rounded-lg">
+                    <span className="text-xs font-semibold text-red-700 bg-white border border-red-200 px-2 py-0.5 rounded-lg">
                       {st.masteryScore}%
                     </span>
                   </div>
@@ -972,7 +962,7 @@ export default function TeacherAnalyticsPage() {
               <Button
                 onClick={() => setInspectingConcept(null)}
                 variant="outline"
-                className="text-xs font-bold rounded-xl"
+                className="text-sm font-semibold rounded-xl"
               >
                 Close
               </Button>
@@ -982,7 +972,7 @@ export default function TeacherAnalyticsPage() {
                   setInspectingConcept(null);
                   handleOpenRemediation(c);
                 }}
-                className="bg-[#14532D] hover:bg-[#0f4022] text-white text-xs font-bold px-4 py-2 rounded-xl flex items-center gap-1.5"
+                className="bg-[#14532D] hover:bg-[#0f4022] text-white text-sm font-semibold px-4 py-2 rounded-xl flex items-center gap-1.5"
               >
                 <Sparkles className="w-3.5 h-3.5 text-amber-300" /> Generate Remediation
               </Button>
@@ -994,16 +984,16 @@ export default function TeacherAnalyticsPage() {
       {/* AI Remediation & Intervention Generator / Review Modal */}
       {activeRemediationConcept && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs">
-          <div className="bg-white w-full max-w-3xl rounded-3xl shadow-xl border border-gray-100 overflow-hidden flex flex-col max-h-[90vh]">
+          <div className="bg-white w-full max-w-3xl rounded-2xl shadow-xl border border-gray-100 overflow-hidden flex flex-col max-h-[90vh]">
             {/* Modal Header */}
             <div className="p-6 border-b border-gray-100 flex items-center justify-between bg-cream">
               <div>
                 <div className="flex items-center gap-2">
-                  <span className="text-[11px] font-black uppercase text-emerald-800 tracking-wider">
+                  <span className="text-xs font-semibold uppercase text-emerald-800 tracking-wider">
                     Targeted Learning Intervention
                   </span>
                   <span
-                    className={`text-[10px] font-black uppercase px-2 py-0.5 rounded-md ${
+                    className={`text-xs font-semibold uppercase px-2 py-0.5 rounded-md ${
                       currentInterventionStatus === "ASSIGNED"
                         ? "bg-blue-100 text-blue-800"
                         : currentInterventionStatus === "APPROVED"
@@ -1014,7 +1004,7 @@ export default function TeacherAnalyticsPage() {
                     {currentInterventionStatus === "DRAFT" ? "Draft (Teacher Review)" : currentInterventionStatus}
                   </span>
                 </div>
-                <h3 className="text-xl font-extrabold text-gray-900 mt-0.5">
+                <h3 className="text-xl font-semibold text-gray-900 mt-0.5">
                   {activeRemediationConcept.conceptNameEn}
                 </h3>
                 <p className="text-xs text-gray-500">
@@ -1032,7 +1022,7 @@ export default function TeacherAnalyticsPage() {
             {/* Modal Content */}
             <div className="p-6 overflow-y-auto space-y-6 flex-1 text-sm">
               {actionSuccessMessage && (
-                <div className="bg-emerald-50 border border-emerald-200 text-emerald-800 p-4 rounded-2xl flex items-center gap-2.5 text-xs font-bold">
+                <div className="bg-emerald-50 border border-emerald-200 text-emerald-800 p-4 rounded-2xl flex items-center gap-2.5 text-sm font-semibold">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                   <span>{actionSuccessMessage}</span>
                 </div>
@@ -1042,13 +1032,13 @@ export default function TeacherAnalyticsPage() {
                 <div className="py-16 text-center space-y-3">
                   <div className="inline-block animate-spin w-8 h-8 border-4 border-emerald-600 border-t-transparent rounded-full" />
                   <p className="font-bold text-gray-800">Generating targeted 15-minute remediation activity...</p>
-                  <p className="text-xs text-gray-400">Synthesizing visual anchor and 5-question reassessment check.</p>
+                  <p className="text-xs text-gray-600">Synthesizing visual anchor and 5-question reassessment check.</p>
                 </div>
               ) : remediationArtifact ? (
                 <div className="space-y-6">
                   {/* Misconceptions Clarified */}
                   <div className="bg-red-50/60 p-4 rounded-2xl border border-red-100/80">
-                    <h4 className="text-xs font-extrabold text-red-900 uppercase tracking-wider flex items-center gap-1.5">
+                    <h4 className="text-xs font-semibold text-red-900 flex items-center gap-1.5">
                       <AlertTriangle className="w-4 h-4 text-red-600" /> Diagnosed Misconceptions
                     </h4>
                     <ul className="mt-2 space-y-1 text-xs text-red-800 list-disc list-inside">
@@ -1060,7 +1050,7 @@ export default function TeacherAnalyticsPage() {
 
                   {/* Visual Anchor sketch prompt */}
                   <div className="bg-amber-50/60 p-4 rounded-2xl border border-amber-100/80">
-                    <h4 className="text-xs font-extrabold text-amber-900 uppercase tracking-wider flex items-center gap-1.5">
+                    <h4 className="text-xs font-semibold text-amber-900 flex items-center gap-1.5">
                       <Eye className="w-4 h-4 text-amber-600" /> Smartboard Visual Anchor
                     </h4>
                     <p className="mt-1 text-xs text-amber-900 font-medium">
@@ -1070,13 +1060,13 @@ export default function TeacherAnalyticsPage() {
 
                   {/* 15-Minute Teaching Steps */}
                   <div>
-                    <h4 className="text-xs font-extrabold text-gray-400 uppercase tracking-wider mb-3">
+                    <h4 className="text-xs font-semibold text-gray-600 mb-3">
                       15-Minute Remedial Instruction Plan
                     </h4>
                     <div className="space-y-3">
                       {remediationArtifact.remediation_steps.map((s) => (
                         <div key={s.step_number} className="bg-gray-50 p-4 rounded-2xl border border-gray-100">
-                          <div className="flex items-center justify-between text-xs font-bold text-gray-800">
+                          <div className="flex items-center justify-between text-sm font-semibold text-gray-800">
                             <span>Step {s.step_number}: {s.title}</span>
                             <span className="text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md">{s.duration_mins} mins</span>
                           </div>
@@ -1093,7 +1083,7 @@ export default function TeacherAnalyticsPage() {
 
                   {/* 5-Question Practice Check */}
                   <div>
-                    <h4 className="text-xs font-extrabold text-gray-400 uppercase tracking-wider mb-3">
+                    <h4 className="text-xs font-semibold text-gray-600 mb-3">
                       5-Question Reassessment Practice Check
                     </h4>
                     <div className="space-y-3">
@@ -1112,7 +1102,7 @@ export default function TeacherAnalyticsPage() {
                               </div>
                             ))}
                           </div>
-                          <p className="text-[11px] text-gray-500 mt-2">
+                          <p className="text-xs text-gray-500 mt-2">
                             <strong>Explanation:</strong> {q.explanation}
                           </p>
                         </div>
@@ -1128,7 +1118,7 @@ export default function TeacherAnalyticsPage() {
               <Button
                 onClick={() => setActiveRemediationConcept(null)}
                 variant="outline"
-                className="text-xs font-bold rounded-xl"
+                className="text-sm font-semibold rounded-xl"
               >
                 Close
               </Button>
@@ -1138,7 +1128,7 @@ export default function TeacherAnalyticsPage() {
                   <Button
                     onClick={handleApproveIntervention}
                     variant="outline"
-                    className="text-xs font-bold border-emerald-600 text-emerald-800 hover:bg-emerald-50 rounded-xl flex items-center gap-1.5"
+                    className="text-sm font-semibold border-emerald-600 text-emerald-800 hover:bg-emerald-50 rounded-xl flex items-center gap-1.5"
                   >
                     <Check className="w-3.5 h-3.5" /> Approve Plan
                   </Button>
@@ -1147,7 +1137,7 @@ export default function TeacherAnalyticsPage() {
                 <Button
                   onClick={handleAssignIntervention}
                   disabled={assigningIntervention || currentInterventionStatus === "ASSIGNED"}
-                  className="bg-[#14532D] hover:bg-[#0f4022] text-white text-xs font-bold px-5 py-2 rounded-xl flex items-center gap-2 shadow-xs"
+                  className="bg-[#14532D] hover:bg-[#0f4022] text-white text-sm font-semibold px-5 py-2 rounded-xl flex items-center gap-2 shadow-xs"
                 >
                   <Send className="w-3.5 h-3.5" />
                   {assigningIntervention

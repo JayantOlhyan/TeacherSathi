@@ -10,3 +10,30 @@
   .teaching h2, .teaching h3 { break-after:avoid; font-size:13pt; }
   .teaching section { padding-block: 7pt; }
 }
+
+.teaching summary {
+  cursor:pointer;
+  color:#103d28;
+  font-weight:600;
+  padding-block:.6rem;
+  min-height:44px;
+}
+.teaching summary::marker { color:#41664e; }
+.teaching summary:hover { text-decoration:underline; text-underline-offset:4px; }
+@media print {
+  .teaching .teaching-paper, .teaching .teaching-paper > div:first-child {
+    padding:0;
+    border:0;
+  }
+  .teaching * { background:transparent!important; border-color:#aaa!important; }
+  .teaching h1, .teaching h2, .teaching h3, .teaching summary, .teaching > p {
+    margin-block:4pt;
+    padding:0;
+    min-height:0;
+    break-after:avoid;
+  }
+  .teaching details { break-inside:avoid; padding-block:5pt; }
+  .teaching img { max-height:85mm; object-fit:contain; break-inside:avoid; }
+  .teaching .teaching-paper > section.grid { display:block; break-inside:avoid; }
+  .teaching .teaching-paper > section.grid > p { float:right; }
+}

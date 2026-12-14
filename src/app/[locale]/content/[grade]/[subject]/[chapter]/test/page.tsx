@@ -36,79 +36,26 @@ export default function ChapterTestPage() {
   const chapterDetails = getChapterDetails(grade, subject, chapter);
 
   useEffect(() => {
-    // Attempt loading real chapter questions from public or API
-    const loadQuestions = async () => {
-      try {
-        const filename = `${grade}-${subject}-${chapter}.json`.toLowerCase();
-        const res = await fetch(`/quizzes/${filename}`);
-        if (res.ok) {
-          const data = await res.json();
-          if (data.questions && data.questions.length > 0) {
-            const mapped = data.questions.map((q: { id?: string; question: string; options?: Array<{ id: string; text: string }>; correctAnswerId?: string; explanation?: string }, idx: number) => ({
-              id: q.id || `q-${idx}`,
-              question: q.question,
-              options: q.options || [],
-              correctOptionId: q.correctAnswerId || "A",
-              explanation: q.explanation || "Refer to NCERT textbook.",
-              marks: 2,
-            }));
-            setQuestions(mapped);
-            setLoading(false);
-            return;
-          }
-        }
-      } catch {
-        // fallback
-      }
-
-      // Fallback default canonical chapter test questions for this chapter
-      const fallbackQuestions: QuestionItem[] = [
-        {
-          id: "q-1",
-          question: `What is the foundational principle studied in ${chapterDetails.title}?`,
-          options: [
-            { id: "A", text: "Fundamental biological & physical laws governed by NCERT" },
-            { id: "B", text: "Unrelated observational phenomena" },
-            { id: "C", text: "Secondary experimental assumptions" },
-            { id: "D", text: "None of the above" },
-          ],
-          correctOptionId: "A",
-          explanation: `Fundamental conceptual foundations of ${chapterDetails.title}.`,
-          marks: 2,
-        },
-        {
-          id: "q-2",
-          question: "Which observation provides direct evidence supporting this chapter's core law?",
-          options: [
-            { id: "A", text: "Repeatable standard laboratory experiments" },
-            { id: "B", text: "Theoretical speculation without empirical testing" },
-            { id: "C", text: "Random environmental fluctuations" },
-            { id: "D", text: "Hypothetical models only" },
-          ],
-          correctOptionId: "A",
-          explanation: "Scientific inquiry relies on reproducible laboratory verification.",
-          marks: 2,
-        },
-        {
-          id: "q-3",
-          question: "How does the NCERT exemplar classify the primary application of this topic?",
-          options: [
-            { id: "A", text: "Direct real-world technological and biological applications" },
-            { id: "B", text: "Theoretical interest only" },
-            { id: "C", text: "Obsolete historical concepts" },
-            { id: "D", text: "Non-standard hypotheses" },
-          ],
-          correctOptionId: "A",
-          explanation: "NEP 2020 emphasizes competency-based practical learning.",
-          marks: 2,
-        },
-      ];
-      setQuestions(fallbackQuestions);
-      setLoading(false);
-    };
-
-    loadQuestions();
-  }, [grade, subject, chapter, chapterDetails.title]);
+    const controller = new AbortController();
+    setLoading(true);
+    setCurrentIndex(0);
+    setSelectedAnswers({});
+    setFlagged(new Set());
+    setIsSubmitted(false);
+    setRemainingSeconds(1800);
+    fetch(`/quizzes/${grade}-${subject}-${chapter}.json`, {signal:controller.signal})
+      .then(r=>r.ok?r.json():null)
+      .then(data=>{
+        if (controller.signal.aborted) return;
+        const items = data?.questions?.map((q: {question:string; options:QuestionItem["options"]; correctAnswerId:string; explanation:string}, index:number) => ({
+          id: String(index+1), question:q.question, options:q.options, correctOptionId:q.correctAnswerId, explanation:q.explanation, marks:2,
+        }));
+        setQuestions(items?.every((q:QuestionItem)=>q.options.some(o=>o.id===q.correctOptionId)) ? items : []);
+      })
+      .catch(()=>{if (!controller.signal.aborted) setQuestions([]);})
+      .finally(()=>{if (!controller.signal.aborted) setLoading(false);});
+    return ()=>controller.abort();
+  }, [grade, subject, chapter]);
 
   const handleSubmitTest = useCallback(() => {
     let calculatedScore = 0;
@@ -123,19 +70,17 @@ export default function ChapterTestPage() {
 
   // Countdown timer
   useEffect(() => {
-    if (isSubmitted || remainingSeconds <= 0) return;
+    if (loading || !questions.length || isSubmitted) return;
+    const deadline = Date.now() + 1800000;
     const timer = setInterval(() => {
-      setRemainingSeconds((prev) => {
-        if (prev <= 1) {
-          clearInterval(timer);
-          handleSubmitTest();
-          return 0;
-        }
-        return prev - 1;
-      });
+      setRemainingSeconds(Math.max(0,Math.ceil((deadline-Date.now())/1000)));
     }, 1000);
     return () => clearInterval(timer);
-  }, [isSubmitted, remainingSeconds, handleSubmitTest]);
+  }, [loading, questions.length, isSubmitted]);
+
+  useEffect(()=>{
+    if (!loading && questions.length && !isSubmitted && !remainingSeconds) handleSubmitTest();
+  },[loading, questions.length, remainingSeconds, isSubmitted, handleSubmitTest]);
 
   const handleSelectOption = (optId: string) => {
     if (isSubmitted) return;
@@ -164,42 +109,46 @@ export default function ChapterTestPage() {
   if (loading) {
     return (
       <div className="min-h-screen bg-cream flex items-center justify-center">
-        <div className="text-xs font-bold text-gray-500">Loading Chapter Assessment...</div>
+        <div className="text-base font-bold text-gray-500">Loading Chapter Assessment...</div>
       </div>
     );
   }
 
+  if (!currentQ) return <div className="mx-auto max-w-lg px-5 py-20">
+    <p role="alert">This chapter test is unavailable.</p>
+    <button className="min-h-12 underline" onClick={()=>router.push(`/content/${grade}/${subject}/${chapter}`)}>Back to chapter</button>
+  </div>;
   return (
-    <div className="min-h-screen bg-cream font-sans text-ink flex flex-col">
+    <div className="min-h-screen bg-[#faf8f2] font-sans text-[#103d28] flex flex-col">
       {/* Top Navigation Bar */}
-      <header className="bg-white border-b border-line px-6 sm:px-8 py-4 flex items-center justify-between sticky top-0 z-50 shadow-sm">
+      <header className="bg-white border-b border-line px-4 sm:px-8 py-4 flex flex-wrap items-center justify-between gap-3">
         <div className="flex-1">
           <h1 className="text-base sm:text-xl font-extrabold text-ink">
-            TeacherSathi NCERT Chapter Test — {cleanSubject} (Ch. {cleanChapterNum})
+            Timed practice · {cleanSubject} (Ch. {cleanChapterNum})
           </h1>
-          <p className="text-xs text-ink-2 mt-1 hidden sm:block">
-            {chapterDetails.title} • CBSE Competency Evaluation
+          <p className="text-base text-ink-2 mt-1 hidden sm:block">
+            {chapterDetails.title}
           </p>
         </div>
 
-        <div className="flex-1 flex justify-center">
-          <div className="text-2xl sm:text-3xl font-black text-[#DC2626] font-mono tracking-wider flex items-center gap-2">
+        <div className="flex justify-center">
+          <div className="text-xl sm:text-2xl font-semibold tabular-nums flex items-center gap-2">
             <Clock className="w-6 h-6 text-gray-400" />
             {mins.toString().padStart(2, "0")}:{secs.toString().padStart(2, "0")}
           </div>
         </div>
 
-        <div className="flex-1 flex justify-end items-center gap-4">
+        <div className="flex w-full flex-wrap items-center gap-4">
           <div className="text-sm font-bold text-gray-600">
             Q {currentIndex + 1} / {questions.length}
           </div>
-          <div className="hidden sm:flex items-center gap-1">
+          <div className="flex flex-wrap items-center gap-1">
             {questions.map((q, idx) => {
               const isAnswered = Boolean(selectedAnswers[q.id]);
               const isCurr = idx === currentIndex;
               const isFlag = flagged.has(idx);
 
-              let classes = "w-7 h-7 flex items-center justify-center text-[10px] font-bold rounded-lg border transition-all ";
+              let classes = "min-w-11 min-h-11 flex items-center justify-center text-sm font-bold rounded-lg border transition-all ";
               if (isCurr) classes += "ring-2 ring-gray-900 ";
               if (isAnswered) classes += "bg-[#14532D] text-white border-[#14532D]";
               else classes += "bg-white text-gray-600 border-gray-200";
@@ -207,6 +156,7 @@ export default function ChapterTestPage() {
               return (
                 <button
                   key={q.id}
+                  aria-current={isCurr ? "step" : undefined}
                   onClick={() => setCurrentIndex(idx)}
                   className={classes}
                 >
@@ -220,7 +170,7 @@ export default function ChapterTestPage() {
       </header>
 
       {/* Main Content */}
-      <main className="flex-1 flex items-center justify-center p-4 py-8">
+      <div className="flex-1 flex items-center justify-center p-4 py-8">
         {isSubmitted ? (
           <div className="w-full max-w-xl bg-white border border-line rounded-3xl p-8 shadow-card text-center space-y-6">
             <div className="w-16 h-16 rounded-3xl bg-emerald-50 text-emerald-700 flex items-center justify-center mx-auto border border-emerald-100">
@@ -228,7 +178,7 @@ export default function ChapterTestPage() {
             </div>
 
             <div className="space-y-1">
-              <span className="text-xs font-bold uppercase px-3 py-1 rounded-full bg-green-100 text-green-800">
+              <span className="text-base font-bold uppercase px-3 py-1 rounded-full bg-green-100 text-green-800">
                 Test Evaluation Complete
               </span>
               <h2 className="text-3xl font-black text-gray-900 mt-2">
@@ -242,13 +192,13 @@ export default function ChapterTestPage() {
             <div className="pt-4 border-t border-gray-100 flex gap-3">
               <button
                 onClick={() => router.push(`/content/${grade}/${subject}/${chapter}`)}
-                className="flex-1 bg-gray-100 text-gray-700 py-3 rounded-xl text-xs font-bold hover:bg-gray-200"
+                className="flex-1 bg-gray-100 text-gray-700 py-3 rounded-xl text-base font-bold hover:bg-gray-200"
               >
                 Back to Chapter Hub
               </button>
               <button
                 onClick={() => router.push("/student/assignments")}
-                className="flex-1 bg-[#14532D] text-white py-3 rounded-xl text-xs font-bold hover:bg-green-800"
+                className="flex-1 bg-[#14532D] text-white py-3 rounded-xl text-base font-bold hover:bg-green-800"
               >
                 View Assignments
               </button>
@@ -256,10 +206,10 @@ export default function ChapterTestPage() {
           </div>
         ) : (
           <div className="w-full max-w-2xl bg-white border border-line rounded-3xl shadow-card overflow-hidden flex flex-col">
-            <div className="p-8 sm:p-10 flex-1">
+            <div className="p-4 sm:p-8 flex-1">
               <div className="flex justify-between items-start mb-6">
                 <div>
-                  <span className="text-xs font-bold text-gray-400 uppercase">
+                  <span className="text-base font-bold text-gray-600">
                     Question {currentIndex + 1} • {currentQ.marks} Marks
                   </span>
                   <h2 className="text-xl sm:text-2xl font-extrabold text-ink leading-relaxed mt-1">
@@ -274,6 +224,7 @@ export default function ChapterTestPage() {
                   return (
                     <button
                       key={opt.id}
+                      aria-pressed={isSelected}
                       onClick={() => handleSelectOption(opt.id)}
                       className={`w-full flex items-center gap-4 p-4 rounded-xl border text-left transition-colors font-semibold ${
                         isSelected
@@ -282,7 +233,7 @@ export default function ChapterTestPage() {
                       }`}
                     >
                       <span className="w-6 font-bold text-gray-600">{opt.id}</span>
-                      <span className="text-gray-800 text-sm font-semibold">{opt.text}</span>
+                      <span className="text-gray-800 text-base font-medium">{opt.text}</span>
                     </button>
                   );
                 })}
@@ -291,7 +242,7 @@ export default function ChapterTestPage() {
               <div className="mt-6 text-center">
                 <button
                   onClick={() => toggleFlag(currentIndex)}
-                  className="inline-flex items-center gap-2 text-xs font-bold text-gray-500 hover:text-gray-800"
+                  className="inline-flex items-center gap-2 text-base font-bold text-gray-500 hover:text-gray-800"
                 >
                   <Flag className="w-4 h-4 text-amber-500" />
                   {flagged.has(currentIndex) ? "Remove Flag" : "Flag for Review"}
@@ -304,30 +255,30 @@ export default function ChapterTestPage() {
               <button
                 onClick={() => setCurrentIndex((prev) => Math.max(0, prev - 1))}
                 disabled={currentIndex === 0}
-                className="flex items-center justify-center gap-2 py-4 text-ink-2 hover:bg-gray-50 font-bold transition-all text-xs disabled:opacity-30"
+                className="flex items-center justify-center gap-2 py-4 text-ink-2 hover:bg-gray-50 font-bold transition-all text-base disabled:opacity-30"
               >
                 <ArrowLeft className="w-4 h-4" /> PREV
               </button>
               <button
                 onClick={() => setCurrentIndex((prev) => Math.min(questions.length - 1, prev + 1))}
                 disabled={currentIndex === questions.length - 1}
-                className="flex items-center justify-center gap-2 py-4 text-ink hover:bg-gray-50 font-bold transition-all text-xs disabled:opacity-30"
+                className="flex items-center justify-center gap-2 py-4 text-ink hover:bg-gray-50 font-bold transition-all text-base disabled:opacity-30"
               >
                 NEXT <ArrowRight className="w-4 h-4" />
               </button>
             </div>
           </div>
         )}
-      </main>
+      </div>
 
       {/* Fixed Submit Button */}
       {!isSubmitted && (
-        <div className="fixed bottom-6 right-6 z-50">
+        <div className="flex justify-center pb-12">
           <button
             onClick={handleSubmitTest}
-            className="bg-[#DC2626] hover:bg-red-700 text-white px-6 py-3 rounded-2xl font-bold shadow-lg flex items-center gap-2 transition-transform hover:scale-105 cursor-pointer text-xs"
+            className="bg-[#103d28] hover:bg-[#245638] text-white px-6 py-3 rounded-2xl font-bold shadow-lg flex items-center gap-2 transition-transform hover:scale-105 cursor-pointer text-base"
           >
-            Submit Test <CheckCircle2 className="w-4 h-4" />
+            Finish practice <CheckCircle2 className="w-4 h-4" />
           </button>
         </div>
       )}

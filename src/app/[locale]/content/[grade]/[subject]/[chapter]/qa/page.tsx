@@ -9,7 +9,7 @@ import {
   Printer, Award, BookOpen
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import { getQAData, QAData, QAQuestion } from "@/lib/data/qaData";
+import type { QAData, QAQuestion } from "@/lib/data/qaData";
 
 export default function ShortLongQAPage() {
   const params = useParams();
@@ -30,29 +30,28 @@ export default function ShortLongQAPage() {
   const [currentSlideIndex, setCurrentSlideIndex] = useState(0);
 
   useEffect(() => {
-    if (typeof window !== "undefined") {
-      const cleanSubject = subject.split("-").map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
-      const cleanChapter = chapter.replace("chapter-", "");
+    const controller = new AbortController();
+    setLoading(true);
+    setQaData(null);
+    setIsSmartScreenOpen(false);
+    setBookmarkedIds([]);
+    try {
       localStorage.setItem("last_sathi_view", window.location.pathname);
-      localStorage.setItem("last_sathi_view_title", `Q&A Bank - ${cleanSubject} (Ch. ${cleanChapter})`);
-
-      // Load bookmarks
-      const storedBookmarks = localStorage.getItem(`bookmarks_qa_${grade}_${subject}_${chapter}`);
-      if (storedBookmarks) {
-        setBookmarkedIds(JSON.parse(storedBookmarks));
-      }
-
-      getQAData(grade, subject, chapter).then((data) => {
-        if (data) {
+      localStorage.setItem("last_sathi_view_title", `Q&A Bank · ${subject} · ${chapter}`);
+      const saved = JSON.parse(localStorage.getItem(`bookmarks_qa_${grade}_${subject}_${chapter}`) || "[]");
+      if (Array.isArray(saved)) setBookmarkedIds(saved);
+    } catch { /* Private browsing can disable browser storage. */ }
+    fetch(`/qa/${grade}-${subject}-${chapter}.json`, {signal:controller.signal})
+      .then(r=>r.ok?r.json():null)
+      .then((data:QAData|null)=>{
+        if (!controller.signal.aborted && data?.questions.length) {
           setQaData(data);
-          // By default, expand first two questions
-          if (data.questions.length > 0) {
-            setExpandedIds(data.questions.slice(0, 2).map((q) => q.id));
-          }
+          setExpandedIds(data.questions.slice(0,2).map(q=>q.id));
         }
-        setLoading(false);
-      });
-    }
+      })
+      .catch(()=>{ /* The unavailable state below preserves chapter navigation. */ })
+      .finally(()=>{if(!controller.signal.aborted) setLoading(false);});
+    return ()=>controller.abort();
   }, [grade, subject, chapter]);
 
   const toggleExpand = (id: string) => {
@@ -76,7 +75,7 @@ export default function ShortLongQAPage() {
       ? bookmarkedIds.filter((item) => item !== id)
       : [...bookmarkedIds, id];
     setBookmarkedIds(updated);
-    localStorage.setItem(`bookmarks_qa_${grade}_${subject}_${chapter}`, JSON.stringify(updated));
+    try { localStorage.setItem(`bookmarks_qa_${grade}_${subject}_${chapter}`, JSON.stringify(updated)); } catch { /* Session only */ }
   };
 
   const copyAnswer = (q: QAQuestion, e: React.MouseEvent) => {
@@ -110,27 +109,24 @@ export default function ShortLongQAPage() {
   const cleanChapterNum = chapter.replace("chapter-", "");
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-[#FDFBF7] via-[#FAF6ED] to-[#F3EFE6] font-sans pb-24 text-slate-800 relative">
+    <div className="min-h-screen bg-[#faf8f2] font-sans pb-24 text-slate-800 relative">
       
-      {/* Decorative Classroom Grid Accent */}
-      <div className="absolute top-0 left-0 right-0 h-[380px] bg-[linear-gradient(to_right,#e2dfd7_1px,transparent_1px),linear-gradient(to_bottom,#e2dfd7_1px,transparent_1px)] bg-[size:3rem_3rem] [mask-image:radial-gradient(ellipse_65%_50%_at_50%_0%,#000_60%,transparent_100%)] opacity-40 pointer-events-none z-0" />
-
       <div className="max-w-5xl mx-auto pt-10 px-4 relative z-10 print:pt-2 print:px-0">
         
         {/* Top Navigation Bar */}
-        <div className="flex items-center justify-between mb-8 print:hidden">
+        <div className="flex flex-wrap gap-3 items-center justify-between mb-6 print:hidden">
           <Link
             href={`/content/${grade}/${subject}/${chapter}`}
-            className="inline-flex items-center gap-2 bg-white/80 hover:bg-white border border-slate-200/80 text-slate-700 px-4 py-2 rounded-xl text-xs font-extrabold shadow-sm hover:shadow transition-all"
+            className="inline-flex items-center gap-2 bg-white/80 hover:bg-white border border-slate-200/80 text-slate-700 px-4 py-2 rounded-xl text-sm font-semibold shadow-sm hover:shadow transition-all"
           >
             <ArrowLeft className="w-4 h-4 text-emerald-700" />
             Back to Chapter Hub
           </Link>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex flex-wrap items-center gap-2.5">
             <button
               onClick={handlePrint}
-              className="bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 px-4 py-2 rounded-xl text-xs font-bold flex items-center gap-2 shadow-sm transition-all"
+              className="bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 px-4 py-2 rounded-xl text-sm font-bold flex items-center gap-2 shadow-sm transition-all"
             >
               <Printer className="w-4 h-4 text-slate-600" />
               Print / Save PDF
@@ -144,41 +140,41 @@ export default function ShortLongQAPage() {
                 }
               }}
               disabled={filteredQuestions.length === 0}
-              className="bg-emerald-700 hover:bg-emerald-800 disabled:opacity-50 text-white px-5 py-2 rounded-xl text-xs font-extrabold flex items-center gap-2 shadow-md shadow-emerald-950/15 transition-all"
+              className="bg-emerald-700 hover:bg-emerald-800 disabled:opacity-50 text-white px-5 py-2 rounded-xl text-sm font-semibold flex items-center gap-2 shadow-md shadow-emerald-950/15 transition-all"
             >
               <Tv className="w-4 h-4 text-emerald-300" />
-              Classroom Presentation Mode
+              Present in class
             </button>
           </div>
         </div>
 
         {/* Header Banner */}
-        <div className="mb-8 bg-white/80 border border-slate-200/70 p-6 sm:p-8 rounded-3xl shadow-sm backdrop-blur-md relative overflow-hidden print:shadow-none print:border-none print:p-0 print:mb-4">
+        <div className="mb-8 bg-[#e7f1df] p-5 sm:p-8 rounded-2xl relative overflow-hidden print:shadow-none print:border-none print:p-0 print:mb-4">
           <div className="absolute top-0 right-0 w-44 h-44 bg-emerald-800/5 rounded-bl-full pointer-events-none" />
 
           <div className="space-y-3">
-            <div className="inline-flex items-center gap-2 text-xs font-black text-emerald-800 uppercase tracking-widest bg-emerald-100/60 px-3 py-1 rounded-md">
+            <div className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-800 uppercase tracking-widest bg-emerald-100/60 px-3 py-1 rounded-md">
               <BookOpen className="w-3.5 h-3.5" />
               <span>{grade.replace("-", " ")} • {cleanSubjectName}</span>
             </div>
 
-            <h1 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight font-serif">
+            <h1 className="text-3xl sm:text-4xl font-semibold text-slate-900 tracking-tight font-editorial">
               {qaData?.chapterTitle || `Chapter ${cleanChapterNum} Question Bank`}
             </h1>
             {qaData?.chapterTitleHi && (
-              <h2 className="text-2xl sm:text-3xl font-bold text-amber-800 font-serif">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#103d28] font-editorial">
                 {qaData.chapterTitleHi} — लघु एवं दीर्घ प्रश्नोत्तर
               </h2>
             )}
 
-            <p className="text-xs sm:text-sm text-slate-600 max-w-3xl leading-relaxed font-medium pt-1">
-              NCERT curriculum solutions equipped with bilingual answers, marking schemes, and whiteboard teaching points designed specifically for classroom instruction.
+            <p className="text-sm sm:text-sm text-slate-600 max-w-3xl leading-relaxed font-medium pt-1">
+              Search by topic, bookmark questions, or open a question on the classroom screen.
             </p>
           </div>
         </div>
 
         {/* Controls & Search Bar */}
-        <div className="bg-white/90 border border-slate-200/80 p-4 rounded-2xl shadow-sm mb-6 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 print:hidden">
+        <div className="bg-white/90 border border-slate-200/80 p-4 rounded-2xl shadow-sm mb-6 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 print:hidden">
           
           {/* Filter Tabs */}
           <div className="flex flex-wrap items-center gap-1.5 overflow-x-auto pb-1 sm:pb-0">
@@ -192,7 +188,7 @@ export default function ShortLongQAPage() {
               <button
                 key={tab.id}
                 onClick={() => setFilterType(tab.id)}
-                className={`px-3.5 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 whitespace-nowrap ${
+                className={`px-3.5 py-2 rounded-xl text-sm font-bold transition-all flex items-center gap-1.5 whitespace-nowrap ${
                   filterType === tab.id
                     ? "bg-emerald-800 text-white shadow-sm shadow-emerald-900/20"
                     : "bg-slate-100 hover:bg-slate-200/70 text-slate-600"
@@ -211,30 +207,30 @@ export default function ShortLongQAPage() {
             <Search className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400" />
             <input
               type="text"
-              placeholder="Search questions or keywords..."
+              aria-label="Search questions" placeholder="Search questions"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full bg-slate-50 border border-slate-200 focus:border-emerald-700 focus:bg-white rounded-xl pl-9 pr-4 py-2 text-xs font-medium text-slate-800 outline-none transition-all placeholder:text-slate-400"
+              className="w-full bg-slate-50 border border-slate-200 focus:border-emerald-700 focus:bg-white rounded-xl pl-9 pr-4 py-2 text-sm font-medium text-slate-800 outline-none transition-all placeholder:text-slate-400"
             />
           </div>
         </div>
 
         {/* Global Expand/Collapse actions */}
         <div className="flex justify-between items-center mb-4 px-1 print:hidden">
-          <span className="text-xs font-extrabold text-slate-500 uppercase tracking-wider">
+          <span className="text-sm font-semibold text-slate-500 uppercase tracking-wider">
             Showing {filteredQuestions.length} of {qaData?.questions.length || 0} Questions
           </span>
           <div className="flex items-center gap-3">
             <button
               onClick={expandAll}
-              className="text-xs font-bold text-emerald-700 hover:text-emerald-800 underline transition-colors"
+              className="text-sm font-bold text-emerald-700 hover:text-emerald-800 underline transition-colors"
             >
               Expand All Answers
             </button>
             <span className="text-slate-300">|</span>
             <button
               onClick={collapseAll}
-              className="text-xs font-bold text-slate-500 hover:text-slate-700 underline transition-colors"
+              className="text-sm font-bold text-slate-500 hover:text-slate-700 underline transition-colors"
             >
               Collapse All
             </button>
@@ -247,16 +243,18 @@ export default function ShortLongQAPage() {
             <div className="w-10 h-10 border-4 border-emerald-700 border-t-transparent rounded-full animate-spin mx-auto mb-4" />
             <p className="text-sm font-bold text-slate-600">Loading Question Answers & Classroom Notes...</p>
           </div>
+        ) : !qaData ? (
+          <p role="alert">Questions are unavailable for this chapter.</p>
         ) : filteredQuestions.length === 0 ? (
           <div className="bg-white border border-slate-200 rounded-3xl p-16 text-center shadow-sm space-y-3">
             <MessageSquare className="w-12 h-12 text-slate-300 mx-auto" />
             <h3 className="text-lg font-bold text-slate-800">No matching questions found</h3>
-            <p className="text-xs text-slate-500 max-w-md mx-auto">
+            <p className="text-sm text-slate-500 max-w-md mx-auto">
               Try adjusting your search query or switching the question filter category above.
             </p>
             <button
               onClick={() => { setSearchQuery(""); setFilterType("all"); }}
-              className="mt-2 bg-emerald-700 hover:bg-emerald-800 text-white px-5 py-2 rounded-xl text-xs font-bold transition-all"
+              className="mt-2 bg-emerald-700 hover:bg-emerald-800 text-white px-5 py-2 rounded-xl text-sm font-bold transition-all"
             >
               Reset Filters
             </button>
@@ -283,21 +281,21 @@ export default function ShortLongQAPage() {
                     <div className="space-y-2 flex-1">
                       {/* Badges */}
                       <div className="flex flex-wrap items-center gap-2">
-                        <span className="bg-emerald-800 text-white text-[10px] font-black uppercase px-2.5 py-0.5 rounded-md tracking-wider">
+                        <span className="bg-emerald-800 text-white text-[10px] font-semibold uppercase px-2.5 py-0.5 rounded-md tracking-wider">
                           Q{idx + 1} • {q.marks} Marks
                         </span>
                         
                         <span className={`text-[10px] font-bold uppercase px-2.5 py-0.5 rounded-md border ${
                           q.type === "short" ? "bg-blue-50 text-blue-700 border-blue-200" :
                           q.type === "long" ? "bg-purple-50 text-purple-700 border-purple-200" :
-                          "bg-amber-50 text-amber-800 border-amber-200"
+                          "bg-amber-50 text-[#103d28] border-amber-200"
                         }`}>
                           {q.type === "short" ? "लघु उत्तरीय (Short Answer)" :
                            q.type === "long" ? "दीर्घ उत्तरीय (Long Answer)" :
                            "मूल्यपरक (Value-Based)"}
                         </span>
 
-                        <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded ${
+                        <span className={`text-[10px] font-semibold px-2 py-0.5 rounded ${
                           q.difficulty === "Easy" ? "bg-emerald-50 text-emerald-700" :
                           q.difficulty === "Medium" ? "bg-amber-50 text-amber-700" :
                           "bg-rose-50 text-rose-700"
@@ -307,11 +305,11 @@ export default function ShortLongQAPage() {
                       </div>
 
                       {/* Question Text */}
-                      <h3 className="text-base sm:text-lg font-extrabold text-slate-900 font-serif leading-snug pt-1">
+                      <h3 className="text-base sm:text-lg font-semibold text-slate-900 font-editorial leading-snug pt-1">
                         {q.questionHi || q.question}
                       </h3>
                       {q.questionHi && q.question && (
-                        <p className="text-xs font-medium text-slate-500 leading-relaxed italic">
+                        <p className="text-sm font-medium text-slate-500 leading-relaxed italic">
                           ({q.question})
                         </p>
                       )}
@@ -350,11 +348,11 @@ export default function ShortLongQAPage() {
                         {/* Whiteboard Teaching Points Box */}
                         {q.keyPoints && q.keyPoints.length > 0 && (
                           <div className="bg-gradient-to-r from-emerald-950 to-slate-900 text-white p-5 rounded-2xl shadow-inner space-y-3">
-                            <div className="flex items-center gap-2 text-amber-400 text-xs font-black uppercase tracking-wider">
+                            <div className="flex items-center gap-2 text-amber-400 text-sm font-semibold uppercase tracking-wider">
                               <Sparkles className="w-4 h-4" />
                               <span>बोर्ड पर लिखने हेतु प्रमुख बिंदु (Chalkboard Key Points)</span>
                             </div>
-                            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm font-medium text-emerald-100/95">
+                            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm sm:text-sm font-medium text-emerald-100/95">
                               {q.keyPoints.map((pt, pIdx) => (
                                 <li key={pIdx} className="flex items-start gap-2 bg-white/5 border border-white/10 p-2.5 rounded-xl">
                                   <span className="text-amber-400 font-bold">•</span>
@@ -368,14 +366,14 @@ export default function ShortLongQAPage() {
                         {/* Complete Model Answer */}
                         <div className="space-y-2">
                           <div className="flex items-center justify-between">
-                            <span className="text-xs font-black uppercase tracking-wider text-emerald-800 flex items-center gap-1.5">
+                            <span className="text-sm font-semibold uppercase tracking-wider text-emerald-800 flex items-center gap-1.5">
                               <Award className="w-3.5 h-3.5 text-emerald-600" />
                               आदर्श उत्तर (Model Answer Solution):
                             </span>
 
                             <button
                               onClick={(e) => copyAnswer(q, e)}
-                              className="text-xs font-bold text-slate-600 hover:text-emerald-700 flex items-center gap-1.5 bg-slate-100 hover:bg-slate-200/70 px-3 py-1.5 rounded-lg transition-all print:hidden"
+                              className="text-sm font-bold text-slate-600 hover:text-emerald-700 flex items-center gap-1.5 bg-slate-100 hover:bg-slate-200/70 px-3 py-1.5 rounded-lg transition-all print:hidden"
                             >
                               {copiedId === q.id ? (
                                 <>
@@ -391,10 +389,10 @@ export default function ShortLongQAPage() {
                             </button>
                           </div>
 
-                          <div className="bg-slate-50/80 border border-slate-200/80 p-5 rounded-2xl text-slate-800 text-sm sm:text-base leading-relaxed font-serif font-medium space-y-3">
+                          <div className="bg-slate-50/80 border border-slate-200/80 p-5 rounded-2xl text-slate-800 text-sm sm:text-base leading-relaxed font-editorial font-medium space-y-3">
                             <p className="whitespace-pre-line">{q.answerHi || q.answer}</p>
                             {q.answerHi && q.answer && (
-                              <div className="pt-2 border-t border-slate-200/60 text-xs text-slate-500 font-sans not-italic font-normal">
+                              <div className="pt-2 border-t border-slate-200/60 text-sm text-slate-500 font-sans not-italic font-normal">
                                 <span className="font-bold text-slate-700">English Summary: </span>
                                 {q.answer}
                               </div>
@@ -423,7 +421,7 @@ export default function ShortLongQAPage() {
               <div className="flex items-center gap-3">
                 <Tv className="w-6 h-6 text-emerald-400" />
                 <div>
-                  <h4 className="font-extrabold text-base text-white tracking-wide">Q&A CLASSROOM PROJECTION</h4>
+                  <h4 className="font-semibold text-base text-white tracking-wide">Q&A CLASSROOM PROJECTION</h4>
                   <p className="text-[10px] text-emerald-400 font-bold uppercase tracking-wider">
                     {qaData?.chapterTitleHi || qaData?.chapterTitle} • Question {currentSlideIndex + 1} of {filteredQuestions.length}
                   </p>
@@ -431,12 +429,12 @@ export default function ShortLongQAPage() {
               </div>
 
               <div className="flex items-center gap-3">
-                <span className="bg-emerald-950 border border-emerald-800 text-amber-300 font-bold text-xs px-3 py-1.5 rounded-xl">
+                <span className="bg-emerald-950 border border-emerald-800 text-amber-300 font-bold text-sm px-3 py-1.5 rounded-xl">
                   {filteredQuestions[currentSlideIndex].marks} Marks
                 </span>
                 <button
                   onClick={() => setIsSmartScreenOpen(false)}
-                  className="bg-red-900/30 hover:bg-red-950 border border-red-900 text-red-300 px-4 py-2 rounded-xl font-bold text-xs flex items-center gap-1.5 transition-all"
+                  className="bg-red-900/30 hover:bg-red-950 border border-red-900 text-red-300 px-4 py-2 rounded-xl font-bold text-sm flex items-center gap-1.5 transition-all"
                 >
                   <X className="w-4 h-4" /> Exit Projection
                 </button>
@@ -456,10 +454,10 @@ export default function ShortLongQAPage() {
                 >
                   {/* Question Box */}
                   <div className="bg-emerald-950/70 border border-emerald-800/60 p-6 sm:p-8 rounded-3xl shadow-xl space-y-2">
-                    <span className="text-xs font-black text-amber-400 uppercase tracking-widest block">
+                    <span className="text-sm font-semibold text-amber-400 uppercase tracking-widest block">
                       प्रश्न {currentSlideIndex + 1}:
                     </span>
-                    <h2 className="text-2xl sm:text-4xl font-extrabold text-white font-serif leading-tight">
+                    <h2 className="text-2xl sm:text-4xl font-semibold text-white font-editorial leading-tight">
                       {filteredQuestions[currentSlideIndex].questionHi || filteredQuestions[currentSlideIndex].question}
                     </h2>
                   </div>
@@ -469,7 +467,7 @@ export default function ShortLongQAPage() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       {filteredQuestions[currentSlideIndex].keyPoints?.map((pt, pIdx) => (
                         <div key={pIdx} className="bg-amber-950/40 border border-amber-800/40 p-4 rounded-2xl flex items-center gap-3">
-                          <span className="text-amber-400 font-black text-lg">•</span>
+                          <span className="text-amber-400 font-semibold text-lg">•</span>
                           <span className="text-sm sm:text-lg font-bold text-amber-100">{pt}</span>
                         </div>
                       ))}
@@ -478,10 +476,10 @@ export default function ShortLongQAPage() {
 
                   {/* Model Answer Box */}
                   <div className="bg-emerald-900/40 border border-emerald-800/40 p-6 sm:p-8 rounded-3xl space-y-2">
-                    <span className="text-xs font-black text-emerald-300 uppercase tracking-widest block">
+                    <span className="text-sm font-semibold text-emerald-300 uppercase tracking-widest block">
                       आदर्श उत्तर (Model Answer):
                     </span>
-                    <p className="text-lg sm:text-2xl text-emerald-100 font-serif leading-relaxed whitespace-pre-line">
+                    <p className="text-lg sm:text-2xl text-emerald-100 font-editorial leading-relaxed whitespace-pre-line">
                       {filteredQuestions[currentSlideIndex].answerHi || filteredQuestions[currentSlideIndex].answer}
                     </p>
                   </div>
@@ -499,7 +497,7 @@ export default function ShortLongQAPage() {
                 Previous Question
               </button>
 
-              <span className="text-sm font-black text-emerald-400">
+              <span className="text-sm font-semibold text-emerald-400">
                 {currentSlideIndex + 1} / {filteredQuestions.length}
               </span>
 

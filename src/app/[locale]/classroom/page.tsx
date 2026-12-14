@@ -4,7 +4,6 @@ import React, { useState, useEffect, useCallback, useRef } from "react";
 import {
   Tv,
   Clock,
-  ShieldCheck,
   QrCode,
   Wifi,
   WifiOff,
@@ -577,11 +576,11 @@ export default function ClassroomKioskPage() {
 
   if (isInitializing) {
     return (
-      <div className="min-h-screen bg-[#0B131E] text-slate-100 flex items-center justify-center font-sans">
+      <div className="min-h-screen bg-[#0C211C] text-slate-100 flex items-center justify-center font-sans">
         <div className="flex flex-col items-center gap-4">
           <div className="w-14 h-14 border-4 border-emerald-400 border-t-transparent rounded-full animate-spin"></div>
-          <p className="text-emerald-300 font-black text-base tracking-wide">
-            Initializing 75&quot; Smartboard Display...
+          <p className="text-emerald-300 font-semibold text-base tracking-wide">
+            Opening the smartboard…
           </p>
         </div>
       </div>
@@ -591,14 +590,14 @@ export default function ClassroomKioskPage() {
   return (
     <div
       className={`min-h-screen flex flex-col font-sans select-none overflow-hidden relative transition-colors duration-200 ${
-        isDark ? "bg-[#0B131E] text-slate-100" : "bg-[#F8FAFC] text-slate-900"
+        isDark ? "bg-[#0C211C] text-slate-100" : "bg-[#FAF8F2] text-slate-900"
       }`}
     >
       {/* Reconnection Alert Banner */}
       {connectionStatus !== "connected" && isSessionActive && (
-        <div className="bg-amber-500 text-gray-950 px-6 py-2 flex items-center justify-between font-bold text-xs sm:text-sm z-50 shadow-md">
+        <div className="bg-amber-500 text-gray-950 px-6 py-2 flex items-center justify-between font-bold text-sm sm:text-sm z-50 shadow-md">
           <div className="flex items-center gap-2">
-            <WifiOff className="w-4 h-4 animate-pulse" />
+            <WifiOff className="w-4 h-4 " />
             <span>
               {connectionStatus === "reconnecting"
                 ? "Classroom network interrupted. Reconnecting and syncing state..."
@@ -613,9 +612,9 @@ export default function ClassroomKioskPage() {
 
       {/* Top 75" High-Contrast Smartboard Navbar (UX-009, UX-021) */}
       <header
-        className={`px-8 py-3.5 border-b flex items-center justify-between flex-shrink-0 transition-colors duration-200 ${
+        className={`px-4 sm:px-8 py-3.5 border-b flex flex-wrap gap-3 items-center justify-between flex-shrink-0 transition-colors duration-200 ${
           isDark
-            ? "bg-[#080D14]/95 border-slate-800 backdrop-blur-md"
+            ? "bg-[#0A1B17]/95 border-slate-800 backdrop-blur-md"
             : "bg-white/95 border-slate-200 shadow-sm backdrop-blur-md"
         }`}
       >
@@ -631,21 +630,12 @@ export default function ClassroomKioskPage() {
           </div>
           <div>
             <div className="flex items-center gap-2.5">
-              <h1 className="text-xl font-black font-serif tracking-wide">
+              <h1 className="text-xl font-semibold font-editorial tracking-wide">
                 TeacherSathi Smartboard
               </h1>
-              <span
-                className={`text-[10px] font-black uppercase px-2.5 py-0.5 rounded-md border ${
-                  isDark
-                    ? "bg-emerald-500/20 text-emerald-300 border-emerald-400/30"
-                    : "bg-emerald-100 text-[#0F5B38] border-emerald-300"
-                }`}
-              >
-                75&quot; IFP Kiosk
-              </span>
             </div>
-            <p className={`text-xs font-semibold ${isDark ? "text-slate-400" : "text-slate-600"}`}>
-              {boardId} • Room 102 • {sessionTitle}
+            <p className={`text-sm font-semibold ${isDark ? "text-slate-400" : "text-slate-600"}`}>
+              {boardId} · {sessionTitle}
             </p>
           </div>
         </div>
@@ -655,7 +645,7 @@ export default function ClassroomKioskPage() {
           <div className="hidden md:flex items-center gap-2 bg-black/10 p-1.5 rounded-2xl border border-white/10">
             <button
               onClick={() => setActiveTab("content")}
-              className={`min-h-[48px] px-5 rounded-xl text-sm font-black flex items-center gap-2 transition-all cursor-pointer ${
+              className={`min-h-[48px] px-5 rounded-xl text-sm font-semibold flex items-center gap-2 transition-all cursor-pointer ${
                 activeTab === "content"
                   ? "bg-emerald-600 text-white shadow-md"
                   : isDark
@@ -669,7 +659,7 @@ export default function ClassroomKioskPage() {
 
             <button
               onClick={() => setActiveTab("whiteboard")}
-              className={`min-h-[48px] px-5 rounded-xl text-sm font-black flex items-center gap-2 transition-all cursor-pointer ${
+              className={`min-h-[48px] px-5 rounded-xl text-sm font-semibold flex items-center gap-2 transition-all cursor-pointer ${
                 activeTab === "whiteboard"
                   ? "bg-emerald-600 text-white shadow-md"
                   : isDark
@@ -683,7 +673,7 @@ export default function ClassroomKioskPage() {
 
             <button
               onClick={() => setActiveTab("quiz")}
-              className={`min-h-[48px] px-5 rounded-xl text-sm font-black flex items-center gap-2 transition-all cursor-pointer ${
+              className={`min-h-[48px] px-5 rounded-xl text-sm font-semibold flex items-center gap-2 transition-all cursor-pointer ${
                 activeTab === "quiz"
                   ? "bg-purple-600 text-white shadow-md"
                   : isDark
@@ -697,10 +687,10 @@ export default function ClassroomKioskPage() {
           </div>
         )}
 
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center gap-3">
           {/* Synchronized Live Timer Pill */}
           {remainingTimerSeconds > 0 && (
-            <div className="flex items-center gap-2 bg-amber-500/20 border border-amber-400/40 text-amber-300 px-4 py-1.5 rounded-full font-mono text-sm font-black animate-pulse">
+            <div className="flex items-center gap-2 bg-amber-500/20 border border-amber-400/40 text-amber-300 px-4 py-1.5 rounded-full font-mono text-sm font-semibold ">
               <Clock className="w-4 h-4 text-amber-400" />
               <span>{formatTimer(remainingTimerSeconds)}</span>
             </div>
@@ -722,13 +712,13 @@ export default function ClassroomKioskPage() {
 
           {/* Connection Pill */}
           <div
-            className={`flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold border ${
+            className={`flex items-center gap-2 px-3.5 py-1.5 rounded-full text-sm font-bold border ${
               isDark ? "bg-black/30 border-white/10" : "bg-white border-slate-200 shadow-sm"
             }`}
           >
             {connectionStatus === "connected" ? (
               <span className="flex items-center gap-1.5 text-emerald-500">
-                <span className="w-2.5 h-2.5 bg-emerald-500 rounded-full animate-ping"></span>
+                <span className="w-2.5 h-2.5 bg-emerald-500 rounded-full "></span>
                 <Wifi className="w-4 h-4" /> Connected
               </span>
             ) : (
@@ -741,7 +731,7 @@ export default function ClassroomKioskPage() {
           {/* Safe Exit to Workspace Button (UX-013) */}
           <button
             onClick={() => setIsConfirmEndOpen(true)}
-            className={`min-h-[48px] px-4 rounded-xl border text-xs sm:text-sm font-black transition-colors cursor-pointer ${
+            className={`min-h-[48px] px-4 rounded-xl border text-sm sm:text-sm font-semibold transition-colors cursor-pointer ${
               isDark
                 ? "text-slate-300 hover:text-white border-slate-700 hover:bg-white/10"
                 : "text-slate-700 hover:text-slate-900 border-slate-300 hover:bg-slate-100"
@@ -758,11 +748,11 @@ export default function ClassroomKioskPage() {
         {/* STATE A: SESSION ENDED */}
         {isSessionEnded && (
           <div className="flex-1 flex flex-col items-center justify-center text-center max-w-xl mx-auto space-y-6 animate-fadeIn">
-            <div className="w-24 h-24 bg-red-500/20 border border-red-400/30 rounded-3xl flex items-center justify-center text-red-400 mx-auto shadow-2xl">
+            <div className="w-24 h-24 bg-red-500/20 border border-red-400/30 rounded-3xl flex items-center justify-center text-red-400 mx-auto shadow-sm">
               <Lock className="w-12 h-12" />
             </div>
             <div className="space-y-2">
-              <h2 className="text-3xl sm:text-4xl font-black font-serif">
+              <h2 className="text-3xl sm:text-4xl font-semibold font-editorial">
                 Classroom Session Concluded
               </h2>
               <p className={`text-base font-medium ${isDark ? "text-slate-300" : "text-slate-600"}`}>
@@ -772,7 +762,7 @@ export default function ClassroomKioskPage() {
             <div className="flex items-center gap-4">
               <a
                 href={returnUrl}
-                className="min-h-[64px] bg-emerald-600 hover:bg-emerald-500 text-white font-black text-base px-8 rounded-2xl transition-all shadow-lg active:scale-95 cursor-pointer flex items-center justify-center"
+                className="min-h-[64px] bg-[#155537] hover:bg-[#103d28] text-white font-semibold text-base px-8 rounded-2xl transition-all shadow-lg active:scale-95 cursor-pointer flex items-center justify-center"
               >
                 Return to Chapter Workspace
               </a>
@@ -790,65 +780,53 @@ export default function ClassroomKioskPage() {
         {isPairing && !isSessionEnded && (
           <div className="flex-1 flex flex-col items-center justify-center max-w-4xl mx-auto w-full space-y-6 animate-fadeIn py-4">
             
-            {/* Context Badge */}
-            <div
-              className={`inline-flex items-center gap-2 text-sm font-black px-4 py-1.5 rounded-full border ${
-                isDark
-                  ? "bg-emerald-500/20 border-emerald-400/30 text-emerald-300"
-                  : "bg-emerald-100 border-emerald-300 text-[#0F5B38]"
-              }`}
-            >
-              <ShieldCheck className="w-4 h-4 text-emerald-500" />
-              75&quot; Interactive Flat Panel Ready
-            </div>
-
             {/* Main Standalone Headline */}
             <div className="text-center space-y-2">
-              <h2 className="text-4xl sm:text-5xl font-black font-serif tracking-tight">
-                Start Lesson on this Display
+              <h2 className="text-4xl sm:text-5xl font-semibold font-editorial tracking-tight">
+                Ready to teach?
               </h2>
               <p className={`text-lg font-medium max-w-2xl mx-auto ${isDark ? "text-slate-300" : "text-slate-600"}`}>
-                Tap below to immediately launch the curriculum presentation and digital whiteboard directly on this 75&quot; screen. No phone or second device required.
+                Choose a lesson to open the slides and whiteboard on this screen.
               </p>
             </div>
 
             {/* Loaded Chapter Card & Quick Presets */}
             <div
-              className={`w-full p-6 sm:p-8 rounded-3xl border shadow-xl space-y-6 ${
-                isDark ? "bg-[#131F30] border-[#20334D]" : "bg-white border-slate-200"
+              className={`w-full p-6 sm:p-8 rounded-3xl border shadow-sm space-y-6 ${
+                isDark ? "bg-[#14332A] border-[#20334D]" : "bg-white border-slate-200"
               }`}
             >
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b pb-5">
                 <div>
-                  <span className={`text-xs uppercase tracking-wider font-extrabold block ${
+                  <span className={`text-sm uppercase tracking-wider font-extrabold block ${
                     isDark ? "text-emerald-400" : "text-[#0F5B38]"
                   }`}>
-                    Active Curriculum Unit
+                    Selected lesson
                   </span>
-                  <h3 className="text-2xl sm:text-3xl font-black font-serif mt-1">
+                  <h3 className="text-2xl sm:text-3xl font-semibold font-editorial mt-1">
                     {sessionTitle}
                   </h3>
                   <p className={`text-sm mt-1 font-medium ${isDark ? "text-slate-400" : "text-slate-600"}`}>
-                    {presentationSlides.length} Interactive Slides • Whiteboard Ready • Formative Checks Included
+                    {presentationSlides.length} slides · Whiteboard · Quick checks
                   </p>
                 </div>
 
                 {/* Primary Standalone Start Button (>= 64px, Prominent Action) */}
                 <button
                   onClick={handleStartOnDisplay}
-                  className="min-h-[64px] px-8 sm:px-10 rounded-2xl bg-emerald-600 hover:bg-emerald-500 active:bg-emerald-700 text-white font-black text-lg sm:text-xl shadow-2xl flex items-center justify-center gap-3 transition-all active:scale-95 cursor-pointer border-2 border-emerald-400/50"
+                  className="min-h-[64px] px-8 sm:px-10 rounded-2xl bg-[#155537] hover:bg-[#103d28] active:bg-emerald-700 text-white font-semibold text-lg sm:text-xl shadow-sm flex items-center justify-center gap-3 transition-all active:scale-95 cursor-pointer border-2 border-emerald-400/50"
                 >
                   <Play className="w-6 h-6 fill-current" />
-                  <span>Start Teaching Now &rarr;</span>
+                  <span>Start class</span>
                 </button>
               </div>
 
               {/* Quick Preset Selector */}
               <div className="space-y-3">
-                <span className={`text-xs uppercase tracking-wider font-extrabold block ${
+                <span className={`text-sm uppercase tracking-wider font-extrabold block ${
                   isDark ? "text-slate-400" : "text-slate-500"
                 }`}>
-                  Or Select Another NCERT Chapter:
+                  Other lessons
                 </span>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   {PRESET_CHAPTERS.map((preset, idx) => (
@@ -857,18 +835,18 @@ export default function ClassroomKioskPage() {
                       onClick={() => handleSelectPresetChapter(idx)}
                       className={`p-4 rounded-2xl border text-left transition-all cursor-pointer ${
                         activePresetIndex === idx
-                          ? "bg-emerald-600 text-white border-emerald-400 ring-2 ring-emerald-400/40 shadow-md"
+                          ? "bg-[#155537] text-white border-emerald-400 ring-2 ring-emerald-400/40 shadow-md"
                           : isDark
                           ? "bg-slate-900/60 hover:bg-slate-800 text-slate-200 border-slate-700"
                           : "bg-slate-50 hover:bg-slate-100 text-slate-800 border-slate-200"
                       }`}
                     >
-                      <span className={`text-xs font-black uppercase block ${
+                      <span className={`text-sm font-semibold uppercase block ${
                         activePresetIndex === idx ? "text-emerald-100" : "text-emerald-500"
                       }`}>
                         {preset.grade} • {preset.subject}
                       </span>
-                      <p className="font-bold text-base mt-1 line-clamp-1">{preset.title}</p>
+                      <p className="font-bold text-base mt-1 leading-snug">{preset.title}</p>
                     </button>
                   ))}
                 </div>
@@ -886,32 +864,26 @@ export default function ClassroomKioskPage() {
                 }`}
               >
                 <QrCode className="w-4 h-4 text-emerald-500" />
-                <span>{isPairingPanelOpen ? "Hide Mobile Remote Pairing" : "Pair Teacher Mobile Remote (Optional)"}</span>
+                <span>{isPairingPanelOpen ? "Hide Mobile Remote Pairing" : "Mobile remote · Beta"}</span>
               </button>
 
               {isPairingPanelOpen && (
                 <div
-                  className={`mt-4 p-6 rounded-3xl border max-w-md mx-auto space-y-4 shadow-xl animate-fadeIn ${
-                    isDark ? "bg-[#131F30] border-[#20334D]" : "bg-white border-slate-200"
+                  className={`mt-4 p-6 rounded-3xl border max-w-md mx-auto space-y-4 shadow-sm animate-fadeIn ${
+                    isDark ? "bg-[#14332A] border-[#20334D]" : "bg-white border-slate-200"
                   }`}
                 >
-                  <p className={`text-xs font-semibold ${isDark ? "text-slate-300" : "text-slate-600"}`}>
-                    Want to walk around the room? Scan this QR code on your phone to turn it into a wireless clicker:
+                  <p className={`text-sm font-semibold ${isDark ? "text-slate-300" : "text-slate-600"}`}>
+                    {pairingUrl ? "Open the controller link on your phone to pair." : "Phone pairing is unavailable. You can teach directly from this screen."}
                   </p>
-                  <div className="bg-white p-5 rounded-2xl border-2 border-emerald-500 inline-block">
-                    <QrCode className="w-44 h-44 text-gray-900" />
-                  </div>
-                  <div className="text-xs font-mono font-bold flex justify-between items-center text-slate-400">
-                    <span>Token: {pairingToken ? pairingToken.substring(0, 10) + "..." : "Active"}</span>
-                    <span className="text-emerald-500 font-sans">{secondsRemaining}s</span>
-                  </div>
+                  {pairingUrl && pairingToken && <p className="text-base">Link expires in {secondsRemaining}s</p>}
                   {pairingUrl && (
                     <div className="pt-1">
                       <a
                         href={pairingUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-xs text-emerald-500 underline hover:text-emerald-400 block"
+                        className="text-sm text-emerald-500 underline hover:text-emerald-400 block"
                       >
                         Open Mobile Controller Link ↗
                       </a>
@@ -926,7 +898,7 @@ export default function ClassroomKioskPage() {
 
         {/* STATE C: ACTIVE CLASSROOM WORKSPACE (Slides, Whiteboard, Quiz, Resources) */}
         {isSessionActive && !isSessionEnded && (
-          <div className="flex-1 flex flex-col w-full h-full min-h-0 relative shadow-2xl rounded-3xl overflow-hidden border border-white/10">
+          <div className="flex-1 flex flex-col w-full h-full min-h-0 relative shadow-sm rounded-3xl overflow-hidden border border-white/10">
             
             {/* VIEWPORT MODE 1: SLIDES (Smartboard Polymorphic Slide Deck) */}
             {activeTab === "content" && (
@@ -979,10 +951,10 @@ export default function ClassroomKioskPage() {
                 role="region"
                 aria-label="Screen paused for teacher discussion. Tap to resume."
               >
-                <div className="w-20 h-20 rounded-3xl bg-amber-500/20 text-amber-400 border border-amber-500/40 flex items-center justify-center mb-6 shadow-2xl">
+                <div className="w-20 h-20 rounded-3xl bg-amber-500/20 text-amber-400 border border-amber-500/40 flex items-center justify-center mb-6 shadow-sm">
                   <EyeOff className="w-10 h-10" />
                 </div>
-                <h2 className="text-4xl sm:text-5xl md:text-6xl font-black font-serif text-white tracking-tight mb-4">
+                <h2 className="text-4xl sm:text-5xl md:text-6xl font-semibold font-editorial text-white tracking-tight mb-4">
                   {isHindiMode ? "शिक्षक पर ध्यान केंद्रित करें" : "Focus on Teacher"}
                 </h2>
                 <p className="text-lg sm:text-2xl text-slate-300 font-medium max-w-2xl mb-8">
@@ -990,7 +962,7 @@ export default function ClassroomKioskPage() {
                     ? "प्रस्तुति स्क्रीन को चर्चा के लिए अस्थायी रूप से रोका गया है।"
                     : "Presentation display is paused for active classroom discussion."}
                 </p>
-                <div className="px-6 py-3 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-sm sm:text-base flex items-center gap-2 shadow-xl transition-all">
+                <div className="px-6 py-3 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-sm sm:text-base flex items-center gap-2 shadow-sm transition-all">
                   <span>{isHindiMode ? "स्पर्श करके पुनः प्रारंभ करें (Key 'B')" : "Tap Anywhere to Resume (Key 'B')"}</span>
                 </div>
               </div>
@@ -1029,8 +1001,8 @@ export default function ClassroomKioskPage() {
       {/* Standby Status Footer (UX-008) */}
       {!isSessionActive && (
         <footer
-          className={`px-8 py-3.5 border-t flex items-center justify-between text-xs sm:text-sm font-semibold flex-shrink-0 transition-colors duration-200 ${
-            isDark ? "border-slate-800 bg-[#080D14] text-slate-400" : "border-slate-200 bg-white text-slate-600"
+          className={`px-8 py-3.5 border-t flex items-center justify-between text-sm sm:text-sm font-semibold flex-shrink-0 transition-colors duration-200 ${
+            isDark ? "border-slate-800 bg-[#0A1B17] text-slate-400" : "border-slate-200 bg-white text-slate-600"
           }`}
         >
           <div className="flex items-center gap-4">
@@ -1083,7 +1055,7 @@ export default function ClassroomKioskPage() {
       <ConfirmDialog
         isOpen={isConfirmEndOpen}
         title="Conclude Classroom Session?"
-        description="This will end the active 75-inch smartboard session and safely return you to the Chapter Workspace. Any active drawings and teaching progress have been saved."
+        description="Save any drawings you need before ending the session and returning to your workspace."
         confirmLabel="Conclude Session"
         cancelLabel="Continue Teaching"
         variant="danger"

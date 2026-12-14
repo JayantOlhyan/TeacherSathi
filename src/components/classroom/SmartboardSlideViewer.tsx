@@ -54,7 +54,7 @@ export function SmartboardSlideViewer({
     <div
       className={`w-full h-full flex flex-col justify-between p-8 sm:p-12 md:p-14 select-none transition-colors duration-200 ${
         isDark
-          ? 'bg-[#0B131E] text-slate-100'
+          ? 'bg-[#0C211C] text-slate-100'
           : 'bg-[#F8FAFC] text-slate-900'
       }`}
     >
@@ -67,11 +67,11 @@ export function SmartboardSlideViewer({
         <div className="flex items-center gap-4">
           <div
             className={`w-4 h-4 rounded-full ${
-              isDark ? 'bg-emerald-400 animate-pulse' : 'bg-emerald-600'
+              isDark ? 'bg-emerald-400 ' : 'bg-emerald-600'
             }`}
           />
           <span
-            className={`text-base sm:text-lg font-black tracking-wide flex items-center gap-2.5 ${
+            className={`text-base sm:text-lg font-semibold tracking-wide flex items-center gap-2.5 ${
               isDark ? 'text-emerald-400' : 'text-[#0F5B38]'
             }`}
           >
@@ -89,7 +89,7 @@ export function SmartboardSlideViewer({
         </div>
         <div className="flex items-center gap-3">
           <span
-            className={`font-mono text-base sm:text-lg font-black px-4 py-1.5 rounded-full border ${
+            className={`font-mono text-base sm:text-lg font-semibold px-4 py-1.5 rounded-full border ${
               isDark
                 ? 'text-slate-100 bg-slate-800/90 border-slate-700'
                 : 'text-slate-900 bg-white border-slate-300 shadow-sm'
@@ -107,7 +107,7 @@ export function SmartboardSlideViewer({
         {slide.type === 'TITLE' && (
           <div className="text-center space-y-6 max-w-5xl mx-auto py-8 animate-fadeIn">
             <div
-              className={`inline-flex items-center gap-2.5 text-base sm:text-lg font-black px-5 py-2.5 rounded-full border ${
+              className={`inline-flex items-center gap-2.5 text-base sm:text-lg font-semibold px-5 py-2.5 rounded-full border ${
                 isDark
                   ? 'bg-emerald-500/20 text-emerald-300 border-emerald-400/30'
                   : 'bg-emerald-100 text-[#0F5B38] border-emerald-300'
@@ -117,7 +117,7 @@ export function SmartboardSlideViewer({
               NCERT Canonical Curriculum Module
             </div>
             <h1
-              className={`text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black font-serif tracking-tight leading-tight ${
+              className={`text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold font-sans tracking-tight leading-tight ${
                 isDark ? 'text-white' : 'text-slate-900'
               }`}
             >
@@ -148,7 +148,7 @@ export function SmartboardSlideViewer({
         {slide.type === 'CONTENT' && (
           <div className="space-y-6 max-w-5xl mx-auto w-full animate-fadeIn">
             <h2
-              className={`text-4xl sm:text-5xl md:text-6xl font-black font-serif tracking-tight leading-tight ${
+              className={`text-4xl sm:text-5xl md:text-6xl font-bold font-sans tracking-tight leading-tight ${
                 isDark ? 'text-white' : 'text-slate-900'
               }`}
             >
@@ -198,7 +198,7 @@ export function SmartboardSlideViewer({
         {slide.type === 'IMAGE' && (
           <div className="space-y-6 max-w-5xl mx-auto w-full animate-fadeIn">
             <h2
-              className={`text-4xl sm:text-5xl md:text-6xl font-black font-serif tracking-tight ${
+              className={`text-4xl sm:text-5xl md:text-6xl font-bold font-sans tracking-tight ${
                 isDark ? 'text-white' : 'text-slate-900'
               }`}
             >
@@ -245,7 +245,7 @@ export function SmartboardSlideViewer({
         {slide.type === 'DIAGRAM' && (
           <div className="space-y-6 max-w-5xl mx-auto w-full animate-fadeIn">
             <h2
-              className={`text-4xl sm:text-5xl md:text-6xl font-black font-serif tracking-tight ${
+              className={`text-4xl sm:text-5xl md:text-6xl font-bold font-sans tracking-tight ${
                 isDark ? 'text-white' : 'text-slate-900'
               }`}
             >
@@ -300,7 +300,7 @@ export function SmartboardSlideViewer({
             <div className="space-y-6 max-w-5xl mx-auto w-full animate-fadeIn">
               <div className="flex items-center justify-between gap-4 flex-wrap">
                 <div
-                  className={`inline-flex items-center gap-2 text-base sm:text-lg font-black px-4 py-2 rounded-full border ${
+                  className={`inline-flex items-center gap-2 text-base sm:text-lg font-semibold px-4 py-2 rounded-full border ${
                     isDark
                       ? 'bg-amber-500/20 text-amber-300 border-amber-400/40'
                       : 'bg-amber-100 text-[#92400E] border-amber-300'
@@ -355,7 +355,7 @@ export function SmartboardSlideViewer({
               </div>
 
               <h2
-                className={`text-3xl sm:text-5xl md:text-6xl font-black font-serif leading-snug ${
+                className={`text-3xl sm:text-5xl md:text-6xl font-bold font-sans leading-snug ${
                   isDark ? 'text-white' : 'text-slate-900'
                 }`}
               >
@@ -365,7 +365,7 @@ export function SmartboardSlideViewer({
               {isTallyActive && (
                 <div className="flex items-center justify-between px-4 py-2 rounded-xl bg-amber-500/10 border border-amber-500/20 text-xs sm:text-sm font-bold text-amber-400">
                   <span>✋ Tap + / - on option tiles to count raised hands</span>
-                  <span className="font-mono font-black">{totalHands} Total Student Hands Counted</span>
+                  <span className="font-mono font-semibold">{totalHands} Total Student Hands Counted</span>
                 </div>
               )}
 
@@ -395,7 +395,7 @@ export function SmartboardSlideViewer({
                       >
                         <div className="flex items-center gap-4 w-full">
                           <span
-                            className={`w-12 h-12 rounded-2xl flex items-center justify-center font-black text-xl flex-shrink-0 border ${
+                            className={`w-12 h-12 rounded-2xl flex items-center justify-center font-semibold text-xl flex-shrink-0 border ${
                               isCorrect
                                 ? 'bg-white text-emerald-700 border-white'
                                 : isDark
@@ -416,13 +416,13 @@ export function SmartboardSlideViewer({
                             >
                               <button
                                 onClick={(e) => decrementHand(e, idx)}
-                                className="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-black flex items-center justify-center cursor-pointer active:scale-95"
+                                className="min-w-12 min-h-12 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-semibold flex items-center justify-center cursor-pointer active:scale-95"
                                 aria-label="Subtract 1 hand"
                               >
                                 <Minus className="w-4 h-4" />
                               </button>
                               <div className="text-center px-1 min-w-[36px]">
-                                <span className="font-mono font-black text-base block leading-none">
+                                <span className="font-mono font-semibold text-base block leading-none">
                                   {votes}
                                 </span>
                                 <span className="text-[10px] text-slate-400 font-bold">
@@ -431,7 +431,7 @@ export function SmartboardSlideViewer({
                               </div>
                               <button
                                 onClick={(e) => incrementHand(e, idx)}
-                                className="w-8 h-8 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-black flex items-center justify-center cursor-pointer active:scale-95"
+                                className="min-w-12 min-h-12 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-semibold flex items-center justify-center cursor-pointer active:scale-95"
                                 aria-label="Add 1 hand"
                               >
                                 <Plus className="w-4 h-4" />
@@ -464,7 +464,7 @@ export function SmartboardSlideViewer({
         {slide.type === 'ACTIVITY' && (
           <div className="space-y-6 max-w-5xl mx-auto w-full animate-fadeIn">
             <div
-              className={`inline-flex items-center gap-2 text-base sm:text-lg font-black px-4 py-2 rounded-full border ${
+              className={`inline-flex items-center gap-2 text-base sm:text-lg font-semibold px-4 py-2 rounded-full border ${
                 isDark
                   ? 'bg-amber-500/20 text-amber-300 border-amber-400/40'
                   : 'bg-amber-100 text-[#92400E] border-amber-300'
@@ -474,7 +474,7 @@ export function SmartboardSlideViewer({
               Collaborative Classroom Activity
             </div>
             <h2
-              className={`text-4xl sm:text-5xl md:text-6xl font-black font-serif ${
+              className={`text-4xl sm:text-5xl md:text-6xl font-bold font-sans ${
                 isDark ? 'text-white' : 'text-slate-900'
               }`}
             >
@@ -497,7 +497,7 @@ export function SmartboardSlideViewer({
               {slide.bullets && slide.bullets.length > 0 && (
                 <div className="pt-4 space-y-4">
                   <span
-                    className={`text-base sm:text-lg uppercase tracking-wider font-black block ${
+                    className={`text-base sm:text-lg uppercase tracking-wider font-semibold block ${
                       isDark ? 'text-amber-300' : 'text-[#92400E]'
                     }`}
                   >
@@ -526,7 +526,7 @@ export function SmartboardSlideViewer({
         {slide.type === 'SUMMARY' && (
           <div className="space-y-6 max-w-5xl mx-auto w-full animate-fadeIn">
             <div
-              className={`inline-flex items-center gap-2 text-base sm:text-lg font-black px-4 py-2 rounded-full border ${
+              className={`inline-flex items-center gap-2 text-base sm:text-lg font-semibold px-4 py-2 rounded-full border ${
                 isDark
                   ? 'bg-emerald-500/20 text-emerald-300 border-emerald-400/40'
                   : 'bg-emerald-100 text-[#0F5B38] border-emerald-300'
@@ -536,7 +536,7 @@ export function SmartboardSlideViewer({
               Chapter Summary & Key Takeaways
             </div>
             <h2
-              className={`text-4xl sm:text-5xl md:text-6xl font-black font-serif ${
+              className={`text-4xl sm:text-5xl md:text-6xl font-bold font-sans ${
                 isDark ? 'text-white' : 'text-slate-900'
               }`}
             >

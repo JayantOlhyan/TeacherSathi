@@ -2,16 +2,16 @@
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { useLocale } from "next-intl";
-import { GraduationCap, Eye, EyeOff } from "lucide-react";
+import { BookOpen, Eye, EyeOff, LockKeyhole } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { supabase } from "@/lib/supabase";
 import { preparePromo } from "@/lib/teacherPromo";
 import { teacherDestination } from "@/lib/teacherAuthDestination";
 
 type Mode = "login" | "signup" | "forgot-password" | "reset-password";
-const field = "mt-1 w-full rounded-xl border border-slate-300 bg-white p-3 font-normal text-slate-950 focus:outline-2 focus:outline-green-800";
-const link = "font-semibold text-green-800 underline underline-offset-4";
-const action = "w-full rounded-xl px-4 py-3 font-bold disabled:opacity-60 disabled:cursor-not-allowed";
+const field = "mt-1.5 block w-full min-h-12 rounded-lg border border-[#87978A] bg-white px-3 py-2 text-base font-normal text-[#17291E] focus:border-[#103D28]";
+const link = "font-semibold text-[#103D28] underline decoration-[#779881] underline-offset-4 hover:decoration-current";
+const action = "min-h-12 w-full rounded-lg px-3 py-2 text-base font-semibold disabled:opacity-60 disabled:cursor-not-allowed";
 
 export default function TeacherAuthForm({ mode, onSuccess, onNavigate }: {
   mode: Mode;
@@ -204,23 +204,25 @@ export default function TeacherAuthForm({ mode, onSuccess, onNavigate }: {
 
   const next = destination === "/dashboard" ? "" : "?redirectTo=" + encodeURIComponent(destination);
   return (
-    <section className="mx-auto w-full max-w-md rounded-3xl border border-green-950/10 bg-white p-6 text-slate-900 shadow-lg sm:p-8">
-      <div className="mb-5 flex items-center gap-2 font-bold text-green-800"><GraduationCap aria-hidden /> Teacher Sathi</div>
-      <h1 className="mb-5 text-2xl font-bold">{title}</h1>
-      {!supabase && <p role="alert" className="mb-4 text-red-800">{hi ? "खाता सेवा अभी उपलब्ध नहीं है।" : "Account services are currently unavailable."}</p>}
-      {error && <p role="alert" className="mb-4 text-red-800">{error}</p>}
-      {notice ? <p role="status">{notice}</p> : (
-        <form method="post" onSubmit={submit} aria-busy={busy} className="space-y-4">
+    <section className="mx-auto w-full min-w-0 max-w-[30rem] rounded-2xl bg-white p-5 text-[#17291E] sm:p-8">
+      <div className="mb-4 flex items-center gap-2 font-editorial text-xl font-bold text-[#103D28]">
+        <BookOpen size={24} strokeWidth={1.8} aria-hidden /> TeacherSathi
+      </div>
+      <h1 className="mb-5 text-balance text-3xl font-semibold leading-snug text-[#103D28] sm:text-[2.125rem]">{title}</h1>
+      {!supabase && <p role="alert" className="mb-4 rounded-lg border-l-4 border-red-700 bg-red-50 p-3 text-red-900">{hi ? "खाता सेवा अभी उपलब्ध नहीं है।" : "Account services are currently unavailable."}</p>}
+      {error && <p role="alert" className="mb-4 rounded-lg border-l-4 border-red-700 bg-red-50 p-3 text-red-900">{error}</p>}
+      {notice ? <p role="status" className="rounded-lg bg-[#E7F1DF] p-4 leading-7 text-[#103D28]">{notice}</p> : (
+        <form method="post" onSubmit={submit} aria-busy={busy} className="space-y-3.5">
           {(login || signup) && !sentTo && <>
-            {signup && <label className="block font-semibold">{hi ? "प्रोमो कोड (वैकल्पिक)" : "Promo code (optional)"}
+            {signup && <label className="block text-[0.9375rem] font-semibold">{hi ? "प्रोमो कोड (वैकल्पिक)" : "Promo code (optional)"}
               <input className={field} value={promo} onChange={event => setPromo(event.target.value)} maxLength={64} autoComplete="off" spellCheck={false} disabled={disabled} />
-              {promo.trim() && <span className="mt-1 block text-sm font-normal">{hi ? "खाता सत्यापन के बाद मान्य कोड से आजीवन शिक्षक सुविधाएँ मिलेंगी।" : "A valid code unlocks lifetime teacher access after verification. Complete signup here within 24 hours."}</span>}
+              {promo.trim() && <span className="mt-1.5 block text-sm font-normal leading-5 text-[#405C4C]">{hi ? "खाता सत्यापन के बाद मान्य कोड से आजीवन शिक्षक सुविधाएँ मिलेंगी।" : "A valid code unlocks lifetime teacher access after verification. Complete signup here within 24 hours."}</span>}
             </label>}
-            {process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED !== "false" && <button type="button" disabled={disabled} onClick={google} className={action + " border border-slate-300 hover:bg-green-50"}>{hi ? "Google से जारी रखें" : "Continue with Google"}</button>}
-            {!numeric && <p className="text-sm text-slate-600">{hi ? "नए खातों के लिए Google चुनें। ईमेल अभी केवल प्रोजेक्ट टीम के लिए उपलब्ध है।" : "New here? Choose Google. Email delivery is currently limited to the project team."}</p>}
-            <div className="flex rounded-xl bg-slate-100 p-1" role="group" aria-label={hi ? "ईमेल सत्यापन का तरीका" : "Email verification method"}>
+            {process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED !== "false" && <button type="button" disabled={disabled} onClick={google} className={action + " border border-[#103D28] bg-[#103D28] text-white hover:bg-[#1A5135]"}>{hi ? "Google से जारी रखें" : "Continue with Google"}</button>}
+            {!numeric && <p className="text-sm leading-5 text-[#485C4C]">{hi ? "नए खातों के लिए Google चुनें। ईमेल अभी केवल प्रोजेक्ट टीम के लिए उपलब्ध है।" : "New here? Choose Google. Email delivery is currently limited to the project team."}</p>}
+            <div className="grid grid-cols-2 rounded-xl bg-[#F2F4EF] p-1" role="group" aria-label={hi ? "ईमेल सत्यापन का तरीका" : "Email verification method"}>
               {[false, true].map(code => <button key={String(code)} type="button" disabled={disabled} aria-pressed={useCode === code}
-                className={action + (useCode === code ? " bg-white text-green-800 shadow-sm" : " text-slate-700")}
+                className={action + (useCode === code ? " border border-[#8EA589] bg-[#E7F1DF] text-[#103D28]" : " text-[#405C4C]")}
                 onClick={() => { setUseCode(code); setError(""); setShow(false); }}>
                 {code ? (numeric ? (hi ? "ईमेल OTP" : "Email OTP") : (hi ? "ईमेल लिंक" : "Email link")) : (hi ? "पासवर्ड" : "Password")}
               </button>)}
@@ -228,25 +230,25 @@ export default function TeacherAuthForm({ mode, onSuccess, onNavigate }: {
           </>}
           {sentTo && <>
             <p role="status" className="break-words">{hi ? `कोड के लिए ${sentTo} का इनबॉक्स और स्पैम फ़ोल्डर जाँचें। यदि लिंक मिला है, तो उसे इसी ब्राउज़र में खोलें।` : `Check ${sentTo} for your code, including the spam folder. If you receive a link, open it in this browser.`}</p>
-            <label className="block font-semibold">{hi ? "ईमेल पर मिला कोड" : "One-time code"}
+            <label className="block text-[0.9375rem] font-semibold">{hi ? "ईमेल पर मिला कोड" : "One-time code"}
               <input className={field} type="text" name="otp" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]{6,10}" maxLength={10} required disabled={disabled} />
             </label>
           </>}
-          {!reset && !sentTo && <label className="block font-semibold">{hi ? "शिक्षक का ईमेल" : "Teacher email"}
+          {!reset && !sentTo && <label className="block text-[0.9375rem] font-semibold">{hi ? "शिक्षक का ईमेल" : "Teacher email"}
             <input className={field} name="email" type="email" autoComplete="email" required disabled={disabled} />
           </label>}
-          {!forgot && !useCode && !sentTo && <label className="block font-semibold">{hi ? "पासवर्ड" : "Password"}
+          {!forgot && !useCode && !sentTo && <label className="block text-[0.9375rem] font-semibold">{hi ? "पासवर्ड" : "Password"}
             <span className="relative block">
               <input className={field + " pr-14"} name="password" type={show ? "text" : "password"} autoComplete={login ? "current-password" : "new-password"} minLength={login ? undefined : 8} required disabled={disabled} />
               <button className="absolute inset-y-0 right-0 px-4" type="button" aria-label={hi ? "पासवर्ड दिखाएँ" : "Show password"} aria-pressed={show} onClick={() => setShow(!show)}>{show ? <EyeOff size={20} /> : <Eye size={20} />}</button>
             </span>
             {!login && <span className="text-sm font-normal">{hi ? "कम से कम 8 अक्षर" : "Use at least 8 characters."}</span>}
           </label>}
-          {reset && <label className="block font-semibold">{hi ? "पासवर्ड दोहराएँ" : "Confirm password"}
+          {reset && <label className="block text-[0.9375rem] font-semibold">{hi ? "पासवर्ड दोहराएँ" : "Confirm password"}
             <input className={field} name="confirm" type="password" autoComplete="new-password" required disabled={disabled} />
           </label>}
           {login && !useCode && !sentTo && <Link onClick={onNavigate} className={link + " inline-block"} href="/forgot-password">{hi ? "पासवर्ड भूल गए?" : "Forgot password?"}</Link>}
-          <button type="submit" disabled={disabled} className={action + " bg-green-800 text-white hover:bg-green-900"}>{busy ? "…" : sentTo ? (hi ? "कोड सत्यापित करें" : "Verify code") : useCode ? (numeric ? (hi ? "ईमेल पर कोड भेजें" : "Email me a code") : (hi ? "लिंक भेजें" : "Email me a link")) : button}</button>
+          <button type="submit" disabled={disabled} className={action + " border border-[#103D28] text-[#103D28] hover:bg-[#E7F1DF]"}>{busy ? "…" : sentTo ? (hi ? "कोड सत्यापित करें" : "Verify code") : useCode ? (numeric ? (hi ? "ईमेल पर कोड भेजें" : "Email me a code") : (hi ? "लिंक भेजें" : "Email me a link")) : button}</button>
           {sentTo && <div className="flex flex-wrap justify-between gap-3 text-sm">
             <button type="button" disabled={disabled || seconds > 0} className={link + " disabled:opacity-60"} onClick={resend}>
               {hi ? "कोड फिर भेजें" : "Resend code"}{seconds > 0 && ` (${seconds}s)`}
@@ -257,19 +259,32 @@ export default function TeacherAuthForm({ mode, onSuccess, onNavigate }: {
           </div>}
         </form>
       )}
-      <div className="my-5 flex flex-wrap gap-4 text-sm">
+      <div className="my-5 flex flex-wrap justify-center gap-4 text-base">
         {reset && !notice && <Link className={link} href="/forgot-password">{hi ? "नया लिंक भेजें" : "Request another link"}</Link>}
         <Link onClick={onNavigate} className={link} href={reset && notice ? "/dashboard" : (login ? "/signup" : "/login") + next}>
           {reset && notice ? (hi ? "डैशबोर्ड खोलें" : "Open dashboard") : login ? (hi ? "शिक्षक खाता बनाएँ" : "Create a teacher account") : (hi ? "लॉग इन करें" : "Back to sign in")}
         </Link>
       </div>
-      <p className="border-t pt-4 text-sm text-slate-600">
-        {hi ? "AI से बनी सामग्री में गलतियाँ हो सकती हैं। कक्षा में उपयोग से पहले जाँचें। विद्यार्थियों की निजी जानकारी साझा न करें।" : "AI can make mistakes. Review materials before classroom use. Do not enter student information."}
+      <p className="flex gap-2 border-t border-[#DCE5D9] pt-4 text-sm leading-5 text-[#485C4C]">
+        <LockKeyhole aria-hidden size={15} className="mt-0.5 shrink-0" />
+        {hi ? "विद्यार्थियों की निजी जानकारी साझा न करें। कक्षा में उपयोग से पहले सामग्री जाँचें।" : "Keep student details private. Review materials before classroom use."}
       </p>
-      <div className="mt-3 flex gap-4 text-sm">
+      <div className="mt-3 flex justify-center gap-5 text-sm">
         <Link onClick={onNavigate} href="/terms" className={link}>{hi ? "शर्तें" : "Terms"}</Link>
         <Link onClick={onNavigate} href="/privacy" className={link}>{hi ? "गोपनीयता" : "Privacy"}</Link>
       </div>
     </section>
+  );
+}
+
+/** Shared by the four standalone screens. The login modal uses just the form. */
+export function TeacherAuthPage({ mode }: {mode: Mode}) {
+  return (
+    <div className="grid min-h-[76vh] place-items-center bg-[#FAF8F2] px-3 py-6 sm:px-6 sm:py-12">
+      <div className="grid w-full min-w-0 max-w-[30rem] overflow-hidden rounded-2xl border border-[#D3DECE] bg-white shadow-[0_10px_40px_rgba(16,61,40,0.05)] md:max-w-4xl md:grid-cols-[minmax(0,1fr)_minmax(24rem,30rem)]">
+        <div aria-hidden="true" className="h-20 bg-[#E7F1DF] bg-[url('/jungle-bg.webp')] bg-cover bg-[center_57%] md:h-auto md:bg-center" />
+        <TeacherAuthForm mode={mode} />
+      </div>
+    </div>
   );
 }

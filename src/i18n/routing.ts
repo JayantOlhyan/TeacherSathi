@@ -8,8 +8,8 @@ export const routing = defineRouting({
   // Used when no locale matches
   defaultLocale: 'en',
   
-  // Never show the locale prefix in the URL
-  localePrefix: 'never',
+  // Keep existing English URLs and make /hi links shareable.
+  localePrefix: 'as-needed',
 
   // Disable automatic browser language detection to enforce English as default
   localeDetection: false

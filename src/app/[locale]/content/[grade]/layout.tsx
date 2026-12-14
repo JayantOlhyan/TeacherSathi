@@ -6,7 +6,7 @@ export async function generateMetadata({ params }: { params: { grade: string } }
   
   return {
     title: `${gradeLabel} NCERT Content`,
-    description: `Explore complete NCERT chapter syllabus, AI lesson plans, video tutorials, and interactive learning quizzes tailored specifically for ${gradeLabel} students.`,
+    description: `Browse the ${gradeLabel} NCERT syllabus by subject and search available lesson materials in English or Hindi.`,
   };
 }
 

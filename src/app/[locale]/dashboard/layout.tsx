@@ -8,7 +8,7 @@ import DashboardAuthGuard from "@/components/dashboard/DashboardAuthGuard";
 
 export const metadata: Metadata = {
   title: "Educator Dashboard",
-  description: "Manage your Indian classrooms, generate AI lesson plans, access interactive whiteboards, and track student activity on your TeacherSathi dashboard.",
+  description: "Find lesson plans, open classroom resources and manage your classes.",
 };
 
 async function LifetimeStatus() {
@@ -28,11 +28,11 @@ export default function DashboardLayout({
 }) {
   return (
     <DashboardAuthGuard>
-      <div className="h-screen flex bg-[#F8FAF8] font-sans overflow-hidden">
+      <div className="relative flex h-dvh overflow-hidden bg-[#fcfcf9] font-sans text-[#1a211c]">
         <Sidebar />
         <div className="flex-1 flex flex-col min-w-0">
           <Header />
-          <main className="flex-1 overflow-y-auto p-8">
+          <main className="min-h-0 flex-1 overflow-y-auto px-4 pb-10 pt-2 sm:px-6 lg:px-9">
             <LifetimeStatus />
             {children}
           </main>
