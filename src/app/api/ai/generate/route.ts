@@ -1,11 +1,8 @@
+import { ruleResponse } from '@/lib/ruleResponse';
+import { profilesRepository } from '@/lib/repositories/profiles';
 import { NextResponse, type NextRequest } from 'next/server';
 import { z } from 'zod';
 import { createClient } from '@/lib/supabase/server';
-import { profilesRepository } from '@/lib/repositories/profiles';
-import { auditRepository } from '@/lib/repositories/audit';
-import { resolveCurriculumContext } from '@/lib/ai/pipeline/context';
-import { executeGeneration, AIGenerationError } from '@/lib/ai/pipeline/generator';
-import type { GenerationRequest, ProductType } from '@/lib/ai/types';
 
 const GenerateRequestBodySchema = z.object({
   product_type: z.enum([
@@ -55,22 +52,13 @@ export async function POST(request: NextRequest) {
     }
 
     // 2. Authorization / Role Check
-    let profile = null;
-    try {
-      profile = await profilesRepository.getProfileById(user.id, supabase);
-    } catch {
-      // Allow if profiles query is not populated in mock/fallback
-    }
-
-    if (profile && profile.role === 'STUDENT') {
-      return NextResponse.json(
-        { error: 'Forbidden: Students are not authorized to generate teaching materials' },
-        { status: 403 }
-      );
+    const profile = await profilesRepository.getProfileById(user.id, supabase);
+    if (!profile?.is_active || profile.role === "STUDENT") {
+      return NextResponse.json({error:"Forbidden: An active educator profile is required."}, {status:403});
     }
 
     // 3. Request Validation
-    const rawBody = await request.json();
+    const rawBody = await request.json().catch(() => null);
     const parseResult = GenerateRequestBodySchema.safeParse(rawBody);
 
     if (!parseResult.success) {
@@ -84,83 +72,10 @@ export async function POST(request: NextRequest) {
     }
 
     const body = parseResult.data;
-
-    // 4. Resolve Canonical Curriculum Context
-    const curriculum = await resolveCurriculumContext(
-      {
-        grade: body.grade,
-        grade_id: body.grade_id,
-        subject: body.subject,
-        subject_id: body.subject_id,
-        book_id: body.book_id,
-        chapter: body.chapter,
-        chapter_id: body.chapter_id,
-        chapter_number: body.chapter_number,
-        concept_id: body.concept_id,
-      },
-      supabase
-    );
-
-    // 5. Construct Generation Request
-    const genReq: GenerationRequest = {
-      product_type: body.product_type as ProductType,
-      curriculum,
-      difficulty: body.difficulty,
-      language: body.language,
-      teacher_instructions: body.teacher_instructions,
-      quantity: body.quantity,
-      duration_mins: body.duration_mins,
-      total_marks: body.total_marks,
-      slide_count: body.slide_count,
-      idempotency_key: body.idempotency_key,
-    };
-
-    // 6. Execute Generation Pipeline
-    const schoolId = profile?.school_id || null;
-    const result = await executeGeneration(genReq, user.id, schoolId, supabase);
-
-    // 7. Audit Logging
-    try {
-      await auditRepository.logAction(
-        'AI_GENERATE_RESOURCE',
-        'RESOURCE',
-        result.resource_id || result.telemetry.generation_id,
-        {
-          product_type: body.product_type,
-          provider: result.telemetry.provider,
-          latency_ms: result.telemetry.latency_ms,
-        },
-        user.id,
-        request.headers.get('x-forwarded-for') || null,
-        request.headers.get('user-agent') || null,
-        supabase
-      );
-    } catch {
-      // Non-blocking audit
-    }
-
-    return NextResponse.json(result, { status: 200 });
-  } catch (err: unknown) {
-    if (err instanceof AIGenerationError) {
-      const statusMap: Record<string, number> = {
-        RATE_LIMITED: 429,
-        QUOTA_EXCEEDED: 429,
-        INVALID_REQUEST: 400,
-        VALIDATION_FAILED: 422,
-        CURRICULUM_NOT_FOUND: 404,
-      };
-      const status = statusMap[err.code] || 500;
-      return NextResponse.json(
-        {
-          error: err.message,
-          code: err.code,
-          details: err.details,
-        },
-        { status }
-      );
-    }
-
-    const message = err instanceof Error ? err.message : 'Internal generation engine error';
-    return NextResponse.json({ error: message }, { status: 500 });
+    const prompt = body.product_type === "saathi-genie" ? body.teacher_instructions ?? ""
+      : body.product_type === "teaching-activity" ? "activity" : body.product_type.replaceAll("-", " ");
+    return NextResponse.json(ruleResponse({...body, prompt}));
+  } catch {
+    return NextResponse.json({error:"Unable to load classroom resources."}, {status:500});
   }
 }

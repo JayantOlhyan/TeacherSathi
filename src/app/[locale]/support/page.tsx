@@ -79,8 +79,8 @@ export default function SupportPage() {
       a: "Yes! Every chapter hub page includes a green 'Download Full Pack' button which compiles the summary, solutions, and maps into a print-ready PDF." 
     },
     { 
-      q: "How does the Saathi Genie Chat work?", 
-      a: "Saathi Genie is your AI-powered teaching assistant. Click the 'Ask Saathi Genie' button in the dashboard to open a sidebar helper for planning tips or quick doubt resolution." 
+      q: "How does the guided assistant work?", 
+      a: "Open Assistant and choose a class, subject and chapter. Fixed rules match the task to available quizzes, worksheets and teaching materials." 
     }
   ];
 

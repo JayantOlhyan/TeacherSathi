@@ -213,16 +213,16 @@ export default function ContactSupportPage() {
             <div className="bg-brand text-white rounded-2xl p-6 sm:p-8 shadow-sm space-y-4">
               <div className="flex items-center gap-2">
                 <MessageSquare className="w-5 h-5 text-emerald-400" />
-                <h3 className="font-bold text-base">Saathi Genie</h3>
+                <h3 className="font-bold text-base">Guided assistant</h3>
               </div>
               <p className="text-xs text-white/80 leading-relaxed">
-                Did you know? You can ask Saathi Genie inside your dashboard workspace for immediate planning tips, curriculum assistance, and clicking pair solutions without waiting for email support.
+                Choose a class, chapter and task to find available teaching materials.
               </p>
               <Link
-                href="/dashboard"
+                href="/assistant"
                 className="inline-block text-xs font-bold text-emerald-300 hover:text-emerald-200 hover:underline pt-1"
               >
-                Go to Dashboard workspace &rarr;
+                Open assistant &rarr;
               </Link>
             </div>
 

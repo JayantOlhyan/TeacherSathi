@@ -25,7 +25,7 @@ export async function GET() {
         {
           status: 'NOT_READY',
           reason: 'Database connectivity degraded',
-          
+
           timestamp: new Date().toISOString(),
         },
         { status: 503 }
@@ -34,7 +34,7 @@ export async function GET() {
 
     return NextResponse.json(
       {
-        status: 'NOT_READY',
+        status: 'READY',
         timestamp: new Date().toISOString(),
         database: 'CONNECTED',
       },
@@ -50,7 +50,7 @@ export async function GET() {
       {
         status: 'NOT_READY',
         reason: 'Database exception occurred',
-        
+
         timestamp: new Date().toISOString(),
       },
       { status: 503 }

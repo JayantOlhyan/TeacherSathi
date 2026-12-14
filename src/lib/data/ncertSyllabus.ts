@@ -207,9 +207,9 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
         "descEn": "Surdas's affectionate verses depicting child Krishna's sweet explanation to Yashoda.",
         "descHi": "बाल कृष्ण द्वारा यशोदा माता के समक्ष माखन चोरी पर दी गई मधुर सफाई के सूरदास के पद।"
       },
-      {"id": 10, "en": "परीक्षा (कविता)", "hi": "परीक्षा (कविता)",
-        "descEn": "Reflective poem assessing the real tests of character and perseverance in life.",
-        "descHi": "जीवन के संघर्षों, धैर्य और वास्तविक योग्यता को परखने वाली कविता।"
+      {"id": 10, "en": "परीक्षा (कहानी)", "hi": "परीक्षा (कहानी)",
+        "descEn": "Premchand’s story about choosing a minister through a test of compassion and character.",
+        "descHi": "प्रेमचंद की कहानी में दीवान चुनने के लिए दया और चरित्र की परीक्षा होती है।"
       },
       {"id": 11, "en": "चेतक की वीरता (कविता)", "hi": "चेतक की वीरता (कविता)",
         "descEn": "Shyam Narayan Pandey's heroic ballad honoring Maharana Pratap's loyal steed Chetak.",

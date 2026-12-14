@@ -44,6 +44,7 @@ describe('AI Generation Security & Authorization Tests', () => {
             single: vi.fn().mockResolvedValue({
               data: {
                 id: 'student-user-1',
+                is_active: true,
                 role: 'STUDENT',
                 school_id: 'school-1',
               },
@@ -90,6 +91,7 @@ describe('AI Generation Security & Authorization Tests', () => {
             single: vi.fn().mockResolvedValue({
               data: {
                 id: 'teacher-user-1',
+                is_active: true,
                 role: 'TEACHER',
                 school_id: 'school-1',
               },
@@ -123,6 +125,7 @@ describe('AI Generation Security & Authorization Tests', () => {
 
     // Verify sensitive keys are NOT in the response
     const stringified = JSON.stringify(json);
+    expect(json.mode).toBe('rules');
     expect(stringified).not.toContain('GEMINI_API_KEY');
     expect(stringified).not.toContain('ANTHROPIC_API_KEY');
     expect(stringified).not.toContain('SUPABASE_SERVICE_ROLE_KEY');

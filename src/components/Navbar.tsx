@@ -263,6 +263,7 @@ export default function Navbar() {
                     <Link href="/dashboard" className={`relative py-1.5 transition-colors ${pathname === "/dashboard" ? "text-brand font-black after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-brand after:scale-x-100" : "text-ink-2 hover:text-brand after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-brand after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-200"}`}>{t("dashboard")}</Link>
                     <Link href="/content/class-8" className={`relative py-1.5 transition-colors ${pathname?.includes("/content") ? "text-brand font-black after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-brand after:scale-x-100" : "text-ink-2 hover:text-brand after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-brand after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-200"}`}>{t("content_library")}</Link>
                     <Link href="/dashboard/classes" className={`relative py-1.5 transition-colors ${pathname === "/dashboard/classes" ? "text-brand font-black after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-brand after:scale-x-100" : "text-ink-2 hover:text-brand after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-brand after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-200"}`}>{t("my_classes")}</Link>
+                    <Link href="/assistant" className={`relative py-1.5 transition-colors ${pathname === "/assistant" ? "text-brand font-black after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-brand after:scale-x-100" : "text-ink-2 hover:text-brand after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-brand after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-200"}`}>Assistant</Link>
                     <Link href="/dashboard/reports" className={`relative py-1.5 transition-colors ${pathname === "/dashboard/reports" ? "text-brand font-black after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-brand after:scale-x-100" : "text-ink-2 hover:text-brand after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-brand after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-200"}`}>{t("reports")}</Link>
                   </>
                 ) : (
@@ -271,7 +272,7 @@ export default function Navbar() {
                     <Link href="/#features" className="relative py-1.5 text-ink-2 hover:text-brand transition-all">Features</Link>
                     <Link href="/#how-it-works" className="relative py-1.5 text-ink-2 hover:text-brand transition-all">How It Works</Link>
                     <Link href="/#resources" className="relative py-1.5 text-ink-2 hover:text-brand transition-all">Resources</Link>
-                    <Link href="/#teacher-tested" className="relative py-1.5 text-ink-2 hover:text-brand transition-all">Teacher Tested</Link>
+                    <Link href="/assistant" className="relative py-1.5 text-ink-2 hover:text-brand transition-all">Assistant</Link>
                     <Link href="/#about" className="relative py-1.5 text-ink-2 hover:text-brand transition-all">About Us</Link>
                     <Link href="/pricing" className={`relative py-1.5 transition-colors ${pathname === "/pricing" ? "text-brand font-black" : "text-ink-2 hover:text-brand"}`}>Pricing</Link>
                   </>
@@ -468,6 +469,7 @@ export default function Navbar() {
                   <Link href="/dashboard" className="block min-h-[48px] px-4 py-3 rounded-xl text-ink-2 hover:bg-brand/5 hover:text-brand font-bold transition-colors flex items-center">{t("dashboard")}</Link>
                   <Link href="/content/class-8" className="block min-h-[48px] px-4 py-3 rounded-xl text-ink-2 hover:bg-brand/5 hover:text-brand font-bold transition-colors flex items-center">{t("content_library")}</Link>
                   <Link href="/dashboard/classes" className="block min-h-[48px] px-4 py-3 rounded-xl text-ink-2 hover:bg-brand/5 hover:text-brand font-bold transition-colors flex items-center">{t("my_classes")}</Link>
+                  <Link href="/assistant" className="block min-h-[48px] px-4 py-3 rounded-xl text-ink-2 hover:bg-brand/5 hover:text-brand font-bold transition-colors flex items-center">Assistant</Link>
                   <Link href="/dashboard/reports" className="block min-h-[48px] px-4 py-3 rounded-xl text-ink-2 hover:bg-brand/5 hover:text-brand font-bold transition-colors flex items-center">{t("reports")}</Link>
                   <div className="border-t border-line my-2 pt-2">
                     <button 
@@ -495,6 +497,7 @@ export default function Navbar() {
                 </>
               ) : (
                 <>
+                  <Link href="/assistant" className="block min-h-[48px] px-4 py-3 rounded-xl text-ink-2 hover:bg-brand/5 hover:text-brand font-bold transition-colors flex items-center">Assistant</Link>
                   <Link href="/#features" className="block min-h-[48px] px-4 py-3 rounded-xl text-ink-2 hover:bg-brand/5 hover:text-brand font-bold transition-colors flex items-center">{t("features")}</Link>
                   <Link href="/pricing" className="block min-h-[48px] px-4 py-3 rounded-xl text-ink-2 hover:bg-brand/5 hover:text-brand font-bold transition-colors flex items-center">{t("pricing")}</Link>
                   <Link href="/#mission" className="block min-h-[48px] px-4 py-3 rounded-xl text-ink-2 hover:bg-brand/5 hover:text-brand font-bold transition-colors flex items-center">{t("mission")}</Link>

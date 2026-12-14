@@ -1,10 +1,8 @@
+import { ruleResponse } from '@/lib/ruleResponse';
+import { profilesRepository } from '@/lib/repositories/profiles';
 import { NextResponse, type NextRequest } from 'next/server';
 import { z } from 'zod';
 import { createClient } from '@/lib/supabase/server';
-import { resolveCurriculumContext } from '@/lib/ai/pipeline/context';
-import { executeGeneration, AIGenerationError } from '@/lib/ai/pipeline/generator';
-import type { GenerationRequest } from '@/lib/ai/types';
-import type { SaathiGenieResponse } from '@/lib/ai/schemas';
 
 const GenieRequestBodySchema = z.object({
   prompt: z.string().min(2).max(1000),
@@ -24,10 +22,13 @@ export async function POST(request: NextRequest) {
       data: { user },
     } = await supabase.auth.getUser();
 
-    // In local dev/offline testing, fallback to mock teacher user if no active session
-    const userId = user?.id || 'offline-teacher-id';
+    if (!user) return NextResponse.json({error:"Authentication required"}, {status:401});
+    const profile = await profilesRepository.getProfileById(user.id, supabase);
+    if (!profile?.is_active || profile.role === "STUDENT") {
+      return NextResponse.json({error:"Forbidden: An active educator profile is required."}, {status:403});
+    }
 
-    const rawBody = await request.json();
+    const rawBody = await request.json().catch(() => null);
     const parseResult = GenieRequestBodySchema.safeParse(rawBody);
 
     if (!parseResult.success) {
@@ -38,44 +39,8 @@ export async function POST(request: NextRequest) {
     }
 
     const body = parseResult.data;
-
-    // 2. Resolve Curriculum Context
-    const curriculum = await resolveCurriculumContext(
-      {
-        grade: body.grade || 'Class 10',
-        subject: body.subject || 'Science',
-        chapter: body.chapter,
-        chapter_id: body.chapter_id,
-      },
-      supabase
-    );
-
-    // 3. Construct Request
-    const genReq: GenerationRequest = {
-      product_type: 'saathi-genie',
-      curriculum,
-      language: body.language,
-      teacher_instructions: body.prompt,
-    };
-
-    const result = await executeGeneration<SaathiGenieResponse>(genReq, userId, null, supabase);
-
-    return NextResponse.json({
-      success: true,
-      answer: result.data.pedagogical_answer,
-      actionable_steps: result.data.actionable_steps,
-      curriculum_reference: result.data.curriculum_reference,
-      quick_followups: result.data.quick_followups,
-      telemetry: result.telemetry,
-    });
-  } catch (err: unknown) {
-    if (err instanceof AIGenerationError) {
-      return NextResponse.json(
-        { error: err.message, code: err.code },
-        { status: err.code === 'RATE_LIMITED' ? 429 : 400 }
-      );
-    }
-    const message = err instanceof Error ? err.message : 'Internal Genie error';
-    return NextResponse.json({ error: message }, { status: 500 });
+    return NextResponse.json(ruleResponse(body));
+  } catch {
+    return NextResponse.json({error:"Unable to load classroom resources."}, {status:500});
   }
 }

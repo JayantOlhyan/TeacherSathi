@@ -10,9 +10,9 @@ export async function GET(request: Request) {
 
   const dependencies: Record<string, { status: 'HEALTHY' | 'DEGRADED' | 'DOWN'; latencyMs?: number; message?: string }> = {
     database: { status: 'HEALTHY' },
-    storage: { status: 'HEALTHY' },
-    aiProvider: { status: 'HEALTHY' },
-    queue: { status: 'HEALTHY' },
+
+    aiProvider: { status: 'HEALTHY', message: 'Local rules only. External generation disabled.' },
+
   };
 
   // 1. Check database connectivity
@@ -40,18 +40,6 @@ export async function GET(request: Request) {
         message: "Database check failed",
       };
     }
-  }
-
-  // 2. Check AI provider readiness
-  const aiProvider = process.env.AI_PROVIDER || 'mock';
-  if (aiProvider === 'mock') {
-    dependencies.aiProvider = {status: 'DEGRADED', message: 'Mock provider'};
-  } else if (aiProvider === 'gemini' && !process.env.GEMINI_API_KEY) {
-    dependencies.aiProvider = { status: 'DOWN', message: 'GEMINI_API_KEY is not configured' };
-  } else if (aiProvider === 'anthropic' && !process.env.ANTHROPIC_API_KEY) {
-    dependencies.aiProvider = { status: 'DOWN', message: 'ANTHROPIC_API_KEY is not configured' };
-  } else {
-    dependencies.aiProvider = { status: 'HEALTHY' };
   }
 
   // Determine overall status

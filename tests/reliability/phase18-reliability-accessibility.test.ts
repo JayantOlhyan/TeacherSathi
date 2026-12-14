@@ -196,14 +196,17 @@ describe('Phase 18 — Reliability, Accessibility & Exhibition Polish', () => {
       expect(isSaving).toBe(false);
     });
 
-    it('verifies disabled attributes on create page buttons', () => {
-      const createPagePath = path.resolve(process.cwd(), 'src/app/[locale]/dashboard/create/page.tsx');
-      const content = fs.readFileSync(createPagePath, 'utf8');
-
-      expect(content).toContain('disabled={isGenerating}');
-      expect(content).toContain('disabled={isSaving}');
-      expect(content).toContain('Preparing Draft...');
-      expect(content).toContain('Saving...');
+    it('uses repeatable local lookups without duplicate writes on the create page', async () => {
+      const page = fs.readFileSync(path.resolve(process.cwd(), 'src/app/[locale]/dashboard/create/page.tsx'), 'utf8');
+      expect(page).toContain('<GuidedAssistant');
+      const { getGuidance } = await import('../../src/lib/guidance');
+      const input = {grade:'class-6', subject:'mathematics', chapter:'chapter-1', prompt:'worksheet worksheet'};
+      const first = getGuidance(input);
+      expect(first.links).toHaveLength(1);
+      expect(getGuidance(input)).toEqual(first);
+      const form = fs.readFileSync(path.resolve(process.cwd(), 'src/components/GuidedAssistant.tsx'), 'utf8');
+      expect(form).toContain('event.preventDefault()');
+      expect(form).not.toContain('fetch(');
     });
   });
 

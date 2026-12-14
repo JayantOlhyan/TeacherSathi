@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect } from "react";
 import { Link } from "@/i18n/routing";
 import { 
   Bell, 
@@ -9,8 +9,6 @@ import {
   MessageSquare, 
   Users, 
   X, 
-  Send, 
-  Loader2, 
   ArrowRight, 
   Sparkles,
   FileText,
@@ -30,22 +28,12 @@ import { useTeachingContext } from "@/lib/context/teachingContext";
 
 export default function DashboardPage() {
   // Overlays & Stateful Dialogs
-  const [isGenieChatOpen, setIsGenieChatOpen] = useState(false);
   const [isAttentionBellActive, setIsAttentionBellActive] = useState(false);
   const [isUserGuideOpen, setIsUserGuideOpen] = useState(false);
   const [isQRModalOpen, setIsQRModalOpen] = useState(false);
   const [activeSession, setActiveSession] = useState<{ sessionId?: string; durationMins: number; className: string } | null>(null);
   const [teacherName, setTeacherName] = useState("Teacher");
   
-  // Genie Chat Logic State
-  const [chatMessage, setChatMessage] = useState("");
-  const [isGenieThinking, setIsGenieThinking] = useState(false);
-  const [messages, setMessages] = useState([
-    { id: 1, text: "नमस्ते! I am Saathi Genie 🧞‍♂️. Ask me anything about NCERT chapters, early literacy, lesson planning, or live student clickers!", sender: "genie" }
-  ]);
-
-  const messagesEndRef = useRef<HTMLDivElement>(null);
-
   const { context: teachingCtx } = useTeachingContext();
 
   const [classesList, setClassesList] = useState([
@@ -173,13 +161,6 @@ export default function DashboardPage() {
     }
   }, []);
 
-  // Scroll chat to bottom on updates
-  useEffect(() => {
-    if (messagesEndRef.current) {
-      messagesEndRef.current.scrollIntoView({ behavior: "smooth" });
-    }
-  }, [messages, isGenieThinking]);
-
   // Self-closing timer for Attention Bell overlay
   useEffect(() => {
     if (isAttentionBellActive) {
@@ -210,55 +191,6 @@ export default function DashboardPage() {
       });
     } catch {
       // AudioContext fallback
-    }
-  };
-
-  const handleGenieSubmit = async (e?: React.FormEvent, textOverride?: string) => {
-    e?.preventDefault();
-    const query = textOverride || chatMessage;
-    if (!query.trim()) return;
-
-    const userMsg = { id: messages.length + 1, text: query, sender: "user" };
-    setMessages(prev => [...prev, userMsg]);
-    setChatMessage("");
-    setIsGenieThinking(true);
-
-    try {
-      const res = await fetch("/api/ai/genie", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          prompt: query,
-          grade: "Class 8",
-          subject: "Science",
-          chapter: "Force and Pressure"
-        }),
-      });
-
-      if (!res.ok) {
-        throw new Error(`Genie error (${res.status})`);
-      }
-
-      const data = await res.json();
-      let responseText = data.answer || "Here is a pedagogical recommendation for your class.";
-      if (data.actionable_steps && data.actionable_steps.length > 0) {
-        responseText += "\n\n**Actionable Steps:**\n" + data.actionable_steps.map((s: string) => `• ${s}`).join("\n");
-      }
-      if (data.quick_followups && data.quick_followups.length > 0) {
-        responseText += "\n\n*Suggested Follow-up:* " + data.quick_followups[0];
-      }
-
-      const genieMsg = { id: messages.length + 2, text: responseText, sender: "genie" };
-      setMessages(prev => [...prev, genieMsg]);
-    } catch {
-      const fallbackMsg = {
-        id: messages.length + 2,
-        text: "I could not reach the Saathi Genie AI engine right now. Please verify your connection or AI provider configuration.",
-        sender: "genie"
-      };
-      setMessages(prev => [...prev, fallbackMsg]);
-    } finally {
-      setIsGenieThinking(false);
     }
   };
 
@@ -362,19 +294,19 @@ export default function DashboardPage() {
         <div className="space-y-1">
           <h2 className="text-base font-extrabold text-gray-800 flex items-center gap-2">
             <Lightbulb className="w-5 h-5 text-amber-500 shrink-0" />
-            Got a Lesson Question or Need an Activity Idea?
+            Find teaching materials for your next lesson
           </h2>
           <p className="text-gray-500 text-xs font-medium">
-            Saathi Genie is ready to help you construct immediate 5-minute activities, recap questions, or classroom discussion sparks.
+            Use the guided assistant to explore available classroom resources.
           </p>
         </div>
-        <button 
-          onClick={() => setIsGenieChatOpen(true)}
+        <Link
+          href="/assistant"
           className="bg-[#0F5B38] hover:bg-[#0C4B2E] text-white font-bold px-5 py-2.5 rounded-xl transition-all active:scale-95 text-xs shadow-sm cursor-pointer flex items-center gap-2 shrink-0"
         >
           <MessageSquare className="w-4 h-4" />
-          Ask Saathi Genie
-        </button>
+          Open assistant
+        </Link>
       </div>
 
       {/* Quick Actions Toolbar */}
@@ -754,94 +686,6 @@ export default function DashboardPage() {
           </h2>
           <p className="text-white/80 mt-8 text-sm font-semibold tracking-wider uppercase">Attention Alarm Active • Closing in 2s</p>
         </div>
-      )}
-
-      {/* Ask Saathi Genie Slide-in Drawer */}
-      {isGenieChatOpen && (
-        <>
-          <div 
-            onClick={() => setIsGenieChatOpen(false)} 
-            className="fixed inset-0 bg-black/40 backdrop-blur-xs z-40 transition-opacity"
-          />
-          <div className="fixed right-0 top-0 h-screen w-96 bg-white shadow-2xl z-50 border-l border-gray-150 p-6 flex flex-col justify-between animate-slideLeft text-sm text-gray-700">
-            <div>
-              <div className="flex items-center justify-between border-b border-gray-100 pb-4 mb-4">
-                <div className="flex items-center gap-2">
-                  <div className="w-9 h-9 bg-green-50 border border-green-100 rounded-lg flex items-center justify-center text-xl">🧞‍♂️</div>
-                  <div>
-                    <h3 className="font-extrabold text-gray-800 leading-tight">Saathi Genie</h3>
-                    <p className="text-[10px] text-gray-400 font-bold uppercase mt-0.5 tracking-wider">Aapka Teaching AI</p>
-                  </div>
-                </div>
-                <button 
-                  onClick={() => setIsGenieChatOpen(false)}
-                  className="p-1 text-gray-450 hover:text-gray-650 hover:bg-gray-100 rounded-lg transition-colors cursor-pointer"
-                >
-                  <X className="w-5 h-5" />
-                </button>
-              </div>
-
-              <div className="space-y-4 max-h-[calc(100vh-280px)] overflow-y-auto pr-1 mb-4 flex flex-col">
-                {messages.map(msg => (
-                  <div 
-                    key={msg.id}
-                    className={`max-w-[85%] p-3 rounded-2xl text-xs leading-relaxed ${
-                      msg.sender === "genie"
-                        ? "bg-green-50/50 text-gray-850 border border-green-100 self-start"
-                        : "bg-[#14532D] text-white self-end font-semibold shadow-xs"
-                    }`}
-                  >
-                    {msg.text.split("\n").map((line, k) => (
-                      <p key={k} className={k > 0 ? "mt-1.5" : ""}>{line}</p>
-                    ))}
-                  </div>
-                ))}
-
-                {isGenieThinking && (
-                  <div className="bg-green-50/50 text-gray-600 border border-green-100 max-w-[80%] p-3 rounded-2xl text-xs self-start flex items-center gap-1.5 font-bold">
-                    <Loader2 className="w-3.5 h-3.5 animate-spin text-green-700" />
-                    Thinking...
-                  </div>
-                )}
-                <div ref={messagesEndRef} />
-              </div>
-            </div>
-
-            <div className="space-y-3 pt-4 border-t border-gray-100">
-              <div className="flex flex-wrap gap-1.5">
-                {[
-                  { label: "Recap activity Ch 10", q: "Give me a 5-min recap activity for Ch 10" },
-                  { label: "Easy Physics MCQ", q: "Create an easy physics question for Class 10" },
-                  { label: "How to pair clickers?", q: "How do I use student clickers?" },
-                ].map((chip, idx) => (
-                  <button
-                    key={idx}
-                    onClick={() => handleGenieSubmit(undefined, chip.q)}
-                    className="text-[10px] font-bold bg-gray-50 border border-gray-200 text-gray-600 hover:bg-green-50 hover:text-green-800 hover:border-green-200 px-2.5 py-1 rounded-lg transition-all cursor-pointer"
-                  >
-                    {chip.label}
-                  </button>
-                ))}
-              </div>
-
-              <form onSubmit={(e) => handleGenieSubmit(e)} className="flex gap-2">
-                <input 
-                  type="text" 
-                  value={chatMessage}
-                  onChange={(e) => setChatMessage(e.target.value)}
-                  placeholder="Ask Genie a question..."
-                  className="flex-1 px-4 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-green-500/20 focus:border-green-500 text-xs font-semibold"
-                />
-                <button 
-                  type="submit"
-                  className="bg-[#14532D] hover:bg-green-800 text-white p-2.5 rounded-xl flex items-center justify-center shadow-md cursor-pointer transition-colors active:scale-95"
-                >
-                  <Send className="w-4 h-4" />
-                </button>
-              </form>
-            </div>
-          </div>
-        </>
       )}
 
       {/* User Guide Modal Dialog */}
