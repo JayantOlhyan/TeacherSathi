@@ -4,7 +4,7 @@ import re
 
 def render():
     files=sorted((Path(__file__).resolve().parents[2]/"supabase/migrations").glob("*.sql"))
-    assert len(files)==13, "Review new migrations before generating an empty-project bootstrap"
+    assert len(files)==14, "Review new migrations before generating an empty-project bootstrap"
     text="\n".join(f.read_text() for f in files)
     # Fresh types can contain all labels immediately. PostgreSQL otherwise needs
     # a commit before using labels added by ALTER TYPE in a later policy.
@@ -33,7 +33,7 @@ END $$;
 GRANT SELECT (id) ON public.schools TO anon, authenticated;
 GRANT SELECT ON public.profiles TO authenticated;
 DO $$ BEGIN
-  IF (SELECT count(*) FROM pg_tables WHERE schemaname='public') <> 62
+  IF (SELECT count(*) FROM pg_tables WHERE schemaname='public') <> 63
      OR EXISTS (SELECT FROM pg_tables WHERE schemaname='public' AND NOT rowsecurity)
   THEN RAISE EXCEPTION 'Incomplete schema or row policies'; END IF;
 END $$;

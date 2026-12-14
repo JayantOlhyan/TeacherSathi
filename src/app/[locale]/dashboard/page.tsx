@@ -27,6 +27,10 @@ import ClassroomControlPanel from "@/components/classroom/ClassroomControlPanel"
 import { useTeachingContext } from "@/lib/context/teachingContext";
 
 export default function DashboardPage() {
+  const [promoFailed, setPromoFailed] = useState(false);
+  useEffect(() => {
+    setPromoFailed(new URLSearchParams(window.location.search).get("promo") === "unavailable");
+  }, []);
   // Overlays & Stateful Dialogs
   const [isAttentionBellActive, setIsAttentionBellActive] = useState(false);
   const [isUserGuideOpen, setIsUserGuideOpen] = useState(false);
@@ -197,6 +201,9 @@ export default function DashboardPage() {
   return (
     <div className="max-w-7xl mx-auto space-y-8 pb-16 relative">
       
+      {promoFailed && <p role="alert" className="rounded-xl bg-amber-50 p-4 text-amber-950">
+        We couldn’t confirm your lifetime access. Sign in through the same signup browser or <Link href="/support/contact" className="underline">contact support</Link>.
+      </p>}
       {/* Smart Classroom Session Header Bar */}
       {activeSession && (
         <ClassroomSessionHeader

@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
-import { teacherDestination } from "@/lib/teacherAuthDestination";
+import { finishTeacherSignup } from "@/lib/finishTeacherSignup";
 
 export const dynamic = "force-dynamic";
 
@@ -23,7 +23,7 @@ export async function GET(request: NextRequest) {
     if (!client) return redirect(failure);
     const { data, error } = await client.auth.exchangeCodeForSession(code);
     if (error || !data.session || !data.user) return redirect(failure);
-    return redirect(recovery ? "/reset-password" : teacherDestination(params.get("redirectTo")));
+    return recovery ? redirect("/reset-password") : await finishTeacherSignup(request,client);
   } catch {
     return redirect(failure);
   }

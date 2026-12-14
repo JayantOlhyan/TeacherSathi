@@ -31,7 +31,7 @@ export async function POST(request: NextRequest) {
 
     // 2. Billing Entitlement Check (Section 39)
     if (userProfile.school_id && userProfile.role !== 'SUPERADMIN') {
-      const canGenerate = await entitlementEngine.canUseFeature(userProfile.school_id, 'ai_remediation');
+      const canGenerate = await entitlementEngine.canUseFeature(userProfile.school_id, 'ai_remediation', supabase);
       if (!canGenerate) {
         return NextResponse.json(
           {

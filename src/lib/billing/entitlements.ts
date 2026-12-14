@@ -1,3 +1,4 @@
+import { hasTeacherLifetime, teacherFeatures } from './teacherLifetime';
 import { SupabaseClient } from '@supabase/supabase-js';
 import { supabase as defaultClient } from '../supabase/client';
 import { billingRepository } from '../repositories/billing';
@@ -90,8 +91,12 @@ export const entitlementEngine = {
   async canUseFeature(
     schoolId: string,
     featureKey: keyof PlanFeatureFlags,
-    client: SupabaseClient = defaultClient
+    client?: SupabaseClient
   ): Promise<boolean> {
+    // An explicit request-scoped client is required for individual benefits.
+    if (client && teacherFeatures.has(String(featureKey)) && await hasTeacherLifetime(client)) {
+      return true;
+    }
     const profile = await this.getSchoolEntitlements(schoolId, client);
 
     // Expired or cancelled past period end: block premium features

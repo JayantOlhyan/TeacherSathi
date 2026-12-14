@@ -68,7 +68,7 @@ export async function GET(
     // 4. Billing Entitlement Check (Section 39)
     const schoolId = classRecord.school_id || userProfile.school_id;
     if (schoolId && userProfile.role !== 'SUPERADMIN') {
-      const canAccess = await entitlementEngine.canUseFeature(schoolId, 'diagnostic_analytics');
+      const canAccess = await entitlementEngine.canUseFeature(schoolId, 'diagnostic_analytics', supabase);
       if (!canAccess) {
         return NextResponse.json(
           {
