@@ -9,6 +9,7 @@ import { getGuidance } from "@/lib/guidance";
 const hindi: Record<string, string> = {
   Mathematics: "गणित", Science: "विज्ञान", English: "अंग्रेज़ी", Hindi: "हिंदी", "Social Science": "सामाजिक विज्ञान",
 };
+const grades = Object.keys(NCERT_SYLLABUS).sort((a, b) => a.localeCompare(b, "en", {numeric: true}));
 const slug = (label: string) => label.toLowerCase().replace(/\s+/g, "-");
 const field = "mt-2 block min-h-12 w-full min-w-0 rounded-lg border border-[#afc3b0] bg-white px-3 text-base font-normal text-[#133f29] hover:border-[#20462c]";
 
@@ -26,7 +27,7 @@ export default function ChapterPicker({hi}: {hi:boolean}) {
         <fieldset className="min-w-0">
           <legend className="mb-2">{hi ? "कक्षा" : "Class"}</legend>
           <div className="grid grid-cols-5 gap-2">
-            {Object.keys(NCERT_SYLLABUS).map(name => <button type="button" key={name}
+            {grades.map(name => <button type="button" key={name}
               aria-label={hi ? name.replace("Class","कक्षा") : name}
               aria-pressed={grade === name}
               className={"min-h-11 rounded-lg border text-lg "+(grade === name ? "border-[#FBBF24] bg-[#FBBF24] text-[#1A2E20]" : "border-white/35 bg-white/5 hover:bg-white/15")}
@@ -59,7 +60,6 @@ export default function ChapterPicker({hi}: {hi:boolean}) {
       </div>
       <div aria-live="polite" className="mt-3 flex min-h-11 flex-wrap items-center gap-x-4 text-[15px]">
         {links.length ? <>
-
           {links.map(({label,href}) => <Link key={href} href={href} prefetch={false}
             className="inline-flex min-h-11 items-center font-semibold underline decoration-white/40 underline-offset-4 hover:decoration-[#FBBF24]">{label}</Link>)}
         </> : <span>{hi ? "इस अध्याय के लिए अभी पाठ योजना या प्रश्नोत्तरी उपलब्ध नहीं है।" : "This chapter does not have a lesson plan or quiz yet."}</span>}
