@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Sequence a reflex arc and distinguish a rapid nervous response from hormonal coordination.",
+    "revision": [
+      "Receptors detect changes in the environment.",
+      "Sensory neurons carry signals towards the central nervous system.",
+      "Motor neurons carry commands to effectors such as muscles.",
+      "Hormones travel through blood to target tissues, while plant hormones can regulate growth."
+    ],
+    "misconception": "A reflex can begin through a spinal circuit before conscious awareness. Information still reaches the brain.",
+    "activity": "Draw five boxes labelled receptor, sensory neuron, spinal cord, motor neuron and muscle. Add directional arrows and predict the effect of removing the motor link in this diagram.",
+    "example": "Why can a hand withdraw from a hot object before a person consciously feels pain?",
+    "steps": [
+      "Skin receptors detect the stimulus and sensory neurons carry impulses to the spinal cord.",
+      "Relay neurons pass the signal to motor neurons, which activate the arm muscles.",
+      "The hand withdraws through this short circuit while signals also travel to the brain for conscious perception."
+    ],
+    "exit": "If a receptor detects a stimulus but the motor signal cannot reach the muscle, which part of the reflex fails?",
+    "answer": "The muscle fails to contract in response to that signal, so the withdrawal movement fails."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Distinguish a stimulus from a response using sunlight and a young shoot.",
+      "solution": "Light arriving mainly from one side is the stimulus. Growth of the shoot towards that light is the response.",
+      "rubric": [
+        "Light arriving mainly from one side is the stimulus",
+        "Growth of the shoot towards that light is the response"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Give the functions of the dendrites and axon of a typical neuron.",
+      "solution": "Dendrites receive incoming signals and convey them towards the cell body. The axon carries impulses away from the cell body to its terminals.",
+      "rubric": [
+        "Dendrites receive incoming signals and convey them towards the cell body",
+        "The axon carries impulses away from the cell body to its terminals"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "What is a synapse and how is a signal passed across a typical chemical synapse?",
+      "solution": "A synapse is a junction between a neuron and another cell. A chemical messenger crosses the gap and binds to receptors on the receiving cell.",
+      "rubric": [
+        "A synapse is a junction between a neuron and another cell",
+        "A chemical messenger crosses the gap and binds to receptors on the receiving cell"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Distinguish a receptor from an effector using a familiar example.",
+      "solution": "A receptor detects a change, as light receptors in the eye detect light. An effector produces a response, as iris muscles alter pupil size.",
+      "rubric": [
+        "A receptor detects a change, as light receptors in the eye detect light",
+        "An effector produces a response, as iris muscles alter pupil size"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Why is a withdrawal reflex useful?",
+      "solution": "It produces a rapid, automatic movement away from a harmful stimulus. The short response time can reduce tissue damage.",
+      "rubric": [
+        "It produces a rapid, automatic movement away from a harmful stimulus",
+        "The short response time can reduce tissue damage"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Which part of the brain helps a cyclist remain balanced? Give another function of that part.",
+      "solution": "The cerebellum helps maintain balance and posture. It coordinates the precision of voluntary muscle movements.",
+      "rubric": [
+        "The cerebellum helps maintain balance and posture",
+        "It coordinates the precision of voluntary muscle movements"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Name two involuntary functions regulated by the medulla.",
+      "solution": "The medulla helps regulate blood pressure. It also helps coordinate involuntary actions such as vomiting.",
+      "rubric": [
+        "The medulla helps regulate blood pressure",
+        "It also helps coordinate involuntary actions such as vomiting"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "What does it mean to say that an endocrine gland is ductless?",
+      "solution": "It does not send its secretion through a duct. Its hormones enter the bloodstream through surrounding tissue fluid and capillaries.",
+      "rubric": [
+        "It does not send its secretion through a duct",
+        "Its hormones enter the bloodstream through surrounding tissue fluid and capillaries"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Why does a hormone affect only certain cells even though blood circulates widely?",
+      "solution": "Blood can deliver a hormone to many different tissues. Only target cells with suitable receptors respond directly to it.",
+      "rubric": [
+        "Blood can deliver a hormone to many different tissues",
+        "Only target cells with suitable receptors respond directly to it"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Distinguish positive and negative gravitropism using a germinating seed.",
+      "solution": "The root growing towards gravity shows positive gravitropism. The shoot growing against gravity shows negative gravitropism.",
+      "rubric": [
+        "The root growing towards gravity shows positive gravitropism",
+        "The shoot growing against gravity shows negative gravitropism"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Describe the route of an impulse through a typical neuron before it reaches the next neuron.",
+      "solution": "Dendrites receive the signal and convey it towards the cell body. An electrical impulse travels along the axon towards its end. The axon terminal releases chemical messengers that act on the next neuron.",
+      "rubric": [
+        "Dendrites receive the signal and convey it towards the cell body",
+        "An electrical impulse travels along the axon towards its end",
+        "The axon terminal releases chemical messengers that act on the next neuron"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Explain how a spinal withdrawal reflex can occur before a person consciously identifies the stimulus.",
+      "solution": "A sensory neuron carries a receptor signal to the spinal cord. A relay neuron links the signal to a motor neuron that activates a muscle. The spinal circuit can trigger withdrawal while signals are still travelling to the brain for conscious interpretation.",
+      "rubric": [
+        "A sensory neuron carries a receptor signal to the spinal cord",
+        "A relay neuron links the signal to a motor neuron that activates a muscle",
+        "The spinal circuit can trigger withdrawal while signals are still travelling to the brain for conscious interpretation"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "How do the skull, cerebrospinal fluid and vertebral column protect the central nervous system?",
+      "solution": "The skull forms a rigid protective case around the brain. Cerebrospinal fluid cushions the brain and spinal cord against jolts. The vertebral column surrounds the spinal cord within a bony canal.",
+      "rubric": [
+        "The skull forms a rigid protective case around the brain",
+        "Cerebrospinal fluid cushions the brain and spinal cord against jolts",
+        "The vertebral column surrounds the spinal cord within a bony canal"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Explain how the forebrain helps a person choose a response after hearing a familiar voice.",
+      "solution": "Sensory regions receive and process auditory information. Association areas relate the sound to memory and help identify the speaker. Motor regions can initiate a voluntary response such as turning towards the speaker.",
+      "rubric": [
+        "Sensory regions receive and process auditory information",
+        "Association areas relate the sound to memory and help identify the speaker",
+        "Motor regions can initiate a voluntary response such as turning towards the speaker"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Describe how a motor neuron causes a skeletal muscle to shorten.",
+      "solution": "An impulse reaches the motor neuron terminal. A chemical messenger transmits the signal to the muscle fibre. Contractile proteins slide relative to one another, shortening the muscle fibre.",
+      "rubric": [
+        "An impulse reaches the motor neuron terminal",
+        "A chemical messenger transmits the signal to the muscle fibre",
+        "Contractile proteins slide relative to one another, shortening the muscle fibre"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Why does a young shoot bend towards a window rather than merely grow taller?",
+      "solution": "Light reaching one side leads to more auxin on the shaded side of the shoot. Auxin promotes greater elongation of cells on that side. Unequal growth curves the shoot towards the light.",
+      "rubric": [
+        "Light reaching one side leads to more auxin on the shaded side of the shoot",
+        "Auxin promotes greater elongation of cells on that side",
+        "Unequal growth curves the shoot towards the light"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Explain how a tendril curls around a support after touching it.",
+      "solution": "Contact provides a directional stimulus. The side touching the support grows more slowly than the opposite side. Faster growth on the outer side bends the tendril around the support.",
+      "rubric": [
+        "Contact provides a directional stimulus",
+        "The side touching the support grows more slowly than the opposite side",
+        "Faster growth on the outer side bends the tendril around the support"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A root grows towards a wetter region of soil. Name the response, identify the stimulus and explain its advantage.",
+      "solution": "This is positive hydrotropism. The directional stimulus is a difference in water availability. Growth towards moisture increases access to water for absorption.",
+      "rubric": [
+        "This is positive hydrotropism",
+        "The directional stimulus is a difference in water availability",
+        "Growth towards moisture increases access to water for absorption"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Give a distinct growth-related role of auxin, gibberellin and cytokinin.",
+      "solution": "Auxin promotes elongation of cells in young shoots. Gibberellins promote stem elongation. Cytokinins stimulate cell division.",
+      "rubric": [
+        "Auxin promotes elongation of cells in young shoots",
+        "Gibberellins promote stem elongation",
+        "Cytokinins stimulate cell division"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Explain why adrenaline can rapidly prepare the body for sudden physical effort.",
+      "solution": "The adrenal glands release adrenaline into the blood. The heart beats faster, increasing blood delivery to active tissues. Breathing becomes faster, supporting the increased oxygen demand of muscles.",
+      "rubric": [
+        "The adrenal glands release adrenaline into the blood",
+        "The heart beats faster, increasing blood delivery to active tissues",
+        "Breathing becomes faster, supporting the increased oxygen demand of muscles"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Compare nervous and hormonal coordination in terms of signal, route, speed and duration.",
+      "solution": "Nervous communication uses electrical impulses and chemical messengers at synapses, while endocrine communication uses hormones. Nerve signals follow specific neuronal pathways, whereas endocrine hormones travel through blood. Nervous responses usually begin faster than hormonal responses. Nervous effects are often brief, while many hormonal effects persist longer.",
+      "rubric": [
+        "Nervous communication uses electrical impulses and chemical messengers at synapses, while endocrine communication uses hormones",
+        "Nerve signals follow specific neuronal pathways, whereas endocrine hormones travel through blood",
+        "Nervous responses usually begin faster than hormonal responses",
+        "Nervous effects are often brief, while many hormonal effects persist longer"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A learner catches a ball approaching from the side. Explain the roles of the eye, forebrain, cerebellum and arm muscles.",
+      "solution": "Retinal receptors detect light from the moving ball and produce signals. The forebrain interprets its motion and initiates a voluntary catching movement. The cerebellum helps coordinate timing, balance and precision. Arm and hand muscles contract in response to motor signals to complete the catch.",
+      "rubric": [
+        "Retinal receptors detect light from the moving ball and produce signals",
+        "The forebrain interprets its motion and initiates a voluntary catching movement",
+        "The cerebellum helps coordinate timing, balance and precision",
+        "Arm and hand muscles contract in response to motor signals to complete the catch"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Compare leaf folding in a touch-sensitive plant with the bending of a shoot towards light.",
+      "solution": "Leaf folding responds to touch, whereas shoot bending responds to directional light. Leaf folding depends on changes in water content and turgor of specialised cells. Shoot bending results from unequal growth on opposite sides. Folding is relatively rapid and reversible, whereas growth curvature is slower and the elongation itself is irreversible.",
+      "rubric": [
+        "Leaf folding responds to touch, whereas shoot bending responds to directional light",
+        "Leaf folding depends on changes in water content and turgor of specialised cells",
+        "Shoot bending results from unequal growth on opposite sides",
+        "Folding is relatively rapid and reversible, whereas growth curvature is slower and the elongation itself is irreversible"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Describe negative feedback in blood glucose control after a carbohydrate-rich meal.",
+      "solution": "Absorption of glucose raises its concentration in blood. Pancreatic beta cells respond by releasing more insulin. Insulin promotes glucose uptake in responsive tissues and storage as glycogen, lowering blood glucose. As glucose returns towards its usual level, the stimulus for extra insulin release diminishes.",
+      "rubric": [
+        "Absorption of glucose raises its concentration in blood",
+        "Pancreatic beta cells respond by releasing more insulin",
+        "Insulin promotes glucose uptake in responsive tissues and storage as glycogen, lowering blood glucose",
+        "As glucose returns towards its usual level, the stimulus for extra insulin release diminishes"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Explain how the pituitary and thyroid glands contribute to growth and metabolism. Include the role of iodine.",
+      "solution": "The pituitary secretes growth hormone, which supports body growth. The pituitary also releases thyroid-stimulating hormone, which acts on the thyroid. The thyroid uses iodine to make thyroxine. Thyroxine regulates the metabolism of carbohydrates, proteins and fats and supports normal development.",
+      "rubric": [
+        "The pituitary secretes growth hormone, which supports body growth",
+        "The pituitary also releases thyroid-stimulating hormone, which acts on the thyroid",
+        "The thyroid uses iodine to make thyroxine",
+        "Thyroxine regulates the metabolism of carbohydrates, proteins and fats and supports normal development"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A student says every automatic action is a spinal reflex. Explain the error using withdrawal, heartbeat and a deliberate hand movement.",
+      "solution": "A spinal reflex uses a rapid circuit through the spinal cord, as in withdrawal from a painful stimulus. The heartbeat originates in specialised pacemaker cells in the heart. Brainstem and autonomic signals can adjust heart rate without making each beat a spinal reflex. A deliberate hand movement is voluntary and initiated by motor regions of the brain.",
+      "rubric": [
+        "A spinal reflex uses a rapid circuit through the spinal cord, as in withdrawal from a painful stimulus",
+        "The heartbeat originates in specialised pacemaker cells in the heart",
+        "Brainstem and autonomic signals can adjust heart rate without making each beat a spinal reflex",
+        "A deliberate hand movement is voluntary and initiated by motor regions of the brain"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Compare a nerve cell with a muscle cell and explain why both are needed in a movement response.",
+      "solution": "A nerve cell has specialised extensions for receiving and transmitting signals. A muscle cell contains contractile proteins capable of producing force. A motor neuron delivers the command to the muscle at a neuromuscular junction. The muscle converts the signal into contraction, moving the attached body part.",
+      "rubric": [
+        "A nerve cell has specialised extensions for receiving and transmitting signals",
+        "A muscle cell contains contractile proteins capable of producing force",
+        "A motor neuron delivers the command to the muscle at a neuromuscular junction",
+        "The muscle converts the signal into contraction, moving the attached body part"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A seedling lies horizontally in uniform darkness with moisture available evenly. Predict its new growth directions and explain why a light gradient is unnecessary.",
+      "solution": "Gravity provides a directional stimulus even in darkness. The root grows downwards, showing positive gravitropism. The shoot grows upwards, showing negative gravitropism. Unequal growth on opposite sides can produce these curves independently of phototropism.",
+      "rubric": [
+        "Gravity provides a directional stimulus even in darkness",
+        "The root grows downwards, showing positive gravitropism",
+        "The shoot grows upwards, showing negative gravitropism",
+        "Unequal growth on opposite sides can produce these curves independently of phototropism"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "How does abscisic acid help a plant respond to water shortage? Include a possible cost to growth.",
+      "solution": "Water shortage can increase abscisic acid signalling. Guard cells lose turgor and stomata close in response. Reduced transpiration conserves water. Less carbon dioxide enters, potentially slowing photosynthesis and growth.",
+      "rubric": [
+        "Water shortage can increase abscisic acid signalling",
+        "Guard cells lose turgor and stomata close in response",
+        "Reduced transpiration conserves water",
+        "Less carbon dioxide enters, potentially slowing photosynthesis and growth"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "In a simplified withdrawal circuit, predict the effect of a break in the sensory pathway versus a break in the motor pathway. Assume all other links are intact.",
+      "solution": "With a sensory break, the receptor can still detect the stimulus. Its signal cannot reach the spinal circuit, so the reflex is not triggered. With a motor break, sensory information can still reach the spinal cord and brain. The outgoing command cannot reach the muscle, so withdrawal fails even though the stimulus may be felt.",
+      "rubric": [
+        "With a sensory break, the receptor can still detect the stimulus",
+        "Its signal cannot reach the spinal circuit, so the reflex is not triggered",
+        "With a motor break, sensory information can still reach the spinal cord and brain",
+        "The outgoing command cannot reach the muscle, so withdrawal fails even though the stimulus may be felt"
+      ]
+    }
+  ]
+}

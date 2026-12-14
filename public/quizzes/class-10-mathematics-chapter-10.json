@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Line PT touches a circle with centre O at T. What is ∠OTP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45°"
+        },
+        {
+          "id": "B",
+          "text": "60°"
+        },
+        {
+          "id": "C",
+          "text": "90°"
+        },
+        {
+          "id": "D",
+          "text": "180°"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The radius OT is perpendicular to the tangent at T.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "A circle has radius 7 cm. Point P is 5 cm from its centre. How many tangents to the circle pass through P?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "P lies inside the circle because 5 < 7. Every line through P cuts the circle twice.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "PA and PB are tangents from P to a circle at A and B. If PA = 9 cm, what is PB in cm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4.5"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Tangent segments from the same external point have equal lengths, so PB = PA = 9 cm.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "P is 17 cm from the centre O of a circle of radius 8 cm. What is the length in cm of a tangent segment from P to the circle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "19"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "At the point of contact T, OT is perpendicular to PT. Thus PT² = 17² − 8² = 225, so PT = 15 cm.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "Tangents PA and PB touch a circle with centre O at A and B. If ∠APB = 64°, what is the smaller ∠AOB?",
+      "options": [
+        {
+          "id": "A",
+          "text": "32°"
+        },
+        {
+          "id": "B",
+          "text": "64°"
+        },
+        {
+          "id": "C",
+          "text": "116°"
+        },
+        {
+          "id": "D",
+          "text": "128°"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The angles at A and B in quadrilateral OAPB are both 90°. The other two angles sum to 180°, giving 180° − 64° = 116°.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "Tangents PA and PB to the same circle have lengths (3x − 4) cm and (x + 8) cm. What is the length of each tangent segment in cm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Equating the lengths gives 3x − 4 = x + 8, so x = 6. Each length is 6 + 8 = 14 cm.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "Tangents PA and PB touch a circle at A and B. If ∠PAB = 38°, find ∠APB.",
+      "options": [
+        {
+          "id": "A",
+          "text": "38°"
+        },
+        {
+          "id": "B",
+          "text": "52°"
+        },
+        {
+          "id": "C",
+          "text": "76°"
+        },
+        {
+          "id": "D",
+          "text": "104°"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Since PA = PB, both base angles of triangle PAB are 38°. The remaining angle is 180° − 2 × 38° = 104°.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "A circle touches all four sides of a convex quadrilateral ABCD. If AB = 12 cm, BC = 9 cm and CD = 7 cm, find DA in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Equal tangent segments at each vertex give AB + CD = BC + DA. Thus DA = 12 + 7 − 9 = 10 cm.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "The incircle of triangle ABC touches AB at T. If AB = 13 cm, BC = 14 cm and CA = 15 cm, find AT in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Let AT = x cm. The tangent from A along AC also measures x cm. The tangent lengths from B and C are then 13 − x and 15 − x. Together they form BC, so 28 − 2x = 14 gives x = 7.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "Tangents PA and PB touch a circle of radius 6 cm at A and B. If P is 10 cm from the centre O, what is AB in cm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9.6"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "PA = √(10² − 6²) = 8 cm. The two right triangles give quadrilateral OAPB area 2 × 6 × 8 ÷ 2 = 48 cm². Both O and P are equidistant from A and B, so OP is perpendicular to AB. Thus 10 × AB ÷ 2 = 48, giving AB = 9.6 cm.",
+      "difficulty": "Hard"
+    }
+  ]
+}

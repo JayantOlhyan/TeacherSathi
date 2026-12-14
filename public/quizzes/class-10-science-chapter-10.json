@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Where does a healthy human eye form the image of a distant object?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pupil"
+        },
+        {
+          "id": "B",
+          "text": "Cornea"
+        },
+        {
+          "id": "C",
+          "text": "Iris"
+        },
+        {
+          "id": "D",
+          "text": "Retina"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The retina contains the cells that detect light.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which part of the eye regulates pupil size?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vitreous humour"
+        },
+        {
+          "id": "B",
+          "text": "Iris"
+        },
+        {
+          "id": "C",
+          "text": "Optic nerve"
+        },
+        {
+          "id": "D",
+          "text": "Retina"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Muscles in the iris change the opening through which light enters.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "What is the splitting of white light into its component colours called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diffusion"
+        },
+        {
+          "id": "B",
+          "text": "Accommodation"
+        },
+        {
+          "id": "C",
+          "text": "Dispersion"
+        },
+        {
+          "id": "D",
+          "text": "Reflection"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Different wavelengths are refracted by different amounts in a prism.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "Which lens corrects simple myopia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Convex lens"
+        },
+        {
+          "id": "B",
+          "text": "Plane glass plate"
+        },
+        {
+          "id": "C",
+          "text": "No lens is needed"
+        },
+        {
+          "id": "D",
+          "text": "Concave lens"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A diverging lens moves the focus of distant light back onto the retina.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "What changes when a normal eye shifts its focus from a distant tree to a nearby book?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The lens becomes thinner and less powerful"
+        },
+        {
+          "id": "B",
+          "text": "The lens becomes thicker and more powerful"
+        },
+        {
+          "id": "C",
+          "text": "The pupil becomes the focusing lens"
+        },
+        {
+          "id": "D",
+          "text": "The retina moves forwards"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Ciliary muscles contract, allowing the lens to become more curved and shorten its focal length.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "Why does violet light deviate more than red light in an ordinary glass prism?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Red light is never refracted"
+        },
+        {
+          "id": "B",
+          "text": "Violet light travels faster in glass"
+        },
+        {
+          "id": "C",
+          "text": "Glass has a higher refractive index for violet"
+        },
+        {
+          "id": "D",
+          "text": "Red light has a shorter wavelength"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The higher refractive index for violet causes greater bending through the prism.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "Why is the clear daytime sky usually blue?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Air absorbs all blue light"
+        },
+        {
+          "id": "B",
+          "text": "Air molecules scatter blue light more strongly than red"
+        },
+        {
+          "id": "C",
+          "text": "Air emits blue light when heated"
+        },
+        {
+          "id": "D",
+          "text": "Oceans reflect blue light onto the entire sky"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Shorter visible wavelengths scatter more strongly than longer wavelengths in air.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "A student’s far point is 2 m. What lens power allows a distant object to appear at this far point, ignoring the lens-to-eye distance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−0.5 D"
+        },
+        {
+          "id": "B",
+          "text": "−2 D"
+        },
+        {
+          "id": "C",
+          "text": "+2 D"
+        },
+        {
+          "id": "D",
+          "text": "+0.5 D"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Parallel rays must appear to diverge from 2 m in front of the lens. Thus f = −2 m and P = −0.5 D.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A reader’s near point is 50 cm. What power lets a book 25 cm away form a virtual image at the near point? Ignore the lens-to-eye distance.",
+      "options": [
+        {
+          "id": "A",
+          "text": "+2 D"
+        },
+        {
+          "id": "B",
+          "text": "−2 D"
+        },
+        {
+          "id": "C",
+          "text": "+6 D"
+        },
+        {
+          "id": "D",
+          "text": "−6 D"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "With distances in metres, P = 1/v − 1/u = −2 − (−4) = +2 D.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "A narrow beam of white light is split by a glass prism. A second identical prism is inverted and aligned to reverse the dispersion of all colours. What emerges?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A wider spectrum with the same colour order"
+        },
+        {
+          "id": "B",
+          "text": "Only violet light"
+        },
+        {
+          "id": "C",
+          "text": "A recombined beam of white light"
+        },
+        {
+          "id": "D",
+          "text": "Only red light"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The second prism bends the different colours back together, reconstructing white light.",
+      "difficulty": "Hard"
+    }
+  ]
+}

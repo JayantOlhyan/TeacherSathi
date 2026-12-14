@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "A ray strikes a plane mirror at 35° to the normal. What is the angle of reflection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "35°"
+        },
+        {
+          "id": "B",
+          "text": "70°"
+        },
+        {
+          "id": "C",
+          "text": "90°"
+        },
+        {
+          "id": "D",
+          "text": "55°"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Both angles are measured from the normal and are equal.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which mirror always forms an upright, diminished image of a real object in front of it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All three mirror types"
+        },
+        {
+          "id": "B",
+          "text": "Convex mirror"
+        },
+        {
+          "id": "C",
+          "text": "Concave mirror"
+        },
+        {
+          "id": "D",
+          "text": "Plane mirror"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A convex mirror diverges the reflected rays, producing a smaller virtual image.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "What is the focal length of a spherical mirror with radius of curvature 40 cm, ignoring signs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 cm"
+        },
+        {
+          "id": "B",
+          "text": "40 cm"
+        },
+        {
+          "id": "C",
+          "text": "80 cm"
+        },
+        {
+          "id": "D",
+          "text": "20 cm"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "For a spherical mirror of small aperture, f = R/2. Its magnitude is 40/2 = 20 cm.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "A spherical mirror has radius of curvature 40 cm. What is the magnitude of its focal length?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 cm"
+        },
+        {
+          "id": "B",
+          "text": "20 cm"
+        },
+        {
+          "id": "C",
+          "text": "40 cm"
+        },
+        {
+          "id": "D",
+          "text": "80 cm"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The focal length of a spherical mirror is half its radius for paraxial rays.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "What happens to a light ray incident at 40° to the normal travelling from air into glass of higher refractive index?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It bends away from the normal"
+        },
+        {
+          "id": "B",
+          "text": "It continues undeviated"
+        },
+        {
+          "id": "C",
+          "text": "It travels along the interface"
+        },
+        {
+          "id": "D",
+          "text": "It bends towards the normal"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Light slows in glass and the angle of refraction is smaller than the angle of incidence.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "A lens has power −2 D. What is its focal length?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−20 cm"
+        },
+        {
+          "id": "B",
+          "text": "−2 cm"
+        },
+        {
+          "id": "C",
+          "text": "50 cm"
+        },
+        {
+          "id": "D",
+          "text": "−50 cm"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The reciprocal of −2 gives −0.5 m, equivalent to −50 cm.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "An object lies between a concave mirror and its principal focus. What image forms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Virtual, upright and diminished"
+        },
+        {
+          "id": "B",
+          "text": "Real, inverted and diminished"
+        },
+        {
+          "id": "C",
+          "text": "Virtual, upright and enlarged"
+        },
+        {
+          "id": "D",
+          "text": "Real, inverted and enlarged"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The extensions of the reflected rays meet behind the mirror, producing a magnified virtual image.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "A convex lens of focal length 10 cm has an object 15 cm in front of it. Where does the image form?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 cm on the opposite side"
+        },
+        {
+          "id": "B",
+          "text": "30 cm on the object side"
+        },
+        {
+          "id": "C",
+          "text": "30 cm on the opposite side"
+        },
+        {
+          "id": "D",
+          "text": "6 cm on the object side"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "With u = −15 cm and f = 10 cm, 1/v = 1/10 − 1/15 = 1/30. Positive v indicates the opposite side.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A concave mirror has f = −12 cm and u = −18 cm. What is the signed magnification?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−2"
+        },
+        {
+          "id": "B",
+          "text": "+2"
+        },
+        {
+          "id": "C",
+          "text": "−0.5"
+        },
+        {
+          "id": "D",
+          "text": "+0.5"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The mirror formula gives 1/v = −1/12 + 1/18 = −1/36. Thus −v/u = −2.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "Light travels at 2.4 × 10⁸ m/s in A and 2.0 × 10⁸ m/s in B. What is the refractive index of B relative to A?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.4"
+        },
+        {
+          "id": "B",
+          "text": "0.83"
+        },
+        {
+          "id": "C",
+          "text": "1.2"
+        },
+        {
+          "id": "D",
+          "text": "1.5"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Divide the speed in A by the speed in B to get 2.4/2.0 = 1.2.",
+      "difficulty": "Hard"
+    }
+  ]
+}

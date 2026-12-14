@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is the class mark of the interval 30–40?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "35"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The class mark is the midpoint, (30 + 40) ÷ 2 = 35.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "The classes 0–10, 10–20 and 20–30 have frequencies 4, 11 and 9 respectively. Which is the modal class?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10–20"
+        },
+        {
+          "id": "B",
+          "text": "0–10"
+        },
+        {
+          "id": "C",
+          "text": "20–30"
+        },
+        {
+          "id": "D",
+          "text": "0–30"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The largest frequency is 11, which belongs to 10–20.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "A school records travel times in minutes. The intervals 0–5, 5–10, 10–15 and 15–20 have frequencies 3, 7, 12 and 8 respectively. Upper limits are excluded. How many pupils take less than 15 minutes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Add the first three frequencies to get 3 + 7 + 12 = 22.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "The classes 0–10, 10–20 and 20–30 have frequencies 2, 5 and 3 respectively. Using class marks, what is the estimated mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "17"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The class marks are 5, 15 and 25. The weighted mean is (2 × 5 + 5 × 15 + 3 × 25) ÷ 10 = 16.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "For 50 observations, the cumulative frequencies below 10, 20, 30 and 40 are 9, 23, 41 and 50 respectively. Which is the median class?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0–10"
+        },
+        {
+          "id": "B",
+          "text": "10–20"
+        },
+        {
+          "id": "C",
+          "text": "20–30"
+        },
+        {
+          "id": "D",
+          "text": "30–40"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Half of 50 is 25. The cumulative frequency first exceeds 25 at 41, so the median lies in 20–30.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "The classes 10–20, 20–30 and 30–40 have frequencies 6, 14 and 10 respectively. What is the estimated median?",
+      "options": [
+        {
+          "id": "A",
+          "text": "26.43"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "24.29"
+        },
+        {
+          "id": "D",
+          "text": "27.14"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The median class is 20–30, with 6 observations before it. The estimate is 20 + [(15 − 6) ÷ 14] × 10 ≈ 26.43.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "The classes 0–10, 10–20 and 20–30 have frequencies 4, 16 and 8 respectively. What is the estimated mode?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "17.5"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The modal class is 10–20. The mode is 10 + [(16 − 4) ÷ (32 − 4 − 8)] × 10 = 16.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "For the classes 0–10, 10–20 and 20–30, the frequencies are 2, k and 6 respectively. The mean calculated using class marks is 17. Find k.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The weighted sum is 160 + 15k and the total frequency is 8 + k. Solving 160 + 15k = 17(8 + k) gives 2k = 24, so k = 12.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "The classes 0–10, 10–20, 20–30 and 30–40 have frequencies 5, k, 10 and 5 respectively. The grouped median is 17.5. Find k.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The total frequency is 20 + k. The median formula gives 17.5 = 10 + 10[(20 + k)/2 − 5]/k. Thus 7.5k = 50 + 5k, so k = 20.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "The classes 0–10, 10–20 and 20–30 have frequencies 5, k and 8 respectively. The grouped mode is 16 and there is a unique modal class. Find k.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The modal class is 10–20. Substituting into the mode formula gives 16 = 10 + 10(k − 5)/(2k − 13). Hence 6(2k − 13) = 10(k − 5), so k = 14.",
+      "difficulty": "Hard"
+    }
+  ]
+}

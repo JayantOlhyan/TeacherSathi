@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What stays constant in a balanced chemical equation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Number of compounds"
+        },
+        {
+          "id": "B",
+          "text": "Total gas volume"
+        },
+        {
+          "id": "C",
+          "text": "Total molecules"
+        },
+        {
+          "id": "D",
+          "text": "Atoms of each element"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Atoms are rearranged during chemical reactions.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "What type of reaction has the form A + B → AB?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Displacement"
+        },
+        {
+          "id": "B",
+          "text": "Combination"
+        },
+        {
+          "id": "C",
+          "text": "Double displacement"
+        },
+        {
+          "id": "D",
+          "text": "Decomposition"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Two reactants form one product.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which change is chemical?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Boiling water"
+        },
+        {
+          "id": "B",
+          "text": "Rusting of iron"
+        },
+        {
+          "id": "C",
+          "text": "Breaking glass"
+        },
+        {
+          "id": "D",
+          "text": "Melting ice"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Rust is a new substance formed from iron.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "What coefficient balances O₂ in 2Mg + __ O₂ → 2MgO?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The products contain two oxygen atoms, supplied by one O₂ molecule.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "In CuO + H₂ → Cu + H₂O, which reactant gains oxygen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cu"
+        },
+        {
+          "id": "B",
+          "text": "CuO"
+        },
+        {
+          "id": "C",
+          "text": "H₂"
+        },
+        {
+          "id": "D",
+          "text": "H₂O"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Hydrogen combines with oxygen to form water.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "What distinguishes an exothermic reaction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It releases heat"
+        },
+        {
+          "id": "B",
+          "text": "It always forms a solid"
+        },
+        {
+          "id": "C",
+          "text": "It absorbs heat overall"
+        },
+        {
+          "id": "D",
+          "text": "It always produces light"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "An exothermic reaction transfers heat to its surroundings.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "Why does nitrogen in a sealed packet help preserve oily snacks?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It freezes oils"
+        },
+        {
+          "id": "B",
+          "text": "It limits oxidation"
+        },
+        {
+          "id": "C",
+          "text": "It neutralises salts"
+        },
+        {
+          "id": "D",
+          "text": "It absorbs all water"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Replacing oxygen slows the oxidation that causes rancidity.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "In Fe + CuSO₄ → FeSO₄ + Cu, which change accompanies copper deposition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Copper ions lose electrons"
+        },
+        {
+          "id": "B",
+          "text": "Iron gains electrons"
+        },
+        {
+          "id": "C",
+          "text": "Iron loses electrons"
+        },
+        {
+          "id": "D",
+          "text": "Sulphur becomes a metal"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Iron becomes Fe²⁺ while Cu²⁺ gains electrons to form copper.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "In a closed vessel, 15 g of A reacts completely with part of 12 g of B. If 4 g of B remains, what mass of product forms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "23 g"
+        },
+        {
+          "id": "B",
+          "text": "27 g"
+        },
+        {
+          "id": "C",
+          "text": "31 g"
+        },
+        {
+          "id": "D",
+          "text": "19 g"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Only 8 g of B reacts. The product mass is 15 + 8 = 23 g.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "In a balanced equation for Al + O₂ → Al₂O₃, what is the sum of the smallest whole-number coefficients?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "4Al + 3O₂ → 2Al₂O₃ conserves both elements. The coefficients total 9.",
+      "difficulty": "Hard"
+    }
+  ]
+}

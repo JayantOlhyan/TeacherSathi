@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Estimate energy transfers in a food chain using the ten per cent rule.",
+    "revision": [
+      "Producers store energy captured from sunlight.",
+      "Each feeding position is a trophic level.",
+      "Roughly ten per cent of available energy passes to the next trophic level in this model.",
+      "Decomposers return nutrients to the environment. Energy flows through the ecosystem."
+    ],
+    "misconception": "The ten per cent estimate concerns energy transfer. It does not predict the number of organisms at each level.",
+    "activity": "Draw grass → grasshopper → frog → snake. Write 20,000 J below the grass and calculate each later value. Add a separate arrow from each level to decomposers for dead material.",
+    "example": "If grass stores 20,000 J, about how much energy reaches the snake through the grasshopper and frog?",
+    "steps": [
+      "The grasshopper level receives about 20,000 × 0.1 = 2,000 J.",
+      "The frog level receives about 2,000 × 0.1 = 200 J.",
+      "The snake level receives about 200 × 0.1 = 20 J."
+    ],
+    "exit": "If producers store 5,000 J, how much reaches the secondary consumers in this model?",
+    "answer": "About 50 J. Two transfers reduce 5,000 J to 500 J and then to 50 J."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "Name the two broad components of an ecosystem and give a pond example of each.",
+      "solution": "Biotic components are living organisms such as algae. Abiotic components include non-living factors such as sunlight.",
+      "rubric": [
+        "Biotic components are living organisms such as algae.",
+        "Abiotic components include non-living factors such as sunlight."
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "Why is a green plant called a producer? Give its energy source.",
+      "solution": "It makes organic food from inorganic substances by photosynthesis. Sunlight supplies the energy.",
+      "rubric": [
+        "It makes organic food from inorganic substances by photosynthesis.",
+        "Sunlight supplies the energy."
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "Distinguish a herbivore from a carnivore with examples.",
+      "solution": "A herbivore such as a deer feeds on plants. A carnivore such as a tiger feeds on other animals.",
+      "rubric": [
+        "A herbivore such as a deer feeds on plants.",
+        "A carnivore such as a tiger feeds on other animals."
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "Define a trophic level and identify the level of a grasshopper eating grass.",
+      "solution": "A trophic level is a feeding position in a food chain. The grasshopper is a primary consumer at the second trophic level.",
+      "rubric": [
+        "A trophic level is a feeding position in a food chain.",
+        "The grasshopper is a primary consumer at the second trophic level."
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "What does the arrow in grass → rabbit represent? Why is it drawn in this direction?",
+      "solution": "The arrow shows the transfer of food and chemical energy. The rabbit obtains energy from grass by eating it.",
+      "rubric": [
+        "The arrow shows the transfer of food and chemical energy.",
+        "The rabbit obtains energy from grass by eating it."
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "Give two ways decomposers support an ecosystem.",
+      "solution": "They break down dead organisms and organic wastes. They release mineral nutrients that producers can use again.",
+      "rubric": [
+        "They break down dead organisms and organic wastes.",
+        "They release mineral nutrients that producers can use again."
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "Distinguish a food chain from a food web.",
+      "solution": "A food chain traces one feeding pathway. A food web links multiple feeding pathways through shared organisms.",
+      "rubric": [
+        "A food chain traces one feeding pathway.",
+        "A food web links multiple feeding pathways through shared organisms."
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "State the ten per cent law and explain whether it is an exact constant.",
+      "solution": "Roughly one tenth of the energy at one trophic level passes to the next. The actual transfer efficiency varies across ecosystems and organisms.",
+      "rubric": [
+        "Roughly one tenth of the energy at one trophic level passes to the next.",
+        "The actual transfer efficiency varies across ecosystems and organisms."
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "Why does a banana peel usually break down faster than a conventional plastic wrapper?",
+      "solution": "Decomposers can break down the organic compounds in the peel. Most conventional plastics resist such biological breakdown for a long time.",
+      "rubric": [
+        "Decomposers can break down the organic compounds in the peel.",
+        "Most conventional plastics resist such biological breakdown for a long time."
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "What is ozone and where does its protective layer occur?",
+      "solution": "Ozone is a form of oxygen with three oxygen atoms per molecule, O₃. The protective layer occurs in the stratosphere.",
+      "rubric": [
+        "Ozone is a form of oxygen with three oxygen atoms per molecule, O₃.",
+        "The protective layer occurs in the stratosphere."
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "Construct a four-level terrestrial food chain and identify its primary and secondary consumers.",
+      "solution": "One example is grass → grasshopper → frog → snake. The grasshopper is the primary consumer. The frog is the secondary consumer.",
+      "rubric": [
+        "One example is grass → grasshopper → frog → snake.",
+        "The grasshopper is the primary consumer.",
+        "The frog is the secondary consumer."
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "Why do food chains usually contain only a few trophic levels?",
+      "solution": "Organisms use much of the energy they obtain for their own life processes. Only a small proportion becomes biomass available to the next consumer. After several transfers little energy remains to support another level.",
+      "rubric": [
+        "Organisms use much of the energy they obtain for their own life processes.",
+        "Only a small proportion becomes biomass available to the next consumer.",
+        "After several transfers little energy remains to support another level."
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "Describe three routes by which energy at one trophic level may fail to reach the next consumer level.",
+      "solution": "Some energy is released as heat during respiration. Some biomass remains uneaten and may enter the decomposer pathway. Some consumed material is not digested and leaves as waste.",
+      "rubric": [
+        "Some energy is released as heat during respiration.",
+        "Some biomass remains uneaten and may enter the decomposer pathway.",
+        "Some consumed material is not digested and leaves as waste."
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "Explain why sunlight is needed continually in a typical grassland ecosystem despite nutrient recycling.",
+      "solution": "Plants capture sunlight and store energy in organic compounds. Energy passes to consumers and decomposers and is gradually dissipated as heat. Mineral recycling cannot restore this energy, so fresh solar input is needed.",
+      "rubric": [
+        "Plants capture sunlight and store energy in organic compounds.",
+        "Energy passes to consumers and decomposers and is gradually dissipated as heat.",
+        "Mineral recycling cannot restore this energy, so fresh solar input is needed."
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "A garden contains grass, grass-eating insects, frogs and birds. Birds eat both insects and frogs, while frogs eat insects. Show two pathways to the birds and explain their different trophic positions.",
+      "solution": "One pathway is grass → insect → bird, with the insect eating grass. Another is grass → insect → frog → bird. The bird is a secondary consumer in the first and a tertiary consumer in the second.",
+      "rubric": [
+        "One pathway is grass → insect → bird, with the insect eating grass.",
+        "Another is grass → insect → frog → bird.",
+        "The bird is a secondary consumer in the first and a tertiary consumer in the second."
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "Predict three consequences if decomposers became scarce in a forest.",
+      "solution": "Dead material and organic wastes would accumulate. The release of mineral nutrients into the soil would slow. Nutrient shortages could reduce plant growth and the food available to herbivores.",
+      "rubric": [
+        "Dead material and organic wastes would accumulate.",
+        "The release of mineral nutrients into the soil would slow.",
+        "Nutrient shortages could reduce plant growth and the food available to herbivores."
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "Explain why a school aquarium may require more regular care than a natural pond.",
+      "solution": "An aquarium has a small volume and limited diversity of organisms. Its food supply and waste breakdown may be poorly balanced. External feeding and waste management help compensate for these limits.",
+      "rubric": [
+        "An aquarium has a small volume and limited diversity of organisms.",
+        "Its food supply and waste breakdown may be poorly balanced.",
+        "External feeding and waste management help compensate for these limits."
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "How can a persistent pollutant reach a fish-eating bird from polluted water?",
+      "solution": "Aquatic producers can absorb the pollutant from the water. Small consumers and fish take in the pollutant through feeding. A bird eating contaminated fish receives the pollutant from its prey.",
+      "rubric": [
+        "Aquatic producers can absorb the pollutant from the water.",
+        "Small consumers and fish take in the pollutant through feeding.",
+        "A bird eating contaminated fish receives the pollutant from its prey."
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "Distinguish accumulation within one animal from biological magnification across a food chain.",
+      "solution": "An animal can retain a substance faster than it eliminates it, raising its concentration over time. Biological magnification is a rise in concentration at successively higher feeding levels. For example, one fish can accumulate a pollutant while a bird eating many such fish may reach a higher concentration than its prey.",
+      "rubric": [
+        "An animal can retain a substance faster than it eliminates it, raising its concentration over time.",
+        "Biological magnification is a rise in concentration at successively higher feeding levels.",
+        "For example, one fish can accumulate a pollutant while a bird eating many such fish may reach a higher concentration than its prey."
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "Explain how oxygen molecules help form ozone in the upper atmosphere.",
+      "solution": "Energetic ultraviolet radiation splits some O₂ molecules into oxygen atoms. A free oxygen atom can combine with an O₂ molecule. The product is O₃, which absorbs much of the incoming harmful ultraviolet radiation.",
+      "rubric": [
+        "Energetic ultraviolet radiation splits some O₂ molecules into oxygen atoms.",
+        "A free oxygen atom can combine with an O₂ molecule.",
+        "The product is O₃, which absorbs much of the incoming harmful ultraviolet radiation."
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "A meadow contains plants, rabbits, mice, foxes and decomposers. Both herbivores feed on plants and foxes eat both. Explain each group’s role and one reason the web may buffer a decline in rabbits.",
+      "solution": "Plants are producers that convert solar energy into stored chemical energy. Rabbits and mice are primary consumers that transfer energy from plants. Foxes are secondary consumers and may switch to mice when rabbits decline. Decomposers break down remains and return nutrients to the meadow.",
+      "rubric": [
+        "Plants are producers that convert solar energy into stored chemical energy.",
+        "Rabbits and mice are primary consumers that transfer energy from plants.",
+        "Foxes are secondary consumers and may switch to mice when rabbits decline.",
+        "Decomposers break down remains and return nutrients to the meadow."
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "Consider algae → small crustaceans → small fish → larger fish. Explain four likely effects of prolonged loss of light on this chain, assuming few alternative foods.",
+      "solution": "Less light reduces photosynthesis by algae. Lower algal production leaves less food for crustaceans. A decline in crustaceans can reduce the food available to small fish. Larger fish may then decline or move away as prey becomes scarce.",
+      "rubric": [
+        "Less light reduces photosynthesis by algae.",
+        "Lower algal production leaves less food for crustaceans.",
+        "A decline in crustaceans can reduce the food available to small fish.",
+        "Larger fish may then decline or move away as prey becomes scarce."
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "Explain how matter and energy follow different paths through a tree, a caterpillar and decomposers.",
+      "solution": "A tree absorbs mineral nutrients and uses sunlight to produce organic matter. A caterpillar obtains matter and chemical energy by eating leaves. Decomposers break down remains and release nutrients that plants can absorb again. Energy dissipates as heat during life processes, so it flows through the system instead of cycling like nutrients.",
+      "rubric": [
+        "A tree absorbs mineral nutrients and uses sunlight to produce organic matter.",
+        "A caterpillar obtains matter and chemical energy by eating leaves.",
+        "Decomposers break down remains and release nutrients that plants can absorb again.",
+        "Energy dissipates as heat during life processes, so it flows through the system instead of cycling like nutrients."
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "A pupil says that all the energy missing from a food chain is destroyed. Correct the claim using a leaf and a grazing animal.",
+      "solution": "A leaf stores energy as chemical energy in its organic molecules. Uneaten portions may transfer energy to decomposers. The grazer uses absorbed energy in respiration and movement, eventually releasing heat. Only some energy enters new animal biomass. Energy changes form or destination and is conserved.",
+      "rubric": [
+        "A leaf stores energy as chemical energy in its organic molecules.",
+        "Uneaten portions may transfer energy to decomposers.",
+        "The grazer uses absorbed energy in respiration and movement, eventually releasing heat.",
+        "Only some energy enters new animal biomass. Energy changes form or destination and is conserved."
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "In grass → insect → frog → snake, predict the short-term consequences of a sharp fall in frog numbers. Explain why the prediction may change in a real food web.",
+      "solution": "Fewer frogs may mean fewer insects are eaten. More plant-eating insects could increase damage to grass. Snakes could face a shortage of frog prey. Other insect predators or alternative snake prey may modify these outcomes.",
+      "rubric": [
+        "Fewer frogs may mean fewer insects are eaten.",
+        "More plant-eating insects could increase damage to grass.",
+        "Snakes could face a shortage of frog prey.",
+        "Other insect predators or alternative snake prey may modify these outcomes."
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "A persistent pollutant occurs in a lake’s producers. Explain why a top predator may have a high concentration despite a low concentration in the water.",
+      "solution": "Producers take up small amounts of the pollutant from the water. A substance that breaks down slowly and is poorly eliminated can remain in tissues. Each consumer may retain pollutants from many contaminated prey. Concentrations can rise up the chain through biological magnification, leaving top predators most exposed.",
+      "rubric": [
+        "Producers take up small amounts of the pollutant from the water.",
+        "A substance that breaks down slowly and is poorly eliminated can remain in tissues.",
+        "Each consumer may retain pollutants from many contaminated prey.",
+        "Concentrations can rise up the chain through biological magnification, leaving top predators most exposed."
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "Explain how certain chlorofluorocarbons can affect the ozone layer and why international cooperation matters.",
+      "solution": "Long-lived CFCs can reach the stratosphere. Ultraviolet radiation can release chlorine atoms that repeatedly break down ozone. A thinner ozone layer allows more harmful ultraviolet radiation to reach the surface. These gases spread across borders, so coordinated reductions in emissions protect the shared atmosphere.",
+      "rubric": [
+        "Long-lived CFCs can reach the stratosphere.",
+        "Ultraviolet radiation can release chlorine atoms that repeatedly break down ozone.",
+        "A thinner ozone layer allows more harmful ultraviolet radiation to reach the surface.",
+        "These gases spread across borders, so coordinated reductions in emissions protect the shared atmosphere."
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "A student believes that a material labelled biodegradable can be discarded anywhere. Evaluate the claim with four reasons.",
+      "solution": "Biodegradable means organisms can break down the material under suitable conditions. Moisture, temperature and oxygen availability affect the rate of breakdown. Large amounts can accumulate faster than decomposers process them. Separate collection and suitable composting of accepted organic waste are preferable to littering.",
+      "rubric": [
+        "Biodegradable means organisms can break down the material under suitable conditions.",
+        "Moisture, temperature and oxygen availability affect the rate of breakdown.",
+        "Large amounts can accumulate faster than decomposers process them.",
+        "Separate collection and suitable composting of accepted organic waste are preferable to littering."
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "A school canteen discards fruit scraps, clean cardboard, reusable containers and multilayer packets. Suggest a different suitable response for each and justify it.",
+      "solution": "Separate fruit scraps for composting because decomposers can convert them into useful organic material. Keep clean cardboard dry for paper recycling to recover its fibres. Return suitable containers for washing and reuse to avoid repeated purchases. Reduce multilayer packets at source because bonded materials can be difficult to separate for recycling.",
+      "rubric": [
+        "Separate fruit scraps for composting because decomposers can convert them into useful organic material.",
+        "Keep clean cardboard dry for paper recycling to recover its fibres.",
+        "Return suitable containers for washing and reuse to avoid repeated purchases.",
+        "Reduce multilayer packets at source because bonded materials can be difficult to separate for recycling."
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "Compare returning fallen leaves to a garden with routinely removing them and replacing them with conventional plastic mulch. Discuss nutrients, decomposers, persistence and one limitation of your comparison.",
+      "solution": "Leaves can return mineral nutrients to soil as they decay. Leaf litter provides organic food for decomposers. Conventional plastic does not supply equivalent nutrients and may persist or fragment if left behind. A complete comparison must also consider factors such as moisture retention, local growing conditions and whether the plastic is recovered for reuse.",
+      "rubric": [
+        "Leaves can return mineral nutrients to soil as they decay.",
+        "Leaf litter provides organic food for decomposers.",
+        "Conventional plastic does not supply equivalent nutrients and may persist or fragment if left behind.",
+        "A complete comparison must also consider factors such as moisture retention, local growing conditions and whether the plastic is recovered for reuse."
+      ]
+    }
+  ]
+}

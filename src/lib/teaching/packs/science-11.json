@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Calculate equivalent resistance and current for two resistors in parallel.",
+    "revision": [
+      "Current is charge flowing per unit time, I = Q/t.",
+      "For an ohmic conductor at constant temperature, V = IR.",
+      "Series resistances add and carry the same current.",
+      "Parallel branches have the same potential difference. Their currents add."
+    ],
+    "misconception": "Adding a parallel branch reduces the equivalent resistance because it gives charge another path.",
+    "activity": "Draw a 6 V source with 3 Ω and 6 Ω parallel branches. Label each branch voltage and current. Redraw the same resistors in series and compare total current.",
+    "example": "What current does an ideal 6 V source supply to 3 Ω and 6 Ω resistors connected in parallel?",
+    "steps": [
+      "Each branch has 6 V across it.",
+      "The branch currents are 6/3 = 2 A and 6/6 = 1 A.",
+      "Total current is 3 A. The equivalent resistance is 6/3 = 2 Ω."
+    ],
+    "exit": "What current flows if the same resistors are in series across 6 V?",
+    "answer": "The total resistance is 9 Ω, so I = 6/9 = 2/3 A."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "Define electric current and state its SI unit.",
+      "solution": "Electric current is the rate at which electric charge crosses a section of a conductor. Its SI unit is the ampere, equal to one coulomb per second.",
+      "rubric": [
+        "Electric current is the rate at which electric charge crosses a section of a conductor.",
+        "Its SI unit is the ampere, equal to one coulomb per second."
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "How does conventional current differ from electron flow in a metal connected to a cell?",
+      "solution": "In the external circuit conventional current goes from the positive terminal to the negative terminal. Electrons drift from the negative terminal towards the positive terminal.",
+      "rubric": [
+        "In the external circuit conventional current goes from the positive terminal to the negative terminal.",
+        "Electrons drift from the negative terminal towards the positive terminal."
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "What does a potential difference of one volt mean? Name the quantity measured in joules in this definition.",
+      "solution": "One volt means one joule of work per coulomb of charge transferred between two points. The quantity in joules is work done, or energy transferred.",
+      "rubric": [
+        "One volt means one joule of work per coulomb of charge transferred between two points.",
+        "The quantity in joules is work done, or energy transferred."
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "State Ohm’s law and one condition for its use.",
+      "solution": "For an ohmic conductor, current is directly proportional to potential difference across it. The temperature and other physical conditions must remain constant.",
+      "rubric": [
+        "For an ohmic conductor, current is directly proportional to potential difference across it.",
+        "The temperature and other physical conditions must remain constant."
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "Why is an ammeter represented in series with a component? What resistance should an ideal ammeter have?",
+      "solution": "A series position allows the same current to pass through the meter and the component. An ideal ammeter has zero resistance so it leaves the current unchanged.",
+      "rubric": [
+        "A series position allows the same current to pass through the meter and the component.",
+        "An ideal ammeter has zero resistance so it leaves the current unchanged."
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "Why is a voltmeter represented across a resistor? How does its ideal resistance help?",
+      "solution": "The two terminals must sample the potentials at the two ends of the resistor. Infinite resistance in the ideal meter means it draws no current.",
+      "rubric": [
+        "The two terminals must sample the potentials at the two ends of the resistor.",
+        "Infinite resistance in the ideal meter means it draws no current."
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "How does wire length affect resistance when material, temperature and area are fixed? Explain microscopically.",
+      "solution": "Resistance increases in direct proportion to length. A longer path provides more opportunities for charge carriers to scatter along the way.",
+      "rubric": [
+        "Resistance increases in direct proportion to length.",
+        "A longer path provides more opportunities for charge carriers to scatter along the way."
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "Two wires differ only in thickness. Which has lower resistance and why?",
+      "solution": "The thicker wire has lower resistance. Its larger cross-sectional area provides more parallel paths for charge flow.",
+      "rubric": [
+        "The thicker wire has lower resistance.",
+        "Its larger cross-sectional area provides more parallel paths for charge flow."
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "Distinguish the units of resistance and resistivity.",
+      "solution": "Resistance is measured in ohms, symbol Ω. Resistivity is measured in ohm metres, symbol Ω m.",
+      "rubric": [
+        "Resistance is measured in ohms, symbol Ω.",
+        "Resistivity is measured in ohm metres, symbol Ω m."
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "What do the watt and the kilowatt-hour measure?",
+      "solution": "The watt measures power, the rate of energy transfer. The kilowatt-hour measures energy transferred over a period of time.",
+      "rubric": [
+        "The watt measures power, the rate of energy transfer.",
+        "The kilowatt-hour measures energy transferred over a period of time."
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "How can a cell maintain a current in a closed circuit? Identify the energy change and explain why a gap interrupts the current.",
+      "solution": "Chemical energy in the cell is converted into electrical energy. The cell maintains a potential difference that drives charge around the closed path. A gap breaks the conducting path and prevents sustained current.",
+      "rubric": [
+        "Chemical energy in the cell is converted into electrical energy.",
+        "The cell maintains a potential difference that drives charge around the closed path.",
+        "A gap breaks the conducting path and prevents sustained current."
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "On a graph of potential difference vertically against current horizontally, how would two ohmic conductors of different resistances appear at constant temperature?",
+      "solution": "Each gives a straight line through the origin. The slope V/I measures resistance. The conductor with greater resistance has the steeper line.",
+      "rubric": [
+        "Each gives a straight line through the origin.",
+        "The slope V/I measures resistance.",
+        "The conductor with greater resistance has the steeper line."
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "Explain why a glowing filament can show a curved V–I graph even when its material and dimensions are initially fixed.",
+      "solution": "A larger current can heat the filament. The resistance of its metal rises as its temperature rises. V/I therefore changes, so the graph need not be straight.",
+      "rubric": [
+        "A larger current can heat the filament.",
+        "The resistance of its metal rises as its temperature rises.",
+        "V/I therefore changes, so the graph need not be straight."
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "A pupil says resistance and resistivity both change whenever a wire is cut shorter. Assess this at constant temperature.",
+      "solution": "Resistance depends on the dimensions through R = ρL/A. Shortening the wire reduces its resistance if the cross-section stays fixed. Its resistivity remains the same because the material and temperature are unchanged.",
+      "rubric": [
+        "Resistance depends on the dimensions through R = ρL/A.",
+        "Shortening the wire reduces its resistance if the cross-section stays fixed.",
+        "Its resistivity remains the same because the material and temperature are unchanged."
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "Why is the same current found in successive resistors in a series circuit even if their resistances differ?",
+      "solution": "There is only one path for charge. In steady operation charge does not accumulate between the resistors. The same charge crosses each section per unit time, so the currents agree.",
+      "rubric": [
+        "There is only one path for charge.",
+        "In steady operation charge does not accumulate between the resistors.",
+        "The same charge crosses each section per unit time, so the currents agree."
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "Describe how voltage is distributed among unequal series resistors connected to an ideal cell.",
+      "solution": "The individual voltage drops add to the cell voltage. The current through every resistor is the same. Since V = IR, a larger resistance receives a larger voltage drop.",
+      "rubric": [
+        "The individual voltage drops add to the cell voltage.",
+        "The current through every resistor is the same.",
+        "Since V = IR, a larger resistance receives a larger voltage drop."
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "Why do parallel branches have the same potential difference but possibly different currents?",
+      "solution": "Each branch connects to the same pair of junctions. The difference between those two potentials is common to all branches. By I = V/R the branch of lower resistance carries more current.",
+      "rubric": [
+        "Each branch connects to the same pair of junctions.",
+        "The difference between those two potentials is common to all branches.",
+        "By I = V/R the branch of lower resistance carries more current."
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "What happens to the total resistance and source current when another positive finite resistance is added in parallel across an ideal fixed-voltage source? Explain.",
+      "solution": "The new branch provides another path for charge. The equivalent resistance decreases. At fixed voltage the total source current increases.",
+      "rubric": [
+        "The new branch provides another path for charge.",
+        "The equivalent resistance decreases.",
+        "At fixed voltage the total source current increases."
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "Explain the heating effect of current in a metal using the motion of electrons.",
+      "solution": "An electric field transfers energy to mobile electrons. Electrons transfer energy to the lattice through scattering. The increased thermal motion can raise the conductor’s temperature.",
+      "rubric": [
+        "An electric field transfers energy to mobile electrons.",
+        "Electrons transfer energy to the lattice through scattering.",
+        "The increased thermal motion can raise the conductor’s temperature."
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "Why are suitable alloys often chosen for heating elements? Give three relevant properties.",
+      "solution": "Their relatively high resistivity allows useful resistance in a compact length. They can tolerate high operating temperatures without melting. Suitable alloys resist oxidation at high temperatures.",
+      "rubric": [
+        "Their relatively high resistivity allows useful resistance in a compact length.",
+        "They can tolerate high operating temperatures without melting.",
+        "Suitable alloys resist oxidation at high temperatures."
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "Derive the equivalent resistance of three resistors in series, explaining the role of current and voltage.",
+      "solution": "Let the common current be I because there is one path. The total potential difference is V = V₁ + V₂ + V₃. By Ohm’s law IRₛ = IR₁ + IR₂ + IR₃. Dividing by the nonzero current gives Rₛ = R₁ + R₂ + R₃.",
+      "rubric": [
+        "Let the common current be I because there is one path.",
+        "The total potential difference is V = V₁ + V₂ + V₃.",
+        "By Ohm’s law IRₛ = IR₁ + IR₂ + IR₃.",
+        "Dividing by the nonzero current gives Rₛ = R₁ + R₂ + R₃."
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "Derive the equivalent resistance of three resistors in parallel.",
+      "solution": "Each branch has a common potential difference V. Charge conservation gives I = I₁ + I₂ + I₃. Substituting Ohm’s law gives V/Rₚ = V/R₁ + V/R₂ + V/R₃. Divide by nonzero V to get 1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃.",
+      "rubric": [
+        "Each branch has a common potential difference V.",
+        "Charge conservation gives I = I₁ + I₂ + I₃.",
+        "Substituting Ohm’s law gives V/Rₚ = V/R₁ + V/R₂ + V/R₃.",
+        "Divide by nonzero V to get 1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃."
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "Using work and charge, derive three equivalent expressions for the power dissipated in an ohmic resistor.",
+      "solution": "Potential difference gives work W = VQ. Power P = W/t = VQ/t = VI for steady current. Substitution of V = IR gives P = I²R. Substitution of I = V/R gives P = V²/R.",
+      "rubric": [
+        "Potential difference gives work W = VQ.",
+        "Power P = W/t = VQ/t = VI for steady current.",
+        "Substitution of V = IR gives P = I²R.",
+        "Substitution of I = V/R gives P = V²/R."
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "Derive Joule’s law of heating for a resistor carrying steady current. State the energy assumption.",
+      "solution": "The transferred charge in time t is Q = It. Electrical work is W = VQ = VIt. Using V = IR gives W = I²Rt. If all electrical work becomes heat in the resistor, H = I²Rt.",
+      "rubric": [
+        "The transferred charge in time t is Q = It.",
+        "Electrical work is W = VQ = VIt.",
+        "Using V = IR gives W = I²Rt.",
+        "If all electrical work becomes heat in the resistor, H = I²Rt."
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "A pupil claims that the larger resistor always gives off more heat. Compare two unequal resistors in series and in parallel for equal time intervals.",
+      "solution": "In series the two currents are equal. H = I²Rt then gives more heat in the larger resistor. In parallel the potential differences are equal. H = V²t/R then gives more heat in the smaller resistor, disproving the claim.",
+      "rubric": [
+        "In series the two currents are equal.",
+        "H = I²Rt then gives more heat in the larger resistor.",
+        "In parallel the potential differences are equal.",
+        "H = V²t/R then gives more heat in the smaller resistor, disproving the claim."
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "Why does a lamp filament glow brightly while the connecting wires in the same series path usually remain much cooler?",
+      "solution": "The filament and leads carry the same current. The filament has far higher resistance than the leads. At equal current, P = I²R gives much greater heat production in the filament. The filament reaches a temperature at which it emits visible light while the low-resistance leads dissipate much less power.",
+      "rubric": [
+        "The filament and leads carry the same current.",
+        "The filament has far higher resistance than the leads.",
+        "At equal current, P = I²R gives much greater heat production in the filament.",
+        "The filament reaches a temperature at which it emits visible light while the low-resistance leads dissipate much less power."
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "Two identical lamps are treated as fixed resistors across an ideal source. Compare their brightness in series and parallel and explain what happens if one lamp opens.",
+      "solution": "In series each lamp has half the source voltage. In parallel each receives the full voltage, so V²/R predicts greater power and brightness. An open lamp in series breaks the only path and both go out. In parallel the other branch retains its voltage and its lamp stays lit.",
+      "rubric": [
+        "In series each lamp has half the source voltage.",
+        "In parallel each receives the full voltage, so V²/R predicts greater power and brightness.",
+        "An open lamp in series breaks the only path and both go out.",
+        "In parallel the other branch retains its voltage and its lamp stays lit."
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "Compare two resistive lamps rated for the same voltage but different powers. Which draws more current, has greater operating resistance and uses more energy over equal times at rated voltage?",
+      "solution": "Both must be compared at their common rated voltage. From I = P/V the higher-power lamp draws more current. From R = V²/P the lower-power lamp has greater operating resistance. From E = Pt the higher-power lamp uses more energy in equal time.",
+      "rubric": [
+        "Both must be compared at their common rated voltage.",
+        "From I = P/V the higher-power lamp draws more current.",
+        "From R = V²/P the lower-power lamp has greater operating resistance.",
+        "From E = Pt the higher-power lamp uses more energy in equal time."
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "A metal wire is stretched uniformly without losing material. Explain the effects on its dimensions, resistivity and resistance at fixed temperature, assuming the material properties remain unchanged.",
+      "solution": "Stretching increases the length. Constant volume means the cross-sectional area decreases. Resistivity stays fixed under the stated conditions. Both changes raise R = ρL/A, so resistance increases.",
+      "rubric": [
+        "Stretching increases the length.",
+        "Constant volume means the cross-sectional area decreases.",
+        "Resistivity stays fixed under the stated conditions.",
+        "Both changes raise R = ρL/A, so resistance increases."
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "A student says that a resistor consumes charge and that a cell supplies new electrons to replace it. Correct the model for a steady metallic circuit.",
+      "solution": "The metal already contains mobile electrons. The cell maintains a potential difference using chemical energy. The same charge per second enters and leaves the resistor, conserving charge. The resistor transfers electrical energy into heat, leaving the charge available to continue moving.",
+      "rubric": [
+        "The metal already contains mobile electrons.",
+        "The cell maintains a potential difference using chemical energy.",
+        "The same charge per second enters and leaves the resistor, conserving charge.",
+        "The resistor transfers electrical energy into heat, leaving the charge available to continue moving."
+      ]
+    }
+  ]
+}

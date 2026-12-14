@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is the distance between (−4, 3) and (5, 3) in units?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The y-coordinates are equal, so the distance is the absolute difference of the x-coordinates, 5 − (−4) = 9.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Find the midpoint of the segment joining (−2, 6) and (8, −4).",
+      "options": [
+        {
+          "id": "A",
+          "text": "(5, −5)"
+        },
+        {
+          "id": "B",
+          "text": "(6, 2)"
+        },
+        {
+          "id": "C",
+          "text": "(−3, 1)"
+        },
+        {
+          "id": "D",
+          "text": "(3, 1)"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Average each pair of coordinates. The midpoint is ((−2 + 8)/2, (6 − 4)/2) = (3, 1).",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "How far is (−6, 8) from the origin in units?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "100"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The distance is √((−6)² + 8²) = √100 = 10.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "P divides the segment from A(1, 2) to B(10, 8) internally in the ratio AP:PB = 2:1. Find P.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(4, 4)"
+        },
+        {
+          "id": "B",
+          "text": "(6, 7)"
+        },
+        {
+          "id": "C",
+          "text": "(7, 6)"
+        },
+        {
+          "id": "D",
+          "text": "(5.5, 5)"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "P is two-thirds of the way from A to B. Add two-thirds of (9, 6) to (1, 2) to get (7, 6).",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "The midpoint of AB is (3, −2). If A is (−1, 5), find B.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(7, −9)"
+        },
+        {
+          "id": "B",
+          "text": "(5, 1)"
+        },
+        {
+          "id": "C",
+          "text": "(4, −7)"
+        },
+        {
+          "id": "D",
+          "text": "(2, 3)"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Double the midpoint coordinates and subtract the coordinates of A. This gives (6 + 1, −4 − 5) = (7, −9).",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "The point (x, 2) is 5 units from (1, 5). What are all possible values of x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−4 and 4"
+        },
+        {
+          "id": "B",
+          "text": "−3 and 5"
+        },
+        {
+          "id": "C",
+          "text": "−5 and 3"
+        },
+        {
+          "id": "D",
+          "text": "−2 and 4"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The distance formula gives (x − 1)² + 9 = 25. Hence x − 1 = ±4 and x is −3 or 5.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "The x-axis meets the segment from A(2, −3) to B(8, 6) at P. Find AP:PB.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2:1"
+        },
+        {
+          "id": "B",
+          "text": "1:3"
+        },
+        {
+          "id": "C",
+          "text": "3:2"
+        },
+        {
+          "id": "D",
+          "text": "1:2"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The y-coordinate rises by 3 from A to P and by 6 from P to B. Along this straight segment AP:PB = 3:6 = 1:2.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "Which point on the y-axis is equidistant from (3, 4) and (5, −2)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(0, 1/3)"
+        },
+        {
+          "id": "B",
+          "text": "(0, 1)"
+        },
+        {
+          "id": "C",
+          "text": "(0, −1/3)"
+        },
+        {
+          "id": "D",
+          "text": "(0, −2)"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Write the point as (0, y). Equating squared distances gives 9 + (y − 4)² = 25 + (y + 2)². Thus −12y = 4 and y = −1/3.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "P(4, 1) divides AB internally in the ratio AP:PB = 3:2. If A is (−2, 7), find B.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(13, −8)"
+        },
+        {
+          "id": "B",
+          "text": "(8, −3)"
+        },
+        {
+          "id": "C",
+          "text": "(6, −1)"
+        },
+        {
+          "id": "D",
+          "text": "(10, −5)"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "From A to P the change is (6, −6). From P to B the change is two-thirds as much, or (4, −4). Adding this to P gives (8, −3).",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "P and Q trisect the segment AB in the order A, P, Q, B. If P is (1, −2) and Q is (5, 1), what is the distance from A to the origin in units?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "√10"
+        },
+        {
+          "id": "C",
+          "text": "√26"
+        },
+        {
+          "id": "D",
+          "text": "√34"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The change from P to Q is (4, 3). Subtract it from P to obtain A(−3, −5). Its distance from the origin is √(9 + 25) = √34.",
+      "difficulty": "Hard"
+    }
+  ]
+}

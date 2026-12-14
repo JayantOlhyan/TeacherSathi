@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Use right triangles to calculate trigonometric ratios and check an identity.",
+    "revision": [
+      "For acute θ, sin θ = opposite/hypotenuse.",
+      "cos θ = adjacent/hypotenuse.",
+      "tan θ = opposite/adjacent = sin θ/cos θ.",
+      "sin² θ + cos² θ = 1."
+    ],
+    "misconception": "The adjacent leg depends on the chosen acute angle. The hypotenuse always faces the right angle.",
+    "activity": "Draw a 3–4–5 triangle. Mark one acute angle, label both legs, then switch angles and compare the two sine values.",
+    "example": "For acute θ with tan θ = 5/12, find sin θ and cos θ and verify the identity.",
+    "steps": [
+      "Choose opposite and adjacent lengths 5 and 12. The hypotenuse is √(25 + 144) = 13.",
+      "Therefore sin θ = 5/13 and cos θ = 12/13.",
+      "Their squares add to (25 + 144)/169 = 1."
+    ],
+    "exit": "For acute A with cos A = 8/17, find tan A.",
+    "answer": "The other leg is √(289 − 64) = 15, so tan A = 15/8."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "In triangle PQR right-angled at Q, PQ = 8 and QR = 15. Find sin P.",
+      "solution": "PR = √(64 + 225) = 17. Thus sin P = QR/PR = 15/17.",
+      "rubric": [
+        "Find the hypotenuse — PR = √(64 + 225) = 17",
+        "Choose the opposite side — Thus sin P = QR/PR = 15/17"
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "Find cos A and sec A for acute A with sin A = 7/25.",
+      "solution": "cos A = √(1 − 49/625) = 24/25. sec A = 25/24.",
+      "rubric": [
+        "Use the positive root — cos A = √(1 − 49/625) = 24/25",
+        "Take the reciprocal — sec A = 25/24"
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "Evaluate 3 tan² 30° + 2 cos² 60°.",
+      "solution": "The expression becomes 3(1/3) + 2(1/4). It equals 1 + 1/2 = 3/2.",
+      "rubric": [
+        "Insert standard values — The expression becomes 3(1/3) + 2(1/4)",
+        "Simplify — It equals 1 + 1/2 = 3/2"
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "Explain why cosec 0° is undefined but cot 90° is defined.",
+      "solution": "cosec 0° = 1/sin 0° would divide by zero. cot 90° = cos 90°/sin 90° = 0/1 = 0.",
+      "rubric": [
+        "Check the first denominator — cosec 0° = 1/sin 0° would divide by zero",
+        "Check the second denominator — cot 90° = cos 90°/sin 90° = 0/1 = 0"
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "For acute θ, simplify tan θ cos θ + sin θ.",
+      "solution": "tan θ cos θ = (sin θ/cos θ) cos θ = sin θ. The result is 2 sin θ.",
+      "rubric": [
+        "Express the tangent as a quotient — tan θ cos θ = (sin θ/cos θ) cos θ = sin θ",
+        "Collect terms — The result is 2 sin θ"
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "If A is acute and 2 cos A = √3, find A and sin A.",
+      "solution": "cos A = √3/2 gives A = 30°. sin A = 1/2.",
+      "rubric": [
+        "Identify the angle — cos A = √3/2 gives A = 30°",
+        "Evaluate the sine — sin A = 1/2"
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "A pupil says sin θ = 13/12 for an acute angle. Explain the error geometrically.",
+      "solution": "The opposite side would be 13 units for a hypotenuse of 12 units. A hypotenuse must exceed either leg, so the claim is impossible.",
+      "rubric": [
+        "Interpret the claimed ratio — The opposite side would be 13 units for a hypotenuse of 12 units",
+        "Use the longest side — A hypotenuse must exceed either leg, so the claim is impossible"
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "For acute A, simplify (sec² A − 1)/tan A.",
+      "solution": "sec² A − 1 = tan² A. Since tan A > 0, the result is tan A.",
+      "rubric": [
+        "Use the identity — sec² A − 1 = tan² A",
+        "Cancel the nonzero factor — Since tan A > 0, the result is tan A"
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "If tan B = 5/12 for acute B, find cot B + tan B.",
+      "solution": "cot B = 12/5. The sum is (144 + 25)/60 = 169/60.",
+      "rubric": [
+        "Invert the ratio — cot B = 12/5",
+        "Add the fractions — The sum is (144 + 25)/60 = 169/60"
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "Evaluate sin² 45° + cos² 30° − sin² 60°.",
+      "solution": "The values are 1/2, 3/4 and 3/4 respectively. The difference of the last two is zero, giving 1/2.",
+      "rubric": [
+        "Evaluate the squared ratios — The values are 1/2, 3/4 and 3/4 respectively",
+        "Simplify — The difference of the last two is zero, giving 1/2"
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "Given 5 cos θ = 3 for acute θ, find sin θ, tan θ and cosec θ.",
+      "solution": "cos θ = 3/5 gives sin θ = √(1 − 9/25) = 4/5. tan θ = (4/5)/(3/5) = 4/3. cosec θ = 5/4.",
+      "rubric": [
+        "Find the sine — cos θ = 3/5 gives sin θ = √(1 − 9/25) = 4/5",
+        "Compute the tangent — tan θ = (4/5)/(3/5) = 4/3",
+        "Invert the sine — cosec θ = 5/4"
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "Prove (1 + cos A)(1 − cos A) sec² A = tan² A for acute A.",
+      "solution": "The product is (1 − cos² A) sec² A. This equals sin² A sec² A. It becomes sin² A/cos² A = tan² A.",
+      "rubric": [
+        "Expand — The product is (1 − cos² A) sec² A",
+        "Use the sine identity — This equals sin² A sec² A",
+        "Use the reciprocal — It becomes sin² A/cos² A = tan² A"
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "Evaluate (sin 60° + cos 30°)/(tan 60° − tan 30°).",
+      "solution": "√3/2 + √3/2 = √3. √3 − 1/√3 = 2/√3. The value is √3 × √3/2 = 3/2.",
+      "rubric": [
+        "Find the numerator — √3/2 + √3/2 = √3",
+        "Find the denominator — √3 − 1/√3 = 2/√3",
+        "Divide — The value is √3 × √3/2 = 3/2"
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "If 2A is acute and tan 2A = √3, find A and the value of sec² A + cot² A.",
+      "solution": "2A = 60°, so A = 30°. sec² 30° = 4/3 and cot² 30° = 3. The result is 13/3.",
+      "rubric": [
+        "Identify A — 2A = 60°, so A = 30°",
+        "Substitute the ratios — sec² 30° = 4/3 and cot² 30° = 3",
+        "Add — The result is 13/3"
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "Show that (sin A + cos A)² + (sin A − cos A)² is constant for acute A.",
+      "solution": "The expansions are sin² A + cos² A ± 2 sin A cos A. Their sum is 2(sin² A + cos² A). The sum equals 2 for every such A.",
+      "rubric": [
+        "Expand both squares — The expansions are sin² A + cos² A ± 2 sin A cos A",
+        "Cancel opposite terms — Their sum is 2(sin² A + cos² A)",
+        "Use the identity — The sum equals 2 for every such A"
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "A right triangle has legs in the ratio 7 to 24. Find all three of sin A, cos A and tan A for its smaller acute angle A.",
+      "solution": "Use legs 7 and 24, giving hypotenuse √625 = 25. The shorter leg is opposite A, so sin A = 7/25. cos A = 24/25 and tan A = 7/24.",
+      "rubric": [
+        "Choose representative sides — Use legs 7 and 24, giving hypotenuse √625 = 25",
+        "Match the smaller angle — The shorter leg is opposite A, so sin A = 7/25",
+        "Compute remaining ratios — cos A = 24/25 and tan A = 7/24"
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "For acute θ with cot θ = √3, evaluate (1 + tan² θ)/(1 + cot² θ).",
+      "solution": "tan θ = 1/√3. The numerator is 4/3 and the denominator is 4. The value is 1/3.",
+      "rubric": [
+        "Recover the tangent — tan θ = 1/√3",
+        "Square and add — The numerator is 4/3 and the denominator is 4",
+        "Divide — The value is 1/3"
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "Prove sin A/(1 + cos A) = (1 − cos A)/sin A for acute A.",
+      "solution": "The left side becomes sin A(1 − cos A)/(1 − cos² A). This equals sin A(1 − cos A)/sin² A. Since sin A is nonzero, this gives (1 − cos A)/sin A.",
+      "rubric": [
+        "Multiply by the conjugate — The left side becomes sin A(1 − cos A)/(1 − cos² A)",
+        "Replace the denominator — This equals sin A(1 − cos A)/sin² A",
+        "Cancel — Since sin A is nonzero, this gives (1 − cos A)/sin A"
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "For acute A and B with A > B and A + B ≤ 90°, sin(A + B) = 1 and tan(A − B) = 1. Find the angles.",
+      "solution": "Since 0° < A + B ≤ 90°, the given sine gives A + B = 90°. The acute difference has tangent 1, so A − B = 45°. Thus A = 67.5° and B = 22.5°.",
+      "rubric": [
+        "Determine the sum — Since 0° < A + B ≤ 90°, the given sine gives A + B = 90°",
+        "Determine the difference — The acute difference has tangent 1, so A − B = 45°",
+        "Solve simultaneously — Thus A = 67.5° and B = 22.5°"
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "For acute θ, sec θ = 13/5. Find (1 − sin θ)/(1 + sin θ).",
+      "solution": "cos θ = 5/13. sin θ = √(1 − 25/169) = 12/13. The value is (1/13)/(25/13) = 1/25.",
+      "rubric": [
+        "Invert the secant — cos θ = 5/13",
+        "Compute the sine — sin θ = √(1 − 25/169) = 12/13",
+        "Simplify the ratio — The value is (1/13)/(25/13) = 1/25"
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "Given cosec A − cot A = 1/4 for acute A, find sin A and cos A.",
+      "solution": "(cosec A − cot A)(cosec A + cot A) = 1, so the sum is 4. Adding gives 2 cosec A = 17/4, hence sin A = 8/17. Subtracting gives 2 cot A = 15/4, so cot A = 15/8. cos A = cot A sin A = 15/17.",
+      "rubric": [
+        "Use a product identity — (cosec A − cot A)(cosec A + cot A) = 1, so the sum is 4",
+        "Solve for cosecant — Adding gives 2 cosec A = 17/4, hence sin A = 8/17",
+        "Solve for cotangent — Subtracting gives 2 cot A = 15/4, so cot A = 15/8",
+        "Recover the cosine — cos A = cot A sin A = 15/17"
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "For acute θ, prove (sec θ + tan θ)² = (1 + sin θ)/(1 − sin θ).",
+      "solution": "sec θ + tan θ = (1 + sin θ)/cos θ. The square is (1 + sin θ)²/cos² θ. cos² θ = (1 − sin θ)(1 + sin θ). Cancelling the positive common factor gives (1 + sin θ)/(1 − sin θ).",
+      "rubric": [
+        "Rewrite as a quotient — sec θ + tan θ = (1 + sin θ)/cos θ",
+        "Square — The square is (1 + sin θ)²/cos² θ",
+        "Factor the denominator — cos² θ = (1 − sin θ)(1 + sin θ)",
+        "Cancel — Cancelling the positive common factor gives (1 + sin θ)/(1 − sin θ)"
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "If sin A − cos A = 1/5 for acute A, find sin A and cos A.",
+      "solution": "1 − 2 sin A cos A = 1/25. (sin A + cos A)² = 1 + 24/25 = 49/25. The sum is 7/5 because both ratios are positive. Adding and subtracting the equations gives sin A = 4/5 and cos A = 3/5.",
+      "rubric": [
+        "Square the difference — 1 − 2 sin A cos A = 1/25",
+        "Form the squared sum — (sin A + cos A)² = 1 + 24/25 = 49/25",
+        "Choose the positive root — The sum is 7/5 because both ratios are positive",
+        "Solve the pair — Adding and subtracting the equations gives sin A = 4/5 and cos A = 3/5"
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "For acute A, prove that tan A + cot A is at least 2 and identify the equality case.",
+      "solution": "(sin A − cos A)² ≥ 0. Thus 1 ≥ 2 sin A cos A. Then tan A + cot A = 1/(sin A cos A) ≥ 2. Equality requires sin A = cos A, giving A = 45°.",
+      "rubric": [
+        "Start with a square — (sin A − cos A)² ≥ 0",
+        "Use the identity — Thus 1 ≥ 2 sin A cos A",
+        "Divide by the positive product — Then tan A + cot A = 1/(sin A cos A) ≥ 2",
+        "Check equality — Equality requires sin A = cos A, giving A = 45°"
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "If 4 tan A = 3 for acute A, evaluate (2 sin A + 3 cos A)/(3 sin A − 2 cos A) and check that the denominator is nonzero.",
+      "solution": "tan A = 3/4, so use sides 3, 4 and 5. 2(3/5) + 3(4/5) = 18/5. 3(3/5) − 2(4/5) = 1/5, which is nonzero. The ratio equals 18.",
+      "rubric": [
+        "Determine the side ratio — tan A = 3/4, so use sides 3, 4 and 5",
+        "Find the numerator — 2(3/5) + 3(4/5) = 18/5",
+        "Check the denominator — 3(3/5) − 2(4/5) = 1/5, which is nonzero",
+        "Divide — The ratio equals 18"
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "For acute θ, prove (1 + tan² θ)(1 + cot² θ) = 2 + tan² θ + cot² θ, then evaluate the product at 60°.",
+      "solution": "The product equals 1 + tan² θ + cot² θ + tan² θ cot² θ. tan θ cot θ = 1, so the last term equals 1, proving the identity. At 60° the sum is 2 + 3 + 1/3. It equals 16/3.",
+      "rubric": [
+        "Expand — The product equals 1 + tan² θ + cot² θ + tan² θ cot² θ",
+        "Use reciprocals — tan θ cot θ = 1, so the last term equals 1, proving the identity",
+        "Substitute standard values — At 60° the sum is 2 + 3 + 1/3",
+        "Evaluate — It equals 16/3"
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "If sin θ + cos θ = √(3/2) for acute θ, find sin θ cos θ and sin⁴ θ + cos⁴ θ.",
+      "solution": "1 + 2 sin θ cos θ = 3/2. sin θ cos θ = 1/4. sin⁴ θ + cos⁴ θ = (sin² θ + cos² θ)² − 2(sin θ cos θ)². The result is 1 − 2/16 = 7/8.",
+      "rubric": [
+        "Square the sum — 1 + 2 sin θ cos θ = 3/2",
+        "Solve for the product — sin θ cos θ = 1/4",
+        "Express fourth powers — sin⁴ θ + cos⁴ θ = (sin² θ + cos² θ)² − 2(sin θ cos θ)²",
+        "Substitute — The result is 1 − 2/16 = 7/8"
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "If A is acute and 2 sin² A = 3 cos² A, find sin² A, cos² A and sec² A − cosec² A.",
+      "solution": "2(1 − cos² A) = 3 cos² A. Thus cos² A = 2/5 and sin² A = 3/5. sec² A = 5/2 and cosec² A = 5/3. The difference is 5/6.",
+      "rubric": [
+        "Substitute the identity — 2(1 − cos² A) = 3 cos² A",
+        "Find the squared ratios — Thus cos² A = 2/5 and sin² A = 3/5",
+        "Invert — sec² A = 5/2 and cosec² A = 5/3",
+        "Subtract — The difference is 5/6"
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "Show that 1/(1 − sin A) + 1/(1 + sin A) = 2 sec² A for acute A. Hence find A if the sum is 8.",
+      "solution": "The sum is (1 + sin A + 1 − sin A)/(1 − sin² A). It equals 2/cos² A = 2 sec² A. If 2 sec² A = 8, then cos² A = 1/4. cos A = 1/2 gives A = 60°.",
+      "rubric": [
+        "Combine fractions — The sum is (1 + sin A + 1 − sin A)/(1 − sin² A)",
+        "Apply the identity — It equals 2/cos² A = 2 sec² A",
+        "Solve for the cosine — If 2 sec² A = 8, then cos² A = 1/4",
+        "Identify the acute angle — cos A = 1/2 gives A = 60°"
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "For acute A, prove (sin A + cos A)/(sec A + cosec A) = sin A cos A and evaluate it for tan A = 2.",
+      "solution": "sec A + cosec A = (sin A + cos A)/(sin A cos A). The positive sum cancels, giving sin A cos A. Legs 2 and 1 give hypotenuse √5. The value is (2/√5)(1/√5) = 2/5.",
+      "rubric": [
+        "Combine the denominator — sec A + cosec A = (sin A + cos A)/(sin A cos A)",
+        "Cancel safely — The positive sum cancels, giving sin A cos A",
+        "Use a triangle — Legs 2 and 1 give hypotenuse √5",
+        "Calculate the product — The value is (2/√5)(1/√5) = 2/5"
+      ]
+    }
+  ]
+}

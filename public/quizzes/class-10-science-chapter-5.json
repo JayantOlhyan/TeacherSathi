@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which pigment traps light energy for photosynthesis in green leaves?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Haemoglobin"
+        },
+        {
+          "id": "B",
+          "text": "Bile pigment"
+        },
+        {
+          "id": "C",
+          "text": "Chlorophyll"
+        },
+        {
+          "id": "D",
+          "text": "Melanin"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Chlorophyll absorbs light that powers photosynthesis.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which plant tissue transports water from roots to leaves?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Epidermis"
+        },
+        {
+          "id": "B",
+          "text": "Xylem"
+        },
+        {
+          "id": "C",
+          "text": "Cork"
+        },
+        {
+          "id": "D",
+          "text": "Phloem"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Xylem carries water and dissolved minerals upwards.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "What is the structural and functional unit of a kidney?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Villus"
+        },
+        {
+          "id": "B",
+          "text": "Alveolus"
+        },
+        {
+          "id": "C",
+          "text": "Neuron"
+        },
+        {
+          "id": "D",
+          "text": "Nephron"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Nephrons filter blood and modify the filtrate to form urine.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "How do villi aid absorption in the small intestine?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They pump blood"
+        },
+        {
+          "id": "B",
+          "text": "They produce bile"
+        },
+        {
+          "id": "C",
+          "text": "They grind food"
+        },
+        {
+          "id": "D",
+          "text": "They increase surface area"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Numerous projections provide a large area for nutrient uptake.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "Which vessel returns oxygenated blood from the lungs to the heart?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vena cava"
+        },
+        {
+          "id": "B",
+          "text": "Aorta"
+        },
+        {
+          "id": "C",
+          "text": "Pulmonary vein"
+        },
+        {
+          "id": "D",
+          "text": "Pulmonary artery"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Pulmonary veins carry oxygen-rich blood to the left atrium.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "What is the main effect of bile salts on large fat globules?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They break them into small droplets"
+        },
+        {
+          "id": "B",
+          "text": "They turn fat into glucose"
+        },
+        {
+          "id": "C",
+          "text": "They produce starch"
+        },
+        {
+          "id": "D",
+          "text": "They digest proteins"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Emulsification increases the surface available to fat-digesting enzymes.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "What happens to gas exchange and water loss when most leaf stomata close?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both generally increase"
+        },
+        {
+          "id": "B",
+          "text": "Both generally decrease"
+        },
+        {
+          "id": "C",
+          "text": "Only water loss increases"
+        },
+        {
+          "id": "D",
+          "text": "Only gas exchange increases"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Closing pores restricts carbon dioxide entry and water vapour exit.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "Which path does blood follow from the right ventricle to the left atrium?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pulmonary artery → lungs → pulmonary vein"
+        },
+        {
+          "id": "B",
+          "text": "Pulmonary vein → lungs → pulmonary artery"
+        },
+        {
+          "id": "C",
+          "text": "Vena cava → body → aorta"
+        },
+        {
+          "id": "D",
+          "text": "Aorta → body → vena cava"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Blood travels to the lungs in the pulmonary artery and returns oxygenated in pulmonary veins.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "Why does aerobic respiration yield more usable energy per glucose molecule than lactic acid formation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oxygen supplies extra glucose"
+        },
+        {
+          "id": "B",
+          "text": "Glucose is converted entirely into lactic acid"
+        },
+        {
+          "id": "C",
+          "text": "Glucose is oxidised more completely"
+        },
+        {
+          "id": "D",
+          "text": "Carbon dioxide stores all the released energy"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Carbon dioxide and water are the end products of complete oxidation. Lactic acid retains chemical energy.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "A nephron filters glucose into its tubule, yet very little appears in normal urine. What explains this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selective reabsorption into blood"
+        },
+        {
+          "id": "B",
+          "text": "The bladder converts it into water"
+        },
+        {
+          "id": "C",
+          "text": "Glucose cannot enter the filtrate"
+        },
+        {
+          "id": "D",
+          "text": "The ureter traps all glucose"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Tubule cells return useful substances such as glucose to the blood.",
+      "difficulty": "Hard"
+    }
+  ]
+}

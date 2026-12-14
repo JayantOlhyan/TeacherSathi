@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which instrument measures electric current?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Voltmeter"
+        },
+        {
+          "id": "B",
+          "text": "Calorimeter"
+        },
+        {
+          "id": "C",
+          "text": "Barometer"
+        },
+        {
+          "id": "D",
+          "text": "Ammeter"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "An ammeter measures charge flow per unit time.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "What is the SI unit of electrical resistance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Joule"
+        },
+        {
+          "id": "B",
+          "text": "Ampere"
+        },
+        {
+          "id": "C",
+          "text": "Volt"
+        },
+        {
+          "id": "D",
+          "text": "Ohm"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "One ohm equals one volt per ampere.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "What current corresponds to 12 C passing a point in 4 s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 A"
+        },
+        {
+          "id": "B",
+          "text": "16 A"
+        },
+        {
+          "id": "C",
+          "text": "8 A"
+        },
+        {
+          "id": "D",
+          "text": "48 A"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Current is charge divided by time, so I = 12/4 = 3 A.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "A resistor carries 0.5 A at 6 V. What is its resistance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 Ω"
+        },
+        {
+          "id": "B",
+          "text": "0.5 Ω"
+        },
+        {
+          "id": "C",
+          "text": "6 Ω"
+        },
+        {
+          "id": "D",
+          "text": "12 Ω"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "R = V/I = 6/0.5 = 12 Ω.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "What is the equivalent resistance of 6 Ω and 3 Ω in parallel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 Ω"
+        },
+        {
+          "id": "B",
+          "text": "9 Ω"
+        },
+        {
+          "id": "C",
+          "text": "4.5 Ω"
+        },
+        {
+          "id": "D",
+          "text": "3 Ω"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The reciprocal sum is 1/6 + 1/3 = 1/2, giving 2 Ω.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "A 100 W lamp runs for 5 hours. What electrical energy does it consume?",
+      "options": [
+        {
+          "id": "A",
+          "text": "500 kWh"
+        },
+        {
+          "id": "B",
+          "text": "0.5 kWh"
+        },
+        {
+          "id": "C",
+          "text": "50 kWh"
+        },
+        {
+          "id": "D",
+          "text": "5 kWh"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Convert 100 W to 0.1 kW and multiply by 5 hours.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "For a fixed resistance and time, how does doubling the current affect the heat produced?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It quadruples"
+        },
+        {
+          "id": "B",
+          "text": "It remains unchanged"
+        },
+        {
+          "id": "C",
+          "text": "It halves"
+        },
+        {
+          "id": "D",
+          "text": "It doubles"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Joule heating is proportional to I², so a factor of 2 in current gives a factor of 4 in heat.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "A uniform wire is stretched to twice its length at constant volume and resistivity. What is its new resistance if it was R?",
+      "options": [
+        {
+          "id": "A",
+          "text": "R/4"
+        },
+        {
+          "id": "B",
+          "text": "R/2"
+        },
+        {
+          "id": "C",
+          "text": "4R"
+        },
+        {
+          "id": "D",
+          "text": "2R"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The area halves as length doubles. Since resistance varies as length divided by area, it quadruples.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A 4 Ω resistor is in series with a parallel pair of 6 Ω and 3 Ω across 12 V. What current flows through the 3 Ω branch?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 A"
+        },
+        {
+          "id": "B",
+          "text": "4/3 A"
+        },
+        {
+          "id": "C",
+          "text": "2 A"
+        },
+        {
+          "id": "D",
+          "text": "2/3 A"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The parallel pair is 2 Ω, so total current is 2 A. The pair receives 4 V and its 3 Ω branch carries 4/3 A.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "Two resistors of 2 Ω and 8 Ω operate in parallel for equal times. What is the ratio of heat in the 2 Ω resistor to that in the 8 Ω resistor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 to 1"
+        },
+        {
+          "id": "B",
+          "text": "16 to 1"
+        },
+        {
+          "id": "C",
+          "text": "4 to 1"
+        },
+        {
+          "id": "D",
+          "text": "1 to 4"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "At equal voltage and time, heat varies as 1/R. The ratio is 8/2 = 4.",
+      "difficulty": "Hard"
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Balance a chemical equation and classify the reaction from its pattern.",
+    "revision": [
+      "Reactants appear to the left of the arrow and products to the right.",
+      "Balancing conserves the number of atoms of each element.",
+      "Combination gives one product, while decomposition splits one compound.",
+      "In oxygen-transfer reactions, gaining oxygen is oxidation and losing it is reduction."
+    ],
+    "misconception": "Changing a subscript changes the substance. Balance an equation by changing coefficients.",
+    "activity": "Draw a two-column atom ledger for Mg + O₂ → MgO. Partners adjust whole-number coefficients, then exchange ledgers and recount each element.",
+    "example": "Balance Fe + O₂ → Fe₂O₃ and classify the reaction.",
+    "steps": [
+      "Oxygen comes in groups of two and three. Use six oxygen atoms on each side.",
+      "Write 3O₂ and 2Fe₂O₃. The product now contains four iron atoms.",
+      "The balanced equation is 4Fe + 3O₂ → 2Fe₂O₃. Two reactants form one compound, so this is combination."
+    ],
+    "exit": "Balance CaCO₃ → CaO + CO₂ and name the reaction type.",
+    "answer": "All coefficients are 1. Both sides contain one Ca, one C and three O atoms. This is decomposition."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "Why is melting ice a physical change but rusting iron a chemical change?",
+      "solution": "Liquid water still contains H₂O molecules. Rusting produces new substances including hydrated iron(III) oxide.",
+      "rubric": [
+        "Recognise unchanged water composition",
+        "Identify new material in rusting"
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "What does the arrow represent in a chemical equation? Which side lists the substances consumed?",
+      "solution": "The arrow shows the direction of chemical change from reactants to products. The reactants appear on the left.",
+      "rubric": [
+        "Explain direction of change",
+        "Locate reactants"
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "A pupil changes H₂O to H₂O₂ while balancing an equation. Explain the mistake and the correct kind of adjustment.",
+      "solution": "H₂O₂ is hydrogen peroxide, a different compound from water. Change coefficients before formulas to adjust particle counts without changing identity.",
+      "rubric": [
+        "Explain changed chemical identity",
+        "Use coefficients"
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "A reaction equation contains CaCO₃(s) and CO₂(g). Explain both state symbols.",
+      "solution": "The symbol (s) identifies solid calcium carbonate. The symbol (g) identifies gaseous carbon dioxide.",
+      "rubric": [
+        "Interpret solid state",
+        "Interpret gaseous state"
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "How does a combination reaction differ from a decomposition reaction in the number of substances involved?",
+      "solution": "In combination, two or more reactants yield one product. In decomposition, one reactant gives two or more products.",
+      "rubric": [
+        "Describe combination",
+        "Describe decomposition"
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "A reaction transfers 60 kJ of heat to its surroundings. Classify the reaction and state what happens to the surroundings if no heat escapes from them.",
+      "solution": "The reaction is exothermic because it releases heat. The surroundings gain 60 kJ of energy.",
+      "rubric": [
+        "Classify as exothermic",
+        "State energy gained"
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "Why does an equation need to be balanced even when all substance formulas are correct?",
+      "solution": "Ordinary chemical changes rearrange atoms without creating or destroying them. Each element must therefore have the same atom count on both sides.",
+      "rubric": [
+        "State atom conservation",
+        "Relate it to matching counts"
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "What is a precipitate? Does a colour change alone prove that one formed?",
+      "solution": "A precipitate is an insoluble solid formed in a solution. A solution can change colour while remaining clear, so colour alone is insufficient.",
+      "rubric": [
+        "Define precipitate",
+        "Distinguish colour from solid formation"
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "A chip packet is filled with nitrogen. What change in the food does this slow, and why?",
+      "solution": "It slows oxidative rancidity of fats. Nitrogen displaces much of the oxygen that would react with the fats.",
+      "rubric": [
+        "Identify rancidity",
+        "Explain reduced oxygen exposure"
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "An iron gate rusts first where paint has chipped. Account for this pattern.",
+      "solution": "Intact paint limits contact with air and moisture. Chipped areas expose iron to both, allowing rusting.",
+      "rubric": [
+        "Describe barrier",
+        "Explain local exposure"
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "Balance Mg + O₂ → MgO and classify it by the number of products. Show your atom check.",
+      "solution": "2Mg + O₂ → 2MgO. Both sides have two Mg atoms and two O atoms. Two reactants form one product, so this is combination.",
+      "rubric": [
+        "Give balanced coefficients",
+        "Check both elements",
+        "Classify with reason"
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "Classify CaCO₃ → CaO + CO₂. Verify conservation by counting the atoms on each side.",
+      "solution": "One reactant splits into two products, so this is decomposition. Both sides have one Ca and one C. The three O atoms on the left equal one in CaO plus two in CO₂.",
+      "rubric": [
+        "Classify decomposition",
+        "Check calcium and carbon",
+        "Check oxygen"
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "In Fe + CuSO₄ → FeSO₄ + Cu, identify the displaced element, compare metal reactivity and predict the solution colour change.",
+      "solution": "Copper is displaced. Iron is more reactive than copper and takes its place. Blue copper sulfate solution is replaced by pale green iron(II) sulfate solution.",
+      "rubric": [
+        "Identify copper",
+        "Rank Fe above Cu",
+        "Give blue to pale green"
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "In CuO + H₂ → Cu + H₂O, explain which reactant is oxidised and which is reduced. Why is this a redox reaction?",
+      "solution": "Hydrogen gains oxygen to form water and is oxidised. Copper(II) oxide loses oxygen and is reduced. Both changes occur in the same reaction, making it redox.",
+      "rubric": [
+        "Identify oxygen gain",
+        "Identify oxygen loss",
+        "Explain simultaneous changes"
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "A sealed vessel contains 25 g of a substance. Its complete decomposition gives 14 g of a solid and one gas. Find the gas mass and explain why the sealed vessel has the same overall mass afterwards.",
+      "solution": "Conservation gives 25 = 14 + gas mass in grams. The gas therefore has mass 11 g. It stays inside the vessel, so matter has not left the system.",
+      "rubric": [
+        "Form mass balance",
+        "Find 11 g",
+        "Explain retention of gas"
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "Explain why the statement “all decomposition reactions need heat as their energy source” is too broad. Name two other energy sources and give one example.",
+      "solution": "Light and electrical energy can also drive decomposition. For example, light causes silver chloride to break down into silver and chlorine.",
+      "rubric": [
+        "Identify light",
+        "Identify electrical energy",
+        "Give matching example"
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "Why is respiration classified as exothermic even though there is no visible flame? Name the two main chemical products of aerobic respiration of glucose.",
+      "solution": "The breakdown of glucose with oxygen releases energy, some as heat. A flame is unnecessary for heat release. Carbon dioxide and water are the chemical products.",
+      "rubric": [
+        "Explain net energy release",
+        "Distinguish heat from flame",
+        "Name both products"
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "A food sample containing oil develops an unpleasant smell in storage. Explain the likely process and two ways commercial packaging or storage can slow it.",
+      "solution": "Oxidation of fats produces rancid odours. An oxygen-resistant sealed package limits further oxygen entry. Lower storage temperature slows the oxidation reactions.",
+      "rubric": [
+        "Link odour to fat oxidation",
+        "Explain oxygen barrier",
+        "Explain temperature effect"
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "Classify Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl in aqueous solution in two ways. Which product separates as a solid?",
+      "solution": "The ions exchange partners, making this double displacement. Insoluble barium sulfate separates as a solid. Formation of this solid also makes it a precipitation reaction.",
+      "rubric": [
+        "Explain ion exchange",
+        "Identify BaSO₄ solid",
+        "Classify precipitation"
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "A balanced equation reads 2H₂ + O₂ → 2H₂O. Interpret the coefficients as particle numbers. Does the equation mean two grams of hydrogen react with one gram of oxygen? Explain.",
+      "solution": "Two hydrogen molecules react with one oxygen molecule to form two water molecules. The coefficients count molecules, not grams. The molecules have different masses, so their mass ratio differs from the number ratio.",
+      "rubric": [
+        "Read all molecule counts",
+        "Reject direct gram interpretation",
+        "Explain different particle masses"
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "Balance Al + O₂ → Al₂O₃ using the smallest positive whole numbers. Explain how you chose the coefficients and verify both elements.",
+      "solution": "The smallest common multiple of 2 and 3 is 6 oxygen atoms. This requires 3O₂ and 2Al₂O₃. The products contain four Al atoms, giving 4Al + 3O₂ → 2Al₂O₃. Both sides contain four Al and six O.",
+      "rubric": [
+        "Identify six oxygen atoms",
+        "Choose oxygen and oxide coefficients",
+        "Set aluminium coefficient",
+        "Check both totals"
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "A reaction record says that solid calcium oxide and liquid water yield solid calcium hydroxide with heat release. Write a balanced equation with states, check hydrogen and oxygen, and classify by product count and heat flow.",
+      "solution": "CaO(s) + H₂O(l) → Ca(OH)₂(s). Both sides have two H and two O atoms. One product forms from two reactants, so this is combination. Heat flows out, so it is exothermic.",
+      "rubric": [
+        "Write correct equation with states",
+        "Check H and O",
+        "Explain combination",
+        "Explain exothermic change"
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "Compare Zn + CuSO₄ → ZnSO₄ + Cu and AgNO₃ + NaCl → AgCl + NaNO₃ in aqueous media. Identify the reaction types, the key particle change in each and the visible solid in each.",
+      "solution": "The first is single displacement because zinc replaces copper in its salt. Copper metal appears. The second is double displacement because the ions exchange partners. Insoluble silver chloride forms a white precipitate.",
+      "rubric": [
+        "Explain single displacement",
+        "Identify copper solid",
+        "Explain double displacement",
+        "Identify white AgCl"
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "In Fe₂O₃ + 3CO → 2Fe + 3CO₂, identify the oxidised and reduced substances and assign both agent roles using oxygen transfer.",
+      "solution": "CO gains oxygen to form CO₂ and is oxidised. Fe₂O₃ loses oxygen to form iron and is reduced. CO removes oxygen from the oxide, so it is the reducing agent. Fe₂O₃ supplies oxygen, so it is the oxidising agent.",
+      "rubric": [
+        "Explain CO oxidation",
+        "Explain iron oxide reduction",
+        "Assign reducing agent",
+        "Assign oxidising agent"
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "A record shows that 12 g of magnesium gives 20 g of magnesium oxide when all the metal reacts with oxygen. Explain the mass gain, determine the oxygen mass and predict the product mass for 30 g of magnesium under the same assumptions.",
+      "solution": "Oxygen from the surroundings joins the metal. Its mass is 20 − 12 = 8 g. The product-to-metal mass ratio is 20/12 = 5/3. Thus 30 g of metal forms 30 × 5/3 = 50 g of oxide.",
+      "rubric": [
+        "Explain oxygen uptake",
+        "Calculate 8 g",
+        "Set up fixed ratio",
+        "Predict 50 g"
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "Three identical bare iron objects are stored in dry air, oxygen-free water in a sealed container, and moist air respectively. Predict where ordinary rusting is greatest and explain each comparison.",
+      "solution": "Ordinary rusting requires both oxygen and water. Dry air lacks sufficient water. Oxygen-free water lacks the oxygen needed. Moist air supplies both, so the third object rusts most.",
+      "rubric": [
+        "State both requirements",
+        "Explain dry air",
+        "Explain oxygen-free water",
+        "Identify moist air with reason"
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "A white wall coated with calcium hydroxide develops a hard calcium carbonate layer through contact with carbon dioxide. Identify the other product, write the balanced equation, check the oxygen count and explain the hard layer.",
+      "solution": "Water is the other product. Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. There are four oxygen atoms on each side. The solid calcium carbonate remains as a hard coating on the wall.",
+      "rubric": [
+        "Name water",
+        "Balance reaction",
+        "Check four oxygens",
+        "Explain carbonate coating"
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "Compare the black coating on silver with the green coating on copper in moist air. Name each coating, identify the relevant atmospheric substances and give the shared process.",
+      "solution": "Silver forms black silver sulfide through contact with sulfur compounds such as hydrogen sulfide. Copper forms green basic copper carbonate in the presence of oxygen, moisture and carbon dioxide. Both are examples of corrosion.",
+      "rubric": [
+        "Identify silver sulfide",
+        "Link silver to sulfur compounds",
+        "Identify basic copper carbonate and atmospheric conditions",
+        "Recognise corrosion"
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "A pupil claims that bubbles always imply a chemical reaction and that no visible change means no reaction. Explain why both claims fail using boiling water and the neutralisation of two clear solutions. Give one useful additional observation.",
+      "solution": "Boiling produces bubbles of water vapour without changing H₂O. Clear acid and alkali solutions can react to form salt and water. Their mixture may remain clear despite new products. A recorded temperature change can provide supporting evidence of energy transfer.",
+      "rubric": [
+        "Use physical bubbling example",
+        "Identify neutralisation products",
+        "Explain lack of visible change",
+        "Give relevant additional observation"
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "A diagram shows three A₂ molecules and four B₂ molecules. The only product is AB, formed according to A₂ + B₂ → 2AB. Predict the final particle counts when no further reaction is possible and check conservation.",
+      "solution": "Each A₂ uses one B₂, so only three pairs react. They make six AB molecules. One B₂ and no A₂ remain. The final six A atoms and eight B atoms match the original counts.",
+      "rubric": [
+        "Identify three reacting pairs",
+        "Predict six AB",
+        "Account for unused B₂ and depleted A₂",
+        "Check both atom totals"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Connect the zeroes of a quadratic with its factors, graph and coefficients.",
+    "revision": [
+      "A number r is a zero if p(r) = 0.",
+      "The distinct real zeroes are the x-coordinates where y = p(x) meets the x-axis.",
+      "For ax² + bx + c with a ≠ 0, the sum of the two zeroes is −b/a.",
+      "Their product is c/a. Count a repeated zero twice in both formulas."
+    ],
+    "misconception": "Compute the product of zeroes as c/a. For a monic quadratic this simplifies to c.",
+    "activity": "Have pupils tabulate y = (x − 1)(x − 3) for x from 0 to 4. Plot the points, sketch the curve and compare the intercepts with the factors.",
+    "example": "Find the zeroes of 2x² − 7x + 3 and check their sum and product.",
+    "steps": [
+      "Split the middle term to get 2x² − 6x − x + 3.",
+      "Factor as (2x − 1)(x − 3). The zeroes are 1/2 and 3.",
+      "Their sum is 7/2 = −b/a and their product is 3/2 = c/a."
+    ],
+    "exit": "Write a quadratic polynomial with leading coefficient 1 and zeroes −2 and 4.",
+    "answer": "(x + 2)(x − 4) = x² − 2x − 8."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Is −3 a zero of x² + 5x + 6? Show why.",
+      "solution": "p(−3) = 9 − 15 + 6. This equals 0, so −3 is a zero.",
+      "rubric": [
+        "Substitute −3",
+        "Interpret the result"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Find k if 4 is a zero of 2x² − kx + 8.",
+      "solution": "32 − 4k + 8 = 0. 4k = 40 gives k = 10.",
+      "rubric": [
+        "Set the value to zero",
+        "Solve"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "A graph of y = p(x) touches the x-axis at x = −1 and crosses it at x = 4. There are no other contacts. List and count the distinct real zeroes.",
+      "solution": "Both touching and crossing give y = 0, at −1 and 4. There are two distinct real zeroes.",
+      "rubric": [
+        "Identify both contacts",
+        "Count distinct values"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Find the sum and product of the zeroes of 5x² + 3x − 2 without solving.",
+      "solution": "Sum = −b/a = −3/5. Product = c/a = −2/5.",
+      "rubric": [
+        "Calculate the sum",
+        "Calculate the product"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Construct a monic quadratic with zeroes −4 and 6.",
+      "solution": "The polynomial is (x + 4)(x − 6). This gives x² − 2x − 24.",
+      "rubric": [
+        "Use both linear factors",
+        "Expand"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "One zero of 3x² − 10x + 3 is 3. Find the other using the product.",
+      "solution": "For the other zero β, 3β = 3/3 = 1. β = 1/3.",
+      "rubric": [
+        "Use the product relationship",
+        "Isolate the other zero"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Find the zeroes of 7x² − 21x.",
+      "solution": "7x² − 21x = 7x(x − 3). The zeroes are 0 and 3.",
+      "rubric": [
+        "Factor out x",
+        "Solve both factors"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "The zeroes of x² + (k − 2)x + 5 sum to 9. Find k.",
+      "solution": "−(k − 2) = 9. 2 − k = 9 gives k = −7.",
+      "rubric": [
+        "Translate the given sum",
+        "Solve for k"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "For what value of a do the zeroes of ax² + 7x − 8 have product −4?",
+      "solution": "−8/a = −4, with a ≠ 0. −8 = −4a gives a = 2.",
+      "rubric": [
+        "Set the coefficient ratio",
+        "Solve for a"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Why does x² + 9 have no real zero? What does this mean for its graph?",
+      "solution": "For real x, x² ≥ 0, so x² + 9 ≥ 9 > 0. The graph lies above the x-axis and never meets it.",
+      "rubric": [
+        "Use nonnegativity",
+        "Describe the graph"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Find the zeroes of 2x² − 7x − 4 and verify both coefficient relationships.",
+      "solution": "2x² − 7x − 4 = (2x + 1)(x − 4). The zeroes are −1/2 and 4. Their sum is 7/2 = −b/a and product is −2 = c/a.",
+      "rubric": [
+        "Factor the quadratic",
+        "Identify both zeroes",
+        "Check both relationships"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Find a quadratic with integer coefficients whose zeroes have sum 3/4 and product −5/2. Check its coefficients.",
+      "solution": "Start with x² − (3/4)x − 5/2. Multiplying by 4 gives 4x² − 3x − 10. −b/a = 3/4 and c/a = −10/4 = −5/2.",
+      "rubric": [
+        "Use the monic form",
+        "Clear fractions",
+        "Check the ratios"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "If α and β are zeroes of x² + 6x + 4, evaluate α² + β² without solving.",
+      "solution": "α + β = −6 and αβ = 4. α² + β² = (α + β)² − 2αβ. The value is 36 − 8 = 28.",
+      "rubric": [
+        "Read off both ratios",
+        "Use the square identity",
+        "Evaluate"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "For the zeroes α and β of 3x² − 11x + 2, find 1/α + 1/β. Explain why the expression exists.",
+      "solution": "α + β = 11/3 and αβ = 2/3. The product is nonzero, so both reciprocals exist. 1/α + 1/β = (α + β)/(αβ) = 11/2.",
+      "rubric": [
+        "Find the sum and product",
+        "Address the denominator",
+        "Combine fractions"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Find k and both zeroes if x² − 12x + k has one zero twice the other.",
+      "solution": "Write them as t and 2t. 3t = 12 gives t = 4, so they are 4 and 8. k = 4 × 8 = 32.",
+      "rubric": [
+        "Represent the zeroes",
+        "Use the sum",
+        "Use the product"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A quadratic p has zeroes 1 and −5 and satisfies p(0) = 15. Find p in expanded form.",
+      "solution": "p(x) = a(x − 1)(x + 5). p(0) = −5a = 15 gives a = −3. p(x) = −3x² − 12x + 15.",
+      "rubric": [
+        "Set up the factor form",
+        "Determine the scale",
+        "Expand"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A student says the zeroes of 4x² + 4x − 3 are 3/2 and −1/2. Use the sum to detect the error and find the correct zeroes.",
+      "solution": "The proposed sum is 1, whereas −b/a = −1. 4x² + 4x − 3 = (2x + 3)(2x − 1). Thus the zeroes are −3/2 and 1/2.",
+      "rubric": [
+        "Show the sum mismatch",
+        "Factor correctly",
+        "Give both zeroes"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "If the zeroes of 2x² + (k + 1)x − 18 are opposites, find k and the zeroes.",
+      "solution": "Opposites have sum 0, so −(k + 1)/2 = 0. Thus k = −1. 2x² − 18 = 2(x − 3)(x + 3), giving 3 and −3.",
+      "rubric": [
+        "Impose zero sum",
+        "Determine k",
+        "Solve the resulting polynomial"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "The zeroes of x² − 9x + 14 are α and β. Find the positive difference between them using only their sum and product.",
+      "solution": "α + β = 9 and αβ = 14. (α − β)² = 9² − 4 × 14 = 25. The positive difference is √25 = 5.",
+      "rubric": [
+        "Read the coefficients",
+        "Form the squared difference",
+        "Take the positive root"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Two quadratics x² − 5x + 6 and x² + kx − 8 share the smaller zero of the first. Find k and the other zero of the second.",
+      "solution": "(x − 2)(x − 3) gives the smaller zero 2. 4 + 2k − 8 = 0 gives k = 2. The other zero is −8/2 = −4.",
+      "rubric": [
+        "Find the shared zero",
+        "Determine k",
+        "Use the product"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "For zeroes α, β of 2x² − 7x + 3, construct a quadratic with integer coefficients whose zeroes are α + 2 and β + 2.",
+      "solution": "The sum is 7/2 and product is 3/2. The new sum is 7/2 + 4 = 15/2. The product is 3/2 + 2(7/2) + 4 = 25/2. Using x² minus the sum times x plus the product and clearing denominators gives 2x² − 15x + 25.",
+      "rubric": [
+        "Read the original ratios",
+        "Compute the new sum",
+        "Compute the new product",
+        "Form the polynomial"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "The zeroes of 3x² + 5x − 2 are α and β. Form a quadratic whose zeroes are 1/α and 1/β. Justify the construction.",
+      "solution": "The sum is −5/3 and product −2/3, so neither zero is 0. (α + β)/(αβ) = 5/2. 1/(αβ) = −3/2. Multiplying x² − (5/2)x − 3/2 by 2 gives 2x² − 5x − 3.",
+      "rubric": [
+        "Establish nonzero product",
+        "Compute reciprocal sum",
+        "Compute reciprocal product",
+        "Construct the polynomial"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "For zeroes α, β of x² − 5x + 3, construct a monic quadratic with zeroes α² and β².",
+      "solution": "α + β = 5 and αβ = 3. α² + β² = 25 − 6 = 19. α²β² = 3² = 9. The required polynomial is x² − 19x + 9.",
+      "rubric": [
+        "Read original values",
+        "Compute the sum of squares",
+        "Compute the product",
+        "Construct the quadratic"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "The zeroes of x² − kx + 24 are positive and differ by 2. Determine the zeroes and k.",
+      "solution": "Write them as t and t + 2 for t > 0. t(t + 2) = 24, so (t − 4)(t + 6) = 0. Reject −6. The zeroes are 4 and 6. Their sum gives k = 10.",
+      "rubric": [
+        "Represent both zeroes",
+        "Apply their product",
+        "Use positivity",
+        "Find k"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "If α and β are zeroes of x² + 4x + 1, evaluate α³ + β³ and α/β + β/α.",
+      "solution": "α + β = −4 and αβ = 1. α³ + β³ = (−4)³ − 3(1)(−4) = −52. α² + β² = 16 − 2 = 14. α/β + β/α = (α² + β²)/(αβ) = 14.",
+      "rubric": [
+        "Find original sum and product",
+        "Apply the cube identity",
+        "Find the square sum",
+        "Evaluate the ratios"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A quadratic has x-intercepts (−2, 0) and (3, 0) and y-intercept (0, −12). Determine the polynomial and find its value at x = 4.",
+      "solution": "p(x) = a(x + 2)(x − 3). −6a = −12 gives a = 2. p(x) = 2x² − 2x − 12. p(4) = 32 − 8 − 12 = 12.",
+      "rubric": [
+        "Translate the intercepts",
+        "Use the y-intercept",
+        "Give the polynomial",
+        "Evaluate"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Find all real k such that the zeroes of x² − kx + 9 are equal. State the repeated zero for each k.",
+      "solution": "Let both zeroes be t, so t² = 9. Hence t = 3 or −3. The sum gives k = 2t. For k = 6 the repeated zero is 3, and for k = −6 it is −3.",
+      "rubric": [
+        "Represent the repeated zero",
+        "Find both possible values",
+        "Relate k to t",
+        "Pair the cases"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A nonzero real number r and its reciprocal are the zeroes of (k − 2)x² − 10x + 3. Find k and the zeroes.",
+      "solution": "The product is 1, so 3/(k − 2) = 1. Thus k = 5. 3x² − 10x + 3 = (3x − 1)(x − 3). The zeroes are 1/3 and 3.",
+      "rubric": [
+        "Use the reciprocal product",
+        "Find k",
+        "Factor the quadratic",
+        "Give the reciprocal pair"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Two distinct real zeroes α and β have sum 8 and satisfy α² + β² = 34. Find their product, form a monic polynomial and identify the zeroes.",
+      "solution": "64 = 34 + 2αβ. Thus αβ = 15. The polynomial is x² − 8x + 15. (x − 3)(x − 5) gives 3 and 5.",
+      "rubric": [
+        "Relate the sums",
+        "Determine their product",
+        "Construct the polynomial",
+        "Factor and solve"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Let α, β be zeroes of x² − 7x + 10. Construct a monic quadratic with zeroes 2α − β and 2β − α, without finding α or β.",
+      "solution": "α + β = 7, αβ = 10 and α² + β² = 49 − 20 = 29. The transformed sum simplifies to α + β = 7. Expanding gives 5αβ − 2(α² + β²) = 50 − 58 = −8. Hence the required polynomial is x² − 7x − 8.",
+      "rubric": [
+        "Compute original symmetric values",
+        "Compute the new sum",
+        "Compute the new product",
+        "Construct the polynomial"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Solve quadratic equations and decide which roots fit a practical problem.",
+    "revision": [
+      "Write the equation as ax² + bx + c = 0 with a ≠ 0.",
+      "A product is zero if at least one factor is zero.",
+      "D = b² − 4ac. Positive, zero and negative D give two distinct, one repeated and no real roots respectively.",
+      "For D ≥ 0, x = (−b ± √D)/(2a)."
+    ],
+    "misconception": "Discarding every negative root is wrong. Check the meaning of the variable before rejecting a root.",
+    "activity": "Give groups 48 square tiles. Make rectangles with whole-number sides, then find the one whose length exceeds its width by 2 units. Compare with the algebraic roots.",
+    "example": "A rectangle has area 48 cm² and length 2 cm greater than its width. Find its dimensions.",
+    "steps": [
+      "Let the width be x cm. Then x(x + 2) = 48, so x² + 2x − 48 = 0.",
+      "Factor as (x + 8)(x − 6) = 0. The roots are −8 and 6.",
+      "The width must be positive. The dimensions are 6 cm and 8 cm, with area 48 cm²."
+    ],
+    "exit": "How many distinct real roots does 2x² − 4x + 2 = 0 have?",
+    "answer": "D = 16 − 16 = 0. There is one distinct real root, x = 1."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "Is (x + 2)² = x² + 9 quadratic? Justify.",
+      "solution": "Expansion gives x² + 4x + 4 = x² + 9. Cancellation leaves 4x − 5 = 0, which is linear.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Expansion gives x² + 4x + 4 = x² + 9.",
+        "1 mark for showing this step or its equivalent — Cancellation leaves 4x − 5 = 0, which is linear."
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "Solve x² − 11x + 24 = 0 by factorisation.",
+      "solution": "Write (x − 3)(x − 8) = 0. Hence x = 3 or 8.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Write (x − 3)(x − 8) = 0.",
+        "1 mark for showing this step or its equivalent — Hence x = 3 or 8."
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "Find k if 3 is a root of 2x² + kx − 6 = 0.",
+      "solution": "Substitution gives 18 + 3k − 6 = 0. Thus 3k = −12 and k = −4.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Substitution gives 18 + 3k − 6 = 0.",
+        "1 mark for showing this step or its equivalent — Thus 3k = −12 and k = −4."
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "Determine the nature of the roots of 4x² + x + 3 = 0.",
+      "solution": "The discriminant is 1 − 48 = −47. It is negative, so there are no real roots.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The discriminant is 1 − 48 = −47.",
+        "1 mark for showing this step or its equivalent — It is negative, so there are no real roots."
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "Solve 5x² = 20x without losing a root.",
+      "solution": "Factor to obtain 5x(x − 4) = 0. The roots are 0 and 4.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Factor to obtain 5x(x − 4) = 0.",
+        "1 mark for showing this step or its equivalent — The roots are 0 and 4."
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "Find the repeated root of 9x² + 12x + 4 = 0.",
+      "solution": "The equation is (3x + 2)² = 0. Thus 3x = −2 and the repeated root is −2/3.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The equation is (3x + 2)² = 0.",
+        "1 mark for showing this step or its equivalent — Thus 3x = −2 and the repeated root is −2/3."
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "For which value of m is (2m + 5)x² + x − 2 = 0 linear? Explain.",
+      "solution": "The quadratic coefficient must vanish while the coefficient of x stays nonzero. Solving 2m + 5 = 0 gives m = −5/2.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The quadratic coefficient must vanish while the coefficient of x stays nonzero.",
+        "1 mark for showing this step or its equivalent — Solving 2m + 5 = 0 gives m = −5/2."
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "Find both real solutions of (x − 4)² = 7.",
+      "solution": "Taking both square roots gives x − 4 = ±√7. The solutions are 4 + √7 and 4 − √7.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Taking both square roots gives x − 4 = ±√7.",
+        "1 mark for showing this step or its equivalent — The solutions are 4 + √7 and 4 − √7."
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "Write a monic quadratic equation with roots 5 and −2.",
+      "solution": "Use (x − 5)(x + 2) = 0. Expansion gives x² − 3x − 10 = 0.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Use (x − 5)(x + 2) = 0.",
+        "1 mark for showing this step or its equivalent — Expansion gives x² − 3x − 10 = 0."
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "A rectangle has width x metres, length 3 m more and area 70 m². Form the quadratic equation in standard form.",
+      "solution": "The area condition is x(x + 3) = 70. Hence x² + 3x − 70 = 0.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The area condition is x(x + 3) = 70.",
+        "1 mark for showing this step or its equivalent — Hence x² + 3x − 70 = 0."
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "Solve 6x² − x − 2 = 0 by splitting the middle term.",
+      "solution": "Write 6x² + 3x − 4x − 2 = 0. Group to obtain (3x − 2)(2x + 1) = 0. The roots are 2/3 and −1/2.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Write 6x² + 3x − 4x − 2 = 0.",
+        "1 mark for showing this step or its equivalent — Group to obtain (3x − 2)(2x + 1) = 0.",
+        "1 mark for showing this step or its equivalent — The roots are 2/3 and −1/2."
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "Use the quadratic formula to solve 2x² + 5x − 1 = 0.",
+      "solution": "Compute D = 25 + 8 = 33. Use x = (−b ± √D)/(2a) with a = 2 and b = 5. Hence x = (−5 ± √33)/4.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Compute D = 25 + 8 = 33.",
+        "1 mark for showing this step or its equivalent — Use x = (−b ± √D)/(2a) with a = 2 and b = 5.",
+        "1 mark for showing this step or its equivalent — Hence x = (−5 ± √33)/4."
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "For which k does x² + kx + 16 = 0 have equal roots? Give each repeated root.",
+      "solution": "Equality requires k² − 64 = 0. Thus k = 8 or −8. Using −k/2 gives −4 for k = 8 and 4 for k = −8.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Equality requires k² − 64 = 0.",
+        "1 mark for showing this step or its equivalent — Thus k = 8 or −8.",
+        "1 mark for showing this step or its equivalent — Using −k/2 gives −4 for k = 8 and 4 for k = −8."
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "Find two consecutive positive integers with product 156.",
+      "solution": "Let them be n and n + 1, giving n² + n − 156 = 0. Factor as (n − 12)(n + 13) = 0. Reject −13, leaving 12 and 13.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Let them be n and n + 1, giving n² + n − 156 = 0.",
+        "1 mark for showing this step or its equivalent — Factor as (n − 12)(n + 13) = 0.",
+        "1 mark for showing this step or its equivalent — Reject −13, leaving 12 and 13."
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "Solve x + 12/x = 7 over the real numbers.",
+      "solution": "For x ≠ 0, multiply by x to get x² − 7x + 12 = 0. Factor as (x − 3)(x − 4) = 0. Both 3 and 4 satisfy the restriction.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — For x ≠ 0, multiply by x to get x² − 7x + 12 = 0.",
+        "1 mark for showing this step or its equivalent — Factor as (x − 3)(x − 4) = 0.",
+        "1 mark for showing this step or its equivalent — Both 3 and 4 satisfy the restriction."
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "Show that x² − 2tx + t² + 3 = 0 has no real roots for any real t.",
+      "solution": "The discriminant is (−2t)² − 4(t² + 3). It simplifies to −12 independently of t. Since −12 < 0, no real t gives a real root.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The discriminant is (−2t)² − 4(t² + 3).",
+        "1 mark for showing this step or its equivalent — It simplifies to −12 independently of t.",
+        "1 mark for showing this step or its equivalent — Since −12 < 0, no real t gives a real root."
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "A square gains 45 cm² in area when its side is increased by 3 cm. Find the original side and area.",
+      "solution": "For side s, (s + 3)² − s² = 45. Thus 6s + 9 = 45, so s = 6 cm. The original area is 36 cm².",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — For side s, (s + 3)² − s² = 45.",
+        "1 mark for showing this step or its equivalent — Thus 6s + 9 = 45, so s = 6 cm.",
+        "1 mark for showing this step or its equivalent — The original area is 36 cm²."
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "Solve (x + 1)(x + 2) = 2x + 8.",
+      "solution": "Expansion gives x² + 3x + 2 = 2x + 8. Hence x² + x − 6 = (x + 3)(x − 2) = 0. The solutions are −3 and 2.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Expansion gives x² + 3x + 2 = 2x + 8.",
+        "1 mark for showing this step or its equivalent — Hence x² + x − 6 = (x + 3)(x − 2) = 0.",
+        "1 mark for showing this step or its equivalent — The solutions are −3 and 2."
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "Find all real p for which 3x² − 6x + p = 0 has two distinct real roots.",
+      "solution": "Compute D = 36 − 12p. Distinct real roots require 36 − 12p > 0. Thus p < 3.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Compute D = 36 − 12p.",
+        "1 mark for showing this step or its equivalent — Distinct real roots require 36 − 12p > 0.",
+        "1 mark for showing this step or its equivalent — Thus p < 3."
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "A pupil claims x² + 6x + 10 = 0 has roots −1 and −5. Check the claim and classify the roots.",
+      "solution": "At −1 the left side equals 5, so the claim fails. The discriminant is 36 − 40 = −4. There are no real roots.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — At −1 the left side equals 5, so the claim fails.",
+        "1 mark for showing this step or its equivalent — The discriminant is 36 − 40 = −4.",
+        "1 mark for showing this step or its equivalent — There are no real roots."
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "A car travels 120 km. Increasing its constant speed by 10 km/h would save one hour. Find the original speed and journey time.",
+      "solution": "For positive speed v, 120/v − 120/(v + 10) = 1. Hence v² + 10v − 1200 = 0. Factor as (v − 30)(v + 40) = 0, rejecting −40. The original speed is 30 km/h and the journey takes 120/30 = 4 hours.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — For positive speed v, 120/v − 120/(v + 10) = 1.",
+        "1 mark for showing this step or its equivalent — Hence v² + 10v − 1200 = 0.",
+        "1 mark for showing this step or its equivalent — Factor as (v − 30)(v + 40) = 0, rejecting −40.",
+        "1 mark for showing this step or its equivalent — The original speed is 30 km/h and the journey takes 120/30 = 4 hours."
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "A rectangular garden has perimeter 50 m and area 144 m². Find its dimensions and verify both conditions.",
+      "solution": "Let the sides be x and 25 − x since their sum is 25. Then x(25 − x) = 144, so x² − 25x + 144 = 0. Factoring gives (x − 9)(x − 16) = 0, yielding 9 m and 16 m. Check 2(9 + 16) = 50 m and 9 × 16 = 144 m².",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Let the sides be x and 25 − x since their sum is 25.",
+        "1 mark for showing this step or its equivalent — Then x(25 − x) = 144, so x² − 25x + 144 = 0.",
+        "1 mark for showing this step or its equivalent — Factoring gives (x − 9)(x − 16) = 0, yielding 9 m and 16 m.",
+        "1 mark for showing this step or its equivalent — Check 2(9 + 16) = 50 m and 9 × 16 = 144 m²."
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "A right triangle has hypotenuse 17 cm and its legs differ by 7 cm. Find the legs.",
+      "solution": "For shorter leg x, x² + (x + 7)² = 289. Simplify to x² + 7x − 120 = 0. Then (x − 8)(x + 15) = 0, so x = 8 as lengths are positive. The legs are 8 cm and 15 cm.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — For shorter leg x, x² + (x + 7)² = 289.",
+        "1 mark for showing this step or its equivalent — Simplify to x² + 7x − 120 = 0.",
+        "1 mark for showing this step or its equivalent — Then (x − 8)(x + 15) = 0, so x = 8 as lengths are positive.",
+        "1 mark for showing this step or its equivalent — The legs are 8 cm and 15 cm."
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "Two taps together fill a tank in 4 hours. The slower tap alone takes 6 hours longer than the faster one. Find their separate times at constant rates.",
+      "solution": "For faster time t > 0, 1/t + 1/(t + 6) = 1/4. Clearing denominators gives t² − 2t − 24 = 0. Factor as (t − 6)(t + 4) = 0 and reject −4. The times are 6 and 12 hours.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — For faster time t > 0, 1/t + 1/(t + 6) = 1/4.",
+        "1 mark for showing this step or its equivalent — Clearing denominators gives t² − 2t − 24 = 0.",
+        "1 mark for showing this step or its equivalent — Factor as (t − 6)(t + 4) = 0 and reject −4.",
+        "1 mark for showing this step or its equivalent — The times are 6 and 12 hours."
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "Solve 1/(x − 1) + 1/(x + 1) = 3/4. State all restrictions.",
+      "solution": "Exclude x = 1 and −1. Combine fractions to get 2x/(x² − 1) = 3/4. Then 3x² − 8x − 3 = (3x + 1)(x − 3) = 0. Both −1/3 and 3 are allowed.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Exclude x = 1 and −1.",
+        "1 mark for showing this step or its equivalent — Combine fractions to get 2x/(x² − 1) = 3/4.",
+        "1 mark for showing this step or its equivalent — Then 3x² − 8x − 3 = (3x + 1)(x − 3) = 0.",
+        "1 mark for showing this step or its equivalent — Both −1/3 and 3 are allowed."
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "An 18 m by 12 m lawn is surrounded externally by a path of uniform width. Its area alone is 136 m². Find the width.",
+      "solution": "For width w, (18 + 2w)(12 + 2w) − 216 = 136. Division by 4 gives w² + 15w − 34 = 0. Then (w − 2)(w + 17) = 0. Rejecting a negative width gives 2 m.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — For width w, (18 + 2w)(12 + 2w) − 216 = 136.",
+        "1 mark for showing this step or its equivalent — Division by 4 gives w² + 15w − 34 = 0.",
+        "1 mark for showing this step or its equivalent — Then (w − 2)(w + 17) = 0.",
+        "1 mark for showing this step or its equivalent — Rejecting a negative width gives 2 m."
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "A two-digit number has digit product 24. Reversing the digits increases the number by 18. Find and check the number.",
+      "solution": "For tens digit t and units digit u, 9(u − t) = 18, hence u = t + 2. The product condition gives t² + 2t − 24 = 0. Factoring (t − 4)(t + 6) = 0 gives t = 4 and u = 6. The number is 46, with 64 − 46 = 18 and 4 × 6 = 24.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — For tens digit t and units digit u, 9(u − t) = 18, hence u = t + 2.",
+        "1 mark for showing this step or its equivalent — The product condition gives t² + 2t − 24 = 0.",
+        "1 mark for showing this step or its equivalent — Factoring (t − 4)(t + 6) = 0 gives t = 4 and u = 6.",
+        "1 mark for showing this step or its equivalent — The number is 46, with 64 − 46 = 18 and 4 × 6 = 24."
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "For what real k does (k + 2)x² − 6x + 3 = 0 have two distinct real roots? Explain the exceptional case.",
+      "solution": "The equation is quadratic only when k ≠ −2. Compute D = 36 − 12(k + 2) = 12 − 12k. D > 0 gives k < 1. Take every k < 1 except −2, which gives only the linear solution x = 1/2.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The equation is quadratic only when k ≠ −2.",
+        "1 mark for showing this step or its equivalent — Compute D = 36 − 12(k + 2) = 12 − 12k.",
+        "1 mark for showing this step or its equivalent — D > 0 gives k < 1.",
+        "1 mark for showing this step or its equivalent — Take every k < 1 except −2, which gives only the linear solution x = 1/2."
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "A group shares ₹600 equally. If five more people joined, each would pay ₹10 less. Find the original group size and each original share.",
+      "solution": "For n people, 600/n − 600/(n + 5) = 10. Simplifying gives n² + 5n − 300 = 0. Factor as (n − 15)(n + 20) = 0 and reject −20. There were 15 people, each paying ₹600/15 = ₹40.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — For n people, 600/n − 600/(n + 5) = 10.",
+        "1 mark for showing this step or its equivalent — Simplifying gives n² + 5n − 300 = 0.",
+        "1 mark for showing this step or its equivalent — Factor as (n − 15)(n + 20) = 0 and reject −20.",
+        "1 mark for showing this step or its equivalent — There were 15 people, each paying ₹600/15 = ₹40."
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "A ball’s height in metres after t seconds is 20t − 5t² from launch until landing. When is it 15 m high and how long is it above 15 m?",
+      "solution": "Set 20t − 5t² = 15 to get t² − 4t + 3 = 0. The factors (t − 1)(t − 3) give times 1 s and 3 s. Height minus 15 is −5(t − 1)(t − 3), positive between the roots. The time above 15 m is 3 − 1 = 2 seconds.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Set 20t − 5t² = 15 to get t² − 4t + 3 = 0.",
+        "1 mark for showing this step or its equivalent — The factors (t − 1)(t − 3) give times 1 s and 3 s.",
+        "1 mark for showing this step or its equivalent — Height minus 15 is −5(t − 1)(t − 3), positive between the roots.",
+        "1 mark for showing this step or its equivalent — The time above 15 m is 3 − 1 = 2 seconds."
+      ]
+    }
+  ]
+}

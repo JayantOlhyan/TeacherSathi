@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Solve a pair of linear equations by elimination and check the common solution.",
+    "revision": [
+      "A solution satisfies both equations at once.",
+      "Intersecting lines have one solution. Distinct parallel lines have none.",
+      "Coincident lines have infinitely many solutions.",
+      "Multiply every term on both sides by the same nonzero number before eliminating a variable."
+    ],
+    "misconception": "Subtracting equations changes the sign of every term in the second equation, including its constant.",
+    "activity": "Ask pairs to plot x + y = 6 and x − y = 2 using two points per line. Read the intersection and test it in both equations.",
+    "example": "Two notebooks and a pen cost ₹46. One notebook and a pen cost ₹28. Find each price.",
+    "steps": [
+      "Let n and p be prices in rupees. Then 2n + p = 46 and n + p = 28.",
+      "Subtract the second equation from the first to get n = 18.",
+      "Then p = 28 − 18 = 10. Check that 2 × 18 + 10 = 46 and 18 + 10 = 28."
+    ],
+    "exit": "Solve 3x + y = 17 and x + y = 9.",
+    "answer": "Subtracting gives 2x = 8, so x = 4 and y = 5."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Does (3, −2) solve both 2x + y = 4 and x − 2y = 7?",
+      "solution": "2(3) − 2 = 4. 3 − 2(−2) = 7. Yes, both hold.",
+      "rubric": [
+        "Check the first equation",
+        "Check the second and conclude"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Solve x + y = 14 and x − y = 6.",
+      "solution": "Adding gives 2x = 20, so x = 10. y = 14 − 10 = 4.",
+      "rubric": [
+        "Eliminate y",
+        "Find y"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "How many solutions do 3x − y = 7 and 6x − 2y = 15 have? Explain.",
+      "solution": "Doubling gives 6x − 2y = 14. The same expression cannot equal 15. There is no solution.",
+      "rubric": [
+        "Scale the first equation",
+        "Identify the contradiction"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Find k for which x + 4y = 8 and 3x + 12y = k coincide.",
+      "solution": "Multiply the first equation by 3 to obtain 3x + 12y = 24. Thus k = 24.",
+      "rubric": [
+        "Match the coefficients",
+        "Match the constants"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Write a pair of equations for two numbers x and y whose sum is 42 and whose larger number x exceeds twice y by 3.",
+      "solution": "x + y = 42. x = 2y + 3.",
+      "rubric": [
+        "Translate the sum",
+        "Translate the comparison"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Solve y = 3x and x + y = 24 by substitution.",
+      "solution": "x + 3x = 24 gives x = 6. y = 3 × 6 = 18.",
+      "rubric": [
+        "Substitute for y",
+        "Find y"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Find k if (2, 5) solves kx + y = 13 and x + 2y = 12. Verify the second equation.",
+      "solution": "2k + 5 = 13 gives k = 4. 2 + 2 × 5 = 12.",
+      "rubric": [
+        "Solve for k",
+        "Verify"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Give two distinct solutions of 2x + y = 6 and 4x + 2y = 12.",
+      "solution": "The second is twice the first, so y = 6 − 2x suffices. Using x = 0 and 3 gives (0, 6) and (3, 0).",
+      "rubric": [
+        "Recognise equivalent equations",
+        "Give two points"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Determine whether the lines 2x + 5y = 3 and 4x − y = 6 meet at exactly one point without solving.",
+      "solution": "2/4 ≠ 5/(−1). The lines intersect at exactly one point because their coefficients are not proportional.",
+      "rubric": [
+        "Compare coefficient ratios",
+        "Interpret"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Two tickets at ₹x each and one pass at ₹y cost ₹150. One such ticket and one pass cost ₹95. Find x.",
+      "solution": "2x + y = 150 and x + y = 95. Subtracting gives x = 55, so one ticket costs ₹55.",
+      "rubric": [
+        "Form equations",
+        "Eliminate y"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Solve 3x + 2y = 19 and 2x − 3y = 4 by elimination.",
+      "solution": "Multiply by 3 and 2 respectively to get 9x + 6y = 57 and 4x − 6y = 8. Adding gives 13x = 65, so x = 5. 15 + 2y = 19 gives y = 2.",
+      "rubric": [
+        "Scale equations",
+        "Find x",
+        "Find y"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Solve 4x − y = 13 and 2x + 3y = 17 by substitution.",
+      "solution": "y = 4x − 13. 2x + 3(4x − 13) = 17 gives 14x = 56, so x = 4. y = 16 − 13 = 3.",
+      "rubric": [
+        "Express y",
+        "Find x",
+        "Recover y"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Find the value of k for which 3x + ky = 8 and 6x + 10y = 12 have no solution. What happens for every other k?",
+      "solution": "Doubling the first gives 6x + 2ky = 16. Set 2k = 10, so k = 5. 16 ≠ 12 implies no solution at k = 5. For k ≠ 5 the coefficients are not proportional, giving a unique solution.",
+      "rubric": [
+        "Match coefficients",
+        "Check the constants",
+        "Classify other cases"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Solve x/2 + y/3 = 5 and x/2 − y/3 = 1.",
+      "solution": "Multiplying by 6 gives 3x + 2y = 30 and 3x − 2y = 6. Adding gives 6x = 36, so x = 6. 18 + 2y = 30 gives y = 6.",
+      "rubric": [
+        "Clear denominators",
+        "Eliminate y",
+        "Find y"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Find the intersection of x + y = 5 and x − y = 1 graphically. State two points for each line.",
+      "solution": "Plot (0, 5) and (5, 0) and join them. Plot (1, 0) and (4, 3) on the same axes and join them. The lines meet at (3, 2), since 3 + 2 = 5 and 3 − 2 = 1.",
+      "rubric": [
+        "Plot the first line",
+        "Plot the second line",
+        "Read the intersection"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A rectangle has perimeter 54 cm. Its length is 5 cm more than its width. Find its dimensions.",
+      "solution": "For length l and width w in cm, l + w = 27 and l − w = 5. Adding gives 2l = 32, so l = 16. w = 27 − 16 = 11 cm. The dimensions are 16 cm by 11 cm.",
+      "rubric": [
+        "Form the pair",
+        "Find length",
+        "Find width"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A box contains 28 coins of ₹2 and ₹5 worth ₹101 in all. Find each count.",
+      "solution": "Let x and y count ₹2 and ₹5 coins. Then x + y = 28 and 2x + 5y = 101. Subtract twice the first equation from the second to get 3y = 45, so y = 15. x = 28 − 15 = 13. There are 13 two-rupee and 15 five-rupee coins.",
+      "rubric": [
+        "Model the counts",
+        "Eliminate x",
+        "Report both counts"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Find a and b if ax − 2y = b and 9x − 6y = 15 represent the same line.",
+      "solution": "The y-coefficients give a factor of 3 from the first line to the second. 3a = 9 gives a = 3. 3b = 15 gives b = 5.",
+      "rubric": [
+        "Determine the scale factor",
+        "Match the x-coefficients",
+        "Match the constants"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A fraction becomes 1/2 when 1 is added to its numerator and 1/3 when 2 is added to its denominator. Find the original numerator and denominator.",
+      "solution": "For numerator x and denominator y, 2x + 2 = y and 3x = y + 2. 3x = 2x + 4 gives x = 4. y = 2(4) + 2 = 10, giving the original form 4/10.",
+      "rubric": [
+        "Translate the changes",
+        "Solve for x",
+        "Recover the denominator"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Solve 0.2x + 0.3y = 1.3 and 0.4x − 0.3y = 0.5.",
+      "solution": "Multiplying by 10 gives 2x + 3y = 13 and 4x − 3y = 5. Adding gives 6x = 18, so x = 3. 3y = 13 − 6 = 7 gives y = 7/3.",
+      "rubric": [
+        "Clear decimals",
+        "Eliminate y",
+        "Determine y"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A two-digit number is four times its digit sum. Reversing the digits increases it by 36. Find the number and verify both clues.",
+      "solution": "For tens digit x and units digit y, 10x + y = 4(x + y), so y = 2x. 10y + x − 10x − y = 36 gives y − x = 4. Substitution gives x = 4 and y = 8. The number is 48. 4(4 + 8) = 48 and 84 − 48 = 36.",
+      "rubric": [
+        "Represent the number",
+        "Translate reversal",
+        "Solve for both digits",
+        "Verify"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Five years ago a mother was four times her daughter's age. In five years she will be twice her daughter's age. Find their present ages and check.",
+      "solution": "For current ages m and d, m − 5 = 4(d − 5), so m = 4d − 15. m + 5 = 2(d + 5), so m = 2d + 5. 4d − 15 = 2d + 5 gives d = 10 years and m = 25 years. Five years ago 20 = 4 × 5. In five years 30 = 2 × 15.",
+      "rubric": [
+        "Model the past",
+        "Model the future",
+        "Solve",
+        "Check"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A taxi charges a fixed fare plus a constant rate per km. A 6 km ride costs ₹128 and an 11 km ride costs ₹203. Find both charges and the fare for 17 km.",
+      "solution": "For fixed fare f and rate r, f + 6r = 128 and f + 11r = 203. Subtracting gives 5r = 75, so r = ₹15 per km. f = 128 − 90 = ₹38. 38 + 17 × 15 = ₹293.",
+      "rubric": [
+        "Form the equations",
+        "Compute the rate",
+        "Determine the fixed fare",
+        "Price the trip"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A school sold 120 tickets for ₹8400. Adult tickets cost ₹90 and student tickets ₹60. Find both counts and the revenue from each group.",
+      "solution": "Let a and s be adult and student counts. Then a + s = 120 and 90a + 60s = 8400. Subtract 60 times the first from the second to get 30a = 1200, so a = 40. s = 120 − 40 = 80. Adults contributed ₹3600 and students ₹4800.",
+      "rubric": [
+        "Model ticket sales",
+        "Eliminate student sales",
+        "Find the other count",
+        "Calculate both revenues"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "For every real k classify the pair kx + 2y = 6 and 8x + ky = 12 according to the number of solutions.",
+      "solution": "Proportional coefficients require k² = 16, so k = 4 or −4. At 4, doubling the first gives the second, so there are infinitely many solutions. At −4, multiplying the first by −2 gives 8x − 4y = −12, contradicting 12. There is no solution. For every other k the coefficient pairs are not proportional, giving one solution.",
+      "rubric": [
+        "Identify the proportionality condition",
+        "Check k = 4",
+        "Check k = −4",
+        "Classify all other values"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "If the solution of 2x + y = 13 and 3x − 2y = k also satisfies x − y = 2, find x, y and k. Verify.",
+      "solution": "x − y = 2 gives y = x − 2. 2x + x − 2 = 13 gives x = 5 and y = 3. k = 3(5) − 2(3) = 9. 10 + 3 = 13, 15 − 6 = 9 and 5 − 3 = 2.",
+      "rubric": [
+        "Use the extra condition",
+        "Solve the first equation",
+        "Calculate the parameter",
+        "Verify the solution"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A cyclist travels for 3 hours at 12 km/h on rough road and 18 km/h on smooth road, covering 48 km. How long and how far does the cyclist ride on each surface?",
+      "solution": "For hours r and s on rough and smooth roads, r + s = 3. 12r + 18s = 48. Subtracting 12 times the time equation gives 6s = 12. Thus s = 2 hours and r = 1 hour. The rough road accounts for 12 km and the smooth road for 36 km.",
+      "rubric": [
+        "Represent total time",
+        "Represent distance",
+        "Solve for times",
+        "Find both distances"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A shop sells three notebooks and two pens for ₹124, and two notebooks and five pens for ₹134. Find each price and the change from ₹200 for four notebooks and three pens.",
+      "solution": "For notebook price n and pen price p, 3n + 2p = 124 and 2n + 5p = 134. Five times the first minus twice the second gives 11n = 352, so n = ₹32. 2p = 124 − 96 = 28, so p = ₹14. The cost is ₹128 + ₹42 = ₹170, leaving ₹30.",
+      "rubric": [
+        "Model the costs",
+        "Eliminate p",
+        "Find p",
+        "Calculate the change"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Find the vertices and perimeter of the triangle enclosed by y = x + 1, x + y = 7 and the x-axis. Give an exact answer.",
+      "solution": "Setting y = 0 gives A(−1, 0) and B(7, 0). x + x + 1 = 7 gives x = 3 and y = 4, so C is (3, 4). AB = 8 and AC = BC = √(4² + 4²) = 4√2. The perimeter is 8 + 8√2 units.",
+      "rubric": [
+        "Find both intercepts",
+        "Solve for the intersection",
+        "Find the side lengths",
+        "Sum the sides"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Two tanks together hold 90 litres of water. If 12 litres are poured from the first into the second, the second then contains twice as much as the first. Find the original amounts and check the transfer.",
+      "solution": "Let x and y be the original litres. Then x + y = 90. y + 12 = 2(x − 12), so y = 2x − 36. 3x − 36 = 90 gives x = 42 litres and y = 48 litres. After transfer the amounts are 30 and 60 litres, and 60 = 2 × 30.",
+      "rubric": [
+        "Set up the total",
+        "Model the transfer",
+        "Solve for both amounts",
+        "Check"
+      ]
+    }
+  ]
+}

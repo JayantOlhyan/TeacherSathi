@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Use tangent properties to find missing lengths and angles.",
+    "revision": [
+      "A tangent touches a circle at one point.",
+      "The radius to the point of contact is perpendicular to the tangent.",
+      "Tangents from the same exterior point have equal lengths.",
+      "If PT touches the circle at T, then PT² = OP² − OT² for centre O."
+    ],
+    "misconception": "A common exterior point guarantees equal tangent lengths. Tangent segments from different points may differ.",
+    "activity": "Draw a circle and an exterior point P. Use a ruler to sketch both tangents, measure the segments from P, then check each radius angle with a set square.",
+    "example": "A circle of radius 7 cm has centre O. From P, 25 cm from O, tangents PA and PB touch it at A and B. Find PA and PB.",
+    "steps": [
+      "Since OA is perpendicular to PA, △OAP is right-angled at A.",
+      "PA = √(25² − 7²) = √576 = 24 cm.",
+      "Tangents from P are equal, so PB = 24 cm too."
+    ],
+    "exit": "If ∠AOB = 124° for the same tangent arrangement with a different P, find ∠APB.",
+    "answer": "Subtract the two right angles and 124° from 360° to get 56°."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "A circle has centre O and radius 9 cm. A line is 9 cm from O. How many points does it share with the circle? Explain.",
+      "solution": "The perpendicular distance equals the radius. The line is tangent, so it shares exactly one point.",
+      "rubric": [
+        "The perpendicular distance equals the radius.",
+        "The line is tangent, so it shares exactly one point."
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "Point M is 3 cm from the centre of a circle of diameter 8 cm. How many tangents pass through M? Explain.",
+      "solution": "The radius is 4 cm, so M lies inside. Each line through M cuts the circle twice. No tangent passes through M.",
+      "rubric": [
+        "The radius is 4 cm, so M lies inside.",
+        "Each line through M cuts the circle twice. No tangent passes through M."
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "A line touches a circle at T. With centre O, ∠TOP = 32° for P on that line. Find ∠OPT.",
+      "solution": "OT is perpendicular to PT, so ∠OTP = 90°. ∠OPT = 90° − 32° = 58°.",
+      "rubric": [
+        "OT is perpendicular to PT, so ∠OTP = 90°.",
+        "∠OPT = 90° − 32° = 58°."
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "Two tangents from P have lengths (5x − 7) cm and (2x + 8) cm. Find x.",
+      "solution": "Equal tangents give 5x − 7 = 2x + 8. Thus 3x = 15 and x = 5.",
+      "rubric": [
+        "Equal tangents give 5x − 7 = 2x + 8.",
+        "Thus 3x = 15 and x = 5."
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "A tangent PT is 12 cm and the radius OT is 5 cm. Find OP.",
+      "solution": "OT ⟂ PT, so OP² = 12² + 5² = 169 cm². OP = 13 cm.",
+      "rubric": [
+        "OT ⟂ PT, so OP² = 12² + 5² = 169 cm².",
+        "OP = 13 cm."
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "Tangents PA and PB touch a circle at A and B. If AB = 14 cm and PA = 15 cm, find the perimeter of triangle PAB.",
+      "solution": "PB = PA = 15 cm. The perimeter is 15 + 15 + 14 = 44 cm.",
+      "rubric": [
+        "PB = PA = 15 cm.",
+        "The perimeter is 15 + 15 + 14 = 44 cm."
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "A circle has centre O. Its tangent at A meets the line OB at P, with ∠AOP = 45°. If OA = 7 cm, find AP.",
+      "solution": "∠OAP = 90°, so ∠OPA = 45°. Equal angles have equal opposite sides, so AP = OA = 7 cm.",
+      "rubric": [
+        "∠OAP = 90°, so ∠OPA = 45°.",
+        "Equal angles have equal opposite sides, so AP = OA = 7 cm."
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "Explain why tangents at opposite ends A and B of a diameter are parallel.",
+      "solution": "Each tangent is perpendicular to the same line AB. Distinct lines perpendicular to one line in a plane are parallel.",
+      "rubric": [
+        "Each tangent is perpendicular to the same line AB.",
+        "Distinct lines perpendicular to one line in a plane are parallel."
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "From a point 26 cm from the centre, a tangent segment measures 24 cm. Find the diameter.",
+      "solution": "The radius r is perpendicular to the tangent, so r² = 26² − 24² = 100 cm². The radius is 10 cm and the diameter is 20 cm.",
+      "rubric": [
+        "The radius r is perpendicular to the tangent, so r² = 26² − 24² = 100 cm².",
+        "The radius is 10 cm and the diameter is 20 cm."
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "A circle touches sides AB, BC and CA of triangle ABC at D, E and F. If AD = 4 cm and AC = 11 cm, find CE.",
+      "solution": "AF = AD = 4 cm, so CF = 11 − 4 = 7 cm. CE = CF = 7 cm.",
+      "rubric": [
+        "AF = AD = 4 cm, so CF = 11 − 4 = 7 cm.",
+        "CE = CF = 7 cm."
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "Prove that tangents PA and PB from P to a circle with centre O have equal lengths.",
+      "solution": "OA and OB are perpendicular to the respective tangents. Right triangles OAP and OBP have common hypotenuse OP and equal radii OA and OB, so they are congruent by RHS. Hence corresponding sides PA and PB are equal.",
+      "rubric": [
+        "OA and OB are perpendicular to the respective tangents.",
+        "Right triangles OAP and OBP have common hypotenuse OP and equal radii OA and OB, so they are congruent by RHS.",
+        "Hence corresponding sides PA and PB are equal."
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "Tangents PA and PB touch a circle with centre O. Prove OP bisects ∠APB.",
+      "solution": "PA = PB by the equal tangents theorem. OA = OB and OP is common, so triangles OAP and OBP are congruent by SSS. Thus ∠APO = ∠OPB, proving the claim.",
+      "rubric": [
+        "PA = PB by the equal tangents theorem.",
+        "OA = OB and OP is common, so triangles OAP and OBP are congruent by SSS.",
+        "Thus ∠APO = ∠OPB, proving the claim."
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "Tangents PA and PB meet at an angle of 78°. For centre O find the smaller ∠AOB and ∠OAB.",
+      "solution": "The right angles at A and B give ∠AOB = 180° − 78° = 102°. Since OA = OB, the base angles in triangle OAB are equal. Each is (180° − 102°)/2 = 39°.",
+      "rubric": [
+        "The right angles at A and B give ∠AOB = 180° − 78° = 102°.",
+        "Since OA = OB, the base angles in triangle OAB are equal.",
+        "Each is (180° − 102°)/2 = 39°."
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "A point P is 4 cm outside the nearest point of a circle of radius 16 cm. Find its tangent length.",
+      "solution": "The centre distance is 16 + 4 = 20 cm. The squared tangent length is 20² − 16² = 144 cm². The length is 12 cm.",
+      "rubric": [
+        "The centre distance is 16 + 4 = 20 cm.",
+        "The squared tangent length is 20² − 16² = 144 cm².",
+        "The length is 12 cm."
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "A tangent from P is 15 cm long. The distance from P to the centre exceeds the radius by 5 cm. Find the radius.",
+      "solution": "Let the radius be r cm. Then (r + 5)² = r² + 225. Expanding gives 10r + 25 = 225. Thus r = 20 cm.",
+      "rubric": [
+        "Let the radius be r cm. Then (r + 5)² = r² + 225.",
+        "Expanding gives 10r + 25 = 225.",
+        "Thus r = 20 cm."
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "A circle touches all sides of convex ABCD. Prove AB + CD = BC + DA.",
+      "solution": "Let the equal tangent lengths at A, B, C, D be a, b, c, d respectively. Then AB + CD = (a + b) + (c + d). BC + DA = (b + c) + (d + a), the same sum.",
+      "rubric": [
+        "Let the equal tangent lengths at A, B, C, D be a, b, c, d respectively.",
+        "Then AB + CD = (a + b) + (c + d).",
+        "BC + DA = (b + c) + (d + a), the same sum."
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "A triangle has an incircle. The lengths of tangent segments from its three vertices are 3 cm, 5 cm and 7 cm respectively. Find the longest side and perimeter.",
+      "solution": "The three sides are 3 + 5, 5 + 7 and 7 + 3 cm. The longest is 12 cm. The perimeter is 8 + 12 + 10 = 30 cm.",
+      "rubric": [
+        "The three sides are 3 + 5, 5 + 7 and 7 + 3 cm.",
+        "The longest is 12 cm.",
+        "The perimeter is 8 + 12 + 10 = 30 cm."
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "Tangents PA and PB touch a circle of radius 9 cm with centre O. If OP = 15 cm, find the area of OAPB.",
+      "solution": "The two radii are perpendicular to the tangents. PA = PB = √(225 − 81) = 12 cm. The two right triangles have total area 2 × 9 × 12/2 = 108 cm².",
+      "rubric": [
+        "The two radii are perpendicular to the tangents.",
+        "PA = PB = √(225 − 81) = 12 cm.",
+        "The two right triangles have total area 2 × 9 × 12/2 = 108 cm²."
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "From P, tangents PA and PB touch a circle. If ∠PAB = 54°, find ∠APB and the smaller central angle subtended by AB.",
+      "solution": "PA = PB, so ∠PBA = 54°. ∠APB = 180° − 108° = 72°. The two right angles at contact give the central angle 180° − 72° = 108°.",
+      "rubric": [
+        "PA = PB, so ∠PBA = 54°.",
+        "∠APB = 180° − 108° = 72°.",
+        "The two right angles at contact give the central angle 180° − 72° = 108°."
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "A tangent PT to a circle of radius 6 cm makes an angle of 30° with PO, where O is the centre. Find OP and PT.",
+      "solution": "OT ⟂ PT, so sin 30° = 6/OP. OP = 12 cm. PT = √(144 − 36) = 6√3 cm.",
+      "rubric": [
+        "OT ⟂ PT, so sin 30° = 6/OP.",
+        "OP = 12 cm.",
+        "PT = √(144 − 36) = 6√3 cm."
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "Tangents PA and PB touch a circle with centre O and radius 5 cm. If OP = 13 cm, find AB.",
+      "solution": "PA = PB = √(169 − 25) = 12 cm. Area of OAPB = 2 × 5 × 12/2 = 60 cm². Both O and P are equidistant from A and B, so OP ⟂ AB and the area is OP × AB/2. Thus AB = 120/13 cm.",
+      "rubric": [
+        "PA = PB = √(169 − 25) = 12 cm.",
+        "Area of OAPB = 2 × 5 × 12/2 = 60 cm².",
+        "Both O and P are equidistant from A and B, so OP ⟂ AB and the area is OP × AB/2.",
+        "Thus AB = 120/13 cm."
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "The incircle of triangle ABC touches AB at D, BC at E and CA at F. If AB = 17 cm, BC = 18 cm and CA = 21 cm, find AD, BE and CF.",
+      "solution": "Let AD = AF = x, BD = BE = y and CE = CF = z in cm. Then x + y = 17, y + z = 18 and z + x = 21. Adding and halving gives x + y + z = 28. Subtracting each side gives AD = 10 cm, BE = 7 cm and CF = 11 cm.",
+      "rubric": [
+        "Let AD = AF = x, BD = BE = y and CE = CF = z in cm.",
+        "Then x + y = 17, y + z = 18 and z + x = 21.",
+        "Adding and halving gives x + y + z = 28.",
+        "Subtracting each side gives AD = 10 cm, BE = 7 cm and CF = 11 cm."
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "A right triangle has legs 9 cm and 12 cm. Find its inradius using tangent lengths.",
+      "solution": "The hypotenuse is √(81 + 144) = 15 cm. At the right angle the radii and tangent segments form a square, so each adjacent tangent segment has length r. Equal tangents from the other vertices give (9 − r) + (12 − r) = 15. Thus 2r = 6 and r = 3 cm.",
+      "rubric": [
+        "The hypotenuse is √(81 + 144) = 15 cm.",
+        "At the right angle the radii and tangent segments form a square, so each adjacent tangent segment has length r.",
+        "Equal tangents from the other vertices give (9 − r) + (12 − r) = 15.",
+        "Thus 2r = 6 and r = 3 cm."
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "A circle touches the sides of a parallelogram. Prove that it is a rhombus.",
+      "solution": "Assign equal tangent lengths a, b, c, d to the four vertices in order. Each pair of opposite sides sums to a + b + c + d. Opposite sides of a parallelogram are equal, so twice one side equals twice its adjacent side. All four sides are equal, which makes it a rhombus.",
+      "rubric": [
+        "Assign equal tangent lengths a, b, c, d to the four vertices in order.",
+        "Each pair of opposite sides sums to a + b + c + d.",
+        "Opposite sides of a parallelogram are equal, so twice one side equals twice its adjacent side.",
+        "All four sides are equal, which makes it a rhombus."
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "A circle of radius 4 cm touches all sides of an isosceles trapezium whose parallel sides measure 4 cm and 16 cm. Find its perimeter and area.",
+      "solution": "The opposite side sums are equal by equal tangents at each vertex, so the legs sum to 20 cm. The perimeter is 20 + 20 = 40 cm. The parallel tangents are one diameter apart, giving height 8 cm. The area is (4 + 16) × 8/2 = 80 cm².",
+      "rubric": [
+        "The opposite side sums are equal by equal tangents at each vertex, so the legs sum to 20 cm.",
+        "The perimeter is 20 + 20 = 40 cm.",
+        "The parallel tangents are one diameter apart, giving height 8 cm.",
+        "The area is (4 + 16) × 8/2 = 80 cm²."
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "Two concentric circles have radii 13 cm and 5 cm. A chord of the larger circle touches the smaller. Find the chord length and the area of the triangle formed by the chord and the common centre.",
+      "solution": "The radius to the contact point is perpendicular to the chord and bisects it. Half the chord is √(169 − 25) = 12 cm. The chord is 24 cm. The triangle has area 24 × 5/2 = 60 cm².",
+      "rubric": [
+        "The radius to the contact point is perpendicular to the chord and bisects it.",
+        "Half the chord is √(169 − 25) = 12 cm.",
+        "The chord is 24 cm.",
+        "The triangle has area 24 × 5/2 = 60 cm²."
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "Tangents PA and PB touch a circle with centre O. If the smaller ∠AOB is four times ∠APB, find ∠APB, ∠AOB and ∠PAB.",
+      "solution": "The two right angles at contact imply ∠AOB + ∠APB = 180°. Writing ∠APB = x gives 5x = 180°, hence x = 36°. ∠AOB = 144°. PA = PB, so ∠PAB = (180° − 36°)/2 = 72°.",
+      "rubric": [
+        "The two right angles at contact imply ∠AOB + ∠APB = 180°.",
+        "Writing ∠APB = x gives 5x = 180°, hence x = 36°.",
+        "∠AOB = 144°.",
+        "PA = PB, so ∠PAB = (180° − 36°)/2 = 72°."
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "Tangents PA and PB touch a circle with centre O. A third tangent meets segments PA and PB at C and D and touches the circle between C and D at T. If PA = 19 cm, find the perimeter of triangle PCD.",
+      "solution": "CA = CT and DB = DT by equal tangents. CD = CT + TD = CA + DB. The perimeter is PC + CA + DB + DP = PA + PB. PB = PA, so the perimeter is 38 cm.",
+      "rubric": [
+        "CA = CT and DB = DT by equal tangents.",
+        "CD = CT + TD = CA + DB.",
+        "The perimeter is PC + CA + DB + DP = PA + PB.",
+        "PB = PA, so the perimeter is 38 cm."
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "A circle touches all sides of a triangle of perimeter 48 cm. Its radius is 4 cm. Find the triangle’s area and the altitude to a side of length 16 cm.",
+      "solution": "Join the centre to each vertex to form three triangles. Each has height 4 cm to its corresponding side because a radius is perpendicular to the tangent. The total area is 4 × 48/2 = 96 cm². For base 16 cm the altitude is 2 × 96/16 = 12 cm.",
+      "rubric": [
+        "Join the centre to each vertex to form three triangles.",
+        "Each has height 4 cm to its corresponding side because a radius is perpendicular to the tangent.",
+        "The total area is 4 × 48/2 = 96 cm².",
+        "For base 16 cm the altitude is 2 × 96/16 = 12 cm."
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "A point P is 25 cm from centre O. Tangents PA and PB have length 20 cm. Find the radius and the distance from O to chord AB.",
+      "solution": "OA = √(25² − 20²) = 15 cm. Since OA = OB and PA = PB, OP bisects AB at right angles at M. Right triangles OMA and OAP are similar by AA, so OM/OA = OA/OP. OM = 15²/25 = 9 cm.",
+      "rubric": [
+        "OA = √(25² − 20²) = 15 cm.",
+        "Since OA = OB and PA = PB, OP bisects AB at right angles at M.",
+        "Right triangles OMA and OAP are similar by AA, so OM/OA = OA/OP.",
+        "OM = 15²/25 = 9 cm."
+      ]
+    }
+  ]
+}

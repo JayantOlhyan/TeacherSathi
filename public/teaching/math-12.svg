@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-labelledby="title desc">
+<title id="title">A cylinder and cone with equal bases and heights</title>
+<desc id="desc">A cylinder and a cone both have radius 3 cm and height 6 cm. Their volumes are 54π and 18π cubic centimetres respectively.</desc>
+<rect width="900" height="420" fill="#fff"/>
+<g fill="#0b493d" stroke="#0b493d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif">
+<text stroke="none" x="450" y="43" text-anchor="middle" font-size="30" font-weight="700">A cylinder and cone with equal bases and heights</text>
+<path d="M35 62 H865" fill="none"/>
+<path d="M58 110 H222 V280 A82 22 0 0 1 58 280 Z" fill="#d6f1df"/><ellipse cx="140" cy="110" rx="82" ry="22" fill="white"/><path d="M140 110 H222 M140 110 V280" fill="none" stroke-dasharray="8 8"/><path d="M291 280 L373 110 L455 280 A82 22 0 0 1 291 280 Z" fill="#d6f1df"/><path d="M291 280 A82 22 0 0 1 455 280 M373 110 V280 M373 280 H455" fill="none" stroke-dasharray="8 8"/><text stroke="none" x="180" y="103" text-anchor="middle" font-size="19" font-weight="700">r</text><text stroke="none" x="416" y="273" text-anchor="middle" font-size="19" font-weight="700">r</text><text stroke="none" x="119" y="209" text-anchor="middle" font-size="22" font-weight="700">h</text><text stroke="none" x="352" y="221" text-anchor="middle" font-size="22" font-weight="700">h</text><text stroke="none" x="140" y="335" text-anchor="middle" font-size="22" font-weight="700">Cylinder</text><text stroke="none" x="373" y="335" text-anchor="middle" font-size="22" font-weight="700">Cone</text><text stroke="none" x="521" y="109" text-anchor="start" font-size="24" font-weight="700">r = 3 cm and h = 6 cm</text><text stroke="none" x="521" y="158" text-anchor="start" font-size="22" font-weight="700">Cylinder volume</text><text stroke="none" x="521" y="197" text-anchor="start" font-size="23" font-weight="400">πr²h = 54π cm³</text><text stroke="none" x="521" y="250" text-anchor="start" font-size="22" font-weight="700">Cone volume</text><text stroke="none" x="521" y="289" text-anchor="start" font-size="23" font-weight="400">πr²h / 3 = 18π cm³</text>
+<rect x="24" y="354" width="852" height="54" rx="10" stroke="none" fill="#d6f1df"/>
+<text stroke="none" x="450" y="389" text-anchor="middle" font-size="23" font-weight="700">The cone holds one third of the cylinder’s volume.</text>
+</g>
+</svg>

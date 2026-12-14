@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Estimate the mean and locate the median and modal classes of grouped data.",
+    "revision": [
+      "The class mark x is the average of the two class limits.",
+      "Estimated mean = Σfx/Σf, with frequency f.",
+      "For total N, the median class is the first whose cumulative frequency exceeds N/2.",
+      "For equal class widths, the modal class has the greatest frequency."
+    ],
+    "misconception": "Averaging the class marks alone ignores unequal frequencies.",
+    "activity": "Ask pupils to group the values 2, 6, 11, 12, 17, 19, 21, 25, 28 into intervals of width 10 starting at zero. Compare the exact and grouped means.",
+    "example": "Classes 0–10, 10–20 and 20–30 have frequencies 2, 5 and 3. Upper endpoints are excluded. Estimate the mean and identify the median class.",
+    "steps": [
+      "Class marks are 5, 15 and 25. The weighted sum is 2 × 5 + 5 × 15 + 3 × 25 = 160.",
+      "Total frequency is 10, giving estimated mean 160/10 = 16.",
+      "Cumulative frequencies are 2, 7 and 10. The first to exceed 5 is 7, so the median class is 10–20."
+    ],
+    "exit": "Using the same table, estimate the median with L + [(N/2 − F)/f]h where F is the preceding cumulative frequency.",
+    "answer": "Substitute L = 10, F = 2, f = 5 and h = 10 to get 10 + [(5 − 2)/5] × 10 = 16."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "A grouped table has class 14–22. Find its class mark and the class mark of the next adjacent class of the same width.",
+      "solution": "The midpoint is (14 + 22)/2 = 18. The width is 8, so the next midpoint is 18 + 8 = 26.",
+      "rubric": [
+        "Find midpoint 18",
+        "Extend by 8 to get 26"
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "For classes 0–5, 5–10 and 10–15, the frequencies are 3, 8 and 5 respectively. Find the cumulative frequency below 10 and the total frequency. Exclude upper limits.",
+      "solution": "Below 10 there are 3 + 8 = 11 observations. The total is 11 + 5 = 16.",
+      "rubric": [
+        "Sum first two frequencies",
+        "Compute total 16"
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "The numbers of pupils scoring below 20, 30 and 40 are 9, 24 and 32 respectively. How many scored from 20 to below 30 and from 30 to below 40?",
+      "solution": "The successive differences give 24 − 9 = 15 and 32 − 24 = 8 pupils.",
+      "rubric": [
+        "Recover 15 pupils",
+        "Recover 8 pupils"
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "A table has total frequency 25 and sum of frequency times class mark 875. A pupil divides 875 by the number of classes, 5. Correct the method and find the mean.",
+      "solution": "Each observation contributes to the weighted sum, so divide by 25. The mean is 875/25 = 35.",
+      "rubric": [
+        "Explain denominator 25",
+        "Find mean 35"
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "An assumed mean is 60 and the class width is 5. Compute the step deviation of class mark 45 and interpret its sign.",
+      "solution": "u = (45 − 60)/5 = −3. This class mark is three class widths below the assumed mean.",
+      "rubric": [
+        "Use step deviation to get −3",
+        "Interpret negative direction and distance"
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "Four successive classes 0–10, 10–20, 20–30 and 30–40 have frequencies 6, 9, 12 and 13. Identify the median class and modal class.",
+      "solution": "The halfway count is 20. The cumulative total rises from 15 to 27 in 20–30, the median class. The highest frequency is 13 in 30–40, the modal class.",
+      "rubric": [
+        "Locate halfway count in 20–30",
+        "Match highest frequency to 30–40"
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "A grouped distribution has a mean of 23 and a median of 25. Use the empirical relation to estimate the mode.",
+      "solution": "Mode ≈ 3 × median − 2 × mean. This gives 75 − 46 = 29.",
+      "rubric": [
+        "Select empirical relation",
+        "Evaluate estimate 29"
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "A set of 40 observations has an assumed mean of 50. The sum of the frequency-weighted deviations from 50 is −120. Find the mean.",
+      "solution": "The average signed deviation from 50 is −120/40 = −3. The mean is 50 − 3 = 47.",
+      "rubric": [
+        "Compute signed adjustment −3",
+        "Find mean 47"
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "The grouped mean of 12 observations is 18. A missing row has frequency 4 and the other rows contribute 136 to the weighted sum. Find the missing class mark.",
+      "solution": "The missing contribution is 12 × 18 − 136 = 80. The class mark is 80/4 = 20.",
+      "rubric": [
+        "Find missing weighted contribution",
+        "Divide by 4 to get 20"
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "A table lists 6 journeys lasting from 10 to below 20 minutes. Can their exact total time be recovered? Estimate it using the class mark.",
+      "solution": "No, different durations can lie in the same interval. Using 15 minutes for each journey gives 6 × 15 = 90 minutes.",
+      "rubric": [
+        "Explain loss of individual times",
+        "Compute midpoint estimate of 90 minutes"
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "Estimate the mean mass from classes 20–24, 24–28 and 28–32 kg with respective frequencies 3, 5 and 2.",
+      "solution": "The marks are 22, 26 and 30. The weighted sum is 66 + 130 + 60 = 256. Divide by 10 to get 25.6 kg.",
+      "rubric": [
+        "Find three marks",
+        "Calculate weighted sum 256",
+        "Find mean 25.6 kg"
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "For classes 10–20, 20–30 and 30–40 with frequencies 4, 8 and 8, estimate the mean using 25 as the assumed mean.",
+      "solution": "The marks 15, 25 and 35 give deviations −10, 0 and 10. Their weighted sum is −40 + 80 = 40. Hence the mean is 25 + 40/20 = 27.",
+      "rubric": [
+        "Set up deviations",
+        "Obtain weighted sum 40",
+        "Recover mean 27"
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "Use step deviation to estimate the mean of classes 100–120, 120–140, 140–160 and 160–180 with frequencies 2, 5, 2 and 1. Take a = 130.",
+      "solution": "The marks 110, 130, 150 and 170 give u = −1, 0, 1 and 2 using width 20. The weighted sum is −2 + 2 + 2 = 2. Mean = 130 + 20 × 2/10 = 134.",
+      "rubric": [
+        "Compute coded values",
+        "Sum weighted codes to 2",
+        "Rescale and obtain 134"
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "Find the grouped median for classes 0–10, 10–20 and 20–30 with frequencies 4, 12 and 4.",
+      "solution": "The total is 20 and the halfway count is 10. The median class is 10–20 with 4 observations before it. Median = 10 + 10(10 − 4)/12 = 15.",
+      "rubric": [
+        "Find halfway count",
+        "Locate class and preceding count",
+        "Interpolate to 15"
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "A shop groups daily sales in units into classes 0–20, 20–40 and 40–60 with frequencies 5, 17 and 9. Estimate the mode.",
+      "solution": "The highest frequency 17 is in 20–40. The two frequency differences are 17 − 5 = 12 and 17 − 9 = 8. Mode = 20 + 20 × 12/(12 + 8) = 32 units.",
+      "rubric": [
+        "Identify modal class",
+        "Compute both differences",
+        "Find mode 32 units"
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "Classes 0–10, 10–20 and 20–30 have frequencies 3, 4 and x. A pupil claims the grouped mean is exactly 17. Is there a valid frequency x? Justify.",
+      "solution": "The marks are 5, 15 and 25. The mean equation is (75 + 25x)/(7 + x) = 17. Thus 8x = 44, giving x = 5.5. A frequency must be an integer, so the stated data are impossible.",
+      "rubric": [
+        "Set up weighted equation",
+        "Solve for 5.5",
+        "Reject non-integer count"
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "For a distribution with 60 observations, the counts below 10, 20, 30 and 40 are 8, 26, 50 and 60. No values are negative. Find the grouped median.",
+      "solution": "Half the count is 30, in 20–30. Its frequency is 50 − 26 = 24. Median = 20 + 10(30 − 26)/24 = 21⅔.",
+      "rubric": [
+        "Identify median class",
+        "Recover frequency 24",
+        "Compute median 21⅔"
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "Two groups of 15 and 25 pupils have mean scores of 64 and 72 respectively. Find the combined mean and explain why it differs from 68.",
+      "solution": "The groups contribute 960 and 1800 marks. Their combined mean is 2760/40 = 69. The larger group has the higher mean and must carry more weight.",
+      "rubric": [
+        "Calculate group totals",
+        "Find combined mean 69",
+        "Explain unequal weights"
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "A grouped table uses class marks 5, 15 and 25. One observation was counted at 25 instead of 5. The reported mean was 16 for 40 observations. Find the corrected mean.",
+      "solution": "The reported weighted sum is 16 × 40 = 640. Moving one observation reduces it by 25 − 5 = 20. The corrected mean is 620/40 = 15.5.",
+      "rubric": [
+        "Recover sum 640",
+        "Correct by −20",
+        "Divide to get 15.5"
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "The estimated mode and mean of a grouped distribution are 42 and 36. Use the empirical relation to estimate the median. Explain whether it is necessarily exact.",
+      "solution": "Using 3 × median ≈ mode + 2 × mean gives (42 + 72)/3 = 38. The relation is approximate and need not hold exactly for the observed distribution.",
+      "rubric": [
+        "Rearrange relation",
+        "Calculate 38",
+        "Explain approximate nature"
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "Classes 0–10, 10–20, 20–30 and 30–40 have frequencies 5, x, y and 5. The total is 40 and the grouped mean is 21. Find x and y.",
+      "solution": "The total gives x + y = 30. The weighted sum gives 200 + 15x + 25y = 840. Substitute x = 30 − y to get 650 + 10y = 840. Thus y = 19 and x = 11.",
+      "rubric": [
+        "Form total equation",
+        "Form weighted equation",
+        "Eliminate one variable",
+        "Obtain x = 11 and y = 19"
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "Classes 0–10, 10–20 and 20–30 have frequencies 6, x and 10. The grouped median is 16. Find x and verify the median class.",
+      "solution": "The total is 16 + x. The median formula gives 16 = 10 + 10[(16 + x)/2 − 6]/x. Hence 6x = 20 + 5x, so x = 20. The halfway count 18 lies between 6 and 26, confirming 10–20.",
+      "rubric": [
+        "Find varying total",
+        "Set up median equation",
+        "Solve x = 20",
+        "Check cumulative bounds"
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "The classes 10–20, 20–30 and 30–40 have frequencies 4, x and 10. A pupil claims the grouped mode is exactly 27 with a unique modal class. Test whether any frequency x makes this possible.",
+      "solution": "The modal class is 20–30. Thus 27 = 20 + 10(x − 4)/(2x − 14). Rearranging gives 14x − 98 = 10x − 40, so x = 14.5. Although this exceeds both adjacent frequencies, it is not an integer. No valid count gives this exact mode.",
+      "rubric": [
+        "Identify modal class",
+        "Set up mode equation",
+        "Solve x = 14.5",
+        "Reject as invalid frequency"
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "Daily reading times are grouped into 0–10, 10–20, 20–30 and 30–40 minutes with frequencies 4, 10, 4 and 2. Estimate both the mean and the median and compare them.",
+      "solution": "The weighted sum is 20 + 150 + 100 + 70 = 340. Mean = 340/20 = 17 minutes. The halfway count 10 lies in 10–20, giving median = 10 + 10(10 − 4)/10 = 16 minutes. The mean is 1 minute higher.",
+      "rubric": [
+        "Compute weighted sum",
+        "Obtain mean 17",
+        "Interpolate median 16",
+        "Compare with units"
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "For non-negative scores, counts below 10, 20, 30 and 40 are 6, 20, 30 and 32. All 32 scores are below 40. Recover the class frequencies for width 10 and estimate the mode.",
+      "solution": "The differences give 6, 14, 10 and 2. The modal class is 10–20. Its excesses over its neighbours are 8 and 4. Mode = 10 + 10 × 8/(8 + 4) = 16⅔.",
+      "rubric": [
+        "Recover four frequencies",
+        "Identify 10–20",
+        "Find differences 8 and 4",
+        "Calculate 16⅔"
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "An entire group of 50 pupils has heights of at least 140 cm. The counts at or above 150, 160, 170 and 180 cm are 42, 24, 4 and 0. Using width 10 cm, find the grouped median.",
+      "solution": "Successive differences give frequencies 8, 18, 20 and 4. Cumulative frequencies are 8, 26, 46 and 50. The halfway count 25 falls in 150–160. Median = 150 + 10(25 − 8)/18 ≈ 159.44 cm.",
+      "rubric": [
+        "Convert to ordinary frequencies",
+        "Build cumulative totals",
+        "Select median class",
+        "Interpolate to 159.44 cm"
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "A table of integer test scores uses inclusive classes 1–10, 11–20 and 21–30 with frequencies 5, 15 and 10. Convert to continuous boundaries and estimate the median.",
+      "solution": "The boundaries are 0.5, 10.5, 20.5 and 30.5. The halfway count is 15, in 10.5–20.5. With 5 scores before it and width 10, median = 10.5 + 10(15 − 5)/15 ≈ 17.17.",
+      "rubric": [
+        "Correct boundaries",
+        "Locate halfway count in class",
+        "Substitute width and preceding count",
+        "Evaluate 17.17"
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "Two classes record travel times in minutes in the intervals 0–10, 10–20 and 20–30. Class A has frequencies 6, 10 and 4. Class B has 2, 6 and 12. Find each grouped mean and the mean for all pupils.",
+      "solution": "Use marks 5, 15 and 25. A contributes 30 + 150 + 100 = 280, so its mean is 14 minutes. B contributes 10 + 90 + 300 = 400, so its mean is 20 minutes. The combined mean is 680/40 = 17 minutes.",
+      "rubric": [
+        "Identify marks",
+        "Calculate A mean 14",
+        "Calculate B mean 20",
+        "Combine to 17 minutes"
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "The classes 0–10, 10–20, 20–30 and 30–40 have frequencies 3, 9, 6 and 2. Estimate the mode and median. Which is larger and by how much?",
+      "solution": "The modal class is 10–20. Mode = 10 + 10 × 6/(6 + 3) = 16⅔. The halfway count 10 lies in 10–20, giving median = 10 + 10(10 − 3)/9 = 17 7/9. The median exceeds the mode by 10/9.",
+      "rubric": [
+        "Select modal class",
+        "Find mode 16⅔",
+        "Find median 17 7/9",
+        "Compare and obtain 10/9"
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "A table uses class marks 10, 20 and 30 with frequencies 4, 8 and 8. A further group has class mark 40. How many observations must be added in that group to raise the grouped mean to 25? Check the answer.",
+      "solution": "The current sum is 40 + 160 + 240 = 440 for 20 observations. Let the added count be x. Then 440 + 40x = 25(20 + x), giving 15x = 60 and x = 4. The new mean is 600/24 = 25.",
+      "rubric": [
+        "Compute initial sum and count",
+        "Form new equation",
+        "Solve x = 4",
+        "Verify new mean"
+      ]
+    }
+  ]
+}

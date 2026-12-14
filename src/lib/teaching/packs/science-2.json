@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Use indicator and pH data to classify aqueous solutions and predict the direction of pH change on dilution.",
+    "revision": [
+      "Acids form hydronium ions in water.",
+      "Aqueous bases supply hydroxide ions.",
+      "At 25 °C, pH below 7 is acidic, 7 neutral and above 7 basic.",
+      "In neutralisation, an acid and a metal hydroxide form salt and water."
+    ],
+    "misconception": "A lower pH indicates a higher hydronium ion concentration. The pH scale runs in the opposite direction to that concentration.",
+    "activity": "Draw a pH line from 0 to 14. Place imaginary samples with pH 3, 7 and 11 on it. Add arrows showing how each pH changes on dilution with pure water at 25 °C.",
+    "example": "Samples A and B have pH 2 and 4 at 25 °C. Which is more acidic, and which turns blue litmus red?",
+    "steps": [
+      "Both values are below 7, so both samples are acidic.",
+      "A has the lower pH and is more acidic.",
+      "Both samples turn blue litmus red. Litmus alone cannot rank their acidity."
+    ],
+    "exit": "A sample has pH 10 at 25 °C. Classify it and predict how its pH moves on dilution with pure water.",
+    "answer": "It is basic. Dilution lowers its pH towards 7."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "A solution turns blue litmus red. What is its nature and what would happen to red litmus in it?",
+      "solution": "It is acidic. Red litmus stays red in an acidic solution.",
+      "rubric": [
+        "Infer acid",
+        "Predict no change to red litmus"
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "Why is a solution of sodium hydroxide called an alkali? Are all bases alkalis?",
+      "solution": "Sodium hydroxide is a water-soluble base, so it is an alkali. Insoluble bases are not alkalis.",
+      "rubric": [
+        "Link alkali to soluble base",
+        "Distinguish insoluble bases"
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "At 25 °C, classify solutions of pH 6 and pH 9.",
+      "solution": "A pH of 6 is below 7, so the first is acidic. A pH of 9 is above 7, so the second is basic.",
+      "rubric": [
+        "Classify pH 6",
+        "Classify pH 9"
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "Why does dry hydrogen chloride gas not turn completely dry blue litmus red?",
+      "solution": "Water is needed for HCl to form hydronium ions. Without moisture on the paper the usual acidic colour change does not occur.",
+      "rubric": [
+        "Explain role of water",
+        "Relate absent hydronium to indicator"
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "Which ion accounts for the acidic character of aqueous acids? Show how a proton associates with a water molecule.",
+      "solution": "The hydronium ion gives acidic character. H⁺ + H₂O → H₃O⁺.",
+      "rubric": [
+        "Identify hydronium",
+        "Show correct ion equation"
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "Glucose contains hydrogen but is not an acid in water. Explain why the presence of hydrogen is insufficient.",
+      "solution": "An aqueous acid increases the hydronium ion concentration. Dissolved glucose remains largely as molecules and does not release acidic protons to water to an appreciable extent.",
+      "rubric": [
+        "State aqueous acid criterion",
+        "Apply to glucose"
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "What colour is phenolphthalein in an acidic solution and in a clearly alkaline solution of pH 10?",
+      "solution": "It is colourless in an acidic solution and pink at pH 10.",
+      "rubric": [
+        "Give colourless acid response",
+        "Give pink alkaline response"
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "Write the formula of baking soda and give its chemical name.",
+      "solution": "Baking soda has formula NaHCO₃. Its name is sodium hydrogen carbonate, also called sodium bicarbonate.",
+      "rubric": [
+        "Give correct formula",
+        "Name compound"
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "What is water of crystallisation? How many water molecules occur per formula unit in CuSO₄·5H₂O?",
+      "solution": "It is water present in a fixed proportion in a crystal structure. The coefficient 5 gives five water molecules per formula unit.",
+      "rubric": [
+        "Define fixed crystal water",
+        "Interpret five waters"
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "Name the acid commonly present in vinegar and the acid produced as milk turns into curd.",
+      "solution": "Vinegar contains acetic acid. The sourness of curd is mainly due to lactic acid.",
+      "rubric": [
+        "Identify acetic acid",
+        "Identify lactic acid"
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "Three solutions have pH values 2, 7 and 12 at 25 °C. Arrange them in increasing order of hydronium ion concentration and explain the position of pH 7.",
+      "solution": "Hydronium concentration decreases as pH rises. The increasing order is pH 12, then 7, then 2. At pH 7 hydronium and hydroxide concentrations are equal, so it is neutral.",
+      "rubric": [
+        "Explain inverse trend",
+        "Order correctly",
+        "Explain neutral middle solution"
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "An acidic drink has pH 3. Its pH rises to 5 after dilution with pure water. Explain the change and classify the final solution at 25 °C.",
+      "solution": "More water lowers the hydronium concentration per unit volume. Lower hydronium concentration raises pH. Since 5 is below 7, the drink is still acidic.",
+      "rubric": [
+        "Explain dilution",
+        "Connect concentration to pH",
+        "Classify final drink"
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "Predict the litmus and phenolphthalein responses of an aqueous solution at pH 10. Explain the dominant ion at 25 °C.",
+      "solution": "Red litmus turns blue and phenolphthalein is pink. Hydroxide ions outnumber hydronium ions because this solution is alkaline.",
+      "rubric": [
+        "Predict litmus response",
+        "Predict phenolphthalein response",
+        "Compare ion concentrations"
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "Why can aqueous hydrochloric acid conduct electricity while a glucose solution of comparable concentration conducts poorly? Name the charge carriers in the acid.",
+      "solution": "Hydrochloric acid forms mobile H₃O⁺ and Cl⁻ ions. These charged particles carry current through the liquid. Glucose dissolves mainly as uncharged molecules.",
+      "rubric": [
+        "Name both acid ions",
+        "Explain mobile charge carriers",
+        "Contrast glucose molecules"
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "An acid reacts completely with a metal carbonate to produce sodium chloride, water and a gas. Identify the acid, the carbonate and the gas, assuming simple sodium and chloride compounds.",
+      "solution": "Chloride points to hydrochloric acid, HCl. The sodium salt comes from sodium carbonate, Na₂CO₃. The carbonate releases carbon dioxide, CO₂.",
+      "rubric": [
+        "Infer hydrochloric acid",
+        "Infer sodium carbonate",
+        "Identify carbon dioxide"
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "Explain why copper(II) oxide is considered a basic oxide using its reaction with hydrochloric acid. Include a balanced equation.",
+      "solution": "CuO + 2HCl → CuCl₂ + H₂O. The products are copper(II) chloride and water. Formation of salt and water with an acid shows basic behaviour.",
+      "rubric": [
+        "Balance equation",
+        "Identify salt and water",
+        "Explain basic behaviour"
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "A farmer’s soil report shows pH 4.8. A crop grows best near pH 6.5. Explain why limestone could shift the pH in the required direction and why excessive correction would be undesirable.",
+      "solution": "The soil is more acidic than the target. Limestone contains calcium carbonate, which neutralises acidity and raises pH. Excess correction could raise pH beyond the crop’s preferred range.",
+      "rubric": [
+        "Compare actual and target pH",
+        "Explain carbonate neutralisation",
+        "Explain risk of overshooting"
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "What makes baking powder different from baking soda? Explain the roles of its bicarbonate and edible acid in a cake.",
+      "solution": "Baking powder contains sodium hydrogen carbonate together with a mild edible acid such as tartaric acid. Carbon dioxide released from bicarbonate expands the batter. The acid also neutralises alkaline carbonate that could give a bitter taste.",
+      "rubric": [
+        "Distinguish composition",
+        "Explain gas and rising",
+        "Explain prevention of bitterness"
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "A salt is represented as Na₂CO₃·10H₂O. Name the salt, count the oxygen atoms per formula unit including crystal water, and state one use.",
+      "solution": "This is washing soda, sodium carbonate decahydrate. It has 3 + 10 = 13 oxygen atoms per formula unit. It is used to soften hard water.",
+      "rubric": [
+        "Name washing soda",
+        "Count 13 oxygen atoms",
+        "Provide suitable use"
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "Describe the connection between tooth decay, bacterial action and a drop in mouth pH below about 5.5.",
+      "solution": "Bacteria break down sugars and release acids. These acids reduce mouth pH. Below about 5.5, minerals in tooth enamel can begin to dissolve, contributing to decay.",
+      "rubric": [
+        "Connect bacteria and acids",
+        "Explain pH decrease",
+        "Explain enamel mineral loss"
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "A pupil says a concentrated acid must always be stronger than a dilute acid. Distinguish concentration from acid strength and compare hydrochloric and acetic acids at the same low molar concentration.",
+      "solution": "Concentration describes acid quantity per unit volume. Strength describes the extent of ionisation in water. Hydrochloric acid ionises almost completely but acetic acid ionises partly. At equal low molar concentration, hydrochloric acid therefore has more hydronium and a lower pH.",
+      "rubric": [
+        "Define concentration",
+        "Define strength",
+        "Contrast ionisation",
+        "Infer pH order"
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "Explain neutralisation at both the compound level and the ion level using hydrochloric acid and sodium hydroxide. Identify the spectator ions and state the pH after exactly equivalent amounts react at 25 °C.",
+      "solution": "HCl + NaOH → NaCl + H₂O. The net ionic change is H₃O⁺ + OH⁻ → 2H₂O. Sodium and chloride ions remain in solution unchanged. With equivalent amounts of this strong acid and base, the solution is near pH 7.",
+      "rubric": [
+        "Write molecular equation",
+        "Show net ionic change",
+        "Identify Na⁺ and Cl⁻",
+        "Predict neutral pH"
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "Aqueous solutions of sodium chloride, ammonium chloride and sodium carbonate have similar concentrations. Predict the nature of each from its parent acid and base. Why does salt formation not guarantee neutrality?",
+      "solution": "Sodium chloride comes from strong HCl and strong NaOH, so it is neutral. Ammonium chloride comes from a strong acid and a weak base, ammonia, so it is acidic. Sodium carbonate comes from a weak acid, carbonic acid, and a strong base, so it is basic. Some salt ions react with water and shift the balance of hydronium and hydroxide.",
+      "rubric": [
+        "Explain neutral NaCl",
+        "Explain acidic NH₄Cl",
+        "Explain basic Na₂CO₃",
+        "Explain ion interaction with water"
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "A clear solution leaves red litmus red and phenolphthalein colourless. Can these two observations distinguish a neutral solution from a strongly acidic one? Predict the response of blue litmus in each and explain how a pH value would resolve the uncertainty at 25 °C.",
+      "solution": "Both neutral and acidic solutions leave red litmus red. Phenolphthalein is colourless in both, so these observations do not distinguish them. Blue litmus turns red in strong acid and remains blue in neutral solution. An acidic pH is below 7 while neutral pH is 7.",
+      "rubric": [
+        "Interpret red litmus ambiguity",
+        "Interpret phenolphthalein ambiguity",
+        "Compare blue litmus results",
+        "Use pH distinction"
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "Compare NaHCO₃ and Na₂CO₃ in their complete reactions with HCl. Write balanced equations, compare acid consumption per formula unit and explain the equal CO₂ yield per formula unit.",
+      "solution": "NaHCO₃ + HCl → NaCl + H₂O + CO₂. Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. Sodium carbonate consumes twice as much HCl per formula unit. Each formula unit contains one carbon atom and yields one CO₂ molecule.",
+      "rubric": [
+        "Balance bicarbonate equation",
+        "Balance carbonate equation",
+        "Compare acid consumption",
+        "Relate equal gas yield to carbon"
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "Plaster of Paris is CaSO₄·½H₂O and gypsum is CaSO₄·2H₂O. Explain the half in the formula, calculate the extra water needed for two plaster formula units to become gypsum, write the equation and explain setting.",
+      "solution": "One water molecule is associated with two CaSO₄ units in plaster. Two units contain one water molecule but need four in gypsum, a gain of three. 2(CaSO₄·½H₂O) + 3H₂O → 2(CaSO₄·2H₂O). Interlocking gypsum crystals form a hard mass.",
+      "rubric": [
+        "Explain half-water notation",
+        "Calculate three additional waters",
+        "Give balanced hydration equation",
+        "Explain hardening"
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "A blue crystalline salt has formula CuSO₄·5H₂O. A white sample is anhydrous CuSO₄. Compare their compositions, the total oxygen counts per formula unit and the expected colour on recovery of the pentahydrate. Is the crystal water just surface moisture?",
+      "solution": "Both contain copper sulfate but only the blue form has five waters per formula unit. The hydrated and anhydrous forms have nine and four oxygen atoms respectively. Restoring the pentahydrate restores the blue colour. The water occupies the crystal structure in a fixed ratio, unlike variable surface moisture.",
+      "rubric": [
+        "Compare hydration",
+        "Calculate both oxygen counts",
+        "Predict blue colour",
+        "Distinguish structural water"
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "An industrial process converts brine into sodium hydroxide, chlorine and hydrogen using electrical energy. Explain the term brine, the name chlor-alkali, the source of hydrogen atoms and one use of sodium hydroxide.",
+      "solution": "Brine is concentrated aqueous sodium chloride. Chlor refers to chlorine and alkali to sodium hydroxide. Water supplies the hydrogen atoms because NaCl contains none. Sodium hydroxide is used in soap manufacture.",
+      "rubric": [
+        "Define brine",
+        "Explain both name components",
+        "Trace hydrogen to water",
+        "Name a valid industrial use"
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "Carbon dioxide reacting with calcium hydroxide produces a white solid and water. Identify the solid, write the equation, explain the cloudiness and classify the oxide by its behaviour towards the base.",
+      "solution": "The solid is calcium carbonate. CO₂ + Ca(OH)₂ → CaCO₃ + H₂O. Suspended insoluble carbonate particles scatter light and make the liquid cloudy. Carbon dioxide acts as an acidic oxide because it reacts with a base to yield a salt and water.",
+      "rubric": [
+        "Identify calcium carbonate",
+        "Write balanced equation",
+        "Explain cloudiness",
+        "Classify acidic oxide with reason"
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "Two water samples at 25 °C have pH 4 and pH 10. Explain how dilution with pure water affects each pH and its relevant excess ion concentration. Can dilution alone reverse either sample’s acidic or basic nature under ideal conditions?",
+      "solution": "The pH 4 sample has excess hydronium, whose concentration falls on dilution, so its pH rises towards 7. The pH 10 sample has excess hydroxide, whose concentration falls, so its pH drops towards 7. Both approach neutrality. Adding only pure water does not carry either past neutrality under these conditions.",
+      "rubric": [
+        "Link lower hydronium to rising pH",
+        "Link lower hydroxide to falling pH",
+        "Identify common neutral limit",
+        "Reject reversal by dilution alone"
+      ]
+    }
+  ]
+}

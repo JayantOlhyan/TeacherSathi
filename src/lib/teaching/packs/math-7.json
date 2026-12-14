@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Find a segment’s length and the point dividing it internally in a given ratio.",
+    "revision": [
+      "For A(x₁, y₁) and B(x₂, y₂), AB = √[(x₂ − x₁)² + (y₂ − y₁)²].",
+      "The midpoint is ((x₁ + x₂)/2, (y₁ + y₂)/2).",
+      "If AP to PB is m to n, the x-coordinate of P is (mx₂ + nx₁)/(m + n).",
+      "The matching y-coordinate is (my₂ + ny₁)/(m + n)."
+    ],
+    "misconception": "When AP is shorter than PB, P must be nearer A. Reversed weights put it nearer B.",
+    "activity": "Plot A(−2, 1) and B(4, 7) on squared paper. Move one third of the horizontal and vertical changes from A. Compare the plotted point with the section formula.",
+    "example": "Find the length of the segment from A(1, 2) to B(7, 10) and the point P where AP to PB is 1 to 3.",
+    "steps": [
+      "The horizontal and vertical changes are 6 and 8, so AB = √(36 + 64) = 10 units.",
+      "The x-coordinate of P is (1 × 7 + 3 × 1)/4 = 2.5.",
+      "The y-coordinate is (1 × 10 + 3 × 2)/4 = 4. Hence P is (2.5, 4)."
+    ],
+    "exit": "Find the midpoint and length of the segment joining (−3, 4) and (5, −2).",
+    "answer": "The midpoint is (1, 1). The length is √(8² + (−6)²) = 10 units."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "Find the distance between (−3, 4) and (5, −2).",
+      "solution": "The horizontal and vertical changes are 8 and −6. The distance is √(64 + 36) = 10 units.",
+      "rubric": [
+        "Find both changes — The horizontal and vertical changes are 8 and −6",
+        "Evaluate the distance — The distance is √(64 + 36) = 10 units"
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "A diameter has endpoints (−6, 1) and (2, 9). Locate the centre.",
+      "solution": "The midpoint has x = (−6 + 2)/2 = −2. Since y = (1 + 9)/2 = 5, the centre is (−2, 5).",
+      "rubric": [
+        "Average the x-coordinates — The midpoint has x = (−6 + 2)/2 = −2",
+        "Average the y-coordinates and state the centre — Since y = (1 + 9)/2 = 5, the centre is (−2, 5)"
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "Which is closer to the origin, A(3, −4) or B(−5, 1)?",
+      "solution": "OA² = 9 + 16 = 25 and OB² = 25 + 1 = 26. Since 25 < 26, A is closer.",
+      "rubric": [
+        "Compare squared distances — OA² = 9 + 16 = 25 and OB² = 25 + 1 = 26",
+        "Interpret the comparison — Since 25 < 26, A is closer"
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "Find the point one third of the way from (2, 5) to (11, −1).",
+      "solution": "One third of (9, −6) is (3, −2). Adding this to (2, 5) gives (5, 3).",
+      "rubric": [
+        "Compute the partial displacement — One third of (9, −6) is (3, −2)",
+        "Translate the starting point — Adding this to (2, 5) gives (5, 3)"
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "The midpoint of A(4, −3) and B is (1, 2). Find B.",
+      "solution": "The missing x-coordinate is 2 × 1 − 4 = −2. The missing y-coordinate is 2 × 2 + 3 = 7, giving B(−2, 7).",
+      "rubric": [
+        "Recover the x-coordinate — The missing x-coordinate is 2 × 1 − 4 = −2",
+        "Recover the y-coordinate — The missing y-coordinate is 2 × 2 + 3 = 7, giving B(−2, 7)"
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "Find both values of k if (k, 2) is 5 units from (1, 2).",
+      "solution": "The points have equal ordinates, so (k − 1)² = 25. Thus k = 1 ± 5, giving 6 or −4.",
+      "rubric": [
+        "Model horizontal distance — The points have equal ordinates, so (k − 1)² = 25",
+        "Include both signs — Thus k = 1 ± 5, giving 6 or −4"
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "In what ratio does (3, 0) divide the segment from (−1, 0) to (9, 0)?",
+      "solution": "The lengths are 3 − (−1) = 4 and 9 − 3 = 6. The ratio is 4 to 6, or 2 to 3.",
+      "rubric": [
+        "Find the two lengths — The lengths are 3 − (−1) = 4 and 9 − 3 = 6",
+        "Simplify in order — The ratio is 4 to 6, or 2 to 3"
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "Find the radius of the circle centred at (2, −3) through (−2, 1).",
+      "solution": "The squared radius is (−4)² + 4² = 32. The radius is √32 = 4√2 units.",
+      "rubric": [
+        "Set up the squared radius — The squared radius is (−4)² + 4² = 32",
+        "Simplify the radical — The radius is √32 = 4√2 units"
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "Find t if the midpoint of (3, t) and (−7, 8) lies on the x-axis.",
+      "solution": "The midpoint ordinate must satisfy (t + 8)/2 = 0. Hence t = −8.",
+      "rubric": [
+        "Use the axis condition — The midpoint ordinate must satisfy (t + 8)/2 = 0",
+        "Solve for the parameter — Hence t = −8"
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "Find the distance between (a, b) and (−a, −b) for real a and b.",
+      "solution": "The squared distance is (2a)² + (2b)². The distance is 2√(a² + b²) units.",
+      "rubric": [
+        "Square the coordinate differences — The squared distance is (2a)² + (2b)²",
+        "Extract the positive factor — The distance is 2√(a² + b²) units"
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "Find the point on the y-axis equidistant from (3, 4) and (5, 0).",
+      "solution": "Write the point as (0, t). Then 9 + (t − 4)² = 25 + t². Cancelling gives −8t = 0, hence the point is (0, 0).",
+      "rubric": [
+        "Parameterise the point — Write the point as (0, t)",
+        "Equate squared distances — Then 9 + (t − 4)² = 25 + t²",
+        "Solve and locate — Cancelling gives −8t = 0, hence the point is (0, 0)"
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "Find the point dividing A(−4, 7) and B(6, −8) internally in the ratio AP to PB of 3 to 2.",
+      "solution": "Travel 3/5 of the way from A to B. The x-coordinate is −4 + 3(10)/5 = 2. The y-coordinate is 7 − 3(15)/5 = −2, giving (2, −2).",
+      "rubric": [
+        "Establish the fraction — Travel 3/5 of the way from A to B",
+        "Find the abscissa — The x-coordinate is −4 + 3(10)/5 = 2",
+        "Find the ordinate — The y-coordinate is 7 − 3(15)/5 = −2, giving (2, −2)"
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "Show by distances that A(−2, 1), B(1, 5) and C(7, 13) are collinear. Which point lies between the others?",
+      "solution": "AB = √(9 + 16) = 5 and BC = √(36 + 64) = 10. AC = √(81 + 144) = 15. Since AB + BC = AC, the points are collinear with B between A and C.",
+      "rubric": [
+        "Find two shorter distances — AB = √(9 + 16) = 5 and BC = √(36 + 64) = 10",
+        "Find the longest distance — AC = √(81 + 144) = 15",
+        "Apply distance addition — Since AB + BC = AC, the points are collinear with B between A and C"
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "Classify the triangle with vertices A(1, 1), B(4, 5) and C(−3, 4) by sides and angles.",
+      "solution": "AB² = 9 + 16 = 25 and AC² = 16 + 9 = 25. BC² = 49 + 1 = 50. Two sides are equal and AB² + AC² = BC², so it is an isosceles right triangle at A.",
+      "rubric": [
+        "Compare adjacent sides — AB² = 9 + 16 = 25 and AC² = 16 + 9 = 25",
+        "Find the opposite side — BC² = 49 + 1 = 50",
+        "Classify both ways — Two sides are equal and AB² + AC² = BC², so it is an isosceles right triangle at A"
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "A(1, 5), B(5, 1) and C(8, 3) are consecutive vertices of parallelogram ABCD. Find D.",
+      "solution": "The midpoint of AC is (9/2, 4). Since BD has the same midpoint, x of D is 9 − 5 = 4. Its y-coordinate is 8 − 1 = 7, so D is (4, 7).",
+      "rubric": [
+        "Locate the diagonal midpoint — The midpoint of AC is (9/2, 4)",
+        "Use bisection for x — Since BD has the same midpoint, x of D is 9 − 5 = 4",
+        "Recover y and state D — Its y-coordinate is 8 − 1 = 7, so D is (4, 7)"
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "Find both points on the x-axis at distance 13 from (−3, 5).",
+      "solution": "For (x, 0), (x + 3)² + 25 = 169. Then x + 3 = ±12. The points are (9, 0) and (−15, 0).",
+      "rubric": [
+        "Set up the distance equation — For (x, 0), (x + 3)² + 25 = 169",
+        "Take both square roots — Then x + 3 = ±12",
+        "List both points — The points are (9, 0) and (−15, 0)"
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "Find the length of the median from A(−1, 4) in triangle ABC if B(4, 8) and C(6, −2).",
+      "solution": "The midpoint M of BC is (5, 3). AM² = (5 + 1)² + (3 − 4)² = 37. The median is √37 units long.",
+      "rubric": [
+        "Find the midpoint — The midpoint M of BC is (5, 3)",
+        "Set up the median length — AM² = (5 + 1)² + (3 − 4)² = 37",
+        "State the length — The median is √37 units long"
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "The point P(2, 3) divides A(−2, 1) and B(10, k) internally. Find AP to PB and k.",
+      "solution": "AP to PB is (2 + 2) to (10 − 2), or 1 to 2. Therefore 3 = (2 + k)/3. It follows that k = 7.",
+      "rubric": [
+        "Use horizontal differences — AP to PB is (2 + 2) to (10 − 2), or 1 to 2",
+        "Use the ordinate formula — Therefore 3 = (2 + k)/3",
+        "Find k — It follows that k = 7"
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "Find the two trisection points of the segment joining (−5, −4) and (7, 5).",
+      "solution": "Each third changes the coordinates by (12/3, 9/3) = (4, 3). Adding once gives (−1, −1). Adding again gives (3, 2).",
+      "rubric": [
+        "Find one displacement — Each third changes the coordinates by (12/3, 9/3) = (4, 3)",
+        "Find the first point — Adding once gives (−1, −1)",
+        "Find the second point — Adding again gives (3, 2)"
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "A map uses 250 m per coordinate unit. Compare the direct walk from (1, 2) to (7, 10) with a walk via (7, 2). How many metres does the direct route save?",
+      "solution": "The direct distance is √(6² + 8²) = 10 units. The detour is 6 + 8 = 14 units. The saving is (14 − 10) × 250 = 1000 m.",
+      "rubric": [
+        "Find the direct length — The direct distance is √(6² + 8²) = 10 units",
+        "Find the detour length — The detour is 6 + 8 = 14 units",
+        "Convert the saving — The saving is (14 − 10) × 250 = 1000 m"
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "Prove that A(0, 1), B(3, 5), C(7, 2) and D(4, −2), in that order, form a square.",
+      "solution": "AB² = 9 + 16 = 25 and BC² = 16 + 9 = 25. CD² = 9 + 16 = 25 and DA² = 16 + 9 = 25. AC² = 49 + 1 = 50 and BD² = 1 + 49 = 50. Four equal sides give a rhombus, and equal diagonals make it a square.",
+      "rubric": [
+        "Check the first pair — AB² = 9 + 16 = 25 and BC² = 16 + 9 = 25",
+        "Check the remaining sides — CD² = 9 + 16 = 25 and DA² = 16 + 9 = 25",
+        "Check the diagonals — AC² = 49 + 1 = 50 and BD² = 1 + 49 = 50",
+        "Justify the classification — Four equal sides give a rhombus, and equal diagonals make it a square"
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "A circle has centre (h, 2) and passes through A(−1, 4) and B(5, 6). Find its centre and radius.",
+      "solution": "(h + 1)² + 4 = (h − 5)² + 16. Thus 2h + 5 = −10h + 41. Then 12h = 36, so the centre is (3, 2). The radius is √(4² + 2²) = 2√5 units.",
+      "rubric": [
+        "Equate the radii — (h + 1)² + 4 = (h − 5)² + 16",
+        "Reduce the equation — Thus 2h + 5 = −10h + 41",
+        "Locate the centre — Then 12h = 36, so the centre is (3, 2)",
+        "Compute the radius — The radius is √(4² + 2²) = 2√5 units"
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "A(−4, 6) and B(8, −3) lie on opposite sides of the x-axis. Find the crossing point P and the distance AP.",
+      "solution": "The drop from A to the axis is 6 out of a total of 9. The change is (6/9) × 12 = 8. Hence P is (−4 + 8, 0) = (4, 0). AP = √(8² + 6²) = 10 units.",
+      "rubric": [
+        "Set up the vertical fraction — The drop from A to the axis is 6 out of a total of 9",
+        "Compute the horizontal change — The change is (6/9) × 12 = 8",
+        "Locate P — Hence P is (−4 + 8, 0) = (4, 0)",
+        "Calculate AP — AP = √(8² + 6²) = 10 units"
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "A triangle has A(2, 8), B(−4, 0) and C(8, −2). Let M be the midpoint of BC. Point G divides AM so that AG to GM is 2 to 1. Find G and verify that it lies on the median from B.",
+      "solution": "The midpoint M is (2, −1). Two thirds of the way from A to M gives G(2, 2). The midpoint N of AC is (5, 3). Two thirds of the way from B to N gives (−4 + 6, 0 + 2) = (2, 2), confirming G lies on BN.",
+      "rubric": [
+        "Find M — The midpoint M is (2, −1)",
+        "Divide AM — Two thirds of the way from A to M gives G(2, 2)",
+        "Find the second midpoint — The midpoint N of AC is (5, 3)",
+        "Check the second median — Two thirds of the way from B to N gives (−4 + 6, 0 + 2) = (2, 2), confirming G lies on BN"
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "A point P on the x-axis is twice as far from A(0, 3) as from B(3, 0). Find all possible positions.",
+      "solution": "For P(x, 0), PA² = 4PB² gives x² + 9 = 4(x − 3)². Simplifying gives x² − 8x + 9 = 0. Then (x − 4)² = 7. Both (4 + √7, 0) and (4 − √7, 0) satisfy the distance condition.",
+      "rubric": [
+        "Translate the condition — For P(x, 0), PA² = 4PB² gives x² + 9 = 4(x − 3)²",
+        "Reduce the quadratic — Simplifying gives x² − 8x + 9 = 0",
+        "Complete the square — Then (x − 4)² = 7",
+        "State both positions — Both (4 + √7, 0) and (4 − √7, 0) satisfy the distance condition"
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "A(−2, 3) and C(6, 9) are opposite vertices of a rectangle whose sides are parallel to the axes. Find the other two vertices, diagonal length and distance from the centre to each corner.",
+      "solution": "Combining the other coordinate pairs gives (−2, 9) and (6, 3). AC = √(8² + 6²) = 10 units. The midpoint of AC is (2, 6). The equal diagonals bisect each other, so every corner is 5 units from the centre.",
+      "rubric": [
+        "Use the axis directions — Combining the other coordinate pairs gives (−2, 9) and (6, 3)",
+        "Find the diagonal — AC = √(8² + 6²) = 10 units",
+        "Locate the centre — The midpoint of AC is (2, 6)",
+        "Use the rectangle property — The equal diagonals bisect each other, so every corner is 5 units from the centre"
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "For A(−3, 1), B(1, 7) and C(5, −3), let M and N be the midpoints of AB and AC. Verify that MN is half of BC using distances.",
+      "solution": "Averaging A and B gives M(−1, 4). Averaging A and C gives N(1, −1). MN = √(2² + 5²) = √29. BC = √(4² + 10²) = 2√29, so MN = BC/2.",
+      "rubric": [
+        "Find M — Averaging A and B gives M(−1, 4)",
+        "Find N — Averaging A and C gives N(1, −1)",
+        "Calculate MN — MN = √(2² + 5²) = √29",
+        "Compare BC — BC = √(4² + 10²) = 2√29, so MN = BC/2"
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "A rescue post on the y-axis must be equally far from villages A(−6, 2) and B(4, 8). Find its coordinates and distance from A.",
+      "solution": "Let the post be P(0, t). 36 + (t − 2)² = 16 + (t − 8)². This gives 12t = 40, so P is (0, 10/3). PA = √(36 + 16/9) = 2√85/3 units.",
+      "rubric": [
+        "Represent the location — Let the post be P(0, t)",
+        "Equate distances — 36 + (t − 2)² = 16 + (t − 8)²",
+        "Solve for the point — This gives 12t = 40, so P is (0, 10/3)",
+        "Calculate the distance — PA = √(36 + 16/9) = 2√85/3 units"
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "Point P(1, 2) lies one quarter of the way from A(−2, −1) to B. Find B and the point Q on AB satisfying AQ to QB equal to 5 to 1.",
+      "solution": "From A to P the change is (3, 3). From A to B the change is (12, 12). Adding to A gives B(10, 11). Moving 5/6 of (12, 12) from A gives Q(8, 9).",
+      "rubric": [
+        "Find the first displacement — From A to P the change is (3, 3)",
+        "Scale to the full displacement — From A to B the change is (12, 12)",
+        "Recover the endpoint — Adding to A gives B(10, 11)",
+        "Locate Q — Moving 5/6 of (12, 12) from A gives Q(8, 9)"
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "For A(a, 0), B(0, b) and O(0, 0) with a and b positive, show that the midpoint M of AB is equidistant from O, A and B. Express OM in terms of AB.",
+      "solution": "M is (a/2, b/2). OM = √(a² + b²)/2. MA and MB have the same squared coordinate differences a²/4 and b²/4, hence both equal OM. Since AB = √(a² + b²), OM = AB/2.",
+      "rubric": [
+        "Find M — M is (a/2, b/2)",
+        "Compute OM — OM = √(a² + b²)/2",
+        "Compare the other distances — MA and MB have the same squared coordinate differences a²/4 and b²/4, hence both equal OM",
+        "Link to AB — Since AB = √(a² + b²), OM = AB/2"
+      ]
+    }
+  ]
+}

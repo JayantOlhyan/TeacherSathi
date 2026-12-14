@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "How many covalent bonds does each carbon atom form in methane?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Carbon shares one electron pair with each of four hydrogen atoms.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "What is the ability of carbon atoms to bond into chains called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Catenation"
+        },
+        {
+          "id": "B",
+          "text": "Ionisation"
+        },
+        {
+          "id": "C",
+          "text": "Hydration"
+        },
+        {
+          "id": "D",
+          "text": "Neutralisation"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Catenation means forming bonds with atoms of the same element.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which compound contains a carbon–carbon double bond?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ethene"
+        },
+        {
+          "id": "B",
+          "text": "Methane"
+        },
+        {
+          "id": "C",
+          "text": "Ethane"
+        },
+        {
+          "id": "D",
+          "text": "Ethyne"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Ethene has the structure CH₂=CH₂.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "Which functional group distinguishes an alcohol from an alkane?",
+      "options": [
+        {
+          "id": "A",
+          "text": "–CHO"
+        },
+        {
+          "id": "B",
+          "text": "–COOH"
+        },
+        {
+          "id": "C",
+          "text": "–OH"
+        },
+        {
+          "id": "D",
+          "text": "–Cl"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "An alcohol has a hydroxyl group bonded to a saturated carbon.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "Which formula belongs to the next alkane after C₃H₈?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C₅H₁₂"
+        },
+        {
+          "id": "B",
+          "text": "C₃H₆"
+        },
+        {
+          "id": "C",
+          "text": "C₄H₈"
+        },
+        {
+          "id": "D",
+          "text": "C₄H₁₀"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Consecutive alkanes differ by CH₂.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "Which compound is formed by oxidation of ethanol to the corresponding carboxylic acid?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ethanoic acid"
+        },
+        {
+          "id": "B",
+          "text": "Propanoic acid"
+        },
+        {
+          "id": "C",
+          "text": "Methanoic acid"
+        },
+        {
+          "id": "D",
+          "text": "Ethene"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Oxidation changes the alcohol group while retaining two carbon atoms.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "What happens to the tails of soap molecules around an oil droplet in water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They point into water"
+        },
+        {
+          "id": "B",
+          "text": "They point into the oil"
+        },
+        {
+          "id": "C",
+          "text": "They turn into salts"
+        },
+        {
+          "id": "D",
+          "text": "They become charged heads"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The non-polar tails associate with oil while the ionic heads face water.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "How many shared electron pairs are there in one ethyne molecule, H–C≡C–H?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The triple bond contributes three pairs and the two single bonds contribute two more.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "Which pair consists of structural isomers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ethane and ethene"
+        },
+        {
+          "id": "B",
+          "text": "Butane and 2-methylpropane"
+        },
+        {
+          "id": "C",
+          "text": "Methane and ethane"
+        },
+        {
+          "id": "D",
+          "text": "Propane and propene"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Both have formula C₄H₁₀ but one carbon skeleton is branched.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "An organic compound has two carbon atoms, releases CO₂ with baking soda and forms an ester with ethanol. Which is it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CH₃CHO"
+        },
+        {
+          "id": "B",
+          "text": "CH₃OCH₃"
+        },
+        {
+          "id": "C",
+          "text": "CH₃CH₂OH"
+        },
+        {
+          "id": "D",
+          "text": "CH₃COOH"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The carboxyl group explains both the reaction with hydrogen carbonate and ester formation.",
+      "difficulty": "Hard"
+    }
+  ]
+}

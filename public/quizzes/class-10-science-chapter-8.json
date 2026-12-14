@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is a segment of DNA that influences a trait called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gene"
+        },
+        {
+          "id": "B",
+          "text": "Vacuole"
+        },
+        {
+          "id": "C",
+          "text": "Cell wall"
+        },
+        {
+          "id": "D",
+          "text": "Ribosome"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Genes carry inherited information that influences traits.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which scientist studied inheritance using garden peas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Robert Hooke"
+        },
+        {
+          "id": "B",
+          "text": "Gregor Mendel"
+        },
+        {
+          "id": "C",
+          "text": "Isaac Newton"
+        },
+        {
+          "id": "D",
+          "text": "Louis Pasteur"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Mendel used contrasting pea traits to study inheritance.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "With T dominant for tallness, which pea genotype is short?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tt only"
+        },
+        {
+          "id": "B",
+          "text": "TT only"
+        },
+        {
+          "id": "C",
+          "text": "tt only"
+        },
+        {
+          "id": "D",
+          "text": "Both TT and Tt"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A recessive trait appears when both alleles are recessive.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "What offspring genotype results from a cross between TT and tt pea plants?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Equal TT and tt"
+        },
+        {
+          "id": "B",
+          "text": "TT only"
+        },
+        {
+          "id": "C",
+          "text": "tt only"
+        },
+        {
+          "id": "D",
+          "text": "Tt only"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Each offspring receives T from one parent and t from the other.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "In the typical human XX/XY model, which chromosome can a sperm contribute that an egg does not?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Y"
+        },
+        {
+          "id": "B",
+          "text": "X"
+        },
+        {
+          "id": "C",
+          "text": "Chromosome 1"
+        },
+        {
+          "id": "D",
+          "text": "Chromosome 7"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Eggs normally carry X, while sperm can carry X or Y.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "Why can a recessive trait reappear after being absent from the first generation of a cross?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A trait must be visible to be inherited"
+        },
+        {
+          "id": "B",
+          "text": "Dominant alleles become recessive with age"
+        },
+        {
+          "id": "C",
+          "text": "An unseen recessive allele can be transmitted"
+        },
+        {
+          "id": "D",
+          "text": "Recessive alleles vanish in every generation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A heterozygote can pass on the recessive allele even when the dominant trait is expressed.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "A Tt pea plant is crossed with tt. Assuming complete dominance, what fraction of offspring are expected to be tall?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/4"
+        },
+        {
+          "id": "B",
+          "text": "3/4"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "1/2"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The first parent transmits T half the time, and the second always transmits t.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "Among tall offspring of Tt × Tt, what fraction are expected to be Tt under complete dominance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/3"
+        },
+        {
+          "id": "B",
+          "text": "1/3"
+        },
+        {
+          "id": "C",
+          "text": "3/4"
+        },
+        {
+          "id": "D",
+          "text": "1/2"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Of the three equally likely tall outcomes TT, Tt and tT, two are heterozygous.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "Two tall pea plants produce a short offspring. With T completely dominant, what must their genotypes be?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tt and tt"
+        },
+        {
+          "id": "B",
+          "text": "Tt and Tt"
+        },
+        {
+          "id": "C",
+          "text": "TT and Tt"
+        },
+        {
+          "id": "D",
+          "text": "TT and TT"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Each tall parent must have passed on a recessive t allele.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "For independently inherited pea traits, what fraction of offspring from RrYy × rryy are expected to be rryy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/4"
+        },
+        {
+          "id": "B",
+          "text": "1/16"
+        },
+        {
+          "id": "C",
+          "text": "1/4"
+        },
+        {
+          "id": "D",
+          "text": "1/2"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The first parent passes ry with probability 1/2 × 1/2. The second always passes ry.",
+      "difficulty": "Hard"
+    }
+  ]
+}

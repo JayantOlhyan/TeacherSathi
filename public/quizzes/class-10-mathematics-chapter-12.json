@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "A right circular cylinder has radius 3 cm and height 8 cm. What is its volume?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24π cm³"
+        },
+        {
+          "id": "B",
+          "text": "48π cm³"
+        },
+        {
+          "id": "C",
+          "text": "72π cm³"
+        },
+        {
+          "id": "D",
+          "text": "144π cm³"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Multiply the base area by the height to get π × 3² × 8 = 72π cm³.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "What is the curved surface area of a solid hemisphere of radius 4 cm, excluding the flat base?",
+      "options": [
+        {
+          "id": "A",
+          "text": "32π cm²"
+        },
+        {
+          "id": "B",
+          "text": "16π cm²"
+        },
+        {
+          "id": "C",
+          "text": "48π cm²"
+        },
+        {
+          "id": "D",
+          "text": "64π cm²"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Half of a sphere’s surface has area 2πr² = 2π × 4² = 32π cm².",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "A right circular cone has base radius 5 cm and slant height 13 cm. What is its curved surface area?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25π cm²"
+        },
+        {
+          "id": "B",
+          "text": "60π cm²"
+        },
+        {
+          "id": "C",
+          "text": "90π cm²"
+        },
+        {
+          "id": "D",
+          "text": "65π cm²"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Use the slant height in πrl to get π × 5 × 13 = 65π cm².",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "A toy consists of a solid cone of height 9 cm joined to a solid hemisphere along their common base of radius 3 cm. What is its volume?",
+      "options": [
+        {
+          "id": "A",
+          "text": "27π cm³"
+        },
+        {
+          "id": "B",
+          "text": "45π cm³"
+        },
+        {
+          "id": "C",
+          "text": "54π cm³"
+        },
+        {
+          "id": "D",
+          "text": "99π cm³"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The cone contributes π × 3² × 9 ÷ 3 = 27π cm³. The hemisphere adds 2π × 3³ ÷ 3 = 18π cm³, giving 45π cm³.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "A closed cylindrical container of radius 4 cm has a hemispherical lid of the same radius. The cylindrical part is 10 cm high. What is the total outside area, including the flat bottom? Ignore wall thickness.",
+      "options": [
+        {
+          "id": "A",
+          "text": "112π cm²"
+        },
+        {
+          "id": "B",
+          "text": "128π cm²"
+        },
+        {
+          "id": "C",
+          "text": "144π cm²"
+        },
+        {
+          "id": "D",
+          "text": "160π cm²"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Add the curved cylinder, dome and bottom areas. Their sum is 80π + 32π + 16π = 128π cm². The lid covers the opening.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "A solid capsule has a cylindrical middle and a hemisphere at each end. Its total length is 16 cm and its diameter is 6 cm. What is its volume?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90π cm³"
+        },
+        {
+          "id": "B",
+          "text": "108π cm³"
+        },
+        {
+          "id": "C",
+          "text": "180π cm³"
+        },
+        {
+          "id": "D",
+          "text": "126π cm³"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The two ends form a sphere of radius 3 cm. The cylinder is 16 − 6 = 10 cm long. Add 90π cm³ for the cylinder and 36π cm³ for the sphere.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "A right circular cone sits on a cylinder with the same base radius of 5 cm. The cone is 12 cm high and the cylinder is 6 cm high. What is the combined curved surface area, excluding the flat bottom?",
+      "options": [
+        {
+          "id": "A",
+          "text": "125π cm²"
+        },
+        {
+          "id": "B",
+          "text": "120π cm²"
+        },
+        {
+          "id": "C",
+          "text": "150π cm²"
+        },
+        {
+          "id": "D",
+          "text": "185π cm²"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The cone’s slant height is √(12² + 5²) = 13 cm. The two curved surfaces have area π × 5 × 13 + 2π × 5 × 6 = 125π cm².",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "A hemispherical hollow of radius 3 cm is scooped from the centre of the top of a solid cylinder of radius 5 cm and height 8 cm. What is the total exposed area, including the bottom and the hollow?",
+      "options": [
+        {
+          "id": "A",
+          "text": "121π cm²"
+        },
+        {
+          "id": "B",
+          "text": "130π cm²"
+        },
+        {
+          "id": "C",
+          "text": "139π cm²"
+        },
+        {
+          "id": "D",
+          "text": "148π cm²"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The original area is 2π × 5 × (8 + 5) = 130π cm². Replace a flat disc of area 9π cm² with a curved hollow of area 18π cm² to get 139π cm².",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A cylindrical tank has a conical bottom that points downwards. Both parts have an internal radius of 6 cm. The cone is 9 cm deep and the cylinder is 12 cm high. The tank contains 360π cm³ of water. How deep is the water from the tip in cm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The full cone holds π × 6² × 9 ÷ 3 = 108π cm³. The remaining 252π cm³ rises 252π ÷ (36π) = 7 cm in the cylinder. The depth is 9 + 7 = 16 cm.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "A right circular cone of base radius 6 cm is joined to a hemisphere along their common circular base. The solid has an external surface area of 132π cm². What is its volume?",
+      "options": [
+        {
+          "id": "A",
+          "text": "216π cm³"
+        },
+        {
+          "id": "B",
+          "text": "240π cm³"
+        },
+        {
+          "id": "C",
+          "text": "264π cm³"
+        },
+        {
+          "id": "D",
+          "text": "288π cm³"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The hemisphere contributes 72π cm², leaving 60π cm² for the cone. Its slant height is 60 ÷ 6 = 10 cm, so its height is √(10² − 6²) = 8 cm. The volumes add to 144π + 96π = 240π cm³.",
+      "difficulty": "Hard"
+    }
+  ]
+}

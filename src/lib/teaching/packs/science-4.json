@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Use carbon valency and bonding to distinguish saturated and unsaturated hydrocarbons.",
+    "revision": [
+      "Carbon forms four covalent bonds when bond orders are counted.",
+      "Catenation allows carbon atoms to form chains and rings.",
+      "Saturated hydrocarbons have only single carbon–carbon bonds.",
+      "Successive members of a homologous series differ by CH₂."
+    ],
+    "misconception": "A double bond contributes two shared electron pairs, even though it joins only two atoms.",
+    "activity": "Sketch two carbon atoms joined first by a single line and then by a double line. Add hydrogen atoms until each carbon has four bonds. Label both molecules.",
+    "example": "Determine the formula of the open-chain hydrocarbon CH₃–CH=CH₂ and classify it.",
+    "steps": [
+      "Count three carbon atoms along the chain.",
+      "The hydrogen counts are 3 + 1 + 2 = 6, giving C₃H₆.",
+      "The carbon–carbon double bond makes propene an unsaturated hydrocarbon."
+    ],
+    "exit": "What is the next member after ethane, C₂H₆, in the alkane series? Explain.",
+    "answer": "Adding CH₂ gives C₃H₈, propane. All carbon–carbon bonds are single."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Carbon has electronic configuration 2,4. Why does it usually share electrons?",
+      "solution": "Gaining or losing four electrons is energetically unfavourable. Sharing four pairs lets carbon complete its outer shell.",
+      "rubric": [
+        "Gaining or losing four electrons is energetically unfavourable",
+        "Sharing four pairs lets carbon complete its outer shell"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Define catenation. Give one structural consequence in carbon compounds.",
+      "solution": "Catenation means bonding between atoms of the same element. Carbon atoms can therefore form long chains, branches or rings.",
+      "rubric": [
+        "Catenation means bonding between atoms of the same element",
+        "Carbon atoms can therefore form long chains, branches or rings"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "How many shared electron pairs are in methane? Explain.",
+      "solution": "Each of four hydrogen atoms shares one electron pair with carbon. The four single C–H bonds therefore contain four shared pairs.",
+      "rubric": [
+        "Each of four hydrogen atoms shares one electron pair with carbon",
+        "The four single C–H bonds therefore contain four shared pairs"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Classify CH₃–CH₃ and CH₂=CH₂ by saturation.",
+      "solution": "Ethane is saturated because its carbon atoms have a single bond. Ethene is unsaturated because it has a carbon–carbon double bond.",
+      "rubric": [
+        "Ethane is saturated because its carbon atoms have a single bond",
+        "Ethene is unsaturated because it has a carbon–carbon double bond"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Why is ethanol an organic compound but not a hydrocarbon?",
+      "solution": "Ethanol contains a carbon skeleton bonded to hydrogen and a hydroxyl group. Its oxygen atom excludes it from hydrocarbons, which contain only carbon and hydrogen.",
+      "rubric": [
+        "Ethanol contains a carbon skeleton bonded to hydrogen and a hydroxyl group",
+        "Its oxygen atom excludes it from hydrocarbons, which contain only carbon and hydrogen"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Name the functional groups in CH₃CHO and CH₃COOH.",
+      "solution": "CH₃CHO contains the aldehyde group –CHO. CH₃COOH contains the carboxylic acid group –COOH.",
+      "rubric": [
+        "CH₃CHO contains the aldehyde group –CHO",
+        "CH₃COOH contains the carboxylic acid group –COOH"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Give the molecular formula and name of the next alkane after propane.",
+      "solution": "Adding CH₂ to C₃H₈ gives C₄H₁₀. The straight-chain member is butane.",
+      "rubric": [
+        "Adding CH₂ to C₃H₈ gives C₄H₁₀",
+        "The straight-chain member is butane"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Why do most simple molecular covalent substances conduct electricity poorly?",
+      "solution": "Their shared electrons usually remain localised in bonds. They generally lack mobile ions or freely moving electrons to carry charge.",
+      "rubric": [
+        "Their shared electrons usually remain localised in bonds",
+        "They generally lack mobile ions or freely moving electrons to carry charge"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Distinguish a single bond from a triple bond using shared electron counts.",
+      "solution": "One single bond shares one pair, or two electrons. One triple bond shares three pairs, or six electrons.",
+      "rubric": [
+        "One single bond shares one pair, or two electrons",
+        "One triple bond shares three pairs, or six electrons"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Name the straight-chain alcohol CH₃CH₂CH₂OH and explain the position number.",
+      "solution": "The name is propan-1-ol. Numbering from the nearer end places –OH on carbon 1.",
+      "rubric": [
+        "The name is propan-1-ol",
+        "Numbering from the nearer end places –OH on carbon 1"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Explain why graphite conducts electricity while diamond generally does not.",
+      "solution": "In graphite, each carbon bonds to three neighbouring carbon atoms. Delocalised electrons can carry charge along its layers. In diamond each carbon forms four single bonds, leaving no comparable mobile electrons.",
+      "rubric": [
+        "In graphite, each carbon bonds to three neighbouring carbon atoms",
+        "Delocalised electrons can carry charge along its layers",
+        "In diamond each carbon forms four single bonds, leaving no comparable mobile electrons"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Derive the formula of an open-chain alkane with six carbon atoms and count its C–C bonds.",
+      "solution": "Six connected carbon atoms in an open chain require five C–C bonds. These use ten of the 24 carbon valencies. Fourteen remain for hydrogen, giving C₆H₁₄.",
+      "rubric": [
+        "Six connected carbon atoms in an open chain require five C–C bonds",
+        "These use ten of the 24 carbon valencies",
+        "Fourteen remain for hydrogen, giving C₆H₁₄"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Are C₂H₅OH and C₃H₇OH consecutive members of a homologous series? Justify.",
+      "solution": "Both contain the alcohol functional group. Their molecular formulae differ by CH₂. They are consecutive alcohol homologues, differing in molecular mass by 14 u.",
+      "rubric": [
+        "Both contain the alcohol functional group",
+        "Their molecular formulae differ by CH₂",
+        "They are consecutive alcohol homologues, differing in molecular mass by 14 u"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Describe the two carbon skeletons possible for C₄H₁₀. Name this phenomenon.",
+      "solution": "CH₃–CH₂–CH₂–CH₃ has a continuous four-carbon chain. CH₃–CH(CH₃)–CH₃ has a branch on the middle carbon. The same molecular formula with different connectivity illustrates structural isomerism.",
+      "rubric": [
+        "CH₃–CH₂–CH₂–CH₃ has a continuous four-carbon chain",
+        "CH₃–CH(CH₃)–CH₃ has a branch on the middle carbon",
+        "The same molecular formula with different connectivity illustrates structural isomerism"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Why does a soap molecule associate with both water and oily dirt?",
+      "solution": "Its ionic head interacts favourably with water. Its nonpolar hydrocarbon tail associates with oil. Together these regions let soap surround oily droplets and disperse them in water.",
+      "rubric": [
+        "Its ionic head interacts favourably with water",
+        "Its nonpolar hydrocarbon tail associates with oil",
+        "Together these regions let soap surround oily droplets and disperse them in water"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Identify the compound CH₃COCH₃ and distinguish it from propanal.",
+      "solution": "CH₃COCH₃ is propanone, a ketone. Its carbonyl carbon is bonded to two carbon atoms. Propanal has a terminal –CHO group with hydrogen bonded to the carbonyl carbon.",
+      "rubric": [
+        "CH₃COCH₃ is propanone, a ketone",
+        "Its carbonyl carbon is bonded to two carbon atoms",
+        "Propanal has a terminal –CHO group with hydrogen bonded to the carbonyl carbon"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Explain why ethanoic acid solution is acidic whereas ethanol solution is nearly neutral.",
+      "solution": "Ethanoic acid contains a carboxyl group. It partially ionises in water, increasing hydronium ion concentration. The alcohol group of ethanol does not appreciably ionise this way in water.",
+      "rubric": [
+        "Ethanoic acid contains a carboxyl group",
+        "It partially ionises in water, increasing hydronium ion concentration",
+        "The alcohol group of ethanol does not appreciably ionise this way in water"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "An open-chain hydrocarbon has two carbons joined by a triple bond. Derive its formula and name.",
+      "solution": "The triple bond uses three valencies on each carbon. Each carbon has one valency left for hydrogen, giving H–C≡C–H. The formula is C₂H₂ and the name is ethyne.",
+      "rubric": [
+        "The triple bond uses three valencies on each carbon",
+        "Each carbon has one valency left for hydrogen, giving H–C≡C–H",
+        "The formula is C₂H₂ and the name is ethyne"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Classify each change as addition, substitution or oxidation and give a reason. Ethene becomes ethane, methane becomes chloromethane, and ethanol becomes ethanoic acid.",
+      "solution": "Ethene to ethane is addition because hydrogen adds across the double bond. Methane to chloromethane is substitution because chlorine replaces hydrogen. Ethanol to ethanoic acid is oxidation because oxygen content increases.",
+      "rubric": [
+        "Ethene to ethane is addition because hydrogen adds across the double bond",
+        "Methane to chloromethane is substitution because chlorine replaces hydrogen",
+        "Ethanol to ethanoic acid is oxidation because oxygen content increases"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Why can simple molecular substances melt at lower temperatures than diamond although both contain covalent bonds?",
+      "solution": "Separate small molecules attract one another through relatively weak forces. Melting such solids mainly overcomes intermolecular attractions. Diamond has a continuous network of strong covalent bonds, requiring much more energy to disrupt.",
+      "rubric": [
+        "Separate small molecules attract one another through relatively weak forces",
+        "Melting such solids mainly overcomes intermolecular attractions",
+        "Diamond has a continuous network of strong covalent bonds, requiring much more energy to disrupt"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A student claims that C₃H₆ must contain a double bond. Evaluate this using two possible structures.",
+      "solution": "Propene has the structure CH₂=CH–CH₃. Its double bond makes it unsaturated. Cyclopropane has three CH₂ groups in a ring connected by single bonds. Both have formula C₃H₆, so the formula alone cannot prove a double bond.",
+      "rubric": [
+        "Propene has the structure CH₂=CH–CH₃",
+        "Its double bond makes it unsaturated",
+        "Cyclopropane has three CH₂ groups in a ring connected by single bonds",
+        "Both have formula C₃H₆, so the formula alone cannot prove a double bond"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Describe how a micelle helps remove grease. Include the orientation of both parts of a soap molecule.",
+      "solution": "The hydrocarbon tails associate with the grease. The ionic heads face the surrounding water. Many soap molecules surround a grease droplet, forming a micelle around it. The dispersed droplets can leave with the wash water instead of sticking back to the surface.",
+      "rubric": [
+        "The hydrocarbon tails associate with the grease",
+        "The ionic heads face the surrounding water",
+        "Many soap molecules surround a grease droplet, forming a micelle around it",
+        "The dispersed droplets can leave with the wash water instead of sticking back to the surface"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Compare soap and synthetic detergents in hard water. Explain any difference in lather.",
+      "solution": "Hard water contains calcium and magnesium ions. These ions form insoluble salts with soap, producing scum. Less dissolved soap remains to form lather. Common synthetic detergents form more soluble salts with these ions and remain effective.",
+      "rubric": [
+        "Hard water contains calcium and magnesium ions",
+        "These ions form insoluble salts with soap, producing scum",
+        "Less dissolved soap remains to form lather",
+        "Common synthetic detergents form more soluble salts with these ions and remain effective"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Compare diamond and graphite in bonding, structure and hardness.",
+      "solution": "Each diamond carbon bonds to four others. The rigid three-dimensional network makes diamond very hard. Each graphite carbon bonds to three others in flat layers. Weak attractions between layers allow sliding, making graphite soft.",
+      "rubric": [
+        "Each diamond carbon bonds to four others",
+        "The rigid three-dimensional network makes diamond very hard",
+        "Each graphite carbon bonds to three others in flat layers",
+        "Weak attractions between layers allow sliding, making graphite soft"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "For CH₃–CH=CH–CH₃, determine the name, molecular formula, number of C–H bonds and total number of shared electron pairs.",
+      "solution": "Four carbons with a double bond starting at carbon 2 give but-2-ene. Adding 3 + 1 + 1 + 3 hydrogens gives C₄H₈. There are eight C–H single bonds. Two single C–C bonds and one double bond contribute four more shared pairs, making twelve overall.",
+      "rubric": [
+        "Four carbons with a double bond starting at carbon 2 give but-2-ene",
+        "Adding 3 + 1 + 1 + 3 hydrogens gives C₄H₈",
+        "There are eight C–H single bonds",
+        "Two single C–C bonds and one double bond contribute four more shared pairs, making twelve overall"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Explain why consecutive members of an alcohol series show similar chemical behaviour but gradually changing boiling points.",
+      "solution": "All members have the same –OH functional group. This common group gives similar characteristic chemical reactions. Successive members gain CH₂ and increase in molecular mass by 14 u. For straight-chain primary alcohols, greater intermolecular attractions generally raise the boiling point as the chain length increases.",
+      "rubric": [
+        "All members have the same –OH functional group",
+        "This common group gives similar characteristic chemical reactions",
+        "Successive members gain CH₂ and increase in molecular mass by 14 u",
+        "For straight-chain primary alcohols, greater intermolecular attractions generally raise the boiling point as the chain length increases"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A compound has a straight chain of three carbons ending in –COOH, counting the carboxyl carbon. Give its name, structure, molecular formula and next higher straight-chain homologue.",
+      "solution": "The three-carbon acid is propanoic acid. Its structure is CH₃–CH₂–COOH. Counting atoms gives C₃H₆O₂. Adding CH₂ gives butanoic acid, CH₃–CH₂–CH₂–COOH.",
+      "rubric": [
+        "The three-carbon acid is propanoic acid",
+        "Its structure is CH₃–CH₂–COOH",
+        "Counting atoms gives C₃H₆O₂",
+        "Adding CH₂ gives butanoic acid, CH₃–CH₂–CH₂–COOH"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Explain the relationship between esterification and alkaline hydrolysis using ethanol and ethanoic acid as the original compounds.",
+      "solution": "An alcohol and a carboxylic acid combine in esterification. Ethanol and ethanoic acid form ethyl ethanoate and water. Alkaline hydrolysis splits the ester to yield an alcohol and a carboxylate salt. With sodium hydroxide the products are ethanol and sodium ethanoate, rather than free ethanoic acid.",
+      "rubric": [
+        "An alcohol and a carboxylic acid combine in esterification",
+        "Ethanol and ethanoic acid form ethyl ethanoate and water",
+        "Alkaline hydrolysis splits the ester to yield an alcohol and a carboxylate salt",
+        "With sodium hydroxide the products are ethanol and sodium ethanoate, rather than free ethanoic acid"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Compare complete and incomplete combustion of hydrocarbons in terms of oxygen supply, products and visible soot.",
+      "solution": "An adequate oxygen supply favours complete combustion. Complete combustion of a hydrocarbon produces carbon dioxide and water. Limited oxygen may lead to carbon monoxide or unburnt carbon particles. Hot carbon particles can produce a luminous yellow flame and leave black soot.",
+      "rubric": [
+        "An adequate oxygen supply favours complete combustion",
+        "Complete combustion of a hydrocarbon produces carbon dioxide and water",
+        "Limited oxygen may lead to carbon monoxide or unburnt carbon particles",
+        "Hot carbon particles can produce a luminous yellow flame and leave black soot"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A student draws CH₃=CH₃. Explain the error and give two valid ways to correct it, naming both resulting compounds.",
+      "solution": "The drawing assigns three single bonds and one double bond to each carbon. This totals five bond units per carbon, exceeding its valency of four. Changing the double bond to a single bond gives ethane, CH₃–CH₃. Removing one hydrogen from each carbon gives ethene, CH₂=CH₂.",
+      "rubric": [
+        "The drawing assigns three single bonds and one double bond to each carbon",
+        "This totals five bond units per carbon, exceeding its valency of four",
+        "Changing the double bond to a single bond gives ethane, CH₃–CH₃",
+        "Removing one hydrogen from each carbon gives ethene, CH₂=CH₂"
+      ]
+    }
+  ]
+}

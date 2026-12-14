@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Use a parallel line in a triangle to identify similar triangles and find missing lengths.",
+    "revision": [
+      "Similar triangles have equal corresponding angles and proportional corresponding sides.",
+      "Use AA, SSS or SAS similarity. For SAS the equal angle lies between the compared sides.",
+      "If D lies inside AB and E inside AC with DE parallel to BC, then AD/DB = AE/EC.",
+      "Conversely, equal ratios AD/DB and AE/EC imply DE is parallel to BC for those interior points."
+    ],
+    "misconception": "Mixing a part-to-whole ratio on one side with a part-to-part ratio on the other breaks the proportion.",
+    "activity": "Draw triangle ABC. Mark midpoints D on AB and E on AC, join them and measure DE and BC. Ask why the converse of the proportionality theorem predicts parallel lines.",
+    "example": "In triangle ABC, D and E lie on AB and AC respectively, with DE parallel to BC. If AD = 4 cm, DB = 6 cm and AE = 6 cm, find EC.",
+    "steps": [
+      "The parallel line divides the two sides proportionally, so AD/DB = AE/EC.",
+      "Let EC = x cm. Then 4/6 = 6/x, giving 4x = 36.",
+      "Thus EC = 9 cm. Check that 4/10 = 6/15 using the whole sides."
+    ],
+    "exit": "Triangles ABC and PQR are similar in that order. If AB = 6 cm, PQ = 9 cm and BC = 8 cm, find QR.",
+    "answer": "The scale factor is 9/6 = 3/2. Thus QR = 8 × 3/2 = 12 cm."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "Given △ABC ∼ △PQR, name the angle corresponding to ∠B and the side corresponding to AC.",
+      "solution": "The order pairs B with Q, so ∠B corresponds to ∠Q. A and C pair with P and R, so AC corresponds to PR.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The order pairs B with Q, so ∠B corresponds to ∠Q.",
+        "1 mark for showing this step or its equivalent — A and C pair with P and R, so AC corresponds to PR."
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "In △ABC, D lies on AB, E on AC and DE ∥ BC. If AD = 4 cm, DB = 6 cm and AE = 8 cm, find EC.",
+      "solution": "By the basic proportionality theorem, 4/6 = 8/EC. Hence EC = 12 cm.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — By the basic proportionality theorem, 4/6 = 8/EC.",
+        "1 mark for showing this step or its equivalent — Hence EC = 12 cm."
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "One triangle has angles 40° and 65°. Another has angles 75° and 40°. Are they similar?",
+      "solution": "The first triangle’s third angle is 180° − 40° − 65° = 75°. The two share angles 40° and 75°, so they are similar by AA.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The first triangle’s third angle is 180° − 40° − 65° = 75°.",
+        "1 mark for showing this step or its equivalent — The two share angles 40° and 75°, so they are similar by AA."
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "Triangles have sides 3, 5, 7 cm and 9, 15, 21 cm. Test for similarity.",
+      "solution": "The ratios 3/9, 5/15 and 7/21 all equal 1/3. The triangles are similar by SSS.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The ratios 3/9, 5/15 and 7/21 all equal 1/3.",
+        "1 mark for showing this step or its equivalent — The triangles are similar by SSS."
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "If △ABC ∼ △DEF and AB = 6 cm, DE = 9 cm, BC = 8 cm, find EF.",
+      "solution": "Similarity gives 6/9 = 8/EF. Thus EF = 12 cm.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Similarity gives 6/9 = 8/EF.",
+        "1 mark for showing this step or its equivalent — Thus EF = 12 cm."
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "In △PQR, S lies on PQ and T on PR. If PS = 3, SQ = 5, PT = 6 and TR = 11 in cm, is ST parallel to QR?",
+      "solution": "The ratios 3/5 and 6/11 differ since 33 ≠ 30. Parallelism would force equal ratios by basic proportionality, so ST is not parallel to QR.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The ratios 3/5 and 6/11 differ since 33 ≠ 30.",
+        "1 mark for showing this step or its equivalent — Parallelism would force equal ratios by basic proportionality, so ST is not parallel to QR."
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "Are all equilateral triangles similar? Must they be congruent?",
+      "solution": "Every angle is 60°, so any two are similar by AA. No. For instance, sides 2 cm and 5 cm give different sizes.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Every angle is 60°, so any two are similar by AA.",
+        "1 mark for showing this step or its equivalent — No. For instance, sides 2 cm and 5 cm give different sizes."
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "Two triangles have pairs of sides 4 cm, 6 cm and 10 cm, 15 cm respectively, with equal included angles. Justify similarity.",
+      "solution": "The side ratios are 4/10 = 6/15 = 2/5. The included angles agree, so SAS similarity applies.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The side ratios are 4/10 = 6/15 = 2/5.",
+        "1 mark for showing this step or its equivalent — The included angles agree, so SAS similarity applies."
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "In △ABC, D is the midpoint of AB. The parallel to BC through D meets AC at E. Prove AE = EC.",
+      "solution": "By basic proportionality, AE/EC = AD/DB. Since AD = DB, the ratio is 1, so AE = EC.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — By basic proportionality, AE/EC = AD/DB.",
+        "1 mark for showing this step or its equivalent — Since AD = DB, the ratio is 1, so AE = EC."
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "A model triangle is similar to a real triangular sign. The model’s 8 cm base represents 2 m. What actual length does a 6 cm model side represent?",
+      "solution": "The scale factor is 200/8 = 25 after converting metres to centimetres. The actual side is 6 × 25 = 150 cm or 1.5 m.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The scale factor is 200/8 = 25 after converting metres to centimetres.",
+        "1 mark for showing this step or its equivalent — The actual side is 6 × 25 = 150 cm or 1.5 m."
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "In △ABC, D lies on AB and E on AC. Given AD = 5, AB = 12, AE = 10 and AC = 24 in cm, prove DE ∥ BC.",
+      "solution": "Compute DB = 7 cm and EC = 14 cm. Then AD/DB = 5/7 = 10/14 = AE/EC. The converse of the basic proportionality theorem gives DE ∥ BC.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Compute DB = 7 cm and EC = 14 cm.",
+        "1 mark for showing this step or its equivalent — Then AD/DB = 5/7 = 10/14 = AE/EC.",
+        "1 mark for showing this step or its equivalent — The converse of the basic proportionality theorem gives DE ∥ BC."
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "In △ABC, DE ∥ BC with D on AB and E on AC. If AD = 6 cm, DB = 4 cm and BC = 15 cm, find DE.",
+      "solution": "Parallel lines give ∠ADE = ∠ABC and ∠AED = ∠ACB, so △ADE ∼ △ABC by AA. Thus DE/15 = AD/AB = 6/10. Hence DE = 9 cm.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Parallel lines give ∠ADE = ∠ABC and ∠AED = ∠ACB, so △ADE ∼ △ABC by AA.",
+        "1 mark for showing this step or its equivalent — Thus DE/15 = AD/AB = 6/10.",
+        "1 mark for showing this step or its equivalent — Hence DE = 9 cm."
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "At the same instant a vertical 1.5 m pole casts a 2 m shadow and a vertical tree casts a 14 m shadow on level ground. Find the tree height and justify the method.",
+      "solution": "Both triangles have a right angle and equal sun angles, giving AA similarity. For height h, h/14 = 1.5/2. Therefore h = 10.5 m.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Both triangles have a right angle and equal sun angles, giving AA similarity.",
+        "1 mark for showing this step or its equivalent — For height h, h/14 = 1.5/2.",
+        "1 mark for showing this step or its equivalent — Therefore h = 10.5 m."
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "Triangles ABC and PQR have AB = 8, BC = 10, AC = 12, PQ = 12, QR = 15 and PR = 18 in cm. Prove similarity and identify the largest angle of △PQR with a reason.",
+      "solution": "The side ratios 8/12, 10/15 and 12/18 equal 2/3. Thus △ABC ∼ △PQR by SSS. Since PR is the longest side, the opposite angle ∠Q is the largest.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The side ratios 8/12, 10/15 and 12/18 equal 2/3.",
+        "1 mark for showing this step or its equivalent — Thus △ABC ∼ △PQR by SSS.",
+        "1 mark for identifying ∠Q as the angle opposite the longest side PR."
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "In △ABC, points D and E lie inside AB and AC respectively. If AD/AB = AE/AC, prove △ADE ∼ △ABC and DE ∥ BC.",
+      "solution": "The included angle at A is common. The given side ratios give △ADE ∼ △ABC by SAS. Since ∠ADE = ∠ABC, the converse of corresponding angles gives DE ∥ BC.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The included angle at A is common.",
+        "1 mark for showing this step or its equivalent — The given side ratios give △ADE ∼ △ABC by SAS.",
+        "1 mark for showing this step or its equivalent — Since ∠ADE = ∠ABC, the converse of corresponding angles gives DE ∥ BC."
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "In △PQR, S lies on PQ and T on PR with ST ∥ QR. If PS = x, SQ = 4, PT = x + 3 and TR = 6 in cm, find x and PQ.",
+      "solution": "Basic proportionality gives x/4 = (x + 3)/6. Thus 6x = 4x + 12 and x = 6. Hence PQ = 6 + 4 = 10 cm.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Basic proportionality gives x/4 = (x + 3)/6.",
+        "1 mark for showing this step or its equivalent — Thus 6x = 4x + 12 and x = 6.",
+        "1 mark for showing this step or its equivalent — Hence PQ = 6 + 4 = 10 cm."
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "Triangles ABC and DEF are similar in that order. The first has sides 5, 7 and 9 cm and the second has perimeter 63 cm. Find the second triangle’s side lengths.",
+      "solution": "The first perimeter is 5 + 7 + 9 = 21 cm. All sides scale by the same factor, so the perimeter factor is 63/21 = 3. The lengths are 15, 21 and 27 cm.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The first perimeter is 5 + 7 + 9 = 21 cm.",
+        "1 mark for showing this step or its equivalent — All sides scale by the same factor, so the perimeter factor is 63/21 = 3.",
+        "1 mark for showing this step or its equivalent — The lengths are 15, 21 and 27 cm."
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "Lines AC and BD intersect at O between A and C and between B and D. If AB ∥ CD, prove △AOB ∼ △COD and find OD when AO = 3, OC = 5 and OB = 6 in cm.",
+      "solution": "Vertical angles give ∠AOB = ∠COD. Alternate angles give ∠OAB = ∠OCD, so the triangles are similar by AA. Then 3/5 = 6/OD, so OD = 10 cm.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Vertical angles give ∠AOB = ∠COD.",
+        "1 mark for showing this step or its equivalent — Alternate angles give ∠OAB = ∠OCD, so the triangles are similar by AA.",
+        "1 mark for showing this step or its equivalent — Then 3/5 = 6/OD, so OD = 10 cm."
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "In △ABC, ∠A = 90° and AD is perpendicular to BC at D. Prove △ABD ∼ △CBA and deduce AB² = BD × BC.",
+      "solution": "The right angles give ∠ADB = ∠CAB and the angle at B is common. Hence △ABD ∼ △CBA by AA. From AB/CB = BD/BA, cross multiplication gives AB² = BD × BC.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The right angles give ∠ADB = ∠CAB and the angle at B is common.",
+        "1 mark for showing this step or its equivalent — Hence △ABD ∼ △CBA by AA.",
+        "1 mark for showing this step or its equivalent — From AB/CB = BD/BA, cross multiplication gives AB² = BD × BC."
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "A triangle has sides 6, 8 and 10 cm. A second has sides 9, 12 and 16 cm. A pupil claims similarity using just the first two ratios. Assess the claim.",
+      "solution": "Matching shortest to shortest and longest to longest gives 6/9 = 8/12 = 2/3. But 10/16 = 5/8 differs. Similar triangles require all corresponding sides proportional, so the claim fails.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Matching shortest to shortest and longest to longest gives 6/9 = 8/12 = 2/3.",
+        "1 mark for showing this step or its equivalent — But 10/16 = 5/8 differs.",
+        "1 mark for showing this step or its equivalent — Similar triangles require all corresponding sides proportional, so the claim fails."
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "In △ABC, D and E are interior points of AB and AC with DE ∥ BC. Prove AD/DB = AE/EC using areas.",
+      "solution": "Triangles ADE and BDE have equal altitudes from E to AB, so area(ADE)/area(BDE) = AD/DB. Triangles ADE and CDE have equal altitudes from D to AC, so area(ADE)/area(CDE) = AE/EC. Triangles BDE and CDE share base DE and lie between the same parallels, so their areas agree. The two area ratios are therefore equal, giving AD/DB = AE/EC.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Triangles ADE and BDE have equal altitudes from E to AB, so area(ADE)/area(BDE) = AD/DB.",
+        "1 mark for showing this step or its equivalent — Triangles ADE and CDE have equal altitudes from D to AC, so area(ADE)/area(CDE) = AE/EC.",
+        "1 mark for showing this step or its equivalent — Triangles BDE and CDE share base DE and lie between the same parallels, so their areas agree.",
+        "1 mark for showing this step or its equivalent — The two area ratios are therefore equal, giving AD/DB = AE/EC."
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "Prove the converse of basic proportionality in △ABC when interior points D on AB and E on AC satisfy AD/DB = AE/EC.",
+      "solution": "Draw the parallel to BC through D, meeting AC at F. Basic proportionality gives AF/FC = AD/DB = AE/EC. Adding 1 gives AC/FC = AC/EC, so FC = EC. Thus F and E coincide on AC and DE ∥ BC.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Draw the parallel to BC through D, meeting AC at F.",
+        "1 mark for showing this step or its equivalent — Basic proportionality gives AF/FC = AD/DB = AE/EC.",
+        "1 mark for showing this step or its equivalent — Adding 1 gives AC/FC = AC/EC, so FC = EC.",
+        "1 mark for showing this step or its equivalent — Thus F and E coincide on AC and DE ∥ BC."
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "In △ABC, points D on AB and E on AC satisfy DE ∥ BC. If AD = 3 cm, DB = 2 cm, EC = 4 cm and BC = 12 cm, find the perimeter of △ADE.",
+      "solution": "By basic proportionality, 3/2 = AE/4, giving AE = 6 cm. Parallelism gives equal corresponding angles, so △ADE ∼ △ABC by AA. Hence DE = 12 × 3/5 = 7.2 cm. The perimeter is 3 + 6 + 7.2 = 16.2 cm.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — By basic proportionality, 3/2 = AE/4, giving AE = 6 cm.",
+        "1 mark for showing this step or its equivalent — Parallelism gives equal corresponding angles, so △ADE ∼ △ABC by AA.",
+        "1 mark for showing this step or its equivalent — Hence DE = 12 × 3/5 = 7.2 cm.",
+        "1 mark for showing this step or its equivalent — The perimeter is 3 + 6 + 7.2 = 16.2 cm."
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "In trapezium ABCD, AB ∥ CD and diagonals meet at O. If AB = 8 cm, CD = 12 cm, AC = 25 cm and BD = 30 cm, find all four diagonal segments.",
+      "solution": "Vertical angles at O and alternate angles at A and C give △AOB ∼ △COD by AA. Thus AO/OC = BO/OD = 8/12 = 2/3. Split AC in this ratio to get AO = 10 cm and OC = 15 cm. Similarly BO = 12 cm and OD = 18 cm.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Vertical angles at O and alternate angles at A and C give △AOB ∼ △COD by AA.",
+        "1 mark for showing this step or its equivalent — Thus AO/OC = BO/OD = 8/12 = 2/3.",
+        "1 mark for showing this step or its equivalent — Split AC in this ratio to get AO = 10 cm and OC = 15 cm.",
+        "1 mark for showing this step or its equivalent — Similarly BO = 12 cm and OD = 18 cm."
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "Triangles ABC and PQR are similar in that order. M and N are midpoints of BC and QR. Prove AM/PN = AB/PQ.",
+      "solution": "Similarity gives AB/PQ = BC/QR and ∠ABC = ∠PQR. Midpoints give BM/QN = BC/QR, so AB/PQ = BM/QN. Since ∠ABM = ∠PQN, SAS gives △ABM ∼ △PQN. Corresponding sides yield AM/PN = AB/PQ.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Similarity gives AB/PQ = BC/QR and ∠ABC = ∠PQR.",
+        "1 mark for showing this step or its equivalent — Midpoints give BM/QN = BC/QR, so AB/PQ = BM/QN.",
+        "1 mark for showing this step or its equivalent — Since ∠ABM = ∠PQN, SAS gives △ABM ∼ △PQN.",
+        "1 mark for showing this step or its equivalent — Corresponding sides yield AM/PN = AB/PQ."
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "In right △ABC with ∠A = 90°, altitude AD meets BC at D. Prove AD² = BD × DC and find AD for BD = 4 cm and DC = 9 cm.",
+      "solution": "Since ∠BAD and ∠ACD are both complementary to ∠ABC, they are equal. The right angles at D then give △BAD ∼ △ACD by AA. Thus BD/AD = AD/DC and AD² = BD × DC. The positive length is √(4 × 9) = 6 cm.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Since ∠BAD and ∠ACD are both complementary to ∠ABC, they are equal.",
+        "1 mark for showing this step or its equivalent — The right angles at D then give △BAD ∼ △ACD by AA.",
+        "1 mark for showing this step or its equivalent — Thus BD/AD = AD/DC and AD² = BD × DC.",
+        "1 mark for showing this step or its equivalent — The positive length is √(4 × 9) = 6 cm."
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "In △ABC, D on AB and E on AC satisfy AD = 4, DB = 5, AE = 6 and EC = 7.5 in cm. If DE = 8 cm, prove DE ∥ BC and find BC.",
+      "solution": "The ratios AD/DB = 4/5 and AE/EC = 6/7.5 agree. The converse of basic proportionality gives DE ∥ BC. Equal corresponding angles give △ADE ∼ △ABC by AA, so DE/BC = 4/9. Hence BC = 8 × 9/4 = 18 cm.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The ratios AD/DB = 4/5 and AE/EC = 6/7.5 agree.",
+        "1 mark for showing this step or its equivalent — The converse of basic proportionality gives DE ∥ BC.",
+        "1 mark for showing this step or its equivalent — Equal corresponding angles give △ADE ∼ △ABC by AA, so DE/BC = 4/9.",
+        "1 mark for showing this step or its equivalent — Hence BC = 8 × 9/4 = 18 cm."
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "In △ABC, interior points D on AB and E on AC satisfy ∠ADE = ∠ACB. Given AD = 6, AC = 15, AB = 10 and BC = 12 in cm, find AE, DE and EC.",
+      "solution": "The angle at A is common, so △ADE ∼ △ACB by AA. The scale is AD/AC = 2/5, so AE = 10 × 2/5 = 4 cm. Similarly DE = 12 × 2/5 = 4.8 cm. Thus EC = 15 − 4 = 11 cm.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The angle at A is common, so △ADE ∼ △ACB by AA.",
+        "1 mark for showing this step or its equivalent — The scale is AD/AC = 2/5, so AE = 10 × 2/5 = 4 cm.",
+        "1 mark for showing this step or its equivalent — Similarly DE = 12 × 2/5 = 4.8 cm.",
+        "1 mark for showing this step or its equivalent — Thus EC = 15 − 4 = 11 cm."
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "A 1.6 m tall person stands 6 m from a vertical lamp post on level ground. Their shadow extends 4 m directly away from the post. Find the lamp height and the new shadow length when the person stands 9 m from it.",
+      "solution": "The right triangles share the angle at the shadow tip, so they are similar by AA. For lamp height H, H/10 = 1.6/4, giving H = 4 m. With new shadow x, similarity gives 4/(9 + x) = 1.6/x. Thus 2.4x = 14.4 and x = 6 m.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The right triangles share the angle at the shadow tip, so they are similar by AA.",
+        "1 mark for showing this step or its equivalent — For lamp height H, H/10 = 1.6/4, giving H = 4 m.",
+        "1 mark for showing this step or its equivalent — With new shadow x, similarity gives 4/(9 + x) = 1.6/x.",
+        "1 mark for showing this step or its equivalent — Thus 2.4x = 14.4 and x = 6 m."
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "Two similar triangles have corresponding sides AB = 2x + 1, PQ = 15, BC = x + 4 and QR = 12 in cm. If AC = 14 cm, find x, PR and the perimeter of △PQR, given △ABC ∼ △PQR.",
+      "solution": "Use (2x + 1)/15 = (x + 4)/12. Then 24x + 12 = 15x + 60, giving x = 16/3. Since AB/PQ = 7/9, PR = 14 × 9/7 = 18 cm. The perimeter is 15 + 12 + 18 = 45 cm.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Use (2x + 1)/15 = (x + 4)/12.",
+        "1 mark for showing this step or its equivalent — Then 24x + 12 = 15x + 60, giving x = 16/3.",
+        "1 mark for showing this step or its equivalent — Since AB/PQ = 7/9, PR = 14 × 9/7 = 18 cm.",
+        "1 mark for showing this step or its equivalent — The perimeter is 15 + 12 + 18 = 45 cm."
+      ]
+    }
+  ]
+}

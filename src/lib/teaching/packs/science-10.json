@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Distinguish myopia from hypermetropia using focus position and select a corrective lens.",
+    "revision": [
+      "The retina is the light-sensitive surface of the eye.",
+      "Accommodation changes the focal length of the eye lens.",
+      "A prism separates white light because different colours refract by different amounts.",
+      "Shorter visible wavelengths scatter more strongly in air, helping explain the blue sky."
+    ],
+    "misconception": "A myopic eye focuses distant light in front of the retina. A converging lens would bring the focus even closer.",
+    "activity": "Sketch two eyes with a vertical line for each retina. Mark one focus in front and one behind. Label the defect and draw the correcting lens shape for each.",
+    "example": "A student sees nearby print clearly, but distant objects blur. Parallel rays focus before the retina. Which lens helps and why?",
+    "steps": [
+      "The focus before the retina indicates myopia.",
+      "The incoming rays must diverge slightly before entering the eye.",
+      "A concave lens supplies this divergence and shifts the focus back onto the retina."
+    ],
+    "exit": "Near-object rays would focus behind the retina. Which defect and lens does this suggest?",
+    "answer": "Hypermetropia. A convex lens helps converge the rays so the image forms on the retina."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "Name the transparent front surface of the eye and explain its main optical role.",
+      "solution": "The transparent front surface is the cornea. It provides most of the refraction of incoming light as it enters the eye.",
+      "rubric": [
+        "The transparent front surface is the cornea.",
+        "It provides most of the refraction of incoming light as it enters the eye."
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "Distinguish the iris from the pupil.",
+      "solution": "The iris is the coloured muscular part that regulates the opening. The pupil is the opening through which light enters the eye.",
+      "rubric": [
+        "The iris is the coloured muscular part that regulates the opening.",
+        "The pupil is the opening through which light enters the eye."
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "What is the retina, and how is its response conveyed to the brain?",
+      "solution": "The retina is the light-sensitive layer on which the eye forms an image. Light-sensitive cells generate signals that travel through the optic nerve to the brain.",
+      "rubric": [
+        "The retina is the light-sensitive layer on which the eye forms an image.",
+        "Light-sensitive cells generate signals that travel through the optic nerve to the brain."
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "What are the near and far points of a typical normal young adult eye?",
+      "solution": "The near point is the closest distance of clear vision, about 25 cm. The far point is the greatest distance of clear vision, effectively infinity.",
+      "rubric": [
+        "The near point is the closest distance of clear vision, about 25 cm.",
+        "The far point is the greatest distance of clear vision, effectively infinity."
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "Define accommodation and name the muscles involved.",
+      "solution": "Accommodation is the ability of the eye lens to adjust its focal length to focus at different distances. The ciliary muscles change the curvature of the eye lens.",
+      "rubric": [
+        "Accommodation is the ability of the eye lens to adjust its focal length to focus at different distances.",
+        "The ciliary muscles change the curvature of the eye lens."
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "How do the pupil and the amount of entering light change when someone moves from dim surroundings to bright daylight?",
+      "solution": "The iris reduces the diameter of the pupil. The smaller opening limits the amount of light entering the eye.",
+      "rubric": [
+        "The iris reduces the diameter of the pupil.",
+        "The smaller opening limits the amount of light entering the eye."
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "Where is the image of a distant object formed in an uncorrected myopic eye with relaxed accommodation? Name the correcting lens.",
+      "solution": "The image forms in front of the retina. A diverging concave lens provides the correction.",
+      "rubric": [
+        "The image forms in front of the retina.",
+        "A diverging concave lens provides the correction."
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "A model eye focuses light from a nearby object behind the retina even at maximum accommodation. Name the defect and corrective lens.",
+      "solution": "This is hypermetropia. A converging convex lens helps focus the light on the retina.",
+      "rubric": [
+        "This is hypermetropia.",
+        "A converging convex lens helps focus the light on the retina."
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "What is dispersion of white light? Name the colours at the two ends of its visible spectrum.",
+      "solution": "Dispersion is the separation of white light into its component colours. Red and violet occupy opposite ends of the visible spectrum.",
+      "rubric": [
+        "Dispersion is the separation of white light into its component colours.",
+        "Red and violet occupy opposite ends of the visible spectrum."
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "A ray of white light passes through an ordinary glass prism in air. Which visible colour deviates most and which least?",
+      "solution": "Violet deviates most. Red deviates least.",
+      "rubric": [
+        "Violet deviates most.",
+        "Red deviates least."
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "Explain how a normal eye changes focus from a distant tree to a nearby book.",
+      "solution": "The ciliary muscles contract. The eye lens becomes thicker and more curved, reducing its focal length. Its increased converging power brings the more divergent rays from the book to focus on the retina.",
+      "rubric": [
+        "The ciliary muscles contract.",
+        "The eye lens becomes thicker and more curved, reducing its focal length.",
+        "Its increased converging power brings the more divergent rays from the book to focus on the retina."
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "Why does a normal eye struggle to focus a letter 5 cm away even in good light?",
+      "solution": "Light from a very close letter reaches the eye in strongly diverging rays. The eye lens has a limit to how much its curvature and power can increase. At 5 cm, well inside the usual near point, the eye cannot bring those rays to focus on the retina.",
+      "rubric": [
+        "Light from a very close letter reaches the eye in strongly diverging rays.",
+        "The eye lens has a limit to how much its curvature and power can increase.",
+        "At 5 cm, well inside the usual near point, the eye cannot bring those rays to focus on the retina."
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "Describe two possible optical causes of myopia and explain how a concave lens corrects it.",
+      "solution": "An elongated eyeball places the retina too far behind the optical system. Excessive convergence by the eye’s optical system can also bring the focus too far forward. A concave lens diverges incoming rays slightly, shifting the final focus back to the retina.",
+      "rubric": [
+        "An elongated eyeball places the retina too far behind the optical system.",
+        "Excessive convergence by the eye’s optical system can also bring the focus too far forward.",
+        "A concave lens diverges incoming rays slightly, shifting the final focus back to the retina."
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "Why can hypermetropia arise in a short eyeball or an eye with insufficient converging power? How is it corrected?",
+      "solution": "A short eyeball places the retina in front of the required near-object focus. Insufficient converging power also leaves the near-object focus behind the retina. A convex lens adds convergence so the image can form on the retina.",
+      "rubric": [
+        "A short eyeball places the retina in front of the required near-object focus.",
+        "Insufficient converging power also leaves the near-object focus behind the retina.",
+        "A convex lens adds convergence so the image can form on the retina."
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "A textbook describes a gradual age-related shift of the near point away from the eye. Name the condition and explain its two usual causes.",
+      "solution": "The condition is presbyopia. The ciliary muscles may weaken with age. The lens becomes less flexible, limiting the increase in power needed for near vision.",
+      "rubric": [
+        "The condition is presbyopia.",
+        "The ciliary muscles may weaken with age.",
+        "The lens becomes less flexible, limiting the increase in power needed for near vision."
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "The far point of a model myopic eye is 2 m. Find the power of the lens required for distant objects, ignoring the lens-to-eye distance.",
+      "solution": "Parallel rays should appear to originate at the far point, so v = −2 m for an object at infinity. The lens therefore needs f = −2 m. Its power is 1/(−2) = −0.5 D.",
+      "rubric": [
+        "Parallel rays should appear to originate at the far point, so v = −2 m for an object at infinity.",
+        "The lens therefore needs f = −2 m.",
+        "Its power is 1/(−2) = −0.5 D."
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "A spectacle lens has power +2 D. Find its focal length and explain how it changes light from a nearby page.",
+      "solution": "The focal length is 1/2 = +0.5 m. The positive sign indicates a convex lens. It reduces the divergence of the incoming rays, decreasing the extra focusing power required of the eye.",
+      "rubric": [
+        "The focal length is 1/2 = +0.5 m.",
+        "The positive sign indicates a convex lens.",
+        "It reduces the divergence of the incoming rays, decreasing the extra focusing power required of the eye."
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "Explain how an ordinary triangular glass prism produces a spectrum from a narrow beam of white light.",
+      "solution": "White light contains a range of visible colours. Glass has different refractive indices for different colours, so they bend by different amounts. The inclined faces cause the colours to emerge in different directions, spreading into a spectrum.",
+      "rubric": [
+        "White light contains a range of visible colours.",
+        "Glass has different refractive indices for different colours, so they bend by different amounts.",
+        "The inclined faces cause the colours to emerge in different directions, spreading into a spectrum."
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "Why does the sky usually look blue on a clear day, and why would it appear dark from space away from the Sun?",
+      "solution": "Air molecules scatter sunlight in many directions. Shorter visible wavelengths scatter more strongly than red, making scattered daylight look predominantly blue. In space there is very little matter to scatter sunlight into the line of sight, so the background looks dark.",
+      "rubric": [
+        "Air molecules scatter sunlight in many directions.",
+        "Shorter visible wavelengths scatter more strongly than red, making scattered daylight look predominantly blue.",
+        "In space there is very little matter to scatter sunlight into the line of sight, so the background looks dark."
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "Explain why red is useful for a distant warning signal in air where scattering by small particles is important.",
+      "solution": "Red has a relatively long wavelength in the visible spectrum. Small particles scatter red light less strongly than shorter visible wavelengths. More of the red light can remain in the original direction over a long path.",
+      "rubric": [
+        "Red has a relatively long wavelength in the visible spectrum.",
+        "Small particles scatter red light less strongly than shorter visible wavelengths.",
+        "More of the red light can remain in the original direction over a long path."
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "A model eye can focus only up to 80 cm in the distance. Draw the uncorrected and corrected ray paths for a distant object and calculate the correcting power. Ignore the separation between eye and lens.",
+      "solution": "Draw parallel rays entering the eye and meeting before the retina, showing myopia. Add a concave lens so the incoming rays appear to come from the far point and the eye focuses them on the retina. For an object at infinity, the virtual image distance equals the focal length, f = −0.80 m. The required power is 1/(−0.80) = −1.25 D.",
+      "rubric": [
+        "Draw parallel rays entering the eye and meeting before the retina, showing myopia.",
+        "Add a concave lens so the incoming rays appear to come from the far point and the eye focuses them on the retina.",
+        "For an object at infinity, the virtual image distance equals the focal length, f = −0.80 m.",
+        "The required power is 1/(−0.80) = −1.25 D."
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "A hypermetropic model eye has a near point of 75 cm. Find the lens power needed to view print at 25 cm. Assume the lens is next to the eye.",
+      "solution": "The lens must make a virtual image at the near point, so u = −25 cm and v = −75 cm. Using 1/f = 1/v − 1/u gives 1/f = −1/75 + 1/25 = 2/75 per cm. Thus f = +37.5 cm = +0.375 m. The required convex lens has power +8/3 D, about +2.67 D.",
+      "rubric": [
+        "The lens must make a virtual image at the near point, so u = −25 cm and v = −75 cm.",
+        "Using 1/f = 1/v − 1/u gives 1/f = −1/75 + 1/25 = 2/75 per cm.",
+        "Thus f = +37.5 cm = +0.375 m.",
+        "The required convex lens has power +8/3 D, about +2.67 D."
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "A reading lens of power +2 D lets a model eye read at 25 cm using maximum accommodation. Find the eye’s unaided near point. Ignore the gap between eye and lens.",
+      "solution": "The lens has f = +0.50 m. For the print u = −0.25 m. Use 1/v = 1/f + 1/u. Thus 1/v = 2 − 4 = −2 per metre, giving v = −0.50 m. The virtual image lies at the unaided near point, 50 cm in front of the eye.",
+      "rubric": [
+        "The lens has f = +0.50 m.",
+        "For the print u = −0.25 m. Use 1/v = 1/f + 1/u.",
+        "Thus 1/v = 2 − 4 = −2 per metre, giving v = −0.50 m.",
+        "The virtual image lies at the unaided near point, 50 cm in front of the eye."
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "Two model eyes require distance lenses of −1 D and −4 D respectively. Determine their unaided far points and explain which eye can see clearly farther away. Ignore the eye-to-lens gap.",
+      "solution": "Both lenses diverge parallel light to create a virtual image at the respective far point. The first has f = 1/(−1) = −1 m, giving a far point of 1 m. The second has f = 1/(−4) = −0.25 m, giving a far point of 25 cm. The first eye has the farther unaided far point and requires the weaker diverging lens.",
+      "rubric": [
+        "Both lenses diverge parallel light to create a virtual image at the respective far point.",
+        "The first has f = 1/(−1) = −1 m, giving a far point of 1 m.",
+        "The second has f = 1/(−4) = −0.25 m, giving a far point of 25 cm.",
+        "The first eye has the farther unaided far point and requires the weaker diverging lens."
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "Compare how a normal eye focuses a distant hill and a nearby pen. Include muscle action, lens shape, focal length and image position.",
+      "solution": "For the distant hill, the ciliary muscles relax and the lens becomes thinner. The focal length increases to focus nearly parallel rays. For the nearby pen within the clear range, the muscles contract and the lens becomes thicker, reducing its focal length. Both images remain focused on the retina because the optical power changes while the lens-to-retina distance stays nearly fixed.",
+      "rubric": [
+        "For the distant hill, the ciliary muscles relax and the lens becomes thinner.",
+        "The focal length increases to focus nearly parallel rays.",
+        "For the nearby pen within the clear range, the muscles contract and the lens becomes thicker, reducing its focal length.",
+        "Both images remain focused on the retina because the optical power changes while the lens-to-retina distance stays nearly fixed."
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "An optical model needs a diverging lens for distant vision and a converging lens for reading. Explain the placement and purpose of the two parts of a conventional bifocal lens for this case.",
+      "solution": "The upper portion is used when looking straight ahead at distant objects. Its concave lens diverges rays to correct the model’s myopic distance vision. The lower portion is used when looking down at print. Its convex lens adds convergence to compensate for inadequate near focusing in this model.",
+      "rubric": [
+        "The upper portion is used when looking straight ahead at distant objects.",
+        "Its concave lens diverges rays to correct the model’s myopic distance vision.",
+        "The lower portion is used when looking down at print.",
+        "Its convex lens adds convergence to compensate for inadequate near focusing in this model."
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "Two identical glass prisms are arranged so that the second is inverted relative to the first and intercepts the whole spectrum. Explain what a screen should show after each stage and what this demonstrates.",
+      "solution": "After the first prism, a screen would show a spectrum because each colour deviates differently. The inverted prism bends the separated colours in the opposite sense. With proper alignment the colours overlap again, forming a white patch on the final screen. This shows that white light contains the component colours and they can be recombined.",
+      "rubric": [
+        "After the first prism, a screen would show a spectrum because each colour deviates differently.",
+        "The inverted prism bends the separated colours in the opposite sense.",
+        "With proper alignment the colours overlap again, forming a white patch on the final screen.",
+        "This shows that white light contains the component colours and they can be recombined."
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "Explain how a primary rainbow forms in raindrops and state where the Sun must be relative to the observer.",
+      "solution": "Sunlight refracts and disperses as it enters the droplets. Light reflects internally once from the back of each contributing droplet. It refracts again on leaving, sending different colours towards the observer at different angles. The observer faces the droplets with the Sun behind them.",
+      "rubric": [
+        "Sunlight refracts and disperses as it enters the droplets.",
+        "Light reflects internally once from the back of each contributing droplet.",
+        "It refracts again on leaving, sending different colours towards the observer at different angles.",
+        "The observer faces the droplets with the Sun behind them."
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "Why do stars appear to twinkle much more than planets when observed from Earth? Explain using atmospheric refraction.",
+      "solution": "Air layers vary in temperature and density, so their refractive indices change. Refraction through the changing layers varies the apparent direction and intensity of light from a star. A distant star appears point-like, so its brightness fluctuations are distinct. A planet presents a small disc. Fluctuations from different parts largely average out, reducing twinkling.",
+      "rubric": [
+        "Air layers vary in temperature and density, so their refractive indices change.",
+        "Refraction through the changing layers varies the apparent direction and intensity of light from a star.",
+        "A distant star appears point-like, so its brightness fluctuations are distinct.",
+        "A planet presents a small disc. Fluctuations from different parts largely average out, reducing twinkling."
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "The Sun is visible about two minutes before geometric sunrise and about two minutes after geometric sunset. Explain the optical cause, direction of apparent displacement and total change in visible day length.",
+      "solution": "Light from the Sun passes through increasingly dense air as it approaches the ground. Atmospheric refraction curves the light path, so tracing the arriving rays backwards places the Sun higher than its true position. The Sun can therefore be seen while it is slightly below the horizon at both ends of the day. The two intervals add approximately 2 + 2 = 4 minutes of visible daylight.",
+      "rubric": [
+        "Light from the Sun passes through increasingly dense air as it approaches the ground.",
+        "Atmospheric refraction curves the light path, so tracing the arriving rays backwards places the Sun higher than its true position.",
+        "The Sun can therefore be seen while it is slightly below the horizon at both ends of the day.",
+        "The two intervals add approximately 2 + 2 = 4 minutes of visible daylight."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which ordered pair satisfies both x + y = 7 and x − y = 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(3, 4)"
+        },
+        {
+          "id": "B",
+          "text": "(4, 3)"
+        },
+        {
+          "id": "C",
+          "text": "(5, 2)"
+        },
+        {
+          "id": "D",
+          "text": "(4, 2)"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Adding gives 2x = 8. Then y = 7 − 4 = 3.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Two distinct parallel lines represent a system with how many solutions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "One"
+        },
+        {
+          "id": "B",
+          "text": "Two"
+        },
+        {
+          "id": "C",
+          "text": "Infinitely many"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Parallel lines never intersect, so no point satisfies both equations.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "If x + 2y = 11 and y = 3, find x.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "17"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Subtract 2 × 3 from 11 to get 5.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "Solve 2x + 3y = 13 and 2x − y = 1. Find y.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Subtract the second equation from the first to get 4y = 12.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "For which k do x + 2y = 5 and 3x + 6y = k represent the same line?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Multiply every term of the first equation by 3, including the right side.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "Two pens and three pencils cost ₹39. Two pens and one pencil cost ₹29. What does one pen cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹5"
+        },
+        {
+          "id": "B",
+          "text": "₹10"
+        },
+        {
+          "id": "C",
+          "text": "₹12"
+        },
+        {
+          "id": "D",
+          "text": "₹14"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Two extra pencils cost ₹10. Subtract ₹5 from ₹29 and divide by 2.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "Which value of k makes 2x + 3y = 7 and 4x + ky = 9 inconsistent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Doubling the first equation gives 4x + 6y = 14. With k = 6 the same left side would also equal 9.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "A two-digit number has digit sum 11. Reversing the digits increases it by 27. What is the original number?",
+      "options": [
+        {
+          "id": "A",
+          "text": "74"
+        },
+        {
+          "id": "B",
+          "text": "47"
+        },
+        {
+          "id": "C",
+          "text": "38"
+        },
+        {
+          "id": "D",
+          "text": "56"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "For tens digit t and units digit u, 9(u − t) = 27 and u + t = 11. Thus u = 7 and t = 4.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A boat travels 24 km downstream in 2 hours and 24 km upstream in 3 hours. The current is constant and the boat maintains the same speed relative to the water in both directions. Find the speed of the current in km/h.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The speeds are 12 and 8 km/h. Their difference is twice the current speed, so divide 4 by 2.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "For which k do kx + 3y = 6 and 4x + ky = 8 have no solution?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "±2√3"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "For proportional left sides, k² = 12. Neither value gives the required constant ratio k/4 = 6/8, so both give distinct parallel lines.",
+      "difficulty": "Hard"
+    }
+  ]
+}

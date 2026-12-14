@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which organism is a producer in a grassland food chain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grass"
+        },
+        {
+          "id": "B",
+          "text": "Snake"
+        },
+        {
+          "id": "C",
+          "text": "Frog"
+        },
+        {
+          "id": "D",
+          "text": "Grasshopper"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Grass uses sunlight to synthesise food.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which gas in the upper atmosphere absorbs much of the Sun’s harmful ultraviolet radiation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nitrogen"
+        },
+        {
+          "id": "B",
+          "text": "Hydrogen"
+        },
+        {
+          "id": "C",
+          "text": "Carbon dioxide"
+        },
+        {
+          "id": "D",
+          "text": "Ozone"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Stratospheric ozone absorbs much of the ultraviolet radiation reaching Earth.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which waste item normally decomposes readily through biological activity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aluminium foil"
+        },
+        {
+          "id": "B",
+          "text": "Plastic spoon"
+        },
+        {
+          "id": "C",
+          "text": "Glass bottle"
+        },
+        {
+          "id": "D",
+          "text": "Banana peel"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Decomposers can break down the organic matter of a banana peel.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "In grass → grasshopper → frog → snake, which organism occupies the third trophic level?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grasshopper"
+        },
+        {
+          "id": "B",
+          "text": "Grass"
+        },
+        {
+          "id": "C",
+          "text": "Frog"
+        },
+        {
+          "id": "D",
+          "text": "Snake"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The producer is level one and the herbivore is level two. The frog eats the herbivore.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "What is a key role of decomposers in ecosystems?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Return all energy to the Sun"
+        },
+        {
+          "id": "B",
+          "text": "Prevent all nutrient cycling"
+        },
+        {
+          "id": "C",
+          "text": "Return nutrients to the environment"
+        },
+        {
+          "id": "D",
+          "text": "Convert light directly into oxygen"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Decomposers break down dead matter and release nutrients for reuse.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "Why is energy flow through a food chain considered one-way?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Decomposers recycle every joule"
+        },
+        {
+          "id": "B",
+          "text": "Energy dissipated as heat does not return as food energy"
+        },
+        {
+          "id": "C",
+          "text": "Matter and energy both circulate indefinitely"
+        },
+        {
+          "id": "D",
+          "text": "Plants consume all predators"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Energy enters and passes through trophic levels, with heat lost at each transfer.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "If producers store 8,000 J, how much energy reaches primary consumers under the 10% rule?",
+      "options": [
+        {
+          "id": "A",
+          "text": "80 J"
+        },
+        {
+          "id": "B",
+          "text": "800 J"
+        },
+        {
+          "id": "C",
+          "text": "8 J"
+        },
+        {
+          "id": "D",
+          "text": "7,200 J"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Primary consumers receive approximately one tenth of the producers’ stored energy.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "In algae → small fish → large fish → heron, which organism is likely to have the greatest tissue concentration of a pollutant that biomagnifies?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Heron"
+        },
+        {
+          "id": "B",
+          "text": "Large fish"
+        },
+        {
+          "id": "C",
+          "text": "Algae"
+        },
+        {
+          "id": "D",
+          "text": "Small fish"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Persistent pollutants that biomagnify become more concentrated at successive trophic levels.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "In grass → insect → frog → snake, the snake receives 12 J. Under the 10% rule, how much energy was stored at the grass level?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,200 J"
+        },
+        {
+          "id": "B",
+          "text": "120,000 J"
+        },
+        {
+          "id": "C",
+          "text": "120 J"
+        },
+        {
+          "id": "D",
+          "text": "12,000 J"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Three transfers separate grass and snakes. Multiply 12 by 10 three times.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "A bird can eat grain directly or eat insects that fed on the same amount of grain. Under the 10% rule, how much energy reaches the bird directly compared with the insect route?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 times as much"
+        },
+        {
+          "id": "B",
+          "text": "Twice as much"
+        },
+        {
+          "id": "C",
+          "text": "100 times as much"
+        },
+        {
+          "id": "D",
+          "text": "The same amount"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "One transfer delivers 10% of the grain energy, while two transfers deliver 1%. Their ratio is 10.",
+      "difficulty": "Hard"
+    }
+  ]
+}

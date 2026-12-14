@@ -1,3 +1,4 @@
+import { getPack } from "@/lib/teaching";
 import React from "react";
 import type { Metadata } from "next";
 import { Link } from "@/i18n/routing";
@@ -160,6 +161,17 @@ export default function ChapterHubPage({ params }: { params: ChapterPageParams }
           <span className="text-[#14532D]">Smartboard &amp; Printable PDF Ready</span>
         </div>
       </div>
+
+      {getPack(grade, subject, chapter) && (
+        <section className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5">
+          <h2 className="font-bold text-lg text-emerald-950">Class 10 practice · English</h2>
+          <p className="mt-1 text-sm text-emerald-900">10 quiz questions, 30 written questions, lesson slides and printable papers</p>
+          <div className="mt-4 flex flex-wrap gap-3">
+            <Link className="rounded-xl bg-emerald-900 px-5 py-3 font-bold text-white" href={`/content/${grade}/${subject}/${chapter}/practice`}>Open teaching materials</Link>
+            <Link className="rounded-xl bg-white px-5 py-3 font-bold text-emerald-900" href={`/content/${grade}/${subject}/${chapter}/quiz`}>Start quiz</Link>
+          </div>
+        </section>
+      )}
 
       {/* Table of Contents Jump Links */}
       <TableOfContents items={tocItems} />

@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Compare asexual and sexual reproduction in terms of parentage, DNA transfer and variation.",
+    "revision": [
+      "Reproduction maintains continuity of a species.",
+      "DNA copying passes inherited information to offspring and can introduce small variations.",
+      "Asexual reproduction uses one parent without gamete fusion.",
+      "Sexual reproduction combines genetic material when gametes fuse."
+    ],
+    "misconception": "Offspring from asexual reproduction are usually very similar, but DNA copying can introduce differences.",
+    "activity": "Make a paper comparison table for binary fission in Amoeba and sexual reproduction in a flowering plant. Compare gamete fusion, genetic contributions and expected variation.",
+    "example": "In a flowering plant, pollen reaches the stigma. Has fertilisation already happened? Explain the sequence.",
+    "steps": [
+      "Transfer of pollen to the stigma is pollination.",
+      "A pollen tube can grow through the style, allowing male gametes to reach an ovule.",
+      "Fertilisation occurs when a male gamete fuses with the egg to form a zygote. Pollination alone does not establish fertilisation."
+    ],
+    "exit": "After fertilisation in a typical flowering plant, what do the ovule and ovary develop into?",
+    "answer": "The ovule develops into a seed and the ovary develops into a fruit."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "An individual animal can survive without reproducing. Why is reproduction still essential to its species?",
+      "solution": "Reproduction is unnecessary for maintaining that individual’s life processes. It replaces individuals that die, allowing the population to continue.",
+      "rubric": [
+        "Distinguish survival of an individual",
+        "Explain continuity across generations"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Why are offspring of an asexual parent generally alike but not always identical?",
+      "solution": "They inherit copies of one parent’s DNA. Small copying differences can introduce variation.",
+      "rubric": [
+        "Identify the single source of inherited DNA",
+        "Explain copying variation"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Contrast binary fission in Amoeba with multiple fission in Plasmodium in terms of daughter cells.",
+      "solution": "Amoeba typically divides into two daughter cells in one division. Multiple fission in Plasmodium produces many daughter cells in one reproductive episode.",
+      "rubric": [
+        "State two daughters for binary fission",
+        "State many daughters for multiple fission"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "A Hydra has a small side projection that develops tentacles. Name the process and explain the projection’s fate.",
+      "solution": "This is budding. The bud develops into a young Hydra that can detach and live independently.",
+      "rubric": [
+        "Identify budding",
+        "Describe independent offspring after detachment"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Why does a lizard regrowing its tail not count as reproduction, while a Planaria fragment developing into a whole animal does?",
+      "solution": "Tail replacement restores part of one individual. A Planaria fragment can become a separate complete organism, increasing the number of individuals.",
+      "rubric": [
+        "Explain repair without a new individual",
+        "Explain formation of a new individual"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "A potato tuber bears eyes. Why are these evidence of vegetative reproduction through a stem rather than a seed?",
+      "solution": "The eyes are buds on a modified stem. Growth from a bud gives a new plant without seed formation.",
+      "rubric": [
+        "Recognise stem buds",
+        "Connect bud growth with seedless reproduction"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "A flower has stamens and a pistil. Classify the flower and name the reproductive structure that contains ovules.",
+      "solution": "The flower is bisexual because both reproductive structures occur together. The ovary at the base of the pistil contains ovules.",
+      "rubric": [
+        "Classify as bisexual",
+        "Locate ovules in the ovary"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Explain why pollen arriving on a stigma does not establish that fertilisation has occurred.",
+      "solution": "Arrival is pollination. Fertilisation requires the male gamete to fuse with the egg inside an ovule.",
+      "rubric": [
+        "Define pollination",
+        "Identify the additional fusion event"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "An animal has 32 chromosomes in each ordinary body cell. How many are expected in an egg and in the zygote after normal fertilisation? Explain.",
+      "solution": "The egg has 16 because gamete formation halves the number. A sperm adds another 16, restoring 32 in the zygote.",
+      "rubric": [
+        "Calculate 16 for a gamete",
+        "Show restoration to 32"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Distinguish the functions of the human ovary and uterus in reproduction.",
+      "solution": "The ovary produces egg cells and reproductive hormones. The uterus supports implantation and development of the embryo.",
+      "rubric": [
+        "State a valid ovarian function",
+        "State the uterine role"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Explain why DNA copying alone is insufficient for reproduction by cell division in a single-celled organism.",
+      "solution": "DNA copying creates a second set of instructions. Additional cellular material must support both sets. Separation into viable daughter cells then produces independent individuals.",
+      "rubric": [
+        "Explain the role of DNA copying",
+        "Identify need for cellular material",
+        "Explain separation into viable cells"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A filamentous alga breaks into pieces that each grow into another filament. Identify the process, explain why it works and contrast it with budding.",
+      "solution": "This is fragmentation. Each suitable piece has cells able to divide and extend the filament. In budding, a new individual originates as a local outgrowth on the parent.",
+      "rubric": [
+        "Name fragmentation",
+        "Explain growth of fragments",
+        "Distinguish a bud from a broken piece"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A banana variety rarely produces viable seeds. Explain why vegetative reproduction can preserve it and identify one disadvantage for the population.",
+      "solution": "New plants can arise from vegetative parts without viable seeds. They tend to retain the parent’s inherited characteristics. Low genetic diversity can leave many plants vulnerable to the same environmental change.",
+      "rubric": [
+        "Explain independence from seed production",
+        "Relate copying to retained traits",
+        "Give a consequence of limited diversity"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Compare self-pollination and cross-pollination in the same plant species. Which usually mixes inherited information from different plants?",
+      "solution": "Self-pollination transfers pollen to a stigma on the same plant. Cross-pollination transfers it between different plants of that species. Cross-pollination therefore allows combining genetic information from two plants at fertilisation.",
+      "rubric": [
+        "Identify the same plant",
+        "Identify distinct plants of one species",
+        "Relate cross-pollination to genetic mixing"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A pollen grain is on a compatible stigma. Trace the route of a male gamete to the zygote in three stages.",
+      "solution": "The pollen grain germinates and forms a tube through the style. A male gamete travels through the tube into an ovule. It fuses with the egg to produce a zygote.",
+      "rubric": [
+        "Describe pollen tube growth",
+        "Trace gamete delivery to an ovule",
+        "Explain fusion into a zygote"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "After normal fertilisation in a flower, what becomes of the zygote, the ovule and the ovary?",
+      "solution": "The zygote develops into the embryo. The ovule matures into a seed containing it. The ovary usually develops into the fruit surrounding the seeds.",
+      "rubric": [
+        "Match zygote to embryo",
+        "Match ovule to seed",
+        "Match ovary to fruit"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Explain how the testis, sperm duct and accessory glands contribute differently to human reproduction.",
+      "solution": "The testis produces sperm. The sperm duct carries sperm towards the urethra. Accessory glands add fluid that supports sperm transport and nourishment.",
+      "rubric": [
+        "Identify sperm production",
+        "Identify sperm transport",
+        "Describe a function of glandular secretions"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Why does the lining of the uterus thicken during a menstrual cycle, and what happens if no pregnancy is established?",
+      "solution": "The lining becomes thicker and gains a rich blood supply. This prepares it for implantation and early nourishment. Without an established pregnancy, much of the lining is shed during menstruation.",
+      "rubric": [
+        "Describe change in the lining",
+        "Explain preparation for implantation",
+        "Describe shedding"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A student calls the placenta a direct pipe joining maternal and foetal blood. Correct the analogy and give two examples of exchange in opposite directions.",
+      "solution": "The placenta is an exchange surface where the two circulations normally remain separate. Oxygen passes from the mother towards the foetus. Carbon dioxide moves from the foetus towards the mother.",
+      "rubric": [
+        "Explain separation across an exchange surface",
+        "Give one correct transfer to the foetus",
+        "Give one correct transfer to the mother"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Why is the onset of puberty described as a gradual change? Give one reproductive change and one secondary sexual characteristic as examples.",
+      "solution": "Hormonal changes and physical development occur over time and vary in timing between individuals. Sperm production may begin as the testes mature. A deepening voice is a secondary sexual characteristic.",
+      "rubric": [
+        "Explain gradual or variable timing",
+        "Give a reproductive maturation example",
+        "Give a secondary sexual characteristic"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Two imaginary populations live in a valley. One has almost identical inherited traits, while the other varies in tolerance to heat. Explain how a prolonged heatwave could affect them differently. Does variation guarantee survival?",
+      "solution": "Individuals in the first population may share a similar sensitivity to heat. In the second population some may already tolerate higher temperatures. Those individuals may survive and reproduce, allowing the population to persist. Survival is not guaranteed if conditions exceed every individual’s tolerance.",
+      "rubric": [
+        "Relate similarity to shared vulnerability",
+        "Identify pre-existing variation",
+        "Link survival with reproduction",
+        "Explain limits of the advantage"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Explain how sexual reproduction can create new combinations of traits while keeping chromosome number stable. Use a species with 20 chromosomes per body cell.",
+      "solution": "Specialised division produces gametes with 10 chromosomes each. Two gametes contribute inherited material, one from each parent. Fusion gives 10 + 10 = 20 chromosomes. Different inherited versions from the parents may occur together in a new combination.",
+      "rubric": [
+        "Calculate the reduced number",
+        "Identify contributions from both parents",
+        "Show restoration by fusion",
+        "Explain novel combinations"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Classify four events and justify each classification. A yeast cell forms a small outgrowth, an Amoeba divides in two, a Spirogyra filament breaks into growing pieces, and a detached Planaria part forms a complete animal.",
+      "solution": "Yeast shows budding because the new cell begins as an outgrowth. Amoeba shows binary fission because one cell yields two. Spirogyra shows fragmentation because existing filament pieces grow independently. Planaria shows regeneration because a fragment rebuilds missing specialised body parts.",
+      "rubric": [
+        "Justify budding in yeast",
+        "Justify binary fission in Amoeba",
+        "Justify fragmentation in Spirogyra",
+        "Justify regeneration in Planaria"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A flowering plant produces pollen normally, but its stigmas cannot support pollen germination. Predict the effects on pollen transfer, tube formation, fertilisation and normal seed development in its own flowers.",
+      "solution": "Pollen can still land on the stigmas, so transfer can occur. Without germination no pollen tube grows. Male gametes cannot reach the egg through the normal pathway, preventing fertilisation. Seeds containing sexually produced embryos therefore do not develop.",
+      "rubric": [
+        "Allow pollen transfer",
+        "Explain absence of pollen tubes",
+        "Connect failed delivery to failed fusion",
+        "Predict loss of sexually formed seeds"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A typical fruit contains six seeds and developed from one flower with ten ovules. Assume each mature seed came from one fertilised ovule. Explain the origin of the fruit, the minimum number of fertilisations of eggs, the number of ovules without mature seeds and why their precise fate is uncertain.",
+      "solution": "The ovary developed into the fruit. At least six eggs were fertilised, one for each seed. Ten minus six leaves four ovules without mature seeds. Those ovules may have remained unfertilised or failed to complete development after fertilisation.",
+      "rubric": [
+        "Identify origin of fruit",
+        "Infer at least six egg fertilisations",
+        "Calculate four remaining ovules",
+        "Distinguish lack of fertilisation from later failure"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A student says that fertilisation, implantation and birth all occur at the same site in humans. Trace the sequence from egg release to implantation and distinguish the site of development from the usual passage during vaginal birth.",
+      "solution": "An ovary releases an egg that enters an oviduct. Fertilisation usually occurs in the oviduct. The developing embryo travels to the uterus and implants in its lining, where development continues. During vaginal birth the baby passes from the uterus through the cervix and vagina.",
+      "rubric": [
+        "Trace release and entry into the oviduct",
+        "Locate fertilisation",
+        "Explain implantation and development",
+        "Identify the usual vaginal birth passage"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Explain how an embryo obtains materials and removes wastes even though its lungs and digestive system do not obtain oxygen and food directly from the outside world.",
+      "solution": "The placenta provides an exchange surface with many projections and a rich blood supply. Oxygen and nutrients cross from the maternal circulation. Umbilical vessels carry these materials to the developing offspring and return wastes. Carbon dioxide and other wastes cross to the maternal circulation for removal.",
+      "rubric": [
+        "Describe placental exchange structure",
+        "Identify incoming materials",
+        "Describe the umbilical connection",
+        "Explain waste transfer"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A claim says that a seed and a pollen grain are interchangeable because both take part in reproduction. Compare their sites of formation, contents, roles and positions in the reproductive sequence.",
+      "solution": "A pollen grain develops in the anther while a seed develops from an ovule. Pollen produces or carries male gametes, whereas a mature viable seed contains an embryo. Pollen helps deliver a male gamete and the seed protects the embryo. Pollen transfer precedes fertilisation and normal seed development follows it.",
+      "rubric": [
+        "Contrast origins",
+        "Contrast contents",
+        "Contrast functions",
+        "Order both relative to fertilisation"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Compare a barrier contraceptive such as a condom with an oral contraceptive pill in terms of mechanism and protection against sexually transmitted infections. Explain why preventing pregnancy and preventing infection are distinct outcomes.",
+      "solution": "A condom acts as a physical barrier to sperm. Many hormonal pills prevent ovulation. Condoms can reduce the risk of transmission of many infections, whereas contraceptive pills do not provide that protection. Infection can spread through exposure to infectious material even when fertilisation never occurs.",
+      "rubric": [
+        "Describe physical barrier",
+        "Describe hormonal prevention of ovulation",
+        "Compare infection protection accurately",
+        "Explain why transmission can occur without fertilisation"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A gardener observes that offspring grown from seeds of a plant vary in flower colour while plants arising from its runners are very similar. Explain the two reproductive routes and why neither observation proves all future offspring must follow the same pattern.",
+      "solution": "Runners form new plants from vegetative tissue of one parent. DNA copying usually preserves that parent’s characteristics, though occasional copying differences can occur. Sexually formed seeds receive genetic contributions from two gametes. New combinations may affect colour, but different combinations can also produce the same visible colour.",
+      "rubric": [
+        "Identify vegetative reproduction by runners",
+        "Explain resemblance and possible copying variation",
+        "Explain gamete contributions to seeds",
+        "Explain why visible differences are not inevitable"
+      ]
+    }
+  ]
+}

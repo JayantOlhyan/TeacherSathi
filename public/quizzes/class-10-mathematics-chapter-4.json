@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which equation is quadratic after simplification?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x²=x²+2x"
+        },
+        {
+          "id": "B",
+          "text": "x³+x=0"
+        },
+        {
+          "id": "C",
+          "text": "2x+1=0"
+        },
+        {
+          "id": "D",
+          "text": "x²+3x=4"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Only x² + 3x − 4 = 0 has degree 2. The squared terms cancel in x² = x² + 2x.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "What are the roots of x² − 9 = 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "±9"
+        },
+        {
+          "id": "B",
+          "text": "±6"
+        },
+        {
+          "id": "C",
+          "text": "±3"
+        },
+        {
+          "id": "D",
+          "text": "±√3"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Factor as (x − 3)(x + 3) = 0.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "What is the discriminant of x² − 6x + 9 = 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "36"
+        },
+        {
+          "id": "C",
+          "text": "72"
+        },
+        {
+          "id": "D",
+          "text": "−36"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Compute b² − 4ac = 36 − 36 = 0.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "Which pair gives the roots of 2x² − 7x + 3 = 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−1/2, −3"
+        },
+        {
+          "id": "B",
+          "text": "1/2, 3"
+        },
+        {
+          "id": "C",
+          "text": "1, 3"
+        },
+        {
+          "id": "D",
+          "text": "2, 3"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Factor as (2x − 1)(x − 3) = 0.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "How many distinct real roots does 3x² + 2x + 5 = 0 have?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The discriminant is 4 − 60 = −56. A negative discriminant rules out real roots.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "For which k does x² + 8x + k = 0 have equal roots?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "−16"
+        },
+        {
+          "id": "D",
+          "text": "64"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Equal roots require 64 − 4k = 0, giving k = 16.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "A rectangle has area 96 cm². Its length exceeds its width by 4 cm. Find its width in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Solve w(w + 4) = 96. The factors (w − 8)(w + 12) give 8 as the positive width.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "What is the positive root of 3x² + 2x − 7 = 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1+√22)/3"
+        },
+        {
+          "id": "B",
+          "text": "(−1+√21)/3"
+        },
+        {
+          "id": "C",
+          "text": "(−2+√22)/3"
+        },
+        {
+          "id": "D",
+          "text": "(−1+√22)/3"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The formula gives (−2 ± √88)/6 = (−1 ± √22)/3. Choose the plus sign.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A train covers 180 km at a constant speed. At 15 km/h faster it would take one hour less. Find its original speed in km/h.",
+      "options": [
+        {
+          "id": "A",
+          "text": "45"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "90"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "180/v − 180/(v + 15) = 1 gives (v − 45)(v + 60) = 0. Reject the negative speed.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "For which real values of k does (k − 1)x² + 4x + 1 = 0 have two distinct real roots?",
+      "options": [
+        {
+          "id": "A",
+          "text": "k≤5"
+        },
+        {
+          "id": "B",
+          "text": "k>5"
+        },
+        {
+          "id": "C",
+          "text": "k < 5 except k = 1"
+        },
+        {
+          "id": "D",
+          "text": "k=5"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The discriminant 20 − 4k must be positive, so k < 5. Exclude k = 1 because the equation becomes linear.",
+      "difficulty": "Hard"
+    }
+  ]
+}

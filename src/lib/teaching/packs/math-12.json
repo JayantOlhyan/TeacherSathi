@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Calculate volume and exposed area of joined solids.",
+    "revision": [
+      "Cylinder volume = πr²h and curved area = 2πrh.",
+      "Cone volume = πr²h/3 and curved area = πrl for slant height l.",
+      "Hemisphere volume = 2πr³/3 and curved area = 2πr².",
+      "Add volumes of joined non-overlapping solids. Count only exposed surfaces for exterior area."
+    ],
+    "misconception": "The shared circular face is internal. Counting it even once inflates the outside area.",
+    "activity": "Place a paper cone on a matching cardboard tube. Label every exposed surface and mark which circles disappear where they join. Include a paper bottom.",
+    "example": "A closed cylinder of radius 3 cm and height 7 cm has a hemispherical dome replacing its top. Find its total outer area.",
+    "steps": [
+      "The cylinder wall contributes 2π × 3 × 7 = 42π cm².",
+      "The dome contributes 2π × 3² = 18π cm². The bottom contributes 9π cm².",
+      "The outside area is (42 + 18 + 9)π = 69π cm²."
+    ],
+    "exit": "Find the volume enclosed by that solid, ignoring wall thickness.",
+    "answer": "The cylinder holds 63π cm³ and the dome 18π cm³, giving 81π cm³."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "Find the curved surface area of a cylinder of radius 4 cm and height 11 cm.",
+      "solution": "Use 2πrh = 2π × 4 × 11. The curved area is 88π cm².",
+      "rubric": [
+        "Use 2πrh = 2π × 4 × 11.",
+        "The curved area is 88π cm²."
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "A cone has radius 5 cm and height 12 cm. Find its slant height.",
+      "solution": "By Pythagoras, l² = 5² + 12² = 169 cm². The slant height is 13 cm.",
+      "rubric": [
+        "By Pythagoras, l² = 5² + 12² = 169 cm².",
+        "The slant height is 13 cm."
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "Find the volume of a hemisphere of radius 6 cm.",
+      "solution": "Half the sphere volume is 2πr³/3. Substitution gives 2π × 216/3 = 144π cm³.",
+      "rubric": [
+        "Half the sphere volume is 2πr³/3.",
+        "Substitution gives 2π × 216/3 = 144π cm³."
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "Find the complete surface area of a solid hemisphere of radius 3 cm.",
+      "solution": "The curved area is 18π cm² and the base area is 9π cm². The total is 27π cm².",
+      "rubric": [
+        "The curved area is 18π cm² and the base area is 9π cm².",
+        "The total is 27π cm²."
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "A sphere has diameter 14 cm. Find its surface area.",
+      "solution": "The radius is 7 cm. The area is 4π × 7² = 196π cm².",
+      "rubric": [
+        "The radius is 7 cm.",
+        "The area is 4π × 7² = 196π cm²."
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "A cone has volume 100π cm³ and radius 5 cm. Find its height.",
+      "solution": "π × 25 × h/3 = 100π. The height is 300/25 = 12 cm.",
+      "rubric": [
+        "π × 25 × h/3 = 100π.",
+        "The height is 300/25 = 12 cm."
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "A cylinder and cone have the same base and height. The cylinder has volume 450 cm³. Find the cone’s volume.",
+      "solution": "The cone has one third the cylinder’s volume. Its volume is 450/3 = 150 cm³.",
+      "rubric": [
+        "The cone has one third the cylinder’s volume.",
+        "Its volume is 450/3 = 150 cm³."
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "A cylindrical tank has diameter 2 m and depth 3 m. Find its capacity in litres in terms of π.",
+      "solution": "With radius 1 m its volume is 3π m³. Since 1 m³ = 1000 L, capacity is 3000π L.",
+      "rubric": [
+        "With radius 1 m its volume is 3π m³.",
+        "Since 1 m³ = 1000 L, capacity is 3000π L."
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "Two solid hemispheres of radius 4 cm are joined along their flat faces. Find the exposed area.",
+      "solution": "The joined faces are hidden and the outside is a sphere. The exposed area is 4π × 4² = 64π cm².",
+      "rubric": [
+        "The joined faces are hidden and the outside is a sphere.",
+        "The exposed area is 4π × 4² = 64π cm²."
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "A cube of side 6 cm has a second identical cube glued face to face with it. Find the exposed area.",
+      "solution": "There are 12 − 2 = 10 exposed square faces. Together they have area 10 × 36 = 360 cm².",
+      "rubric": [
+        "There are 12 − 2 = 10 exposed square faces.",
+        "Together they have area 10 × 36 = 360 cm²."
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "A solid toy is a cone of height 8 cm mounted on a hemisphere of the same radius 3 cm, joined along their bases. Find its volume.",
+      "solution": "Cone volume = π × 9 × 8/3 = 24π cm³. Hemisphere volume = 2π × 27/3 = 18π cm³. Total volume = 42π cm³.",
+      "rubric": [
+        "Cone volume = π × 9 × 8/3 = 24π cm³.",
+        "Hemisphere volume = 2π × 27/3 = 18π cm³.",
+        "Total volume = 42π cm³."
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "A cylindrical pillar of radius 3 m and height 10 m has a hemispherical dome of the same radius. Find the exposed area excluding the bottom.",
+      "solution": "Cylinder curved area = 2π × 3 × 10 = 60π m². Dome area = 2π × 9 = 18π m². The shared face is hidden, so exposed area = 78π m².",
+      "rubric": [
+        "Cylinder curved area = 2π × 3 × 10 = 60π m².",
+        "Dome area = 2π × 9 = 18π m².",
+        "The shared face is hidden, so exposed area = 78π m²."
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "A cone with base radius 7 cm and slant height 25 cm is fixed by its base to a hemisphere of the same radius. Find the external surface area.",
+      "solution": "The cone contributes π × 7 × 25 = 175π cm². The hemisphere contributes 2π × 49 = 98π cm². The total is 273π cm².",
+      "rubric": [
+        "The cone contributes π × 7 × 25 = 175π cm².",
+        "The hemisphere contributes 2π × 49 = 98π cm².",
+        "The total is 273π cm²."
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "A cylindrical block of radius 6 cm and height 10 cm has a concentric cylindrical hole of radius 2 cm drilled completely through its height. Find the remaining volume.",
+      "solution": "The original volume is 360π cm³. The hole volume is 40π cm³. The remaining volume is 320π cm³.",
+      "rubric": [
+        "The original volume is 360π cm³.",
+        "The hole volume is 40π cm³.",
+        "The remaining volume is 320π cm³."
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "A hemispherical cavity of radius 3 cm is scooped from the centre of one face of a cube of side 8 cm. Find the remaining volume.",
+      "solution": "The cube has volume 8³ = 512 cm³. The cavity has volume 2π × 27/3 = 18π cm³. The remaining volume is (512 − 18π) cm³.",
+      "rubric": [
+        "The cube has volume 8³ = 512 cm³.",
+        "The cavity has volume 2π × 27/3 = 18π cm³.",
+        "The remaining volume is (512 − 18π) cm³."
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "A cylindrical pipe is 20 cm long with inner and outer radii 3 cm and 4 cm. Find the area of its two curved surfaces together.",
+      "solution": "The outer area is 2π × 4 × 20 = 160π cm². The inner area is 2π × 3 × 20 = 120π cm². Their sum is 280π cm².",
+      "rubric": [
+        "The outer area is 2π × 4 × 20 = 160π cm².",
+        "The inner area is 2π × 3 × 20 = 120π cm².",
+        "Their sum is 280π cm²."
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "A capsule consists of a cylinder of radius 2 mm with a hemisphere at each end of the same radius. Its full length is 14 mm. Find the external area.",
+      "solution": "The cylinder length is 14 − 4 = 10 mm. The cylinder contributes 40π mm² and the two ends together contribute 16π mm². Total area = 56π mm².",
+      "rubric": [
+        "The cylinder length is 14 − 4 = 10 mm.",
+        "The cylinder contributes 40π mm² and the two ends together contribute 16π mm².",
+        "Total area = 56π mm²."
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "A tent has a cylindrical wall of height 3 m and a conical roof of height 4 m. The common radius is 3 m. Find the canvas area excluding the floor and seams.",
+      "solution": "The roof slant height is √(9 + 16) = 5 m. The wall area is 18π m² and the roof area is 15π m². The canvas area is 33π m².",
+      "rubric": [
+        "The roof slant height is √(9 + 16) = 5 m.",
+        "The wall area is 18π m² and the roof area is 15π m².",
+        "The canvas area is 33π m²."
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "A solid cylinder of radius 4 cm and height 9 cm has a conical cavity of the same radius and height carved into it. Find the remaining volume.",
+      "solution": "The cylinder volume is 144π cm³. The cone volume is 144π/3 = 48π cm³. The remaining volume is 96π cm³.",
+      "rubric": [
+        "The cylinder volume is 144π cm³.",
+        "The cone volume is 144π/3 = 48π cm³.",
+        "The remaining volume is 96π cm³."
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "A bowl has a hemispherical bottom and a cylindrical upper section of internal height 4 cm. Both internal radii are 6 cm. Find its capacity in mL.",
+      "solution": "The hemispherical capacity is 144π cm³. The cylindrical capacity is π × 36 × 4 = 144π cm³. Together they hold 288π mL since 1 cm³ = 1 mL.",
+      "rubric": [
+        "The hemispherical capacity is 144π cm³.",
+        "The cylindrical capacity is π × 36 × 4 = 144π cm³.",
+        "Together they hold 288π mL since 1 cm³ = 1 mL."
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "A solid cone of height 12 cm stands on a cylinder of height 8 cm. Both have radius 5 cm. Find the complete external area including the lower base.",
+      "solution": "The cone slant height is √(25 + 144) = 13 cm. Cone curved area = 65π cm². Cylinder curved area = 80π cm² and the exposed base adds 25π cm². The total is 170π cm².",
+      "rubric": [
+        "The cone slant height is √(25 + 144) = 13 cm.",
+        "Cone curved area = 65π cm².",
+        "Cylinder curved area = 80π cm² and the exposed base adds 25π cm².",
+        "The total is 170π cm²."
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "A hemisphere of radius 7 cm is placed flat side down at the centre of a cube’s upper face. The cube has side 16 cm. Find the total exposed area, including the bottom. Use π = 22/7.",
+      "solution": "The cube area is 6 × 16² = 1536 cm². The covered disc has area 154 cm². The hemisphere adds curved area 308 cm². The exposed area is 1536 − 154 + 308 = 1690 cm².",
+      "rubric": [
+        "The cube area is 6 × 16² = 1536 cm².",
+        "The covered disc has area 154 cm².",
+        "The hemisphere adds curved area 308 cm².",
+        "The exposed area is 1536 − 154 + 308 = 1690 cm²."
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "A cylindrical tank has a hemispherical bottom of the same internal radius 3 m. Its total depth is 8 m. Find the capacity in litres.",
+      "solution": "The cylinder height is 8 − 3 = 5 m. The cylinder volume is 45π m³. The hemisphere volume is 18π m³. Total capacity = 63π m³ = 63000π L.",
+      "rubric": [
+        "The cylinder height is 8 − 3 = 5 m.",
+        "The cylinder volume is 45π m³.",
+        "The hemisphere volume is 18π m³.",
+        "Total capacity = 63π m³ = 63000π L."
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "A through hole of radius 3 cm runs perpendicular to the top face through the centre of a cube of side 10 cm. Find the total surface area including the hole wall.",
+      "solution": "The original area is 600 cm². The two circular openings remove 18π cm². The cylindrical wall adds 2π × 3 × 10 = 60π cm². The resulting area is (600 + 42π) cm².",
+      "rubric": [
+        "The original area is 600 cm².",
+        "The two circular openings remove 18π cm².",
+        "The cylindrical wall adds 2π × 3 × 10 = 60π cm².",
+        "The resulting area is (600 + 42π) cm²."
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "A cone and a hemisphere are joined along equal bases of radius 6 cm. The combined volume is 252π cm³. Find the height of the cone and the full height of the solid.",
+      "solution": "The hemisphere volume is 2π × 216/3 = 144π cm³. The cone volume is 252π − 144π = 108π cm³. Solving 12πh = 108π gives h = 9 cm. The full height is 9 + 6 = 15 cm.",
+      "rubric": [
+        "The hemisphere volume is 2π × 216/3 = 144π cm³.",
+        "The cone volume is 252π − 144π = 108π cm³.",
+        "Solving 12πh = 108π gives h = 9 cm.",
+        "The full height is 9 + 6 = 15 cm."
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "A cylindrical solid of radius 5 cm and height 12 cm has a conical cavity with its base occupying the whole top face and its apex at the bottom centre. Find the exposed area including the cavity.",
+      "solution": "The cavity slant height is √(25 + 144) = 13 cm. Its curved area is 65π cm². The outer cylinder contributes 120π cm² and the bottom contributes 25π cm². The exposed area is 210π cm².",
+      "rubric": [
+        "The cavity slant height is √(25 + 144) = 13 cm.",
+        "Its curved area is 65π cm².",
+        "The outer cylinder contributes 120π cm² and the bottom contributes 25π cm².",
+        "The exposed area is 210π cm²."
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "A solid capsule is 24 cm long and 6 cm in diameter. It consists of a cylinder with matching hemispherical ends. Find its volume and external area.",
+      "solution": "The radius is 3 cm and the cylinder length is 24 − 6 = 18 cm. The cylinder volume is 162π cm³ and the ends together have volume 36π cm³, giving 198π cm³. The curved area of the cylinder is 108π cm². The ends contribute 36π cm², so total area = 144π cm².",
+      "rubric": [
+        "The radius is 3 cm and the cylinder length is 24 − 6 = 18 cm.",
+        "The cylinder volume is 162π cm³ and the ends together have volume 36π cm³, giving 198π cm³.",
+        "The curved area of the cylinder is 108π cm².",
+        "The ends contribute 36π cm², so total area = 144π cm²."
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "A cylindrical wooden block of radius 7 cm and height 20 cm has a hemispherical cavity of radius 7 cm cut into each end. Find the remaining volume in terms of π.",
+      "solution": "The cylinder volume is 980π cm³. The cavities extend 14 cm in total, so they do not overlap. Together they remove a sphere’s volume, 4π × 343/3 = 1372π/3 cm³. Remaining volume = (2940 − 1372)π/3 = 1568π/3 cm³.",
+      "rubric": [
+        "The cylinder volume is 980π cm³.",
+        "The cavities extend 14 cm in total, so they do not overlap.",
+        "Together they remove a sphere’s volume, 4π × 343/3 = 1372π/3 cm³.",
+        "Remaining volume = (2940 − 1372)π/3 = 1568π/3 cm³."
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "A right circular cone of height 24 cm and radius 7 cm is mounted on a cylinder of radius 7 cm and height 10 cm. Find the cost of painting only the curved surfaces at ₹2 per cm². Use π = 22/7.",
+      "solution": "The slant height is √(576 + 49) = 25 cm. Cone area = (22/7) × 7 × 25 = 550 cm². Cylinder curved area = 2 × (22/7) × 7 × 10 = 440 cm². Painting costs (550 + 440) × 2 = ₹1,980.",
+      "rubric": [
+        "The slant height is √(576 + 49) = 25 cm.",
+        "Cone area = (22/7) × 7 × 25 = 550 cm².",
+        "Cylinder curved area = 2 × (22/7) × 7 × 10 = 440 cm².",
+        "Painting costs (550 + 440) × 2 = ₹1,980."
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "A solid hemisphere of radius 6 cm is fixed by its flat face to one end of a cylinder of the same radius. The total external area including the opposite circular base is 228π cm². Find the cylinder height and the combined volume.",
+      "solution": "The hemisphere and exposed base contribute 72π + 36π = 108π cm². The cylinder curved area is 120π cm², so 12πh = 120π and h = 10 cm. The cylinder volume is 360π cm³ and the hemisphere volume is 144π cm³. The total volume is 504π cm³.",
+      "rubric": [
+        "The hemisphere and exposed base contribute 72π + 36π = 108π cm².",
+        "The cylinder curved area is 120π cm², so 12πh = 120π and h = 10 cm.",
+        "The cylinder volume is 360π cm³ and the hemisphere volume is 144π cm³.",
+        "The total volume is 504π cm³."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Predict the direction of the magnetic field around a straight current-carrying wire.",
+    "revision": [
+      "Magnetic field lines form closed loops.",
+      "A straight current produces concentric circular field lines.",
+      "The right thumb points with conventional current and curled fingers show field direction.",
+      "Reversing the current reverses the magnetic field."
+    ],
+    "misconception": "The magnetic field circles a straight wire. It does not point along the current.",
+    "activity": "Draw a dot for current out of the page and a cross for current into it. Sketch circular field lines around each and add tangent arrows at the top and right.",
+    "example": "A wire carries conventional current out of the page. Which way does the field point immediately to the right of the wire?",
+    "steps": [
+      "Represent the current by a dot and point the right thumb towards yourself.",
+      "The fingers curl anticlockwise as viewed from your side.",
+      "At the right edge of the circle the anticlockwise tangent points up the page."
+    ],
+    "exit": "If the current now goes into the page, which way is the field at the same point?",
+    "answer": "It points down the page because the field is now clockwise."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "What does a freely pivoting magnetic needle indicate at a point in a magnetic field? Which end gives the direction?",
+      "solution": "The needle aligns along the local resultant magnetic field. Its north-seeking end indicates the direction of that field.",
+      "rubric": [
+        "The needle aligns along the local resultant magnetic field.",
+        "Its north-seeking end indicates the direction of that field."
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "State the directions of magnetic field lines outside and inside a bar magnet.",
+      "solution": "Outside the magnet the lines run from north to south. Inside they return from south to north, completing loops.",
+      "rubric": [
+        "Outside the magnet the lines run from north to south.",
+        "Inside they return from south to north, completing loops."
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "How does a field-line diagram represent the direction and relative strength of a magnetic field?",
+      "solution": "The tangent with its arrow gives the local field direction. Closer lines on the same diagram indicate a stronger field.",
+      "rubric": [
+        "The tangent with its arrow gives the local field direction.",
+        "Closer lines on the same diagram indicate a stronger field."
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "Why can two magnetic field lines never cross at a point with nonzero field?",
+      "solution": "Each line would prescribe a tangent direction at the crossing. A nonzero resultant field has only one direction there.",
+      "rubric": [
+        "Each line would prescribe a tangent direction at the crossing.",
+        "A nonzero resultant field has only one direction there."
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "Describe the magnetic field lines around a long straight current-carrying wire.",
+      "solution": "They are concentric circles centred on the wire. The circles lie in planes perpendicular to the wire.",
+      "rubric": [
+        "They are concentric circles centred on the wire.",
+        "The circles lie in planes perpendicular to the wire."
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "State the right-hand thumb rule for a straight current-carrying conductor.",
+      "solution": "Point the right thumb along conventional current. The curled fingers give the direction of the magnetic field around the wire.",
+      "rubric": [
+        "Point the right thumb along conventional current.",
+        "The curled fingers give the direction of the magnetic field around the wire."
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "A diagram shows current coming out of the page. In which sense does its magnetic field circulate as viewed by the reader? Explain.",
+      "solution": "Point the right thumb towards the reader. The fingers curl anticlockwise, giving the field direction.",
+      "rubric": [
+        "Point the right thumb towards the reader.",
+        "The fingers curl anticlockwise, giving the field direction."
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "How does the magnetic field near a long straight wire change with current and distance?",
+      "solution": "At the same distance a larger current gives a stronger field. For the same current the field weakens farther from the wire.",
+      "rubric": [
+        "At the same distance a larger current gives a stronger field.",
+        "For the same current the field weakens farther from the wire."
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "What is a solenoid? Describe the field well inside a long current-carrying solenoid.",
+      "solution": "A solenoid is a long cylindrical coil with many closely spaced turns of insulated wire. Near its centre the magnetic field is nearly uniform and directed along its axis.",
+      "rubric": [
+        "A solenoid is a long cylindrical coil with many closely spaced turns of insulated wire.",
+        "Near its centre the magnetic field is nearly uniform and directed along its axis."
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "Distinguish direct current from alternating current in terms of direction.",
+      "solution": "Direct current flows in one direction. Alternating current reverses direction periodically.",
+      "rubric": [
+        "Direct current flows in one direction.",
+        "Alternating current reverses direction periodically."
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "Explain the significance of a nearby compass deflecting when a current begins in a wire and returning when the current stops.",
+      "solution": "Before current flows, the compass responds to the background magnetic field. Current produces an additional magnetic field, changing the direction of the resultant field. When current stops the additional field disappears, so the compass returns.",
+      "rubric": [
+        "Before current flows, the compass responds to the background magnetic field.",
+        "Current produces an additional magnetic field, changing the direction of the resultant field.",
+        "When current stops the additional field disappears, so the compass returns."
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "A straight wire carries current vertically upwards. Viewed from above, describe the field circulation, its direction east of the wire and the effect of reversing the current.",
+      "solution": "The right thumb points up, so the field is anticlockwise from above. At the eastern point its tangent points north. Reversing current gives clockwise circulation and a southward field there.",
+      "rubric": [
+        "The right thumb points up, so the field is anticlockwise from above.",
+        "At the eastern point its tangent points north.",
+        "Reversing current gives clockwise circulation and a southward field there."
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "How does the field of a circular current loop appear near its wire and at its centre? State the direction at the centre relative to the loop plane.",
+      "solution": "Close to the wire the field curves around the local conductor. Near the centre the field lines appear nearly straight and parallel. The central field is perpendicular to the plane of the loop.",
+      "rubric": [
+        "Close to the wire the field curves around the local conductor.",
+        "Near the centre the field lines appear nearly straight and parallel.",
+        "The central field is perpendicular to the plane of the loop."
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "How do the number of turns, current and radius affect the central field of a circular coil when the other factors are held fixed?",
+      "solution": "More closely wound turns in the same sense produce a stronger central field. Larger current strengthens the field. A larger radius puts the wire farther from the centre and weakens the central field.",
+      "rubric": [
+        "More closely wound turns in the same sense produce a stronger central field.",
+        "Larger current strengthens the field.",
+        "A larger radius puts the wire farther from the centre and weakens the central field."
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "The current in a loop looks anticlockwise to a viewer. Identify the field direction at its centre, the pole facing the viewer and the opposite pole.",
+      "solution": "Curl the right fingers with the current. The thumb points towards the viewer. The field emerges from the near face, which behaves as a north pole. The opposite face behaves as a south pole.",
+      "rubric": [
+        "Curl the right fingers with the current. The thumb points towards the viewer.",
+        "The field emerges from the near face, which behaves as a north pole.",
+        "The opposite face behaves as a south pole."
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "Explain why magnetic field lines are almost straight, parallel and evenly spaced near the centre of a long solenoid.",
+      "solution": "The fields of the turns reinforce one another along the axis. Their transverse components largely cancel by symmetry away from the ends. The resulting nearly constant direction and strength give parallel, equally spaced lines.",
+      "rubric": [
+        "The fields of the turns reinforce one another along the axis.",
+        "Their transverse components largely cancel by symmetry away from the ends.",
+        "The resulting nearly constant direction and strength give parallel, equally spaced lines."
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "Why can a current-carrying solenoid with a soft iron core act as a temporary magnet?",
+      "solution": "The coil current creates a magnetic field. The soft iron becomes magnetised and strengthens the field. When current ceases, soft iron loses most of its induced magnetism.",
+      "rubric": [
+        "The coil current creates a magnetic field.",
+        "The soft iron becomes magnetised and strengthens the field.",
+        "When current ceases, soft iron loses most of its induced magnetism."
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "State Fleming’s left-hand rule by assigning each of the three mutually perpendicular fingers its meaning.",
+      "solution": "The forefinger points in the magnetic field direction. The middle finger points in the conventional current direction. The thumb gives the direction of the force on the conductor.",
+      "rubric": [
+        "The forefinger points in the magnetic field direction.",
+        "The middle finger points in the conventional current direction.",
+        "The thumb gives the direction of the force on the conductor."
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "Compare the magnetic force on a straight current-carrying conductor when it is parallel, opposite and perpendicular to a uniform magnetic field.",
+      "solution": "Parallel current gives zero force. Antiparallel current also gives zero force. Perpendicular current gives maximum force for fixed current, length and field strength.",
+      "rubric": [
+        "Parallel current gives zero force.",
+        "Antiparallel current also gives zero force.",
+        "Perpendicular current gives maximum force for fixed current, length and field strength."
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "What is meant by an alternating current of frequency 50 Hz? Distinguish a full cycle from a half-cycle of a sinusoidal current.",
+      "solution": "The current completes 50 cycles in one second. After a full cycle it returns to the same phase and value. After half a cycle a nonzero instantaneous current has the opposite sign and equal magnitude.",
+      "rubric": [
+        "The current completes 50 cycles in one second.",
+        "After a full cycle it returns to the same phase and value.",
+        "After half a cycle a nonzero instantaneous current has the opposite sign and equal magnitude."
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "Compare the patterns of magnetic fields around a bar magnet, a straight current-carrying wire and a current-carrying solenoid. Give one feature common to all.",
+      "solution": "Outside a bar magnet lines curve from its north pole to its south pole. Around a straight wire the lines form circles centred on the wire. A solenoid has a bar-like external pattern and a nearly uniform central field when long. All three fields are represented by continuous closed field lines.",
+      "rubric": [
+        "Outside a bar magnet lines curve from its north pole to its south pole.",
+        "Around a straight wire the lines form circles centred on the wire.",
+        "A solenoid has a bar-like external pattern and a nearly uniform central field when long.",
+        "All three fields are represented by continuous closed field lines."
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "A long straight wire carries current into the page. Describe the field direction above, below and to the left of the wire, justifying your answer.",
+      "solution": "The right-hand thumb rule gives clockwise circulation as viewed by the reader. Directly above the wire the tangent points right. Directly below the wire the tangent points left. Directly left of the wire the tangent points up.",
+      "rubric": [
+        "The right-hand thumb rule gives clockwise circulation as viewed by the reader.",
+        "Directly above the wire the tangent points right.",
+        "Directly below the wire the tangent points left.",
+        "Directly left of the wire the tangent points up."
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "Two long parallel wires perpendicular to the page carry equal currents out of the page. Explain the field at their midpoint and how it changes if the right current reverses. Ignore background fields.",
+      "solution": "At equal distances the wires produce equal field magnitudes. Anticlockwise circulation gives an upward field from the left wire and a downward field from the right. These cancel at the midpoint. Reversing the right current makes its field upward too, so the fields add.",
+      "rubric": [
+        "At equal distances the wires produce equal field magnitudes.",
+        "Anticlockwise circulation gives an upward field from the left wire and a downward field from the right.",
+        "These cancel at the midpoint.",
+        "Reversing the right current makes its field upward too, so the fields add."
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "Compare a single circular loop with a tightly wound coil of the same radius and current. Explain the central field strength, direction and effect of reversing the current.",
+      "solution": "Each turn produces a field perpendicular to the coil plane at the centre. With turns wound in the same sense the fields point in the same direction. The coil field is approximately the single-loop field multiplied by the turn count. Reversing current reverses the field while preserving its magnitude if the current magnitude is unchanged.",
+      "rubric": [
+        "Each turn produces a field perpendicular to the coil plane at the centre.",
+        "With turns wound in the same sense the fields point in the same direction.",
+        "The coil field is approximately the single-loop field multiplied by the turn count.",
+        "Reversing current reverses the field while preserving its magnitude if the current magnitude is unchanged."
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "A solenoid’s left face appears clockwise in current direction to an observer at that end. Identify both poles, the internal field direction and the effect of reversing current.",
+      "solution": "Clockwise current means the field enters the left face, making it south. The right face is north. The internal field goes from south to north, left to right. Reversing the current interchanges the poles and the internal field points left.",
+      "rubric": [
+        "Clockwise current means the field enters the left face, making it south.",
+        "The right face is north.",
+        "The internal field goes from south to north, left to right.",
+        "Reversing the current interchanges the poles and the internal field points left."
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "Explain how the force on a perpendicular current-carrying wire in a uniform field changes under reversal of current only, field only, both or neither. Keep magnitudes fixed.",
+      "solution": "Reversing only the current reverses the force by Fleming’s left-hand rule. Reversing only the field also reverses the force. Reversing both restores the original direction. With neither reversed the force is unchanged, and all four cases have equal force magnitude.",
+      "rubric": [
+        "Reversing only the current reverses the force by Fleming’s left-hand rule.",
+        "Reversing only the field also reverses the force.",
+        "Reversing both restores the original direction.",
+        "With neither reversed the force is unchanged, and all four cases have equal force magnitude."
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "A conductor carries conventional current to the right in a magnetic field directed up the page. Predict the force direction, the effect of reversing the field, and the effect of aligning the wire with the field.",
+      "solution": "Point the left forefinger up and middle finger right. The thumb points out of the page, giving the force direction. Reversing the field alone directs the force into the page. Aligning the current with the field gives zero magnetic force.",
+      "rubric": [
+        "Point the left forefinger up and middle finger right.",
+        "The thumb points out of the page, giving the force direction.",
+        "Reversing the field alone directs the force into the page.",
+        "Aligning the current with the field gives zero magnetic force."
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "A pupil uses the right-hand thumb rule to predict how a current-carrying wire will move in a separate magnetic field. Assess the choice and identify the information needed.",
+      "solution": "The right-hand thumb rule describes the magnetic field generated by the current itself. The force depends on the conventional current direction and the external field direction. For perpendicular directions apply Fleming’s left-hand rule with middle finger along current and forefinger along the external field. The thumb gives the force direction and hence the initial motion if the wire is free and initially at rest.",
+      "rubric": [
+        "The right-hand thumb rule describes the magnetic field generated by the current itself.",
+        "The force depends on the conventional current direction and the external field direction.",
+        "For perpendicular directions apply Fleming’s left-hand rule with middle finger along current and forefinger along the external field.",
+        "The thumb gives the force direction and hence the initial motion if the wire is free and initially at rest."
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "Explain why electrical appliances in a home are represented as parallel branches instead of one series path. Include the effect of switching off one branch.",
+      "solution": "Each parallel branch is across the same supply potential difference. Appliances can draw different currents according to their ratings. Opening one branch leaves the other conducting paths intact. In a series circuit voltage would be shared, and a single break would interrupt every appliance.",
+      "rubric": [
+        "Each parallel branch is across the same supply potential difference.",
+        "Appliances can draw different currents according to their ratings.",
+        "Opening one branch leaves the other conducting paths intact.",
+        "In a series circuit voltage would be shared, and a single break would interrupt every appliance."
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "A graph of current against time shows one curve oscillating above and below zero and another fluctuating entirely above zero. Classify both and explain why changing magnitude alone is insufficient.",
+      "solution": "The sign on the graph denotes the direction relative to a chosen reference. The first curve changes sign repeatedly and represents alternating current if the oscillation is periodic. The second remains positive and represents varying direct current. Both magnitudes vary, but only the first reverses direction.",
+      "rubric": [
+        "The sign on the graph denotes the direction relative to a chosen reference.",
+        "The first curve changes sign repeatedly and represents alternating current if the oscillation is periodic.",
+        "The second remains positive and represents varying direct current.",
+        "Both magnitudes vary, but only the first reverses direction."
+      ]
+    }
+  ]
+}

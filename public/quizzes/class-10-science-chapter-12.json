@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What shape do magnetic field lines form around a long straight current-carrying wire?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Concentric circles"
+        },
+        {
+          "id": "B",
+          "text": "Open spirals"
+        },
+        {
+          "id": "C",
+          "text": "Parallel straight lines"
+        },
+        {
+          "id": "D",
+          "text": "Radial straight lines"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The circles lie in planes perpendicular to the wire and are centred on it.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which rule gives the magnetic field direction around a straight conductor from the conventional current direction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ohm’s law"
+        },
+        {
+          "id": "B",
+          "text": "Fleming’s left-hand rule"
+        },
+        {
+          "id": "C",
+          "text": "Law of reflection"
+        },
+        {
+          "id": "D",
+          "text": "Right-hand thumb rule"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The right thumb follows current and the curled fingers follow the field.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "What does closer spacing of magnetic field lines represent in a field diagram?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A reversal of current"
+        },
+        {
+          "id": "B",
+          "text": "Zero magnetic field"
+        },
+        {
+          "id": "C",
+          "text": "A weaker field"
+        },
+        {
+          "id": "D",
+          "text": "A stronger field"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "More lines per unit perpendicular area represent greater field strength.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "Why can two magnetic field lines never cross at a point where the field is non-zero?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both lines always point north"
+        },
+        {
+          "id": "B",
+          "text": "Field lines must be straight"
+        },
+        {
+          "id": "C",
+          "text": "The field has a unique direction there"
+        },
+        {
+          "id": "D",
+          "text": "Crossings would erase electric charges"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Two different tangents would assign incompatible directions at one point.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "What happens to the magnetic field of a straight wire when the current reverses at unchanged magnitude?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Its direction and strength both stay unchanged"
+        },
+        {
+          "id": "B",
+          "text": "Its direction stays the same and strength doubles"
+        },
+        {
+          "id": "C",
+          "text": "Its direction reverses and strength stays the same"
+        },
+        {
+          "id": "D",
+          "text": "It vanishes permanently"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Reversing the current reverses the sense of the circular field.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "Which field pattern represents the central region inside a long current-carrying solenoid?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Radial lines from a point"
+        },
+        {
+          "id": "B",
+          "text": "Nearly parallel equally spaced lines"
+        },
+        {
+          "id": "C",
+          "text": "Random intersecting lines"
+        },
+        {
+          "id": "D",
+          "text": "Widely diverging curves"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The central field is approximately uniform and directed along the axis.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "Which orientation gives the largest magnetic force on a straight current-carrying conductor in a uniform field?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Parallel to the field"
+        },
+        {
+          "id": "B",
+          "text": "Opposite to the field"
+        },
+        {
+          "id": "C",
+          "text": "Perpendicular to the field"
+        },
+        {
+          "id": "D",
+          "text": "At 30° to the field"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The force is greatest when the conductor and field are at right angles.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "In a straight wire perpendicular to a page, conventional current points out of a page. What direction does its magnetic field point at a position directly to the right of the wire on the page?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Towards the top of the page"
+        },
+        {
+          "id": "B",
+          "text": "Towards the bottom of the page"
+        },
+        {
+          "id": "C",
+          "text": "Out of the page"
+        },
+        {
+          "id": "D",
+          "text": "Into the page"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The right-hand thumb rule gives anticlockwise field lines, which point upwards on the right.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A wire carries current perpendicular to a magnetic field. If both current and field reverse without changing magnitudes, how does the force change?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It becomes zero"
+        },
+        {
+          "id": "B",
+          "text": "Its direction and magnitude remain unchanged"
+        },
+        {
+          "id": "C",
+          "text": "Only its direction reverses"
+        },
+        {
+          "id": "D",
+          "text": "Its magnitude doubles"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Each reversal separately reverses the force. Together the reversals cancel.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "An alternating current completes 50 cycles per second. Starting at peak current, how many times does it reverse direction in 0.5 s during steady sinusoidal operation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "100"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Each full cycle includes two reversals. In half a second there are 25 cycles and 50 reversals.",
+      "difficulty": "Hard"
+    }
+  ]
+}

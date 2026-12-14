@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Count equally likely outcomes and use complements to find probabilities.",
+    "revision": [
+      "For equally likely outcomes, P(E) = favourable outcomes/total outcomes.",
+      "0 ≤ P(E) ≤ 1.",
+      "P(not E) = 1 − P(E).",
+      "For two independent fair dice, the 36 ordered pairs are equally likely."
+    ],
+    "misconception": "The possible sums of two dice have unequal probabilities. Count ordered pairs instead.",
+    "activity": "Have pairs draw a 6 by 6 grid for two dice. Label rows and columns 1 to 6, enter each sum, and compare counts for sums 2 and 7.",
+    "example": "Two independent fair dice are rolled. What is the probability of at least one six?",
+    "steps": [
+      "There are 6 × 6 = 36 equally likely ordered pairs.",
+      "Neither die shows six in 5 × 5 = 25 pairs.",
+      "Use the complement to get 1 − 25/36 = 11/36."
+    ],
+    "exit": "What is the probability of exactly one six on the two dice?",
+    "answer": "There are five pairs for each choice of which die shows six. Thus 10/36 = 5/18."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "A fair die numbered 1 to 6 is rolled. List the prime outcomes and find the probability of a prime.",
+      "solution": "The primes are 2, 3 and 5. Three of six outcomes qualify, so the probability is 3/6 = 1/2.",
+      "rubric": [
+        "List all three primes",
+        "Find 1/2"
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "A bag holds 4 green, 7 yellow and 9 blue counters. One is drawn randomly. Find the probability it is not yellow.",
+      "solution": "There are 4 + 9 = 13 non-yellow counters out of 20. The probability is 13/20.",
+      "rubric": [
+        "Count favourable counters",
+        "Use total 20 to get 13/20"
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "An event has probability 3/8. Find the probability of its complement and state which is more likely.",
+      "solution": "The complement has probability 1 − 3/8 = 5/8. It is more likely because 5/8 exceeds 3/8.",
+      "rubric": [
+        "Find 5/8",
+        "Compare probabilities"
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "One letter tile is picked randomly from the seven tiles spelling TEACHER. Find the probability of a vowel.",
+      "solution": "The vowel tiles are E, A and E. Each tile has the same chance, giving 3/7.",
+      "rubric": [
+        "Count both E tiles and A",
+        "Find 3/7"
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "A fair spinner has eight equal sectors numbered 1 to 8. Find the probability of stopping on a multiple of 3.",
+      "solution": "The multiples are 3 and 6. The probability is 2/8 = 1/4.",
+      "rubric": [
+        "List 3 and 6",
+        "Obtain 1/4"
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "A card is drawn randomly from a standard 52-card deck. Find the probability it is a black ace.",
+      "solution": "The aces of clubs and spades are black. The probability is 2/52 = 1/26.",
+      "rubric": [
+        "Identify two black aces",
+        "Reduce to 1/26"
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "Choose one integer uniformly from 10 to 19 inclusive. Find the probability its digits are equal.",
+      "solution": "There are ten possible integers. Only 11 has equal digits, so the probability is 1/10.",
+      "rubric": [
+        "Count ten outcomes",
+        "Identify 11 and give 1/10"
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "A carton contains 50 bulbs of which 3 are faulty. A bulb is chosen randomly. Find the probability it works and express this as a percentage.",
+      "solution": "There are 47 working bulbs. Their probability is 47/50 = 94%.",
+      "rubric": [
+        "Find 47/50",
+        "Convert to 94%"
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "A pupil reports that the probability of rain is 1.2. Is this possible? Give the valid range for any probability.",
+      "solution": "No. Every probability lies between 0 and 1 inclusive, and 1.2 exceeds 1.",
+      "rubric": [
+        "State inclusive range",
+        "Reject 1.2 with reason"
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "A date is picked uniformly from April, which has 30 days. Find the probability that its day number ends in 7.",
+      "solution": "Only 7, 17 and 27 qualify. The probability is 3/30 = 1/10.",
+      "rubric": [
+        "List three dates",
+        "Compute 1/10"
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "Two fair coins are tossed independently. List the sample space, then find the probabilities of exactly one head and of two matching faces.",
+      "solution": "The outcomes are HH, HT, TH and TT. Exactly one head occurs in HT and TH, giving 2/4 = 1/2. HH and TT match, also giving 1/2.",
+      "rubric": [
+        "List four ordered outcomes",
+        "Find one-head probability",
+        "Find matching probability"
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "Three fair coins are tossed independently. Find the probability of at least two tails by listing favourable outcomes.",
+      "solution": "There are 2³ = 8 equally likely outcomes. TTH, THT, HTT and TTT qualify. The probability is 4/8 = 1/2.",
+      "rubric": [
+        "Count eight outcomes",
+        "List four qualifying outcomes",
+        "Obtain 1/2"
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "A bag has 6 red balls and some blue balls only. The probability of drawing red at random is 2/5. Find the number of blue balls.",
+      "solution": "Let b count blue balls. Then 6/(6 + b) = 2/5. Cross multiplication gives 30 = 12 + 2b, so b = 9.",
+      "rubric": [
+        "Form probability equation",
+        "Clear denominator correctly",
+        "Find 9 blue balls"
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "A card is selected at random from a standard 52-card deck. Find the probability of a heart or a king or both.",
+      "solution": "There are 13 hearts and 4 kings. The king of hearts is counted twice, so 13 + 4 − 1 = 16 cards qualify. The probability is 16/52 = 4/13.",
+      "rubric": [
+        "Count hearts and kings",
+        "Correct overlap",
+        "Find 4/13"
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "An integer from 1 through 40 is picked uniformly. Find the probability that it is neither a multiple of 5 nor a multiple of 8.",
+      "solution": "There are 8 multiples of 5 and 5 multiples of 8. Only 40 occurs in both lists, so 12 numbers are excluded. The probability is 28/40 = 7/10.",
+      "rubric": [
+        "Count both sets",
+        "Subtract overlap to get 12",
+        "Use complement to get 7/10"
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "A fair die numbered 1 to 6 is rolled twice independently. What is the probability that the second result exceeds the first by exactly 2?",
+      "solution": "There are 36 ordered pairs. The favourable pairs are (1,3), (2,4), (3,5) and (4,6). Thus the probability is 4/36 = 1/9.",
+      "rubric": [
+        "Count ordered outcomes",
+        "List four pairs in correct order",
+        "Obtain 1/9"
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "A school awards 3 first prizes, 5 second prizes and 12 third prizes on 100 distinct tickets. Each ticket wins at most one prize. A ticket is picked at random. Find the probabilities of any prize, no prize and a prize above third place.",
+      "solution": "There are 20 winning tickets, giving 20/100 = 1/5. The remaining 80 give 4/5. First or second place covers 8 tickets, giving 8/100 = 2/25.",
+      "rubric": [
+        "Find 1/5",
+        "Find 4/5",
+        "Find 2/25"
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "A fair spinner has 12 equal sectors. The probability of red is 1/3 and of blue is 1/4. Every remaining sector is green. Find the green count and the probability of green.",
+      "solution": "Red occupies 12/3 = 4 sectors and blue occupies 12/4 = 3. There are 12 − 7 = 5 green sectors, giving 5/12.",
+      "rubric": [
+        "Recover red and blue counts",
+        "Find 5 green sectors",
+        "Give 5/12"
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "From the integers 1 through 50, one is chosen uniformly. Find the probability that it is a perfect cube or a perfect square, including numbers that are both.",
+      "solution": "The squares are 1, 4, 9, 16, 25, 36 and 49. The cubes are 1, 8 and 27. Counting 1 once gives 9 distinct numbers, so the probability is 9/50.",
+      "rubric": [
+        "List squares",
+        "Identify cubes and shared 1",
+        "Find 9/50"
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "A random day is chosen from a non-leap year. Find the probability that it lies in a month with exactly 30 days. Explain why 4/12 is inappropriate.",
+      "solution": "April, June, September and November contribute 120 days. The probability is 120/365 = 24/73. The fraction 4/12 would give months equal weight, whereas days are equally likely here.",
+      "rubric": [
+        "Count 120 days",
+        "Compute 24/73",
+        "Explain unequal month lengths"
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "Two fair dice numbered 1 to 6 are rolled independently. Compare the probability of a sum of 7 with that of a sum of 8. By how much does the larger exceed the smaller?",
+      "solution": "There are 36 ordered outcomes. For 7, first values 1 through 6 all work with their complements, giving 6/36 = 1/6. For 8 only first values 2 through 6 work, giving 5/36. A sum of 7 is more likely by 1/36.",
+      "rubric": [
+        "Count 36 outcomes",
+        "Obtain 1/6 for sum 7",
+        "Obtain 5/36 for sum 8",
+        "Compare and give gap 1/36"
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "A bag contains 8 black and 12 white beads. Some white beads are removed so the probability of selecting black at random becomes 2/3. How many are removed? Verify the answer.",
+      "solution": "After removing x white beads, 20 − x remain. Hence 8/(20 − x) = 2/3. Solving 24 = 40 − 2x gives x = 8. Four white and eight black remain, giving 8/12 = 2/3.",
+      "rubric": [
+        "Model new total",
+        "Form equation",
+        "Solve x = 8",
+        "Verify remaining counts"
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "A deck of 52 standard cards loses all four queens and both red aces. A card is drawn at random from what remains. Find the probabilities of a red card, an ace and a face card (jack, queen or king).",
+      "solution": "There are 46 cards left. Removing two red queens and two red aces leaves 22 red cards, giving 11/23. Both black aces remain, giving 2/46 = 1/23. Four jacks and four kings remain, giving 8/46 = 4/23.",
+      "rubric": [
+        "Find 46 remaining",
+        "Find red probability 11/23",
+        "Find ace probability 1/23",
+        "Find face probability 4/23"
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "Two fair dice numbered 1 to 6 are rolled independently. Find the probabilities that their product is odd, even and a multiple of 4.",
+      "solution": "There are 36 ordered pairs. Both numbers must be odd for an odd product, giving 9/36 = 1/4. An even product has probability 3/4. A 4 on either die gives 6 + 6 − 1 = 11 pairs. Without a 4, both values must be 2 or 6, adding 4 pairs. Thus 15/36 = 5/12 give a multiple of 4.",
+      "rubric": [
+        "Find odd probability",
+        "Use complement for even probability",
+        "Count 11 pairs containing 4",
+        "Include four additional pairs and obtain 5/12"
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "Two independent fair spinners show 1, 2, 3 and 4 on four equal sectors each. Find the probability of equal readings and the probability of readings differing by exactly 1 in either direction. Are these events equally likely?",
+      "solution": "The 16 ordered pairs include 4 equal pairs, so equality has probability 1/4. Adjacent pairs 1 and 2, 2 and 3, 3 and 4 occur in both orders, giving 6/16 = 3/8. The events are unequal because 3/8 exceeds 1/4.",
+      "rubric": [
+        "Count 16 outcomes",
+        "Find 1/4 for equality",
+        "Count both orders and find 3/8",
+        "Compare probabilities"
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "A bag contains only red, blue and yellow balls. Their respective probabilities on a random draw are 1/2, 1/3 and the remaining probability. There are 6 yellow balls. Find the total and the counts of red and blue balls.",
+      "solution": "Yellow has probability 1 − 1/2 − 1/3 = 1/6. Thus the total is 6 × 6 = 36. Red accounts for 36/2 = 18 and blue for 36/3 = 12.",
+      "rubric": [
+        "Find yellow probability",
+        "Infer total 36",
+        "Compute 18 red",
+        "Compute 12 blue"
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "A two-digit positive integer is chosen uniformly from 10 through 99. Find the probabilities that its digits are equal, that their sum is 9 and that neither condition holds.",
+      "solution": "There are 90 outcomes. The nine repeated-digit numbers 11 to 99 in steps of 11 give 9/90 = 1/10. Each tens digit 1 to 9 allows exactly one units digit for sum 9, giving 1/10. Equal digits have even sum, so the sets do not overlap. Neither occurs with probability 1 − 2/10 = 4/5.",
+      "rubric": [
+        "Count 90 numbers",
+        "Find equal-digit probability",
+        "Find digit-sum probability",
+        "Explain disjointness and find 4/5"
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "An ordinary year has 365 days. Assume each weekday is equally likely to be its first day. Find the probability of 53 Sundays, of 53 Saturdays or 53 Sundays, and of 53 Saturdays and 53 Sundays together.",
+      "solution": "There are 52 complete weeks plus one extra day, the weekday of 1 January. Sunday is extra with probability 1/7. Either Saturday or Sunday is extra with probability 2/7. Both cannot be extra, so the last probability is 0.",
+      "rubric": [
+        "Split year into weeks and one day",
+        "Find 1/7",
+        "Find 2/7",
+        "Explain impossibility and give 0"
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "A box has tickets numbered 1 through 100. All multiples of 10 are removed. One remaining ticket is drawn uniformly. Find the probabilities of an even number, a multiple of 5 and a number that is neither.",
+      "solution": "Removing 10 tickets leaves 90. All removed tickets are even, leaving 40 even numbers, so the probability is 4/9. Of 20 multiples of 5, 10 remain, giving 1/9. No remaining multiple of 5 is even, so 40 tickets are neither, giving 4/9.",
+      "rubric": [
+        "Use total 90",
+        "Compute even probability 4/9",
+        "Compute multiple-of-5 probability 1/9",
+        "Handle overlap and obtain 4/9"
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "A fair coin is tossed independently three times. Asha wins if all faces match. Ravi wins if exactly two heads occur. Otherwise the game is drawn. Find each outcome probability and decide whether the players have equal chances.",
+      "solution": "The eight equally likely strings are HHH, HHT, HTH, HTT, THH, THT, TTH and TTT. Asha wins on HHH or TTT, giving 2/8 = 1/4. Ravi wins on HHT, HTH or THH, giving 3/8. A draw has probability 3/8. Ravi is more likely to win because 3/8 exceeds 1/4.",
+      "rubric": [
+        "Establish eight outcomes",
+        "Find Asha’s probability",
+        "Find Ravi’s probability",
+        "Find draw probability and compare players"
+      ]
+    }
+  ]
+}

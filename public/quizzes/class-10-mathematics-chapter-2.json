@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which number is a zero of 3x − 12?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "−4"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "3x = 12 gives x = 4.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "The graph of y = p(x) meets the x-axis only at (−2, 0) and (5, 0). How many distinct real zeroes does p have?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Each distinct x-intercept gives one real zero.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "What is the sum of the zeroes of x² − 7x + 10?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−7"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "−10"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The sum is −b/a = −(−7)/1 = 7.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "What is the product of the zeroes of 3x² + 2x − 12?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "−4"
+        },
+        {
+          "id": "C",
+          "text": "−12"
+        },
+        {
+          "id": "D",
+          "text": "2/3"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The product is c/a = −12/3 = −4.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "One zero of x² + x − 12 is 3. What is the other?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "−3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "−4"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The sum is −1, so the other zero is −1 − 3 = −4.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "Which polynomial has zeroes −2 and 5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x²+3x−10"
+        },
+        {
+          "id": "B",
+          "text": "x²−3x−10"
+        },
+        {
+          "id": "C",
+          "text": "x²−7x+10"
+        },
+        {
+          "id": "D",
+          "text": "x²−3x+10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Expand (x + 2)(x − 5) to get x² − 3x − 10.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "If 2 is a zero of 2x² + kx − 6, what is k?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−1"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "−2"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Substitution gives 8 + 2k − 6 = 0, so k = −1.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "If α and β are the zeroes of 2x² − 5x + 1, find α² + β².",
+      "options": [
+        {
+          "id": "A",
+          "text": "23/4"
+        },
+        {
+          "id": "B",
+          "text": "25/4"
+        },
+        {
+          "id": "C",
+          "text": "21/4"
+        },
+        {
+          "id": "D",
+          "text": "29/4"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Use (α + β)² − 2αβ = (5/2)² − 2(1/2) = 21/4.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "The zeroes of x² − 8x + k are in the ratio 1 to 3. Find k.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The zeroes sum to 8, so they are 2 and 6. Their product is 12.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "The zeroes of x² − 4x + 2 are α and β. Which polynomial has zeroes α + 1 and β + 1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x²−6x+7"
+        },
+        {
+          "id": "B",
+          "text": "x²−2x−1"
+        },
+        {
+          "id": "C",
+          "text": "x²−6x+3"
+        },
+        {
+          "id": "D",
+          "text": "x²−4x+7"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The new sum is 4 + 2 = 6. The new product is αβ + α + β + 1 = 7.",
+      "difficulty": "Hard"
+    }
+  ]
+}

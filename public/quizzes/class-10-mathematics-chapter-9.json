@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "A student looks up at a kite. The line of sight makes a 30° angle with the horizontal through her eyes. What is the angle of elevation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60°"
+        },
+        {
+          "id": "B",
+          "text": "90°"
+        },
+        {
+          "id": "C",
+          "text": "30°"
+        },
+        {
+          "id": "D",
+          "text": "150°"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The angle of elevation is measured upwards from the horizontal to the line of sight, giving 30°.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "From a point on level ground 12 m from the foot of a vertical pole, its top has an angle of elevation of 45°. How tall is the pole in metres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "12√2"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The height divided by 12 equals tan 45° = 1, so the height is 12 m.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "From a balcony, the angle of depression to a parked car is 60°. What is the angle of elevation from the same point on the car to the observer’s eyes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30°"
+        },
+        {
+          "id": "B",
+          "text": "120°"
+        },
+        {
+          "id": "C",
+          "text": "45°"
+        },
+        {
+          "id": "D",
+          "text": "60°"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The horizontal lines at the two points are parallel. The line of sight makes equal alternate interior angles of 60°.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "A vertical tree casts a 9 m shadow on level ground when the Sun’s elevation is 60°. How tall is the tree in metres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3√3"
+        },
+        {
+          "id": "B",
+          "text": "9√3"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Height divided by shadow length equals tan 60° = √3. The height is 9√3 m.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "A student’s eyes are 1.5 m above level ground. From 20 m away, the top of a vertical building appears at an elevation of 45°. What is the building’s height in metres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18.5"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "21.5"
+        },
+        {
+          "id": "D",
+          "text": "23"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The rise above eye level is 20 tan 45° = 20 m. Add 1.5 m to get 21.5 m.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "A taut 40 m kite string rises at 30° to the horizontal from a point 2 m above level ground. How high is the kite above the ground in metres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "22"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The string is the hypotenuse. Its vertical rise is 40 sin 30° = 20 m, so the kite is 22 m above ground.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "From a point 18 m above a calm lake, the angle of depression to a buoy is 30°. What is the horizontal distance to the buoy in metres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6√3"
+        },
+        {
+          "id": "B",
+          "text": "36"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "18√3"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The angle of elevation from the buoy is 30°. Thus 18 divided by the horizontal distance equals 1/√3, giving 18√3 m.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "From a point on level ground, the top of a vertical tower has an elevation of 30°. After moving 24 m directly towards its foot, the elevation is 60°. What is the tower’s height in metres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "12√3"
+        },
+        {
+          "id": "C",
+          "text": "24√3"
+        },
+        {
+          "id": "D",
+          "text": "36"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Let the nearer distance be x metres. The height is both x√3 and (x + 24)/√3. Hence 3x = x + 24, so x = 12 and the height is 12√3 m.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A vertical flagpole stands on a flat roof. From a point on level ground 15 m horizontally from the pole, its base and tip have angles of elevation of 45° and 60° respectively. How long is the pole in metres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15√3"
+        },
+        {
+          "id": "B",
+          "text": "15(√3+1)"
+        },
+        {
+          "id": "C",
+          "text": "15(√3−1)"
+        },
+        {
+          "id": "D",
+          "text": "5√3"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The base is 15 tan 45° = 15 m above ground. The tip is 15 tan 60° = 15√3 m above ground. Subtract to get 15(√3 − 1) m.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "Two vertical poles of equal height stand 48 m apart on level ground. From a ground point on the segment joining their feet, the angles of elevation to their tops are 30° and 60°. How tall is each pole in metres?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16√3"
+        },
+        {
+          "id": "B",
+          "text": "12√3"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "24√3"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "For height h, the horizontal distances are h√3 and h/√3. They sum to 48 m, so 4h/√3 = 48 and h = 12√3 m.",
+      "difficulty": "Hard"
+    }
+  ]
+}

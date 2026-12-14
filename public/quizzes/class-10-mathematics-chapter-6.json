@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "If ΔABC ∼ ΔPQR, which side corresponds to AC?",
+      "options": [
+        {
+          "id": "A",
+          "text": "PQ"
+        },
+        {
+          "id": "B",
+          "text": "QR"
+        },
+        {
+          "id": "C",
+          "text": "PR"
+        },
+        {
+          "id": "D",
+          "text": "BC"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The order of the letters pairs A with P and C with R. So AC corresponds to PR.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "In ΔABC and ΔDEF, ∠A = ∠D and ∠B = ∠E. Which similarity criterion uses these two facts directly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AA"
+        },
+        {
+          "id": "B",
+          "text": "SAS"
+        },
+        {
+          "id": "C",
+          "text": "SSS"
+        },
+        {
+          "id": "D",
+          "text": "RHS"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Two pairs of equal angles establish angle–angle (AA) similarity.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "If ΔABC ∼ ΔPQR and ∠Q = 72°, what is ∠B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "36°"
+        },
+        {
+          "id": "B",
+          "text": "108°"
+        },
+        {
+          "id": "C",
+          "text": "144°"
+        },
+        {
+          "id": "D",
+          "text": "72°"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "B and Q are corresponding vertices, so their angles are equal.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "In ΔABC, D and E lie on sides AB and AC respectively, with DE ∥ BC. If AD = 4 cm, DB = 6 cm and AE = 8 cm, find EC.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 cm"
+        },
+        {
+          "id": "B",
+          "text": "12 cm"
+        },
+        {
+          "id": "C",
+          "text": "16 cm"
+        },
+        {
+          "id": "D",
+          "text": "20 cm"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The basic proportionality theorem gives AD/DB = AE/EC. Thus 4/6 = 8/EC, giving EC = 12 cm.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "Which set of side lengths forms a triangle similar to one with sides 4 cm, 5 cm and 7 cm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 cm, 7 cm, 9 cm"
+        },
+        {
+          "id": "B",
+          "text": "8 cm, 10 cm, 12 cm"
+        },
+        {
+          "id": "C",
+          "text": "5 cm, 6 cm, 8 cm"
+        },
+        {
+          "id": "D",
+          "text": "6 cm, 7.5 cm, 10.5 cm"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "By SSS similarity all three lengths must scale by the same factor. Multiplying 4, 5 and 7 by 1.5 gives 6, 7.5 and 10.5.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "In ΔABC, D lies on AB and E lies on AC. If AD = 3 cm, DB = 5 cm and AC = 24 cm, which value of AE makes DE parallel to BC?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9 cm"
+        },
+        {
+          "id": "B",
+          "text": "8 cm"
+        },
+        {
+          "id": "C",
+          "text": "15 cm"
+        },
+        {
+          "id": "D",
+          "text": "18 cm"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "For AE = 9 cm, EC = 15 cm. Then AD/DB = 3/5 = 9/15 = AE/EC, so DE ∥ BC by the converse of the basic proportionality theorem.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "In ΔABC and ΔPQR, AB/PQ = AC/PR. Which additional equality establishes similarity directly by SAS?",
+      "options": [
+        {
+          "id": "A",
+          "text": "∠B = ∠Q"
+        },
+        {
+          "id": "B",
+          "text": "∠C = ∠R"
+        },
+        {
+          "id": "C",
+          "text": "∠A = ∠P"
+        },
+        {
+          "id": "D",
+          "text": "∠A = ∠R"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The included angles between AB and AC and between PQ and PR are ∠A and ∠P. SAS requires these angles to be equal.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "In ΔABC, D and E are interior points of the sides AB and AC respectively, with DE ∥ BC. The lengths in cm are AD = x + 1, DB = x − 1, AE = 9 and EC = 6. Find AB.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 cm"
+        },
+        {
+          "id": "B",
+          "text": "10 cm"
+        },
+        {
+          "id": "C",
+          "text": "6 cm"
+        },
+        {
+          "id": "D",
+          "text": "12 cm"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Since (x + 1)/(x − 1) = 9/6, we get 2x + 2 = 3x − 3. Thus x = 5 and AB = AD + DB = 2x = 10 cm.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "The diagonals AC and BD of trapezium ABCD meet at O. If AB ∥ CD, AB = 8 cm, CD = 12 cm and AC = 25 cm, find OC.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 cm"
+        },
+        {
+          "id": "B",
+          "text": "12 cm"
+        },
+        {
+          "id": "C",
+          "text": "15 cm"
+        },
+        {
+          "id": "D",
+          "text": "17 cm"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Vertical angles at O and alternate interior angles give ΔAOB ∼ ΔCOD. Thus AO/OC = AB/CD = 2/3. OC is 3/5 of 25 cm, or 15 cm.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "In ΔABC, D lies on AB and E lies on AC, with DE ∥ BC. F lies on DB and G lies on EC, with FG ∥ BC. If AD = 4 cm, DF = 3 cm and DE = 8 cm, find FG.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14 cm"
+        },
+        {
+          "id": "B",
+          "text": "6 cm"
+        },
+        {
+          "id": "C",
+          "text": "16 cm"
+        },
+        {
+          "id": "D",
+          "text": "24 cm"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Both smaller triangles are similar to ΔABC by AA. Thus FG/DE = AF/AD = (4 + 3)/4. So FG = 8 × 7/4 = 14 cm.",
+      "difficulty": "Hard"
+    }
+  ]
+}

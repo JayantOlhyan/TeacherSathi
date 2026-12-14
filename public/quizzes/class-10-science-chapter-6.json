@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which part of a typical neuron receives incoming signals?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Axon terminals"
+        },
+        {
+          "id": "B",
+          "text": "Cell nucleus"
+        },
+        {
+          "id": "C",
+          "text": "Myelin sheath"
+        },
+        {
+          "id": "D",
+          "text": "Dendrites"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Dendrites receive signals and convey them towards the cell body.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which part of the brain helps maintain posture and balance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Medulla"
+        },
+        {
+          "id": "B",
+          "text": "Olfactory lobe"
+        },
+        {
+          "id": "C",
+          "text": "Hypothalamus"
+        },
+        {
+          "id": "D",
+          "text": "Cerebellum"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The cerebellum coordinates precise movement and balance.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which plant hormone promotes cell division?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Abscisic acid"
+        },
+        {
+          "id": "B",
+          "text": "Cytokinin"
+        },
+        {
+          "id": "C",
+          "text": "Adrenaline"
+        },
+        {
+          "id": "D",
+          "text": "Insulin"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Cytokinins promote cell division in actively growing plant tissues.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "What usually carries a signal across a chemical synapse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A red blood cell"
+        },
+        {
+          "id": "B",
+          "text": "An entire neuron"
+        },
+        {
+          "id": "C",
+          "text": "A neurotransmitter"
+        },
+        {
+          "id": "D",
+          "text": "A muscle fibre"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A chemical messenger crosses the gap and acts on the next cell.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "Why is withdrawal from a sharp object often faster than a deliberate response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only bones transmit the signal"
+        },
+        {
+          "id": "B",
+          "text": "The response requires no nerve impulse"
+        },
+        {
+          "id": "C",
+          "text": "The spinal cord can coordinate the reflex"
+        },
+        {
+          "id": "D",
+          "text": "The brain has no role in sensation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A short spinal pathway can trigger movement before conscious recognition.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "Which growth response describes roots growing towards moisture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Positive phototropism"
+        },
+        {
+          "id": "B",
+          "text": "Negative hydrotropism"
+        },
+        {
+          "id": "C",
+          "text": "Positive hydrotropism"
+        },
+        {
+          "id": "D",
+          "text": "Negative gravitropism"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Growth towards water is positive hydrotropism.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "What distinguishes folding of touch-sensitive leaves from a shoot bending towards light?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Folding depends on rapid changes in water content"
+        },
+        {
+          "id": "B",
+          "text": "Folding needs a spinal cord"
+        },
+        {
+          "id": "C",
+          "text": "Folding requires new cells to grow"
+        },
+        {
+          "id": "D",
+          "text": "Folding is caused by photosynthesis alone"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Changes in cell turgor move the leaves without requiring growth.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "Why does a young shoot curve towards light from one side?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both sides elongate equally"
+        },
+        {
+          "id": "B",
+          "text": "The illuminated side contracts like muscle"
+        },
+        {
+          "id": "C",
+          "text": "Auxin stops growth on the shaded side"
+        },
+        {
+          "id": "D",
+          "text": "Auxin encourages greater elongation on the shaded side"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Faster elongation on the shaded side bends the shoot towards light.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "Which sequence describes a simple withdrawal reflex?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Spinal cord → receptor → muscle → sensory neuron → motor neuron"
+        },
+        {
+          "id": "B",
+          "text": "Receptor → sensory neuron → spinal cord → motor neuron → muscle"
+        },
+        {
+          "id": "C",
+          "text": "Receptor → motor neuron → spinal cord → sensory neuron → muscle"
+        },
+        {
+          "id": "D",
+          "text": "Muscle → motor neuron → receptor → spinal cord → sensory neuron"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Sensory input reaches the spinal cord, which sends motor output to a muscle.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "A rise in blood glucose increases insulin release. As glucose returns towards normal, insulin release falls. What feature makes this negative feedback?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The response counteracts the original change"
+        },
+        {
+          "id": "B",
+          "text": "The hormone acts only on nerve cells"
+        },
+        {
+          "id": "C",
+          "text": "The response amplifies the original change"
+        },
+        {
+          "id": "D",
+          "text": "The gland releases a constant amount"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Insulin lowers elevated glucose, reducing the stimulus for its own release.",
+      "difficulty": "Hard"
+    }
+  ]
+}

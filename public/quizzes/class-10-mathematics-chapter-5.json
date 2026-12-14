@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is the common difference of the sequence 17, 12, 7, 2, …?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "−5"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "−7"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Subtract consecutive terms in order. Both 12 − 17 and 7 − 12 equal −5.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which list shows consecutive terms of an arithmetic progression (AP)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2, 4, 8"
+        },
+        {
+          "id": "B",
+          "text": "1, 4, 9, 16"
+        },
+        {
+          "id": "C",
+          "text": "8, 6, 3, 1"
+        },
+        {
+          "id": "D",
+          "text": "9, 6, 3, 0"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Only 9, 6, 3, 0 has a constant difference of −3.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "An AP starts at 4 and has common difference 3. What is the 10th term?",
+      "options": [
+        {
+          "id": "A",
+          "text": "31"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "34"
+        },
+        {
+          "id": "D",
+          "text": "28"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "There are nine jumps after the first term. Add 9 × 3 to 4.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "Which term of the AP 5, 12, 19, … equals 110?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14th"
+        },
+        {
+          "id": "B",
+          "text": "15th"
+        },
+        {
+          "id": "C",
+          "text": "16th"
+        },
+        {
+          "id": "D",
+          "text": "17th"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Solve 5 + 7(n − 1) = 110. There are 15 jumps, so n = 16.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "The fourth term of an AP is 14 and the ninth term is 34. What is its first term?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Five equal steps add 20, so d = 4. Go back three steps from 14 to get 2.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "What is the sum of the first 20 terms of the arithmetic progression 3, 7, 11, …?",
+      "options": [
+        {
+          "id": "A",
+          "text": "820"
+        },
+        {
+          "id": "B",
+          "text": "800"
+        },
+        {
+          "id": "C",
+          "text": "840"
+        },
+        {
+          "id": "D",
+          "text": "860"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The last term is 3 + 19 × 4 = 79. The sum is 20(3 + 79)/2 = 820.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "An auditorium has 12 rows. The first row has 18 seats and each successive row has 2 more. How many seats are there altogether?",
+      "options": [
+        {
+          "id": "A",
+          "text": "336"
+        },
+        {
+          "id": "B",
+          "text": "348"
+        },
+        {
+          "id": "C",
+          "text": "360"
+        },
+        {
+          "id": "D",
+          "text": "372"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The last row has 40 seats. Multiply the average of 18 and 40 by 12 to obtain 348.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "The sum of the first n terms of an AP is 3n² + 2n. What is the 15th term?",
+      "options": [
+        {
+          "id": "A",
+          "text": "85"
+        },
+        {
+          "id": "B",
+          "text": "87"
+        },
+        {
+          "id": "C",
+          "text": "91"
+        },
+        {
+          "id": "D",
+          "text": "89"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Subtract the sum through term 14 from the sum through term 15. The difference is 705 − 616 = 89.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "How many positive terms are in the AP 100, 93, 86, …?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The 15th term is 100 − 14 × 7 = 2. The next is −5, and the terms keep decreasing.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "An AP has 21 terms. Its fifth and seventeenth terms add to 48. What is the sum of all 21 terms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "504"
+        },
+        {
+          "id": "B",
+          "text": "480"
+        },
+        {
+          "id": "C",
+          "text": "1008"
+        },
+        {
+          "id": "D",
+          "text": "528"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Terms equally far from the middle have the same pair sum. There are ten pairs of 48 and one middle term of 24, giving 504.",
+      "difficulty": "Hard"
+    }
+  ]
+}

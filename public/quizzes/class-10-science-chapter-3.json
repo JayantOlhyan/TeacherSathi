@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which property lets a metal be drawn into wires?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ductility"
+        },
+        {
+          "id": "B",
+          "text": "Sonority"
+        },
+        {
+          "id": "C",
+          "text": "Malleability"
+        },
+        {
+          "id": "D",
+          "text": "Lustre"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Ductile materials stretch into wires.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which non-metal conducts electricity well along its layers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phosphorus"
+        },
+        {
+          "id": "B",
+          "text": "Graphite"
+        },
+        {
+          "id": "C",
+          "text": "Sulphur"
+        },
+        {
+          "id": "D",
+          "text": "Diamond"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Graphite has mobile electrons within its layers.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which metal is liquid at 25°C?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iron"
+        },
+        {
+          "id": "B",
+          "text": "Aluminium"
+        },
+        {
+          "id": "C",
+          "text": "Copper"
+        },
+        {
+          "id": "D",
+          "text": "Mercury"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Mercury melts below room temperature.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "Why does solid sodium chloride conduct electricity poorly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Its ions lose all charge"
+        },
+        {
+          "id": "B",
+          "text": "It contains only neutral atoms"
+        },
+        {
+          "id": "C",
+          "text": "Its ions occupy fixed positions"
+        },
+        {
+          "id": "D",
+          "text": "It contains no ions"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Charge cannot flow readily because the ions cannot move through the crystal.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "Which oxide reacts with both acids and strong bases?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CO₂"
+        },
+        {
+          "id": "B",
+          "text": "Al₂O₃"
+        },
+        {
+          "id": "C",
+          "text": "Na₂O"
+        },
+        {
+          "id": "D",
+          "text": "MgO"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Aluminium oxide is amphoteric.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "Which metal can displace copper from aqueous copper sulphate but cannot displace zinc from zinc sulphate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iron"
+        },
+        {
+          "id": "B",
+          "text": "Gold"
+        },
+        {
+          "id": "C",
+          "text": "Magnesium"
+        },
+        {
+          "id": "D",
+          "text": "Silver"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Iron is above copper and below zinc in the reactivity series.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "Why does aluminium often resist further corrosion despite being reactive?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It cannot react with oxygen"
+        },
+        {
+          "id": "B",
+          "text": "Its oxide evaporates immediately"
+        },
+        {
+          "id": "C",
+          "text": "It contains no electrons"
+        },
+        {
+          "id": "D",
+          "text": "A protective oxide layer forms"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A thin adherent layer separates the metal from air.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "X displaces Y from its salt and Y displaces Z from its salt. Which order shows decreasing reactivity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Z > Y > X"
+        },
+        {
+          "id": "B",
+          "text": "X > Z > Y"
+        },
+        {
+          "id": "C",
+          "text": "X > Y > Z"
+        },
+        {
+          "id": "D",
+          "text": "Y > X > Z"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A more reactive metal displaces a less reactive one, giving X above Y above Z.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A metal M forms M³⁺ and a non-metal X forms X²⁻. What is the simplest neutral formula?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MX"
+        },
+        {
+          "id": "B",
+          "text": "M₂X₃"
+        },
+        {
+          "id": "C",
+          "text": "MX₃"
+        },
+        {
+          "id": "D",
+          "text": "M₃X₂"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Two metal ions supply +6 and three non-metal ions supply −6.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "Why is aluminium extracted by electrolysis while zinc oxide can be reduced with carbon in the usual school model?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aluminium is less reactive than zinc"
+        },
+        {
+          "id": "B",
+          "text": "Zinc is above carbon and aluminium below it"
+        },
+        {
+          "id": "C",
+          "text": "Aluminium is above carbon and zinc below it"
+        },
+        {
+          "id": "D",
+          "text": "Both metals are below carbon"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Carbon cannot readily remove oxygen from the more stable oxide of aluminium.",
+      "difficulty": "Hard"
+    }
+  ]
+}

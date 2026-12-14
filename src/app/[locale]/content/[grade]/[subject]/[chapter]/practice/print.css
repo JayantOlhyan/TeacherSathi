@@ -1,0 +1,10 @@
+@media print {
+  @page { size: A4; margin: 14mm; }
+  body:has(.teaching) > :not(#main-content),
+  #main-content:has(.teaching) > :not(.teaching):not(:has(.teaching)) { display:none!important; }
+  body:has(.teaching), .teaching { background:white!important; margin:0!important; padding:0!important; }
+  .teaching, .teaching * { color:black!important; font-size:11pt; line-height:1.4; }
+  .teaching h1 { font-size:18pt; }
+  .teaching h2, .teaching h3 { break-after:avoid; font-size:13pt; }
+  .teaching section { padding-block: 7pt; }
+}

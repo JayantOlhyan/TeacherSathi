@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is the prime factorisation of 756?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2³ × 3² × 7"
+        },
+        {
+          "id": "B",
+          "text": "2² × 3³ × 7"
+        },
+        {
+          "id": "C",
+          "text": "2² × 3² × 7²"
+        },
+        {
+          "id": "D",
+          "text": "2³ × 3³ × 7"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "4 × 27 × 7 = 756.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "What is the HCF of 84 and 126?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "21"
+        },
+        {
+          "id": "C",
+          "text": "42"
+        },
+        {
+          "id": "D",
+          "text": "63"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "84 and 126 are 2 × 42 and 3 × 42. Since 2 and 3 are coprime, the HCF is 42.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which number is irrational?",
+      "options": [
+        {
+          "id": "A",
+          "text": "√49"
+        },
+        {
+          "id": "B",
+          "text": "(√81) ÷ 3"
+        },
+        {
+          "id": "C",
+          "text": "√100"
+        },
+        {
+          "id": "D",
+          "text": "√45"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "√45 = 3√5 is irrational. The other values are 7, 3 and 10.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "Two positive integers have HCF 12 and LCM 180. One is 36. What is the other?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "72"
+        },
+        {
+          "id": "D",
+          "text": "90"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The product equals HCF × LCM, so the other integer is 12 × 180 ÷ 36 = 60.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "A floor measures 432 cm × 312 cm. How many identical square tiles are needed at minimum to cover it exactly without cutting or overlapping?",
+      "options": [
+        {
+          "id": "A",
+          "text": "216"
+        },
+        {
+          "id": "B",
+          "text": "234"
+        },
+        {
+          "id": "C",
+          "text": "252"
+        },
+        {
+          "id": "D",
+          "text": "288"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The largest side is HCF(432, 312) = 24 cm. The floor takes 18 × 13 = 234 tiles.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "What is the smallest positive integer by which 540 must be multiplied to obtain a perfect square?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "540 = 2² × 3³ × 5. Multiply by 3 × 5 to make every exponent even.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "Which expression is irrational?",
+      "options": [
+        {
+          "id": "A",
+          "text": "√12 ÷ √3"
+        },
+        {
+          "id": "B",
+          "text": "(√7 + 2)(√7 − 2)"
+        },
+        {
+          "id": "C",
+          "text": "√18 − 3√2"
+        },
+        {
+          "id": "D",
+          "text": "(√5 + √2)²"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The values are 2, 3, 0 and 7 + 2√10 respectively. Only the last is irrational.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "How many unordered pairs of positive integers have HCF 12 and LCM 2520?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Write the numbers as 12a and 12b with a and b coprime. Then ab = 210 = 2 × 3 × 5 × 7. Each prime goes to one factor. Swapping factors gives the same pair, so there are 2⁴ ÷ 2 = 8 pairs.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "What is the smallest positive four-digit integer leaving remainder 5 when divided by each of 18, 24 and 30?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1085"
+        },
+        {
+          "id": "B",
+          "text": "1005"
+        },
+        {
+          "id": "C",
+          "text": "1445"
+        },
+        {
+          "id": "D",
+          "text": "1805"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The LCM is 360. The first four-digit value of 360k + 5 is 360 × 3 + 5 = 1085.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "If x = √2 + √3, which expression is rational?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x²"
+        },
+        {
+          "id": "B",
+          "text": "x² + 1/x²"
+        },
+        {
+          "id": "C",
+          "text": "x + 1/x"
+        },
+        {
+          "id": "D",
+          "text": "x² − 1/x²"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Since 1/x = √3 − √2, the choices simplify to 5 + 2√6, 10, 2√3 and 4√6 respectively.",
+      "difficulty": "Hard"
+    }
+  ]
+}

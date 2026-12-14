@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Predict trait probabilities for a single gene with complete dominance.",
+    "revision": [
+      "An allele is a version of a gene.",
+      "Each parent contributes one allele to the offspring for this gene.",
+      "Genotype describes the allele pair. Phenotype describes the observable trait.",
+      "A recessive trait appears when both alleles are recessive in this model."
+    ],
+    "misconception": "Dominant describes expression in a heterozygote. It says nothing about how common the allele is.",
+    "activity": "Draw two 2 × 2 grids for Tt × Tt and Tt × tt. Circle the short plants and compare the fractions.",
+    "example": "In peas, T for tall is dominant over t for short. What fraction of offspring from Tt × Tt should be short?",
+    "steps": [
+      "Write T and t across the top and down the side of the grid.",
+      "Pair the labels to obtain TT, Tt, Tt and tt.",
+      "Only tt gives short plants. The probability is 1/4 for each offspring."
+    ],
+    "exit": "What fraction of Tt × tt offspring should be tall?",
+    "answer": "Half. The equally likely pairs are Tt, Tt, tt and tt."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "A child resembles both parents but differs from each. Name and explain the two biological ideas illustrated.",
+      "solution": "Heredity explains the transmission of parental traits. Variation describes differences between the child and other family members.",
+      "rubric": [
+        "Connect resemblance to heredity",
+        "Connect differences to variation"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "How are a chromosome and a gene related?",
+      "solution": "A chromosome contains a long DNA molecule associated with proteins. A gene is a region of that DNA carrying inherited information.",
+      "rubric": [
+        "Describe the DNA in chromosomes",
+        "Locate a gene within chromosomal DNA"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "A pea plant has genotype Tt, with T dominant for tallness. Identify its genotype and phenotype and distinguish these terms.",
+      "solution": "Tt is the genotype, the pair of alleles carried. Tall is the phenotype, the observable expression of the trait.",
+      "rubric": [
+        "Define and identify genotype",
+        "Define and identify phenotype"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "How can a recessive allele be present in a plant without its associated trait being visible?",
+      "solution": "The plant may carry that allele together with a dominant allele. Under complete dominance the dominant trait appears in the heterozygote.",
+      "rubric": [
+        "Identify heterozygosity",
+        "Explain dominant expression"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Why did Mendel find contrasting features such as round and wrinkled pea seeds useful? Give two reasons.",
+      "solution": "Distinct forms allow offspring to be classified consistently. Counting each class allows comparisons of inheritance patterns across generations.",
+      "rubric": [
+        "Explain clear classification",
+        "Explain quantitative comparison"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "For a single gene, distinguish a homozygote from a heterozygote using R and r.",
+      "solution": "A homozygote carries matching alleles, RR or rr. A heterozygote carries two different alleles, Rr.",
+      "rubric": [
+        "Give matching allele definition and example",
+        "Give different allele definition and example"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "What types of gametes are expected from a pea plant with genotype Aa? Explain why no normal gamete carries both alleles of this pair.",
+      "solution": "The plant produces A and a gametes in equal expected proportions. The allele pair separates during gamete formation so each gamete receives one member.",
+      "rubric": [
+        "Identify the two equally likely gametes",
+        "Explain segregation"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "In the usual XX/XY model, why do human eggs and sperm differ in their possible sex chromosome contributions?",
+      "solution": "An XX parent contributes an X to each normal egg. An XY parent can contribute either X or Y to a sperm.",
+      "rubric": [
+        "Explain the egg contribution",
+        "Explain the sperm alternatives"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "A student says that dominant means more common. Give the genetic meaning of dominant and explain why the claim does not follow.",
+      "solution": "A dominant allele determines the phenotype in a heterozygote under complete dominance. The proportion of people carrying an allele is a separate population property, so a dominant allele can be rare.",
+      "rubric": [
+        "Define dominance through the heterozygote",
+        "Distinguish frequency from expression"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Can two tall pea plants have different genotypes? Show both possibilities if tallness is completely dominant.",
+      "solution": "TT is tall because it carries two dominant alleles. Tt is also tall because one T is sufficient for expression.",
+      "rubric": [
+        "Recognise homozygous tall",
+        "Recognise heterozygous tall"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A pure tall pea plant is crossed with a pure short plant. Using T dominant over t, derive the first generation’s genotype and appearance.",
+      "solution": "The parents are TT and tt. Their gametes carry T and t respectively, so every offspring is Tt. All are tall because T is dominant.",
+      "rubric": [
+        "Assign parental genotypes",
+        "Combine gametes to give Tt",
+        "Explain uniform tall appearance"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Two heterozygous tall pea plants are crossed. Derive the genotype ratio assuming equal gamete probabilities.",
+      "solution": "Each Tt parent gives T or t with equal probability. The four equally likely pairings are TT, Tt, tT and tt. Combining equivalent heterozygotes gives 1 TT to 2 Tt to 1 tt.",
+      "rubric": [
+        "Identify gametes of both parents",
+        "Show all four pairings",
+        "Combine equivalent outcomes into the correct ratio"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "In peas, round seeds R dominate wrinkled seeds r. For Rr × rr, predict the proportions of round and wrinkled offspring and explain your reasoning.",
+      "solution": "Rr produces R and r gametes equally, while rr provides only r. The offspring are equally likely to be Rr or rr. Therefore half are expected to be round and half wrinkled.",
+      "rubric": [
+        "List gametes",
+        "Find offspring genotypes",
+        "Convert to phenotype proportions"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Two purple-flowered plants produce a white-flowered offspring. Under complete dominance of purple P over white p, deduce the genotypes of the offspring and both parents.",
+      "solution": "The white offspring must be pp. It received one p from each parent. Since both parents are purple, each must also have P, making both Pp.",
+      "rubric": [
+        "Infer pp",
+        "Trace p to both parents",
+        "Use parental appearance to conclude Pp × Pp"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A gene influences an enzyme involved in making a plant growth hormone. Explain how a less active version of this enzyme could affect height.",
+      "solution": "An altered gene can produce an enzyme with lower activity. Less growth hormone may then be formed. Reduced stimulation of growth can make the plant shorter under otherwise similar conditions.",
+      "rubric": [
+        "Link the gene to enzyme activity",
+        "Link activity to hormone production",
+        "Connect reduced hormone to height"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A class counts 75 yellow and 25 green seeds. Yellow Y is dominant over green y. Find the observed ratio, suggest a compatible parental cross and state why the counts do not prove that cross.",
+      "solution": "Dividing both counts by 25 gives 3 yellow to 1 green. Yy × Yy predicts that ratio. A finite sample can deviate from its expected proportions, so counts alone cannot establish the parental genotypes with certainty.",
+      "rubric": [
+        "Reduce the ratio",
+        "Identify a compatible cross",
+        "Explain sampling uncertainty"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A normal human body cell has 46 chromosomes. Explain how one parent contributes half of a child’s nuclear chromosome set even though the parents’ gametes differ greatly in size.",
+      "solution": "Gamete formation halves the chromosome number to 23. Each gamete contributes one set of 23 regardless of its size. Fusion restores 46, with 23 from each parent.",
+      "rubric": [
+        "Show reduction to 23",
+        "Separate chromosome number from cell size",
+        "Restore 46 with equal contributions"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A plant with genotype RrYy carries independently assorting genes. List its possible gamete types and find the chance of an rY gamete.",
+      "solution": "One choice is R or r and the other is Y or y. The combinations are RY, Ry, rY and ry. Independent choices give P(rY) = 1/2 × 1/2 = 1/4.",
+      "rubric": [
+        "Identify one allele per gene",
+        "List all four combinations",
+        "Calculate the required probability"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A child has the usual XY sex chromosome combination in a cheek cell nucleus. Trace the two sex chromosomes to the gametes in the standard school model and explain why blaming the mother for a child’s chromosomal sex is scientifically unjustified.",
+      "solution": "The egg supplies X. The Y comes from the fertilising sperm. Which sperm fertilises an egg is a chance event outside either parent’s conscious control.",
+      "rubric": [
+        "Trace X to the egg",
+        "Trace Y to the sperm",
+        "Explain chance and reject blame"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A tall heterozygous pea plant has a branch broken by wind. Compare the possible inheritance of its t allele with the inheritance of the broken branch.",
+      "solution": "The t allele is part of the plant’s inherited DNA. About half its gametes are expected to carry t. Losing a branch is damage to the plant body and does not encode that loss in gamete DNA.",
+      "rubric": [
+        "Locate the allele in inherited information",
+        "Predict transmission probability",
+        "Explain why damage is not inherited"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A pure round-seeded pea plant is crossed with a pure wrinkled one. Round R is dominant. Explain the disappearance and return of wrinkled seeds over two generations when first-generation plants self-pollinate.",
+      "solution": "RR × rr produces only Rr offspring. R masks the effect of r, so the first generation is round. Self-pollination pairs R and r gametes in the combinations RR, Rr, rR and rr. The rr class is wrinkled, with expected frequency 1/4, showing that r was retained.",
+      "rubric": [
+        "Derive Rr first generation",
+        "Explain masking of r",
+        "Show segregation and second-generation pairings",
+        "Explain reappearance and proportion"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A tall pea plant of unknown genotype is crossed with a short plant. Assume complete dominance of T. Compare predictions for the two possible tall genotypes. What would one short offspring establish, and what would ten tall offspring fail to establish?",
+      "solution": "TT × tt gives all tall Tt offspring. Tt × tt gives equal expected numbers of tall Tt and short tt. A single short offspring establishes that the tall parent supplied t and was Tt. Ten tall offspring cannot prove TT since a heterozygote can transmit T ten times by chance.",
+      "rubric": [
+        "Predict the TT cross",
+        "Predict the Tt cross",
+        "Interpret one short offspring",
+        "Explain limitation of an all-tall sample"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "In a theoretical Tt × Tt cross, 240 seeds germinate with equal survival across genotypes. Assuming T is dominant for tallness, calculate the expected counts of all three genotypes and the total number of tall plants.",
+      "solution": "The four equally likely pairings give TT, Tt, tT and tt. TT accounts for 240/4 = 60. The two heterozygous outcomes give 120 Tt and the remaining quarter gives 60 tt. Tall plants include TT and Tt, giving 60 + 120 = 180.",
+      "rubric": [
+        "Derive genotype probabilities",
+        "Find 60 TT",
+        "Find 120 Tt and 60 tt",
+        "Combine dominant classes to give 180"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Among the offspring of Aa × Aa, those with the dominant phenotype are selected. Assuming complete dominance, derive the fraction of this selected group expected to carry a. Why is the answer different from the fraction among all offspring that are heterozygous?",
+      "solution": "The outcomes AA, Aa, aA and aa occur equally often in expectation. Removing aa leaves three dominant outcomes. Two of those three carry a, so the conditional fraction is 2/3. Before selection the heterozygotes occupy two of four outcomes, giving 1/2 because the denominator includes aa.",
+      "rubric": [
+        "Construct equally likely outcomes",
+        "Restrict to dominant outcomes",
+        "Find 2/3 among selected offspring",
+        "Contrast with 1/2 among all offspring"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Round R and yellow Y are independently inherited dominant pea traits. For RRyy × rrYY, derive the genotype and appearance of the first generation and explain how its traits differ from those of each parent.",
+      "solution": "RRyy produces only Ry gametes and rrYY only rY gametes. Their union gives RrYy. Both dominant alleles are expressed, producing round yellow seeds. This pairs round shape from the round green parent with yellow colour from the wrinkled yellow parent.",
+      "rubric": [
+        "Determine parental gametes",
+        "Combine alleles correctly",
+        "Identify both dominant phenotypes",
+        "Compare the new combination with both parents"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "In RrYy × rryy, R is dominant for round and Y for yellow. Assuming independent assortment, derive the four possible visible classes and predict the number of wrinkled yellow seeds among 160 offspring.",
+      "solution": "RrYy produces RY, Ry, rY and ry equally, while rryy produces only ry. The offspring are RrYy, Rryy, rrYy and rryy. These are round yellow, round green, wrinkled yellow and wrinkled green in equal proportions. The wrinkled yellow class is rrYy, so 160/4 = 40 are expected.",
+      "rubric": [
+        "Identify gametes and equal probabilities",
+        "Give all four offspring genotypes",
+        "Translate to four visible classes",
+        "Calculate 40 wrinkled yellow seeds"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Two RrYy pea plants are crossed. The two genes assort independently and show complete dominance. Derive the expected fraction showing the dominant R trait and the recessive y trait, then predict its count among 320 offspring.",
+      "solution": "Rr × Rr gives the dominant R trait with probability 3/4. Yy × Yy gives yy with probability 1/4. Independent assortment gives 3/4 × 1/4 = 3/16. Multiplying 320 by 3/16 gives 60 offspring in expectation.",
+      "rubric": [
+        "Find dominant R probability",
+        "Find recessive yy probability",
+        "Multiply independent probabilities",
+        "Calculate the expected count"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A family already has two children with XX chromosomes. In the standard model assuming independent, equally likely X-bearing and Y-bearing fertilising sperm, what are the chances of XX and XY for a third child? Explain why the previous outcomes do not change your answer.",
+      "solution": "Each egg normally contributes X. An X-bearing sperm gives XX and a Y-bearing sperm gives XY. Each combination has probability 1/2 under the model. The previous two outcomes do not affect the next fertilisation because the events are independent.",
+      "rubric": [
+        "Identify egg contribution",
+        "Map sperm alternatives to combinations",
+        "State both probabilities",
+        "Explain independence from earlier births"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A class claims that all offspring of two identical-looking purple-flowered plants will have purple flowers. Under complete dominance of P over p, evaluate the claim by considering all distinct parental genotype pairings.",
+      "solution": "A purple plant may be PP or Pp. PP × PP gives only PP, all purple. PP × Pp gives PP and Pp, both purple. Pp × Pp can produce pp with probability 1/4, so the claim fails for two heterozygous parents.",
+      "rubric": [
+        "Identify possible purple genotypes",
+        "Evaluate two homozygotes",
+        "Evaluate the mixed cross",
+        "Give the counterexample and its probability"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A pure tall pea variety and a pure short variety are each grown in bright and dim light. Their mean heights are 80 and 62 cm for the tall variety, and 48 and 36 cm for the short variety, respectively. Calculate each change and use comparisons to explain why height alone does not uniquely identify genotype in an unfamiliar plant.",
+      "solution": "The tall variety is 80 − 62 = 18 cm shorter in dim light. The short variety is 48 − 36 = 12 cm shorter. Under the same lighting the varieties differ, consistent with an inherited contribution. Within each variety height also changes with light, so a measured height without background information cannot by itself determine genotype.",
+      "rubric": [
+        "Calculate the 18 cm change",
+        "Calculate the 12 cm change",
+        "Compare varieties in a common environment",
+        "Use within-variety differences to explain the limitation"
+      ]
+    }
+  ]
+}

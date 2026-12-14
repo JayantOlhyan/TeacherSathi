@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Use an arithmetic progression to distinguish the value of one term from a running total.",
+    "revision": [
+      "An arithmetic progression has a constant difference d between consecutive terms.",
+      "With first term a, the nth term is aₙ = a + (n − 1)d.",
+      "The first n terms sum to Sₙ = n[2a + (n − 1)d]/2.",
+      "If the last term is l, then Sₙ = n(a + l)/2."
+    ],
+    "misconception": "The nth term includes n − 1 jumps from the first term. Adding nd moves one term too far.",
+    "activity": "Build rows of 3, 5, 7 and 9 counters. Pair the shortest with the longest and compare with the middle pair. Use both sums to predict the total.",
+    "example": "A hall has 8 rows. The first has 12 seats and each following row has 3 more. How many seats are in the last row and in the hall?",
+    "steps": [
+      "Here a = 12, d = 3 and n = 8.",
+      "The last row has 12 + 7 × 3 = 33 seats.",
+      "The total is 8(12 + 33)/2 = 180 seats."
+    ],
+    "exit": "For the progression 20, 17, 14, … find the sixth term and the sum of the first six terms.",
+    "answer": "The sixth term is 20 − 5 × 3 = 5. The sum is 6(20 + 5)/2 = 75."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "Find the common difference and next term of 17, 12, 7, 2, …",
+      "solution": "The difference is 12 − 17 = −5. The next term is 2 − 5 = −3.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The difference is 12 − 17 = −5.",
+        "1 mark for showing this step or its equivalent — The next term is 2 − 5 = −3."
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "Does 2, 6, 12, 20 form an arithmetic progression? Explain.",
+      "solution": "Successive differences are 4, 6 and 8. They differ, so the sequence is not an AP.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Successive differences are 4, 6 and 8.",
+        "1 mark for showing this step or its equivalent — They differ, so the sequence is not an AP."
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "Find the 15th term of 3, 8, 13, …",
+      "solution": "Use aₙ = 3 + (n − 1)5. Thus a₁₅ = 3 + 70 = 73.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Use aₙ = 3 + (n − 1)5.",
+        "1 mark for showing this step or its equivalent — Thus a₁₅ = 3 + 70 = 73."
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "Find the missing term in the AP −7, x, 13.",
+      "solution": "Equal differences give x + 7 = 13 − x. Hence 2x = 6 and x = 3.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Equal differences give x + 7 = 13 − x.",
+        "1 mark for showing this step or its equivalent — Hence 2x = 6 and x = 3."
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "The 9th term of an AP is 41 and d = 6. Find its first term.",
+      "solution": "Write a + 8 × 6 = 41. Then a = 41 − 48 = −7.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Write a + 8 × 6 = 41.",
+        "1 mark for showing this step or its equivalent — Then a = 41 − 48 = −7."
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "Which term of 4, 10, 16, … equals 100?",
+      "solution": "Set 4 + 6(n − 1) = 100. Thus n − 1 = 16, giving the 17th term.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Set 4 + 6(n − 1) = 100.",
+        "1 mark for showing this step or its equivalent — Thus n − 1 = 16, giving the 17th term."
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "An AP has aₙ = 12 − 3n. Find a₁ and d.",
+      "solution": "Substitute n = 1 to get a₁ = 9. Since a₂ = 6, d = 6 − 9 = −3.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Substitute n = 1 to get a₁ = 9.",
+        "1 mark for showing this step or its equivalent — Since a₂ = 6, d = 6 − 9 = −3."
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "Find the sum of the first 20 positive even integers.",
+      "solution": "The AP runs from 2 to 40 in 20 terms. Its sum is 20(2 + 40)/2 = 420.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The AP runs from 2 to 40 in 20 terms.",
+        "1 mark for showing this step or its equivalent — Its sum is 20(2 + 40)/2 = 420."
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "Find the 5th term from the end in 6, 10, 14, …, 82.",
+      "solution": "Read backwards with first term 82 and difference −4. The required term is 82 − 4 × 4 = 66.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Read backwards with first term 82 and difference −4.",
+        "1 mark for showing this step or its equivalent — The required term is 82 − 4 × 4 = 66."
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "If a₄ = 13 and a₁₀ = 37 in an AP, find d.",
+      "solution": "Subtract the terms to obtain 6d = 37 − 13. Hence d = 24/6 = 4.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Subtract the terms to obtain 6d = 37 − 13.",
+        "1 mark for showing this step or its equivalent — Hence d = 24/6 = 4."
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "Insert four arithmetic means between 8 and 38.",
+      "solution": "The six terms create five equal gaps. Thus d = (38 − 8)/5 = 6. The means are 14, 20, 26 and 32.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The six terms create five equal gaps.",
+        "1 mark for showing this step or its equivalent — Thus d = (38 − 8)/5 = 6.",
+        "1 mark for showing this step or its equivalent — The means are 14, 20, 26 and 32."
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "Is 215 a term of 9, 16, 23, …? Show the index test.",
+      "solution": "Set 9 + 7(n − 1) = 215. This gives n = 1 + 206/7 = 30 + 3/7. The index is not a positive integer, so 215 is absent.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Set 9 + 7(n − 1) = 215.",
+        "1 mark for showing this step or its equivalent — This gives n = 1 + 206/7 = 30 + 3/7.",
+        "1 mark for showing this step or its equivalent — The index is not a positive integer, so 215 is absent."
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "Find the sum of all multiples of 9 from 100 through 200.",
+      "solution": "The first and last are 108 and 198. The count is (198 − 108)/9 + 1 = 11. The sum is 11(108 + 198)/2 = 1683.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The first and last are 108 and 198.",
+        "1 mark for showing this step or its equivalent — The count is (198 − 108)/9 + 1 = 11.",
+        "1 mark for showing this step or its equivalent — The sum is 11(108 + 198)/2 = 1683."
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "The 5th and 12th terms of an AP are 18 and 46. Determine the first term and the 20th term.",
+      "solution": "Subtract to get 7d = 28, so d = 4. Then a = 18 − 4 × 4 = 2. The 20th term is 2 + 19 × 4 = 78.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Subtract to get 7d = 28, so d = 4.",
+        "1 mark for showing this step or its equivalent — Then a = 18 − 4 × 4 = 2.",
+        "1 mark for showing this step or its equivalent — The 20th term is 2 + 19 × 4 = 78."
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "Find the first negative term of 50, 46, 42, … and its position.",
+      "solution": "Solve 50 − 4(n − 1) < 0. This gives n > 13.5, so choose n = 14. The 14th term is 50 − 52 = −2.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Solve 50 − 4(n − 1) < 0.",
+        "1 mark for showing this step or its equivalent — This gives n > 13.5, so choose n = 14.",
+        "1 mark for showing this step or its equivalent — The 14th term is 50 − 52 = −2."
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "An AP has first term 7 and last term 79. If its sum is 559, find its number of terms and common difference.",
+      "solution": "Use 559 = n(7 + 79)/2. Thus n = 559/43 = 13. The common difference is (79 − 7)/12 = 6.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Use 559 = n(7 + 79)/2.",
+        "1 mark for showing this step or its equivalent — Thus n = 559/43 = 13.",
+        "1 mark for showing this step or its equivalent — The common difference is (79 − 7)/12 = 6."
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "Find the sum of terms 8 through 18 inclusive of the AP 5, 8, 11, …",
+      "solution": "The endpoints are 5 + 7 × 3 = 26 and 5 + 17 × 3 = 56. There are 18 − 8 + 1 = 11 terms. The sum is 11(26 + 56)/2 = 451.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The endpoints are 5 + 7 × 3 = 26 and 5 + 17 × 3 = 56.",
+        "1 mark for showing this step or its equivalent — There are 18 − 8 + 1 = 11 terms.",
+        "1 mark for showing this step or its equivalent — The sum is 11(26 + 56)/2 = 451."
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "Three increasing terms in AP have sum 39 and the largest exceeds the smallest by 12. Find them.",
+      "solution": "Write the terms as a − d, a, a + d, giving 3a = 39 and a = 13. Then 2d = 12, so d = 6. The terms are 7, 13 and 19.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Write the terms as a − d, a, a + d, giving 3a = 39 and a = 13.",
+        "1 mark for showing this step or its equivalent — Then 2d = 12, so d = 6.",
+        "1 mark for showing this step or its equivalent — The terms are 7, 13 and 19."
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "A reader finishes 12 pages on day 1 and two more each successive day. How many pages does she read on day 10 and over all ten days?",
+      "solution": "Here a = 12 and d = 2. On day 10 she reads 12 + 9 × 2 = 30 pages. Total pages = 10(12 + 30)/2 = 210.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Here a = 12 and d = 2.",
+        "1 mark for showing this step or its equivalent — On day 10 she reads 12 + 9 × 2 = 30 pages.",
+        "1 mark for showing this step or its equivalent — Total pages = 10(12 + 30)/2 = 210."
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "Show that adding a constant c to every term of an AP preserves its common difference. What happens to the sum of its first n terms?",
+      "solution": "Two consecutive terms become aₖ + c and aₖ₊₁ + c. Their difference is aₖ₊₁ − aₖ = d. The sum gains c exactly n times, becoming Sₙ + nc.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Two consecutive terms become aₖ + c and aₖ₊₁ + c.",
+        "1 mark for showing this step or its equivalent — Their difference is aₖ₊₁ − aₖ = d.",
+        "1 mark for showing this step or its equivalent — The sum gains c exactly n times, becoming Sₙ + nc."
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "An AP has Sₙ = 3n² + 2n. Find its nth term, common difference and 15th term.",
+      "solution": "Use aₙ = Sₙ − Sₙ₋₁, taking S₀ = 0. Subtraction gives 3n² + 2n − [3(n − 1)² + 2(n − 1)] = 6n − 1. Consecutive values differ by 6. The 15th term is 90 − 1 = 89.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Use aₙ = Sₙ − Sₙ₋₁, taking S₀ = 0.",
+        "1 mark for showing this step or its equivalent — Subtraction gives 3n² + 2n − [3(n − 1)² + 2(n − 1)] = 6n − 1.",
+        "1 mark for showing this step or its equivalent — Consecutive values differ by 6.",
+        "1 mark for showing this step or its equivalent — The 15th term is 90 − 1 = 89."
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "How many terms of 5, 9, 13, … give a sum of 230? Check the answer.",
+      "solution": "Use Sₙ = n[10 + 4(n − 1)]/2. Thus 2n² + 3n − 230 = 0. Factor (n − 10)(2n + 23) = 0, giving n = 10 as the positive root. Check the last term is 41 and 10(5 + 41)/2 = 230.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Use Sₙ = n[10 + 4(n − 1)]/2.",
+        "1 mark for showing this step or its equivalent — Thus 2n² + 3n − 230 = 0.",
+        "1 mark for showing this step or its equivalent — Factor (n − 10)(2n + 23) = 0, giving n = 10 as the positive root.",
+        "1 mark for showing this step or its equivalent — Check the last term is 41 and 10(5 + 41)/2 = 230."
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "An auditorium has 18 rows with 24 seats in the first and three extra seats in each next row. Find the last row size, total seats and empty seats after 800 people sit down.",
+      "solution": "The rows form an AP with a = 24 and d = 3. Row 18 has 24 + 17 × 3 = 75 seats. Total capacity is 18(24 + 75)/2 = 891. There are 891 − 800 = 91 empty seats.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The rows form an AP with a = 24 and d = 3.",
+        "1 mark for showing this step or its equivalent — Row 18 has 24 + 17 × 3 = 75 seats.",
+        "1 mark for showing this step or its equivalent — Total capacity is 18(24 + 75)/2 = 891.",
+        "1 mark for showing this step or its equivalent — There are 891 − 800 = 91 empty seats."
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "For the AP 32, 29, 26, … which number of initial terms gives the greatest sum? Find that sum and explain.",
+      "solution": "The nth term is 35 − 3n. It is positive for n < 35/3, so the last positive term is a₁₁ = 2. Every later term is negative, so the sum peaks at 11 terms. The maximum is 11(32 + 2)/2 = 187.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The nth term is 35 − 3n.",
+        "1 mark for showing this step or its equivalent — It is positive for n < 35/3, so the last positive term is a₁₁ = 2.",
+        "1 mark for showing this step or its equivalent — Every later term is negative, so the sum peaks at 11 terms.",
+        "1 mark for showing this step or its equivalent — The maximum is 11(32 + 2)/2 = 187."
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "The sum of the first 8 terms of an AP is 124 and that of the first 16 terms is 440. Find a, d and the 25th term.",
+      "solution": "From 4(2a + 7d) = 124 get 2a + 7d = 31. From 8(2a + 15d) = 440 get 2a + 15d = 55. Subtraction gives d = 3, then a = 5. The 25th term is 5 + 24 × 3 = 77.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — From 4(2a + 7d) = 124 get 2a + 7d = 31.",
+        "1 mark for showing this step or its equivalent — From 8(2a + 15d) = 440 get 2a + 15d = 55.",
+        "1 mark for showing this step or its equivalent — Subtraction gives d = 3, then a = 5.",
+        "1 mark for showing this step or its equivalent — The 25th term is 5 + 24 × 3 = 77."
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "Two APs start at 11 and 71, with differences 5 and −1 respectively. At which common index are the terms equal? Find the term and the difference between their sums through that index.",
+      "solution": "Set 11 + 5(n − 1) = 71 − (n − 1). Thus 6(n − 1) = 60, giving n = 11 and common term 61. The sums are 11(11 + 61)/2 = 396 and 11(71 + 61)/2 = 726. The second exceeds the first by 726 − 396 = 330.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Set 11 + 5(n − 1) = 71 − (n − 1).",
+        "1 mark for showing this step or its equivalent — Thus 6(n − 1) = 60, giving n = 11 and common term 61.",
+        "1 mark for showing this step or its equivalent — The sums are 11(11 + 61)/2 = 396 and 11(71 + 61)/2 = 726.",
+        "1 mark for showing this step or its equivalent — The second exceeds the first by 726 − 396 = 330."
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "A stack has 25 bricks in the bottom row. Each higher row has two fewer bricks, ending with 3. Find the number of rows, total bricks and bricks left after removing the top four rows.",
+      "solution": "Solve 25 − 2(n − 1) = 3 to get n = 12. Total bricks = 12(25 + 3)/2 = 168. The four top rows have 3 + 5 + 7 + 9 = 24 bricks. There are 168 − 24 = 144 left.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Solve 25 − 2(n − 1) = 3 to get n = 12.",
+        "1 mark for showing this step or its equivalent — Total bricks = 12(25 + 3)/2 = 168.",
+        "1 mark for showing this step or its equivalent — The four top rows have 3 + 5 + 7 + 9 = 24 bricks.",
+        "1 mark for showing this step or its equivalent — There are 168 − 24 = 144 left."
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "Find the sum of all integers from 1 through 100 that are not multiples of 4.",
+      "solution": "All integers sum to 100 × 101/2 = 5050. The excluded sequence runs from 4 to 100 in 25 terms. Its sum is 25(4 + 100)/2 = 1300. Subtract to obtain 5050 − 1300 = 3750.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — All integers sum to 100 × 101/2 = 5050.",
+        "1 mark for showing this step or its equivalent — The excluded sequence runs from 4 to 100 in 25 terms.",
+        "1 mark for showing this step or its equivalent — Its sum is 25(4 + 100)/2 = 1300.",
+        "1 mark for showing this step or its equivalent — Subtract to obtain 5050 − 1300 = 3750."
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "If the pth term of an AP is q and the qth term is p for distinct positive integers p and q, prove that the (p + q)th term is zero.",
+      "solution": "Write a + (p − 1)d = q and a + (q − 1)d = p. Subtract to obtain (p − q)d = q − p. Since p ≠ q, d = −1 and a = p + q − 1. Hence a + (p + q − 1)d = 0.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — Write a + (p − 1)d = q and a + (q − 1)d = p.",
+        "1 mark for showing this step or its equivalent — Subtract to obtain (p − q)d = q − p.",
+        "1 mark for showing this step or its equivalent — Since p ≠ q, d = −1 and a = p + q − 1.",
+        "1 mark for showing this step or its equivalent — Hence a + (p + q − 1)d = 0."
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "A club saves ₹100 in week 1 and ₹20 more each following week. When does the cumulative total first reach at least ₹2,000? Justify with consecutive totals.",
+      "solution": "The weekly amounts have a = 100 and d = 20. The cumulative sum simplifies to Sₙ = 10n(n + 9). S₁₀ = ₹1,900 and S₁₁ = ₹2,200. All contributions are positive, so week 11 is the first to reach the target.",
+      "rubric": [
+        "1 mark for showing this step or its equivalent — The weekly amounts have a = 100 and d = 20.",
+        "1 mark for showing this step or its equivalent — The cumulative sum simplifies to Sₙ = 10n(n + 9).",
+        "1 mark for showing this step or its equivalent — S₁₀ = ₹1,900 and S₁₁ = ₹2,200.",
+        "1 mark for showing this step or its equivalent — All contributions are positive, so week 11 is the first to reach the target."
+      ]
+    }
+  ]
+}

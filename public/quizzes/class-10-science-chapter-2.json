@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which pH indicates an acidic solution at 25°C?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Below pH 7, hydrogen ions outnumber hydroxide ions at this temperature.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "Which ion makes an aqueous solution alkaline?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Na⁺"
+        },
+        {
+          "id": "B",
+          "text": "NO₃⁻"
+        },
+        {
+          "id": "C",
+          "text": "OH⁻"
+        },
+        {
+          "id": "D",
+          "text": "Cl⁻"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Alkaline solutions have an excess of hydroxide ions over hydrogen ions.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "What does blue litmus become in an acidic solution?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yellow"
+        },
+        {
+          "id": "B",
+          "text": "Green"
+        },
+        {
+          "id": "C",
+          "text": "Blue"
+        },
+        {
+          "id": "D",
+          "text": "Red"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Acid changes blue litmus to red.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "Which gas forms when an acid reacts with a carbonate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oxygen"
+        },
+        {
+          "id": "B",
+          "text": "Hydrogen"
+        },
+        {
+          "id": "C",
+          "text": "Carbon dioxide"
+        },
+        {
+          "id": "D",
+          "text": "Nitrogen"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Carbonate ions react with hydrogen ions to form water and carbon dioxide.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "Which compound is baking soda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "NaHCO₃"
+        },
+        {
+          "id": "B",
+          "text": "NaCl"
+        },
+        {
+          "id": "C",
+          "text": "CaCO₃"
+        },
+        {
+          "id": "D",
+          "text": "Na₂CO₃"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Baking soda is sodium hydrogen carbonate.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "What products form when HCl neutralises NaOH completely in equal molar amounts?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Na and Cl₂"
+        },
+        {
+          "id": "B",
+          "text": "Na₂O and HCl"
+        },
+        {
+          "id": "C",
+          "text": "NaCl and H₂"
+        },
+        {
+          "id": "D",
+          "text": "NaCl and H₂O"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "H⁺ and OH⁻ form water. The remaining ions constitute sodium chloride in solution.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "Why does dry HCl gas fail to change dry blue litmus under ideal dry conditions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Litmus reacts only with metals"
+        },
+        {
+          "id": "B",
+          "text": "HCl is a base"
+        },
+        {
+          "id": "C",
+          "text": "No water is available to form hydronium ions"
+        },
+        {
+          "id": "D",
+          "text": "Dry HCl is a salt"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Water accepts a proton from HCl to produce H₃O⁺.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "At 25°C a dilute acid of pH 3 is diluted further with pure water. Which pH is plausible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Dilution lowers the hydrogen ion concentration and moves pH towards 7 from below.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A salt has formula Na₂CO₃·10H₂O. How many water molecules correspond to three formula units?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Ten waters of crystallisation per formula unit give 3 × 10 = 30.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "For complete neutralisation, how many NaOH formula units are needed per H₂SO₄ molecule?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Both acidic hydrogen ions must be neutralised. H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O.",
+      "difficulty": "Hard"
+    }
+  ]
+}

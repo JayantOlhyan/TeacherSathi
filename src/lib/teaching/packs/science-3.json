@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Apply the reactivity series to decide whether a metal can displace another from its salt solution.",
+    "revision": [
+      "Most metals conduct heat and electricity well.",
+      "Metals tend to lose electrons to form positive ions.",
+      "Ionic compounds conduct when molten or dissolved because ions can move.",
+      "A more reactive metal can displace a less reactive metal from its aqueous salt solution."
+    ],
+    "misconception": "Shininess does not establish a metal’s position in the reactivity series.",
+    "activity": "Write Zn, Fe and Cu in decreasing order of reactivity. Draw a prediction grid with metals as rows and their sulfate solutions as columns. Mark only the possible displacements.",
+    "example": "Given Zn > Fe > Cu in reactivity, predict whether iron displaces copper or zinc from their respective sulfate solutions.",
+    "steps": [
+      "Locate Fe below Zn and above Cu in the order.",
+      "Iron can displace copper. The equation is Fe + CuSO₄ → FeSO₄ + Cu.",
+      "Iron is less reactive than zinc, so it cannot displace zinc from ZnSO₄."
+    ],
+    "exit": "Which of Cu and Zn can displace Fe from FeSO₄? Explain.",
+    "answer": "Zn can because it is above Fe in the reactivity series. Cu is below Fe."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "Define malleability and ductility using the shapes that can be formed.",
+      "solution": "Malleability allows a material to form thin sheets. Ductility allows it to be drawn into wires.",
+      "rubric": [
+        "Define sheet formation",
+        "Define wire formation"
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "Give a metal that is liquid at ordinary room temperature and a non-metal that is liquid under the same conditions.",
+      "solution": "Mercury is a liquid metal. Bromine is a liquid non-metal.",
+      "rubric": [
+        "Identify mercury",
+        "Identify bromine"
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "Why is a copper wire suitable for carrying current and its plastic covering suitable for insulation?",
+      "solution": "Copper conducts electricity well. Plastic is a poor electrical conductor and isolates the current-carrying core.",
+      "rubric": [
+        "Explain copper conductivity",
+        "Explain plastic insulation"
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "Give two examples showing that appearance alone cannot identify a metal.",
+      "solution": "Iodine is a lustrous non-metal. A metal such as iron may look dull because of a surface coating of corrosion products.",
+      "rubric": [
+        "Give lustrous non-metal",
+        "Explain dull metal surface"
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "What is meant by a sonorous material? Name a familiar application of this property.",
+      "solution": "A sonorous material produces a ringing sound when struck. Metal bells use this property.",
+      "rubric": [
+        "Define ringing property",
+        "Connect to bell or equivalent"
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "Why is graphite an exception to a common electrical property of non-metals?",
+      "solution": "Most non-metals conduct electricity poorly. Graphite has mobile electrons within its layers and can conduct current.",
+      "rubric": [
+        "State general trend",
+        "Identify graphite conductivity and reason"
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "An atom of magnesium has electron arrangement 2,8,2. Give the charge and electron arrangement of its common ion.",
+      "solution": "The atom loses two outer electrons to form Mg²⁺. The remaining arrangement is 2,8.",
+      "rubric": [
+        "Determine positive charge of two",
+        "Give ion arrangement"
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "A chlorine atom has electron arrangement 2,8,7. Explain how it forms a chloride ion.",
+      "solution": "It gains one electron to complete its outer shell. The resulting Cl⁻ ion has arrangement 2,8,8.",
+      "rubric": [
+        "Describe electron gain",
+        "Give charge and arrangement"
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "Distinguish a mineral from an ore.",
+      "solution": "A mineral is a naturally occurring substance in the Earth’s crust. An ore is a mineral or mineral-bearing material from which a useful metal can be extracted economically.",
+      "rubric": [
+        "Define mineral",
+        "Include economic extraction in ore definition"
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "What is gangue? Give one example associated with ores.",
+      "solution": "Gangue is unwanted earthy or rocky material accompanying the useful mineral. Sand is an example.",
+      "rubric": [
+        "Identify unwanted material",
+        "Give a valid example"
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "A material is shiny, brittle and electrically insulating. A pupil calls it a metal solely because it shines. Evaluate the conclusion using all three observations.",
+      "solution": "Lustre alone is insufficient because some non-metals shine. Brittleness differs from typical metal malleability. Poor conductivity also argues against an ordinary metal, so more evidence is needed.",
+      "rubric": [
+        "Challenge lustre criterion",
+        "Discuss brittleness",
+        "Interpret insulation and conclude"
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "Explain why aluminium is used for cooking vessels even though it is a reactive metal. Include heat transfer, shape and surface protection.",
+      "solution": "Aluminium conducts heat well and is malleable enough to form a vessel. Its thin, adherent oxide layer slows further corrosion.",
+      "rubric": [
+        "Connect heat conduction to cooking",
+        "Connect malleability to shaping",
+        "Explain protective oxide"
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "Show how electron transfer between sodium with arrangement 2,8,1 and chlorine with arrangement 2,8,7 leads to sodium chloride.",
+      "solution": "Sodium loses one electron and forms Na⁺ with arrangement 2,8. Chlorine gains that electron and forms Cl⁻ with arrangement 2,8,8. Opposite charges attract in a 1 to 1 ratio, giving NaCl.",
+      "rubric": [
+        "Describe sodium ion formation",
+        "Describe chloride formation",
+        "Explain attraction and formula"
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "Why does solid sodium chloride fail to conduct electricity while molten sodium chloride and its aqueous solution conduct?",
+      "solution": "In the solid, ions are fixed in the lattice. In the melt, ions can move through the liquid. In water, separated mobile ions carry charge through the solution.",
+      "rubric": [
+        "Explain fixed solid ions",
+        "Explain moving molten ions",
+        "Explain mobile dissolved ions"
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "Explain the high melting points of many ionic compounds using the structure of their solids.",
+      "solution": "Positive and negative ions occupy a regular lattice. Strong electrostatic attractions hold oppositely charged ions together. Considerable energy is needed to overcome enough of these attractions for melting.",
+      "rubric": [
+        "Describe ionic lattice",
+        "Identify attractive force",
+        "Connect energy to melting point"
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "Based on the order Zn above Fe above Cu, decide which of these metals can displace iron from iron(II) sulfate. Justify and give the equation.",
+      "solution": "Zinc lies above iron and can displace it. Copper lies below iron and cannot, while iron cannot displace itself in a net change. Zn + FeSO₄ → ZnSO₄ + Fe.",
+      "rubric": [
+        "Select zinc by reactivity",
+        "Exclude copper and iron",
+        "Write balanced equation"
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "Explain why gold can occur in its native state while sodium is normally found in compounds. Relate both observations to reactivity.",
+      "solution": "Gold is low in the reactivity series and resists many environmental reactions. Sodium readily loses an electron and reacts with common substances. Sodium therefore occurs naturally in compounds such as sodium chloride while gold can persist as an element.",
+      "rubric": [
+        "Explain low gold reactivity",
+        "Explain sodium reactivity",
+        "Link to natural occurrence"
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "Why does carbon reduction work for some metal oxides but not for aluminium oxide in ordinary school-level extraction models? Name the general alternative for aluminium.",
+      "solution": "Carbon can remove oxygen from oxides of less reactive metals such as zinc. Aluminium binds oxygen too strongly for ordinary carbon reduction. Aluminium is obtained by electrolytic reduction.",
+      "rubric": [
+        "Explain suitable oxide reduction",
+        "Explain aluminium oxide stability",
+        "Identify electrolysis"
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "What distinguishes galvanisation from painting iron? Explain why zinc can protect a small exposed patch.",
+      "solution": "Paint acts as a physical barrier. Galvanisation coats iron with zinc. Zinc is more reactive than iron and corrodes preferentially near a small break in the coating.",
+      "rubric": [
+        "Describe paint barrier",
+        "Identify zinc coating",
+        "Explain preferential zinc oxidation"
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "Brass and bronze are both copper alloys. Identify the usual second metal in each and explain why an alloy may be preferred to pure copper for a rigid fitting.",
+      "solution": "Brass commonly contains zinc and bronze commonly contains tin. The alloy can be harder than pure copper, so a fitting resists deformation better.",
+      "rubric": [
+        "Name zinc for brass",
+        "Name tin for bronze",
+        "Link hardness to fitting"
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "An element X has electron arrangement 2,8,2 and Y has arrangement 2,8,7. Predict the ions formed, derive the compound formula and explain its electrical behaviour in the molten state.",
+      "solution": "X loses two electrons to form X²⁺. Each Y gains one to form Y⁻. Two Y⁻ ions balance one X²⁺ ion, giving XY₂. In the molten state the ions can move and conduct current.",
+      "rubric": [
+        "Infer X²⁺",
+        "Infer Y⁻",
+        "Balance charges to form XY₂",
+        "Explain molten conductivity"
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "An aluminium ion is Al³⁺ and an oxide ion is O²⁻. Derive the formula of aluminium oxide, calculate the number of electrons transferred per formula unit in the ionic model and explain why AlO is unsuitable.",
+      "solution": "The smallest common charge magnitude is 6. Two aluminium ions give +6 and three oxide ions give −6, yielding Al₂O₃. The two Al atoms lose six electrons in total. AlO would have net charge +1 and would not be a neutral formula unit.",
+      "rubric": [
+        "Find common magnitude 6",
+        "Derive Al₂O₃",
+        "Count six transferred electrons",
+        "Reject AlO by net charge"
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "A metal P displaces Q from a solution of its salt. Q displaces R from its salt. Assume all three salts are suitable for displacement comparisons. Rank the metals, predict the outcome for R with a salt of P, and identify the electron donor when P displaces Q.",
+      "solution": "P is more reactive than Q. Q is more reactive than R, giving P above Q above R. R cannot displace the more reactive P. P donates electrons as its atoms become positive ions.",
+      "rubric": [
+        "Infer P above Q",
+        "Complete order using Q above R",
+        "Predict no reverse displacement",
+        "Identify donor and oxidation"
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "A metal oxide reacts with both hydrochloric acid and sodium hydroxide to form salts and water. Name this behaviour, give an example and illustrate both reactions with balanced equations using zinc oxide.",
+      "solution": "This is amphoteric behaviour. Zinc oxide is an example. ZnO + 2HCl → ZnCl₂ + H₂O. In the school sodium zincate representation, ZnO + 2NaOH → Na₂ZnO₂ + H₂O.",
+      "rubric": [
+        "Name amphoteric behaviour",
+        "Give correct oxide example",
+        "Balance reaction with acid",
+        "Balance reaction with alkali"
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "Two identical iron sheets have different coatings. One is painted and the other galvanised. Both coatings develop a small scratch reaching the metal. Compare their intact protection, predict the difference at the scratch and explain the role of relative reactivity.",
+      "solution": "Both intact layers limit contact with air and moisture. The paint offers no additional protection where iron is exposed. Zinc on the galvanised sheet can still protect a nearby scratch. Zinc loses electrons more readily than iron and is consumed preferentially.",
+      "rubric": [
+        "Explain common barrier",
+        "Discuss scratched paint",
+        "Predict zinc protection at scratch",
+        "Relate to electron loss and reactivity"
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "Compare the broad extraction principles for gold found free, zinc present as zinc oxide and aluminium present as aluminium oxide. Explain how reactivity guides the choice.",
+      "solution": "Native gold already exists as the metal and needs separation from impurities. Zinc oxide can be reduced by carbon. Aluminium oxide is very stable and needs electrolytic reduction in the usual industrial route. Increasing metal reactivity generally makes removal of oxygen by common reducing agents less feasible.",
+      "rubric": [
+        "Recognise separation for native gold",
+        "Identify carbon reduction for zinc",
+        "Identify electrolytic route for aluminium",
+        "Link feasibility to reactivity"
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "A textbook distinguishes roasting from calcination. Compare the common starting ores, the availability of air and the gas associated with each change. Why are both discussed before reduction?",
+      "solution": "Roasting commonly converts sulfide ores to oxides in excess air, releasing sulfur dioxide. Calcination commonly converts carbonates to oxides with limited or no air, releasing carbon dioxide. Both yield oxides that are often easier to reduce to the metal than the original ores.",
+      "rubric": [
+        "Distinguish sulfides and carbonates",
+        "Compare air availability",
+        "Match SO₂ and CO₂ correctly",
+        "Explain purpose of oxide formation"
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "A diagram of copper refining labels impure copper as the anode and pure copper as the cathode. Explain why the anode loses mass, why the cathode gains mass, how copper ions mediate the transfer and what anode mud represents.",
+      "solution": "At the anode, Cu → Cu²⁺ + 2e⁻, removing copper atoms from the metal. Copper ions in the electrolyte provide copper for deposition. At the cathode, Cu²⁺ + 2e⁻ → Cu, increasing its mass. Insoluble impurities that settle below the anode form anode mud.",
+      "rubric": [
+        "Explain anode oxidation",
+        "Describe copper ion role",
+        "Explain cathode reduction",
+        "Define anode mud"
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "A sample is hard, brittle, has a high melting point and conducts electricity only when molten. Decide whether it better fits a typical ionic solid or a typical metal. Account for its melting point and both conductivity results.",
+      "solution": "The sample better fits an ionic solid. Strong ion attractions account for the high melting point. The ions are fixed in the solid but mobile in the melt. A typical metal would conduct even as a solid through mobile electrons.",
+      "rubric": [
+        "Identify ionic solid",
+        "Explain high melting point",
+        "Contrast fixed and mobile ions",
+        "Compare solid metal conduction"
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "A designer proposes using pure gold for a frequently worn ring and a gold alloy for a fine electrical contact. Discuss the trade-off using softness, alloying, conductivity and the need for reliable surfaces.",
+      "solution": "Pure gold is soft and can lose its shape in daily wear. Alloying it with copper or silver can improve hardness for a ring. Pure gold conducts well, while alloying may reduce conductivity. Gold also resists corrosion, so a gold-rich contact surface can remain reliable. The alloy choice must balance wear and conduction.",
+      "rubric": [
+        "Explain soft gold problem",
+        "Explain hardening by alloying",
+        "Discuss conductivity trade-off",
+        "Connect corrosion resistance with contact reliability"
+      ]
+    }
+  ]
+}

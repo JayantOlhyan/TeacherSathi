@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-labelledby="title desc">
+<title id="title">Area and arc length of a quarter circle</title>
+<desc id="desc">A 90-degree sector of a circle of radius 14 cm has area 49π square centimetres and arc length 7π centimetres.</desc>
+<rect width="900" height="420" fill="#fff"/>
+<g fill="#0b493d" stroke="#0b493d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" font-family="Arial, sans-serif">
+<text stroke="none" x="450" y="43" text-anchor="middle" font-size="30" font-weight="700">Area and arc length of a quarter circle</text>
+<path d="M35 62 H865" fill="none"/>
+<circle cx="230" cy="208" r="123" fill="white"/><path d="M230 208 V85 A123 123 0 0 1 353 208 Z" fill="#d6f1df"/><path d="M230 188 H250 V208" fill="none"/><text stroke="none" x="208" y="230" text-anchor="middle" font-size="23" font-weight="400">O</text><text stroke="none" x="280" y="167" text-anchor="middle" font-size="21" font-weight="700">90°</text><text stroke="none" x="295" y="238" text-anchor="middle" font-size="20" font-weight="400">14 cm</text><text stroke="none" x="209" y="83" text-anchor="middle" font-size="19" font-weight="400">A</text><text stroke="none" x="374" y="213" text-anchor="middle" font-size="20" font-weight="400">B</text><text stroke="none" x="521" y="108" text-anchor="start" font-size="25" font-weight="700">90° / 360° = 1/4</text><text stroke="none" x="521" y="153" text-anchor="start" font-size="22" font-weight="700">Sector area</text><text stroke="none" x="521" y="194" text-anchor="start" font-size="23" font-weight="400">π × 14² / 4 = 49π cm²</text><text stroke="none" x="521" y="249" text-anchor="start" font-size="22" font-weight="700">Arc length AB</text><text stroke="none" x="521" y="292" text-anchor="start" font-size="23" font-weight="400">2π × 14 / 4 = 7π cm</text>
+<rect x="24" y="354" width="852" height="54" rx="10" stroke="none" fill="#d6f1df"/>
+<text stroke="none" x="450" y="389" text-anchor="middle" font-size="23" font-weight="700">The shaded sector covers one quarter of the circle.</text>
+</g>
+</svg>

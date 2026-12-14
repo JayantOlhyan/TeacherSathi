@@ -1,0 +1,353 @@
+{
+  "lesson": {
+    "objective": "Distinguish sector and segment areas and calculate arc lengths.",
+    "revision": [
+      "Circumference = 2πr and area = πr².",
+      "Arc length = (θ/360°) × 2πr.",
+      "Sector area = (θ/360°) × πr².",
+      "Minor segment area = minor sector area minus the triangle formed by the two radii and chord."
+    ],
+    "misconception": "A sector perimeter includes both radii as well as the arc.",
+    "activity": "Cut a paper circle into four equal sectors. Trace the curved edge of one piece, draw its chord and shade the region between chord and arc.",
+    "example": "A chord subtends 90° at the centre of a circle of radius 10 cm. Find the minor segment area.",
+    "steps": [
+      "The sector occupies a quarter of the circle, giving 25π cm².",
+      "The radii form perpendicular legs, so the triangle area is 10 × 10/2 = 50 cm².",
+      "Subtract to obtain (25π − 50) cm²."
+    ],
+    "exit": "Find the perimeter of a 90° sector of radius 6 cm.",
+    "answer": "A quarter of 12π is 3π. Adding both radii gives (12 + 3π) cm."
+  },
+  "questions": [
+    {
+      "id": "1",
+      "marks": 2,
+      "question": "A circular garden has diameter 28 m. Find its area in terms of π.",
+      "solution": "The radius is 28/2 = 14 m. Area = π × 14² = 196π m².",
+      "rubric": [
+        "The radius is 28/2 = 14 m.",
+        "Area = π × 14² = 196π m²."
+      ]
+    },
+    {
+      "id": "2",
+      "marks": 2,
+      "question": "The circumference of a disc is 30π cm. Find its area.",
+      "solution": "2πr = 30π gives r = 15 cm. Area = π × 15² = 225π cm².",
+      "rubric": [
+        "2πr = 30π gives r = 15 cm.",
+        "Area = π × 15² = 225π cm²."
+      ]
+    },
+    {
+      "id": "3",
+      "marks": 2,
+      "question": "Find the arc length of a 72° sector of radius 10 cm.",
+      "solution": "The arc is 72/360 = 1/5 of the circumference. Length = 20π/5 = 4π cm.",
+      "rubric": [
+        "The arc is 72/360 = 1/5 of the circumference.",
+        "Length = 20π/5 = 4π cm."
+      ]
+    },
+    {
+      "id": "4",
+      "marks": 2,
+      "question": "A sector of radius 18 cm has angle 40°. Find its area.",
+      "solution": "The sector occupies 40/360 = 1/9 of the disc. Area = 324π/9 = 36π cm².",
+      "rubric": [
+        "The sector occupies 40/360 = 1/9 of the disc.",
+        "Area = 324π/9 = 36π cm²."
+      ]
+    },
+    {
+      "id": "5",
+      "marks": 2,
+      "question": "Find the complete perimeter of a semicircle of diameter 16 cm.",
+      "solution": "The curved edge measures 16π/2 = 8π cm. Adding the diameter gives (8π + 16) cm.",
+      "rubric": [
+        "The curved edge measures 16π/2 = 8π cm.",
+        "Adding the diameter gives (8π + 16) cm."
+      ]
+    },
+    {
+      "id": "6",
+      "marks": 2,
+      "question": "A circular badge has area 49π cm². Find the length of its rim.",
+      "solution": "Its radius is √49 = 7 cm. Rim length = 2π × 7 = 14π cm.",
+      "rubric": [
+        "Its radius is √49 = 7 cm.",
+        "Rim length = 2π × 7 = 14π cm."
+      ]
+    },
+    {
+      "id": "7",
+      "marks": 2,
+      "question": "A sprinkler waters a 90° sector of radius 12 m. Find the watered area.",
+      "solution": "A 90° sector is one quarter of a disc. Area = 144π/4 = 36π m².",
+      "rubric": [
+        "A 90° sector is one quarter of a disc.",
+        "Area = 144π/4 = 36π m²."
+      ]
+    },
+    {
+      "id": "8",
+      "marks": 2,
+      "question": "A disc is cut into 12 equal sectors. Find each central angle and the arc length of each piece if the radius is 6 cm.",
+      "solution": "Each angle is 360°/12 = 30°. Each arc is 12π/12 = π cm.",
+      "rubric": [
+        "Each angle is 360°/12 = 30°.",
+        "Each arc is 12π/12 = π cm."
+      ]
+    },
+    {
+      "id": "9",
+      "marks": 2,
+      "question": "A circle is inscribed in a square of side 8 cm. Find the area inside the square but outside the circle.",
+      "solution": "The circle has radius 4 cm and area 16π cm². The remaining area is (64 − 16π) cm².",
+      "rubric": [
+        "The circle has radius 4 cm and area 16π cm².",
+        "The remaining area is (64 − 16π) cm²."
+      ]
+    },
+    {
+      "id": "10",
+      "marks": 2,
+      "question": "A circular ring has inner radius 6 cm and outer radius 10 cm. Find its area.",
+      "solution": "Subtract the inner area from the outer to obtain π(10² − 6²). The ring has area 64π cm².",
+      "rubric": [
+        "Subtract the inner area from the outer to obtain π(10² − 6²).",
+        "The ring has area 64π cm²."
+      ]
+    },
+    {
+      "id": "11",
+      "marks": 3,
+      "question": "The area of a sector of radius 15 cm is 75π cm². Find its angle and arc length.",
+      "solution": "The sector occupies 75π/(225π) = 1/3 of the disc. The angle is 360°/3 = 120°. Arc length = 30π/3 = 10π cm.",
+      "rubric": [
+        "The sector occupies 75π/(225π) = 1/3 of the disc.",
+        "The angle is 360°/3 = 120°.",
+        "Arc length = 30π/3 = 10π cm."
+      ]
+    },
+    {
+      "id": "12",
+      "marks": 3,
+      "question": "An arc 6π cm long subtends 135° at the centre. Find the radius and sector area.",
+      "solution": "The arc fraction is 135/360 = 3/8. Thus 3 × 2πr/8 = 6π gives r = 8 cm. Area = 3 × 64π/8 = 24π cm².",
+      "rubric": [
+        "The arc fraction is 135/360 = 3/8.",
+        "Thus 3 × 2πr/8 = 6π gives r = 8 cm.",
+        "Area = 3 × 64π/8 = 24π cm²."
+      ]
+    },
+    {
+      "id": "13",
+      "marks": 3,
+      "question": "A 60° sector of radius 21 cm is cut from paper. Find the length of ribbon needed to border its entire edge. Use π = 22/7.",
+      "solution": "The curved edge is one sixth of the circumference. Arc length = 2 × (22/7) × 21/6 = 22 cm. Ribbon length = 22 + 42 = 64 cm.",
+      "rubric": [
+        "The curved edge is one sixth of the circumference.",
+        "Arc length = 2 × (22/7) × 21/6 = 22 cm.",
+        "Ribbon length = 22 + 42 = 64 cm."
+      ]
+    },
+    {
+      "id": "14",
+      "marks": 3,
+      "question": "A chord subtends 90° at the centre of a circle of radius 8 cm. Find the area of the minor segment.",
+      "solution": "The sector area is 64π/4 = 16π cm². The right triangle has area 8 × 8/2 = 32 cm². The segment area is (16π − 32) cm².",
+      "rubric": [
+        "The sector area is 64π/4 = 16π cm².",
+        "The right triangle has area 8 × 8/2 = 32 cm².",
+        "The segment area is (16π − 32) cm²."
+      ]
+    },
+    {
+      "id": "15",
+      "marks": 3,
+      "question": "A goat tied at a corner inside a 15 m by 10 m rectangular field has an 8 m rope. Find the area it cannot reach. Ignore obstacles.",
+      "solution": "The rope is shorter than both sides, so the reachable region is a quadrant. Its area is 64π/4 = 16π m². The unreachable area is (150 − 16π) m².",
+      "rubric": [
+        "The rope is shorter than both sides, so the reachable region is a quadrant.",
+        "Its area is 64π/4 = 16π m².",
+        "The unreachable area is (150 − 16π) m²."
+      ]
+    },
+    {
+      "id": "16",
+      "marks": 3,
+      "question": "A bicycle wheel of diameter 70 cm rolls without slipping over 1.1 km. How many complete turns does it make? Use π = 22/7.",
+      "solution": "One turn covers (22/7) × 70 = 220 cm. The distance is 110000 cm. The wheel makes 110000/220 = 500 turns.",
+      "rubric": [
+        "One turn covers (22/7) × 70 = 220 cm.",
+        "The distance is 110000 cm.",
+        "The wheel makes 110000/220 = 500 turns."
+      ]
+    },
+    {
+      "id": "17",
+      "marks": 3,
+      "question": "A square is inscribed in a circle of radius 5 cm. Find the area of the disc outside the square.",
+      "solution": "The diagonal is the diameter, 10 cm. The square has area 10²/2 = 50 cm². The required area is (25π − 50) cm².",
+      "rubric": [
+        "The diagonal is the diameter, 10 cm.",
+        "The square has area 10²/2 = 50 cm².",
+        "The required area is (25π − 50) cm²."
+      ]
+    },
+    {
+      "id": "18",
+      "marks": 3,
+      "question": "A minute hand is 14 cm long. Find the arc traced by its tip and the area swept in 25 minutes.",
+      "solution": "The fraction of a turn is 25/60 = 5/12. Arc length = 28π × 5/12 = 35π/3 cm. Area = 196π × 5/12 = 245π/3 cm².",
+      "rubric": [
+        "The fraction of a turn is 25/60 = 5/12.",
+        "Arc length = 28π × 5/12 = 35π/3 cm.",
+        "Area = 196π × 5/12 = 245π/3 cm²."
+      ]
+    },
+    {
+      "id": "19",
+      "marks": 3,
+      "question": "A circular track has inner radius 35 m and width 7 m. Find its paving cost at ₹20 per m². Use π = 22/7.",
+      "solution": "The outer radius is 42 m. Area = (22/7)(42² − 35²) = 1694 m². The cost is 1694 × 20 = ₹33,880.",
+      "rubric": [
+        "The outer radius is 42 m.",
+        "Area = (22/7)(42² − 35²) = 1694 m².",
+        "The cost is 1694 × 20 = ₹33,880."
+      ]
+    },
+    {
+      "id": "20",
+      "marks": 3,
+      "question": "A circular sheet of radius 9 cm has a 120° sector removed. Find the perimeter of the remaining piece.",
+      "solution": "The remaining angle is 240°, or two thirds of a turn. The remaining arc measures 18π × 2/3 = 12π cm. Both cut edges add 18 cm, giving (12π + 18) cm.",
+      "rubric": [
+        "The remaining angle is 240°, or two thirds of a turn.",
+        "The remaining arc measures 18π × 2/3 = 12π cm.",
+        "Both cut edges add 18 cm, giving (12π + 18) cm."
+      ]
+    },
+    {
+      "id": "21",
+      "marks": 4,
+      "question": "A chord of a circle of radius 10 cm subtends 60° at the centre. Find the areas of the minor and major segments.",
+      "solution": "The sector area is 100π/6 = 50π/3 cm². The radii and chord form an equilateral triangle of area 25√3 cm². The minor segment has area (50π/3 − 25√3) cm². Subtracting from 100π gives the major segment area (250π/3 + 25√3) cm².",
+      "rubric": [
+        "The sector area is 100π/6 = 50π/3 cm².",
+        "The radii and chord form an equilateral triangle of area 25√3 cm².",
+        "The minor segment has area (50π/3 − 25√3) cm².",
+        "Subtracting from 100π gives the major segment area (250π/3 + 25√3) cm²."
+      ]
+    },
+    {
+      "id": "22",
+      "marks": 4,
+      "question": "A sector has perimeter (20 + 5π) cm and radius 10 cm. Find its central angle and area.",
+      "solution": "The straight edges total 20 cm, leaving arc length 5π cm. The arc fraction is 5π/(20π) = 1/4. The angle is 90°. The sector area is 100π/4 = 25π cm².",
+      "rubric": [
+        "The straight edges total 20 cm, leaving arc length 5π cm.",
+        "The arc fraction is 5π/(20π) = 1/4.",
+        "The angle is 90°.",
+        "The sector area is 100π/4 = 25π cm²."
+      ]
+    },
+    {
+      "id": "23",
+      "marks": 4,
+      "question": "A 120° sector and a semicircle have equal areas. The sector radius is 12 cm. Find the semicircle radius and its complete perimeter.",
+      "solution": "Sector area = 144π/3 = 48π cm². For the semicircle, πr²/2 = 48π, so r² = 96 cm². The radius is 4√6 cm. The perimeter is 4√6(π + 2) cm.",
+      "rubric": [
+        "Sector area = 144π/3 = 48π cm².",
+        "For the semicircle, πr²/2 = 48π, so r² = 96 cm².",
+        "The radius is 4√6 cm.",
+        "The perimeter is 4√6(π + 2) cm."
+      ]
+    },
+    {
+      "id": "24",
+      "marks": 4,
+      "question": "A stadium consists of a 70 m by 28 m rectangle with a semicircle attached externally to each shorter end. Find its area and outer perimeter. Use π = 22/7.",
+      "solution": "The two semicircles form a disc of radius 14 m. The curved parts have total area 616 m², so total area = 1960 + 616 = 2576 m². The curved boundary measures 2 × (22/7) × 14 = 88 m. The perimeter is 140 + 88 = 228 m.",
+      "rubric": [
+        "The two semicircles form a disc of radius 14 m.",
+        "The curved parts have total area 616 m², so total area = 1960 + 616 = 2576 m².",
+        "The curved boundary measures 2 × (22/7) × 14 = 88 m.",
+        "The perimeter is 140 + 88 = 228 m."
+      ]
+    },
+    {
+      "id": "25",
+      "marks": 4,
+      "question": "Four quadrants of radius 6 cm are drawn inside a square of side 12 cm, one at each corner. Find the area and perimeter of the uncovered central region.",
+      "solution": "The four quadrants together have area 36π cm². The central area is (144 − 36π) cm². Each bounding arc measures 2π × 6/4 = 3π cm. Four such arcs give perimeter 12π cm.",
+      "rubric": [
+        "The four quadrants together have area 36π cm².",
+        "The central area is (144 − 36π) cm².",
+        "Each bounding arc measures 2π × 6/4 = 3π cm.",
+        "Four such arcs give perimeter 12π cm."
+      ]
+    },
+    {
+      "id": "26",
+      "marks": 4,
+      "question": "A circular wire of radius 14 cm is reshaped into a square. Find the change in enclosed area and state whether it increases or decreases. Use π = 22/7.",
+      "solution": "Wire length = 2 × (22/7) × 14 = 88 cm. The square has side 22 cm and area 484 cm². The original area is (22/7) × 196 = 616 cm². The area decreases by 616 − 484 = 132 cm².",
+      "rubric": [
+        "Wire length = 2 × (22/7) × 14 = 88 cm.",
+        "The square has side 22 cm and area 484 cm².",
+        "The original area is (22/7) × 196 = 616 cm².",
+        "The area decreases by 616 − 484 = 132 cm²."
+      ]
+    },
+    {
+      "id": "27",
+      "marks": 4,
+      "question": "A 90° sector is cut from an annulus of outer radius 14 cm and inner radius 7 cm. Find the area and full perimeter of the cut piece. Use π = 22/7.",
+      "solution": "The area is (22/7)(196 − 49)/4 = 115.5 cm². The two arcs measure 22 cm and 11 cm. The two radial edges each measure 7 cm. Total perimeter = 22 + 11 + 14 = 47 cm.",
+      "rubric": [
+        "The area is (22/7)(196 − 49)/4 = 115.5 cm².",
+        "The two arcs measure 22 cm and 11 cm.",
+        "The two radial edges each measure 7 cm.",
+        "Total perimeter = 22 + 11 + 14 = 47 cm."
+      ]
+    },
+    {
+      "id": "28",
+      "marks": 4,
+      "question": "A chord of length 12 cm is drawn in a circle of radius 6√2 cm. Find the smaller central angle and the minor segment area.",
+      "solution": "For the triangle formed with the centre, 12² = (6√2)² + (6√2)². By the converse of Pythagoras, the angle at the centre is 90°. The sector area is 72π/4 = 18π cm² and the triangle area is 72/2 = 36 cm². The minor segment area is (18π − 36) cm².",
+      "rubric": [
+        "For the triangle formed with the centre, 12² = (6√2)² + (6√2)².",
+        "By the converse of Pythagoras, the angle at the centre is 90°.",
+        "The sector area is 72π/4 = 18π cm² and the triangle area is 72/2 = 36 cm².",
+        "The minor segment area is (18π − 36) cm²."
+      ]
+    },
+    {
+      "id": "29",
+      "marks": 4,
+      "question": "A sector of area 32π cm² has arc length 8π cm. Derive the relation between its area, radius and arc length, then find its radius and angle.",
+      "solution": "For fraction f of a turn, area A = fπr² and arc length L = 2fπr. Dividing yields A/L = r/2, so A = rL/2. The radius is 2 × 32π/(8π) = 8 cm. The arc is 8π/(16π) = 1/2 of a turn, so the angle is 180°.",
+      "rubric": [
+        "For fraction f of a turn, area A = fπr² and arc length L = 2fπr.",
+        "Dividing yields A/L = r/2, so A = rL/2.",
+        "The radius is 2 × 32π/(8π) = 8 cm.",
+        "The arc is 8π/(16π) = 1/2 of a turn, so the angle is 180°."
+      ]
+    },
+    {
+      "id": "30",
+      "marks": 4,
+      "question": "A square lawn of side 28 m has a semicircular flower bed drawn inward on each of two opposite sides as diameters. Find the remaining lawn area and the total length around the two beds, including their diameters. Use π = 22/7.",
+      "solution": "The radii are 14 m and the beds touch only at the square’s centre. Their combined area is (22/7) × 14² = 616 m². Remaining area = 784 − 616 = 168 m². The two arcs and diameters total 88 + 56 = 144 m.",
+      "rubric": [
+        "The radii are 14 m and the beds touch only at the square’s centre.",
+        "Their combined area is (22/7) × 14² = 616 m².",
+        "Remaining area = 784 − 616 = 168 m².",
+        "The two arcs and diameters total 88 + 56 = 144 m."
+      ]
+    }
+  ]
+}

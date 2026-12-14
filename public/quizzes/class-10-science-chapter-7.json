@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which flower structure produces pollen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sepal"
+        },
+        {
+          "id": "B",
+          "text": "Stigma"
+        },
+        {
+          "id": "C",
+          "text": "Anther"
+        },
+        {
+          "id": "D",
+          "text": "Ovary"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Pollen grains form in the anther of the stamen.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "2",
+      "question": "What is the fusion of two gametes called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Germination"
+        },
+        {
+          "id": "B",
+          "text": "Pollination"
+        },
+        {
+          "id": "C",
+          "text": "Fertilisation"
+        },
+        {
+          "id": "D",
+          "text": "Menstruation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Gametes fuse to form a zygote.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "3",
+      "question": "Which organism commonly reproduces by binary fission?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rose"
+        },
+        {
+          "id": "B",
+          "text": "Amoeba"
+        },
+        {
+          "id": "C",
+          "text": "Hydra"
+        },
+        {
+          "id": "D",
+          "text": "Human"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "An amoeba divides into two daughter individuals.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "4",
+      "question": "In a typical flowering plant, which structures develop into seeds after fertilisation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anthers"
+        },
+        {
+          "id": "B",
+          "text": "Petals"
+        },
+        {
+          "id": "C",
+          "text": "Stigmas"
+        },
+        {
+          "id": "D",
+          "text": "Ovules"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Fertilised ovules become seeds while the ovary typically becomes the fruit.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "5",
+      "question": "How does pollination differ from fertilisation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It produces a zygote directly"
+        },
+        {
+          "id": "B",
+          "text": "It begins seed germination"
+        },
+        {
+          "id": "C",
+          "text": "It transfers pollen to a stigma"
+        },
+        {
+          "id": "D",
+          "text": "It fuses the gamete nuclei"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Pollination transfers pollen before the male gamete can reach the egg.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "6",
+      "question": "Where does fertilisation normally occur in humans?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oviduct"
+        },
+        {
+          "id": "B",
+          "text": "Uterine lining"
+        },
+        {
+          "id": "C",
+          "text": "Cervix"
+        },
+        {
+          "id": "D",
+          "text": "Ovary"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The sperm and egg usually meet in the oviduct before implantation in the uterus.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "7",
+      "question": "What allows exchange of nutrients and wastes between a developing human embryo and its mother?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cervix"
+        },
+        {
+          "id": "B",
+          "text": "Oviduct"
+        },
+        {
+          "id": "C",
+          "text": "Ovary"
+        },
+        {
+          "id": "D",
+          "text": "Placenta"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The placenta provides a large exchange surface between the two blood supplies.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "8",
+      "question": "Why do offspring from sexual reproduction usually vary more than those from asexual reproduction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only sexual reproduction copies DNA"
+        },
+        {
+          "id": "B",
+          "text": "DNA is absent in asexual reproduction"
+        },
+        {
+          "id": "C",
+          "text": "All gametes have identical genetic information"
+        },
+        {
+          "id": "D",
+          "text": "Gametes combine different sets of inherited information"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Genetic contributions from two gametes create new combinations of traits.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "9",
+      "question": "A plant has 24 chromosomes in each ordinary body cell. How many are expected in a gamete and in the resulting zygote after normal fertilisation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 and 48"
+        },
+        {
+          "id": "B",
+          "text": "12 and 24"
+        },
+        {
+          "id": "C",
+          "text": "24 and 12"
+        },
+        {
+          "id": "D",
+          "text": "12 and 12"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Gametes have half the usual number. Fusion restores the full count.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "10",
+      "question": "Pollen reaches a compatible stigma but no pollen tube reaches an ovule. Which step fails directly in normal sexual reproduction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delivery of male gametes to the egg"
+        },
+        {
+          "id": "B",
+          "text": "Formation of pollen in the anther"
+        },
+        {
+          "id": "C",
+          "text": "Formation of petals"
+        },
+        {
+          "id": "D",
+          "text": "Transfer of pollen to the stigma"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The pollen tube carries the male gametes towards the embryo sac inside the ovule.",
+      "difficulty": "Hard"
+    }
+  ]
+}

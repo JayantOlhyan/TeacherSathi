@@ -26,25 +26,27 @@ export default function QuickQuizPage() {
     if (typeof window !== "undefined" && grade && subject && chapter) {
       const cleanSubject = subject.charAt(0).toUpperCase() + subject.slice(1);
       const cleanChapter = chapter.replace("chapter-", "");
-      localStorage.setItem("last_sathi_view", window.location.pathname);
-      localStorage.setItem("last_sathi_view_title", `AI Quiz - ${cleanSubject} (Ch. ${cleanChapter})`);
-      
-      const fetchQuiz = async () => {
-        try {
-          const filename = `${grade}-${subject}-${chapter}.json`.toLowerCase();
-          const response = await fetch(`/quizzes/${filename}`);
-          if (response.ok) {
-            const data = await response.json();
-            setQuizData(data);
-          }
-        } catch (error) {
-          console.error("Failed to load quiz", error);
-        } finally {
-          setLoading(false);
-        }
-      };
-      
-      fetchQuiz();
+      try {
+        localStorage.setItem("last_sathi_view", window.location.pathname);
+        localStorage.setItem("last_sathi_view_title", `Quiz - ${cleanSubject} (Ch. ${cleanChapter})`);
+      } catch { /* Storage can be unavailable on shared devices. */ }
+      const controller = new AbortController();
+      setQuizData(null);
+      setLoading(true);
+      setCurrentQuestionIndex(0);
+      setSelectedAnswerId(null);
+      setIsAnswerRevealed(false);
+      setScore(0);
+      setIncorrect(0);
+      const filename = `${grade}-${subject}-${chapter}.json`.toLowerCase();
+      fetch(`/quizzes/${encodeURIComponent(filename)}`, {signal: controller.signal})
+        .then(res => res.ok ? res.json() : null)
+        .then(data => {
+          if (!controller.signal.aborted && Array.isArray(data?.questions)) setQuizData(data);
+        })
+        .catch(() => { if (!controller.signal.aborted) setQuizData(null); })
+        .finally(() => { if (!controller.signal.aborted) setLoading(false); });
+      return () => controller.abort();
     }
   }, [grade, subject, chapter]);
 
@@ -67,7 +69,7 @@ export default function QuickQuizPage() {
   };
 
   const handleNextQuestion = () => {
-    if (quizData && currentQuestionIndex < quizData.questions.length - 1) {
+    if (isAnswerRevealed && quizData && currentQuestionIndex < quizData.questions.length - 1) {
       setCurrentQuestionIndex(prev => prev + 1);
       setSelectedAnswerId(null);
       setIsAnswerRevealed(false);
@@ -100,7 +102,7 @@ export default function QuickQuizPage() {
   }
 
   const currentQuestion = quizData.questions[currentQuestionIndex];
-  const progressPercent = Math.round(((currentQuestionIndex) / quizData.questions.length) * 100);
+  const progressPercent = Math.round(((currentQuestionIndex + Number(isAnswerRevealed)) / quizData.questions.length) * 100);
   const isFinished = isAnswerRevealed && currentQuestionIndex === quizData.questions.length - 1;
 
   return (
@@ -185,9 +187,9 @@ export default function QuickQuizPage() {
 
               return (
                 <div key={option.id}>
-                  <div 
+                  <button type="button" disabled={isAnswerRevealed}
                     onClick={() => handleOptionClick(option.id)}
-                    className={`flex items-center gap-4 p-4 rounded-2xl cursor-pointer transition-colors ${containerClass}`}
+                    className={`relative w-full text-left flex items-center gap-4 p-4 rounded-2xl cursor-pointer transition-colors ${containerClass}`}
                   >
                     {isAnswerRevealed && isCorrect && (
                       <div className="absolute right-0 top-0 w-32 h-32 bg-[url('https://cdn-icons-png.flaticon.com/512/3253/3253018.png')] bg-contain bg-no-repeat bg-right opacity-20 pointer-events-none"></div>
@@ -198,7 +200,7 @@ export default function QuickQuizPage() {
                     <div className={`font-medium text-lg relative z-10 ${textClass}`}>
                       {option.text}
                     </div>
-                  </div>
+                  </button>
                   
                   {isAnswerRevealed && isSelected && !isCorrect && (
                     <div className="text-danger font-medium text-sm flex items-center gap-1 mt-2 ml-2">
@@ -215,20 +217,20 @@ export default function QuickQuizPage() {
             })}
           </div>
 
-          <div className={`flex flex-col sm:flex-row sm:items-center justify-between gap-6 pt-6 border-t border-white/10 transition-opacity duration-300 ${isAnswerRevealed ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}>
+          <div aria-hidden={!isAnswerRevealed} className={`flex flex-col sm:flex-row sm:items-center justify-between gap-6 pt-6 border-t border-white/10 transition-opacity duration-300 ${isAnswerRevealed ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}>
             <p className="text-[#B9C7B6] text-sm flex-1 leading-relaxed">
               {currentQuestion.explanation}
             </p>
             {isFinished ? (
               <Button 
-                onClick={handleQuit}
+                onClick={() => router.push(`/content/${grade}/${subject}/${chapter}`)}
                 className="bg-[#16A34A] hover:bg-[#128A3E] text-white px-6 py-4 rounded-xl text-lg font-bold shrink-0 flex items-center gap-2 shadow-brand"
               >
                 Finish Quiz <Check className="w-5 h-5" />
               </Button>
             ) : (
               <Button 
-                onClick={handleNextQuestion}
+                disabled={!isAnswerRevealed} onClick={handleNextQuestion}
                 className="bg-[#16A34A] hover:bg-[#128A3E] text-white px-6 py-4 rounded-xl text-lg font-bold shrink-0 flex items-center gap-2 shadow-brand"
               >
                 Next Question <ArrowRight className="w-5 h-5" />
