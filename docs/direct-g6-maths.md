@@ -129,3 +129,18 @@ Read all quiz options, keys and explanations, A01–C10 solutions, marking crite
 - **q11–q20** · ±7, −4 with zero for equal magnitudes, +8 and −6, depth 18 m, 14 points, zero, floor +1, >/>/< with −12 < −4, distance 13 and change −3, and 32 − 28 = 4.
 - **q21–q30** · Corrected value versus magnitude, temperature span 18°C with noon +2 and −5, replaced misleading BCE and launch analogies with four signed contexts, −1 needs six, ₹8,200 less ₹5,500 leaves ₹2,700, token totals −5/+2/+6, depth 660 m versus 1,040 m travelled, −3°C up one, minimum −12 with eight more needed, score 160 qualifies by ten. Fixed false signed sums in q25 and q30.
 - **Scope** · 26 supplemental records including notation fixes and one written rubric changed. Hindi checked against English. Both test suites passed 374 checks. The ten chapters together cover 700 distinct question records. Applications and enrichment noted above are not verbatim textbook exercises.
+
+## Hindi translation follow-up
+
+All 300 supplemental Hindi questions and answers (chapters 1–10, q1–q30 each) and shared key points were screened for numeric, notation, script and terminology differences. I read flagged examples alongside English, distinguishing spelled-out numbers and extra working from changed mathematical conditions. I checked chapter titles in the Hindi edition of Ganita Prakash and consulted [perimeter and area](https://ncert.nic.in/textbook/pdf/fhgp106.pdf) and [fractions](https://ncert.nic.in/textbook/pdf/fhgp107.pdf) for terminology.
+
+I supplied missing Hindi marking guidance in 5 q10, q21, q23, 6 q25 and 7 q4, q7, q21, q26–q29. I made the construction close in 8 q26 and clarified symmetry in 9 q1, q14, q23, q25. For example, a non-square rectangle has two diagonals, neither of which is an axis of symmetry. The Hindi syllabus summary for fractions was also revised.
+
+This second pass combined automated comparisons with targeted reading. The chapter quiz and teaching pack supplied no separate Hindi options or explanations.
+
+I then reread all 300 Hindi questions and answers individually, checking the English wording when a condition was ambiguous. Changes beyond the first screening were as follows.
+
+- Chapters 1–3. I clarified the count per drawing and what to count on each flower (1 q17, q23), the clock hands and adjacent cardinal directions (2 q10, q28), and the difference of three books (3 q16).
+- Chapters 4–6. I corrected units and combined category wording (4 q17, q28), separate bell intervals and complete traffic cycles (5 q19, q24), and the distinction between fully and partially covered grid squares (6 q21). The last correction prevents double counting.
+- Chapters 7–8. I clarified who used the water, which wire was first and which fractions were improper (7 q24, q25, q30). I clarified the starting point, concentric circles, set squares, equal compass radii and chords in [geometric construction](https://ncert.nic.in/textbook/pdf/fhgp108.pdf) (8 q3, q5, q9, q11, q23).
+- Chapters 9–10. I distinguished line and rotational symmetry, the line through a diameter, grid reflections and odd/even side counts (9 q12, q13, q16, q21). I revised equal spacing, additive inverses, signed sums and the probe's starting position (10 q3, q13, q20, q21, q27). Its depth is 660 m and its total travel is 1,040 m.

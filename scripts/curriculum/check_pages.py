@@ -40,6 +40,9 @@ def run(port):
                     if entry.endswith(".xml"):
                         ElementTree.fromstring(archive.read(entry))
             pack = json.loads((folder / "packs" / (name + ".json")).read_text())
+            classroom = json.loads(get(f"api/teaching/{subject}/{chapter}?grade={grade}&format=classroom"))
+            if classroom["lesson"] != pack["lesson"]:
+                raise ValueError("wrong classroom lesson")
             path = "content/" + route
             for language in ("", "hi/"):
                 video = videos[route]

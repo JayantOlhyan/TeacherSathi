@@ -51,7 +51,7 @@
       "question": "Find a quadratic polynomial, the sum and product of whose zeroes are -3 and 2, respectively.",
       "questionHi": "एक द्विघात बहुपद ज्ञात कीजिए, जिसके शून्यकों का योग और गुणनफल क्रमशः -3 और 2 है।",
       "answer": "Take a monic polynomial. Using sum −3 and product 2 gives x² − (−3)x + 2 = x² + 3x + 2. Any nonzero multiple also works.",
-      "answerHi": "x² का गुणांक 1 लें। योग −3 और गुणनफल 2 से x² − (−3)x + 2 = x² + 3x + 2 मिलता है। इसका कोई भी अशून्य गुणज भी सही है।",
+      "answerHi": "x² का गुणांक 1 लें। योग −3 और गुणनफल 2 से x² − (−3)x + 2 = x² + 3x + 2 मिलता है। इसका किसी अशून्य अचर से गुणा करने पर मिला बहुपद भी सही है।",
       "keyPoints": [
         "Formula: x² - (α + β)x + αβ."
       ]
@@ -217,7 +217,7 @@
       "question": "Geometrically explain how many maximum zeroes a linear polynomial, a quadratic polynomial, and a cubic polynomial can have.",
       "questionHi": "ज्यामितीय रूप से व्याख्या कीजिए कि एक रैखिक बहुपद, एक द्विघात बहुपद और एक त्रिघात बहुपद के अधिकतम कितने शून्यक हो सकते हैं।",
       "answer": "Each distinct real zero is the x-coordinate of a point where the graph meets the x-axis. A non-horizontal straight line meets it once. A parabola can meet it at most twice and a cubic curve at most three times.",
-      "answerHi": "ग्राफ जहाँ x-अक्ष से मिलता है, वहाँ के x-निर्देशांक भिन्न वास्तविक शून्यक होते हैं। एक अक्षैतिज सरल रेखा x-अक्ष से एक बार, परवलय अधिकतम दो बार और त्रिघात बहुपद का ग्राफ अधिकतम तीन बार मिलता है।",
+      "answerHi": "ग्राफ जहाँ x-अक्ष से मिलता है, वहाँ के x-निर्देशांक भिन्न वास्तविक शून्यक होते हैं। रैखिक बहुपद का आलेख एक ऐसी सरल रेखा है जो क्षैतिज नहीं होती। यह x-अक्ष से एक बार, परवलय अधिकतम दो बार और त्रिघात बहुपद का ग्राफ अधिकतम तीन बार मिलता है।",
       "keyPoints": [
         "Linear: Max 1 zero.",
         "Quadratic: Max 2 zeroes.",
@@ -232,7 +232,7 @@
       "question": "Find the zeroes of the polynomial 4u² + 8u.",
       "questionHi": "बहुपद 4u² + 8u के शून्यक ज्ञात कीजिए।",
       "answer": "To find the zeroes, set 4u² + 8u = 0.\n\nFactor out the common terms:\n\n4u(u + 2) = 0\n\nThis implies either 4u = 0 ⇒ u = 0, or u + 2 = 0 ⇒ u = -2.\n\nTherefore, the zeroes of the given polynomial are 0 and -2.",
-      "answerHi": "शून्यक ज्ञात करने के लिए, 4u² + 8u = 0 रखें।\n\nउभयनिष्ठ पदों को बाहर निकालें:\n\n4u(u + 2) = 0\n\nइसका अर्थ है कि या तो 4u = 0 ⇒ u = 0, या u + 2 = 0 ⇒ u = -2।\n\nइसलिए, दिए गए बहुपद के शून्यक 0 और -2 हैं।",
+      "answerHi": "शून्यक ज्ञात करने के लिए, 4u² + 8u = 0 रखें।\n\nउभयनिष्ठ गुणनखंड 4u को बाहर निकालें:\n\n4u(u + 2) = 0\n\nइसका अर्थ है कि या तो 4u = 0 ⇒ u = 0, या u + 2 = 0 ⇒ u = -2।\n\nइसलिए, दिए गए बहुपद के शून्यक 0 और -2 हैं।",
       "keyPoints": [
         "Factorize by taking out common term."
       ]

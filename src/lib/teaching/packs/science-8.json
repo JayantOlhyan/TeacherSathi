@@ -193,7 +193,7 @@
     {
       "id": "B07",
       "marks": 3,
-      "question": "A normal human body cell has 46 chromosomes. Explain how one parent contributes half of a child’s nuclear chromosome set even though the parents’ gametes differ greatly in size.",
+      "question": "A typical diploid human cell has 46 chromosomes. Explain how each parent contributes half of a child’s nuclear chromosome set even though the gametes differ greatly in size.",
       "solution": "Gamete formation halves the chromosome number to 23. Each gamete contributes one set of 23 regardless of its size. Fusion restores 46, with 23 from each parent.",
       "rubric": [
         "Show reduction to 23",
@@ -345,13 +345,13 @@
     {
       "id": "C10",
       "marks": 4,
-      "question": "A pure tall pea variety and a pure short variety are each grown in bright and dim light. Their mean heights are 80 and 62 cm for the tall variety, and 48 and 36 cm for the short variety, respectively. Calculate each change and use comparisons to explain why height alone does not uniquely identify genotype in an unfamiliar plant.",
-      "solution": "The tall variety is 80 − 62 = 18 cm shorter in dim light. The short variety is 48 − 36 = 12 cm shorter. Under the same lighting the varieties differ, consistent with an inherited contribution. Within each variety height also changes with light, so a measured height without background information cannot by itself determine genotype.",
+      "question": "A pure tall pea variety and a pure short variety are each grown in bright and dim light. Their mean heights are 80 and 48 cm for the tall variety, and 48 and 36 cm for the short variety, respectively. Calculate each change and explain why a height of 48 cm alone cannot identify the variety.",
+      "solution": "The tall variety is 80 − 48 = 32 cm shorter in dim light. The short variety is 48 − 36 = 12 cm shorter. Under the same lighting the varieties differ, consistent with an inherited contribution. The tall variety in dim light and the short variety in bright light both average 48 cm, so that height alone cannot distinguish them.",
       "rubric": [
-        "Calculate the 18 cm change",
+        "Calculate the 32 cm change",
         "Calculate the 12 cm change",
         "Compare varieties in a common environment",
-        "Use within-variety differences to explain the limitation"
+        "Identify both combinations giving 48 cm"
       ]
     }
   ]

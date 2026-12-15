@@ -108,7 +108,7 @@
       "id": "9",
       "marks": 2,
       "question": "Distinguish a mineral from an ore.",
-      "solution": "A mineral is a naturally occurring substance in the Earth’s crust. An ore is a mineral or mineral-bearing material from which a useful metal can be extracted economically.",
+      "solution": "A mineral in this context is a naturally occurring element or compound in Earth’s crust. An ore contains enough of a valuable mineral for economical extraction of a metal.",
       "rubric": [
         "Define mineral",
         "Include economic extraction in ore definition"
@@ -160,7 +160,7 @@
     {
       "id": "14",
       "marks": 3,
-      "question": "Why does solid sodium chloride fail to conduct electricity while molten sodium chloride and its aqueous solution conduct?",
+      "question": "Why does solid sodium chloride conduct electricity very poorly while molten sodium chloride and its aqueous solution conduct readily?",
       "solution": "In the solid, ions are fixed in the lattice. In the melt, ions can move through the liquid. In water, separated mobile ions carry charge through the solution.",
       "rubric": [
         "Explain fixed solid ions",
@@ -273,11 +273,11 @@
     {
       "id": "24",
       "marks": 4,
-      "question": "A metal oxide reacts with both hydrochloric acid and sodium hydroxide to form salts and water. Name this behaviour, give an example and illustrate both reactions with balanced equations using zinc oxide.",
-      "solution": "This is amphoteric behaviour. Zinc oxide is an example. ZnO + 2HCl → ZnCl₂ + H₂O. In the school sodium zincate representation, ZnO + 2NaOH → Na₂ZnO₂ + H₂O.",
+      "question": "A metal oxide reacts with both hydrochloric acid and sodium hydroxide to form salts and water. Name this behaviour, give an example other than zinc oxide and illustrate both reactions using balanced equations for zinc oxide.",
+      "solution": "This is amphoteric behaviour. Aluminium oxide is another example. ZnO + 2HCl → ZnCl₂ + H₂O. In the school sodium zincate representation, ZnO + 2NaOH → Na₂ZnO₂ + H₂O.",
       "rubric": [
         "Name amphoteric behaviour",
-        "Give correct oxide example",
+        "Give another amphoteric oxide such as Al₂O₃",
         "Balance reaction with acid",
         "Balance reaction with alkali"
       ]
@@ -321,7 +321,7 @@
     {
       "id": "28",
       "marks": 4,
-      "question": "A diagram of copper refining labels impure copper as the anode and pure copper as the cathode. Explain why the anode loses mass, why the cathode gains mass, how copper ions mediate the transfer and what anode mud represents.",
+      "question": "In electrolytic copper refining, impure copper is the anode and a thin sheet of pure copper the cathode. Explain why the anode loses mass, why the cathode gains mass, how copper ions mediate the transfer and what anode mud represents.",
       "solution": "At the anode, Cu → Cu²⁺ + 2e⁻, removing copper atoms from the metal. Copper ions in the electrolyte provide copper for deposition. At the cathode, Cu²⁺ + 2e⁻ → Cu, increasing its mass. Insoluble impurities that settle below the anode form anode mud.",
       "rubric": [
         "Explain anode oxidation",

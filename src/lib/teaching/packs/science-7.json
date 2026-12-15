@@ -67,8 +67,8 @@
     {
       "id": "A05",
       "marks": 2,
-      "question": "Why does a lizard regrowing its tail not count as reproduction, while a Planaria fragment developing into a whole animal does?",
-      "solution": "Tail replacement restores part of one individual. A Planaria fragment can become a separate complete organism, increasing the number of individuals.",
+      "question": "Compare regeneration of a lost lizard tail with regeneration of a complete animal from a detached Planaria fragment. In which case can another individual result?",
+      "solution": "A lizard replaces a body part and remains one animal. A detached Planaria fragment can regenerate all missing parts and form a separate individual. Regeneration alone does not always produce another individual.",
       "rubric": [
         "Explain repair without a new individual",
         "Explain formation of a new individual"
@@ -107,7 +107,7 @@
     {
       "id": "A09",
       "marks": 2,
-      "question": "An animal has 32 chromosomes in each ordinary body cell. How many are expected in an egg and in the zygote after normal fertilisation? Explain.",
+      "question": "A diploid animal has 32 chromosomes in an ordinary body cell. How many are expected in an egg and in the zygote after normal fertilisation? Explain.",
       "solution": "The egg has 16 because gamete formation halves the number. A sperm adds another 16, restoring 32 in the zygote.",
       "rubric": [
         "Calculate 16 for a gamete",
@@ -249,7 +249,7 @@
     {
       "id": "C02",
       "marks": 4,
-      "question": "Explain how sexual reproduction can create new combinations of traits while keeping chromosome number stable. Use a species with 20 chromosomes per body cell.",
+      "question": "Explain how sexual reproduction between two diploid parents can create new combinations of traits while keeping chromosome number stable. Use a species with 20 chromosomes per ordinary body cell.",
       "solution": "Specialised division produces gametes with 10 chromosomes each. Two gametes contribute inherited material, one from each parent. Fusion gives 10 + 10 = 20 chromosomes. Different inherited versions from the parents may occur together in a new combination.",
       "rubric": [
         "Calculate the reduced number",

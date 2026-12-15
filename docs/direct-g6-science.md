@@ -155,3 +155,13 @@ Read [Curiosity, 2026–27 reprint, pp. 231–254](https://ncert.nic.in/textbook
 Changed MCQs 5, 7–8, 11–14, 16–21, 24–25, 27–28, B04, C03 and q1–q30. Replaced unrelated eclipse, tide, meteor and orbital mechanics questions with chapter applications. Chapter 1 structural checks passed.
 
 Across the 12 chapters, 1,080 records were reviewed. Compared with 837d6e8, 110 MCQs, 43 written records and 335 supplemental records changed. These include wording and scope improvements. This count does not measure the number of false keys.
+
+## Hindi translation follow-up
+
+I screened 360 supplemental pairs (chapters 1–12, q1–q30 each) and shared key points for script, numeric and terminology discrepancies. I compared the Hindi chapter headings with NCERT files fhcu101–112, updating chapters 1 and 3–12 in both the supplemental banks and syllabus. The Hindi descriptions for temperature and separation were revised.
+
+The [measurement chapter](https://ncert.nic.in/textbook/pdf/fhcu105.pdf) supports starting from a readable mark and subtracting the starting reading, and using a flexible thread for circumference (5 q5, q9). I completed the Hindi marking guidance in [temperature](https://ncert.nic.in/textbook/pdf/fhcu107.pdf) 7 q23 and clarified गहाई in [separation](https://ncert.nic.in/textbook/pdf/fhcu109.pdf) 9 q3. Threshing separates grain from stalks.
+
+This second pass combined automated comparisons with targeted reading. The chapter quiz and teaching pack supplied no separate Hindi options or explanations.
+
+I then reread all 360 Hindi questions and answers individually. I rechecked the relevant English text for ambiguities. Additional revisions concern a science notebook (1 q16), feathers (2 q23), attraction and repulsion (4 q10), fan blades and ruler readings (5 q7, q16, q20), miscibility and sustainability (6 q8, q29), processes in the water cycle and net evaporation (8 q25–26), naming evaporation (9 q8), stimulus (10 q13), meter readings (11 q28), and astronomy (12 q9, q14, q18, q21, q26). In particular, the [astronomy chapter](https://ncert.nic.in/textbook/pdf/fhcu112.pdf) distinguishes the Moon's orbit around Earth from Earth's orbit around the Sun. The exact counts omitted in q26 are counts of moons, not planets.

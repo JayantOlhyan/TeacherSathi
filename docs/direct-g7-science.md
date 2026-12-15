@@ -75,3 +75,9 @@ Revised MCQs 4, 6–7, 9–10, 12–13, 15, 18–21, 24, 27, 29–30, A09, B03, 
 Revised MCQs 2–3, 5, 8–13, 15–17, 19–21, 25, 29–30, A08–A09, B08. Corrected the 27.3-day orbital and 29.5-day phase distinction, an ambiguous annual-repeat question, the assumption of simultaneous darkness across the US, and misleading solar-injury explanations. Replaced tides with the Indian sunrise comparison and safe lunar observation.
 
 All 720 Class 7 records passed the structural comparisons. Against 837d6e8, 176 MCQs and 37 written records changed, including wording and scope improvements.
+
+## Hindi translation follow-up
+
+I checked the Hindi syllabus metadata against English and revised the description of circuits in chapter 3.
+
+The chapter quizzes, teaching packs and supplemental banks supplied no separate Hindi questions, options, explanations or answers for this grade and subject. This check covers existing translations only.

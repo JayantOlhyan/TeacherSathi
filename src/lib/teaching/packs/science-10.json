@@ -77,11 +77,11 @@
     {
       "id": "6",
       "marks": 2,
-      "question": "How do the pupil and the amount of entering light change when someone moves from dim surroundings to bright daylight?",
-      "solution": "The iris reduces the diameter of the pupil. The smaller opening limits the amount of light entering the eye.",
+      "question": "How does the pupil respond when someone moves from dim surroundings to bright daylight? Compare light entry with what it would be in daylight if the pupil stayed wide.",
+      "solution": "The iris reduces the diameter of the pupil. The smaller opening admits less light than a wide pupil would in the same daylight.",
       "rubric": [
-        "The iris reduces the diameter of the pupil.",
-        "The smaller opening limits the amount of light entering the eye."
+        "The iris reduces the diameter of the pupil",
+        "The smaller opening admits less light than a wide pupil would in the same daylight"
       ]
     },
     {
@@ -97,7 +97,7 @@
     {
       "id": "8",
       "marks": 2,
-      "question": "A model eye focuses light from a nearby object behind the retina even at maximum accommodation. Name the defect and corrective lens.",
+      "question": "A model eye has a shorter than normal eyeball. Even at maximum accommodation, light from an object 25 cm away would focus behind the retina. Name the defect and corrective lens.",
       "solution": "This is hypermetropia. A converging convex lens helps focus the light on the retina.",
       "rubric": [
         "This is hypermetropia.",
@@ -193,7 +193,7 @@
     {
       "id": "17",
       "marks": 3,
-      "question": "A spectacle lens has power +2 D. Find its focal length and explain how it changes light from a nearby page.",
+      "question": "A spectacle lens has power +2 D. Find its focal length and explain how it changes light from a page 25 cm away.",
       "solution": "The focal length is 1/2 = +0.5 m. The positive sign indicates a convex lens. It reduces the divergence of the incoming rays, decreasing the extra focusing power required of the eye.",
       "rubric": [
         "The focal length is 1/2 = +0.5 m.",
@@ -237,13 +237,13 @@
     {
       "id": "21",
       "marks": 4,
-      "question": "A model eye can focus only up to 80 cm in the distance. Draw the uncorrected and corrected ray paths for a distant object and calculate the correcting power. Ignore the separation between eye and lens.",
-      "solution": "Draw parallel rays entering the eye and meeting before the retina, showing myopia. Add a concave lens so the incoming rays appear to come from the far point and the eye focuses them on the retina. For an object at infinity, the virtual image distance equals the focal length, f = −0.80 m. The required power is 1/(−0.80) = −1.25 D.",
+      "question": "A model eye can focus only up to 80 cm in the distance. Describe the uncorrected and corrected ray paths for a distant object and calculate the correcting power. Ignore the separation between eye and lens.",
+      "solution": "Parallel rays entering the unaided eye meet before the retina, showing myopia. A concave lens makes the rays appear to come from the far point so the eye focuses them on the retina. For an object at infinity, the virtual image distance equals the focal length, f = −0.80 m. The required power is 1/(−0.80) = −1.25 D.",
       "rubric": [
-        "Draw parallel rays entering the eye and meeting before the retina, showing myopia.",
-        "Add a concave lens so the incoming rays appear to come from the far point and the eye focuses them on the retina.",
-        "For an object at infinity, the virtual image distance equals the focal length, f = −0.80 m.",
-        "The required power is 1/(−0.80) = −1.25 D."
+        "Parallel rays entering the unaided eye meet before the retina, showing myopia",
+        "A concave lens makes the rays appear to come from the far point so the eye focuses them on the retina",
+        "For an object at infinity, the virtual image distance equals the focal length, f = −0.80 m",
+        "The required power is 1/(−0.80) = −1.25 D"
       ]
     },
     {

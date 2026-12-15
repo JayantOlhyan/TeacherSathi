@@ -1,6 +1,6 @@
 {
   "chapterTitle": "Measurement of Length and Motion",
-  "chapterTitleHi": "लंबाई और गति का मापन",
+  "chapterTitleHi": "लंबाई एवं गति का मापन",
   "questions": [
     {
       "id": "q1",
@@ -66,7 +66,7 @@
       "marks": 2,
       "difficulty": "Medium",
       "question": "Suppose the zero mark of your ruler is broken or worn out. How will you measure the length of a pencil accurately using this ruler?",
-      "questionHi": "मान लीजिए कि आपकी रूलर (स्केल) का शून्य (zero) सिरा टूटा हुआ या घिसा हुआ है। आप इस रूलर का उपयोग करके एक पेंसिल की लंबाई सटीकता से कैसे मापेंगे?",
+      "questionHi": "पैमाने का शून्य वाला सिरा टूट गया है या घिस गया है। इस पैमाने से आप पेंसिल की लंबाई सही ढंग से कैसे मापेंगे?",
       "answer": "Place the pencil along the ruler with one end at a clear mark such as 1 cm. Read the other end from above and subtract the starting reading. For example, 10.4 cm − 1 cm = 9.4 cm.",
       "answerHi": "पेंसिल को पैमाने के साथ रखें और एक सिरा 1 cm जैसे स्पष्ट निशान पर मिलाएँ। दूसरे सिरे को ऊपर से पढ़ें और आरंभ का माप घटाएँ। जैसे, 10.4 cm − 1 cm = 9.4 cm।",
       "keyPoints": [
@@ -94,9 +94,9 @@
       "marks": 2,
       "difficulty": "Medium",
       "question": "A ceiling fan turns about a fixed axis. Describe the motion of the fan and the path of a blade tip.",
-      "questionHi": "छत का पंखा स्थिर धुरी पर घूमता है। पंखे की गति और पंखुड़ी के सिरे का पथ बताइए।",
+      "questionHi": "छत का पंखा स्थिर धुरी पर घूमता है। पंखे की गति और पत्ती के सिरे का पथ बताइए।",
       "answer": "The fan rotates about its axis. The blade tip moves in a circle around the centre, staying the same distance from it.",
-      "answerHi": "पंखा अपनी धुरी पर घूमता है। पंखुड़ी का सिरा केंद्र से समान दूरी रखते हुए वृत्त में घूमता है।",
+      "answerHi": "पंखा अपनी धुरी पर घूमता है। पत्ती का सिरा केंद्र से समान दूरी रखते हुए वृत्त में घूमता है।",
       "keyPoints": [
         "धुरी पर घूमना (Rotation about axis)",
         "सिरे का वृत्ताकार पथ (Circular path of tip)"
@@ -122,9 +122,9 @@
       "marks": 2,
       "difficulty": "Medium",
       "question": "How can you measure the girth of a tree trunk or a curved cylinder when a straight wooden ruler cannot be bent?",
-      "questionHi": "जब एक सीधी लकड़ी की रूलर (स्केल) को मोड़ा नहीं जा सकता, तो आप पेड़ के तने या किसी बेलन की गोलाई (परिधि) को कैसे माप सकते हैं?",
+      "questionHi": "लकड़ी की सीधी पटरी को मोड़ा नहीं जा सकता। आप पेड़ के तने या बेलन की गोलाई (परिधि) कैसे मापेंगे?",
       "answer": "Since a straight wooden ruler cannot be bent around curved surfaces, we use a non-stretchable string or a flexible measuring tape. To measure the girth of a tree trunk using a string, wrap the string tightly around the trunk once. Mark the exact point on the string where it touches the starting end. Then, straighten the string and measure the length between the starting end and the marked point using a standard metre scale.",
-      "answerHi": "चूँकि सीधी लकड़ी की रूलर को वक्राकार सतहों के चारों ओर नहीं मोड़ा जा सकता, इसलिए हम एक न खींचने वाले धागे या लचीले मापन फीते (measuring tape) का उपयोग करते हैं। धागे से पेड़ के तने की गोलाई मापने के लिए, धागे को तने के चारों ओर एक बार कसकर लपेटें। धागे पर उस सटीक बिंदु पर निशान लगाएं जहाँ वह प्रारंभिक सिरे को छूता है। फिर, धागे को सीधा करें और मानक मीटर पैमाने का उपयोग करके प्रारंभिक सिरे और निशान वाले बिंदु के बीच की लंबाई मापें।",
+      "answerHi": "इसके लिए ऐसा धागा लें जो खिंचे नहीं, या लचीले मापने वाले फीते का उपयोग करें। धागे को तने के चारों ओर एक बार बिना ढील के लपेटें। जहाँ धागा अपने शुरुआती सिरे से मिलता है, वहाँ निशान लगाएँ। धागे को सीधा करके उसके शुरुआती सिरे से निशान तक की लंबाई मीटर पैमाने से मापें। यही तने की परिधि है।",
       "keyPoints": [
         "वक्राकार सतहों को मापने के लिए धागे या लचीले फीते का उपयोग किया जाता है (String or flexible tape is used to measure curved surfaces)",
         "धागे को वस्तु के चारों ओर लपेटकर मिलान बिंदु पर निशान लगाएं (Wrap string around the object and mark the meeting point)",
@@ -229,9 +229,9 @@
       "marks": 3,
       "difficulty": "Hard",
       "question": "A student measures the length of a book using a ruler where the initial reading is taken at the 2.5 cm mark because the zero end is damaged. If the final reading at the other end of the book is 28.3 cm, what is the actual length of the book in cm and mm? Explain the rule applied.",
-      "questionHi": "एक छात्र एक पुस्तक की लंबाई एक ऐसी रूलर से मापता है जिसका शून्य सिरा क्षतिग्रस्त होने के कारण प्रारंभिक पाठ्यांक 2.5 cm के निशान से लिया जाता है। यदि पुस्तक के दूसरे सिरे का अंतिम पाठ्यांक 28.3 cm है, तो पुस्तक की वास्तविक लंबाई cm और mm में क्या होगी? प्रयुक्त नियम की व्याख्या कीजिए।",
+      "questionHi": "एक छात्र पैमाने का शून्य वाला सिरा टूट जाने के कारण पुस्तक का एक सिरा 2.5 cm के निशान पर रखता है। दूसरे सिरे का पाठ्यांक 28.3 cm है। पुस्तक की लंबाई cm और mm में ज्ञात कीजिए और नियम समझाइए।",
       "answer": "When measuring with a ruler having a damaged zero end, the applied scientific rule is:\nActual Length = Final Reading (at the second end) - Initial Reading (at the first end).\nGiven:\nInitial Reading = 2.5 cm\nFinal Reading = 28.3 cm\nActual Length in cm = 28.3 cm - 2.5 cm = 25.8 cm.\nTo convert into millimetres (mm), we know that 1 cm = 10 mm.\nTherefore, Actual Length in mm = 25.8 × 10 mm = 258 mm.\nThus, the actual length of the book is 25.8 cm or 258 mm.",
-      "answerHi": "क्षतिग्रस्त शून्य सिरे वाली रूलर से मापते समय प्रयुक्त वैज्ञानिक नियम है:\nवास्तविक लंबाई = अंतिम पाठ्यांक (दूसरे सिरे पर) - प्रारंभिक पाठ्यांक (पहले सिरे पर)।\nदिया गया है:\nप्रारंभिक पाठ्यांक = 2.5 cm\nअंतिम पाठ्यांक = 28.3 cm\ncm में वास्तविक लंबाई = 28.3 cm - 2.5 cm = 25.8 cm।\nमिलीमीटर (mm) में बदलने के लिए, हम जानते हैं कि 1 cm = 10 mm।\nइसलिए, mm में वास्तविक लंबाई = 25.8 × 10 mm = 258 mm।\nअतः, पुस्तक की वास्तविक लंबाई 25.8 cm या 258 mm है।",
+      "answerHi": "दो पाठ्यांकों का अंतर पुस्तक की लंबाई देता है।\nवास्तविक लंबाई = अंतिम पाठ्यांक (दूसरे सिरे पर) - प्रारंभिक पाठ्यांक (पहले सिरे पर)।\nदिया गया है:\nप्रारंभिक पाठ्यांक = 2.5 cm\nअंतिम पाठ्यांक = 28.3 cm\ncm में वास्तविक लंबाई = 28.3 cm - 2.5 cm = 25.8 cm।\nमिलीमीटर (mm) में बदलने के लिए, हम जानते हैं कि 1 cm = 10 mm।\nइसलिए, mm में वास्तविक लंबाई = 25.8 × 10 mm = 258 mm।\nअतः, पुस्तक की वास्तविक लंबाई 25.8 cm या 258 mm है।",
       "keyPoints": [
         "प्रयुक्त सूत्र: वास्तविक लंबाई = अंतिम पाठ्यांक - प्रारंभिक पाठ्यांक (Applied formula: Actual Length = Final Reading - Initial Reading)",
         "गणना: 28.3 cm - 2.5 cm = 25.8 cm (Calculation: 28.3 cm - 2.5 cm = 25.8 cm)",
@@ -290,7 +290,7 @@
       "marks": 3,
       "difficulty": "Hard",
       "question": "A tailor uses a flexible measuring tape while a carpenter uses a rigid wooden or steel ruler. Explain why their tools are different despite both measuring length. What would happen if they interchanged their tools?",
-      "questionHi": "एक दर्जी लचीले मापन फीते (measuring tape) का उपयोग करता है जबकि एक बढ़ई कठोर लकड़ी या स्टील की रूलर का उपयोग करता है। व्याख्या कीजिए कि लंबाई मापने के बावजूद उनके उपकरण भिन्न क्यों हैं? यदि वे अपने उपकरणों को बदल लें तो क्या होगा?",
+      "questionHi": "एक दर्जी लचीले मापन फीते (measuring tape) का उपयोग करता है जबकि एक बढ़ई लकड़ी या इस्पात के कठोर पैमाने का उपयोग करता है। व्याख्या कीजिए कि लंबाई मापने के बावजूद उनके उपकरण भिन्न क्यों हैं? यदि वे अपने उपकरणों को बदल लें तो क्या होगा?",
       "answer": "A flexible tape wraps around a waist. A rigid ruler can guide a straight line on a board. If exchanged, the ruler cannot wrap around the waist. The tape can measure a straight edge when held straight but bends easily when used as a drawing guide.",
       "answerHi": "लचीला फीता कमर के चारों ओर लिपट सकता है। कठोर पैमाने से तख्ते पर सीधी रेखा खींच सकते हैं। बदलने पर पैमाना कमर के चारों ओर नहीं लिपट सकता। फीते को सीधा रखकर सीधा किनारा माप सकते हैं, पर रेखा खींचते समय फीता मुड़ सकता है।",
       "keyPoints": [

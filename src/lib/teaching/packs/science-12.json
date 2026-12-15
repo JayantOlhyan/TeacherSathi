@@ -27,7 +27,7 @@
     {
       "id": "1",
       "marks": 2,
-      "question": "What does a freely pivoting magnetic needle indicate at a point in a magnetic field? Which end gives the direction?",
+      "question": "A small magnetic needle can rotate freely in the plane of a nonzero magnetic field. What does it indicate at equilibrium and which end gives the direction?",
       "solution": "The needle aligns along the local resultant magnetic field. Its north-seeking end indicates the direction of that field.",
       "rubric": [
         "The needle aligns along the local resultant magnetic field.",
@@ -87,7 +87,7 @@
     {
       "id": "7",
       "marks": 2,
-      "question": "A diagram shows current coming out of the page. In which sense does its magnetic field circulate as viewed by the reader? Explain.",
+      "question": "A long straight wire carries current perpendicular to and out of the page towards the reader. In which sense does the magnetic field circulate as viewed by the reader? Explain.",
       "solution": "Point the right thumb towards the reader. The fingers curl anticlockwise, giving the field direction.",
       "rubric": [
         "Point the right thumb towards the reader.",
@@ -160,7 +160,7 @@
     {
       "id": "14",
       "marks": 3,
-      "question": "How do the number of turns, current and radius affect the central field of a circular coil when the other factors are held fixed?",
+      "question": "How do the number of closely spaced turns, current magnitude and radius affect the central field of a flat circular coil when the other factors are held fixed? Assume all turns carry current in the same sense.",
       "solution": "More closely wound turns in the same sense produce a stronger central field. Larger current strengthens the field. A larger radius puts the wire farther from the centre and weakens the central field.",
       "rubric": [
         "More closely wound turns in the same sense produce a stronger central field.",
@@ -261,7 +261,7 @@
     {
       "id": "23",
       "marks": 4,
-      "question": "Two long parallel wires perpendicular to the page carry equal currents out of the page. Explain the field at their midpoint and how it changes if the right current reverses. Ignore background fields.",
+      "question": "Two long parallel wires pass perpendicularly through the page at points on a horizontal line. Both carry equal currents out of the page. Explain the field at their midpoint and how it changes if the right current reverses. Ignore background fields.",
       "solution": "At equal distances the wires produce equal field magnitudes. Anticlockwise circulation gives an upward field from the left wire and a downward field from the right. These cancel at the midpoint. Reversing the right current makes its field upward too, so the fields add.",
       "rubric": [
         "At equal distances the wires produce equal field magnitudes.",
@@ -345,7 +345,7 @@
     {
       "id": "30",
       "marks": 4,
-      "question": "A graph of current against time shows one curve oscillating above and below zero and another fluctuating entirely above zero. Classify both and explain why changing magnitude alone is insufficient.",
+      "question": "On a current–time graph, one smooth curve oscillates periodically between equal positive and negative peaks. A second fluctuates entirely above zero. Classify both currents and explain why changing magnitude alone is insufficient.",
       "solution": "The sign on the graph denotes the direction relative to a chosen reference. The first curve changes sign repeatedly and represents alternating current if the oscillation is periodic. The second remains positive and represents varying direct current. Both magnitudes vary, but only the first reverses direction.",
       "rubric": [
         "The sign on the graph denotes the direction relative to a chosen reference.",

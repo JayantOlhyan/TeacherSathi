@@ -1,6 +1,6 @@
 {
   "chapterTitle": "Pair of Linear Equations in Two Variables",
-  "chapterTitleHi": "दो चरों वाले रैखिक समीकरण युग्म",
+  "chapterTitleHi": "दो चर वाले रैखिक समीकरण युग्म",
   "questions": [
     {
       "id": "q1",
@@ -38,7 +38,7 @@
       "question": "For what value of k will the equations 3x - y - 5 = 0 and 6x - 2y - k = 0 have infinitely many solutions?",
       "questionHi": "k के किस मान के लिए समीकरणों 3x - y - 5 = 0 और 6x - 2y - k = 0 के अपरिमित रूप से अनेक (infinitely many) हल होंगे?",
       "answer": "For infinitely many solutions, the condition is:\n\n\na₁/a₂ = b₁/b₂ = c₁/c₂ ⇒ 3/6 = (-1)/(-2) = (-5)/(-k)\n\n1/2 = 5/k ⇒ k = 10",
-      "answerHi": "अपरिमित रूप से अनेक हलों के लिए स्थिति है:\n\n\na₁/a₂ = b₁/b₂ = c₁/c₂ ⇒ 3/6 = (-1)/(-2) = (-5)/(-k)\n\n1/2 = 5/k ⇒ k = 10",
+      "answerHi": "अनंत हलों के लिए दोनों रेखाएँ संपाती होनी चाहिए। दूसरे समीकरण में x और y के गुणांक पहले के दुगुने हैं, इसलिए अचर पद भी दुगुना होना चाहिए। अतः −k = 2 × (−5) और k = 10।",
       "keyPoints": [
         "Condition for infinite solutions: a₁/a₂ = b₁/b₂ = c₁/c₂."
       ]
@@ -204,7 +204,7 @@
       "question": "For what value of k will the following pair of linear equations have no solution? 3x + y = 1 and (2k - 1)x + (k - 1)y = 2k + 1.",
       "questionHi": "k के किस मान के लिए निम्नलिखित रैखिक समीकरण युग्म का कोई हल नहीं होगा? 3x + y = 1 और (2k - 1)x + (k - 1)y = 2k + 1।",
       "answer": "For a system to have no solution, the lines must be parallel, satisfying:\n\na₁/a₂ = b₁/b₂ ≠ c₁/c₂\n\n3/(2k-1) = 1/(k-1) ≠ 1/(2k+1)\n\nEquating the first two fractions:\n\n3(k - 1) = 1(2k - 1)\n\n3k - 3 = 2k - 1 ⇒ k = 2\n\nIf we check k = 2 in the third ratio, 1/(2(2)+1) = 1/5, which satisfies 1/1 ≠ 1/5. Thus, k = 2.",
-      "answerHi": "किसी निकाय का कोई हल न होने के लिए, रेखाएँ समांतर होनी चाहिए, जो निम्नलिखित को संतुष्ट करें:\n\na₁/a₂ = b₁/b₂ ≠ c₁/c₂\n\n3/(2k-1) = 1/(k-1) ≠ 1/(2k+1)\n\nपहले दो भिन्नों को बराबर करने पर:\n\n3(k - 1) = 1(2k - 1)\n\n3k - 3 = 2k - 1 ⇒ k = 2\n\nयदि हम तीसरे अनुपात में k = 2 की जाँच करते हैं, तो 1/(2(2)+1) = 1/5, जो 1/1 ≠ 1/5 को संतुष्ट करता है। इस प्रकार, k = 2।",
+      "answerHi": "कोई हल नहीं होने के लिए रेखाएँ अलग-अलग और समांतर होनी चाहिए। इसलिए 3(k − 1) = 2k − 1। इससे 3k − 3 = 2k − 1 और k = 2 मिलता है। इस मान पर समीकरण 3x + y = 1 और 3x + y = 5 हैं। दोनों एक साथ सत्य नहीं हो सकते।",
       "keyPoints": [
         "Equate a₁/a₂ = b₁/b₂.",
         "Verify a₁/a₂ ≠ c₁/c₂ with obtained value."
@@ -299,7 +299,7 @@
       "marks": 4,
       "difficulty": "Medium",
       "question": "Competency-Based Question: A rental bookstore has a fixed charge for the first three days and an additional charge for each day thereafter. Saritha paid ₹27 for a book kept for seven days, while Susy paid ₹21 for the book she kept for five days. Formulate the pair of linear equations, find the fixed charge and the charge for each extra day, and calculate the amount a student would pay if they kept a book for 10 days.",
-      "questionHi": "योग्यता-आधारित प्रश्न: एक किराये की किताब की दुकान में प्रथम तीन दिनों का एक नियत किराया है और उसके बाद प्रत्येक अतिरिक्त दिन का एक अलग किराया है। सरिता ने सात दिनों तक एक पुस्तक रखने के लिए ₹27 अदा किए, जबकि सूसी ने एक पुस्तक पाँच दिनों तक रखने के ₹21 अदा किए। रैखिक समीकरण युग्म बनाइए, नियत किराया तथा प्रत्येक अतिरिक्त दिन का किराया ज्ञात कीजिए, और उस राशि की गणना कीजिए जो एक छात्र 10 दिनों तक पुस्तक रखने पर भुगतान करेगा।",
+      "questionHi": "योग्यता-आधारित प्रश्न: एक किराये की किताब की दुकान में प्रथम तीन दिनों का एक नियत किराया है और उसके बाद प्रत्येक अतिरिक्त दिन के लिए एक ही दर से शुल्क लगता है। सरिता ने सात दिनों तक एक पुस्तक रखने के लिए ₹27 अदा किए, जबकि सूसी ने एक पुस्तक पाँच दिनों तक रखने के ₹21 अदा किए। रैखिक समीकरण युग्म बनाइए, नियत किराया तथा प्रत्येक अतिरिक्त दिन का किराया ज्ञात कीजिए, और उस राशि की गणना कीजिए जो एक छात्र 10 दिनों तक पुस्तक रखने पर भुगतान करेगा।",
       "answer": "Let the fixed charge for the first three days be ₹x and the variable charge per additional day be ₹y.\n\n• Saritha kept the book for 7 days (3 fixed days + 4 extra days):\nx + 4y = 27 --- (Equation 1)\n\n\n• Susy kept the book for 5 days (3 fixed days + 2 extra days):\nx + 2y = 21 --- (Equation 2)\n\n\n\nSubtract Equation 2 from Equation 1 to eliminate x:\n\n(x + 4y) - (x + 2y) = 27 - 21 ⇒ 2y = 6 ⇒ y = 3\n\nSubstitute y = 3 into Equation 2:\n\nx + 2(3) = 21 ⇒ x + 6 = 21 ⇒ x = 15\n\nThe fixed charge is ₹15 and the charge per extra day is ₹3.\n\nFor a student keeping a book for 10 days (3 fixed days + 7 extra days):\n\nTotal Cost = x + 7y = 15 + 7(3) = 15 + 21 = ₹36",
       "answerHi": "मान लीजिए प्रथम तीन दिनों का नियत किराया ₹x है और प्रत्येक अतिरिक्त दिन का किराया ₹y है।\n\n• सरिता ने 7 दिनों (3 नियत दिन + 4 अतिरिक्त दिन) के लिए पुस्तक रखी:\nx + 4y = 27 --- (समीकरण 1)\n\n\n• सूसी ने 5 दिनों (3 नियत दिन + 2 अतिरिक्त दिन) के लिए पुस्तक रखी:\nx + 2y = 21 --- (समीकरण 2)\n\n\n\nx को विलुप्त करने के लिए समीकरण 1 में से समीकरण 2 को घटाएँ:\n\n(x + 4y) - (x + 2y) = 27 - 21 ⇒ 2y = 6 ⇒ y = 3\n\ny = 3 को समीकरण 2 में प्रतिस्थापित करें:\n\nx + 2(3) = 21 ⇒ x + 6 = 21 ⇒ x = 15\n\nनियत किराया ₹15 है और प्रत्येक अतिरिक्त दिन का किराया ₹3 है।\n\nएक छात्र द्वारा 10 दिनों (3 नियत दिन + 7 अतिरिक्त दिन) के लिए पुस्तक रखने पर:\n\nकुल लागत = x + 7y = 15 + 7(3) = 15 + 21 = ₹36",
       "keyPoints": [

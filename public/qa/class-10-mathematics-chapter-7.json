@@ -107,7 +107,7 @@
       "question": "Determine if the points (1, 5), (2, 3), and (-2, -11) are collinear.",
       "questionHi": "निर्धारित कीजिए कि क्या बिंदु (1, 5), (2, 3), और (-2, -11) संरेखी (collinear) हैं।",
       "answer": "Label the points A, B, C in order. Squared distances are AB² = 1 + 4 = 5, BC² = 16 + 196 = 212, AC² = 9 + 256 = 265. AC is longest. Since AB + BC = √5 + √212 > 2 + 14.5 = 16.5 while AC = √265 < 16.5, the points are not collinear.",
-      "answerHi": "क्रम से बिंदुओं को A, B, C नाम दें। AB² = 1 + 4 = 5, BC² = 16 + 196 = 212 और AC² = 9 + 256 = 265। AC सबसे लंबा रेखाखंड है। AB + BC = √5 + √212 > 2 + 14.5 = 16.5 जबकि AC = √265 < 16.5। इसलिए बिंदु संरेख नहीं हैं।",
+      "answerHi": "क्रम से बिंदुओं को A, B, C नाम दें। AB² = 1 + 4 = 5, BC² = 16 + 196 = 212 और AC² = 9 + 256 = 265। AC सबसे लंबा रेखाखंड है। AB + BC = √5 + √212 > 2 + 14.5 = 16.5 जबकि AC = √265 < 16.5। इसलिए बिंदु संरेखी नहीं हैं।",
       "keyPoints": [
         "Calculate all three pairwise distances.",
         "Check if sum of any two equals the third."
@@ -207,7 +207,7 @@
       "question": "If (1, 2), (4, y), (x, 6), and (3, 5) are the vertices of a parallelogram taken in order, find x and y.",
       "questionHi": "यदि (1, 2), (4, y), (x, 6), और (3, 5) एक समांतर चतुर्भुज (parallelogram) के शीर्ष इसी क्रम में हों, तो x और y ज्ञात कीजिए।",
       "answer": "We know that the diagonals of a parallelogram bisect each other, meaning the mid-point of diagonal AC is identical to the mid-point of diagonal BD.\n\n• Mid-point of AC = ((1 + x)/2, (2 + 6)/2) = ((1 + x)/2, 4)\n• Mid-point of BD = ((4 + 3)/2, (y + 5)/2) = (7/2, (y + 5)/2)\n\nEquating coordinates:\n\n(1 + x)/2 = 7/2 ⇒ 1 + x = 7 ⇒ x = 6\n\n4 = (y + 5)/2 ⇒ 8 = y + 5 ⇒ y = 3\n\nThe values are x = 6, y = 3.",
-      "answerHi": "हम जानते हैं कि एक समांतर चतुर्भुज के विकर्ण एक-दूसरे को समद्विभाजित करते हैं, जिसका अर्थ है कि विकर्ण AC का मध्य-बिंदु विकर्ण BD के मध्य-बिंदु के समान है।\n\n• AC का मध्य-बिंदु = ((1 + x)/2, (2 + 6)/2) = ((1 + x)/2, 4)\n• BD का मध्य-बिंदु = ((4 + 3)/2, (y + 5)/2) = (7/2, (y + 5)/2)\n\nनिर्देशांकों को बराबर करने पर:\n\n(1 + x)/2 = 7/2 ⇒ 1 + x = 7 ⇒ x = 6\n\n4 = (y + 5)/2 ⇒ 8 = y + 5 ⇒ y = 3\n\nमान x = 6, y = 3 हैं।",
+      "answerHi": "दिए बिंदुओं को क्रम से A, B, C और D नाम दें। हम जानते हैं कि एक समांतर चतुर्भुज के विकर्ण एक-दूसरे को समद्विभाजित करते हैं, जिसका अर्थ है कि विकर्ण AC का मध्य-बिंदु विकर्ण BD के मध्य-बिंदु के समान है।\n\n• AC का मध्य-बिंदु = ((1 + x)/2, (2 + 6)/2) = ((1 + x)/2, 4)\n• BD का मध्य-बिंदु = ((4 + 3)/2, (y + 5)/2) = (7/2, (y + 5)/2)\n\nनिर्देशांकों को बराबर करने पर:\n\n(1 + x)/2 = 7/2 ⇒ 1 + x = 7 ⇒ x = 6\n\n4 = (y + 5)/2 ⇒ 8 = y + 5 ⇒ y = 3\n\nमान x = 6, y = 3 हैं।",
       "keyPoints": [
         "Diagonals of parallelogram bisect each other.",
         "Equate midpoints of both diagonals."

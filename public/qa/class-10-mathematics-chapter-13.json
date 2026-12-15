@@ -8,9 +8,9 @@
       "marks": 2,
       "difficulty": "Easy",
       "question": "Write the empirical relationship between the three measures of central tendency (Mean, Median, and Mode).",
-      "questionHi": "केंद्रीय प्रवृत्ति के तीन मापों (माध्य, माध्यिका और बहुलक) के बीच आनुभविक संबंध लिखिए।",
+      "questionHi": "केंद्रीय प्रवृत्ति के तीन मापों (माध्य, माध्यक और बहुलक) के बीच आनुभविक संबंध लिखिए।",
       "answer": "For moderately skewed data, 3 × median ≈ mode + 2 × mean. This is an empirical estimate.",
-      "answerHi": "मध्यम रूप से विषम आँकड़ों में 3 × माध्यिका ≈ बहुलक + 2 × माध्य। यह एक आनुभविक अनुमान है।",
+      "answerHi": "मध्यम असममिति वाले बंटन के लिए 3 × माध्यक ≈ बहुलक + 2 × माध्य। यह एक आनुभविक अनुमान है।",
       "keyPoints": [
         "3 × median ≈ mode + 2 × mean."
       ]
@@ -49,9 +49,9 @@
       "marks": 2,
       "difficulty": "Medium",
       "question": "If the mean of the given data is 24 and the median is 26, find the mode using the empirical formula.",
-      "questionHi": "यदि दिए गए आँकड़ों का माध्य 24 और माध्यिका 26 है, तो आनुभविक सूत्र का उपयोग करके बहुलक ज्ञात कीजिए।",
+      "questionHi": "यदि दिए गए आँकड़ों का माध्य 24 और माध्यक 26 है, तो आनुभविक सूत्र का उपयोग करके बहुलक ज्ञात कीजिए।",
       "answer": "Using the empirical relation, mode ≈ 3 × median − 2 × mean = 3 × 26 − 2 × 24 = 30.",
-      "answerHi": "आनुभविक संबंध से बहुलक ≈ 3 × माध्यिका − 2 × माध्य = 3 × 26 − 2 × 24 = 30।",
+      "answerHi": "आनुभविक संबंध से बहुलक ≈ 3 × माध्यक − 2 × माध्य = 3 × 26 − 2 × 24 = 30।",
       "keyPoints": [
         "Use the empirical relation.",
         "Estimate the mode as 30."
@@ -63,9 +63,9 @@
       "marks": 2,
       "difficulty": "Easy",
       "question": "State the formula for calculating the Median of grouped data, identifying the term cf.",
-      "questionHi": "वर्गीकृत आँकड़ों की माध्यिका की गणना करने का सूत्र लिखिए और पद cf की पहचान कीजिए।",
+      "questionHi": "वर्गीकृत आँकड़ों का माध्यक ज्ञात करने का सूत्र लिखिए और उसमें cf का अर्थ बताइए।",
       "answer": "Median = l + ( (n/2 - cf)/f ) × h\n\n\nWhere cf is the cumulative frequency of the class preceding the median class, l is the lower limit of the median class, f is the frequency of the median class, and h is the class size. Here n is the total frequency.",
-      "answerHi": "माध्यिका = l + ( (n/2 - cf)/f ) × h\n\n\nजहाँ cf माध्यिका वर्ग से ठीक पहले वाले वर्ग की संचयी बारंबारता है, l माध्यिका वर्ग की निचली सीमा है, f माध्यिका वर्ग की बारंबारता है, और h वर्ग माप है। यहाँ n कुल बारंबारता है।",
+      "answerHi": "माध्यक = l + ( (n/2 - cf)/f ) × h\n\n\nजहाँ cf माध्यक वर्ग से ठीक पहले वाले वर्ग की संचयी बारंबारता है, l माध्यक वर्ग की निचली सीमा है, f माध्यक वर्ग की बारंबारता है, और h वर्ग माप है। यहाँ n कुल बारंबारता है।",
       "keyPoints": [
         "State Median formula.",
         "cf is cumulative frequency of PRECEDING class."
@@ -105,9 +105,9 @@
       "marks": 2,
       "difficulty": "Easy",
       "question": "How do you find the median class in a grouped frequency distribution?",
-      "questionHi": "आप एक वर्गीकृत बारंबारता बंटन में माध्यिका वर्ग कैसे ज्ञात करते हैं?",
+      "questionHi": "आप एक वर्गीकृत बारंबारता बंटन में माध्यक वर्ग कैसे ज्ञात करते हैं?",
       "answer": "To find the median class, first calculate the cumulative frequency (cf) for all classes. Then find n/2 (where n = ∑ fᵢ). The median class is the class whose cumulative frequency is strictly greater than and nearest to n/2.",
-      "answerHi": "माध्यिका वर्ग ज्ञात करने के लिए, सबसे पहले सभी वर्गों के लिए संचयी बारंबारता (cf) की गणना करें। फिर n/2 ज्ञात करें (जहाँ n = ∑ fᵢ)। माध्यिका वर्ग वह वर्ग है जिसकी संचयी बारंबारता n/2 से ठीक अधिक और सबसे निकट होती है।",
+      "answerHi": "वर्गों को बढ़ते क्रम में रखकर उनकी संचयी बारंबारताएँ ज्ञात कीजिए। कुल बारंबारता n = ∑ fᵢ का आधा निकालिए। जिस पहले वर्ग की संचयी बारंबारता n/2 से अधिक है, वह माध्यक वर्ग है।",
       "keyPoints": [
         "Find cumulative frequencies (cf).",
         "Calculate n/2.",
@@ -178,9 +178,9 @@
       "marks": 3,
       "difficulty": "Medium",
       "question": "Calculate the median for the following frequency distribution:\n\nMarks · 0-10 · 10-20 · 20-30 · 30-40 · 40-50\nNo. of Students · 5 · 8 · 20 · 15 · 7",
-      "questionHi": "निम्नलिखित बारंबारता बंटन के लिए माध्यिका की गणना कीजिए:\n\nअंक · 0-10 · 10-20 · 20-30 · 30-40 · 40-50\nछात्रों की संख्या · 5 · 8 · 20 · 15 · 7",
+      "questionHi": "निम्नलिखित बारंबारता बंटन के लिए माध्यक की गणना कीजिए:\n\nअंक · 0-10 · 10-20 · 20-30 · 30-40 · 40-50\nछात्रों की संख्या · 5 · 8 · 20 · 15 · 7",
       "answer": "Construct the cumulative frequency (cf) table:\n\nMarks · Frequency (f) · Cumulative Frequency (cf)\n0-10 · 5 · 5\n10-20 · 8 · 13\n20-30 · 20 · 33\n30-40 · 15 · 48\n40-50 · 7 · 55\n\nHere, n = 55 ⇒ n/2 = 27.5.\nThe cumulative frequency just greater than 27.5 is 33, which belongs to the class 20 - 30 (Median Class).\nHere, l = 20, cf = 13, f = 20, h = 10.\n\n\nMedian = l + ( (n/2 - cf)/f ) × h = 20 + ( (27.5 - 13)/20 ) × 10 = 20 + 14.5/2 = 20 + 7.25 = 27.25",
-      "answerHi": "संचयी बारंबारता (cf) तालिका बनाएँ:\n\nअंक · बारंबारता (f) · संचयी बारंबारता (cf)\n0-10 · 5 · 5\n10-20 · 8 · 13\n20-30 · 20 · 33\n30-40 · 15 · 48\n40-50 · 7 · 55\n\nयहाँ, n = 55 ⇒ n/2 = 27.5।\n27.5 से ठीक अधिक संचयी बारंबारता 33 है, जो वर्ग 20 - 30 (माध्यिका वर्ग) से संबंधित है।\nयहाँ, l = 20, cf = 13, f = 20, h = 10 है।\n\n\nमाध्यिका = l + ( (n/2 - cf)/f ) × h = 20 + ( (27.5 - 13)/20 ) × 10 = 20 + 14.5/2 = 20 + 7.25 = 27.25",
+      "answerHi": "संचयी बारंबारता (cf) तालिका बनाएँ:\n\nअंक · बारंबारता (f) · संचयी बारंबारता (cf)\n0-10 · 5 · 5\n10-20 · 8 · 13\n20-30 · 20 · 33\n30-40 · 15 · 48\n40-50 · 7 · 55\n\nयहाँ, n = 55 ⇒ n/2 = 27.5।\n27.5 से ठीक अधिक संचयी बारंबारता 33 है, जो वर्ग 20 - 30 (माध्यक वर्ग) से संबंधित है।\nयहाँ, l = 20, cf = 13, f = 20, h = 10 है।\n\n\nमाध्यक = l + ( (n/2 - cf)/f ) × h = 20 + ( (27.5 - 13)/20 ) × 10 = 20 + 14.5/2 = 20 + 7.25 = 27.25",
       "keyPoints": [
         "Create cf table.",
         "Find Median Class (20-30).",
@@ -193,9 +193,9 @@
       "marks": 3,
       "difficulty": "Medium",
       "question": "A survey was conducted regarding the heights of 50 girls of Class X of a school. If the median height is calculated as 149.5 cm for a continuous data set where the median class is 145 - 150, cf=11, f=18, verify this median value mathematically if h=5.",
-      "questionHi": "एक स्कूल की कक्षा X की 50 लड़कियों की ऊँचाई के संबंध में एक सर्वेक्षण किया गया था। यदि एक सतत डेटा सेट के लिए माध्यिका ऊँचाई 149.5 सेमी के रूप में गणना की जाती है, जहाँ माध्यिका वर्ग 145 - 150, cf=11, f=18 है, तो इस माध्यिका मान को गणितीय रूप से सत्यापित कीजिए यदि h=5 है।",
+      "questionHi": "कक्षा 10 की 50 लड़कियों की लंबाइयों के सतत वर्गीकृत आँकड़ों का माध्यक 149.5 सेमी बताया गया है। माध्यक वर्ग 145–150 सेमी है और cf = 11, f = 18 तथा h = 5 हैं। गणना करके इस दावे की जाँच कीजिए।",
       "answer": "The halfway count is 25. The cumulative frequency rises from 11 to 29 in 145–150 cm. The grouped median is 145 + 5 × (25 − 11)/18 = 145 + 35/9 ≈ 148.89 cm. The claim of 149.5 cm is incorrect.",
-      "answerHi": "कुल बारंबारता का आधा 25 है। 145–150 सेमी वर्ग में संचयी बारंबारता 11 से बढ़कर 29 हो जाती है। वर्गीकृत माध्यिका = 145 + 5 × (25 − 11)/18 = 145 + 35/9 ≈ 148.89 सेमी। अतः 149.5 सेमी का दावा गलत है।",
+      "answerHi": "कुल बारंबारता का आधा 25 है। 145–150 सेमी वर्ग में संचयी बारंबारता 11 से बढ़कर 29 हो जाती है। वर्गीकृत माध्यक = 145 + 5 × (25 − 11)/18 = 145 + 35/9 ≈ 148.89 सेमी। अतः 149.5 सेमी का दावा गलत है।",
       "keyPoints": [
         "Use the grouped median formula.",
         "Round to 148.89 cm.",
@@ -223,9 +223,9 @@
       "marks": 4,
       "difficulty": "Hard",
       "question": "Find the unknown frequencies x and y in the following distribution if it is given that the median is 28.5 and the total frequency is 60.\n\nClass Interval · 0-10 · 10-20 · 20-30 · 30-40 · 40-50 · 50-60\nFrequency · 5 · x · 20 · 15 · y · 5",
-      "questionHi": "निम्नलिखित बंटन में अज्ञात बारंबारता x और y ज्ञात कीजिए यदि यह दिया गया है कि माध्यिका 28.5 है और कुल बारंबारता 60 है।\n\nवर्ग अंतराल · 0-10 · 10-20 · 20-30 · 30-40 · 40-50 · 50-60\nबारंबारता · 5 · x · 20 · 15 · y · 5",
+      "questionHi": "निम्नलिखित बंटन में अज्ञात बारंबारताएँ x और y ज्ञात कीजिए यदि यह दिया गया है कि माध्यक 28.5 है और कुल बारंबारता 60 है।\n\nवर्ग अंतराल · 0-10 · 10-20 · 20-30 · 30-40 · 40-50 · 50-60\nबारंबारता · 5 · x · 20 · 15 · y · 5",
       "answer": "Let's calculate the cumulative frequencies (cf):\n0-10: 5\n10-20: 5+x\n20-30: 25+x\n30-40: 40+x\n40-50: 40+x+y\n50-60: 45+x+y\n\nWe are given total frequency n = 60. Therefore:\n\n\n45 + x + y = 60 ⇒ x + y = 15 --- (Equation 1)\n\nSince the median is 28.5, it lies in the class interval 20-30 (Median class).\nHere, l = 20, f = 20, cf = 5 + x, h = 10, n/2 = 30.\n\n\nMedian = l + ( (n/2 - cf)/f ) × h\n\n28.5 = 20 + ( (30 - (5 + x))/20 ) × 10 ⇒ 8.5 = (25 - x)/2\n\n17 = 25 - x ⇒ x = 25 - 17 = 8\n\nSubstitute x = 8 into Equation 1:\n\n\n8 + y = 15 ⇒ y = 7\n\n\nThe missing frequencies are x = 8 and y = 7.",
-      "answerHi": "आइए संचयी बारंबारताओं (cf) की गणना करें:\n0-10: 5\n10-20: 5+x\n20-30: 25+x\n30-40: 40+x\n40-50: 40+x+y\n50-60: 45+x+y\n\nहमें कुल बारंबारता n = 60 दी गई है। इसलिए:\n\n\n45 + x + y = 60 ⇒ x + y = 15 --- (समीकरण 1)\n\nचूँकि माध्यिका 28.5 है, यह वर्ग अंतराल 20-30 (माध्यिका वर्ग) में स्थित है।\nयहाँ, l = 20, f = 20, cf = 5 + x, h = 10, n/2 = 30 है।\n\n\nमाध्यिका = l + ( (n/2 - cf)/f ) × h\n\n28.5 = 20 + ( (30 - (5 + x))/20 ) × 10 ⇒ 8.5 = (25 - x)/2\n\n17 = 25 - x ⇒ x = 25 - 17 = 8\n\nसमीकरण 1 में x = 8 प्रतिस्थापित करें:\n\n\n8 + y = 15 ⇒ y = 7\n\n\nअज्ञात बारंबारताएँ x = 8 और y = 7 हैं।",
+      "answerHi": "आइए संचयी बारंबारताओं (cf) की गणना करें:\n0-10: 5\n10-20: 5+x\n20-30: 25+x\n30-40: 40+x\n40-50: 40+x+y\n50-60: 45+x+y\n\nहमें कुल बारंबारता n = 60 दी गई है। इसलिए:\n\n\n45 + x + y = 60 ⇒ x + y = 15 --- (समीकरण 1)\n\nचूँकि माध्यक 28.5 है, यह वर्ग अंतराल 20-30 (माध्यक वर्ग) में स्थित है।\nयहाँ, l = 20, f = 20, cf = 5 + x, h = 10, n/2 = 30 है।\n\n\nमाध्यक = l + ( (n/2 - cf)/f ) × h\n\n28.5 = 20 + ( (30 - (5 + x))/20 ) × 10 ⇒ 8.5 = (25 - x)/2\n\n17 = 25 - x ⇒ x = 25 - 17 = 8\n\nसमीकरण 1 में x = 8 प्रतिस्थापित करें:\n\n\n8 + y = 15 ⇒ y = 7\n\n\nअज्ञात बारंबारताएँ x = 8 और y = 7 हैं।",
       "keyPoints": [
         "Form equation: x + y = 15.",
         "Median class is 20-30.",
@@ -254,9 +254,9 @@
       "marks": 4,
       "difficulty": "Hard",
       "question": "Analytical Challenge: A life insurance agent found the following data for distribution of ages of 100 policy holders. Calculate the median age, if policies are given only to persons having age 18 years onwards but less than 60 years. Data is given in \"Below\" format:\n\nAge (in years) · Below 20 · Below 25 · Below 30 · Below 35 · Below 40 · Below 45 · Below 50 · Below 55 · Below 60\nNumber of Policyholders · 2 · 6 · 24 · 45 · 78 · 89 · 92 · 98 · 100",
-      "questionHi": "विश्लेषणात्मक चुनौती: एक जीवन बीमा एजेंट ने 100 पॉलिसी धारकों की आयु के बंटन के लिए निम्नलिखित डेटा पाया। माध्यिका आयु की गणना कीजिए, यदि पॉलिसियां केवल 18 वर्ष और उससे अधिक लेकिन 60 वर्ष से कम आयु वाले व्यक्तियों को दी जाती हैं। डेटा \"से कम\" (Below) प्रारूप में दिया गया है:\n\nआयु (वर्षों में) · 20 से कम · 25 से कम · 30 से कम · 35 से कम · 40 से कम · 45 से कम · 50 से कम · 55 से कम · 60 से कम\nपॉलिसीधारकों की संख्या · 2 · 6 · 24 · 45 · 78 · 89 · 92 · 98 · 100",
+      "questionHi": "विश्लेषणात्मक चुनौती: एक जीवन बीमा एजेंट ने 100 पॉलिसी धारकों की आयु के बंटन के लिए निम्नलिखित आँकड़े एकत्र किए। आयु का माध्यक ज्ञात कीजिए, यदि पॉलिसियाँ केवल 18 वर्ष और उससे अधिक लेकिन 60 वर्ष से कम आयु वाले व्यक्तियों को दी जाती हैं। आँकड़े “से कम” के रूप में दिए गए हैं:\n\nआयु (वर्षों में) · 20 से कम · 25 से कम · 30 से कम · 35 से कम · 40 से कम · 45 से कम · 50 से कम · 55 से कम · 60 से कम\nपॉलिसीधारकों की संख्या · 2 · 6 · 24 · 45 · 78 · 89 · 92 · 98 · 100",
       "answer": "The halfway count is 100/2 = 50. There are 45 people below age 35 and 78 below age 40. Thus the median class is 35–40 with frequency 78 − 45 = 33. The grouped median is 35 + 5 × (50 − 45)/33 = 35 + 25/33 ≈ 35.76 years.",
-      "answerHi": "कुल संख्या का आधा 100/2 = 50 है। 35 वर्ष से कम आयु के 45 और 40 वर्ष से कम आयु के 78 लोग हैं। अतः माध्यिका वर्ग 35–40 की बारंबारता 78 − 45 = 33 है। वर्गीकृत माध्यिका = 35 + 5 × (50 − 45)/33 = 35 + 25/33 ≈ 35.76 वर्ष।",
+      "answerHi": "कुल संख्या का आधा 100/2 = 50 है। 35 वर्ष से कम आयु के 45 और 40 वर्ष से कम आयु के 78 लोग हैं। अतः माध्यक वर्ग 35–40 की बारंबारता 78 − 45 = 33 है। वर्गीकृत माध्यक = 35 + 5 × (50 − 45)/33 = 35 + 25/33 ≈ 35.76 वर्ष।",
       "keyPoints": [
         "Use cumulative totals around 50.",
         "Find the class frequency of 33.",

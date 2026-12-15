@@ -81,3 +81,9 @@ Revised MCQs 1, 8, 13, 18, 20, 22–23, 25, 28, 30 and C02–C03. Allowed pollin
 Revised MCQs 1, 4–5, 8–11, 13–30, A05–A06, B08 and C01. Replaced distractors unrelated to the stem, distinguished outgoing thermal radiation from incoming sunlight, and made each step of the four-system water pathway explicit. MCQ 29 now uses geodiversity and magnetism without requiring plate tectonics.
 
 Across 13 chapters, 780 records were reviewed. Compared with 837d6e8, 174 of 390 MCQs and 38 of 390 written questions changed, for 212 revised records. Structural comparisons passed on all 26 files.
+
+## Hindi translation follow-up
+
+I checked the Hindi syllabus metadata against English and revised the descriptions of matter and optics in chapters 8 and 10.
+
+The chapter quizzes, teaching packs and supplemental banks supplied no separate Hindi questions, options, explanations or answers for this grade and subject. This check covers existing translations only.

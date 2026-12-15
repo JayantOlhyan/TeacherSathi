@@ -36,7 +36,7 @@
       "marks": 2,
       "difficulty": "Easy",
       "question": "Write the formula for the length of an arc of a sector of a circle with radius r and angle θ.",
-      "questionHi": "त्रिज्या r और कोण θ वाले वृत्त के त्रिज्यखंड के चाप की लंबाई का सूत्र लिखिए।",
+      "questionHi": "त्रिज्या r और कोण θ (डिग्री में) वाले वृत्त के त्रिज्यखंड के चाप की लंबाई का सूत्र लिखिए।",
       "answer": "The length of an arc (l) of a sector is a fraction of the total circumference:\n\nl = θ/(360°) × 2π r",
       "answerHi": "त्रिज्यखंड के चाप की लंबाई (l) कुल परिधि का एक अंश है:\n\nl = θ/(360°) × 2π r",
       "keyPoints": [
@@ -64,7 +64,7 @@
       "marks": 2,
       "difficulty": "Medium",
       "question": "Find the area of a quadrant of a circle whose circumference is 22 cm. Use π ≈ 22/7.",
-      "questionHi": "एक वृत्त के चतुर्थांश (quadrant) का क्षेत्रफल ज्ञात कीजिए जिसकी परिधि 22 सेमी है। π ≈ 22/7 लीजिए।",
+      "questionHi": "एक वृत्त की परिधि 22 सेमी है। उसके एक चतुर्थांश का क्षेत्रफल ज्ञात कीजिए। π ≈ 22/7 लीजिए।",
       "answer": "Let radius be r. Circumference 2π r = 22 ⇒ 2 × 22/7 × r = 22 ⇒ r = 7/2 cm.\n\nA quadrant has an angle θ = 90°.\n\nArea of quadrant = πr²/4 = 1/4 × 22/7 × (7/2)² = 1/4 × 22/7 × 49/4 = 77/8 cm²",
       "answerHi": "मान लीजिए त्रिज्या r है। परिधि 2π r = 22 ⇒ 2 × 22/7 × r = 22 ⇒ r = 7/2 सेमी।\n\nएक चतुर्थांश का कोण θ = 90° होता है।\n\nचतुर्थांश का क्षेत्रफल = πr²/4 = 1/4 × 22/7 × (7/2)² = 1/4 × 22/7 × 49/4 = 77/8 सेमी²",
       "keyPoints": [
@@ -136,7 +136,7 @@
       "question": "What is the relation between the area of a major sector and the area of the circle?",
       "questionHi": "दीर्घ त्रिज्यखंड के क्षेत्रफल और वृत्त के क्षेत्रफल के बीच क्या संबंध है?",
       "answer": "The area of a major sector is calculated by subtracting the area of the minor sector from the total area of the circle:\n\nArea of major sector = π r² - (θ/(360°) × π r²) = π r² (1 - θ/(360°))",
-      "answerHi": "दीर्घ त्रिज्यखंड के क्षेत्रफल की गणना वृत्त के कुल क्षेत्रफल में से लघु त्रिज्यखंड के क्षेत्रफल को घटाकर की जाती है:\n\nदीर्घ त्रिज्यखंड का क्षेत्रफल = π r² - (θ/(360°) × π r²) = π r² (1 - θ/(360°))",
+      "answerHi": "θ को लघु त्रिज्यखंड का केंद्रीय कोण मानिए। दीर्घ त्रिज्यखंड के क्षेत्रफल की गणना वृत्त के कुल क्षेत्रफल में से लघु त्रिज्यखंड के क्षेत्रफल को घटाकर की जाती है:\n\nदीर्घ त्रिज्यखंड का क्षेत्रफल = π r² - (θ/(360°) × π r²) = π r² (1 - θ/(360°))",
       "keyPoints": [
         "Major sector area = Circle Area - Minor sector area."
       ]
@@ -162,7 +162,7 @@
       "marks": 3,
       "difficulty": "Medium",
       "question": "In a circle of radius 21 cm, an arc subtends an angle of 60° at the centre. Find the area of the segment formed by the corresponding chord. Use π ≈ 22/7.",
-      "questionHi": "21 सेमी त्रिज्या वाले एक वृत्त में, एक चाप केंद्र पर 60° का कोण अंतरित करता है। संगत जीवा द्वारा बने वृत्तखंड का क्षेत्रफल ज्ञात कीजिए। π ≈ 22/7 लीजिए।",
+      "questionHi": "21 सेमी त्रिज्या वाले एक वृत्त में, एक चाप केंद्र पर 60° का कोण अंतरित करता है। संगत जीवा द्वारा बने लघु वृत्तखंड का क्षेत्रफल ज्ञात कीजिए। π ≈ 22/7 लीजिए।",
       "answer": "Given r = 21 cm and θ = 60°.\n\nArea of sector = 60/360 × 22/7 × 21² = 1/6 × 22/7 × 441 = 231 cm²\n\nSince the angle is 60° and two sides are radii, the triangle is equilateral.\n\nArea of △ = (√3 × r²)/4 = (√3)/4 × 441 = (441√3)/4 cm²\n\nArea of minor segment = (231 - (441√3)/4) cm²",
       "answerHi": "दिया गया है r = 21 सेमी और θ = 60°।\n\nत्रिज्यखंड का क्षेत्रफल = 60/360 × 22/7 × 21² = 1/6 × 22/7 × 441 = 231 सेमी²\n\nचूँकि कोण 60° है और दो भुजाएँ त्रिज्याएँ हैं, त्रिभुज समबाहु है।\n\n△ का क्षेत्रफल = (√3 × r²)/4 = (√3)/4 × 441 = (441√3)/4 सेमी²\n\nलघु वृत्तखंड का क्षेत्रफल = (231 - (441√3)/4) सेमी²",
       "keyPoints": [
@@ -191,9 +191,9 @@
       "marks": 3,
       "difficulty": "Medium",
       "question": "An umbrella has 8 ribs which are equally spaced. Assuming the umbrella to be a flat circle of radius 45 cm, find the area between the two consecutive ribs of the umbrella. Use π ≈ 22/7.",
-      "questionHi": "एक छतरी में 8 ताने (ribs) हैं जो समान दूरी पर हैं। छतरी को 45 सेमी त्रिज्या वाला एक सपाट वृत्त मानते हुए, छतरी के दो क्रमागत तानों के बीच का क्षेत्रफल ज्ञात कीजिए। π ≈ 22/7 लीजिए।",
+      "questionHi": "एक छतरी में समान कोणीय अंतर पर 8 तीलियाँ हैं। छतरी को 45 सेमी त्रिज्या वाला एक सपाट वृत्त मानते हुए, छतरी के दो क्रमागत तीलियों के बीच का क्षेत्रफल ज्ञात कीजिए। π ≈ 22/7 लीजिए।",
       "answer": "The umbrella is assumed to be a complete circle divided into 8 equal sectors by the 8 ribs.\n\nAngle of each sector (θ) = (360°)/8 = 45°.\n\nHere r = 45 cm.\n\nArea between two ribs = θ/360 × π r² = 45/360 × 22/7 × 45²\n\n= 1/8 × 22/7 × 2025 = (11 × 2025)/(4 × 7) = 22275/28 cm²\n\nThe area is 22275/28 cm² (or approx. 795.54 cm²).",
-      "answerHi": "छतरी को 8 तानों द्वारा 8 समान त्रिज्यखंडों में विभाजित एक पूर्ण वृत्त माना जाता है।\n\nप्रत्येक त्रिज्यखंड का कोण (θ) = (360°)/8 = 45°।\n\nयहाँ r = 45 सेमी है।\n\nदो तानों के बीच का क्षेत्रफल = θ/360 × π r² = 45/360 × 22/7 × 45²\n\n= 1/8 × 22/7 × 2025 = (11 × 2025)/(4 × 7) = 22275/28 सेमी²\n\nक्षेत्रफल 22275/28 सेमी² (या लगभग 795.54 सेमी²) है।",
+      "answerHi": "छतरी को 8 तीलियों द्वारा 8 समान त्रिज्यखंडों में विभाजित एक पूर्ण वृत्त माना जाता है।\n\nप्रत्येक त्रिज्यखंड का कोण (θ) = (360°)/8 = 45°।\n\nयहाँ r = 45 सेमी है।\n\nदो तीलियों के बीच का क्षेत्रफल = θ/360 × π r² = 45/360 × 22/7 × 45²\n\n= 1/8 × 22/7 × 2025 = (11 × 2025)/(4 × 7) = 22275/28 सेमी²\n\nक्षेत्रफल 22275/28 सेमी² (या लगभग 795.54 सेमी²) है।",
       "keyPoints": [
         "Find angle: 360 / 8 = 45°.",
         "Calculate sector area."
@@ -235,7 +235,7 @@
       "marks": 4,
       "difficulty": "Hard",
       "question": "Competency-Based Question: A car has two wipers which do not overlap. Each wiper has a blade of length 25 cm sweeping through an angle of 115°. Find the total area cleaned at each sweep of the blades. Use π ≈ 22/7. Assume each blade rotates about one end.",
-      "questionHi": "योग्यता-आधारित प्रश्न: एक कार में दो वाइपर (wipers) हैं जो कभी एक-दूसरे को नहीं ढकते (overlap)। प्रत्येक वाइपर की पत्ती (blade) की लंबाई 25 सेमी है और यह 115° के कोण तक घूमकर सफाई कर सकता है। पत्तियों की प्रत्येक बुहार (sweep) पर साफ होने वाला कुल क्षेत्रफल ज्ञात कीजिए। π ≈ 22/7 लीजिए। मान लें कि प्रत्येक पत्ती अपने एक सिरे के परितः घूमती है।",
+      "questionHi": "योग्यता-आधारित प्रश्न: एक कार में दो वाइपर (wipers) हैं जिनके साफ किए हुए क्षेत्र एक-दूसरे को नहीं ढकते। प्रत्येक वाइपर की पत्ती (blade) की लंबाई 25 सेमी है और यह 115° के कोण तक घूमकर सफाई कर सकता है। पत्तियों की प्रत्येक बुहार (sweep) पर साफ होने वाला कुल क्षेत्रफल ज्ञात कीजिए। π ≈ 22/7 लीजिए। मान लें कि प्रत्येक पत्ती अपने एक सिरे के परितः घूमती है।",
       "answer": "The area cleaned by one wiper blade is exactly the area of a sector of a circle where the radius is the length of the blade (r = 25 cm) and the angle swept is θ = 115°.\n\nArea cleaned by one blade = θ/(360°) × π r² = 115/360 × 22/7 × 25²\n\n= 23/72 × 22/7 × 625 = (23 × 11 × 625)/(36 × 7) = 158125/252 cm²\n\nSince there are two identical wipers working simultaneously and they do not overlap, we multiply this area by 2 to find the total cleaned area.\n\nTotal Area = 2 × 158125/252 = 158125/126 cm²\n\nThe total area cleaned is 158125/126 cm² (approx. 1254.96 cm²).",
       "answerHi": "एक वाइपर पत्ती द्वारा साफ किया गया क्षेत्र ठीक एक वृत्त के त्रिज्यखंड का क्षेत्रफल है जहाँ त्रिज्या पत्ती की लंबाई (r = 25 सेमी) है और घुमा गया कोण θ = 115° है।\n\nएक पत्ती द्वारा साफ किया गया क्षेत्रफल = θ/(360°) × π r² = 115/360 × 22/7 × 25²\n\n= 23/72 × 22/7 × 625 = (23 × 11 × 625)/(36 × 7) = 158125/252 सेमी²\n\nचूँकि दो एक समान वाइपर एक साथ काम कर रहे हैं और वे ओवरलैप नहीं करते हैं, कुल साफ किया गया क्षेत्रफल ज्ञात करने के लिए हम इस क्षेत्रफल को 2 से गुणा करते हैं।\n\nकुल क्षेत्रफल = 2 × 158125/252 = 158125/126 सेमी²\n\nकुल साफ किया गया क्षेत्रफल 158125/126 सेमी² (लगभग 1254.96 सेमी²) है।",
       "keyPoints": [

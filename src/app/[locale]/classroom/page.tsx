@@ -28,163 +28,19 @@ import { ClassroomStudentPicker } from "@/components/classroom/ClassroomStudentP
 import { ConfirmDialog } from "@/components/ui/Dialog";
 import type { PresentationSlide } from "@/lib/validations/resources";
 
-// Preset Curricula for Direct Smartboard Selection (UX-004)
+import { classroomSlides } from "@/lib/teaching/classroomSlides";
+import investigation from "@/lib/teaching/packs/g8-science-1.json";
+import nutrition from "@/lib/teaching/packs/g6-science-3.json";
+import reactions from "@/lib/teaching/packs/science-1.json";
+
 const PRESET_CHAPTERS = [
-  {
-    grade: "Class 8",
-    subject: "Science",
-    chapter: "Chapter 1",
-    title: "Crop Production and Management",
-    slides: [
-      {
-        type: "TITLE" as const,
-        title: "Crop Production and Management",
-        subtitle: "NCERT Class 8 Science • Chapter 1",
-        body: "Comprehensive Smartboard module covering agricultural practices, soil prep, and modern irrigation.",
-      },
-      {
-        type: "CONTENT" as const,
-        title: "Key Agricultural Practices",
-        subtitle: "Sequential Steps for High-Yield Farming",
-        bullets: [
-          "Preparation of Soil (Tilling and Ploughing to aerate roots)",
-          "Selection and Sowing of high-yielding, clean seeds",
-          "Adding Manure and Fertilisers to replenish nitrogen & minerals",
-          "Irrigation (Scheduling water delivery according to crop stage)",
-          "Weeding and Protection from Pests",
-          "Harvesting and Safe Storage in silos/granaries",
-        ],
-      },
-      {
-        type: "IMAGE" as const,
-        title: "Modern Irrigation: Drip System",
-        body: "Water falls drop-by-drop directly at the position of the roots. Ideal for regions with acute water scarcity.",
-      },
-      {
-        type: "DIAGRAM" as const,
-        title: "The Nitrogen Cycle in Nature",
-        body: "Circulation of atmospheric nitrogen through living organisms and soil chemistry.",
-        diagram_code: `Atmospheric Nitrogen (N2)
-  ├──> Biological Fixation (Rhizobium in leguminous roots & Cyanobacteria)
-  ├──> Lightning Fixation (Nitrates in rainwater)
-  ├──> Soil Nitrates & Nitrites (Plant absorption)
-  └──> Decomposer Bacteria ──> Denitrifying Bacteria ──> N2 released back`,
-      },
-      {
-        type: "QUESTION" as const,
-        title: "Formative Check: Soil Enrichment",
-        question_text: "Which of the following organic fertilizers improves both soil texture and water retention capacity?",
-        question_options: ["Urea (Synthetic)", "Decomposed Manure", "Ammonium Sulphate", "Potash"],
-        correct_option_index: 1,
-      },
-      {
-        type: "ACTIVITY" as const,
-        title: "Class Activity: Seed Quality Test",
-        activity_prompt: "Place a handful of gram seeds in a beaker of water. Observe and note down why damaged hollow seeds float while healthy seeds sink.",
-        bullets: [
-          "Take a 250ml glass beaker and fill half with clean water",
-          "Drop 20 gram seeds and stir gently",
-          "Wait 2 minutes and observe which seeds sink and which float",
-          "Discuss with your partner why damaged seeds become lighter",
-        ],
-      },
-      {
-        type: "SUMMARY" as const,
-        title: "Chapter 1 Summary & Revision",
-        bullets: [
-          "Kharif crops: Sown in rainy season (June–Sept) e.g., Paddy, Maize.",
-          "Rabi crops: Grown in winter (Oct–March) e.g., Wheat, Mustard, Gram.",
-          "Organic manure is superior to chemical fertilisers for soil sustainability.",
-          "Drip irrigation provides maximum water efficiency with zero runoff loss.",
-        ],
-      },
-    ],
-  },
-  {
-    grade: "Class 6",
-    subject: "Science",
-    chapter: "Chapter 2",
-    title: "Components of Food",
-    slides: [
-      {
-        type: "TITLE" as const,
-        title: "Components of Food",
-        subtitle: "NCERT Class 6 Science • Chapter 2",
-        body: "Nutrients, balanced diet, and deficiency disease prevention for young learners.",
-      },
-      {
-        type: "CONTENT" as const,
-        title: "Essential Food Nutrients",
-        subtitle: "Major Nutrients Required by Human Body",
-        bullets: [
-          "Carbohydrates & Fats: Energy-giving foods (Wheat, Rice, Ghee, Oils)",
-          "Proteins: Body-building foods for growth and tissue repair (Pulses, Milk, Eggs)",
-          "Vitamins & Minerals: Protective nutrients preventing diseases (Fruits, Vegetables)",
-          "Dietary Fibre (Roughage): Facilitates healthy digestive peristalsis",
-          "Water: Absorbs essential nutrients and flushes out metabolic waste",
-        ],
-      },
-      {
-        type: "QUESTION" as const,
-        title: "Nutrient Identification",
-        question_text: "Which vitamin is synthesized in our body upon exposure to morning sunlight?",
-        question_options: ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
-        correct_option_index: 3,
-      },
-      {
-        type: "SUMMARY" as const,
-        title: "Balanced Diet Takeaway",
-        bullets: [
-          "A balanced diet contains adequate proportions of all required nutrients plus roughage and water.",
-          "Deficiency of Vitamin C leads to Scurvy with bleeding gums.",
-          "Iodine deficiency causes Goitre with swollen thyroid glands.",
-        ],
-      },
-    ],
-  },
-  {
-    grade: "Class 10",
-    subject: "Science",
-    chapter: "Chapter 1",
-    title: "Chemical Reactions and Equations",
-    slides: [
-      {
-        type: "TITLE" as const,
-        title: "Chemical Reactions and Equations",
-        subtitle: "NCERT Class 10 Science • Chapter 1",
-        body: "Balancing equations, types of reactions, and redox processes in daily life.",
-      },
-      {
-        type: "CONTENT" as const,
-        title: "Types of Chemical Reactions",
-        subtitle: "Fundamental Classification",
-        bullets: [
-          "Combination Reaction: Two or more reactants combine to form a single product",
-          "Decomposition Reaction: Single reactant breaks down to form multiple products",
-          "Displacement Reaction: More reactive element displaces less reactive element",
-          "Double Displacement: Exchange of ions between two aqueous compounds",
-          "Oxidation & Reduction (Redox): Loss and gain of electrons or oxygen",
-        ],
-      },
-      {
-        type: "QUESTION" as const,
-        title: "Reaction Identification",
-        question_text: "What type of reaction occurs when Quicklime (CaO) reacts vigorously with water to form Slaked Lime?",
-        question_options: ["Decomposition", "Combination & Exothermic", "Displacement", "Endothermic"],
-        correct_option_index: 1,
-      },
-      {
-        type: "SUMMARY" as const,
-        title: "Key Revision Takeaways",
-        bullets: [
-          "Mass is neither created nor destroyed in a chemical reaction (Law of Conservation of Mass).",
-          "Corrosion and rancidity are everyday impacts of oxidation.",
-          "Antioxidants prevent oxidation of fatty and oily food items.",
-        ],
-      },
-    ],
-  },
-];
+  { grade: "Class 8", chapter: "Chapter 1", pack: investigation },
+  { grade: "Class 6", chapter: "Chapter 3", pack: nutrition },
+  { grade: "Class 10", chapter: "Chapter 1", pack: reactions },
+].map(({ grade, chapter, pack }) => ({
+  grade, subject: "Science", chapter, title: pack.source.title,
+  slides: classroomSlides(pack.source.title, pack.lesson),
+}));
 
 export default function ClassroomKioskPage() {
   const [boardId, setBoardId] = useState("Board-001");
@@ -225,7 +81,7 @@ export default function ClassroomKioskPage() {
     subject: "science",
     subjectName: "Science",
     chapter: "chapter-1",
-    title: "Crop Production and Management",
+    title: PRESET_CHAPTERS[0].title,
   });
 
   const timerIntervalRef = useRef<NodeJS.Timeout | null>(null);
@@ -246,10 +102,10 @@ export default function ClassroomKioskPage() {
       const chapterParam = params.get("chapter");
 
       let computedTitle = "Grade 8 • Science — Live Smartboard Session";
-      if (titleParam || gradeParam || subjectParam) {
+      if (titleParam || gradeParam || subjectParam || chapterParam) {
         const cleanGrade = gradeParam ? gradeParam.replace("class-", "Class ") : "Class 8";
         const cleanSub = subjectParam ? subjectParam.charAt(0).toUpperCase() + subjectParam.slice(1) : "Science";
-        computedTitle = `${cleanGrade ? cleanGrade + " • " : ""}${cleanSub ? cleanSub + " — " : ""}${titleParam || PRESET_CHAPTERS[0].title}`;
+        computedTitle = `${cleanGrade ? cleanGrade + " • " : ""}${cleanSub ? cleanSub + " — " : ""}${titleParam || chapterParam || "Chapter 1"}`;
         setSessionTitle(computedTitle);
 
         setCurriculumContext({
@@ -258,22 +114,11 @@ export default function ClassroomKioskPage() {
           subject: subjectParam || "science",
           subjectName: cleanSub,
           chapter: chapterParam || "chapter-1",
-          title: titleParam || PRESET_CHAPTERS[0].title,
+          title: titleParam || chapterParam || "Chapter 1",
         });
 
-        if (titleParam) {
-          setPresentationSlides((prev) => {
-            const updated = [...prev];
-            if (updated[0]) {
-              updated[0] = {
-                ...updated[0],
-                title: titleParam,
-                subtitle: `NCERT ${cleanGrade} ${cleanSub}`,
-              };
-            }
-            return updated;
-          });
-        }
+        setActivePresetIndex(-1);
+        setPresentationSlides([{type: "TITLE", title: computedTitle, body: "Loading lesson…"}]);
       }
 
       const existingSessionId = params.get("sessionId") || params.get("session_id");
@@ -361,20 +206,41 @@ export default function ClassroomKioskPage() {
     role: "DISPLAY",
   });
 
-  // Fetch real presentation slides if custom presentation is loaded
+  // Never reuse the default science deck under a different chapter title.
   useEffect(() => {
     const pid = state?.presentation.presentationId;
-    if (pid && pid !== "pres-crop-production" && pid !== "pres-default" && pid !== "pres-1") {
-      fetch(`/api/presentations/${pid}`)
-        .then((res) => (res.ok ? res.json() : null))
-        .then((json) => {
-          if (json?.data?.content?.slides?.length) {
-            setPresentationSlides(json.data.content.slides);
-          }
-        })
-        .catch(() => {});
-    }
-  }, [state?.presentation.presentationId]);
+    const custom = pid && !["pres-crop-production", "pres-default", "pres-1", "pres-standalone"].includes(pid);
+    const controller = new AbortController();
+    const { grade, subject, chapter, gradeName, subjectName } = curriculumContext;
+    const load = async () => {
+      let slides: PresentationSlide[];
+      if (custom) {
+        const response = await fetch(`/api/presentations/${encodeURIComponent(pid)}`, {signal: controller.signal});
+        if (!response.ok) throw new Error("Presentation unavailable");
+        slides = (await response.json()).data?.content?.slides;
+      } else if (activePresetIndex >= 0) {
+        slides = PRESET_CHAPTERS[activePresetIndex].slides;
+      } else {
+        const query = new URLSearchParams({grade, format: "classroom"});
+        const response = await fetch(`/api/teaching/${encodeURIComponent(subject)}/${encodeURIComponent(chapter)}?${query}`, {signal: controller.signal});
+        if (!response.ok) throw new Error("Lesson unavailable");
+        const { title, lesson } = await response.json();
+        if (controller.signal.aborted) return;
+        setSessionTitle(`${gradeName} • ${subjectName} — ${title}`);
+        slides = classroomSlides(title, lesson);
+      }
+      if (controller.signal.aborted) return;
+      if (!slides?.length) throw new Error("No slides");
+      setPresentationSlides(slides);
+      setCurrentSlideIndex(index => index < slides.length ? index : 0);
+    };
+    load().catch(() => {
+      if (controller.signal.aborted) return;
+      setPresentationSlides([{type: "TITLE", title: "Lesson unavailable", body: "Reopen the chapter or choose another lesson."}]);
+      setCurrentSlideIndex(0);
+    });
+    return () => controller.abort();
+  }, [state?.presentation.presentationId, curriculumContext, activePresetIndex]);
 
   // Request new pairing token from server (optional)
   const requestPairingToken = useCallback(async () => {
@@ -931,7 +797,6 @@ export default function ClassroomKioskPage() {
                 chapter={curriculumContext.chapter}
                 chapterTitle={curriculumContext.title}
                 currentSlideIndex={currentSlideIndex}
-                totalStudents={24}
                 onClose={() => setActiveTab("content")}
                 onOpenWhiteboard={() => setActiveTab("whiteboard")}
                 onOpenSaathi={() => {

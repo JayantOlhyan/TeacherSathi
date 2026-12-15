@@ -127,3 +127,9 @@ Each section covers the complete English lesson, all 30 MCQ stems, choices, keys
 - **A01–A10** · 35, 48, 80, 30000, 48, 60, doubles, 9, equal (restored factor ½), one million.
 - **B01–B10** · 15, 6, 45, 14, 42, 96 tiles, 18, equal 36 with perimeters 24 and 26, 0.3, ₹3600.
 - **C01–C10** · 60, 14, 64 m² and ₹3200, 72, 10% decrease, 53, 70, height 4 rules out 3, 26000 m² (specified pond inside field), largest 36.
+
+## Hindi translation follow-up
+
+I checked the Hindi syllabus metadata against English and revised direct and inverse proportion terminology in chapters 7 and 10.
+
+The chapter quizzes, teaching packs and supplemental banks supplied no separate Hindi questions, options, explanations or answers for this grade and subject. This check covers existing translations only.

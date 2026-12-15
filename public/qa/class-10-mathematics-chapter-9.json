@@ -119,8 +119,8 @@
       "type": "short",
       "marks": 2,
       "difficulty": "Medium",
-      "question": "A bridge across a river makes an angle of 45° with the river bank. If the length of the bridge across the river is 150 m, find the width of the river.",
-      "questionHi": "नदी के ऊपर एक पुल नदी के किनारे के साथ 45° का कोण बनाता है। यदि नदी के ऊपर पुल की लंबाई 150 मीटर है, तो नदी की चौड़ाई ज्ञात कीजिए।",
+      "question": "A horizontal bridge crosses a river with straight, parallel banks at an angle of 45° to the banks. If the length of the bridge across the river is 150 m, find the width of the river.",
+      "questionHi": "समांतर किनारों वाली नदी के ऊपर एक सीधा क्षैतिज पुल नदी के किनारे के साथ 45° का कोण बनाता है। यदि नदी के ऊपर पुल की लंबाई 150 मीटर है, तो नदी की चौड़ाई ज्ञात कीजिए।",
       "answer": "Let the width of the river be w. The bridge forms the hypotenuse of a right-angled triangle.\n\nsin 45° = w/(Length of bridge) ⇒ 1/(√2) = w/150\n\nw = 150/(√2) = 75√2 m",
       "answerHi": "मान लीजिए नदी की चौड़ाई w है। पुल एक समकोण त्रिभुज का कर्ण बनाता है।\n\nsin 45° = w/(पुल की लंबाई) ⇒ 1/(√2) = w/150\n\nw = 150/(√2) = 75√2 मीटर",
       "keyPoints": [
@@ -179,8 +179,8 @@
       "difficulty": "Medium",
       "question": "The angle of elevation of the top of a building from the foot of a tower is 30° and the angle of elevation of the top of the tower from the foot of the building is 60°. If the tower is 50 m high, find the height of the building.",
       "questionHi": "एक मीनार के पाद-बिंदु से एक भवन के शिखर का उन्नयन कोण 30° है और भवन के पाद-बिंदु से मीनार के शिखर का उन्नयन कोण 60° है। यदि मीनार की ऊँचाई 50 मीटर है, तो भवन की ऊँचाई ज्ञात कीजिए।",
-      "answer": "Let the distance between the building and the tower be x and the building's height be h.\n\nFrom the tower's base triangle:\n\ntan 60° = 50/x ⇒ √3 = 50/x ⇒ x = 50/(√3)\n\nFrom the building's base triangle:\n\ntan 30° = h/x ⇒ 1/(√3) = h/(50/(√3))\n\nh = 1/(√3) × 50/(√3) = 50/3 m",
-      "answerHi": "मान लीजिए भवन और मीनार के बीच की दूरी x है और भवन की ऊँचाई h है।\n\nमीनार के आधार वाले त्रिभुज से:\n\ntan 60° = 50/x ⇒ √3 = 50/x ⇒ x = 50/(√3)\n\nभवन के आधार वाले त्रिभुज से:\n\ntan 30° = h/x ⇒ 1/(√3) = h/(50/(√3))\n\nh = 1/(√3) × 50/(√3) = 50/3 मीटर",
+      "answer": "Let the distance between the building and the tower be x and the building's height be h.\n\nLooking from the foot of the building toward the tower:\n\ntan 60° = 50/x ⇒ √3 = 50/x ⇒ x = 50/(√3)\n\nLooking from the foot of the tower toward the building:\n\ntan 30° = h/x ⇒ 1/(√3) = h/(50/(√3))\n\nh = 1/(√3) × 50/(√3) = 50/3 m",
+      "answerHi": "मान लीजिए भवन और मीनार के बीच की दूरी x है और भवन की ऊँचाई h है।\n\nभवन के पाद से मीनार के शिखर की ओर देखने पर:\n\ntan 60° = 50/x ⇒ √3 = 50/x ⇒ x = 50/(√3)\n\nमीनार के पाद से भवन के शिखर की ओर देखने पर:\n\ntan 30° = h/x ⇒ 1/(√3) = h/(50/(√3))\n\nh = 1/(√3) × 50/(√3) = 50/3 मीटर",
       "keyPoints": [
         "Find distance x using tower's height.",
         "Use x to find building's height h."
@@ -310,7 +310,7 @@
       "question": "An aeroplane is 200 m vertically above a point between the ends of a straight cross-section perpendicular to two parallel riverbanks. The angles of depression to the two ends are 45° and 60°. Find the exact width of the river and round it to the nearest centimetre.",
       "questionHi": "एक नदी के दोनों किनारे समांतर हैं। दोनों किनारों को लंबवत जोड़ने वाले रेखाखंड के सिरों के बीच स्थित एक बिंदु से 200 मीटर ठीक ऊपर एक विमान है। दोनों सिरों के अवनमन कोण 45° और 60° हैं। नदी की चौड़ाई का सटीक मान तथा निकटतम सेंटीमीटर तक उसका सन्निकट मान ज्ञात कीजिए।",
       "answer": "Let P be the point directly below the plane and B and C the two ends of the cross-section. The angles of elevation at B and C equal the corresponding angles of depression. Hence BP=200/tan45°=200 m and PC=200/tan60°=200/√3 m. Since P lies between the banks, the width is BP+PC=200+200√3/3 m. Rounding once at the end gives 315.47 m.",
-      "answerHi": "विमान के ठीक नीचे बिंदु P तथा रेखाखंड के दोनों सिरे B और C मानिए। B और C पर उन्नयन कोण संगत अवनमन कोणों के बराबर हैं। इसलिए BP=200/tan45°=200 मीटर और PC=200/tan60°=200/√3 मीटर हैं। P दोनों किनारों के बीच है, अतः चौड़ाई BP+PC=200+200√3/3 मीटर है। अंत में निकटतम सेंटीमीटर तक पूर्णांकित करने पर 315.47 मीटर मिलता है।",
+      "answerHi": "विमान के ठीक नीचे बिंदु P तथा रेखाखंड के दोनों सिरे B और C मानिए। B और C पर उन्नयन कोण संगत अवनमन कोणों के बराबर हैं। इसलिए BP=200/tan45°=200 मीटर और PC=200/tan60°=200/√3 मीटर हैं। P दोनों किनारों के बीच है, अतः चौड़ाई BP+PC=200+200√3/3 मीटर है। निकटतम सेंटीमीटर तक चौड़ाई लगभग 315.47 मीटर है।",
       "keyPoints": [
         "BP = 200 m",
         "PC = 200/√3 m",
@@ -326,7 +326,7 @@
       "question": "A plane flies horizontally directly away from a fixed ground observer at a constant altitude of 1500√3 m. Its angle of elevation drops from 60° to 30° in 15 s. Find its average speed in km/h.",
       "questionHi": "एक विमान भूमि पर स्थिर प्रेक्षक से सीधे दूर क्षैतिज दिशा में 1500√3 मीटर की स्थिर ऊँचाई पर उड़ रहा है। 15 सेकंड में उन्नयन कोण 60° से घटकर 30° हो जाता है। औसत चाल किमी/घंटा में ज्ञात कीजिए।",
       "answer": "Let the initial point of the plane be A and the final point after 15 seconds be B. The constant height is h = 1500√3 m. Let the observer be at point O.\n\nLet the horizontal distance for the 60° elevation be x:\n\ntan 60° = (1500√3)/x ⇒ √3 = (1500√3)/x ⇒ x = 1500 m\n\nLet the total horizontal distance for the 30° elevation be (x + y), where y is the distance travelled by the plane in 15 seconds:\n\ntan 30° = (1500√3)/(x + y) ⇒ 1/(√3) = (1500√3)/(1500 + y)\n\n1500 + y = 1500√3 × √3 = 4500 ⇒ y = 4500 - 1500 = 3000 m\n\nThe plane travelled 3000 m in 15 seconds.\n\nSpeed (m/s) = 3000/15 = 200 m/s\n\nTo convert to km/hr, multiply by 18/5:\n\nSpeed = 200 × 18/5 = 40 × 18 = 720 km/hr",
-      "answerHi": "मान लीजिए जहाज का प्रारंभिक बिंदु A है और 15 सेकंड बाद अंतिम बिंदु B है। निरंतर ऊँचाई h = 1500√3 मीटर है। मान लीजिए प्रेक्षक बिंदु O पर है।\n\nमान लीजिए 60° उन्नयन के लिए क्षैतिज दूरी x है:\n\ntan 60° = (1500√3)/x ⇒ √3 = (1500√3)/x ⇒ x = 1500 मीटर\n\nमान लीजिए 30° उन्नयन के लिए कुल क्षैतिज दूरी (x + y) है, जहाँ y, 15 सेकंड में जहाज द्वारा तय की गई दूरी है:\n\ntan 30° = (1500√3)/(x + y) ⇒ 1/(√3) = (1500√3)/(1500 + y)\n\n1500 + y = 1500√3 × √3 = 4500 ⇒ y = 4500 - 1500 = 3000 मीटर\n\nजहाज ने 15 सेकंड में 3000 मीटर की यात्रा की।\n\nगति (मीटर/सेकंड) = 3000/15 = 200 मीटर/सेकंड\n\nकिमी/घंटा में बदलने के लिए, 18/5 से गुणा करें:\n\nगति = 200 × 18/5 = 40 × 18 = 720 किमी/घंटा",
+      "answerHi": "मान लीजिए विमान का प्रारंभिक बिंदु A है और 15 सेकंड बाद अंतिम बिंदु B है। निरंतर ऊँचाई h = 1500√3 मीटर है। मान लीजिए प्रेक्षक बिंदु O पर है।\n\nमान लीजिए 60° उन्नयन के लिए क्षैतिज दूरी x है:\n\ntan 60° = (1500√3)/x ⇒ √3 = (1500√3)/x ⇒ x = 1500 मीटर\n\nमान लीजिए 30° उन्नयन के लिए कुल क्षैतिज दूरी (x + y) है, जहाँ y, 15 सेकंड में विमान द्वारा तय की गई दूरी है:\n\ntan 30° = (1500√3)/(x + y) ⇒ 1/(√3) = (1500√3)/(1500 + y)\n\n1500 + y = 1500√3 × √3 = 4500 ⇒ y = 4500 - 1500 = 3000 मीटर\n\nविमान ने 15 सेकंड में 3000 मीटर की यात्रा की।\n\nऔसत चाल (मीटर/सेकंड) = 3000/15 = 200 मीटर/सेकंड\n\nकिमी/घंटा में बदलने के लिए, 18/5 से गुणा करें:\n\nऔसत चाल = 200 × 18/5 = 40 × 18 = 720 किमी/घंटा",
       "keyPoints": [
         "Find initial horizontal distance x.",
         "Find total distance x + y, solve for y.",

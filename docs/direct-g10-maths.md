@@ -145,3 +145,29 @@ The scope comprises each English lesson, all ten MCQ prompts, options, keys and 
 ## Validation
 
 All 140 recorded MCQ choices matched the stored keys. Every quiz item had four distinct option texts. All 420 written items had one rubric point per mark. All 281 supplemental records were checked for residual TeX. The registered pack and quiz inventory suites passed all 374 tests. These are structural checks in addition to the calculations above. The existing bank contains no separate supplemental file for Chapter 5.
+
+## Hindi translation follow-up
+
+I screened all 281 supplemental pairs in chapters 1–4 and 6–14 for numeric, notation, script and terminology differences, reading flagged cases alongside English. Chapter 5 had no bilingual supplemental bank. The key points here are English. I compared headings with NCERT files jhmh101–114 and aligned the [chapter 3 title](https://ncert.nic.in/textbook/pdf/jhmh103.pdf) in the syllabus and bank. Syllabus wording also changed in chapters 1, 5 and 13.
+
+I clarified the trigonometric working in 8 q19 and q20 and rounding in 9 q22. The exact width 200 + 200√3/3 m rounds to 315.47 m. I corrected terminology in 13 q1, q4, q5, q8, q13, q14, q16 and q18. The Hindi [statistics chapter](https://ncert.nic.in/textbook/pdf/jhmh113.pdf) distinguishes माध्यक (median), माध्य (mean) and बहुलक (mode).
+
+This second pass combined automated comparisons with targeted reading. The chapter quiz and teaching pack supplied no separate Hindi options or explanations.
+
+I then reread all 281 Hindi questions and answers individually. Counts in chapter order are 30, 25, 25, 22, 0, 21, 19, 21, 24, 19, 19, 19, 18 and 19. I used the English text for ambiguity checks. Hindi NCERT chapter files were available, although the legacy Hindi font encoding limits automated comparison of extracted text. All 58 revised items are listed below, including the first screening changes.
+
+| Chapter | Questions | Review findings |
+| --- | --- | --- |
+| 1 | 2, 5, 9, 11, 13, 14, 17, 19, 22–24, 26, 29–30 | Localized HCF and LCM explanations, including the formula-only answer in q2. Clarified the common factor, alternative group sizes, separate bell intervals and complete rows. |
+| 2 | 4, 16, 17 | Clarified nonzero constant multiples, non-horizontal lines and the common factor. |
+| 3 | 3, 15, 22 | Compared coefficients without dividing by possibly zero terms. Clarified the flat daily rate. |
+| 4 | None | Checked roots, rejected invalid cases and units. |
+| 6 | 1, 6, 18 | Clarified point locations, the order of corresponding vertices and shared altitude in the [triangle proofs](https://ncert.nic.in/textbook/pdf/jhmh106.pdf). |
+| 7 | 8, 15 | Corrected the term for collinearity and introduced labels for the vertices. |
+| 8 | 4, 14, 15, 17, 19–20 | Clarified domains, the common denominator, cancellation conditions, square roots and terms in the identities. |
+| 9 | 9, 13, 22–23 | Specified parallel banks, observation positions, rounding and aircraft speed. |
+| 10 | 17 | Kept the beam description consistent with the problem. |
+| 11 | 3, 5, 10, 12, 14, 17 | Clarified degrees, the circumference of the full circle, minor angles and segments, umbrella spokes and non-overlapping swept areas. |
+| 12 | 2–3, 11, 19 | Specified full shared faces and the positions of the cones and hemisphere. |
+| 13 | 1, 4, 5, 8, 13, 14, 16, 18 | Distinguished mean, median and mode. |
+| 14 | 4, 11–13 | Defined H and T in Hindi, clarified the sum for each pair of dice and stated random selection. |

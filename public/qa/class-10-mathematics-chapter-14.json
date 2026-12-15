@@ -53,7 +53,7 @@
       "question": "Two fair coins are tossed independently. What is the probability of getting at least one head?",
       "questionHi": "दो निष्पक्ष सिक्के स्वतंत्र रूप से उछाले जाते हैं। कम से कम एक चित (head) आने की प्रायिकता क्या है?",
       "answer": "The possible outcomes are {HH, HT, TH, TT}. Total outcomes = 4.\nFavorable outcomes for getting \"at least one head\" (one or more) are {HH, HT, TH}. Total favorable outcomes = 3.\n\n\nP(at least one head) = 3/4",
-      "answerHi": "संभव परिणाम {HH, HT, TH, TT} हैं। कुल परिणाम = 4।\n\"कम से कम एक चित\" (एक या अधिक) प्राप्त करने के अनुकूल परिणाम {HH, HT, TH} हैं। कुल अनुकूल परिणाम = 3।\n\n\nP(कम से कम एक चित) = 3/4",
+      "answerHi": "H से चित और T से पट दर्शाएँ। संभव परिणाम {HH, HT, TH, TT} हैं। कुल परिणाम = 4।\n\"कम से कम एक चित\" (एक या अधिक) प्राप्त करने के अनुकूल परिणाम {HH, HT, TH} हैं। कुल अनुकूल परिणाम = 3।\n\n\nP(कम से कम एक चित) = 3/4",
       "keyPoints": [
         "Sample space: {HH, HT, TH, TT}.",
         "Favorable ('at least one H'): {HH, HT, TH}.",
@@ -158,7 +158,7 @@
       "question": "Three fair coins are tossed independently. Find the probability of getting: (i) exactly two heads, (ii) at most two heads.",
       "questionHi": "तीन निष्पक्ष सिक्के स्वतंत्र रूप से उछाले जाते हैं। प्राप्त करने की प्रायिकता ज्ञात कीजिए: (i) ठीक दो चित, (ii) अधिक से अधिक दो चित।",
       "answer": "The total possible outcomes when 3 coins are tossed are 8: {HHH, HHT, HTH, THH, HTT, THT, TTH, TTT}.\n\n1. Exactly two heads: The favorable outcomes are {HHT, HTH, THH} (Total = 3).\n\nP(Exactly 2 heads) = 3/8\n\n\n2. At most two heads: This means 0, 1, or 2 heads (everything except HHH). The favorable outcomes are 7.\n\nP(At most 2 heads) = 7/8",
-      "answerHi": "जब 3 सिक्के उछाले जाते हैं तो कुल संभव परिणाम 8 होते हैं: {HHH, HHT, HTH, THH, HTT, THT, TTH, TTT}।\n\n1. ठीक दो चित: अनुकूल परिणाम {HHT, HTH, THH} हैं (कुल = 3)।\n\nP(ठीक 2 चित) = 3/8\n\n\n2. अधिक से अधिक दो चित: इसका मतलब है 0, 1, या 2 चित (HHH को छोड़कर सब कुछ)। अनुकूल परिणाम 7 हैं।\n\nP(अधिक से अधिक 2 चित) = 7/8",
+      "answerHi": "H से चित और T से पट दर्शाएँ। जब 3 सिक्के उछाले जाते हैं तो कुल संभव परिणाम 8 होते हैं: {HHH, HHT, HTH, THH, HTT, THT, TTH, TTT}।\n\n1. ठीक दो चित: अनुकूल परिणाम {HHT, HTH, THH} हैं (कुल = 3)।\n\nP(ठीक 2 चित) = 3/8\n\n\n2. अधिक से अधिक दो चित: इसका मतलब है 0, 1, या 2 चित (HHH को छोड़कर सब कुछ)। अनुकूल परिणाम 7 हैं।\n\nP(अधिक से अधिक 2 चित) = 7/8",
       "keyPoints": [
         "Sample space has 8 outcomes.",
         "Exactly 2 heads: {HHT, HTH, THH} -> 3/8.",
@@ -173,7 +173,7 @@
       "question": "Two fair dice numbered 1 to 6, one blue and one grey, are rolled independently. Write down all the possible outcomes. What is the probability that the sum of the two numbers appearing on the top of the dice is: (i) 8, (ii) 13, (iii) less than or equal to 12?",
       "questionHi": "1 से 6 तक अंकित दो निष्पक्ष पासे, एक नीला और एक धूसर, स्वतंत्र रूप से फेंके जाते हैं। सभी संभव परिणाम लिखिए। प्रायिकता क्या है कि पासों के ऊपर आने वाली दो संख्याओं का योग: (i) 8 है, (ii) 13 है, (iii) 12 से कम या उसके बराबर है?",
       "answer": "All 36 equally likely pairs (blue, grey) are listed below.\n(1,1) (1,2) (1,3) (1,4) (1,5) (1,6)\n(2,1) (2,2) (2,3) (2,4) (2,5) (2,6)\n(3,1) (3,2) (3,3) (3,4) (3,5) (3,6)\n(4,1) (4,2) (4,3) (4,4) (4,5) (4,6)\n(5,1) (5,2) (5,3) (5,4) (5,5) (5,6)\n(6,1) (6,2) (6,3) (6,4) (6,5) (6,6)\n\n\n1. Sum is 8: Favorable outcomes are (2,6), (3,5), (4,4), (5,3), (6,2). (Total = 5).\n\nP(Sum is 8) = 5/36\n\n\n2. Sum is 13: The maximum sum is 6 + 6 = 12. Getting 13 is an impossible event.\n\nP(Sum is 13) = 0\n\n\n3. Sum ≤ 12: All 36 outcomes have a sum less than or equal to 12. This is a sure event.\n\nP(Sum ≤ 12) = 36/36 = 1",
-      "answerHi": "सभी 36 समप्रायिक युग्म (नीला, धूसर) नीचे दिए हैं।\n(1,1) (1,2) (1,3) (1,4) (1,5) (1,6)\n(2,1) (2,2) (2,3) (2,4) (2,5) (2,6)\n(3,1) (3,2) (3,3) (3,4) (3,5) (3,6)\n(4,1) (4,2) (4,3) (4,4) (4,5) (4,6)\n(5,1) (5,2) (5,3) (5,4) (5,5) (5,6)\n(6,1) (6,2) (6,3) (6,4) (6,5) (6,6)\n\n\n1. योग 8 है: अनुकूल परिणाम (2,6), (3,5), (4,4), (5,3), (6,2) हैं। (कुल = 5)।\n\nP(योग 8 है) = 5/36\n\n\n2. योग 13 है: अधिकतम योग 6 + 6 = 12 है। 13 प्राप्त करना एक असंभव घटना है।\n\nP(योग 13 है) = 0\n\n\n3. योग ≤ 12: सभी 36 परिणामों का योग 12 से कम या उसके बराबर है। यह एक निश्चित घटना है।\n\nP(योग ≤ 12) = 36/36 = 1",
+      "answerHi": "सभी 36 समप्रायिक युग्म (नीला, धूसर) नीचे दिए हैं।\n(1,1) (1,2) (1,3) (1,4) (1,5) (1,6)\n(2,1) (2,2) (2,3) (2,4) (2,5) (2,6)\n(3,1) (3,2) (3,3) (3,4) (3,5) (3,6)\n(4,1) (4,2) (4,3) (4,4) (4,5) (4,6)\n(5,1) (5,2) (5,3) (5,4) (5,5) (5,6)\n(6,1) (6,2) (6,3) (6,4) (6,5) (6,6)\n\n\n1. योग 8 है: अनुकूल परिणाम (2,6), (3,5), (4,4), (5,3), (6,2) हैं। (कुल = 5)।\n\nP(योग 8 है) = 5/36\n\n\n2. योग 13 है: अधिकतम योग 6 + 6 = 12 है। 13 प्राप्त करना एक असंभव घटना है।\n\nP(योग 13 है) = 0\n\n\n3. योग ≤ 12: 36 परिणामों में से प्रत्येक में दोनों पासों के अंकों का योग 12 से कम या उसके बराबर है। यह एक निश्चित घटना है।\n\nP(योग ≤ 12) = 36/36 = 1",
       "keyPoints": [
         "List all 36 ordered pairs.",
         "Sum 8: 5 outcomes -> 5/36.",
@@ -187,7 +187,7 @@
       "marks": 3,
       "difficulty": "Medium",
       "question": "A bag contains 5 red balls and some blue balls. If the probability of drawing a blue ball is double that of a red ball, determine the number of blue balls in the bag.",
-      "questionHi": "एक थैले में 5 लाल गेंदें और कुछ नीली गेंदें हैं। यदि नीली गेंद निकालने की प्रायिकता लाल गेंद निकालने की प्रायिकता की दुगुनी है, तो थैले में नीली गेंदों की संख्या निर्धारित कीजिए।",
+      "questionHi": "एक थैले में 5 लाल गेंदें और कुछ नीली गेंदें हैं। एक गेंद यादृच्छया निकाली जाती है। यदि नीली गेंद निकालने की प्रायिकता लाल गेंद निकालने की प्रायिकता की दुगुनी है, तो थैले में नीली गेंदों की संख्या निर्धारित कीजिए।",
       "answer": "Let the number of blue balls be x.\nTotal number of balls = 5 + x.\n\n\nP(Red ball) = 5/(5 + x)\n\nP(Blue ball) = x/(5 + x)\n\n\nAccording to the condition given in the problem:\n\n\nP(Blue ball) = 2 × P(Red ball)\n\nx/(5 + x) = 2 × (5/(5 + x)) ⇒ x/(5 + x) = 10/(5 + x)\n\n\nSince the denominators are equal, x = 10. The number of blue balls is 10.",
       "answerHi": "मान लीजिए नीली गेंदों की संख्या x है।\nगेंदों की कुल संख्या = 5 + x।\n\n\nP(लाल गेंद) = 5/(5 + x)\n\nP(नीली गेंद) = x/(5 + x)\n\n\nसमस्या में दी गई शर्त के अनुसार:\n\n\nP(नीली गेंद) = 2 × P(लाल गेंद)\n\nx/(5 + x) = 2 × (5/(5 + x)) ⇒ x/(5 + x) = 10/(5 + x)\n\n\nचूँकि हर समान हैं, x = 10। नीली गेंदों की संख्या 10 है।",
       "keyPoints": [

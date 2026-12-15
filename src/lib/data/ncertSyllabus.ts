@@ -63,7 +63,7 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
         "en": "Fractions",
         "hi": "भिन्न",
         "descEn": "Learn proper, improper, equivalent fractions, and basic fractional arithmetic.",
-        "descHi": "उचित, विषम, समतुल्य भिन्न और भिन्नों की संक्रियाएँ।"
+        "descHi": "उचित, विषम और तुल्य भिन्नें तथा भिन्नों पर संक्रियाएँ।"
       },
       {
         "id": 8,
@@ -91,7 +91,7 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {
         "id": 1,
         "en": "The Wonderful World of Science",
-        "hi": "विज्ञान की अद्भुत दुनिया",
+        "hi": "विज्ञान का अनूठा संसार",
         "descEn": "Introduction to scientific inquiry, curiosity, and observation methods.",
         "descHi": "वैज्ञानिक जिज्ञासा, अन्वेषण और अवलोकन विधियों का परिचय।"
       },
@@ -105,70 +105,70 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {
         "id": 3,
         "en": "Mindful Eating: A Path to a Healthy Body",
-        "hi": "सचेत खान-पान: स्वस्थ शरीर का मार्ग",
+        "hi": "उचित आहार — स्वस्थ शरीर का आधार",
         "descEn": "Nutrients, balanced diet, healthy eating habits, and physical well-being.",
         "descHi": "पोषक तत्व, संतुलित आहार, स्वस्थ खान-पान की आदतें और शारीरिक स्वास्थ्य।"
       },
       {
         "id": 4,
         "en": "Exploring Magnets",
-        "hi": "चुंबकों का अन्वेषण",
+        "hi": "चुंबकों को जानें",
         "descEn": "Study magnetic properties, poles, attraction, repulsion, and navigation.",
         "descHi": "चुंबकीय गुणों, ध्रुवों, आकर्षण, प्रतिकर्षण और दिशा निर्धारण का अध्ययन।"
       },
       {
         "id": 5,
         "en": "Measurement of Length and Motion",
-        "hi": "लंबाई और गति का मापन",
+        "hi": "लंबाई एवं गति का मापन",
         "descEn": "Standard units of measurement, measuring devices, and different types of motion.",
         "descHi": "मापन की मानक इकाइयाँ, मापक उपकरण और गति के प्रकार।"
       },
       {
         "id": 6,
         "en": "Materials Around Us",
-        "hi": "हमारे आस-पास की सामग्रियाँ",
+        "hi": "हमारे आस-पास की सामग्री",
         "descEn": "Classify objects by properties such as solubility, transparency, hardness, and luster.",
         "descHi": "घुलनशीलता, पारदर्शिता, कठोरता और चमक जैसे गुणों के आधार पर वस्तुओं का वर्गीकरण।"
       },
       {
         "id": 7,
         "en": "Temperature and its Measurement",
-        "hi": "तापमान और उसका मापन",
-        "descEn": "Heat energy, thermometers, scales, and temperature transfer concepts.",
-        "descHi": "ऊष्मीय ऊर्जा, थर्मामीटर, पैमाने और तापमान स्थानांतरण की अवधारणाएँ।"
+        "hi": "ताप एवं उसका मापन",
+        "descEn": "Measuring temperature with clinical and laboratory thermometers and reading temperature scales.",
+        "descHi": "चिकित्सीय और प्रयोगशाला तापमापियों से ताप मापना और ताप के पैमाने पढ़ना।"
       },
       {
         "id": 8,
         "en": "A Journey through States of Water",
-        "hi": "जल की अवस्थाओं की एक यात्रा",
+        "hi": "जल की विविध अवस्थाओं की यात्रा",
         "descEn": "Ice, water, water vapor, evaporation, condensation, and the water cycle.",
         "descHi": "बर्फ, जल, जलवाष्प, वाष्पीकरण, संघनन और जल चक्र।"
       },
       {
         "id": 9,
         "en": "Methods of Separation in Everyday Life",
-        "hi": "दैनिक जीवन में पृथक्करण की विधियाँ",
+        "hi": "दैनिक जीवन में पृथक्करण विधियाँ",
         "descEn": "Handpicking, winnowing, filtration, decantation, and evaporation techniques.",
-        "descHi": "हस्तचयन, निष्पावन, निस्पंदन, निस्तारण और वाष्पीकरण की तकनीकें।"
+        "descHi": "हस्त चयन, निष्पावन, निस्यंदन, निस्तारण और वाष्पीकरण की तकनीकें।"
       },
       {
         "id": 10,
         "en": "Living Creatures: Exploring their Characteristics",
-        "hi": "सजीव प्राणी: उनकी विशेषताओं का अन्वेषण",
+        "hi": "सजीव — विशेषताओं का अन्वेषण",
         "descEn": "Key traits of living beings including respiration, response to stimuli, and reproduction.",
         "descHi": "श्वसन, उद्दीपन के प्रति अनुक्रिया और प्रजनन सहित सजीवों के मुख्य लक्षण।"
       },
       {
         "id": 11,
         "en": "Nature's Treasures",
-        "hi": "प्रकृति के खजाने",
+        "hi": "प्रकृति की अमूल्य संपदा",
         "descEn": "Natural resources, forests, water reserves, and conservation practices.",
         "descHi": "प्राकृतिक संसाधन, वन, जल भंडार और संरक्षण के उपाय।"
       },
       {
         "id": 12,
         "en": "Beyond Earth",
-        "hi": "पृथ्वी के परे",
+        "hi": "पृथ्वी से परे",
         "descEn": "Overview of our solar system, celestial bodies, moon phases, and space exploration.",
         "descHi": "हमारे सौरमंडल, खगोलीय पिंडों, चंद्रमा की कलाओं और अंतरिक्ष अन्वेषण का अवलोकन।"
       }
@@ -451,19 +451,19 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {"id": 5, "en": "Parallel and Intersecting Lines", "hi": "समांतर और प्रतिच्छेदी रेखाएँ", "descEn": "Properties of parallel and intersecting lines.", "descHi": "समांतर और प्रतिच्छेदी रेखाओं के गुण।"},
       {"id": 6, "en": "Number Play", "hi": "संख्याओं का खेल", "descEn": "Fun patterns and properties of numbers.", "descHi": "संख्याओं के मज़ेदार पैटर्न और गुण।"},
       {"id": 7, "en": "A Tale of Three Intersecting Lines", "hi": "तीन प्रतिच्छेदी रेखाओं की कहानी", "descEn": "Test triangle inequalities and relate interior angles to exterior angles.", "descHi": "त्रिभुज की भुजाओं की असमिकाएँ जाँचें और अंतःकोणों व बाह्य कोणों का संबंध समझें।"},
-      {"id": 8, "en": "Working with Fractions", "hi": "भिन्नों के साथ कार्य करना", "descEn": "Operations involving fractions.", "descHi": "भिन्नों से जुड़े संचालन।"},
-      {"id": 9, "en": "Geometric Twins", "hi": "ज्यामितीय जुड़वां", "descEn": "Understanding symmetry and congruency.", "descHi": "समरूपता और सर्वांगसमता को समझना।"},
-      {"id": 10, "en": "Operations with Integers", "hi": "पूर्णांकों के साथ संचालन", "descEn": "Adding, subtracting, multiplying, and dividing integers.", "descHi": "पूर्णांकों को जोड़ना, घटाना, गुणा करना और भाग देना।"},
+      {"id": 8, "en": "Working with Fractions", "hi": "भिन्नों के साथ कार्य करना", "descEn": "Operations involving fractions.", "descHi": "भिन्नों पर संक्रियाएँ।"},
+      {"id": 9, "en": "Geometric Twins", "hi": "ज्यामितीय जुड़वां", "descEn": "Understanding symmetry and congruency.", "descHi": "सममिति और सर्वांगसमता को समझना।"},
+      {"id": 10, "en": "Operations with Integers", "hi": "पूर्णांकों पर संक्रियाएँ", "descEn": "Adding, subtracting, multiplying, and dividing integers.", "descHi": "पूर्णांकों को जोड़ना, घटाना, गुणा करना और भाग देना।"},
       {"id": 11, "en": "Finding Common Ground", "hi": "समान आधार खोजना", "descEn": "Exploring HCF, LCM, and common multiples.", "descHi": "HCF, LCM और उभयनिष्ठ गुणजों की खोज।"},
       {"id": 12, "en": "Another Peek Beyond the Point", "hi": "बिंदु के पार एक और नज़र", "descEn": "Advanced concepts in decimals.", "descHi": "दशमलव में उन्नत अवधारणाएँ।"},
-      {"id": 13, "en": "Connecting the Dots…", "hi": "बिंदुओं को जोड़ना…", "descEn": "Read dot plots and double bar graphs. Compare data using the mean, median and range.", "descHi": "बिंदु आलेख और दोहरे दंड आलेख पढ़ें। माध्य, माध्यिका और परिसर से आँकड़ों की तुलना करें।"},
+      {"id": 13, "en": "Connecting the Dots…", "hi": "बिंदुओं को जोड़ना…", "descEn": "Read dot plots and double bar graphs. Compare data using the mean, median and range.", "descHi": "बिंदु आलेख और दोहरे दंड आलेख पढ़ें। माध्य, माध्यक और परिसर से आँकड़ों की तुलना करें।"},
       {"id": 14, "en": "Constructions and Tilings", "hi": "रचनाएँ और टाइलिंग", "descEn": "Geometric constructions and patterns.", "descHi": "ज्यामितीय रचनाएँ और पैटर्न।"},
       {"id": 15, "en": "Finding the Unknown", "hi": "अज्ञात की खोज", "descEn": "Solving equations to find unknown values.", "descHi": "अज्ञात मान ज्ञात करने के लिए समीकरणों को हल करना।"}
     ],
     "Science": [
       {"id": 1, "en": "The Ever-Evolving World of Science", "hi": "विज्ञान की निरंतर विकसित होती दुनिया", "descEn": "Introduction to the advancements in science.", "descHi": "विज्ञान में प्रगति का परिचय।"},
       {"id": 2, "en": "Exploring Substances: Acidic, Basic, and Neutral", "hi": "पदार्थों की खोज: अम्लीय, क्षारीय और उदासीन", "descEn": "Understanding different types of chemical substances.", "descHi": "विभिन्न प्रकार के रासायनिक पदार्थों को समझना।"},
-      {"id": 3, "en": "Electricity: Circuits and Their Components", "hi": "विद्युत: परिपथ और उनके घटक", "descEn": "Basics of electricity and circuit components.", "descHi": "विद्युत और सर्किट घटकों की मूल बातें।"},
+      {"id": 3, "en": "Electricity: Circuits and Their Components", "hi": "विद्युत: परिपथ और उनके घटक", "descEn": "Basics of electricity and circuit components.", "descHi": "विद्युत परिपथ और उनके घटकों का परिचय।"},
       {"id": 4, "en": "The World of Metals and Non-metals", "hi": "धातुओं और अधातुओं की दुनिया", "descEn": "Properties and uses of metals and non-metals.", "descHi": "धातुओं और अधातुओं के गुण और उपयोग।"},
       {"id": 5, "en": "Changes Around Us: Physical and Chemical", "hi": "हमारे आस-पास के परिवर्तन: भौतिक और रासायनिक", "descEn": "Differentiating physical and chemical changes.", "descHi": "भौतिक और रासायनिक परिवर्तनों में अंतर करना।"},
       {"id": 6, "en": "Adolescence: A Stage of Growth and Change", "hi": "किशोरावस्था: विकास और परिवर्तन का चरण", "descEn": "Understanding human growth and adolescence.", "descHi": "मानव विकास और किशोरावस्था को समझना।"},
@@ -528,11 +528,11 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
   },
   "Class 10": {
     "Mathematics": [
-      {"id": 1, "en": "Real Numbers", "hi": "वास्तविक संख्याएँ", "descEn": "Fundamental Theorem of Arithmetic and irrational numbers.", "descHi": "अंकगणित का आधारभूत प्रमेय।"},
+      {"id": 1, "en": "Real Numbers", "hi": "वास्तविक संख्याएँ", "descEn": "Fundamental Theorem of Arithmetic and irrational numbers.", "descHi": "अंकगणित की आधारभूत प्रमेय।"},
       {"id": 2, "en": "Polynomials", "hi": "बहुपद", "descEn": "Zeroes of a polynomial and relationship with coefficients.", "descHi": "बहुपद के शून्यक।"},
-      {"id": 3, "en": "Pair of Linear Equations in Two Variables", "hi": "दो चर वाले रैखिक समीकरण युग्म", "descEn": "Algebraic and graphical methods of solving.", "descHi": "हल करने की बीजगणितीय और ग्राफिक विधियाँ।"},
+      {"id": 3, "en": "Pair of Linear Equations in Two Variables", "hi": "दो चर वाले रैखिक समीकरण युग्म", "descEn": "Algebraic and graphical methods of solving.", "descHi": "हल करने की बीजगणितीय और आलेखीय विधियाँ।"},
       {"id": 4, "en": "Quadratic Equations", "hi": "द्विघात समीकरण", "descEn": "Solving by factorization and quadratic formula.", "descHi": "गुणनखंड द्वारा द्विघात समीकरण हल करना।"},
-      {"id": 5, "en": "Arithmetic Progressions", "hi": "समांतर श्रेढ़ियाँ", "descEn": "Nth term and sum of first n terms of an AP.", "descHi": "समांतर श्रेणी का nवाँ पद।"},
+      {"id": 5, "en": "Arithmetic Progressions", "hi": "समांतर श्रेढ़ियाँ", "descEn": "Nth term and sum of first n terms of an AP.", "descHi": "समांतर श्रेढ़ी का nवाँ पद।"},
       {"id": 6, "en": "Triangles", "hi": "त्रिभुज", "descEn": "Similarity of triangles and Pythagoras theorem.", "descHi": "त्रिभुजों की समरूपता और पाइथागोरस प्रमेय।"},
       {"id": 7, "en": "Coordinate Geometry", "hi": "निर्देशांक ज्यामिति", "descEn": "Distance formula and section formula.", "descHi": "दूरी सूत्र और विभाजन सूत्र।"},
       {"id": 8, "en": "Introduction to Trigonometry", "hi": "त्रिकोणमिति का परिचय", "descEn": "Trigonometric ratios and identities.", "descHi": "त्रिकोणमितीय अनुपात और सर्वसमिकाएँ।"},
@@ -540,12 +540,12 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {"id": 10, "en": "Circles", "hi": "वृत्त", "descEn": "Tangents to a circle and their properties.", "descHi": "वृत्त की स्पर्श रेखाएँ।"},
       {"id": 11, "en": "Areas Related to Circles", "hi": "वृत्तों से संबंधित क्षेत्रफल", "descEn": "Perimeter and area of a circle, sector, and segment.", "descHi": "वृत्त के त्रिज्यखंड और वृत्तखंड का क्षेत्रफल।"},
       {"id": 12, "en": "Surface Areas and Volumes", "hi": "पृष्ठीय क्षेत्रफल और आयतन", "descEn": "Combinations of solids.", "descHi": "ठोसों का संयोजन।"},
-      {"id": 13, "en": "Statistics", "hi": "सांख्यिकी", "descEn": "Mean, median, and mode of grouped data.", "descHi": "वर्गीकृत आंकड़ों का माध्य, माध्यिका और बहुलक।"},
+      {"id": 13, "en": "Statistics", "hi": "सांख्यिकी", "descEn": "Mean, median, and mode of grouped data.", "descHi": "वर्गीकृत आँकड़ों का माध्य, माध्यक और बहुलक।"},
       {"id": 14, "en": "Probability", "hi": "प्रायिकता", "descEn": "Theoretical probability of events.", "descHi": "घटनाओं की सैद्धांतिक प्रायिकता।"}
     ],
     "Science": [
       {"id": 1, "en": "Chemical Reactions and Equations", "hi": "रासायनिक अभिक्रियाएँ एवं समीकरण", "descEn": "Learn about balancing chemical equations and reaction types.", "descHi": "रासायनिक समीकरणों को संतुलित करना सीखें।"},
-      {"id": 2, "en": "Acids, Bases and Salts", "hi": "अम्ल, क्षारक एवं लवण", "descEn": "Properties of acids, bases, and pH scale.", "descHi": "अम्ल, क्षार और pH स्केल के गुण।"},
+      {"id": 2, "en": "Acids, Bases and Salts", "hi": "अम्ल, क्षारक एवं लवण", "descEn": "Properties of acids, bases, and pH scale.", "descHi": "अम्लों और क्षारकों के गुण तथा pH पैमाना।"},
       {"id": 3, "en": "Metals and Non-metals", "hi": "धातु एवं अधातु", "descEn": "Physical and chemical properties, extraction of metals.", "descHi": "धातुओं के भौतिक और रासायनिक गुण।"},
       {"id": 4, "en": "Carbon and Its Compounds", "hi": "कार्बन एवं उसके यौगिक", "descEn": "Covalent bonding, versatile nature of carbon.", "descHi": "सहसंयोजक बंधन, कार्बन की बहुमुखी प्रकृति।"},
       {"id": 5, "en": "Life Processes", "hi": "जैव प्रक्रम", "descEn": "Nutrition, respiration, transportation, and excretion.", "descHi": "पोषण, श्वसन, परिवहन और उत्सर्जन।"},
@@ -553,9 +553,9 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {"id": 7, "en": "How Do Organisms Reproduce?", "hi": "जीव जनन कैसे करते हैं?", "descEn": "Asexual and sexual reproduction.", "descHi": "अलैंगिक और लैंगिक प्रजनन।"},
       {"id": 8, "en": "Heredity", "hi": "आनुवंशिकता", "descEn": "Mendel's laws and inheritance of traits.", "descHi": "मेंडल के नियम और लक्षणों की विरासत।"},
       {"id": 9, "en": "Light – Reflection and Refraction", "hi": "प्रकाश — परावर्तन तथा अपवर्तन", "descEn": "Mirrors, lenses, and properties of light.", "descHi": "दर्पण, लेंस और प्रकाश के गुण।"},
-      {"id": 10, "en": "The Human Eye and the Colourful World", "hi": "मानव नेत्र तथा रंगबिरंगा संसार", "descEn": "Defects of vision and dispersion of light.", "descHi": "दृष्टि दोष और प्रकाश का विक्षेपण।"},
+      {"id": 10, "en": "The Human Eye and the Colourful World", "hi": "मानव नेत्र तथा रंगबिरंगा संसार", "descEn": "Defects of vision and dispersion of light.", "descHi": "दृष्टि दोष और प्रकाश का वर्ण विक्षेपण।"},
       {"id": 11, "en": "Electricity", "hi": "विद्युत्", "descEn": "Ohm's law, resistance, and heating effect of current.", "descHi": "ओम का नियम, प्रतिरोध और धारा का ताप प्रभाव।"},
-      {"id": 12, "en": "Magnetic Effects of Electric Current", "hi": "विद्युत् धारा के चुंबकीय प्रभाव", "descEn": "Magnetic fields, electromagnets, and motors.", "descHi": "चुंबकीय क्षेत्र, विद्युत चुंबक और मोटर।"},
+      {"id": 12, "en": "Magnetic Effects of Electric Current", "hi": "विद्युत् धारा के चुंबकीय प्रभाव", "descEn": "Magnetic fields, electromagnets, force on a current-carrying conductor and domestic circuits.", "descHi": "चुंबकीय क्षेत्र, विद्युत चुंबक, विद्युत धारावाही चालक पर बल और घरेलू विद्युत परिपथ।"},
       {"id": 13, "en": "Our Environment", "hi": "हमारा पर्यावरण", "descEn": "Ecosystems, food chains, and ozone depletion.", "descHi": "पारिस्थितिक तंत्र, खाद्य श्रृंखला और ओजोन परत।"}
     ],
     "Hindi": [
@@ -642,10 +642,10 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {"id": 4, "en": "Quadrilaterals", "hi": "चतुर्भुज", "descEn": "Properties of different types of quadrilaterals.", "descHi": "विभिन्न प्रकार के चतुर्भुजों के गुण।"},
       {"id": 5, "en": "Number Play", "hi": "संख्याओं का खेल", "descEn": "Fun properties and patterns of numbers.", "descHi": "संख्याओं के मज़ेदार गुण और पैटर्न।"},
       {"id": 6, "en": "We Distribute, Yet Things Multiply", "hi": "हम बाँटते हैं, फिर भी चीज़ें गुणा होती हैं", "descEn": "Understanding algebraic expressions and distribution.", "descHi": "बीजीय व्यंजकों और वितरण को समझना।"},
-      {"id": 7, "en": "Proportional Reasoning-1", "hi": "आनुपातिक तर्क - 1", "descEn": "Direct and inverse proportions.", "descHi": "प्रत्यक्ष और व्युत्क्रमानुपाती।"},
+      {"id": 7, "en": "Proportional Reasoning-1", "hi": "आनुपातिक तर्क - 1", "descEn": "Direct and inverse proportions.", "descHi": "सीधा और प्रतिलोम समानुपात।"},
       {"id": 8, "en": "Fractions in Disguise", "hi": "भेष में भिन्न", "descEn": "Express fractions as percentages and calculate changes using the correct base.", "descHi": "भिन्नों को प्रतिशत में बदलें और सही आधार लेकर प्रतिशत परिवर्तन की गणना करें।"},
       {"id": 9, "en": "The Baudhayana–Pythagoras Theorem", "hi": "बौधायन-पाइथागोरस प्रमेय", "descEn": "Understanding right-angled triangles and the theorem.", "descHi": "समकोण त्रिभुज और प्रमेय को समझना।"},
-      {"id": 10, "en": "Proportional Reasoning-2", "hi": "आनुपातिक तर्क - 2", "descEn": "Advanced concepts in direct and inverse proportions.", "descHi": "प्रत्यक्ष और व्युत्क्रमानुपाती में उन्नत अवधारणाएँ।"},
+      {"id": 10, "en": "Proportional Reasoning-2", "hi": "आनुपातिक तर्क - 2", "descEn": "Advanced concepts in direct and inverse proportions.", "descHi": "सीधे और प्रतिलोम समानुपात की उन्नत अवधारणाएँ।"},
       {"id": 11, "en": "Exploring Some Geometric Themes", "hi": "कुछ ज्यामितीय विषयों की खोज", "descEn": "Exploring geometric concepts like tessellations and fractals.", "descHi": "टैसिलेशन और फ्रैक्टल जैसी ज्यामितीय अवधारणाओं की खोज।"},
       {"id": 12, "en": "Tales by Dots and Lines", "hi": "बिंदुओं और रेखाओं की कहानियाँ", "descEn": "Data handling, representation, and interpretation using graphs.", "descHi": "ग्राफ का उपयोग करके आँकड़ों का प्रबंधन, प्रतिनिधित्व और व्याख्या।"},
       {"id": 13, "en": "Algebra Play", "hi": "बीजगणित का खेल", "descEn": "Introduction to algebraic expressions and equations.", "descHi": "बीजीय व्यंजकों और समीकरणों का परिचय।"},
@@ -659,9 +659,9 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {"id": 5, "en": "Exploring Forces", "hi": "बलों की खोज", "descEn": "Understanding different types of forces.", "descHi": "विभिन्न प्रकार के बलों को समझना।"},
       {"id": 6, "en": "Pressure, Winds, Storms, and Cyclones", "hi": "दबाव, हवाएँ, तूफान और चक्रवात", "descEn": "Atmospheric pressure and weather phenomena.", "descHi": "वायुमंडलीय दबाव और मौसम की घटनाएं।"},
       {"id": 7, "en": "Particulate Nature of Matter", "hi": "पदार्थ की कणिका प्रकृति", "descEn": "Understanding atoms, molecules, and states of matter.", "descHi": "परमाणु, अणु और पदार्थ की अवस्थाओं को समझना।"},
-      {"id": 8, "en": "Nature of Matter: Elements, Compounds, and Mixtures", "hi": "पदार्थ की प्रकृति: तत्व, यौगिक और मिश्रण", "descEn": "Understanding elements, compounds, and physical mixtures.", "descHi": "तत्वों, यौगिकों और भौतिक मिश्रणों को समझना।"},
+      {"id": 8, "en": "Nature of Matter: Elements, Compounds, and Mixtures", "hi": "पदार्थ की प्रकृति: तत्व, यौगिक और मिश्रण", "descEn": "Understanding elements, compounds, and physical mixtures.", "descHi": "तत्वों, यौगिकों और उनके मिश्रणों को समझना।"},
       {"id": 9, "en": "The Amazing World of Solutes, Solvents, and Solutions", "hi": "विलेय, विलायक और विलयन की अद्भुत दुनिया", "descEn": "Chemistry of solutions and substances interaction.", "descHi": "विलयन का रसायन विज्ञान और पदार्थों की परस्पर क्रिया।"},
-      {"id": 10, "en": "Light: Mirrors and Lenses", "hi": "प्रकाश: दर्पण और लेंस", "descEn": "Reflection, refraction, and optical instruments.", "descHi": "परावर्तन, अपवर्तन और ऑप्टिकल उपकरण।"},
+      {"id": 10, "en": "Light: Mirrors and Lenses", "hi": "प्रकाश: दर्पण और लेंस", "descEn": "Reflection, refraction, and optical instruments.", "descHi": "परावर्तन, अपवर्तन और प्रकाशीय उपकरण।"},
       {"id": 11, "en": "Keeping Time with the Skies", "hi": "आसमान के साथ समय का तालमेल", "descEn": "Astronomy and celestial movements.", "descHi": "खगोल विज्ञान और खगोलीय हलचलें।"},
       {"id": 12, "en": "How Nature Works in Harmony", "hi": "प्रकृति सद्भाव में कैसे काम करती है", "descEn": "Ecosystems and environmental balance.", "descHi": "पारिस्थितिक तंत्र और पर्यावरण संतुलन।"},
       {"id": 13, "en": "Our Home: Earth, a Unique Life-Sustaining Planet", "hi": "हमारा घर: पृथ्वी, एक अनूठा जीवन-निर्वाह करने वाला ग्रह", "descEn": "Earth's unique features supporting life.", "descHi": "जीवन का समर्थन करने वाली पृथ्वी की अनूठी विशेषताएं।"}

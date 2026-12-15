@@ -81,3 +81,9 @@ Revised B03, C06 and C09 to give a specific counterexample, distinguish handwrit
 Revised MCQ 9, A10, B09, C02 and C07 to identify ocean-bound runoff, link tilt and daylight to seasons and close the nitrate pathway before denitrification.
 
 Across 13 chapters, all 520 records were reviewed and structural comparisons passed on all 26 files. Three of 130 MCQ records and 56 of 390 written records changed, including clarity edits.
+
+## Hindi translation follow-up
+
+I inspected the Grade 9 curriculum metadata. No translation changes were made.
+
+The chapter quizzes, teaching packs and supplemental banks supplied no separate Hindi questions, options, explanations or answers for this grade and subject. This check covers existing translations only.

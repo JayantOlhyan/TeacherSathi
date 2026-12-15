@@ -24,6 +24,7 @@ def generate(previous):
         prior, video = old.pop("v"), x.pop("v")
         original, new = old.pop("items"), x.pop("items")
         prev, goal = old.pop("objective"), x.pop("objective")
+        prior_hi, title_hi = old.pop("hi"), x.pop("hi")
         if old != x or not video or len(original) != len(new):
             raise ValueError(key)
         for i, (a, b) in enumerate(zip(original, new), 1):
@@ -33,6 +34,7 @@ def generate(previous):
                 changes.append(dict(i=i, a=a, b=b))
                 count += 1
         delta.append(dict(g=x["g"], s=x["s"], n=x["n"], title=x["en"], prior=prior, video=video, changes=changes,
+                          old_hi=prior_hi, new_hi=title_hi,
                           prev=prev if goal != prev else None, goal=goal if goal != prev else None))
     data = json.dumps(delta, ensure_ascii=False, separators=(",", ":"))
     if "$patch$" in data:
@@ -41,7 +43,7 @@ def generate(previous):
 SET LOCAL lock_timeout='5s';
 CREATE TEMP TABLE lessons ON COMMIT DROP AS
  SELECT c.id cid, x.* FROM jsonb_to_recordset($patch${data}$patch$::jsonb)
- AS x(g text,s text,n int,title text,prior text,video text,changes jsonb,prev text,goal text)
+ AS x(g text,s text,n int,title text,prior text,video text,changes jsonb,prev text,goal text,old_hi text,new_hi text)
  JOIN public.books b ON b.grade_id=x.g AND b.subject_id=x.s AND b.academic_year='2026-27'
  JOIN public.chapters c ON c.book_id=b.id AND c.chapter_number=x.n AND c.title_en=x.title
  WHERE c.publication_status='PUBLISHED' AND c.video_id IS NOT DISTINCT FROM x.prior;
@@ -64,6 +66,11 @@ BEGIN
  THEN RAISE EXCEPTION 'Unexpected catalogue baseline'; END IF;
 END $guard$;
 UPDATE public.chapters c SET video_id=l.video FROM lessons l WHERE c.id=l.cid AND l.video IS DISTINCT FROM l.prior;
+UPDATE public.chapters c SET title_hi=l.new_hi FROM lessons l
+ WHERE c.id=l.cid AND l.old_hi IS DISTINCT FROM l.new_hi AND c.title_hi IS NOT DISTINCT FROM l.old_hi;
+UPDATE public.concepts c SET name_hi=l.new_hi FROM lessons l
+ WHERE c.id=md5('ts-outcome-'||cid)::uuid AND c.chapter_id=cid
+ AND l.old_hi IS DISTINCT FROM l.new_hi AND c.name_hi IS NOT DISTINCT FROM l.old_hi;
 UPDATE public.concepts c SET learning_outcomes=ARRAY[l.goal] FROM lessons l
  WHERE l.goal IS NOT NULL AND c.id=md5('ts-outcome-'||cid)::uuid AND c.chapter_id=cid AND c.learning_outcomes=ARRAY[l.prev];
 UPDATE public.questions q SET text_en=b->>'t',model_answer_en=b->>'a',explanation_en=b->>'x',
@@ -90,6 +97,10 @@ BEGIN
  AND (s<>'hindi' OR text_hi IS NOT DISTINCT FROM (b->'o')->>(ascii(option_key::text)-65)))
  <> 4*(SELECT count(*) FROM edits WHERE b->>'m'='1')
  OR (SELECT count(*) FROM public.chapters JOIN lessons ON id=cid WHERE video_id=video)<>368
+ OR EXISTS (SELECT FROM lessons l JOIN public.chapters ch ON ch.id=l.cid
+ LEFT JOIN public.concepts c ON c.chapter_id=l.cid AND c.id=md5('ts-outcome-'||l.cid)::uuid
+ WHERE l.old_hi IS DISTINCT FROM l.new_hi AND
+ (ch.title_hi IS DISTINCT FROM l.new_hi OR c.name_hi IS DISTINCT FROM l.new_hi))
  OR EXISTS (SELECT FROM lessons WHERE goal IS NOT NULL AND NOT EXISTS
  (SELECT FROM public.concepts c WHERE c.id=md5('ts-outcome-'||cid)::uuid AND c.learning_outcomes=ARRAY[goal]))
  THEN RAISE EXCEPTION 'Question or lesson mismatch'; END IF;

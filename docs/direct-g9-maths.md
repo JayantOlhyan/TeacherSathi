@@ -127,3 +127,9 @@ The English materials contain ten multiple-choice questions and thirty written q
 - **A01–A10** · 125, 294, 160, 36π, 36π, 15π, 48π, 3500, 5 and 4, 150π.
 - **B01–B10** · 180, 13 and 65π, 288π, 9 and 486, third, 60 L, 60π, 144π, 120, factors 4 and 8.
 - **C01–C10** · 69π, 30π and 33π, 27 and 648, about 2310 L, 296 and 480, nine spheres, 10/80π/112π, 13 and 360, cube saves 36, (216 − 36π) and π/6.
+
+## Hindi translation follow-up
+
+I inspected the Grade 9 curriculum metadata. No translation changes were made.
+
+The chapter quizzes, teaching packs and supplemental banks supplied no separate Hindi questions, options, explanations or answers for this grade and subject. This check covers existing translations only.

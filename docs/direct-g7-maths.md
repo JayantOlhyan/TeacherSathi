@@ -136,3 +136,9 @@ Class 7 has 30 English MCQs and 30 English written items per chapter. No Class 7
 - **A01–A10** · Solutions in pairs 5/7/9, proposed substitutions give 5/9/13 versus 7/11/15, last x = 9.
 - **B01–B10** · Undo division after subtracting two for 15/35/63. Add 3/5/7 to 14 for 17/19/21. Add four before dividing for 5/7/9. Last 20 − 14 = 6.
 - **C01–C10** · Subtract the single fee (clarified in all three questions) then divide for ₹50/70/90. Half-perimeter less length gives 5/7/9 cm. Divide whole bracket first for 3/5/7. Consecutive 20 and 21 sum to 41.
+
+## Hindi translation follow-up
+
+I checked the Hindi syllabus metadata against English and revised chapters 8–10 and 13, including the distinction between symmetry and similarity.
+
+The chapter quizzes, teaching packs and supplemental banks supplied no separate Hindi questions, options, explanations or answers for this grade and subject. This check covers existing translations only.

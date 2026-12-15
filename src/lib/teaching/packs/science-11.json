@@ -87,11 +87,11 @@
     {
       "id": "7",
       "marks": 2,
-      "question": "How does wire length affect resistance when material, temperature and area are fixed? Explain microscopically.",
-      "solution": "Resistance increases in direct proportion to length. A longer path provides more opportunities for charge carriers to scatter along the way.",
+      "question": "How does wire length affect resistance when material, temperature and cross-sectional area are fixed? Use the resistance formula to explain.",
+      "solution": "For a uniform wire R = ρL/A, so ρ/A stays constant under these conditions. Resistance is directly proportional to length, so doubling the length doubles the resistance.",
       "rubric": [
-        "Resistance increases in direct proportion to length.",
-        "A longer path provides more opportunities for charge carriers to scatter along the way."
+        "For a uniform wire R = ρL/A, so ρ/A stays constant under these conditions",
+        "Resistance is directly proportional to length, so doubling the length doubles the resistance"
       ]
     },
     {
@@ -215,12 +215,12 @@
     {
       "id": "19",
       "marks": 3,
-      "question": "Explain the heating effect of current in a metal using the motion of electrons.",
-      "solution": "An electric field transfers energy to mobile electrons. Electrons transfer energy to the lattice through scattering. The increased thermal motion can raise the conductor’s temperature.",
+      "question": "A 5 Ω resistor carries 2 A for 30 s. If all the electrical energy becomes heat, calculate the heat generated and explain why the resistor may warm up.",
+      "solution": "Joule’s law gives H = I²Rt. The heat generated is 2² × 5 × 30 = 600 J. The resistor warms if thermal energy is generated faster than it escapes to the surroundings.",
       "rubric": [
-        "An electric field transfers energy to mobile electrons.",
-        "Electrons transfer energy to the lattice through scattering.",
-        "The increased thermal motion can raise the conductor’s temperature."
+        "Joule’s law gives H = I²Rt",
+        "The heat generated is 2² × 5 × 30 = 600 J",
+        "The resistor warms if thermal energy is generated faster than it escapes to the surroundings"
       ]
     },
     {
@@ -333,7 +333,7 @@
     {
       "id": "29",
       "marks": 4,
-      "question": "A metal wire is stretched uniformly without losing material. Explain the effects on its dimensions, resistivity and resistance at fixed temperature, assuming the material properties remain unchanged.",
+      "question": "A metal wire is stretched uniformly at constant volume and temperature. Explain the effects on its dimensions, resistivity and resistance, assuming the material properties remain unchanged.",
       "solution": "Stretching increases the length. Constant volume means the cross-sectional area decreases. Resistivity stays fixed under the stated conditions. Both changes raise R = ρL/A, so resistance increases.",
       "rubric": [
         "Stretching increases the length.",

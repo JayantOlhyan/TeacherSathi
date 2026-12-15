@@ -171,7 +171,7 @@
     {
       "id": "15",
       "marks": 3,
-      "question": "Explain why a ray emerging from a rectangular glass slab into air is generally displaced but parallel to the original oblique ray.",
+      "question": "A light ray travels obliquely from air through the parallel faces of a rectangular glass slab and emerges into air. Explain why it emerges parallel to its original direction but displaced sideways.",
       "solution": "At entry into glass, the ray bends towards the normal. At exit into air, it bends away from the normal. Parallel faces give an emergence angle equal to the initial incidence angle. The path through the slab shifts the ray sideways, leaving the emergent direction parallel to the incident direction.",
       "rubric": [
         "At entry into glass, the ray bends towards the normal.",
@@ -182,7 +182,7 @@
     {
       "id": "16",
       "marks": 3,
-      "question": "A ray enters a material from air at 45° and refracts at 30°. Taking the refractive index of air as 1, find the material’s index and the direction of bending.",
+      "question": "A ray enters a material from air at 45° to the normal and refracts at 30° to the normal. Taking the refractive index of air as 1, find the material’s index and the direction of bending.",
       "solution": "Snell’s law gives n = sin 45°/sin 30°. Thus n = (√2/2)/(1/2) = √2. Since 30° is smaller than 45°, the ray bends towards the normal.",
       "rubric": [
         "Snell’s law gives n = sin 45°/sin 30°.",
@@ -321,7 +321,7 @@
     {
       "id": "28",
       "marks": 4,
-      "question": "Draw a ray diagram for a real object between F and 2F on the left of a convex lens. Explain where the image forms and describe it.",
+      "question": "Describe how to construct a ray diagram for a real object between F and 2F on the left of a convex lens. Explain where the image forms and describe it.",
       "solution": "Mark the optical centre, both foci and both 2F positions. Place the object between F and 2F on the left. Draw a ray from its tip parallel to the principal axis, refracting it through the far focus. Draw a second ray through the optical centre without deviation. The rays meet beyond 2F on the right, giving a real, inverted and enlarged image.",
       "rubric": [
         "Mark the optical centre, both foci and both 2F positions. Place the object between F and 2F on the left.",

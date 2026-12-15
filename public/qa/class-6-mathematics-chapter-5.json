@@ -150,7 +150,7 @@
       "answer": "Using the factor tree method for 120:\nStep 1: Split 120 into two factors, say 2 × 60.\nStep 2: 2 is prime. Now split 60 into 2 × 30.\nStep 3: 2 is prime. Now split 30 into 2 × 15.\nStep 4: Split 15 into 3 × 5. Both 3 and 5 are prime numbers.\n\nCollecting all prime branches: 120 = 2 × 2 × 2 × 3 × 5.\nThus, the prime factorization of 120 is 2 × 2 × 2 × 3 × 5 (or 2³ × 3 × 5).",
       "answerHi": "120 के लिए गुणनखंड वृक्ष विधि का उपयोग:\nचरण 1: 120 को दो गुणनखंडों में तोड़ें, जैसे 2 × 60।\nचरण 2: 2 अभाज्य है। अब 60 को 2 × 30 में तोड़ें।\nचरण 3: 2 अभाज्य है। अब 30 को 2 × 15 में तोड़ें।\nचरण 4: 15 को 3 × 5 में तोड़ें। 3 और 5 दोनों अभाज्य संख्याएँ हैं।\n\nसभी अभाज्य शाखाओं को एकत्र करने पर: 120 = 2 × 2 × 2 × 3 × 5।\nअतः 120 का अभाज्य गुणनखंडन 2 × 2 × 2 × 3 × 5 (या 2³ × 3 × 5) है।",
       "keyPoints": [
-        "Factor Tree: 120 -> 2 × 60 -> 2 × 2 × 30 -> 2 × 2 × 2 × 15 -> 2 × 2 × 2 × 3 × 5.",
+        "Factor Tree: 120 -> 2 × 60 -> 2 × 2 × 30 -> 2 × 2 × 2 × 15 -> 2 × 2 × 2 × 3 × 5. / गुणनखंड वृक्ष में 120 = 2 × 60 = 2 × 2 × 30 = 2 × 2 × 2 × 15 = 2 × 2 × 2 × 3 × 5।",
         "Prime factorization of 120 = 2 × 2 × 2 × 3 × 5. / 120 का अभाज्य गुणनखंडन = 2 × 2 × 2 × 3 × 5।",
         "Stop branching when all end nodes are prime numbers! / जब सभी अंतिम नोड अभाज्य संख्याएँ बन जाएँ, तो विभाजित करना रोक दें!"
       ]
@@ -284,8 +284,8 @@
       "type": "short",
       "marks": 3,
       "difficulty": "Medium",
-      "question": "Three bells toll together at intervals of 9, 12, and 15 minutes respectively. If they start tolling together at 8:00 AM, at what time will they toll together again?",
-      "questionHi": "तीन घंटियाँ क्रमशः 9, 12 और 15 मिनट के अंतराल पर एक साथ बजती हैं। यदि वे प्रातः 8:00 बजे एक साथ बजना शुरू करती हैं, तो वे दोबारा किस समय एक साथ बजेंगी?",
+      "question": "Three bells toll at intervals of 9, 12, and 15 minutes respectively. If they start tolling together at 8:00 AM, at what time will they toll together again?",
+      "questionHi": "तीन घंटियाँ क्रमशः 9, 12 और 15 मिनट के अंतराल पर बजती हैं। यदि वे प्रातः 8:00 बजे एक साथ बजना शुरू करती हैं, तो वे दोबारा किस समय एक साथ बजेंगी?",
       "answer": "The time interval after which the three bells will toll together again is given by the LCM of their individual tolling intervals: 9, 12, and 15 minutes.\n\nStep 1: Find LCM of 9, 12, and 15.\nPrime factorizations:\n9 = 3²\n12 = 2² × 3\n15 = 3 × 5\nLCM(9, 12, 15) = 2² × 3² × 5 = 4 × 9 × 5 = 180 minutes.\n\nStep 2: Convert minutes into hours.\nWe know 60 minutes = 1 hour.\n180 minutes = 180 ÷ 60 = 3 hours.\n\nStep 3: Add the time to the starting time.\nStarting time = 8:00 AM.\nNext tolling together = 8:00 AM + 3 hours = 11:00 AM.\n\nTherefore, the three bells will toll together again at 11:00 AM.",
       "answerHi": "वह समय अंतराल जिसके बाद तीनों घंटियाँ दोबारा एक साथ बजेंगी, उनके बजने के अंतरालों (9, 12 और 15 मिनट) के लघुत्तम समापवर्त्य (ल.स. / LCM) के बराबर होगा।\n\nचरण 1: 9, 12 और 15 का ल.स. ज्ञात कीजिए।\nअभाज्य गुणनखंडन:\n9 = 3²\n12 = 2² × 3\n15 = 3 × 5\nल.स.(9, 12, 15) = 2² × 3² × 5 = 4 × 9 × 5 = 180 मिनट।\n\nचरण 2: मिनट को घंटे में बदलिए।\nहम जानते हैं कि 60 मिनट = 1 घंटा।\n180 मिनट = 180 ÷ 60 = 3 घंटे।\n\nचरण 3: प्रारंभिक समय में यह समय जोड़िए।\nप्रारंभिक समय = प्रातः 8:00 बजे।\nपुनः एक साथ बजने का समय = प्रातः 8:00 + 3 घंटे = प्रातः 11:00 बजे (11:00 AM)।\n\nअतः तीनों घंटियाँ पुनः प्रातः 11:00 बजे एक साथ बजेंगी।",
       "keyPoints": [
@@ -324,7 +324,7 @@
         "Step 1: Cross out 1 (neither prime nor composite). / चरण 1: 1 को काटें (न अभाज्य, न भाज्य)।",
         "Circle each prime and cross out its larger multiples. / हर अभाज्य संख्या पर गोला लगाकर उससे बड़े उसके गुणज काटिए।",
         "Total prime numbers from 1 to 50 = 15. / 1 से 50 तक कुल अभाज्य संख्याएँ = 15।",
-        "Primes: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47."
+        "Primes: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47. / अभाज्य संख्याएँ 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43 और 47 हैं।"
       ]
     },
     {
@@ -354,7 +354,7 @@
       "answerHi": "(a) प्रत्येक बक्से में पुस्तकों की अधिकतम संख्या ज्ञात करने के लिए, हमें 780, 600 और 480 का म.स. (HCF) ज्ञात करना होगा।\nअभाज्य गुणनखंडन:\n780 = 2² × 3 × 5 × 13\n600 = 2³ × 3 × 5²\n480 = 2⁵ × 3 × 5\n\nन्यूनतम घात वाले उभयनिष्ठ गुणनखंड = 2² × 3 × 5 = 4 × 3 × 5 = 60।\nअतः प्रत्येक बक्से में अधिकतम 60 पुस्तकें रखी जा सकती हैं।\n\n(b) प्रत्येक विषय के लिए आवश्यक बक्सों की संख्या:\nअंग्रेजी के लिए बक्से = 780 ÷ 60 = 13 बक्से।\nहिंदी के लिए बक्से = 600 ÷ 60 = 10 बक्से।\nविज्ञान के लिए बक्से = 480 ÷ 60 = 8 बक्से।\nकुल आवश्यक बक्से = 13 + 10 + 8 = 31 बक्से।\n\n(c) 31 × 60 = 1,860 पुस्तकें हैं, जो 780 + 600 + 480 = 1,860 के बराबर हैं।",
       "keyPoints": [
         "Maximum books per box = HCF(780, 600, 480) = 60 books. / प्रति बक्से अधिकतम पुस्तकें = म.स.(780, 600, 480) = 60 पुस्तकें।",
-        "English boxes = 780 ÷ 60 = 13; Hindi = 600 ÷ 60 = 10; Science = 480 ÷ 60 = 8.",
+        "English boxes = 780 ÷ 60 = 13; Hindi = 600 ÷ 60 = 10; Science = 480 ÷ 60 = 8. / अंग्रेज़ी के 780 ÷ 60 = 13, हिंदी के 600 ÷ 60 = 10 और विज्ञान के 480 ÷ 60 = 8 डिब्बे।",
         "Total boxes = 13 + 10 + 8 = 31 boxes. / कुल बक्से = 13 + 10 + 8 = 31 बक्से।",
         "कुल (Total) 31 × 60 = 1,860"
       ]
@@ -366,8 +366,8 @@
       "difficulty": "Hard",
       "question": "Case Study: Traffic Lights at Road Crossings.\nThe traffic lights at three different road crossings change after every 48 seconds, 72 seconds, and 108 seconds respectively. If they change simultaneously at 7:00:00 AM:\n(a) Find the LCM of 48, 72, and 108.\n(b) At what exact time will they change simultaneously again?\n(c) How many times will they change together between 7:00 AM and 7:30 AM (excluding 7:00 AM)?",
       "questionHi": "केस स्टडी: सड़क चौराहों पर ट्रैफिक सिग्नल (यातायात बत्तियाँ)।\nतीन अलग-अलग सड़क चौराहों की ट्रैफिक सिग्नल बत्तियाँ क्रमशः प्रत्येक 48 सेकंड, 72 सेकंड और 108 सेकंड के बाद बदलती हैं। यदि वे प्रातः 7:00:00 बजे एक साथ बदलती हैं:\n(a) 48, 72 और 108 का ल.स. (LCM) ज्ञात कीजिए।\n(b) वे दोबारा किस निश्चित समय पर एक साथ बदलेंगी?\n(c) प्रातः 7:00 बजे से प्रातः 7:30 बजे के बीच (7:00 बजे को छोड़कर) वे कितनी बार एक साथ बदलेंगी?",
-      "answer": "(a) Finding LCM of 48, 72, and 108:\n48 = 2⁴ × 3\n72 = 2³ × 3²\n108 = 2² × 3³\nLCM = Highest powers = 2⁴ × 3³ = 16 × 27 = 432 seconds.\n\n(b) Exact time of changing together again:\n432 seconds in minutes and seconds:\n432 ÷ 60 gives Quotient = 7 minutes and Remainder = 12 seconds (since 60 × 7 = 420, 432 - 420 = 12).\nSo, 432 seconds = 7 minutes 12 seconds.\nAdding to starting time 7:00:00 AM:\nNext simultaneous change = 7:07:12 AM (7 hours, 7 minutes, 12 seconds AM).\n\n(c) Number of times changing together in 30 minutes:\nTotal time interval = 30 minutes = 30 × 60 = 1800 seconds.\nSince they change together every 432 seconds:\nNumber of times = 1800 ÷ 432 = 4.16...\nSo, they will change together exactly 4 times (at 7:07:12 AM, 7:14:24 AM, 7:21:36 AM, and 7:28:48 AM).",
-      "answerHi": "(a) 48, 72 और 108 का ल.स. (LCM) ज्ञात करना:\n48 = 2⁴ × 3\n72 = 2³ × 3²\n108 = 2² × 3³\nल.स. = अधिकतम घातें = 2⁴ × 3³ = 16 × 27 = 432 सेकंड।\n\n(b) पुनः एक साथ बदलने का निश्चित समय:\n432 सेकंड को मिनट और सेकंड में बदलना:\n432 ÷ 60 करने पर भागफल = 7 मिनट और शेषफल = 12 सेकंड प्राप्त होता है (क्योंकि 60 × 7 = 420, 432 - 420 = 12)।\nअतः 432 सेकंड = 7 मिनट 12 सेकंड।\nप्रारंभिक समय 7:00:00 AM में जोड़ने पर:\nअगला एक साथ बदलाव = प्रातः 7:07:12 बजे (7 बजकर 7 मिनट 12 सेकंड)।\n\n(c) 30 मिनट में एक साथ बदलने की संख्या:\nकुल समय अंतराल = 30 मिनट = 30 × 60 = 1800 सेकंड।\nचूँकि वे हर 432 सेकंड में एक साथ बदलती हैं:\nबदलने की संख्या = 1800 ÷ 432 = 4.16...\nअतः वे ठीक 4 बार एक साथ बदलेंगी (7:07:12 AM, 7:14:24 AM, 7:21:36 AM और 7:28:48 AM पर)।",
+      "answer": "(a) Finding LCM of 48, 72, and 108:\n48 = 2⁴ × 3\n72 = 2³ × 3²\n108 = 2² × 3³\nLCM = Highest powers = 2⁴ × 3³ = 16 × 27 = 432 seconds.\n\n(b) Exact time of changing together again:\n432 seconds in minutes and seconds:\n432 ÷ 60 gives Quotient = 7 minutes and Remainder = 12 seconds (since 60 × 7 = 420, 432 - 420 = 12).\nSo, 432 seconds = 7 minutes 12 seconds.\nAdding to starting time 7:00:00 AM:\nNext simultaneous change = 7:07:12 AM (7 hours, 7 minutes, 12 seconds AM).\n\n(c) Number of times changing together in 30 minutes:\nTotal time interval = 30 minutes = 30 × 60 = 1800 seconds.\nSince they change together every 432 seconds:\n1800 = 4 × 432 + 72, so four complete intervals fit.\nSo, they will change together exactly 4 times (at 7:07:12 AM, 7:14:24 AM, 7:21:36 AM, and 7:28:48 AM).",
+      "answerHi": "(a) 48, 72 और 108 का ल.स. (LCM) ज्ञात करना:\n48 = 2⁴ × 3\n72 = 2³ × 3²\n108 = 2² × 3³\nल.स. = प्रत्येक अभाज्य की अधिकतम घातों का गुणनफल = 2⁴ × 3³ = 16 × 27 = 432 सेकंड।\n\n(b) पुनः एक साथ बदलने का निश्चित समय:\n432 सेकंड को मिनट और सेकंड में बदलना:\n432 ÷ 60 करने पर भागफल = 7 मिनट और शेषफल = 12 सेकंड प्राप्त होता है (क्योंकि 60 × 7 = 420, 432 - 420 = 12)।\nअतः 432 सेकंड = 7 मिनट 12 सेकंड।\nप्रारंभिक समय 7:00:00 AM में जोड़ने पर:\nअगला एक साथ बदलाव = प्रातः 7:07:12 बजे (7 बजकर 7 मिनट 12 सेकंड)।\n\n(c) 30 मिनट में एक साथ बदलने की संख्या:\nकुल समय अंतराल = 30 मिनट = 30 × 60 = 1800 सेकंड।\nचूँकि वे हर 432 सेकंड में एक साथ बदलती हैं:\n1800 = 4 × 432 + 72, इसलिए 432 सेकंड के चार पूरे अंतराल मिलते हैं।\nअतः वे ठीक 4 बार एक साथ बदलेंगी (7:07:12 AM, 7:14:24 AM, 7:21:36 AM और 7:28:48 AM पर)।",
       "keyPoints": [
         "LCM(48, 72, 108) = 432 seconds. / ल.स.(48, 72, 108) = 432 सेकंड।",
         "432 seconds = 7 minutes 12 seconds. / 432 सेकंड = 7 मिनट 12 सेकंड।",
