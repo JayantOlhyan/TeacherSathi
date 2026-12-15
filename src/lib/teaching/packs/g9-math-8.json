@@ -102,7 +102,7 @@
     {
       "id": "A09",
       "marks": 2,
-      "question": "How many changes connect the first and twentieth terms of a sequence? Explain.",
+      "question": "How many steps from one term to the next connect term 1 and term 20 of a sequence? Explain.",
       "solution": "Subtract indices 20 − 1. There are 19 changes.",
       "rubric": [
         "Subtract indices 20 − 1",
@@ -256,7 +256,7 @@
     {
       "id": "C03",
       "marks": 4,
-      "question": "Find the number of rows in a triangular display of 120 dots and justify uniqueness.",
+      "question": "A triangular display starts with one dot in the first row and adds one dot per row. If there are 120 dots, how many rows are there? Justify uniqueness.",
       "solution": "Set n(n + 1)/2 = 120. n(n + 1) = 240. 15 × 16 = 240 gives 15 rows. Successive positive triangular numbers increase, so no other row count works.",
       "rubric": [
         "Set n(n + 1)/2 = 120",
@@ -295,10 +295,10 @@
       "question": "Explain why 1, 2, 4 alone cannot determine the next number uniquely. Give two rules with different fourth terms.",
       "solution": "Doubling gives the three terms. It gives 8 next. Adding 1, then 2, then 3 also fits the first three. The second rule gives 7 next.",
       "rubric": [
-        "Doubling gives the three terms",
-        "It gives 8 next",
-        "Adding 1, then 2, then 3 also fits the first three",
-        "The second rule gives 7 next"
+        "Provide a first rule generating 1, 2, 4",
+        "Find its fourth term",
+        "Give another rule fitting the same three terms",
+        "Show that its fourth term differs, so the next term is not unique"
       ]
     },
     {
@@ -317,9 +317,9 @@
       "id": "C08",
       "marks": 4,
       "question": "A sequence halves from 128 each step. Find its first term below 5 and give its position.",
-      "solution": "Term n is 128 × (1/2) raised to n − 1 with the power on the half only. Term 5 is 8. Term 6 is 4. It decreases throughout, so 4 is the first term below 5.",
+      "solution": "Starting with term 1 equal to 128, the rule is tₙ = 128 × (1/2)⁽ⁿ⁻¹⁾. Term 5 is 8. Term 6 is 4. It decreases throughout, so 4 is the first term below 5.",
       "rubric": [
-        "Term n is 128 × (1/2) raised to n − 1 with the power on the half only",
+        "Starting with term 1 equal to 128, the rule is tₙ = 128 × (1/2)⁽ⁿ⁻¹⁾",
         "Term 5 is 8",
         "Term 6 is 4",
         "It decreases throughout, so 4 is the first term below 5"

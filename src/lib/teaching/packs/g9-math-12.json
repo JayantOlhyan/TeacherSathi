@@ -127,7 +127,7 @@
       "rubric": [
         "The parallelogram criterion applies",
         "The other pair is also parallel",
-        "For example (0,0), (5,0), (6,3), (1,3) in order"
+        "Give any valid parallelogram with vertices listed in cyclic order"
       ]
     },
     {
@@ -305,12 +305,12 @@
       "id": "C07",
       "marks": 4,
       "question": "Prove that the segment joining the midpoints of the two nonparallel sides of a trapezium is parallel to its bases and has half their sum. Use a diagonal.",
-      "solution": "For AB parallel to CD let M, N be midpoints of AD, BC and P midpoint of AC. In ADC, MP is parallel to CD with length CD/2. In ABC, PN is parallel to AB with length AB/2. The segments lie on one line through P and MN = (AB + CD)/2.",
+      "solution": "For AB parallel to CD let M, N be midpoints of AD, BC and P midpoint of AC. In ADC, MP is parallel to CD with length CD/2. In ABC, PN is parallel to AB with length AB/2. Both segments lie on the same line through P parallel to the bases. Since M and N lie on opposite sides of diagonal AC, P lies between them. Therefore MN = MP + PN = (AB + CD)/2.",
       "rubric": [
         "For AB parallel to CD let M, N be midpoints of AD, BC and P midpoint of AC",
         "In ADC, MP is parallel to CD with length CD/2",
         "In ABC, PN is parallel to AB with length AB/2",
-        "The segments lie on one line through P and MN = (AB + CD)/2"
+        "Both segments lie on the same line through P parallel to the bases. Since M and N lie on opposite sides of diagonal AC, P lies between them. Therefore MN = MP + PN = (AB + CD)/2"
       ]
     },
     {

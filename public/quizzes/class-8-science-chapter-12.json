@@ -9,7 +9,7 @@
   "questions": [
     {
       "id": "1",
-      "question": "A specific natural place where an organism lives and gets absolutely everything it needs to survive is called a:",
+      "question": "What is the term for the place where an organism lives and finds suitable conditions?",
       "options": [
         {
           "id": "A",
@@ -184,7 +184,7 @@
     },
     {
       "id": "8",
-      "question": "The crucial biological process by which insects move pollen from one flower to another is called:",
+      "question": "What is the transfer of pollen from an anther to the stigma of a flower of the same kind called?",
       "options": [
         {
           "id": "A",
@@ -205,7 +205,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Pollen reaches the stigma from an anther. Insects can carry it while visiting flowers."
+      "explanation": "Pollination can happen within one flower or between flowers. Insects, wind and other agents can carry pollen."
     },
     {
       "id": "9",
@@ -309,7 +309,7 @@
     },
     {
       "id": "13",
-      "question": "A symbiotic interaction where both organisms greatly benefit (like bees gathering nectar while pollinating flowers) is called:",
+      "question": "What is an interaction in which both species benefit, as when a bee gets nectar and pollinates a flower?",
       "options": [
         {
           "id": "A",
@@ -442,7 +442,7 @@
         },
         {
           "id": "B",
-          "text": "It constantly shifts and adjusts to small changes, but manages to stay fairly stable and functional over long periods"
+          "text": "Populations may change while the ecosystem continues to function."
         },
         {
           "id": "C",
@@ -492,7 +492,7 @@
         },
         {
           "id": "B",
-          "text": "To perform photosynthesis, allowing them to produce the food that sustains the entire ecosystem"
+          "text": "They make food by photosynthesis, supporting many food chains."
         },
         {
           "id": "C",
@@ -534,28 +534,28 @@
     },
     {
       "id": "22",
-      "question": "Which of the following scenarios best explains why an ecological \"pyramid of numbers\" can sometimes appear inverted (upside down)?",
+      "question": "Which statement describes the role of a mouse in the chain millet → mouse → snake?",
       "options": [
         {
           "id": "A",
-          "text": "Gravity pulls the pyramid upside down"
+          "text": "The mouse is the producer."
         },
         {
           "id": "B",
-          "text": "One single, massive producer (like a giant oak tree) can provide enough food to support thousands of tiny primary consumers (like insects)"
+          "text": "The mouse feeds on the producer and is prey for the snake."
         },
         {
           "id": "C",
-          "text": "There are always more apex eagles than blades of grass"
+          "text": "The mouse eats the snake."
         },
         {
           "id": "D",
-          "text": "It is scientifically impossible to invert"
+          "text": "The mouse decomposes the millet plant after the snake eats it."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Counting individuals gives one tree but many insects. Body size explains why the number of consumers can exceed the number of producers."
+      "explanation": "The arrows point from food to consumer. The mouse is the first consumer in this chain."
     },
     {
       "id": "23",
@@ -563,7 +563,7 @@
       "options": [
         {
           "id": "A",
-          "text": "It made the crop plants grow far too slowly"
+          "text": "It always removes every nutrient from the water."
         },
         {
           "id": "B",
@@ -571,11 +571,11 @@
         },
         {
           "id": "C",
-          "text": "It created toxic levels of oxygen"
+          "text": "It stops rainwater reaching the pond."
         },
         {
           "id": "D",
-          "text": "It completely stopped photosynthesis"
+          "text": "It converts the pond into a forest immediately."
         }
       ],
       "difficulty": "Hard",
@@ -609,7 +609,7 @@
     },
     {
       "id": "25",
-      "question": "How do microscopic decomposers act as the crucial, final bridge between the biotic and abiotic worlds?",
+      "question": "How do decomposers return nutrients from dead leaves to the soil?",
       "options": [
         {
           "id": "A",
@@ -617,7 +617,7 @@
         },
         {
           "id": "B",
-          "text": "They break down dead biotic organic matter into simple abiotic nutrients and minerals, returning them to the soil for plants to reuse"
+          "text": "They break down organic remains and release mineral nutrients."
         },
         {
           "id": "C",
@@ -688,11 +688,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Extreme Mutualism"
+          "text": "Pollination"
         },
         {
           "id": "B",
-          "text": "Peaceful Commensalism"
+          "text": "Decomposition"
         },
         {
           "id": "C",
@@ -700,7 +700,7 @@
         },
         {
           "id": "D",
-          "text": "They merge into a single super-organism"
+          "text": "Photosynthesis"
         }
       ],
       "difficulty": "Hard",
@@ -734,7 +734,7 @@
     },
     {
       "id": "30",
-      "question": "How does rich biodiversity fundamentally contribute to long-term ecological harmony?",
+      "question": "How can having many species help an ecosystem respond to change?",
       "options": [
         {
           "id": "A",

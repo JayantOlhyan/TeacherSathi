@@ -152,10 +152,10 @@
       "id": "B03",
       "marks": 3,
       "question": "Compare mass and weight.",
-      "solution": "Mass is measured in kilograms. Weight is measured in newtons. Weight depends on local gravity.",
+      "solution": "Mass measures the amount of matter in kilograms and stays the same when the object moves to the Moon. Weight is a gravitational force measured in newtons. Weight depends on local gravity.",
       "rubric": [
-        "Mass is measured in kilograms.",
-        "Weight is measured in newtons.",
+        "Mass measures the amount of matter in kilograms and stays the same when the object moves to the Moon.",
+        "Weight is a gravitational force measured in newtons.",
         "Weight depends on local gravity."
       ]
     },
@@ -207,11 +207,11 @@
       "id": "B08",
       "marks": 3,
       "question": "Why can a steel ship float while a small steel piece sinks?",
-      "solution": "The hollow hull displaces much water. The water provides an upward force. This force can balance the ship’s weight.",
+      "solution": "A hollow hull displaces a large volume of water. The resulting upward force can balance the ship’s weight. A compact steel piece displaces too little water to balance its weight, even when fully immersed.",
       "rubric": [
-        "The hollow hull displaces much water.",
-        "The water provides an upward force.",
-        "This force can balance the ship’s weight."
+        "A hollow hull displaces a large volume of water.",
+        "The resulting upward force can balance the ship’s weight.",
+        "A compact steel piece displaces too little water to balance its weight, even when fully immersed."
       ]
     },
     {
@@ -251,7 +251,7 @@
     {
       "id": "C02",
       "marks": 4,
-      "question": "Analyse a tug with pulls of 40 and 35 N along the same line and a further 5 N on the weaker side.",
+      "question": "Two teams pull in opposite directions along one line with 40 N and 35 N. What is the net pull before and after adding 5 N to the weaker side?",
       "solution": "Initial difference is 5 N. The stronger side initially has the advantage. The extra pull makes both totals 40 N. The final net force is zero.",
       "rubric": [
         "Initial difference is 5 N.",
@@ -287,7 +287,7 @@
     {
       "id": "C05",
       "marks": 4,
-      "question": "Compare a sinking stone with a floating block in water at release or rest.",
+      "question": "Compare the forces on a fully immersed stone just released from rest and a block floating at rest in water.",
       "solution": "Both experience weight. Both experience buoyancy. A released sinking stone initially has weight greater than buoyancy. A floating block at rest has equal opposing forces.",
       "rubric": [
         "Both experience weight.",

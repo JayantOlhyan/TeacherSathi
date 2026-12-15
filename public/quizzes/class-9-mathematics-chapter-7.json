@@ -102,7 +102,7 @@
     },
     {
       "id": "5",
-      "question": "A bag contains three red and seven blue identical beads. One is drawn at random. What is the chance of red?",
+      "question": "A bag contains three red beads and seven blue beads. Each bead is equally likely to be drawn. What is the probability of drawing a red bead?",
       "options": [
         {
           "id": "A",
@@ -227,7 +227,7 @@
     },
     {
       "id": "10",
-      "question": "A point is chosen uniformly in a square of side 4 cm. A circle of radius 2 cm fits inside. What is the probability the point lies inside the circle?",
+      "question": "A circle of radius 2 cm is inscribed in a square of side 4 cm. A point is chosen uniformly in the square, so the probability of landing in a region is its fraction of the total area. What is the probability of landing inside the circle?",
       "options": [
         {
           "id": "A",

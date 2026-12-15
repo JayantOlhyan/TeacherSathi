@@ -60,10 +60,10 @@
       "id": "A04",
       "marks": 2,
       "question": "Where are proteins synthesised? Name two locations of these structures in eukaryotic cells.",
-      "solution": "Ribosomes can occur free in cytoplasm. They also occur on rough endoplasmic reticulum.",
+      "solution": "Proteins are built on ribosomes, which can be free in the cytoplasm. Other ribosomes are attached to the rough endoplasmic reticulum.",
       "rubric": [
-        "Ribosomes can occur free in cytoplasm.",
-        "They also occur on rough endoplasmic reticulum."
+        "Proteins are built on ribosomes, which can be free in the cytoplasm.",
+        "Other ribosomes are attached to the rough endoplasmic reticulum."
       ]
     },
     {
@@ -184,7 +184,7 @@
     {
       "id": "B06",
       "marks": 3,
-      "question": "A parent nucleus has 16 chromosomes. Compare products of mitosis and normal meiosis.",
+      "question": "A diploid parent nucleus has 16 chromosomes. Compare the products of mitosis and normal meiosis.",
       "solution": "Mitosis gives two nuclei with 16 each. Meiosis gives four nuclei with 8 each. The latter halves the chromosome number.",
       "rubric": [
         "Mitosis gives two nuclei with 16 each.",
@@ -263,13 +263,13 @@
     {
       "id": "C03",
       "marks": 4,
-      "question": "Why would normal chromosome number change across generations if diploid gametes fused repeatedly?",
-      "solution": "Normal meiosis halves chromosome number. Diploid gametes would retain both sets. Fusion would combine four sets. Repeating this without reduction would increase chromosome sets each generation.",
+      "question": "Starting with diploid parents, what would happen over generations if gametes always retained the full parental chromosome number and fused in pairs?",
+      "solution": "Meiosis normally halves the chromosome number. Without reduction, the first parents would produce gametes with two sets each. Fusion would produce a zygote with four sets. If its gametes retained all four sets, the next fusion would give eight sets, so the number would double each generation.",
       "rubric": [
-        "Normal meiosis halves chromosome number.",
-        "Diploid gametes would retain both sets.",
-        "Fusion would combine four sets.",
-        "Repeating this without reduction would increase chromosome sets each generation."
+        "Meiosis normally halves the chromosome number.",
+        "Without reduction, the first parents would produce gametes with two sets each.",
+        "Fusion would produce a zygote with four sets.",
+        "If its gametes retained all four sets, the next fusion would give eight sets, so the number would double each generation."
       ]
     },
     {
@@ -348,12 +348,12 @@
       "id": "C10",
       "marks": 4,
       "question": "Compare mitosis and meiosis in division count, products and role.",
-      "solution": "Mitosis usually involves one nuclear division. Meiosis involves two. Mitosis preserves chromosome number for growth or repair. Meiosis produces reduced chromosome sets for sexual reproduction.",
+      "solution": "One mitotic division produces two daughter nuclei. Two meiotic divisions normally give four nuclei. Mitosis preserves chromosome number for growth or repair. Meiosis halves chromosome number for sexual reproduction.",
       "rubric": [
-        "Mitosis usually involves one nuclear division.",
-        "Meiosis involves two.",
+        "One mitotic division produces two daughter nuclei.",
+        "Two meiotic divisions normally give four nuclei.",
         "Mitosis preserves chromosome number for growth or repair.",
-        "Meiosis produces reduced chromosome sets for sexual reproduction."
+        "Meiosis halves chromosome number for sexual reproduction."
       ]
     }
   ]

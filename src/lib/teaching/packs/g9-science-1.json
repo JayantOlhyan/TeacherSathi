@@ -195,12 +195,12 @@
     {
       "id": "B07",
       "marks": 3,
-      "question": "Distinguish evidence, inference and prediction in shadow tracking.",
-      "solution": "A recorded length is evidence. The Sun’s changing apparent height explains variation. A later length can be predicted.",
+      "question": "For a fixed vertical stick, give an observation, an inference and a prediction about its shadow on a clear morning before local noon.",
+      "solution": "The shadow measured 90 cm at 9 am and 75 cm at 10 am. The decrease suggests that the Sun rose higher in the sky. If the Sun continues to rise, the shadow should shorten further.",
       "rubric": [
-        "A recorded length is evidence.",
-        "The Sun’s changing apparent height explains variation.",
-        "A later length can be predicted."
+        "The shadow measured 90 cm at 9 am and 75 cm at 10 am.",
+        "The decrease suggests that the Sun rose higher in the sky.",
+        "If the Sun continues to rise, the shadow should shorten further."
       ]
     },
     {
@@ -251,7 +251,7 @@
     {
       "id": "C02",
       "marks": 4,
-      "question": "A linear model predicts distances of 2, 4, 6 and 8 m. Actual readings are 2, 4, 6 and 5 m. Evaluate.",
+      "question": "A linear model predicts cart positions of 2, 4, 6 and 8 m at successive equal time intervals. The readings are 2, 4, 6 and 5 m. Evaluate the model.",
       "solution": "The first three predictions match. The fourth differs by 3 m. Check for a recording error or changed motion. Repeat before extending the model further.",
       "rubric": [
         "The first three predictions match.",
@@ -312,12 +312,12 @@
       "id": "C07",
       "marks": 4,
       "question": "Two groups measure 2.5 m and 250 cm. Do they disagree? Discuss precision.",
-      "solution": "One metre equals 100 cm. 2.5 m equals 250 cm. The reported lengths agree numerically. Instrument resolution is needed to compare precision.",
+      "solution": "One metre equals 100 cm. 2.5 m equals 250 cm. The reported lengths agree numerically. Compare instrument resolution and the spread of repeated readings to judge precision.",
       "rubric": [
         "One metre equals 100 cm.",
         "2.5 m equals 250 cm.",
         "The reported lengths agree numerically.",
-        "Instrument resolution is needed to compare precision."
+        "Compare instrument resolution and the spread of repeated readings to judge precision."
       ]
     },
     {

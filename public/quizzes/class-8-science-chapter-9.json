@@ -134,7 +134,7 @@
     },
     {
       "id": "6",
-      "question": "A chemical solution that is still capable of dissolving more solute at a given room temperature is classified as:",
+      "question": "Which term describes a solution that can dissolve more of the same solute at a given temperature?",
       "options": [
         {
           "id": "A",
@@ -150,7 +150,7 @@
         },
         {
           "id": "D",
-          "text": "Highly Concentrated"
+          "text": "Insoluble"
         }
       ],
       "difficulty": "Easy",
@@ -234,7 +234,7 @@
     },
     {
       "id": "10",
-      "question": "The absolute maximum amount of a solute that can successfully dissolve in a given solvent at a specific temperature defines its:",
+      "question": "What term describes the maximum mass of a solid that can dissolve in a fixed amount of solvent at a given temperature?",
       "options": [
         {
           "id": "A",
@@ -284,7 +284,7 @@
     },
     {
       "id": "12",
-      "question": "In a vast gaseous solution like the Earth's atmosphere, which abundant gas acts as the primary solvent?",
+      "question": "In well-mixed dry air, which gas is usually treated as the solvent because it forms the largest share by volume?",
       "options": [
         {
           "id": "A",
@@ -309,7 +309,7 @@
     },
     {
       "id": "13",
-      "question": "How does increasing the temperature of water specifically affect the solubility of gases (like oxygen) trapped within it?",
+      "question": "At the same air pressure, what usually happens to oxygen solubility as water warms?",
       "options": [
         {
           "id": "A",
@@ -317,7 +317,7 @@
         },
         {
           "id": "B",
-          "text": "Gas solubility actively decreases as temperature increases (cold water naturally holds more dissolved gas)"
+          "text": "Less oxygen can dissolve."
         },
         {
           "id": "C",
@@ -384,7 +384,7 @@
     },
     {
       "id": "16",
-      "question": "The volume of a strangely, irregularly shaped solid rock can be accurately measured using:",
+      "question": "Which method can measure the volume of an irregular, non-porous stone that sinks and does not dissolve in water?",
       "options": [
         {
           "id": "A",
@@ -409,11 +409,11 @@
     },
     {
       "id": "17",
-      "question": "Solutions that contain very little dissolved solute compared to the massive amount of solvent are described as:",
+      "question": "Which word compares solutions by describing a relatively low concentration of solute?",
       "options": [
         {
           "id": "A",
-          "text": "Highly Concentrated"
+          "text": "Concentrated"
         },
         {
           "id": "B",
@@ -421,11 +421,11 @@
         },
         {
           "id": "C",
-          "text": "Saturated"
+          "text": "Insoluble"
         },
         {
           "id": "D",
-          "text": "Excessively Heavy"
+          "text": "Immiscible"
         }
       ],
       "difficulty": "Medium",
@@ -459,7 +459,7 @@
     },
     {
       "id": "19",
-      "question": "Historically, how is solid sea salt traditionally extracted from seawater on a large scale?",
+      "question": "How can common salt be obtained from seawater using sunlight?",
       "options": [
         {
           "id": "A",
@@ -467,7 +467,7 @@
         },
         {
           "id": "B",
-          "text": "By allowing the sun to evaporate the water, leaving the solid salt behind as the concentration heavily exceeds its solubility"
+          "text": "Allow water to evaporate until salt crystals form."
         },
         {
           "id": "C",
@@ -480,7 +480,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Water escapes as vapour while salt remains. Crystals appear once the remaining solution is sufficiently concentrated."
+      "explanation": "As water evaporates, the solution becomes concentrated. After saturation, further evaporation leaves salt crystals."
     },
     {
       "id": "20",
@@ -559,7 +559,7 @@
     },
     {
       "id": "23",
-      "question": "A student carefully immerses a rough stone in a measuring cylinder. The water level immediately rises from 50 mL to 65 mL. What is the exact volume of the stone?",
+      "question": "A non-porous stone sinks fully into water in a measuring cylinder. The reading rises from 50 mL to 65 mL with no trapped bubbles. What is the measured stone volume?",
       "options": [
         {
           "id": "A",
@@ -613,7 +613,7 @@
       "options": [
         {
           "id": "A",
-          "text": "All the dissolved sugar will evaporate into the air"
+          "text": "All the sugar must evaporate."
         },
         {
           "id": "B",
@@ -621,20 +621,20 @@
         },
         {
           "id": "C",
-          "text": "The water will chemically turn into solid sugar"
+          "text": "Water changes chemically into sugar."
         },
         {
           "id": "D",
-          "text": "Absolutely nothing changes in the glass"
+          "text": "The solubility of sugar always rises as it cools."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Cooling lowers sugar solubility. Sugar in excess of the new limit can form solid crystals."
+      "explanation": "Cooling lowers sugar solubility. Excess sugar can crystallise."
     },
     {
       "id": "26",
-      "question": "Which of the following experimental scenarios conclusively proves that solubility is highly dependent on the specific solvent being used?",
+      "question": "Which comparison tests how the choice of solvent affects common salt’s solubility?",
       "options": [
         {
           "id": "A",
@@ -659,23 +659,23 @@
     },
     {
       "id": "27",
-      "question": "In a mixture of two liquids in very different amounts, which is usually called the solvent?",
+      "question": "When two liquids mix uniformly in very different amounts, which is usually called the solvent?",
       "options": [
         {
           "id": "A",
-          "text": "The liquid that is physically heavier"
+          "text": "The liquid with the higher density"
         },
         {
           "id": "B",
-          "text": "The substance that is present in the significantly larger amount"
+          "text": "The liquid present in the larger amount"
         },
         {
           "id": "C",
-          "text": "The liquid that is closest to water"
+          "text": "The darker liquid"
         },
         {
           "id": "D",
-          "text": "The liquid that has a darker color"
+          "text": "The liquid that boils first"
         }
       ],
       "difficulty": "Hard",
@@ -709,7 +709,7 @@
     },
     {
       "id": "29",
-      "question": "The fundamental scientific difference between a uniform true solution and a non-uniform suspension lies primarily in:",
+      "question": "How does a sugar solution differ from sand suspended in water?",
       "options": [
         {
           "id": "A",
@@ -717,7 +717,7 @@
         },
         {
           "id": "B",
-          "text": "The even, microscopic distribution of particles that never settle versus an uneven distribution where large particles eventually sink"
+          "text": "Dissolved sugar remains evenly distributed, while suspended sand can settle."
         },
         {
           "id": "C",

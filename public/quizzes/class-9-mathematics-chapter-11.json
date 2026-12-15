@@ -202,7 +202,7 @@
     },
     {
       "id": "9",
-      "question": "Why does Euclid’s algorithm on positive integers terminate?",
+      "question": "Why does Euclid’s remainder algorithm on positive integers terminate?",
       "options": [
         {
           "id": "A",
@@ -223,7 +223,7 @@
       ],
       "correctAnswerId": "D",
       "difficulty": "Hard",
-      "explanation": "A strictly decreasing sequence of nonnegative integer remainders must reach zero."
+      "explanation": "Each remainder is nonnegative and smaller than the current positive divisor. A nonzero remainder becomes the next divisor. Positive integers cannot decrease forever, so the algorithm reaches a zero remainder."
     },
     {
       "id": "10",

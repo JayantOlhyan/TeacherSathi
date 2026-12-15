@@ -218,11 +218,11 @@
       "id": "B09",
       "marks": 3,
       "question": "A crescent grows into a half disc and then becomes fuller. Classify the sequence.",
-      "solution": "Illumination is increasing. The Moon is waxing. The sequence leads towards full moon.",
+      "solution": "The visible fraction of the Moon’s sunlit half is increasing. The Moon is waxing. The sequence leads towards full Moon.",
       "rubric": [
-        "Illumination is increasing.",
+        "The visible fraction of the Moon’s sunlit half is increasing.",
         "The Moon is waxing.",
-        "The sequence leads towards full moon."
+        "The sequence leads towards full Moon."
       ]
     },
     {
@@ -299,7 +299,7 @@
     {
       "id": "C06",
       "marks": 4,
-      "question": "Estimate the time from new moon to first quarter, to full moon and to the next new moon.",
+      "question": "Estimate the time elapsed since new Moon at first quarter, full Moon and the next new Moon.",
       "solution": "A cycle takes about 29.5 days. A quarter takes roughly 7.4 days. Half takes roughly 14.8 days. The next new moon is about 29.5 days later.",
       "rubric": [
         "A cycle takes about 29.5 days.",
@@ -348,12 +348,12 @@
       "id": "C10",
       "marks": 4,
       "question": "Compare the Moon with an Earth-observing satellite in origin, motion and use.",
-      "solution": "The Moon is natural. The observing satellite is built and launched. Both orbit Earth. Only the artificial one carries designed observing instruments.",
+      "solution": "The Moon is a natural satellite. The artificial satellite is built and launched by people. Both orbit Earth. Lunar phases help mark time, while an Earth-observing satellite can gather images for maps.",
       "rubric": [
-        "The Moon is natural.",
-        "The observing satellite is built and launched.",
+        "The Moon is a natural satellite.",
+        "The artificial satellite is built and launched by people.",
         "Both orbit Earth.",
-        "Only the artificial one carries designed observing instruments."
+        "Lunar phases help mark time, while an Earth-observing satellite can gather images for maps."
       ]
     }
   ]

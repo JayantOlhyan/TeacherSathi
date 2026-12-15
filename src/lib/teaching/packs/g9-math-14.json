@@ -52,7 +52,7 @@
     {
       "id": "A04",
       "marks": 2,
-      "question": "Find the curved area of a cylinder of radius 2 m and height 9 m.",
+      "question": "Find the curved area of a right circular cylinder of radius 2 m and height 9 m.",
       "solution": "2π × 2 × 9. 36π m².",
       "rubric": [
         "2π × 2 × 9",
@@ -188,7 +188,7 @@
     {
       "id": "B07",
       "marks": 3,
-      "question": "A closed cylinder has radius 3 cm and height 7 cm. Find total area.",
+      "question": "A closed right circular cylinder has radius 3 cm and height 7 cm. Find total area.",
       "solution": "Curved area is 42π cm². Two bases add 18π cm². Total is 60π cm².",
       "rubric": [
         "Curved area is 42π cm²",
@@ -232,7 +232,7 @@
     {
       "id": "C01",
       "marks": 4,
-      "question": "A solid consists of a hemisphere on a cylinder, both of radius 3 cm. Cylinder height is 7 cm. Find exposed area including the flat bottom.",
+      "question": "A solid consists of a hemisphere on a right circular cylinder, both of radius 3 cm. Cylinder height is 7 cm. Find exposed area including the flat bottom.",
       "solution": "Cylinder wall is 42π cm². Hemisphere contributes 18π cm². Bottom adds 9π cm², and the shared circle is hidden. Total is 69π cm².",
       "rubric": [
         "Cylinder wall is 42π cm²",
@@ -244,7 +244,7 @@
     {
       "id": "C02",
       "marks": 4,
-      "question": "A toy combines a cone of height 4 cm and a hemisphere of radius 3 cm joined along equal circular bases. Find total volume and exposed area.",
+      "question": "A toy combines a right circular cone of height 4 cm and a hemisphere of radius 3 cm joined along equal circular bases. Find total volume and exposed area.",
       "solution": "Cone volume is 12π cm³ and hemisphere volume is 18π cm³. Combined volume is 30π cm³. Cone slant height is 5 cm, giving curved area 15π cm². Add 18π cm² for the dome, giving 33π cm².",
       "rubric": [
         "Cone volume is 12π cm³ and hemisphere volume is 18π cm³",
@@ -304,7 +304,7 @@
     {
       "id": "C07",
       "marks": 4,
-      "question": "A closed cylinder of radius 4 cm has volume 160π cm³. Find height, curved area and total area.",
+      "question": "A closed right circular cylinder of radius 4 cm has volume 160π cm³. Find height, curved area and total area.",
       "solution": "16πh = 160π gives height 10 cm. Curved area is 80π cm². Both bases add 32π cm². Total is 112π cm².",
       "rubric": [
         "16πh = 160π gives height 10 cm",

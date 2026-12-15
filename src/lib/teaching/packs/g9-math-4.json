@@ -224,9 +224,9 @@
       "question": "Is x² + x = 6 an identity? Give one input where it holds and one where it fails.",
       "solution": "At x = 2 the left side is 6. At x = 0 the left side is 0. It is not an identity.",
       "rubric": [
-        "At x = 2 the left side is 6",
-        "At x = 0 the left side is 0",
-        "It is not an identity"
+        "Check a valid input such as 2 or −3",
+        "Show a counterexample at another input",
+        "Conclude that the equation is not an identity"
       ]
     },
     {
@@ -305,11 +305,11 @@
       "id": "C07",
       "marks": 4,
       "question": "Factor x⁴ − 16 as far as possible over integers. Verify by regrouping.",
-      "solution": "Split as (x² − 4)(x² + 4). The first factor splits again into (x − 2)(x + 2). x² + 4 has no real linear factors. Multiplying the two quadratic factors gives x⁴ − 16.",
+      "solution": "Split as (x² − 4)(x² + 4). The first factor splits again into (x − 2)(x + 2). Thus the complete product is (x − 2)(x + 2)(x² + 4), since x² + 4 has no real linear factors. Multiplying the two quadratic factors gives x⁴ − 16.",
       "rubric": [
         "Split as (x² − 4)(x² + 4)",
         "The first factor splits again into (x − 2)(x + 2)",
-        "x² + 4 has no real linear factors",
+        "Thus the complete product is (x − 2)(x + 2)(x² + 4), since x² + 4 has no real linear factors",
         "Multiplying the two quadratic factors gives x⁴ − 16"
       ]
     },

@@ -70,9 +70,9 @@
       "id": "A05",
       "marks": 2,
       "question": "Define isobars with an example.",
-      "solution": "Different elements have the same mass number. Argon-40 and calcium-40 illustrate this.",
+      "solution": "Isobars are atoms of different elements with the same mass number. Argon-40 and calcium-40 illustrate this.",
       "rubric": [
-        "Different elements have the same mass number.",
+        "Isobars are atoms of different elements with the same mass number.",
         "Argon-40 and calcium-40 illustrate this."
       ]
     },
@@ -299,19 +299,19 @@
     {
       "id": "C06",
       "marks": 4,
-      "question": "A pupil fills the third shell to 18 before starting the fourth in calcium. Evaluate using the first 20 elements.",
-      "solution": "The 2n² rule gives capacity. Capacity does not prescribe complete filling order. Calcium has 20 electrons. Its ground-state shell distribution is 2, 8, 8, 2.",
+      "question": "A pupil predicts that a neutral calcium atom (Z = 20) has the arrangement 2, 8, 10 because the third shell can hold 18 electrons. Evaluate the prediction.",
+      "solution": "The 2n² rule gives the third shell a capacity of 18. Capacity alone does not prescribe the filling order. Calcium has 20 electrons and the fourth shell starts filling after the third contains eight in the first 20 elements. Its ground-state shell distribution is 2, 8, 8, 2.",
       "rubric": [
-        "The 2n² rule gives capacity.",
-        "Capacity does not prescribe complete filling order.",
-        "Calcium has 20 electrons.",
+        "The 2n² rule gives the third shell a capacity of 18.",
+        "Capacity alone does not prescribe the filling order.",
+        "Calcium has 20 electrons and the fourth shell starts filling after the third contains eight in the first 20 elements.",
         "Its ground-state shell distribution is 2, 8, 8, 2."
       ]
     },
     {
       "id": "C07",
       "marks": 4,
-      "question": "Classify three nuclei P(8p,8n), Q(8p,10n) and R(9p,9n).",
+      "question": "Three nuclei are labelled P (8 protons, 8 neutrons), Q (8 protons, 10 neutrons) and R (9 protons, 9 neutrons). Find their mass numbers and identify isotope and isobar pairs.",
       "solution": "P has mass number 16. Q and R have mass number 18. P and Q are isotopes. Q and R are isobars.",
       "rubric": [
         "P has mass number 16.",

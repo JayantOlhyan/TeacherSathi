@@ -84,7 +84,7 @@
     },
     {
       "id": "4",
-      "question": "The body's inherent natural ability to defend itself against and fight off diseases is called:",
+      "question": "What is the body’s ability to defend itself against disease called?",
       "options": [
         {
           "id": "A",
@@ -209,7 +209,7 @@
     },
     {
       "id": "9",
-      "question": "A biologically balanced diet must include plenty of:",
+      "question": "Which foods provide fibre, vitamins and minerals as part of a varied diet?",
       "options": [
         {
           "id": "A",
@@ -309,7 +309,7 @@
     },
     {
       "id": "13",
-      "question": "Consuming drinking water that has been contaminated with infected human excreta is the primary transmission route for which disease?",
+      "question": "Which of these diseases can spread through drinking water contaminated with faeces?",
       "options": [
         {
           "id": "A",
@@ -359,7 +359,7 @@
     },
     {
       "id": "15",
-      "question": "If a peer offers a student a cigarette, what is the most scientifically sound health choice?",
+      "question": "What can a student do when a friend pressures them to smoke?",
       "options": [
         {
           "id": "A",
@@ -367,7 +367,7 @@
         },
         {
           "id": "B",
-          "text": "Say NO, because tobacco severely damages lung health and increases mortality risks"
+          "text": "Decline clearly and ask a trusted adult for support if the pressure continues."
         },
         {
           "id": "C",
@@ -388,7 +388,7 @@
       "options": [
         {
           "id": "A",
-          "text": "They merely improve physical appearance"
+          "text": "It only changes how hands look."
         },
         {
           "id": "B",
@@ -396,11 +396,11 @@
         },
         {
           "id": "C",
-          "text": "They significantly increase body weight"
+          "text": "It replaces the need for clean drinking water."
         },
         {
           "id": "D",
-          "text": "They slow down the respiratory rate"
+          "text": "It prevents every type of disease."
         }
       ],
       "difficulty": "Medium",
@@ -409,11 +409,11 @@
     },
     {
       "id": "17",
-      "question": "Why do dirty and unkempt surroundings actively increase the rate of sickness in a community?",
+      "question": "Why can uncovered rubbish and containers of standing water raise the risk of disease?",
       "options": [
         {
           "id": "A",
-          "text": "They attract vectors like flies and mosquitoes that carry and transmit pathogens"
+          "text": "Rubbish can attract flies and standing water can support mosquito breeding."
         },
         {
           "id": "B",
@@ -430,7 +430,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "Uncovered waste attracts flies and standing water provides places for mosquitoes to breed."
+      "explanation": "Some insects carry pathogens. Covering waste and removing standing water can help reduce exposure."
     },
     {
       "id": "18",
@@ -488,7 +488,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Due to an increase in mosquito bites globally"
+          "text": "Regular exercise and varied meals"
         },
         {
           "id": "B",
@@ -496,11 +496,11 @@
         },
         {
           "id": "C",
-          "text": "Due to drinking heavily chlorinated water"
+          "text": "Adequate sleep and daily walking"
         },
         {
           "id": "D",
-          "text": "Due to getting too much sleep"
+          "text": "Eating vegetables and playing active games"
         }
       ],
       "difficulty": "Medium",
@@ -509,7 +509,7 @@
     },
     {
       "id": "21",
-      "question": "What is the severe long-term global danger of using antibiotics unnecessarily or incorrectly?",
+      "question": "What problem can unnecessary antibiotic use contribute to?",
       "options": [
         {
           "id": "A",
@@ -530,7 +530,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Bacteria that survive treatment can multiply. The bacteria become resistant, not the person."
+      "explanation": "Resistance occurs in bacteria. A medicine that once worked against them may no longer treat the infection effectively."
     },
     {
       "id": "22",
@@ -634,28 +634,28 @@
     },
     {
       "id": "26",
-      "question": "In Ayurvedic terminology, what word describes a person’s natural constitution?",
+      "question": "Which word in the chapter’s Ayurveda passage means an individual’s constitution?",
       "options": [
         {
           "id": "A",
-          "text": "Socioeconomic wealth"
+          "text": "Pranayama"
         },
         {
           "id": "B",
-          "text": "Prakriti (natural biological constitution)"
+          "text": "Prakriti"
         },
         {
           "id": "C",
-          "text": "Exact height in centimeters"
+          "text": "Asana"
         },
         {
           "id": "D",
-          "text": "Genetic eye color"
+          "text": "Meditation"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "In Ayurvedic tradition, prakriti describes an individual’s constitution. It is a traditional classification."
+      "explanation": "The passage uses prakriti for a person’s constitution in Ayurvedic tradition."
     },
     {
       "id": "27",
@@ -663,11 +663,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Because of newly mutated strains of infected water"
+          "text": "Sharing a classroom with someone who has diabetes"
         },
         {
           "id": "B",
-          "text": "Because they have suddenly become highly contagious airborne diseases"
+          "text": "A mosquito bite that spreads both diseases"
         },
         {
           "id": "C",
@@ -675,7 +675,7 @@
         },
         {
           "id": "D",
-          "text": "Because a new species of mosquito carries them"
+          "text": "Drinking from the same glass as someone with heart disease"
         }
       ],
       "difficulty": "Hard",
@@ -684,53 +684,53 @@
     },
     {
       "id": "28",
-      "question": "In medical diagnostics, which of the following accurately differentiates a \"sign\" from a \"symptom\"?",
+      "question": "Which pair correctly matches a symptom with a sign?",
       "options": [
         {
           "id": "A",
-          "text": "A sign is subjectively felt by the patient (e.g., pain); a symptom is objectively measured by a doctor (e.g., fever)"
+          "text": "Feeling pain is a sign. A rash is a symptom."
         },
         {
           "id": "B",
-          "text": "A symptom is subjective and felt by the patient (e.g., nausea); a sign is objective and can be visibly seen or measured by others (e.g., a rash or high temperature)"
+          "text": "Feeling dizzy is a symptom. A measured high temperature is a sign."
         },
         {
           "id": "C",
-          "text": "They are exactly the same medical concept"
+          "text": "A measured high temperature and a visible rash are both symptoms."
         },
         {
           "id": "D",
-          "text": "Signs only occur in plant diseases, symptoms in humans"
+          "text": "Feeling dizzy and feeling tired are both signs."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "A thermometer gives an observable reading, while only the person can describe how nauseated they feel."
+      "explanation": "A person describes a symptom they feel. A sign can be observed or measured by someone else."
     },
     {
       "id": "29",
-      "question": "In epidemiology, identifying the peak months for a vector-borne disease outbreak (like dengue) allows civic authorities to:",
+      "question": "A hospital records 40 dengue cases in June, 65 each in July, August and September and 30 in October. Which conclusion fits these records?",
       "options": [
         {
           "id": "A",
-          "text": "Close all educational institutions for the entire calendar year"
+          "text": "June has the highest count."
         },
         {
           "id": "B",
-          "text": "Execute targeted preventive steps, such as aggressively clearing stagnant water pools, immediately before those high-risk months begin"
+          "text": "Three months share the highest count, so prevention should be planned before July."
         },
         {
           "id": "C",
-          "text": "Commercially breed and sell more mosquitoes"
+          "text": "September alone has the highest count."
         },
         {
           "id": "D",
-          "text": "Plant more ornamental trees in urban centers"
+          "text": "The records prove the same pattern occurs everywhere."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Seasonal records help communities plan prevention before cases rise, including removing standing water."
+      "explanation": "July, August and September each have 65 cases. The data help plan local prevention and do not establish a cause."
     },
     {
       "id": "30",
@@ -738,7 +738,7 @@
       "options": [
         {
           "id": "A",
-          "text": "They become naturally immune to all known viruses"
+          "text": "It always protects against infection."
         },
         {
           "id": "B",
@@ -746,11 +746,11 @@
         },
         {
           "id": "C",
-          "text": "Their skeletal bones become significantly denser and stronger"
+          "text": "It removes the need for sleep."
         },
         {
           "id": "D",
-          "text": "They no longer require a balanced nutritional diet to survive"
+          "text": "It guarantees a better mood."
         }
       ],
       "difficulty": "Hard",

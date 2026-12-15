@@ -73,10 +73,10 @@
       "id": "A06",
       "marks": 2,
       "question": "Is a false statement still a proposition? Give an example.",
-      "solution": "Yes, it has a truth value. For example, 8 is prime is false.",
+      "solution": "Yes, it has a truth value. For example, “8 is prime” is false because 8 = 2 × 4.",
       "rubric": [
         "Yes, it has a truth value",
-        "For example, 8 is prime is false"
+        "Give any false proposition"
       ]
     },
     {
@@ -127,7 +127,7 @@
       "rubric": [
         "6k = 3(2k) proves the original",
         "The converse says a multiple of 3 is divisible by 6",
-        "9 refutes the converse"
+        "Give a multiple of 3 that is not a multiple of 6, such as 9"
       ]
     },
     {
@@ -160,7 +160,7 @@
       "rubric": [
         "12 satisfies the hypothesis",
         "It also satisfies the conclusion",
-        "9 is divisible by 3 but odd"
+        "Give any odd multiple of 3, such as 9"
       ]
     },
     {
@@ -181,8 +181,8 @@
       "solution": "Claim every multiple of 2 is divisible by 3. 4 refutes the claim. 9 refutes its converse.",
       "rubric": [
         "Claim every multiple of 2 is divisible by 3",
-        "4 refutes the claim",
-        "9 refutes its converse"
+        "Give a multiple of 2 that is not divisible by 3",
+        "Give a multiple of 3 that is not divisible by 2"
       ]
     },
     {
@@ -192,7 +192,7 @@
       "solution": "Rectangles have equal diagonals. An isosceles trapezium with unequal bases also has equal diagonals. Equal diagonals alone are insufficient.",
       "rubric": [
         "Rectangles have equal diagonals",
-        "An isosceles trapezium with unequal bases also has equal diagonals",
+        "Give a non-rectangular quadrilateral with equal diagonals",
         "Equal diagonals alone are insufficient"
       ]
     },
@@ -204,7 +204,7 @@
       "rubric": [
         "Its truth depends on x",
         "At 3 the equality holds",
-        "At 5 it fails"
+        "Show a value other than 3 for which it fails"
       ]
     },
     {
@@ -226,7 +226,7 @@
       "rubric": [
         "The original holds by definition",
         "Converse claims equal sides imply a square",
-        "A rhombus with a 60° angle refutes it"
+        "Give any non-square rhombus as a counterexample"
       ]
     },
     {
@@ -249,7 +249,7 @@
       "rubric": [
         "A positive number times itself is positive",
         "Converse says positive square implies positive number",
-        "−2 gives 4 and refutes the converse",
+        "Exhibit a negative number with positive square",
         "Replace the conclusion by nonzero, or restrict the domain to nonnegative numbers"
       ]
     },
@@ -271,7 +271,7 @@
       "question": "Show that “The product is even” does not imply that both integer factors are even. State and prove a correct weaker conclusion.",
       "solution": "2 × 3 = 6 is even. Only one factor is even. If both were odd their product would be odd, since (2a + 1)(2b + 1) = 2(2ab + a + b) + 1. Thus at least one factor is even.",
       "rubric": [
-        "2 × 3 = 6 is even",
+        "Give an even product of an odd and an even integer",
         "Only one factor is even",
         "If both were odd their product would be odd, since (2a + 1)(2b + 1) = 2(2ab + a + b) + 1",
         "Thus at least one factor is even"
@@ -309,7 +309,7 @@
       "rubric": [
         "12 = nk implies 36 = n(3k)",
         "The converse asks whether every divisor of 36 divides 12",
-        "9 divides 36 but fails for 12",
+        "Give a divisor of 36 that does not divide 12",
         "Checking only common divisors misses the counterexample"
       ]
     },
@@ -332,7 +332,7 @@
       "solution": "The converse says all rectangles are squares. It is false because a 2 by 3 rectangle is not square. The negation says at least one square is not a rectangle. This is false by the definition of a square.",
       "rubric": [
         "The converse says all rectangles are squares",
-        "It is false because a 2 by 3 rectangle is not square",
+        "Explain why a non-square rectangle refutes the converse",
         "The negation says at least one square is not a rectangle",
         "This is false by the definition of a square"
       ]
@@ -344,9 +344,9 @@
       "solution": "The student assumes the converse. A 2 by 5 rectangle has equal diagonals but is not square. Require all sides equal and all angles right. These conditions ensure a square by definition.",
       "rubric": [
         "The student assumes the converse",
-        "A 2 by 5 rectangle has equal diagonals but is not square",
-        "Require all sides equal and all angles right",
-        "These conditions ensure a square by definition"
+        "Give a non-square quadrilateral with equal diagonals",
+        "State sufficient conditions for a square",
+        "Justify why the proposed conditions guarantee a square"
       ]
     }
   ],

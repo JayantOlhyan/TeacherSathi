@@ -119,11 +119,11 @@
     {
       "id": "A10",
       "marks": 2,
-      "question": "Name two ways ocean water transports energy.",
-      "solution": "Warm currents carry heat towards cooler regions. Cold currents redistribute cooler water towards warmer regions.",
+      "question": "How do warm and cold ocean currents affect temperatures along nearby coasts?",
+      "solution": "A warm current can raise nearby coastal air temperatures. A cold current can cool the air along a coast.",
       "rubric": [
-        "Warm currents carry heat towards cooler regions.",
-        "Cold currents redistribute cooler water towards warmer regions."
+        "A warm current can raise nearby coastal air temperatures.",
+        "A cold current can cool the air along a coast."
       ]
     },
     {
@@ -218,11 +218,11 @@
       "id": "B09",
       "marks": 3,
       "question": "How does axial tilt influence seasons?",
-      "solution": "The axis stays nearly parallel to itself through an orbit. Solar angle changes by season. Daylight duration changes as well.",
+      "solution": "Earth’s tilted axis points in nearly the same direction as it orbits the Sun. A hemisphere tilted towards the Sun usually receives more direct rays and longer daylight, producing summer. When tilted away, it receives less direct sunlight and shorter days, producing winter.",
       "rubric": [
-        "The axis stays nearly parallel to itself through an orbit.",
-        "Solar angle changes by season.",
-        "Daylight duration changes as well."
+        "Earth’s tilted axis points in nearly the same direction as it orbits the Sun.",
+        "A hemisphere tilted towards the Sun usually receives more direct rays and longer daylight, producing summer.",
+        "When tilted away, it receives less direct sunlight and shorter days, producing winter."
       ]
     },
     {
@@ -251,7 +251,7 @@
     {
       "id": "C02",
       "marks": 4,
-      "question": "A forest absorbs 90 units of carbon and releases 70 through respiration and 30 through fire. Find the net change ignoring other exchanges.",
+      "question": "During one year a forest absorbs 90 units of carbon from the air and releases 70 through respiration and 30 through fire. Find the net change for the forest and the atmosphere, ignoring other exchanges.",
       "solution": "Inputs are 90 units. Outputs total 100. The forest loses 10 units. The atmosphere gains those 10 units in this model.",
       "rubric": [
         "Inputs are 90 units.",
@@ -312,12 +312,12 @@
       "id": "C07",
       "marks": 4,
       "question": "Trace nitrogen from air to plant protein and back towards atmospheric nitrogen.",
-      "solution": "Fixation converts nitrogen gas into usable compounds. Plants take up nitrogen compounds and build proteins. Decomposition returns nitrogen compounds to soil. Denitrification can return nitrogen gas to air.",
+      "solution": "Nitrogen-fixing microbes convert nitrogen gas into ammonia, which can form ammonium in soil. Plants absorb ammonium or nitrate and use the nitrogen to build proteins. Decomposers return organic nitrogen to ammonium, which nitrifying microbes convert via nitrite to nitrate. Denitrifying bacteria convert nitrate to gases including nitrogen, returning nitrogen to the atmosphere.",
       "rubric": [
-        "Fixation converts nitrogen gas into usable compounds.",
-        "Plants take up nitrogen compounds and build proteins.",
-        "Decomposition returns nitrogen compounds to soil.",
-        "Denitrification can return nitrogen gas to air."
+        "Nitrogen-fixing microbes convert nitrogen gas into ammonia, which can form ammonium in soil.",
+        "Plants absorb ammonium or nitrate and use the nitrogen to build proteins.",
+        "Decomposers return organic nitrogen to ammonium, which nitrifying microbes convert via nitrite to nitrate.",
+        "Denitrifying bacteria convert nitrate to gases including nitrogen, returning nitrogen to the atmosphere."
       ]
     },
     {

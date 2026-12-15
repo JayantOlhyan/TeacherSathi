@@ -316,7 +316,7 @@
     {
       "id": "C08",
       "marks": 4,
-      "question": "In 50 trials a spinner lands on blue 18 times. After another 30 trials it has landed on blue 32 times in total. Compute both separate frequencies and the combined one.",
+      "question": "In 50 trials a spinner lands on blue 18 times. After another 30 trials it has landed on blue 32 times in total. Compute the relative frequency of blue in each batch and in all trials combined.",
       "solution": "First frequency is 18/50 = 0.36. Second batch has 14 blue results. Second frequency is 14/30 = 7/15. Combined frequency is 32/80 = 0.4.",
       "rubric": [
         "First frequency is 18/50 = 0.36",
@@ -328,7 +328,7 @@
     {
       "id": "C09",
       "marks": 4,
-      "question": "A random point is chosen uniformly inside a 10 cm by 8 cm rectangle. A centred square of side 4 cm is marked. Find the chance of landing inside and outside the square.",
+      "question": "A point is chosen uniformly inside a 10 cm by 8 cm rectangle containing a centred square of side 4 cm. Use each region’s share of the total area to find the probabilities of landing inside and outside the square.",
       "solution": "Total area is 80 cm². Marked area is 16 cm². Inside probability is 16/80 = 1/5. Outside probability is 4/5.",
       "rubric": [
         "Total area is 80 cm²",

@@ -9,7 +9,7 @@
   "questions": [
     {
       "id": "1",
-      "question": "A chemical substance containing only one specific kind of particle throughout is called a:",
+      "question": "What is a material with a definite chemical composition that cannot be separated into different substances by physical methods called?",
       "options": [
         {
           "id": "A",
@@ -109,7 +109,7 @@
     },
     {
       "id": "5",
-      "question": "A mixture where the components are blended so evenly that they cannot be seen separately is called:",
+      "question": "What term describes a mixture with the same composition throughout?",
       "options": [
         {
           "id": "A",
@@ -217,7 +217,7 @@
         },
         {
           "id": "B",
-          "text": "Simple physical methods (like filtering or boiling)"
+          "text": "Suitable physical methods such as filtration or evaporation"
         },
         {
           "id": "C",
@@ -230,7 +230,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Separation uses differences in properties such as solubility or boiling point without breaking chemical bonds."
+      "explanation": "Physical separation uses differences in properties. Filtration removes insoluble solids, whereas evaporation can recover dissolved salt."
     },
     {
       "id": "10",
@@ -267,7 +267,7 @@
         },
         {
           "id": "B",
-          "text": "It contains iron and other elements in proportions that can vary between grades."
+          "text": "It is an iron-based material containing chromium and sometimes other elements."
         },
         {
           "id": "C",
@@ -280,7 +280,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Different grades of stainless steel can contain different amounts of chromium and nickel. A single compound has a fixed composition."
+      "explanation": "Stainless steel is an alloy. The proportions of chromium and other elements such as nickel can vary among grades."
     },
     {
       "id": "12",
@@ -313,11 +313,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Salt completely dissolved in water"
+          "text": "A uniform salt solution"
         },
         {
           "id": "B",
-          "text": "The Air in a room"
+          "text": "Well-mixed dry air"
         },
         {
           "id": "C",
@@ -325,7 +325,7 @@
         },
         {
           "id": "D",
-          "text": "Solid Brass"
+          "text": "A uniform sugar solution"
         }
       ],
       "difficulty": "Medium",
@@ -384,7 +384,7 @@
     },
     {
       "id": "16",
-      "question": "The common alloy known as brass is created by uniformly mixing:",
+      "question": "What are the two main metals in brass?",
       "options": [
         {
           "id": "A",
@@ -409,7 +409,7 @@
     },
     {
       "id": "17",
-      "question": "How can a student accurately test for the presence of invisible carbon dioxide gas?",
+      "question": "Which observation supports the presence of carbon dioxide in the chapter’s limewater test?",
       "options": [
         {
           "id": "A",
@@ -484,7 +484,7 @@
     },
     {
       "id": "20",
-      "question": "In a laboratory, a new substance 'C' is formed when elements 'A' and 'B' react chemically. What is 'C' classified as?",
+      "question": "A new pure substance C contains atoms of different elements A and B chemically joined in a fixed ratio. What is C?",
       "options": [
         {
           "id": "A",
@@ -542,7 +542,7 @@
         },
         {
           "id": "B",
-          "text": "The elements in a compound are locked together by strong chemical bonds that strictly require chemical reactions (like electrolysis) to break"
+          "text": "A chemical change is needed to separate the hydrogen and oxygen in water."
         },
         {
           "id": "C",
@@ -559,7 +559,7 @@
     },
     {
       "id": "23",
-      "question": "In a blind experiment, an unknown substance is found to have a variable melting point, and its chemical composition changes slightly depending on which part of the sample is tested. What is this substance?",
+      "question": "Different parts of a single sample have different proportions of the same separate components. How should the sample be classified?",
       "options": [
         {
           "id": "A",
@@ -584,7 +584,7 @@
     },
     {
       "id": "24",
-      "question": "Why is the strict scientific definition of 'pure' vastly different from the word 'pure' printed on a commercial milk packet?",
+      "question": "Why can milk with no added ingredients still be a mixture?",
       "options": [
         {
           "id": "A",
@@ -592,7 +592,7 @@
         },
         {
           "id": "B",
-          "text": "In science, 'pure' means consisting of only one distinct type of particle (an element or compound), whereas \"pure milk\" is scientifically a complex mixture of water, fats, and proteins"
+          "text": "Milk naturally contains several substances, including water, fats and proteins."
         },
         {
           "id": "C",
@@ -634,7 +634,7 @@
     },
     {
       "id": "26",
-      "question": "Substance X cannot be broken down by any chemical means. Substance Y can be easily broken down into Substance X and Substance Z by passing electricity through it. What are X and Y?",
+      "question": "Pure substance X cannot be decomposed chemically. Pure substance Y decomposes chemically into X and another substance Z. What are X and Y?",
       "options": [
         {
           "id": "A",
@@ -659,7 +659,7 @@
     },
     {
       "id": "27",
-      "question": "A student accidentally mixes fine sand and table salt. What is the correct sequence of physical methods to perfectly separate this mixture?",
+      "question": "Which sequence separates sand from common salt and recovers the salt?",
       "options": [
         {
           "id": "A",
@@ -667,7 +667,7 @@
         },
         {
           "id": "B",
-          "text": "Dissolving the mix in water (salt dissolves), filtering it (removes the sand), and evaporating the filtered liquid (recovers the solid salt)"
+          "text": "Add enough water to dissolve the salt, filter out the sand, then evaporate the water from the filtrate."
         },
         {
           "id": "C",

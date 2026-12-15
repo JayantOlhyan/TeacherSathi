@@ -228,12 +228,12 @@
     {
       "id": "B10",
       "marks": 3,
-      "question": "Why can two equally pitched tones differ in loudness?",
-      "solution": "They have the same fundamental frequency. Their amplitudes may differ. Different intensities affect perceived loudness.",
+      "question": "Why can two pure tones of the same frequency differ in loudness?",
+      "solution": "The same frequency gives them the same pitch in the usual model. Their amplitudes may differ. The tone of greater intensity generally sounds louder to the same listener.",
       "rubric": [
-        "They have the same fundamental frequency.",
+        "The same frequency gives them the same pitch in the usual model.",
         "Their amplitudes may differ.",
-        "Different intensities affect perceived loudness."
+        "The tone of greater intensity generally sounds louder to the same listener."
       ]
     },
     {
@@ -287,7 +287,7 @@
     {
       "id": "C05",
       "marks": 4,
-      "question": "A pulse goes vertically down through water at 1500 m/s and returns in 0.12 s. Find depth and state an assumption.",
+      "question": "A pulse travels vertically from the water surface to the bottom at 1500 m/s. Its echo returns to the source after 0.12 s. Find the depth and state an assumption.",
       "solution": "Total distance is 1500 × 0.12 m. This gives 180 m. Depth is 90 m. The estimate assumes a vertical return path and approximately uniform speed.",
       "rubric": [
         "Total distance is 1500 × 0.12 m.",
@@ -347,7 +347,7 @@
     {
       "id": "C10",
       "marks": 4,
-      "question": "A stationary source sends one tone from air into another medium where speed is greater. Predict changes.",
+      "question": "A stationary source sends a tone across a stationary boundary from air into a medium where sound travels faster. Predict the changes in frequency, period and wavelength.",
       "solution": "The source sets the frequency. Frequency stays the same across the boundary. Period therefore stays the same. Wavelength increases because speed equals frequency times wavelength.",
       "rubric": [
         "The source sets the frequency.",

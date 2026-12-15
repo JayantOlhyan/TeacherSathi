@@ -227,9 +227,9 @@
       "id": "20",
       "marks": 3,
       "question": "A triangle has sides 6, 8 and 10 cm. A second has sides 9, 12 and 16 cm. A pupil claims similarity using just the first two ratios. Assess the claim.",
-      "solution": "Matching shortest to shortest and longest to longest gives 6/9 = 8/12 = 2/3. But 10/16 = 5/8 differs. Similar triangles require all corresponding sides proportional, so the claim fails.",
+      "solution": "Matching sides in increasing order gives 6/9 = 8/12 = 2/3. But 10/16 = 5/8 differs. Similar triangles require all corresponding sides proportional, so the claim fails.",
       "rubric": [
-        "1 mark for showing this step or its equivalent — Matching shortest to shortest and longest to longest gives 6/9 = 8/12 = 2/3.",
+        "1 mark for showing this step or its equivalent — Matching sides in increasing order gives 6/9 = 8/12 = 2/3.",
         "1 mark for showing this step or its equivalent — But 10/16 = 5/8 differs.",
         "1 mark for showing this step or its equivalent — Similar triangles require all corresponding sides proportional, so the claim fails."
       ]

@@ -178,10 +178,10 @@
       "id": "B06",
       "marks": 3,
       "question": "Why can no circle pass through three distinct collinear points? Use perpendicular bisectors.",
-      "solution": "Join the points in order. The two segment bisectors are distinct parallel lines. They have no common centre.",
+      "solution": "Join the points in order. The perpendicular bisectors of the two segments are distinct parallel lines. They have no common centre.",
       "rubric": [
         "Join the points in order",
-        "The two segment bisectors are distinct parallel lines",
+        "The perpendicular bisectors of the two segments are distinct parallel lines",
         "They have no common centre"
       ]
     },
@@ -256,7 +256,7 @@
     {
       "id": "C03",
       "marks": 4,
-      "question": "A circle of radius 17 cm has parallel chords of lengths 16 and 30 cm. Find their separation for both possible sides of the centre.",
+      "question": "A circle of radius 17 cm has parallel chords of lengths 16 cm and 30 cm. Find their separation when they are on the same side of the centre and when they are on opposite sides.",
       "solution": "Half-chords are 8 and 15 cm. Distances from centre are √225 = 15 cm and √64 = 8 cm. Same side gives 7 cm. Opposite sides give 23 cm.",
       "rubric": [
         "Half-chords are 8 and 15 cm",

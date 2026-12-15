@@ -140,7 +140,7 @@
     {
       "id": "B02",
       "marks": 3,
-      "question": "A motor does 3600 J of work in 45 s. Find power.",
+      "question": "A motor does 3600 J of work in 45 s. Find its average power.",
       "solution": "Power equals work divided by time. 3600 ÷ 45 = 80. Power is 80 W.",
       "rubric": [
         "Power equals work divided by time.",
@@ -173,18 +173,18 @@
     {
       "id": "B05",
       "marks": 3,
-      "question": "Classify a seesaw, wheelbarrow and tweezers by the component in the middle.",
-      "solution": "A seesaw has the fulcrum between. A wheelbarrow has the load between. Tweezers have effort applied between pivot and load.",
+      "question": "Classify a seesaw, a wheelbarrow and ordinary tweezers as levers by identifying what lies in the middle.",
+      "solution": "A seesaw is a first-class lever with the fulcrum between the load and the effort. A wheelbarrow is a second-class lever with the load between the wheel axle and the effort. Tweezers are third-class levers with the effort between the joined end and the load at the tips.",
       "rubric": [
-        "A seesaw has the fulcrum between.",
-        "A wheelbarrow has the load between.",
-        "Tweezers have effort applied between pivot and load."
+        "A seesaw is a first-class lever with the fulcrum between the load and the effort.",
+        "A wheelbarrow is a second-class lever with the load between the wheel axle and the effort.",
+        "Tweezers are third-class levers with the effort between the joined end and the load at the tips."
       ]
     },
     {
       "id": "B06",
       "marks": 3,
-      "question": "How does a longer ramp reduce effort at constant height?",
+      "question": "How does a longer straight frictionless ramp reduce the parallel effort needed to lift the same load at steady speed to the same height?",
       "solution": "Required ideal work stays the same. The effort acts through a longer distance. A smaller parallel force can supply that work.",
       "rubric": [
         "Required ideal work stays the same.",
@@ -263,7 +263,7 @@
     {
       "id": "C03",
       "marks": 4,
-      "question": "A real machine requires 50 N through 4 m to lift 150 N through 1 m. Account for energy.",
+      "question": "A machine uses a force of 50 N along a displacement of 4 m to raise a 150 N load by 1 m at steady speed. Account for the energy and find the percentage used to raise the load.",
       "solution": "Input work is 200 J. Output work is 150 J. The remaining 50 J goes to other forms such as heat. Useful output is 75 percent of input.",
       "rubric": [
         "Input work is 200 J.",
@@ -287,7 +287,7 @@
     {
       "id": "C05",
       "marks": 4,
-      "question": "A crate moves 8 m under a 40 N forward force and 15 N friction. Find works and kinetic energy change.",
+      "question": "A crate moves 8 m horizontally under a 40 N force along its motion and 15 N of opposing friction. No other force does work. Find the work of each force and the change in kinetic energy.",
       "solution": "Applied work is 320 J. Friction does −120 J. Net work is 200 J. Kinetic energy increases by 200 J.",
       "rubric": [
         "Applied work is 320 J.",
@@ -299,7 +299,7 @@
     {
       "id": "C06",
       "marks": 4,
-      "question": "A 2 kg ball is thrown upwards at 10 m/s. Ignore drag and use g = 10 m/s². Find maximum rise.",
+      "question": "A 2 kg ball is thrown vertically upwards at 10 m/s. Ignore drag and use g = 10 m/s². Find the maximum rise.",
       "solution": "Initial kinetic energy is 100 J. Speed at maximum height is zero. Potential energy gain is 100 J. Height gained is 100 ÷ 20 = 5 m.",
       "rubric": [
         "Initial kinetic energy is 100 J.",
@@ -311,7 +311,7 @@
     {
       "id": "C07",
       "marks": 4,
-      "question": "Compare an ideal lever with effort arm 80 cm and load arm 20 cm after moving the effort to 40 cm. Assume perpendicular forces.",
+      "question": "An ideal lever has an 80 cm effort arm and a 20 cm load arm. The effort arm is shortened to 40 cm. Compare the mechanical advantage, effort for a fixed load and distance moved by the effort point through the same angle. Assume perpendicular forces.",
       "solution": "Original advantage is 4. New advantage is 2. For a fixed load effort doubles. The shorter effort arm moves a smaller distance through the same angle.",
       "rubric": [
         "Original advantage is 4.",

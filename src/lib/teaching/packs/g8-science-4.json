@@ -80,10 +80,10 @@
       "id": "A06",
       "marks": 2,
       "question": "What is nichrome used for and why?",
-      "solution": "It is used in heating elements. It withstands high operating temperatures.",
+      "solution": "Nichrome is used in heating elements. Its relatively high resistance produces more heat than equal-sized copper wire at the same current over the same time.",
       "rubric": [
-        "It is used in heating elements.",
-        "It withstands high operating temperatures."
+        "Nichrome is used in heating elements.",
+        "Its relatively high resistance produces more heat than equal-sized copper wire at the same current over the same time."
       ]
     },
     {
@@ -218,11 +218,11 @@
       "id": "B09",
       "marks": 3,
       "question": "What roles do the two electrodes and conducting medium play in a simple chemical cell?",
-      "solution": "Electrodes participate in electrical connections. Chemical processes create a potential difference. The medium permits movement of ions.",
+      "solution": "The electrodes connect the cell to the external circuit. Chemical reactions at the electrodes produce a potential difference. The electrolyte allows charged particles called ions to move inside the cell.",
       "rubric": [
-        "Electrodes participate in electrical connections.",
-        "Chemical processes create a potential difference.",
-        "The medium permits movement of ions."
+        "The electrodes connect the cell to the external circuit.",
+        "Chemical reactions at the electrodes produce a potential difference.",
+        "The electrolyte allows charged particles called ions to move inside the cell."
       ]
     },
     {
@@ -263,7 +263,7 @@
     {
       "id": "C03",
       "marks": 4,
-      "question": "Why does comparing two coils fed by different currents not isolate turn number?",
+      "question": "Two otherwise similar coils differ in both turn count and current. Why does this comparison fail to isolate the effect of turn count?",
       "solution": "Turn count differs. Current also affects field strength. Use equal measured currents. Keep core material and geometry alike.",
       "rubric": [
         "Turn count differs.",
@@ -335,7 +335,7 @@
     {
       "id": "C09",
       "marks": 4,
-      "question": "A diagram shows two equal coils with reversed current directions. Predict polarity and attraction.",
+      "question": "Two identical parallel coils wound alike carry current in opposite directions. Compare the poles at matching ends and predict each coil’s effect on unmagnetised iron.",
       "solution": "The coil fields point in opposite directions for matching winding orientation. Corresponding ends have opposite poles. Both can attract unmagnetised iron. Attraction to iron alone does not identify polarity.",
       "rubric": [
         "The coil fields point in opposite directions for matching winding orientation.",

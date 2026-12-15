@@ -184,7 +184,7 @@
     {
       "id": "B06",
       "marks": 3,
-      "question": "Relate the area under a constant positive velocity graph to displacement.",
+      "question": "Relate the area under a constant positive velocity–time graph to displacement.",
       "solution": "The area is rectangular. Height is velocity and width is time. Their product gives displacement.",
       "rubric": [
         "The area is rectangular.",
@@ -217,7 +217,7 @@
     {
       "id": "B09",
       "marks": 3,
-      "question": "A car uniformly accelerates from 5 to 15 m/s over 50 m. Find acceleration.",
+      "question": "A car accelerates uniformly along a straight road from 5 to 15 m/s over 50 m. Take forward as positive. Find acceleration.",
       "solution": "Use v² − u² = 2as. 225 − 25 = 100a. Acceleration is 2 m/s².",
       "rubric": [
         "Use v² − u² = 2as.",
@@ -239,7 +239,7 @@
     {
       "id": "C01",
       "marks": 4,
-      "question": "A train accelerates uniformly from 10 m/s at 2 m/s² for 5 s. Find final velocity and displacement.",
+      "question": "A train moves along a straight track at +10 m/s and accelerates uniformly at +2 m/s² for 5 s. Find final velocity and displacement.",
       "solution": "Velocity change is 10 m/s. Final velocity is 20 m/s. Mean velocity is 15 m/s. Displacement is 75 m.",
       "rubric": [
         "Velocity change is 10 m/s.",
@@ -263,7 +263,7 @@
     {
       "id": "C03",
       "marks": 4,
-      "question": "A velocity graph rises linearly from 0 to 8 m/s over 4 s, then stays at 8 for 6 s. Find acceleration first and total distance.",
+      "question": "A velocity–time graph rises linearly from 0 to 8 m/s over 4 s, then stays at 8 m/s for 6 s. Find the acceleration in the first stage and the total distance.",
       "solution": "Initial acceleration is 2 m/s². Triangle area gives 16 m. Rectangle area gives 48 m. Total distance is 64 m.",
       "rubric": [
         "Initial acceleration is 2 m/s².",
@@ -275,7 +275,7 @@
     {
       "id": "C04",
       "marks": 4,
-      "question": "A vehicle brakes uniformly from 20 m/s to rest in 5 s. Find stopping distance and acceleration.",
+      "question": "A vehicle brakes uniformly in a straight line from 20 m/s to rest in 5 s. Take forward as positive. Find stopping distance and acceleration.",
       "solution": "Final velocity is zero. Acceleration is −4 m/s². Average velocity is 10 m/s. Stopping distance is 50 m.",
       "rubric": [
         "Final velocity is zero.",
@@ -287,7 +287,7 @@
     {
       "id": "C05",
       "marks": 4,
-      "question": "Why does a straight line on a velocity graph have a different meaning from one on a position graph?",
+      "question": "Compare the slopes of straight lines on velocity–time and position–time graphs.",
       "solution": "Position slope gives velocity. A straight position line means constant velocity. Velocity slope gives acceleration. A sloping straight velocity line indicates constant nonzero acceleration.",
       "rubric": [
         "Position slope gives velocity.",
@@ -311,7 +311,7 @@
     {
       "id": "C07",
       "marks": 4,
-      "question": "A graph shows +4 m/s for 3 s and −2 m/s for 5 s. Find distance and displacement.",
+      "question": "A velocity–time graph shows +4 m/s for 3 s and −2 m/s for 5 s. Find distance and displacement.",
       "solution": "First segment contributes +12 m. Second contributes −10 m. Net displacement is +2 m. Total distance is 22 m.",
       "rubric": [
         "First segment contributes +12 m.",
@@ -347,7 +347,7 @@
     {
       "id": "C10",
       "marks": 4,
-      "question": "A cyclist moves uniformly around a circular track of radius 7 m in 22 s. Use π = 22/7. Find distance, average speed and average velocity over one lap.",
+      "question": "A cyclist completes one lap of a circular track of radius 7 m in 22 s at constant speed. Use π = 22/7. Find distance, average speed and average velocity over one lap.",
       "solution": "Circumference is 2πr. Distance is 44 m. Average speed is 2 m/s. Average velocity is zero because displacement is zero.",
       "rubric": [
         "Circumference is 2πr.",

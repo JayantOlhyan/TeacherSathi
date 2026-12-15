@@ -8,7 +8,7 @@
       "For any two points, square each coordinate difference, add, then take the positive square root for distinct points."
     ],
     "misconception": "The sum of the absolute coordinate differences measures an axis-aligned route. The direct distance may be shorter.",
-    "activity": "Draw a grid with equal horizontal and vertical units. Mark A and B in different quadrants. Use a third point directly below B and level with A to complete a right triangle.",
+    "activity": "Draw a grid with equal units on both axes. Mark A in quadrant III and B in quadrant I. Complete a right triangle with a third point directly below B and level with A.",
     "example": "How far apart are A(−2, −1) and B(2, 2)?",
     "steps": [
       "Horizontal change is 2 − (−2) = 4.",
@@ -233,11 +233,11 @@
       "id": "C01",
       "marks": 4,
       "question": "Find both points (x, 2) at distance 5 from (1, −1). Verify.",
-      "solution": "Vertical difference is 3. Horizontal difference squared is 25 − 9 = 16. x = 1 ± 4 gives 5 or −3. Both give √(16 + 9) = 5.",
+      "solution": "Vertical difference is 3. Horizontal difference squared is 25 − 9 = 16. x = 1 ± 4 gives the points (5, 2) and (−3, 2). Both give √(16 + 9) = 5.",
       "rubric": [
         "Vertical difference is 3",
         "Horizontal difference squared is 25 − 9 = 16",
-        "x = 1 ± 4 gives 5 or −3",
+        "x = 1 ± 4 gives the points (5, 2) and (−3, 2)",
         "Both give √(16 + 9) = 5"
       ]
     },

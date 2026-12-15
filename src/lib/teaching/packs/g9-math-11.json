@@ -136,9 +136,9 @@
       "question": "Write steps to list every even integer from 1 to a positive integer n.",
       "solution": "Begin with an empty list. Visit each integer from 1 through n and append it if divisible by 2. Return the list.",
       "rubric": [
-        "Begin with an empty list",
-        "Visit each integer from 1 through n and append it if divisible by 2",
-        "Return the list"
+        "Specify a starting point for the output or iteration",
+        "Generate all and only even integers from 1 through n, including by stepping in twos",
+        "Stop at the bound and output the list, which is empty for n = 1"
       ]
     },
     {
@@ -180,9 +180,9 @@
       "question": "A pupil starts a running maximum at zero. Give a list where it fails and repair the rule.",
       "solution": "Use −4, −7 and −2. It returns 0 although the maximum is −2. Initialise from the first list value.",
       "rubric": [
-        "Use −4, −7 and −2",
-        "It returns 0 although the maximum is −2",
-        "Initialise from the first list value"
+        "Choose a nonempty list of negative numbers",
+        "Show that the incorrect result 0 exceeds the true maximum",
+        "Provide a correct initial value, such as the first entry"
       ]
     },
     {
@@ -245,18 +245,18 @@
       "id": "C02",
       "marks": 4,
       "question": "Use division to find gcd(252, 105) and explain why the remainder preserves the answer.",
-      "solution": "252 = 2 × 105 + 42. 105 = 2 × 42 + 21. 42 = 2 × 21, so the GCD is 21. Subtracting multiples preserves common divisors in both directions.",
+      "solution": "252 = 2 × 105 + 42. 105 = 2 × 42 + 21. 42 = 2 × 21, so the GCD is 21. If a = qb + r, every common divisor of a and b divides r = a − qb, and every common divisor of b and r divides a = qb + r.",
       "rubric": [
         "252 = 2 × 105 + 42",
         "105 = 2 × 42 + 21",
         "42 = 2 × 21, so the GCD is 21",
-        "Subtracting multiples preserves common divisors in both directions"
+        "If a = qb + r, every common divisor of a and b divides r = a − qb, and every common divisor of b and r divides a = qb + r"
       ]
     },
     {
       "id": "C03",
       "marks": 4,
-      "question": "Compare subtraction and remainder methods for 100 and 5. Count only subtractions or remainder computations.",
+      "question": "Compare the subtraction method (stop when the entries are equal) and remainder method (stop at zero remainder) for 100 and 5. Count only subtractions or remainder computations.",
       "solution": "Each subtraction reduces the larger entry by 5 until it is 5. This needs 19 subtractions. 100 divided by 5 leaves zero in one computation. Both return 5 and division uses fewer counted steps.",
       "rubric": [
         "Each subtraction reduces the larger entry by 5 until it is 5",

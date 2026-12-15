@@ -42,7 +42,7 @@
     {
       "id": "A03",
       "marks": 2,
-      "question": "Write 4x = 3y + 8 in the form ax + by + c = 0 and identify c.",
+      "question": "Write 4x = 3y + 8 as 4x + by + c = 0 and identify c.",
       "solution": "4x − 3y − 8 = 0. c = −8.",
       "rubric": [
         "4x − 3y − 8 = 0",
@@ -55,8 +55,8 @@
       "question": "Give two distinct solutions of x + 2y = 6.",
       "solution": "(6, 0). (0, 3).",
       "rubric": [
-        "(6, 0)",
-        "(0, 3)"
+        "Give one ordered pair satisfying x + 2y = 6",
+        "Give a different ordered pair satisfying the same equation"
       ]
     },
     {
@@ -247,10 +247,10 @@
       "question": "Solve 3x + 2y = 16 and 2x − 3y = 2 by elimination.",
       "solution": "Multiply the first by 3 to get 9x + 6y = 48. Multiply the second by 2 to get 4x − 6y = 4. Add to get 13x = 52, so x = 4. Substitute to get y = 2.",
       "rubric": [
-        "Multiply the first by 3 to get 9x + 6y = 48",
-        "Multiply the second by 2 to get 4x − 6y = 4",
-        "Add to get 13x = 52, so x = 4",
-        "Substitute to get y = 2"
+        "Choose multiples that match or oppose coefficients of one variable",
+        "Combine equations to eliminate that variable",
+        "Solve for the remaining variable",
+        "Recover the other variable to obtain (4, 2)"
       ]
     },
     {

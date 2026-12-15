@@ -75,7 +75,7 @@
         },
         {
           "id": "D",
-          "text": "Flat mirror"
+          "text": "Convex lens"
         }
       ],
       "difficulty": "Easy",
@@ -84,23 +84,23 @@
     },
     {
       "id": "4",
-      "question": "According to the laws of physics, the angle of incidence is always ________ the angle of reflection.",
+      "question": "A ray strikes a mirror at an angle of incidence of 35°. How does its reflection angle compare with that angle?",
       "options": [
         {
           "id": "A",
-          "text": "Greater than"
+          "text": "It is greater."
         },
         {
           "id": "B",
-          "text": "Less than"
+          "text": "It is smaller."
         },
         {
           "id": "C",
-          "text": "Exactly equal to"
+          "text": "It is equal to it."
         },
         {
           "id": "D",
-          "text": "Double"
+          "text": "It is twice as large."
         }
       ],
       "difficulty": "Easy",
@@ -125,16 +125,16 @@
         },
         {
           "id": "D",
-          "text": "Optical illusion"
+          "text": "Dispersion"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Facing the mirror, the apparent interchange of left and right is called lateral inversion."
+      "explanation": "The left and right sides appear interchanged in a plane mirror."
     },
     {
       "id": "6",
-      "question": "A transparent piece of glass or plastic that is distinctly thicker in the middle than at its edges is a:",
+      "question": "Which ordinary glass lens is thicker in the middle than at its edges?",
       "options": [
         {
           "id": "A",
@@ -209,7 +209,7 @@
     },
     {
       "id": "9",
-      "question": "What specific kind of mirror do dentists utilize to see a highly enlarged, detailed image of your teeth?",
+      "question": "Which mirror can give a dentist an upright enlarged image of a nearby tooth?",
       "options": [
         {
           "id": "A",
@@ -267,7 +267,7 @@
         },
         {
           "id": "B",
-          "text": "It always forms an erect, diminished image, which provides the driver with a much wider field of view"
+          "text": "They give smaller upright images and a wider field of view."
         },
         {
           "id": "C",
@@ -434,23 +434,23 @@
     },
     {
       "id": "18",
-      "question": "Which warning may appear on a convex vehicle mirror?",
+      "question": "What warning about distance is commonly printed on a convex side-view mirror?",
       "options": [
         {
           "id": "A",
-          "text": "Objects are larger than they appear"
+          "text": "All vehicles are farther away than they appear."
         },
         {
           "id": "B",
-          "text": "Objects in mirror are closer than they actually appear"
+          "text": "Objects in mirror are closer than they appear."
         },
         {
           "id": "C",
-          "text": "Do not look directly into the glass"
+          "text": "The image shows the exact scale of the road."
         },
         {
           "id": "D",
-          "text": "Mirror is highly fragile"
+          "text": "The distance shown is always twice the actual distance."
         }
       ],
       "difficulty": "Medium",
@@ -509,11 +509,11 @@
     },
     {
       "id": "21",
-      "question": "A woman walks directly towards a massive convex mirror in a science museum. As she approaches, she will see her image as:",
+      "question": "How does a person’s image change as they walk towards a large convex mirror?",
       "options": [
         {
           "id": "A",
-          "text": "Erect and becoming steadily larger (but always remaining smaller than her actual size) as she gets closer"
+          "text": "It grows larger but stays upright and smaller than the person."
         },
         {
           "id": "B",
@@ -534,7 +534,7 @@
     },
     {
       "id": "22",
-      "question": "How do transparent lenses fundamentally differ from shiny mirrors regarding the physics of image formation?",
+      "question": "How do mirrors and transparent lenses form images differently?",
       "options": [
         {
           "id": "A",
@@ -542,7 +542,7 @@
         },
         {
           "id": "B",
-          "text": "Mirrors form images via reflection (bouncing light off a surface); lenses form images via refraction (bending light as it travels through a different medium)"
+          "text": "Mirrors reflect light. Lenses change the direction of transmitted light by refraction."
         },
         {
           "id": "C",
@@ -563,7 +563,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Convex lenses are naturally hot to the touch"
+          "text": "Both spread the beam apart."
         },
         {
           "id": "B",
@@ -571,11 +571,11 @@
         },
         {
           "id": "C",
-          "text": "Concave lenses are made of cold ice"
+          "text": "Both bring the beam together."
         },
         {
           "id": "D",
-          "text": "The sun's rays avoid concave lenses"
+          "text": "A convex lens spreads the beam and a concave lens brings it together."
         }
       ],
       "difficulty": "Hard",
@@ -609,7 +609,7 @@
     },
     {
       "id": "25",
-      "question": "The common human eye defect known as Myopia (short-sightedness) is medically corrected using which specific type of optical lens?",
+      "question": "A pen looks upright and smaller through a glass lens whether near or far. Which lens fits these observations?",
       "options": [
         {
           "id": "A",
@@ -621,20 +621,20 @@
         },
         {
           "id": "C",
-          "text": "Plane glass"
+          "text": "Flat glass plate"
         },
         {
           "id": "D",
-          "text": "Magnifying glass"
+          "text": "Plane mirror"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "A concave lens spreads incoming rays, helping a short-sighted eye bring distant objects into focus on the retina."
+      "explanation": "A concave lens gives an upright diminished image of a real object. A convex lens can magnify a nearby pen."
     },
     {
       "id": "26",
-      "question": "If an optical image can be successfully captured and projected onto a physical screen, physicists classify it as a:",
+      "question": "What is an image called when light rays meet to form it directly on a screen?",
       "options": [
         {
           "id": "A",
@@ -709,53 +709,53 @@
     },
     {
       "id": "29",
-      "question": "Which position gives a real enlarged image with a convex lens?",
+      "question": "A convex lens makes nearby print look larger and upright. What can happen when the page is moved much farther from the lens?",
       "options": [
         {
           "id": "A",
-          "text": "Closer than one focal length"
+          "text": "The image must remain upright and enlarged."
         },
         {
           "id": "B",
-          "text": "Much farther than two focal lengths"
+          "text": "The print can never appear smaller."
         },
         {
           "id": "C",
-          "text": "Between one and two focal lengths"
+          "text": "The image can become inverted."
         },
         {
           "id": "D",
-          "text": "Exactly two focal lengths away"
+          "text": "The lens becomes concave."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "An object between one and two focal lengths produces an inverted image beyond twice the focal length."
+      "explanation": "The image formed by a convex lens depends on the distance to the object, as shown in Fig. 10.17."
     },
     {
       "id": "30",
-      "question": "How does the eye lens change as you look from a nearby book to a distant mountain?",
+      "question": "What feature of the lens in the eye helps us see objects at different distances?",
       "options": [
         {
           "id": "A",
-          "text": "It becomes much more sharply curved"
+          "text": "It is a rigid plane mirror."
         },
         {
           "id": "B",
-          "text": "The lens becomes flatter."
+          "text": "It can change its shape."
         },
         {
           "id": "C",
-          "text": "It turns inside out into a concave lens"
+          "text": "It changes into an opaque screen."
         },
         {
           "id": "D",
-          "text": "It temporarily disappears"
+          "text": "It produces its own light."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Distant objects need less bending of light. The ciliary muscles relax and the lens becomes thinner."
+      "explanation": "The eye has a convex lens that changes shape to help focus light from nearby or distant objects."
     }
   ]
 }

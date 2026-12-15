@@ -38,24 +38,24 @@
       "options": [
         {
           "id": "A",
-          "text": "Joule"
+          "text": "joule (J)"
         },
         {
           "id": "B",
-          "text": "Pascal"
+          "text": "pascal (Pa)"
         },
         {
           "id": "C",
-          "text": "Newton (N)"
+          "text": "newton (N)"
         },
         {
           "id": "D",
-          "text": "Meter"
+          "text": "metre (m)"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The newton measures a force, while a kilogram measures mass."
+      "explanation": "The unit name newton begins with a lowercase n. Its symbol is a capital N."
     },
     {
       "id": "3",
@@ -109,7 +109,7 @@
     },
     {
       "id": "5",
-      "question": "The specific force that always acts to oppose the motion between two physical surfaces in contact is:",
+      "question": "Which force resists sliding, or the tendency to slide, between surfaces in contact?",
       "options": [
         {
           "id": "A",
@@ -284,7 +284,7 @@
     },
     {
       "id": "12",
-      "question": "Why is it significantly easier to slip and fall on a wet or highly polished smooth floor?",
+      "question": "Why can a wet floor be slippery?",
       "options": [
         {
           "id": "A",
@@ -292,7 +292,7 @@
         },
         {
           "id": "B",
-          "text": "Because the friction between your feet and the floor drastically decreases"
+          "text": "Water can reduce friction between shoes and the floor."
         },
         {
           "id": "C",
@@ -409,7 +409,7 @@
     },
     {
       "id": "17",
-      "question": "For a force to be applied, there must be a physical or non-physical interaction between at least how many objects?",
+      "question": "At least how many objects must interact for a force to arise?",
       "options": [
         {
           "id": "A",
@@ -467,7 +467,7 @@
         },
         {
           "id": "B",
-          "text": "The heavy table presses down harder, experiencing greater friction against the floor"
+          "text": "The extra load usually raises the maximum friction that can resist the push."
         },
         {
           "id": "C",
@@ -534,7 +534,7 @@
     },
     {
       "id": "22",
-      "question": "Which motion shows that a net force is acting?",
+      "question": "Which motion shows that an unbalanced force is acting?",
       "options": [
         {
           "id": "A",
@@ -555,7 +555,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "A net force changes velocity. This can mean a change in direction even at constant speed."
+      "explanation": "A change in speed or direction requires a net force. A steady speed alone does not rule out a change in direction."
     },
     {
       "id": "23",
@@ -584,7 +584,7 @@
     },
     {
       "id": "24",
-      "question": "Two equal forces act along the same line in opposite directions on a stationary box. What happens?",
+      "question": "Two equal and opposite horizontal forces act along one line on a stationary box. Its vertical forces balance. What happens?",
       "options": [
         {
           "id": "A",
@@ -684,15 +684,15 @@
     },
     {
       "id": "28",
-      "question": "To force a rolling marble to stop before it reaches a certain marked point on the floor, you should strategically:",
+      "question": "Which change would usually shorten the stopping distance of a marble rolling at the same starting speed?",
       "options": [
         {
           "id": "A",
-          "text": "Decrease friction by oiling the surface"
+          "text": "Use a smoother surface."
         },
         {
           "id": "B",
-          "text": "Increase the initial muscular push"
+          "text": "Keep the same floor and change the marble’s colour."
         },
         {
           "id": "C",
@@ -700,7 +700,7 @@
         },
         {
           "id": "D",
-          "text": "Attach tiny wheels to the marble"
+          "text": "Mark a new finish line without changing the surface."
         }
       ],
       "difficulty": "Hard",
@@ -734,7 +734,7 @@
     },
     {
       "id": "30",
-      "question": "An electrostatic force can be both attractive and repulsive. This is entirely dependent on whether:",
+      "question": "What determines whether two point charges attract or repel each other?",
       "options": [
         {
           "id": "A",
@@ -742,7 +742,7 @@
         },
         {
           "id": "B",
-          "text": "The interacting electrical charges are like (which repel) or unlike (which attract)"
+          "text": "Like charges repel and unlike charges attract."
         },
         {
           "id": "C",

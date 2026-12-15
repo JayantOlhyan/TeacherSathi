@@ -129,7 +129,7 @@
     {
       "id": "B01",
       "marks": 3,
-      "question": "A 20 N push produces no motion on a level floor. Explain horizontally.",
+      "question": "A horizontal push of 20 N on a box at rest on a rough level floor does not move it. The only other horizontal force is friction. Explain.",
       "solution": "Static friction adjusts to the push. It acts with 20 N oppositely. The net horizontal force is zero.",
       "rubric": [
         "Static friction adjusts to the push.",
@@ -206,7 +206,7 @@
     {
       "id": "B08",
       "marks": 3,
-      "question": "What happens to acceleration if force triples and mass doubles?",
+      "question": "What happens to acceleration if the net force triples and the mass doubles?",
       "solution": "Use a = F/m. The new value is 3F divided by 2m. Acceleration becomes 1.5 times its original value.",
       "rubric": [
         "Use a = F/m.",
@@ -239,7 +239,7 @@
     {
       "id": "C01",
       "marks": 4,
-      "question": "Two blocks of 2 and 3 kg touch on a frictionless surface. A 10 N push acts on the 2 kg block towards the other. Find common acceleration and contact force.",
+      "question": "Two blocks of 2 and 3 kg touch on a frictionless horizontal surface. A horizontal 10 N push acts on the 2 kg block towards the other. Find common acceleration and contact force.",
       "solution": "Total mass is 5 kg. Acceleration is 10 ÷ 5 = 2 m/s². The 3 kg block is driven only by contact. Contact force is 3 × 2 = 6 N.",
       "rubric": [
         "Total mass is 5 kg.",
@@ -311,7 +311,7 @@
     {
       "id": "C07",
       "marks": 4,
-      "question": "Analyse a 5 kg block on a horizontal floor with 20 N pull and 10 N friction. Use g = 10 m/s² and a horizontal pull.",
+      "question": "A 5 kg block slides along a horizontal floor in the direction of a 20 N horizontal pull. Friction is 10 N. Use g = 10 m/s². Find the weight, normal force, net force and acceleration.",
       "solution": "Weight is 50 N downwards. Normal force is 50 N upwards. Horizontal net force is 10 N. Acceleration is 2 m/s² along the pull.",
       "rubric": [
         "Weight is 50 N downwards.",
@@ -335,13 +335,13 @@
     {
       "id": "C09",
       "marks": 4,
-      "question": "Compare external and internal forces for two students pulling each other on skates.",
-      "solution": "Each student experiences a pull from the other. Those pulls are equal and opposite. For the combined system they are internal. Only net external force changes the motion of the combined centre of mass.",
+      "question": "Two students on skates pull each other horizontally. Which forces are external or internal when you consider one student and then both? Give an example of an external horizontal force on the pair.",
+      "solution": "Each student experiences a pull from the other, external to that student alone. The two pulls are equal and opposite. For the pair, these pulls are internal and cancel in the total force. Friction from the ground on a skate is external to the pair.",
       "rubric": [
-        "Each student experiences a pull from the other.",
-        "Those pulls are equal and opposite.",
-        "For the combined system they are internal.",
-        "Only net external force changes the motion of the combined centre of mass."
+        "Each student experiences a pull from the other, external to that student alone.",
+        "The two pulls are equal and opposite.",
+        "For the pair, these pulls are internal and cancel in the total force.",
+        "Friction from the ground on a skate is external to the pair."
       ]
     },
     {

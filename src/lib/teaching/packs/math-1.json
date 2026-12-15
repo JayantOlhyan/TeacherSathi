@@ -171,7 +171,7 @@
     {
       "id": "B05",
       "marks": 3,
-      "question": "Find the smallest positive multiplier that makes 675 a perfect cube. State the cube root of the result.",
+      "question": "Find the smallest positive integer multiplier that makes 675 a perfect cube. State the cube root of the result.",
       "solution": "675 = 3³ × 5². Only 5 lacks one factor, so the minimum multiplier is 5. 675 × 5 = (3 × 5)³, giving cube root 15.",
       "rubric": [
         "Factor 675",
@@ -333,7 +333,7 @@
     {
       "id": "C09",
       "marks": 4,
-      "question": "Find the least positive integer by which 5400 must be divided to obtain a perfect cube. Find the least positive multiplier that makes 5400 a cube instead. Verify both.",
+      "question": "Find the least positive integer by which 5400 must be divided to obtain a perfect cube. Find the least positive integer multiplier that makes 5400 a cube instead. Verify both.",
       "solution": "5400 = 2³ × 3³ × 5². The minimum divisor removes both factors of 5, giving 25. 5400/25 = 216 = 6³. Adding one factor 5 suffices, so the least multiplier is 5 and 5400 × 5 = 27000 = 30³.",
       "rubric": [
         "Prime factorise",

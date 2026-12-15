@@ -109,11 +109,11 @@
     },
     {
       "id": "5",
-      "question": "What is the chemical liquid or moist paste inside an electric cell that helps generate electricity called?",
+      "question": "What general name is given to the conducting solution or moist paste inside the cells described in this chapter?",
       "options": [
         {
           "id": "A",
-          "text": "Purified water"
+          "text": "Electrode"
         },
         {
           "id": "B",
@@ -121,11 +121,11 @@
         },
         {
           "id": "C",
-          "text": "Lubricating oil"
+          "text": "Insulator"
         },
         {
           "id": "D",
-          "text": "Sulfuric acid"
+          "text": "Switch"
         }
       ],
       "difficulty": "Easy",
@@ -267,7 +267,7 @@
         },
         {
           "id": "B",
-          "text": "Deflect from its original North-South position"
+          "text": "Deflect from its original north–south position"
         },
         {
           "id": "C",
@@ -309,23 +309,23 @@
     },
     {
       "id": "13",
-      "question": "What increases heating in a given wire over the same time?",
+      "question": "What increases the heat produced in the same wire over the same time?",
       "options": [
         {
           "id": "A",
-          "text": "Making the wire significantly thicker"
+          "text": "A smaller current"
         },
         {
           "id": "B",
-          "text": "Using a much shorter piece of wire"
+          "text": "Stopping the current"
         },
         {
           "id": "C",
-          "text": "Increasing the overall strength of the electric current"
+          "text": "A larger current through the wire"
         },
         {
           "id": "D",
-          "text": "Cooling the surrounding room temperature"
+          "text": "Reversing the current without changing its size"
         }
       ],
       "difficulty": "Medium",
@@ -434,11 +434,11 @@
     },
     {
       "id": "18",
-      "question": "Why do the thick copper wires used in standard household wall wiring not get dangerously hot like the wires inside a toaster?",
+      "question": "Why do correctly rated copper leads normally heat much less than the heating element in the same circuit?",
       "options": [
         {
           "id": "A",
-          "text": "Copper has very low electrical resistance, generating minimal heat"
+          "text": "Their resistance is much lower."
         },
         {
           "id": "B",
@@ -484,7 +484,7 @@
     },
     {
       "id": "20",
-      "question": "Why are modern rechargeable batteries considered significantly better for environmental sustainability?",
+      "question": "How can repeatedly using a rechargeable battery reduce waste?",
       "options": [
         {
           "id": "A",
@@ -492,7 +492,7 @@
         },
         {
           "id": "B",
-          "text": "They can be recharged and reused multiple times, drastically reducing chemical waste in landfills"
+          "text": "One rechargeable battery can replace many single-use batteries."
         },
         {
           "id": "C",
@@ -559,23 +559,23 @@
     },
     {
       "id": "23",
-      "question": "If you tightly wind a wire around a hollow plastic tube instead of a solid iron nail and pass a current through it, what is the resulting magnetic outcome?",
+      "question": "How does removing a soft iron core affect a coil if the current and coil shape stay the same?",
       "options": [
         {
           "id": "A",
-          "text": "It becomes an incredibly strong electromagnet"
+          "text": "The magnetic field becomes stronger."
         },
         {
           "id": "B",
-          "text": "It produces a magnetic field, but one that is significantly weaker than if it had an iron core"
+          "text": "The field becomes weaker but remains present."
         },
         {
           "id": "C",
-          "text": "Absolutely no magnetic field is produced"
+          "text": "The field vanishes completely."
         },
         {
           "id": "D",
-          "text": "The plastic chemically transforms into iron"
+          "text": "The north and south poles swap places."
         }
       ],
       "difficulty": "Hard",
@@ -638,7 +638,7 @@
       "options": [
         {
           "id": "A",
-          "text": "They are exactly the same concept in physics"
+          "text": "Their colour alone determines resistance."
         },
         {
           "id": "B",
@@ -646,11 +646,11 @@
         },
         {
           "id": "C",
-          "text": "Resistivity applies to magnets, resistance applies to heat"
+          "text": "Every copper wire has the same resistance."
         },
         {
           "id": "D",
-          "text": "Resistance is measured in volts, resistivity in amps"
+          "text": "Resistance depends only on the number of switches."
         }
       ],
       "difficulty": "Hard",
@@ -709,28 +709,28 @@
     },
     {
       "id": "29",
-      "question": "Why are household electric heating devices rigorously rated for a specific maximum voltage?",
+      "question": "Why can a heating effect be undesirable in an electrical appliance?",
       "options": [
         {
           "id": "A",
-          "text": "To control the color of the glowing wire"
+          "text": "It makes every wire a permanent magnet."
         },
         {
           "id": "B",
-          "text": "Because applying a higher voltage causes excessive current flow, leading to dangerous overheating and potential damage due to the heating effect"
+          "text": "Excess heat can damage insulation and create a fire risk."
         },
         {
           "id": "C",
-          "text": "To make the devices heavier and more stable"
+          "text": "It always prevents current flow."
         },
         {
           "id": "D",
-          "text": "The rating is just a random manufacturer number"
+          "text": "It changes copper into iron."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "At a higher voltage a given resistance draws more current and releases more heat per second."
+      "explanation": "A heating element is meant to get hot. Unwanted heating elsewhere wastes energy and can damage parts."
     },
     {
       "id": "30",

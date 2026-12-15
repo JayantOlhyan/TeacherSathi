@@ -9,7 +9,7 @@
   "questions": [
     {
       "id": "1",
-      "question": "In physics, pressure is rigorously defined as the amount of force applied per unit of:",
+      "question": "Pressure equals the perpendicular force divided by which quantity?",
       "options": [
         {
           "id": "A",
@@ -38,19 +38,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Newton"
+          "text": "newton (N)"
         },
         {
           "id": "B",
-          "text": "Joule"
+          "text": "joule (J)"
         },
         {
           "id": "C",
-          "text": "Pascal (Pa)"
+          "text": "pascal (Pa)"
         },
         {
           "id": "D",
-          "text": "Meter"
+          "text": "metre (m)"
         }
       ],
       "difficulty": "Easy",
@@ -109,7 +109,7 @@
     },
     {
       "id": "5",
-      "question": "In meteorology, air naturally moves from a region of ________ pressure to a region of ________ pressure.",
+      "question": "In which direction does a difference in air pressure push air?",
       "options": [
         {
           "id": "A",
@@ -184,11 +184,11 @@
     },
     {
       "id": "8",
-      "question": "A violent weather event accompanied by strong winds, heavy rain, lightning strikes, and loud thunder is called a:",
+      "question": "What is the term for a storm defined by lightning and thunder?",
       "options": [
         {
           "id": "A",
-          "text": "Cyclone"
+          "text": "A sea breeze"
         },
         {
           "id": "B",
@@ -196,11 +196,11 @@
         },
         {
           "id": "C",
-          "text": "Tornado"
+          "text": "A land breeze"
         },
         {
           "id": "D",
-          "text": "Tsunami"
+          "text": "A tsunami"
         }
       ],
       "difficulty": "Easy",
@@ -209,23 +209,23 @@
     },
     {
       "id": "9",
-      "question": "When air is heated, it becomes ________ than cool air, which causes it to rise upward.",
+      "question": "At the same pressure, how does warm air compare with cooler air around it?",
       "options": [
         {
           "id": "A",
-          "text": "Heavier"
+          "text": "It is always heavier per unit volume."
         },
         {
           "id": "B",
-          "text": "Lighter (less dense)"
+          "text": "It is less dense and tends to rise."
         },
         {
           "id": "C",
-          "text": "Denser"
+          "text": "It has the same density."
         },
         {
           "id": "D",
-          "text": "Slower"
+          "text": "It takes up less space for the same mass."
         }
       ],
       "difficulty": "Easy",
@@ -259,7 +259,7 @@
     },
     {
       "id": "11",
-      "question": "Why are municipal and domestic water tanks almost always placed at a significant height on the roof?",
+      "question": "Why does raising an open water tank increase the pressure available at a tap below it?",
       "options": [
         {
           "id": "A",
@@ -267,7 +267,7 @@
         },
         {
           "id": "B",
-          "text": "Because water pressure increases with depth, providing a stronger flow to the lower floors"
+          "text": "There is a taller column of water above the tap."
         },
         {
           "id": "C",
@@ -284,7 +284,7 @@
     },
     {
       "id": "12",
-      "question": "Why is the concrete base of a massive hydroelectric dam engineered to be much thicker than its top?",
+      "question": "Why is a dam wall often thicker near its base?",
       "options": [
         {
           "id": "A",
@@ -292,7 +292,7 @@
         },
         {
           "id": "B",
-          "text": "Because liquid pressure increases tremendously with depth, requiring a heavily reinforced base to prevent collapse"
+          "text": "The wall must withstand greater water pressure at greater depth."
         },
         {
           "id": "C",
@@ -359,7 +359,7 @@
     },
     {
       "id": "15",
-      "question": "How do large, deliberate holes cut into advertising banners help prevent them from collapsing during strong winds?",
+      "question": "How can holes in a banner reduce the risk of tearing in strong winds?",
       "options": [
         {
           "id": "A",
@@ -367,7 +367,7 @@
         },
         {
           "id": "B",
-          "text": "They allow air to pass through, reducing the immense wind pressure acting on the broad surface, preventing tearing"
+          "text": "They allow air through, reducing the force on the banner."
         },
         {
           "id": "C",
@@ -409,7 +409,7 @@
     },
     {
       "id": "17",
-      "question": "What critical environmental element provides the massive thermal energy required for the formation of a cyclone over the ocean?",
+      "question": "What supplies heat and moisture to a tropical cyclone forming over the ocean?",
       "options": [
         {
           "id": "A",
@@ -417,7 +417,7 @@
         },
         {
           "id": "B",
-          "text": "Warm ocean surface waters providing massive heat and evaporating moisture"
+          "text": "Warm surface water that evaporates"
         },
         {
           "id": "C",
@@ -459,7 +459,7 @@
     },
     {
       "id": "19",
-      "question": "What physical phenomenon actually causes the incredibly loud, booming sound of thunder?",
+      "question": "What causes thunder?",
       "options": [
         {
           "id": "A",
@@ -467,7 +467,7 @@
         },
         {
           "id": "B",
-          "text": "The explosive, rapid heating and violent expansion of the air immediately surrounding the lightning channel"
+          "text": "Air heated rapidly by lightning expands suddenly."
         },
         {
           "id": "C",
@@ -492,7 +492,7 @@
         },
         {
           "id": "B",
-          "text": "The land heats up faster, creating rising low-pressure air, and cooler high-pressure air from the sea rushes in to replace it"
+          "text": "Land warms faster than the sea. Rising air over land is replaced by cooler air from the sea."
         },
         {
           "id": "C",
@@ -509,7 +509,7 @@
     },
     {
       "id": "21",
-      "question": "An elephant weighing exactly 20,000 N stands firmly on all four feet. If each foot covers an area of 0.25 m², what is the total pressure exerted on the ground?",
+      "question": "An elephant weighs 20,000 N and stands on all four feet. Each foot covers 0.25 m². What is the average pressure on the ground?",
       "options": [
         {
           "id": "A",
@@ -567,7 +567,7 @@
         },
         {
           "id": "B",
-          "text": "They are cut off from their primary thermodynamic energy source: warm, evaporating moisture from the ocean surface"
+          "text": "Their supply of warm, moist air from the ocean decreases."
         },
         {
           "id": "C",
@@ -584,7 +584,7 @@
     },
     {
       "id": "24",
-      "question": "A rubber sucker sticks aggressively to a smooth bathroom tile but falls off a rough brick wall. What governs this behavior?",
+      "question": "Why can a rubber suction cup stick to a smooth tile but slip off a rough brick?",
       "options": [
         {
           "id": "A",
@@ -634,23 +634,23 @@
     },
     {
       "id": "26",
-      "question": "Two open vessels of different widths hold water to the same depth. Compare their bottom pressures.",
+      "question": "Two open vessels of different widths stand side by side. Both hold still water to the same depth. How do pressures at the bases compare?",
       "options": [
         {
           "id": "A",
-          "text": "Pressure in A > B"
+          "text": "The wider vessel has greater pressure."
         },
         {
           "id": "B",
-          "text": "Pressure in B > A"
+          "text": "The narrower vessel has greater pressure."
         },
         {
           "id": "C",
-          "text": "Pressure is exactly equal (PA = PB)"
+          "text": "The pressures are equal."
         },
         {
           "id": "D",
-          "text": "Cannot be determined without knowing the volume"
+          "text": "The total volume must be known."
         }
       ],
       "difficulty": "Hard",
@@ -659,7 +659,7 @@
     },
     {
       "id": "27",
-      "question": "The Earth's rotation dictates that inflowing air rushing into a low-pressure cyclone begins to spin rapidly. In meteorology, this rotational phenomenon is related to the:",
+      "question": "Which effect describes the deflection of air moving towards a cyclone’s centre due to Earth’s rotation?",
       "options": [
         {
           "id": "A",
@@ -684,28 +684,28 @@
     },
     {
       "id": "28",
-      "question": "Two identical deflated rubber balloons are connected to the sides of a tall water bottle at the exact same vertical height. As water is poured into the top, what happens?",
+      "question": "Identical flexible membranes cover openings at the same depth on opposite sides of a water container. What happens under identical conditions?",
       "options": [
         {
           "id": "A",
-          "text": "Only one balloon bulges randomly"
+          "text": "Only the left membrane bulges."
         },
         {
           "id": "B",
-          "text": "Both balloons bulge equally outward due to equal lateral liquid pressure at the same depth"
+          "text": "Both bulge out equally because the pressure is the same."
         },
         {
           "id": "C",
-          "text": "Neither balloon bulges at all"
+          "text": "Only the right membrane bulges."
         },
         {
           "id": "D",
-          "text": "Both balloons burst instantly"
+          "text": "Neither membrane feels any pressure."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Both openings have equal depths below the water surface. Equal pressure acts on identical balloons."
+      "explanation": "Water at rest exerts equal pressure at equal depths. The two identical membranes respond alike."
     },
     {
       "id": "29",

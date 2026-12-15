@@ -155,7 +155,7 @@
     {
       "id": "B04",
       "marks": 3,
-      "question": "Use Heron’s formula for a triangle with sides 5, 5 and 6 cm.",
+      "question": "Use Heron’s formula to find the area of a triangle with sides 5 cm, 5 cm and 6 cm.",
       "solution": "s = 8 cm. Area is √(8 × 3 × 3 × 2). 12 cm².",
       "rubric": [
         "s = 8 cm",
@@ -256,7 +256,7 @@
     {
       "id": "C03",
       "marks": 4,
-      "question": "Use Brahmagupta’s formula for a cyclic quadrilateral with sides 4, 6, 4 and 6 cm. Check against a rectangle.",
+      "question": "Use Brahmagupta’s formula to find the area of a cyclic quadrilateral with sides 4 cm, 6 cm, 4 cm and 6 cm in order. Check against a rectangle.",
       "solution": "s = 10 cm. The factors are 6, 4, 6, 4. Area is √576 = 24 cm². A 4 by 6 rectangle also has area 24 cm².",
       "rubric": [
         "s = 10 cm",

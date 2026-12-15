@@ -34,7 +34,7 @@
     },
     {
       "id": "2",
-      "question": "The two-week period when the bright, illuminated part of the Moon is steadily increasing is called:",
+      "question": "What is the period from new Moon towards full Moon, when the visible sunlit portion grows, called?",
       "options": [
         {
           "id": "A",
@@ -59,7 +59,7 @@
     },
     {
       "id": "3",
-      "question": "The subsequent period when the bright, illuminated part of the Moon is steadily decreasing is called:",
+      "question": "What is the period from full Moon towards new Moon, when the visible sunlit portion shrinks, called?",
       "options": [
         {
           "id": "A",
@@ -159,28 +159,28 @@
     },
     {
       "id": "7",
-      "question": "What is a named region of the sky such as Orion called?",
+      "question": "Which kind of calendar is the Indian National Calendar?",
       "options": [
         {
           "id": "A",
-          "text": "Galaxy"
+          "text": "Purely lunar calendar"
         },
         {
           "id": "B",
-          "text": "Planet"
+          "text": "Lunisolar calendar"
         },
         {
           "id": "C",
-          "text": "Constellation"
+          "text": "Solar calendar"
         },
         {
           "id": "D",
-          "text": "Meteor"
+          "text": "A calendar based only on tides"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "A familiar star pattern helps identify a named region of the sky such as Orion."
+      "explanation": "It follows the solar year. Its first month is Chaitra and its leap years match those of the Gregorian calendar."
     },
     {
       "id": "8",
@@ -209,7 +209,7 @@
     },
     {
       "id": "9",
-      "question": "An ancient, primitive instrument used to tell the time of day by tracking the Sun's shadow is a:",
+      "question": "Which traditional device uses the changing shadow of a fixed object to tell time?",
       "options": [
         {
           "id": "A",
@@ -284,11 +284,11 @@
     },
     {
       "id": "12",
-      "question": "Why doesn't a child born on a full Moon day celebrate their birthday on a full Moon day every single year?",
+      "question": "Why might a birthday on a fixed Gregorian date fall on a full Moon one year but a different phase the next?",
       "options": [
         {
           "id": "A",
-          "text": "Because the calendar year (365 days) is out of sync with the shorter lunar cycle (29.5 days)"
+          "text": "A solar year does not contain an exact number of lunar phase cycles."
         },
         {
           "id": "B",
@@ -309,7 +309,7 @@
     },
     {
       "id": "13",
-      "question": "If you were an astronaut living on the Moon, exactly how long would one lunar \"day\" (from one sunrise to the next sunrise) last in Earth days?",
+      "question": "At a typical point near the Moon’s equator, roughly how much time passes from one sunrise to the next?",
       "options": [
         {
           "id": "A",
@@ -384,7 +384,7 @@
     },
     {
       "id": "16",
-      "question": "The Indian Space Research Organisation (ISRO) frequently launches advanced satellites like Cartosat. What are they primarily used for?",
+      "question": "What is a major use of ISRO’s Cartosat satellites?",
       "options": [
         {
           "id": "A",
@@ -392,7 +392,7 @@
         },
         {
           "id": "B",
-          "text": "High-quality Earth imaging for accurate mapping and crucial disaster management"
+          "text": "Imaging Earth for mapping and disaster management"
         },
         {
           "id": "C",
@@ -409,7 +409,7 @@
     },
     {
       "id": "17",
-      "question": "An exact lunar month (from one New Moon to the next) is approximately how many days long?",
+      "question": "Approximately how long is the average interval from one new Moon to the next?",
       "options": [
         {
           "id": "A",
@@ -434,7 +434,7 @@
     },
     {
       "id": "18",
-      "question": "Why does Eid usually fall on an earlier Gregorian date each year?",
+      "question": "Why does Eid-ul-Fitr usually occur earlier in the Gregorian calendar each year?",
       "options": [
         {
           "id": "A",
@@ -442,7 +442,7 @@
         },
         {
           "id": "B",
-          "text": "Because it strictly follows a lunar calendar, making the year about 10-12 days shorter than the standard solar year"
+          "text": "Twelve lunar months make a year about eleven days shorter than a solar year."
         },
         {
           "id": "C",
@@ -459,7 +459,7 @@
     },
     {
       "id": "19",
-      "question": "What is the growing threat known as \"space debris\"?",
+      "question": "What is space debris in orbit around Earth?",
       "options": [
         {
           "id": "A",
@@ -467,7 +467,7 @@
         },
         {
           "id": "B",
-          "text": "Dangerous, non-functional dead satellites or rocket parts left floating in orbit that can destroy working equipment"
+          "text": "Discarded rocket parts, inactive satellites and fragments"
         },
         {
           "id": "C",
@@ -484,7 +484,7 @@
     },
     {
       "id": "20",
-      "question": "Why does the Moon's specific rise and set time change noticeably every single day?",
+      "question": "Why does the Moon generally rise later on successive days?",
       "options": [
         {
           "id": "A",
@@ -492,7 +492,7 @@
         },
         {
           "id": "B",
-          "text": "The Moon's position shifts slightly eastward each day as it physically revolves around the Earth"
+          "text": "Its orbit shifts its position eastwards relative to the stars."
         },
         {
           "id": "C",
@@ -534,7 +534,7 @@
     },
     {
       "id": "22",
-      "question": "Why do we not witness a spectacular lunar eclipse every single full Moon?",
+      "question": "Why is there no lunar eclipse at most full Moons?",
       "options": [
         {
           "id": "A",
@@ -542,7 +542,7 @@
         },
         {
           "id": "B",
-          "text": "The Moon's orbit is tilted about 5 degrees relative to Earth's orbit, meaning the Sun, Earth, and Moon rarely align perfectly on the same plane"
+          "text": "The Moon’s orbit is inclined, so the Moon usually misses Earth’s shadow."
         },
         {
           "id": "C",
@@ -559,7 +559,7 @@
     },
     {
       "id": "23",
-      "question": "How do complex luni-solar calendars (like many Hindu calendars) cleverly reconcile the shorter lunar month with the longer solar year?",
+      "question": "How do many Indian lunisolar calendars keep lunar months close to the same seasons?",
       "options": [
         {
           "id": "A",
@@ -567,7 +567,7 @@
         },
         {
           "id": "B",
-          "text": "They add an extra (intercalary) month every 2-3 years to ensure lunar months stay in sync with the solar agricultural seasons"
+          "text": "An extra month is inserted every few years."
         },
         {
           "id": "C",
@@ -584,7 +584,7 @@
     },
     {
       "id": "24",
-      "question": "If you look up and spot a waxing crescent Moon, where and when is it most likely to appear?",
+      "question": "Where and when might a thin waxing crescent be visible from India?",
       "options": [
         {
           "id": "A",
@@ -659,7 +659,7 @@
     },
     {
       "id": "27",
-      "question": "Why is the incredibly common public belief that \"Earth's shadow causes the Moon's phases\" completely scientifically incorrect?",
+      "question": "How does a lunar eclipse differ from an ordinary lunar phase?",
       "options": [
         {
           "id": "A",
@@ -667,7 +667,7 @@
         },
         {
           "id": "B",
-          "text": "Earth's shadow only causes rare lunar eclipses; regular phases are simply caused by our changing viewing angle of the Moon's sunlit half as it revolves around us"
+          "text": "Earth’s shadow produces a lunar eclipse. A phase depends on how much of the sunlit half we see."
         },
         {
           "id": "C",
@@ -734,28 +734,28 @@
     },
     {
       "id": "30",
-      "question": "How can observing plants and animals help a community recognise a recurring season?",
+      "question": "Three consecutive Gregorian years contain 37 full Moons. What must be true?",
       "options": [
         {
           "id": "A",
-          "text": "Every plant flowers on the same date."
+          "text": "Every February must contain two full Moons."
         },
         {
           "id": "B",
-          "text": "Some plants flower or birds migrate at similar times in successive years."
+          "text": "At least one month contains two full Moons."
         },
         {
           "id": "C",
-          "text": "All animals migrate once a day."
+          "text": "There must be a thirteenth Gregorian month."
         },
         {
           "id": "D",
-          "text": "Each flower opens exactly once a year."
+          "text": "Exactly one full Moon occurs in each month."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Recording natural events over several years can reveal seasonal patterns. The exact dates can vary."
+      "explanation": "Three years have 36 months. With at most one full Moon per month there could be only 36, so one month must have at least two."
     }
   ]
 }

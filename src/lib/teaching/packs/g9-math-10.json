@@ -32,7 +32,7 @@
     {
       "id": "A02",
       "marks": 2,
-      "question": "What weights should groups of 10 and 30 receive in a combined mean?",
+      "question": "In a combined mean for groups of 10 and 30, what fraction of the total weight should each group receive?",
       "solution": "10/40 = 1/4. 30/40 = 3/4.",
       "rubric": [
         "10/40 = 1/4",
@@ -122,7 +122,7 @@
     {
       "id": "B01",
       "marks": 3,
-      "question": "Combine 10 scores averaging 64 with 15 averaging 74.",
+      "question": "Find the combined mean of 10 scores averaging 64 and 15 other scores averaging 74.",
       "solution": "The totals are 640 and 1,110. Combined total is 1,750. Mean is 1,750 ÷ 25 = 70.",
       "rubric": [
         "The totals are 640 and 1,110",
@@ -334,7 +334,7 @@
         "Let counts be a and b",
         "40a + 70b = 50(a + b)",
         "20b = 10a gives a to b as 2 to 1",
-        "With counts 2 and 1 the mean is (80 + 70)/3 = 50"
+        "Verify using any positive integer counts in the ratio 2 to 1"
       ]
     },
     {
@@ -344,8 +344,8 @@
       "solution": "The percentage gives only a ratio. With total 50 the segment contains 20. With total 200 it contains 80. Knowing the total would allow multiplication by 0.4.",
       "rubric": [
         "The percentage gives only a ratio",
-        "With total 50 the segment contains 20",
-        "With total 200 it contains 80",
+        "Choose a valid total and calculate its 40% count",
+        "Choose a different valid total and show that its 40% count differs",
         "Knowing the total would allow multiplication by 0.4"
       ]
     }

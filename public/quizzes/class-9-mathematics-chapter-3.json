@@ -85,7 +85,7 @@
         },
         {
           "id": "B",
-          "text": "A decimal with infinitely many non-repeating, non-zero digits and no recurring tail"
+          "text": "An infinite decimal with no eventually repeating block"
         },
         {
           "id": "C",
@@ -173,7 +173,7 @@
       ],
       "correctAnswerId": "C",
       "difficulty": "Medium",
-      "explanation": "If x is the decimal, then 100x − x = 27, giving x = 27 over 99."
+      "explanation": "Let x = 0.272727… . Subtract x from 100x to get 99x = 27. Then x = 27/99 = 3/11."
     },
     {
       "id": "8",
