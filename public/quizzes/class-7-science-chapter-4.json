@@ -2,7 +2,7 @@
   "questions": [
     {
       "id": "1",
-      "question": "Which of the following is a key physical property of metals?",
+      "question": "Which property is typical of a freshly polished piece of copper or aluminium?",
       "options": [
         {
           "id": "A",
@@ -23,7 +23,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Metals inherently possess a lustrous, reflective surface when freshly polished."
+      "explanation": "The shine on a clean metal surface is called metallic lustre. A coating can hide it."
     },
     {
       "id": "2",
@@ -77,7 +77,7 @@
     },
     {
       "id": "4",
-      "question": "Which of these materials will break into pieces if you hit it hard with a hammer?",
+      "question": "Which sample is most likely to crumble when struck instead of flattening?",
       "options": [
         {
           "id": "A",
@@ -98,7 +98,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Coal is composed mostly of carbon (a non-metal) and is highly brittle."
+      "explanation": "Coal is brittle. It is a carbon-rich material, not a pure element."
     },
     {
       "id": "5",
@@ -177,7 +177,7 @@
     },
     {
       "id": "8",
-      "question": "What is the brownish coating that slowly forms on iron objects left outside?",
+      "question": "Which reddish-brown coating forms on bare iron in moist air?",
       "options": [
         {
           "id": "A",
@@ -198,7 +198,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Rust is an iron oxide formed through a slow chemical reaction."
+      "explanation": "Iron reacts with oxygen in the presence of water to form rust."
     },
     {
       "id": "9",
@@ -223,7 +223,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Lacking free electrons, most non-metals act as thermal and electrical insulators."
+      "explanation": "Materials such as sulphur conduct heat and electricity poorly. There are exceptions, such as graphite, which conducts electricity."
     },
     {
       "id": "10",
@@ -285,7 +285,7 @@
         },
         {
           "id": "B",
-          "text": "Because wood and plastic are poor conductors, protecting the hands from heat"
+          "text": "Wood or suitable plastic slows the flow of heat to the hand."
         },
         {
           "id": "C",
@@ -298,11 +298,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Insulators block the efficient thermal conduction occurring in the metal pan."
+      "explanation": "Heat flows more slowly through these materials than through the metal of the pan. Handles can still get hot."
     },
     {
       "id": "13",
-      "question": "Which of these metals is soft enough to be cut with a knife?",
+      "question": "Which of these metals is described in the chapter as unusually soft and highly reactive with water?",
       "options": [
         {
           "id": "A",
@@ -323,7 +323,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Alkali metals like sodium and potassium are highly reactive and unusually soft."
+      "explanation": "Sodium is a soft metal. It reacts vigorously with water and must not be handled by students."
     },
     {
       "id": "14",
@@ -352,7 +352,7 @@
     },
     {
       "id": "15",
-      "question": "Which non-metal is used in pencil leads and is surprisingly a good conductor of electricity?",
+      "question": "Which form of carbon is used in pencil leads and conducts electricity?",
       "options": [
         {
           "id": "A",
@@ -373,11 +373,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Graphite's unique molecular structure allows it to conduct electricity, an exception for non-metals."
+      "explanation": "Graphite is a form of carbon in which electrons can move along layers. It is an exception to the usual pattern for non-metals."
     },
     {
       "id": "16",
-      "question": "Why are gold and silver historically used for making intricate jewellery?",
+      "question": "Which physical properties help gold and silver work well in intricate jewellery?",
       "options": [
         {
           "id": "A",
@@ -385,7 +385,7 @@
         },
         {
           "id": "B",
-          "text": "They are highly malleable, ductile, lustrous, and resist corrosion"
+          "text": "They are lustrous, malleable and ductile."
         },
         {
           "id": "C",
@@ -398,7 +398,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Their physical flexibility and chemical inertness make them perfect for durable ornamentation."
+      "explanation": "A jeweller can shape them into thin sheets or fine wires. Silver can tarnish and develop a dark coating."
     },
     {
       "id": "17",
@@ -414,7 +414,7 @@
         },
         {
           "id": "C",
-          "text": "It becomes softer, highly malleable, and much easier to shape"
+          "text": "It becomes easier to shape while still solid."
         },
         {
           "id": "D",
@@ -423,11 +423,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Thermal energy increases the kinetic energy of atoms, making the metallic lattice more pliable."
+      "explanation": "Hot iron can be shaped by hammering without first melting it."
     },
     {
       "id": "18",
-      "question": "Which non-metal is widely used in municipal plants to purify drinking water?",
+      "question": "Which non-metal is commonly used to disinfect drinking water?",
       "options": [
         {
           "id": "A",
@@ -452,32 +452,32 @@
     },
     {
       "id": "19",
-      "question": "If you strike a piece of wood and a metal spoon, why does the spoon make a sharp ringing sound but the wood a dull thud?",
+      "question": "Which property describes the clear ringing sound of a metal spoon when struck?",
       "options": [
         {
           "id": "A",
-          "text": "Wood is sonorous"
+          "text": "Malleability"
         },
         {
           "id": "B",
-          "text": "Metals possess sonority, allowing vibrations to propagate clearly as sound"
+          "text": "Sonority"
         },
         {
           "id": "C",
-          "text": "The spoon is smaller"
+          "text": "Ductility"
         },
         {
           "id": "D",
-          "text": "The wood is too heavy"
+          "text": "Thermal conductivity"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The rigid lattice structure of metals transmits acoustic waves efficiently."
+      "explanation": "A material that rings when struck is called sonorous. A wooden spoon usually makes a dull sound."
     },
     {
       "id": "20",
-      "question": "Which metal reacts so vigorously with water and oxygen that it must be stored immersed in kerosene?",
+      "question": "Which metal is stored under kerosene in the textbook example because it reacts readily with air and water?",
       "options": [
         {
           "id": "A",
@@ -523,7 +523,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The combustion yields magnesium oxide ash, which forms a basic solution in water."
+      "explanation": "Burning magnesium in oxygen gives white magnesium oxide. Its mixture with water turns red litmus blue."
     },
     {
       "id": "22",
@@ -598,11 +598,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "These properties (dullness, brittleness, insulation) perfectly describe a standard non-metal."
+      "explanation": "These observations suggest a non-metal. Test several properties because exceptions exist."
     },
     {
       "id": "25",
-      "question": "Which non-metal is extracted from the atmosphere and heavily used in agricultural fertilizers to promote healthy plant growth?",
+      "question": "Which gas from the air is used to manufacture fertilisers that support plant growth?",
       "options": [
         {
           "id": "A",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Nitrogen is a vital component for plant amino acids and is a primary ingredient in commercial fertilizers."
+      "explanation": "Nitrogen from the air is used to make fertilisers. Plants can take up nitrogen compounds from the soil."
     },
     {
       "id": "26",
@@ -723,11 +723,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Zinc acts as a sacrificial anode, oxidizing before the iron to provide a protective barrier."
+      "explanation": "A continuous zinc coating helps keep moisture and oxygen away from the iron surface."
     },
     {
       "id": "30",
-      "question": "If you dissolve sulphur dioxide gas in water, the resulting solution will turn blue litmus paper red. What underlying chemical principle does this indicate?",
+      "question": "In the teacher demonstration, sulphur dioxide dissolved in water turns blue litmus red. What does this show?",
       "options": [
         {
           "id": "A",
@@ -735,7 +735,7 @@
         },
         {
           "id": "B",
-          "text": "Sulphur dioxide is an acidic oxide, forming sulphurous acid"
+          "text": "Sulphur dioxide is an acidic oxide."
         },
         {
           "id": "C",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Non-metal oxides react with water to yield acids, lowering the pH and altering the indicator."
+      "explanation": "Sulphur dioxide gives an acidic solution in water. This result applies to the oxide tested."
     }
   ]
 }

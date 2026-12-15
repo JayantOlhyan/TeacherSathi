@@ -92,7 +92,7 @@
     {
       "id": "A08",
       "marks": 2,
-      "question": "Will adding 20 to data with mean 17 raise or lower the mean? Why?",
+      "question": "A new reading of 20 is added to a list with mean 17. Does the mean rise or fall? Explain.",
       "solution": "It raises the mean. The new reading exceeds the old mean.",
       "rubric": [
         "It raises the mean",
@@ -188,7 +188,7 @@
     {
       "id": "B07",
       "marks": 3,
-      "question": "Compare the means of 5, 5, 5 and 1, 5, 9. What difference is hidden?",
+      "question": "Compare the means of the lists (5, 5, 5) and (1, 5, 9). What difference do the means hide?",
       "solution": "First mean is 5. Second mean is 15 ÷ 3 = 5. The second group varies while the first is constant.",
       "rubric": [
         "First mean is 5",
@@ -283,10 +283,10 @@
       "question": "Create four different whole numbers with mean 10 and equal total distances on either side of it. Verify.",
       "solution": "Use 6, 9, 12 and 13. Mean is 40 ÷ 4 = 10. Left distances total 4 + 1 = 5. Right distances total 2 + 3 = 5.",
       "rubric": [
-        "Use 6, 9, 12 and 13",
-        "Mean is 40 ÷ 4 = 10",
-        "Left distances total 4 + 1 = 5",
-        "Right distances total 2 + 3 = 5"
+        "Choose four distinct whole numbers",
+        "Show that their sum is 40, giving mean 10",
+        "Total the distances of values below 10 from 10",
+        "Verify that the distances above 10 have the same total"
       ]
     },
     {

@@ -122,7 +122,7 @@
     {
       "id": "B01",
       "marks": 3,
-      "question": "Write 43 in base five. Show the grouping.",
+      "question": "Write decimal 43 in base five. Show the grouping.",
       "solution": "One group of 25 leaves 18. Three groups of 5 leave 3. 133 in base five.",
       "rubric": [
         "One group of 25 leaves 18",
@@ -221,7 +221,7 @@
     {
       "id": "B10",
       "marks": 3,
-      "question": "Write the four place values of 1000 in base three from right to left. Explain their pattern.",
+      "question": "What are the weights of the four positions in the base-three numeral 1000, from right to left? Explain the pattern.",
       "solution": "Start with 1 and 3. Continue with 9 and 27. Each place is three times its right neighbour.",
       "rubric": [
         "Start with 1 and 3",
@@ -232,7 +232,7 @@
     {
       "id": "C01",
       "marks": 4,
-      "question": "Represent decimal 29 in base two. Show place choices and verify.",
+      "question": "Write decimal 29 in base two. Show which place values you use and verify.",
       "solution": "Choose 16 and 8, leaving 5. Use 4 and 1 with zero twos. The representation is 11101. 16 + 8 + 4 + 1 = 29.",
       "rubric": [
         "Choose 16 and 8, leaving 5",

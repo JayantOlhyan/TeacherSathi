@@ -2,7 +2,7 @@
   "questions": [
     {
       "id": "1",
-      "question": "Which ancient civilization developed a numerical system in the geographical region of modern-day Iraq?",
+      "question": "Which ancient numeral system developed in a region largely within present-day Iraq?",
       "options": [
         {
           "id": "A",
@@ -23,11 +23,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The ancient Mesopotamians (such as the Sumerians and Babylonians) in the fertile crescent of modern-day Iraq developed the cuneiform base-60 numerical system."
+      "explanation": "The chapter describes ancient Mesopotamia in western Asia. Its later number system used groups of 60."
     },
     {
       "id": "2",
-      "question": "Early humans utilizing sticks and pebbles to track livestock employed a method known as:",
+      "question": "A herder sets aside one pebble for each animal. What is this method called?",
       "options": [
         {
           "id": "A",
@@ -48,11 +48,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Before formal numerals existed, early humans tracked quantities by matching one physical item (like a pebble or notch on a bone) to each animal, known as one-to-one correspondence/mapping."
+      "explanation": "Matching one pebble to each animal gives a one-to-one correspondence."
     },
     {
       "id": "3",
-      "question": "The modern numerical system (utilizing digits 0-9) historically originated in:",
+      "question": "Where did the decimal place-value system with a zero digit described in the chapter develop?",
       "options": [
         {
           "id": "A",
@@ -73,11 +73,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The base-10 positional numeral system featuring the digits 0 through 9 originated in ancient India before being adopted by Arabic scholars and later introduced to Europe."
+      "explanation": "The decimal place-value system with zero developed in India. Scholars writing in Arabic helped spread it to other regions."
     },
     {
       "id": "4",
-      "question": "Exactly how many distinct symbols are employed in the modern Hindu number system?",
+      "question": "How many different digits does the modern Hindu-Arabic decimal system use?",
       "options": [
         {
           "id": "A",
@@ -227,7 +227,7 @@
     },
     {
       "id": "10",
-      "question": "A numerical framework where the spatial position of a digit dictates its overall value is classified as a:",
+      "question": "What do we call a system in which the position of a digit helps determine its value?",
       "options": [
         {
           "id": "A",
@@ -248,7 +248,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "In a positional or place-value system, the absolute value contributed by a digit depends strictly on its spatial position relative to the decimal point or ones place."
+      "explanation": "In 505, the first 5 represents five hundreds and the final 5 represents five ones. The place determines the multiplier."
     },
     {
       "id": "11",
@@ -298,7 +298,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "In the binary additive Gumulgal system, 3 is formed by adding 2 + 1, expressed precisely as 'ukasar-urapon'."
+      "explanation": "The chapter gives ukasar-urapon for 3. It combines a group of two with one more."
     },
     {
       "id": "13",
@@ -323,11 +323,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Alternating between vertical (Zong) rods for units/hundreds and horizontal (Heng) rods for tens/thousands visually distinguished adjacent place values clearly before zero symbols existed."
+      "explanation": "Switching between vertical rods for ones and hundreds and horizontal rods for tens and thousands helps readers tell neighbouring places apart."
     },
     {
       "id": "14",
-      "question": "Which historical system utilized an advanced base-60 format, influencing modern timekeeping?",
+      "question": "Which ancient numeral system used groups of 60, a grouping still seen in timekeeping?",
       "options": [
         {
           "id": "A",
@@ -348,7 +348,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The sexagesimal (base-60) system devised by the Sumerians and Babylonians in Mesopotamia directly inspired why our hour has 60 minutes and circle has 360 degrees."
+      "explanation": "Mesopotamian counting used groups of 60. Today 60 seconds make one minute and 60 minutes make one hour."
     },
     {
       "id": "15",
@@ -402,7 +402,7 @@
     },
     {
       "id": "17",
-      "question": "Arithmetic multiplication is exceedingly difficult in Roman numerals compared to the Hindu system primarily because Roman numerals:",
+      "question": "Why is the usual decimal column method of multiplication difficult to apply directly to Roman numerals?",
       "options": [
         {
           "id": "A",
@@ -410,7 +410,7 @@
         },
         {
           "id": "B",
-          "text": "Lack a positional place value architecture and zero"
+          "text": "Have no decimal place-value columns or zero digit"
         },
         {
           "id": "C",
@@ -423,11 +423,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Without positional place-value columns and zero placeholders, algorithms like column multiplication or division cannot be executed; Roman numerals required physical abacuses to compute."
+      "explanation": "Roman symbols do not form columns of ones, tens and hundreds with zero for an empty place. The chapter describes using an abacus to help calculate."
     },
     {
       "id": "18",
-      "question": "In a theoretical base-5 system, what are the only permissible digits?",
+      "question": "Which list contains exactly the digits of the standard base-five place-value system?",
       "options": [
         {
           "id": "A",
@@ -448,7 +448,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Any base-n numeral system strictly utilizes n distinct symbols ranging from 0 up to n-1. For base-5, the only permissible digits are 0, 1, 2, 3, and 4."
+      "explanation": "In standard base five, the digits are 0 to 4. Five units regroup into one five, written 10 in this base."
     },
     {
       "id": "19",
@@ -627,7 +627,7 @@
     },
     {
       "id": "26",
-      "question": "Which functional feature is inherent to the Hindu number system but critically absent in the Egyptian hieroglyphic system?",
+      "question": "Which feature does the Hindu-Arabic number system have that Egyptian additive numerals lack?",
       "options": [
         {
           "id": "A",
@@ -677,32 +677,32 @@
     },
     {
       "id": "28",
-      "question": "The Mesopotamian system was remarkably sophisticated for antiquity because it:",
+      "question": "How did the later Mesopotamian system write large numbers compactly?",
       "options": [
         {
           "id": "A",
-          "text": "Required only one symbol for all conceivable numbers"
+          "text": "It used only one symbol for every number"
         },
         {
           "id": "B",
-          "text": "Employed a positional base-60 structure permitting compact notation"
+          "text": "It used the positions of symbol groups to count powers of 60"
         },
         {
           "id": "C",
-          "text": "Was structurally identical to the later Hindu system"
+          "text": "It used the same ten digits as the Hindu-Arabic system"
         },
         {
           "id": "D",
-          "text": "Actively rejected the concept of fractions"
+          "text": "It could only record whole numbers"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The Babylonians achieved unprecedented mathematical breakthroughs by establishing the world's first positional place-value system based on 60, allowing concise notation of vast astronomical calculations and complex fractions."
+      "explanation": "A group of signs could count ones, sixties or groups of 3600 depending on its place. This reduced the need for new symbols for larger groups."
     },
     {
       "id": "29",
-      "question": "A number system establishes its landmark numbers as 1, n, n², n³. This algebraic progression unequivocally indicates the system is:",
+      "question": "For any whole number n greater than 1, what is the general name for a system with successive landmarks 1, n, n², n³ and so on?",
       "options": [
         {
           "id": "A",

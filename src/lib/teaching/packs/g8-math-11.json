@@ -55,8 +55,8 @@
       "question": "Give a natural example of approximate self-similarity and explain.",
       "solution": "A fern. Smaller leaflets resemble the larger leaf.",
       "rubric": [
-        "A fern",
-        "Smaller leaflets resemble the larger leaf"
+        "Name a suitable natural example, such as a fern",
+        "Explain a resemblance across scales, such as leaflets resembling a whole leaf"
       ]
     },
     {
@@ -72,7 +72,7 @@
     {
       "id": "A06",
       "marks": 2,
-      "question": "A stack of six identical cubes stands vertically. How many unit squares appear in the top and front views?",
+      "question": "Six unit cubes are stacked vertically with their faces aligned. How many unit squares appear in the top and front views?",
       "solution": "Top shows one. Front shows six.",
       "rubric": [
         "Top shows one",
@@ -82,7 +82,7 @@
     {
       "id": "A07",
       "marks": 2,
-      "question": "Name the flat shapes in a net for a closed circular cylinder.",
+      "question": "Name the flat shapes in a standard net of a closed right circular cylinder.",
       "solution": "Two equal circles. One rectangle.",
       "rubric": [
         "Two equal circles",
@@ -178,9 +178,9 @@
       "id": "B06",
       "marks": 3,
       "question": "What features make a drawing of a cube isometric? Describe its three edge directions and lengths.",
-      "solution": "Three directions show the three dimensions. Parallel edges stay parallel. Equal cube edges have the same drawn length.",
+      "solution": "Draw the three axes 120° apart from a common vertex. Parallel edges stay parallel. Equal cube edges have the same drawn length.",
       "rubric": [
-        "Three directions show the three dimensions",
+        "Draw the three axes 120° apart from a common vertex",
         "Parallel edges stay parallel",
         "Equal cube edges have the same drawn length"
       ]
@@ -213,9 +213,9 @@
       "question": "Give two stacks of different heights with the same top view. Why is a second view useful?",
       "solution": "A stack of 2 cubes occupies one cell. A stack of 5 also occupies one cell. The front view reveals the height difference.",
       "rubric": [
-        "A stack of 2 cubes occupies one cell",
-        "A stack of 5 also occupies one cell",
-        "The front view reveals the height difference"
+        "Choose a stack occupying one cell",
+        "Choose another single stack of a different height",
+        "Explain how a front or side view reveals the difference"
       ]
     },
     {
@@ -292,7 +292,7 @@
     {
       "id": "C06",
       "marks": 4,
-      "question": "A branching pattern starts with one segment. Each tip grows two new segments per round. Find additions over three rounds and the total including the original.",
+      "question": "A branching pattern starts with one segment with one growing tip. In each round every growing tip is replaced by two new branches, each with one growing tip. How many segments are added in each of three rounds and how many are there altogether, including the original?",
       "solution": "Round 1 adds 2. Round 2 adds 4. Round 3 adds 8. Total is 1 + 2 + 4 + 8 = 15.",
       "rubric": [
         "Round 1 adds 2",

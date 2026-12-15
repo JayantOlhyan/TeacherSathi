@@ -6,7 +6,7 @@
       "options": [
         {
           "id": "A",
-          "text": "ab"
+          "text": "a × b"
         },
         {
           "id": "B",
@@ -39,7 +39,7 @@
         },
         {
           "id": "C",
-          "text": "yx"
+          "text": "y × x"
         },
         {
           "id": "D",
@@ -231,7 +231,7 @@
       "options": [
         {
           "id": "A",
-          "text": "abc"
+          "text": "a × b × c"
         },
         {
           "id": "B",
@@ -448,7 +448,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "In the tens column, A + 3 + (possible carry) = 6. If carry = 1, A + 3 + 1 = 6 so A = 2. Checking ones column with A = 2: B + 7 = 12 (to give 2 with carry 1), so B = 5. Thus A = 2, B = 5."
+      "explanation": "Without a carry, A + 3 = 6 gives A = 3, but B + 7 cannot equal 3. With a carry, A + 3 + 1 = 6 gives A = 2. Then B + 7 = 12, so B = 5. Check that 25 + 37 = 62."
     },
     {
       "id": "19",
@@ -677,7 +677,7 @@
     },
     {
       "id": "28",
-      "question": "Consider the cryptarithm:\n  S E N D\n+ M O R E\n---------\nM O N E Y\nIf M = 1 and O = 0, what is the value of S?",
+      "question": "Consider the cryptarithm:\n  S E N D\n+ M O R E\n---------\nM O N E Y\nDifferent letters stand for different digits. If M = 1 and O = 0, what is the value of S?",
       "options": [
         {
           "id": "A",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Since two 4-digit numbers sum to a 5-digit number beginning with M, M must be 1. For S + M (+ carry) to yield a 2-digit number starting with 10 (since O=0), S must be 9 (9 + 1 = 10)."
+      "explanation": "A carry from the hundreds column would require E + O plus the carry from the tens to reach 10. Since O = 0, this can only be 9 + 0 + 1 = 10. That would make N = 0, the same as O. So there is no carry into the thousands. Thus S + 1 = 10 and S = 9. Check that 9567 + 1085 = 10652."
     },
     {
       "id": "29",

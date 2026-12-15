@@ -6,13 +6,14 @@ The earlier release 837d6e8 against 7e79538 changed 363 MCQs, 32 written items a
 
 ## Direct review after 837d6e8
 
-The [bank register](direct-review.csv) records 7,383 items across 115 chapters. These include 2,883 quizzes with 11,532 choices, 3,450 written exercises and 1,050 supplemental questions. Another 12,829 items remain outside this pass. The 1,470 written Social Science exercises were checked by concept and shared template. They still require individual review. Each bank has one subject review. Independent second solutions and comparison of every translation with a separate textbook edition remain outstanding.
+The [bank register](direct-review.csv) records 11,323 items across 193 chapters. These include 4,483 quizzes with 17,932 choices, 5,790 written exercises and 1,050 supplemental questions. Another 8,889 items remain outside this pass. The 2,580 written Social Science exercises were checked by concept and shared template. They still require individual review. Each bank has one subject review. Independent second solutions and comparison of every translation with a separate textbook edition remain outstanding.
 
 - Class 6 covers [English](direct-g6-english.md), [Hindi](direct-g6-hindi.md), [Mathematics](direct-g6-maths.md), [Science](direct-g6-science.md) and [Social Science](direct-g6-social.md).
-- Class 7 covers [Mathematics](direct-g7-maths.md) and [Social Science](direct-g7-social.md).
-- Class 8 covers [Social Science](direct-g8-social.md).
+- Class 7 covers [English](direct-g7-english.md), [Science](direct-g7-science.md), [Mathematics](direct-g7-maths.md) and [Social Science](direct-g7-social.md).
+- Class 8 covers [Mathematics](direct-g8-maths.md) and [Social Science](direct-g8-social.md).
+- Social Science also covers [Class 9](direct-g9-social.md) and [Class 10](direct-g10-social.md).
 
-Release f7e569f changed 345 quizzes, 472 written items and 186 supplements relative to 837d6e8. The next release changes 576 quizzes, 688 written items and 617 supplements relative to f7e569f. These counts include wording changes. IDs and marks were preserved. PostgreSQL contains the quizzes and written exercises. The supplemental files are published as static JSON. The current item register contains 19,014 overlap signals and 1,198 rows with gaps.
+Release f7e569f changed 345 quizzes, 472 written items and 186 supplements relative to 837d6e8. Release ea09502 changed 576 quizzes, 688 written items and 617 supplements relative to f7e569f. The subsequent corrections affect 584 quizzes and 810 written items, including the key for Class 7 English chapter 8 question 17. These counts include wording changes. IDs and marks were preserved. PostgreSQL contains the quizzes and written exercises. The supplemental files are published as static JSON. The current item register contains 19,027 overlap signals and 1,185 rows with gaps.
 
 After regenerating the item register, run `python3 -B scripts/curriculum/check_reviews.py`. It rejects repeated banks and stale fingerprints. Each SHA-256 covers the ordered ID, item hash, official URL and PDF hash, separated by tabs and terminated by a newline for every item. Only enter a new digest after checking the affected material and recording the evidence in the subject notes.
 

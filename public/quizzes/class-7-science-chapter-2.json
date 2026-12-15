@@ -27,7 +27,7 @@
     },
     {
       "id": "2",
-      "question": "How do basic substances like soap feel when touched?",
+      "question": "How does a familiar soap solution usually feel?",
       "options": [
         {
           "id": "A",
@@ -48,7 +48,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "A defining physical characteristic of bases is their slippery texture."
+      "explanation": "Soap solution is typically slippery. Use an indicator to test an unfamiliar liquid without touching or tasting it."
     },
     {
       "id": "3",
@@ -102,7 +102,7 @@
     },
     {
       "id": "5",
-      "question": "Which natural indicator is commonly found in our kitchens?",
+      "question": "Which kitchen spice makes a yellow indicator paper that turns red with soap solution?",
       "options": [
         {
           "id": "A",
@@ -123,11 +123,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Turmeric is an everyday spice that functions effectively as an acid-base indicator."
+      "explanation": "Turmeric is yellow and changes to red in a basic solution such as soap water."
     },
     {
       "id": "6",
-      "question": "What organism is litmus extracted from?",
+      "question": "What is the natural source of litmus?",
       "options": [
         {
           "id": "A",
@@ -148,7 +148,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Litmus is a natural dye obtained symmetrically from lichens."
+      "explanation": "Litmus is a dye obtained from lichens. It can be used in solution or on paper strips."
     },
     {
       "id": "7",
@@ -173,7 +173,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Sugar water is a neutral solution and thus has no effect on indicators."
+      "explanation": "A solution of pure sugar in neutral water leaves both red and blue litmus unchanged."
     },
     {
       "id": "8",
@@ -202,7 +202,7 @@
     },
     {
       "id": "9",
-      "question": "What specific acid is present in curd?",
+      "question": "Which acid forms when milk turns into curd?",
       "options": [
         {
           "id": "A",
@@ -227,7 +227,7 @@
     },
     {
       "id": "10",
-      "question": "What happens when you mix an acid and a base together?",
+      "question": "What reaction occurs between the acid in lemon juice and the base in lime water?",
       "options": [
         {
           "id": "A",
@@ -248,7 +248,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "They react in a neutralization process, balancing each other's properties."
+      "explanation": "They react by neutralisation. If either is in excess, the mixture can still be acidic or basic."
     },
     {
       "id": "11",
@@ -352,7 +352,7 @@
     },
     {
       "id": "15",
-      "question": "Which of these is an example of an olfactory indicator?",
+      "question": "Which material is used to prepare the olfactory indicator strips in Activity 2.6?",
       "options": [
         {
           "id": "A",
@@ -364,7 +364,7 @@
         },
         {
           "id": "C",
-          "text": "Onion or Vanilla extract"
+          "text": "Chopped onion"
         },
         {
           "id": "D",
@@ -373,7 +373,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Olfactory indicators change their smell depending on whether they are in an acid or a base."
+      "explanation": "The onion gives the strips an odour. The test compares the smell after adding tamarind water or baking soda solution."
     },
     {
       "id": "16",
@@ -427,7 +427,7 @@
     },
     {
       "id": "18",
-      "question": "What kind of acid is found naturally in tamarind?",
+      "question": "Which acid is chiefly responsible for the sour taste of tamarind?",
       "options": [
         {
           "id": "A",
@@ -527,7 +527,7 @@
     },
     {
       "id": "22",
-      "question": "How is acidic factory waste ecologically managed before being discharged into rivers?",
+      "question": "How can the acidity of factory waste be reduced during treatment?",
       "options": [
         {
           "id": "A",
@@ -548,7 +548,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Acidic effluents must be neutralized with bases to prevent severe damage to aquatic ecosystems."
+      "explanation": "A suitable base reduces acidity. Other harmful substances may still require treatment before discharge."
     },
     {
       "id": "23",
@@ -573,7 +573,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Decomposing organic matter naturally releases acids, which balance and neutralize the highly basic soil."
+      "explanation": "As organic matter decomposes it can release acids that reduce the basic nature of the soil."
     },
     {
       "id": "24",
@@ -627,7 +627,7 @@
     },
     {
       "id": "26",
-      "question": "Which of the following accurately represents the neutralization equation?",
+      "question": "Which word equation summarises neutralisation as shown in this chapter?",
       "options": [
         {
           "id": "A",
@@ -648,32 +648,32 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "This equation defines the chemical interaction between an acid and a base."
+      "explanation": "For the acid and base reaction described here, salt and water form and heat is released."
     },
     {
       "id": "27",
-      "question": "Why are antacid tablets medically prescribed for indigestion?",
+      "question": "Soil tests show that a struggling crop is growing in neutral soil. What should the farmer check next?",
       "options": [
         {
           "id": "A",
-          "text": "They contain acid"
+          "text": "Whether every plant needs extra lime"
         },
         {
           "id": "B",
-          "text": "They contain bases that neutralize excess stomach acid"
+          "text": "Whether the soil lacks nutrients"
         },
         {
           "id": "C",
-          "text": "They are sweet"
+          "text": "How to make the soil strongly acidic"
         },
         {
           "id": "D",
-          "text": "They create gas"
+          "text": "How to make the soil strongly basic"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Indigestion is often caused by excessive gastric acid, which antacids neutralize safely."
+      "explanation": "A plant may lack nutrients even in neutral soil. Adding lime without evidence of excess acidity may harm it."
     },
     {
       "id": "28",
@@ -727,7 +727,7 @@
     },
     {
       "id": "30",
-      "question": "What happens to the thermal energy during a neutralization reaction?",
+      "question": "What happens to heat in the neutralisation reaction described in the chapter?",
       "options": [
         {
           "id": "A",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Neutralization is an exothermic reaction, meaning it actively releases heat."
+      "explanation": "The reaction releases heat. A temperature rise can provide evidence for this."
     }
   ]
 }

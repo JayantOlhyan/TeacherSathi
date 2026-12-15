@@ -77,7 +77,7 @@
     },
     {
       "id": "4",
-      "question": "The internal line segment connecting two opposite, non-adjacent corners of a quadrilateral is termed a:",
+      "question": "What is the segment joining two non-adjacent vertices of a quadrilateral called?",
       "options": [
         {
           "id": "A",
@@ -98,7 +98,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "A diagonal is a straight line segment joining any two non-adjacent vertices across the interior of a polygon."
+      "explanation": "A diagonal joins two non-adjacent vertices. In a convex polygon the diagonal lies inside the polygon apart from its endpoints."
     },
     {
       "id": "5",
@@ -152,7 +152,7 @@
     },
     {
       "id": "7",
-      "question": "A quadrilateral has side lengths 4, 4, 7 and 7 cm in order. Which shape must it be?",
+      "question": "A convex quadrilateral has side lengths 4, 4, 7 and 7 cm in order. Which shape must it be?",
       "options": [
         {
           "id": "A",
@@ -198,11 +198,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "A parallelogram is defined as a quadrilateral where both pairs of opposite sides are strictly parallel and equal in length."
+      "explanation": "Both pairs of opposite sides are parallel by definition. Drawing a diagonal gives two congruent triangles, so opposite sides are also equal."
     },
     {
       "id": "9",
-      "question": "Which geometric shape is technically categorized as a highly specialized type of rectangle?",
+      "question": "Which of these shapes is always a rectangle?",
       "options": [
         {
           "id": "A",
@@ -277,7 +277,7 @@
     },
     {
       "id": "12",
-      "question": "In a true rhombus, the two diagonals intersect each other at precisely what angle?",
+      "question": "At what angle do the diagonals of a rhombus meet?",
       "options": [
         {
           "id": "A",
@@ -327,7 +327,7 @@
     },
     {
       "id": "14",
-      "question": "A quadrilateral characterized by possessing only a single pair of parallel sides is a:",
+      "question": "Which of these names applies to a quadrilateral with exactly one pair of parallel sides?",
       "options": [
         {
           "id": "A",
@@ -348,7 +348,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "A trapezium (also called trapezoid in North American English) is specifically defined as a quadrilateral containing exactly one pair of parallel sides."
+      "explanation": "A trapezium has at least one pair of parallel opposite sides. The shape here has exactly one pair, so it qualifies. The other options each require two pairs."
     },
     {
       "id": "15",
@@ -402,7 +402,7 @@
     },
     {
       "id": "17",
-      "question": "Are all legitimate rhombuses automatically classified as parallelograms?",
+      "question": "Is every rhombus a parallelogram?",
       "options": [
         {
           "id": "A",
@@ -427,7 +427,7 @@
     },
     {
       "id": "18",
-      "question": "Which structural property is invariably TRUE for a mathematical kite?",
+      "question": "Which property holds for every convex kite?",
       "options": [
         {
           "id": "A",
@@ -448,11 +448,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "In any kite, the main diagonal joining the equal-angle vertices bisects the transverse diagonal at a perfect 90° right angle."
+      "explanation": "In kite ABCD with AB = AD and CB = CD, both A and C are equally far from B and D. So AC is the perpendicular bisector of BD."
     },
     {
       "id": "19",
-      "question": "A quadrilateral featuring equal opposite angles and supplementary consecutive angles is definitively a:",
+      "question": "A quadrilateral has equal opposite angles and supplementary adjacent angles. Which is the most specific name guaranteed by these facts?",
       "options": [
         {
           "id": "A",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Having opposite angles equal and consecutive interior angles summing to 180° (supplementary) are defining criteria of a parallelogram."
+      "explanation": "The supplementary angles along each side imply that the two sides it joins are parallel. Both opposite pairs are therefore parallel, making the shape a parallelogram."
     },
     {
       "id": "20",
@@ -502,7 +502,7 @@
     },
     {
       "id": "21",
-      "question": "If the diagonals of a quadrilateral bisect each other at perfect right angles, but are categorically NOT equal in length, the shape is strictly a:",
+      "question": "A quadrilateral has unequal diagonals that bisect each other at right angles. What is the most specific name guaranteed by these facts?",
       "options": [
         {
           "id": "A",
@@ -523,7 +523,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Diagonals bisecting at 90° define a rhombus. If the diagonals were equal in length, it would be a square. Since they are NOT equal, it is strictly a non-square rhombus."
+      "explanation": "Mutual bisection gives a parallelogram. The perpendicular diagonals divide it into four congruent right triangles, so its sides are equal. The unequal diagonals rule out a square."
     },
     {
       "id": "22",
@@ -602,7 +602,7 @@
     },
     {
       "id": "25",
-      "question": "In ΔBCD of a standard rectangle, if algebraic logic dictates ∠3 + ∠2 + 90 = 180, then the sum of ∠3 + ∠2 necessarily equals:",
+      "question": "In rectangle ABCD, diagonal BD forms triangle BCD. What is the sum of ∠CBD and ∠BDC?",
       "options": [
         {
           "id": "A",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Subtracting 90° from both sides of the equation ∠3 + ∠2 + 90° = 180° immediately yields ∠3 + ∠2 = 90°."
+      "explanation": "Angle BCD is 90°. The other two angles of triangle BCD add to 180° − 90° = 90°."
     },
     {
       "id": "26",
@@ -656,7 +656,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Calculate internal area"
+          "text": "Check only that the area is positive"
         },
         {
           "id": "B",
@@ -677,7 +677,7 @@
     },
     {
       "id": "28",
-      "question": "Utilizing formal geometric reasoning, if ΔAOB ≅ ΔCOD inside a quadrilateral, which specific side corresponds directly to side AB?",
+      "question": "If ΔAOB ≅ ΔCOD, which side corresponds to AB?",
       "options": [
         {
           "id": "A",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "In congruent triangle notation ΔAOB ≅ ΔCOD, the order of vertices dictates corresponding parts: AB (first two vertices of triangle 1) corresponds directly to CD (first two vertices of triangle 2)."
+      "explanation": "A and B are the first and third vertices in ΔAOB. They correspond to C and D in ΔCOD, so AB corresponds to CD."
     },
     {
       "id": "29",
@@ -727,7 +727,7 @@
     },
     {
       "id": "30",
-      "question": "The midpoints of the sides of a rhombus are joined in order. Which is the most specific name guaranteed for the inner figure?",
+      "question": "Join the side midpoints of a rhombus in order. The new sides are alternately parallel to the two diagonals of the rhombus. What is the most specific name guaranteed for the inner figure?",
       "options": [
         {
           "id": "A",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Each side of the inner figure joins the midpoints of two sides of a triangle, so it is parallel to a diagonal of the rhombus. Since the diagonals are perpendicular, the inner figure has four right angles and is a rectangle."
+      "explanation": "The diagonals of a rhombus are perpendicular. Since the new sides are alternately parallel to these diagonals, each corner is a right angle. This guarantees a rectangle."
     }
   ]
 }

@@ -72,7 +72,7 @@
     {
       "id": "A06",
       "marks": 2,
-      "question": "A student answers 16 of 20 questions correctly. Find the percentage incorrect.",
+      "question": "A student attempts all 20 questions and answers 16 correctly. What percentage of the answers are incorrect?",
       "solution": "4 are incorrect. 4/20 = 20%.",
       "rubric": [
         "4 are incorrect",
@@ -115,8 +115,8 @@
       "question": "Estimate 49% of 202 using nearby simple values.",
       "solution": "Use 50% of 200. About 100.",
       "rubric": [
-        "Use 50% of 200",
-        "About 100"
+        "Choose convenient nearby values, for example 50% and 200",
+        "Use the rounded values to obtain a reasonable estimate, about 100"
       ]
     },
     {
@@ -145,11 +145,11 @@
       "id": "B03",
       "marks": 3,
       "question": "A class increases from 32 to 40 pupils. Find the percentage increase.",
-      "solution": "Increase is 8. Compare with the original 32. 8/32 × 100 = 25%.",
+      "solution": "Increase is 8. Compare with the original 32. 8/32 × 100% = 25%.",
       "rubric": [
         "Increase is 8",
         "Compare with the original 32",
-        "8/32 × 100 = 25%"
+        "8/32 × 100% = 25%"
       ]
     },
     {
@@ -305,12 +305,12 @@
       "id": "C07",
       "marks": 4,
       "question": "A population of 2,000 grows 5% a year for two years. Find both year-end counts, total growth and total percentage rise.",
-      "solution": "Year one gives 2,100. Year two gives 2,205. Growth is 205. 205/2,000 × 100 = 10.25%.",
+      "solution": "Year one gives 2,100. Year two gives 2,205. Growth is 205. 205/2,000 × 100% = 10.25%.",
       "rubric": [
         "Year one gives 2,100",
         "Year two gives 2,205",
         "Growth is 205",
-        "205/2,000 × 100 = 10.25%"
+        "205/2,000 × 100% = 10.25%"
       ]
     },
     {
@@ -341,12 +341,12 @@
       "id": "C10",
       "marks": 4,
       "question": "A town planted 240 trees. 15% died and 24 replacements survived. How many live trees remain and what percentage of the original count is this?",
-      "solution": "36 original trees died. 204 survived. The new live count is 228. 228/240 × 100 = 95%.",
+      "solution": "36 original trees died. 204 survived. The new live count is 228. 228/240 × 100% = 95%.",
       "rubric": [
         "36 original trees died",
         "204 survived",
         "The new live count is 228",
-        "228/240 × 100 = 95%"
+        "228/240 × 100% = 95%"
       ]
     }
   ],

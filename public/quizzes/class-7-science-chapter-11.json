@@ -77,7 +77,7 @@
     },
     {
       "id": "4",
-      "question": "What happens when a beam of light hits an opaque object like a solid brick wall?",
+      "question": "What happens to direct light from a torch when an opaque brick blocks its path to a screen?",
       "options": [
         {
           "id": "A",
@@ -89,7 +89,7 @@
         },
         {
           "id": "C",
-          "text": "It is blocked, forming a dark shadow on the other side"
+          "text": "A darker region forms on the screen behind the brick."
         },
         {
           "id": "D",
@@ -127,7 +127,7 @@
     },
     {
       "id": "6",
-      "question": "What three things are absolutely needed to form a shadow?",
+      "question": "Which setup lets you see a distinct dark shadow on a wall?",
       "options": [
         {
           "id": "A",
@@ -135,7 +135,7 @@
         },
         {
           "id": "B",
-          "text": "A light source, an opaque object, and a screen (surface)"
+          "text": "A light source, an opaque object in its path and the wall as a screen"
         },
         {
           "id": "C",
@@ -148,11 +148,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Without a source, an obstruction, and a projection surface, a shadow cannot be observed."
+      "explanation": "An object blocking some light creates a shadow. Even translucent materials can cast lighter shadows."
     },
     {
       "id": "7",
-      "question": "What color is the shadow cast by a bright, vibrant red ball?",
+      "question": "A single white lamp shines on an opaque red ball in front of a white screen. What does the shadow look like?",
       "options": [
         {
           "id": "A",
@@ -173,7 +173,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "A shadow is simply an area devoid of light, so it holds no color from the object."
+      "explanation": "The ball blocks direct light from the lamp. Its surface colour does not determine the shadow’s colour."
     },
     {
       "id": "8",
@@ -223,11 +223,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Reflection is the sudden change in direction of a wavefront at an interface."
+      "explanation": "A mirror reflects light when it sends the incoming light back in a different direction."
     },
     {
       "id": "10",
-      "question": "If you look through a straight PVC pipe at a candle flame, you see it. If you bend the pipe, you can't. Why?",
+      "question": "Why does bending a tube with a dull interior block the direct view of a lamp through it?",
       "options": [
         {
           "id": "A",
@@ -235,7 +235,7 @@
         },
         {
           "id": "B",
-          "text": "Light travels only in straight lines and cannot curve through the bend"
+          "text": "The bend blocks the straight path from the lamp to the eye."
         },
         {
           "id": "C",
@@ -248,7 +248,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "This is a fundamental, easily replicable proof of the rectilinear propagation of light."
+      "explanation": "Direct light travels along straight lines through uniform air. The bent tube interrupts this path."
     },
     {
       "id": "11",
@@ -277,7 +277,7 @@
     },
     {
       "id": "12",
-      "question": "How can you make the shadow of a puppet appear larger on a wall?",
+      "question": "With a small fixed lamp and a fixed wall, how can you enlarge a puppet’s shadow?",
       "options": [
         {
           "id": "A",
@@ -302,7 +302,7 @@
     },
     {
       "id": "13",
-      "question": "What kind of image is formed on the screen of a basic pinhole camera?",
+      "question": "How will an upright arrow appear on the screen of a basic pinhole camera?",
       "options": [
         {
           "id": "A",
@@ -310,7 +310,7 @@
         },
         {
           "id": "B",
-          "text": "Inverted (upside down) and usually smaller"
+          "text": "Inverted, with the arrow pointing downwards"
         },
         {
           "id": "C",
@@ -373,7 +373,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Mirrors reverse images along the horizontal axis, making text appear backward."
+      "explanation": "When you face a mirror and raise your left hand, the image appears to raise its right hand. This apparent reversal is lateral inversion."
     },
     {
       "id": "16",
@@ -448,7 +448,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Low sun angles cast long shadows, while a noon sun casts short, concentrated shadows."
+      "explanation": "A low Sun casts long shadows. The shadow of an upright object on level ground is shortest when the Sun is highest."
     },
     {
       "id": "19",
@@ -460,7 +460,7 @@
         },
         {
           "id": "B",
-          "text": "No, an active source of light is mandatory to be blocked"
+          "text": "No, some light must be blocked to create a shadow."
         },
         {
           "id": "C",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "A shadow is a relative phenomenon; without light, everything is essentially in shadow."
+      "explanation": "Without light falling on the surrounding screen, no distinct shadow can be seen."
     },
     {
       "id": "20",
@@ -498,15 +498,15 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "A periscope bounces light twice at 45-degree angles to displace the line of sight."
+      "explanation": "Two sloping mirrors reflect light down the tube and then towards the eye. Each reflection turns the light through a right angle in a simple vertical periscope."
     },
     {
       "id": "21",
-      "question": "Why does an object form an inverted, full-color image in a pinhole camera, but cast a dark, upright shadow?",
+      "question": "How does a pinhole camera show the colours of a flower while a shadow mainly shows its outline?",
       "options": [
         {
           "id": "A",
-          "text": "A shadow is the blocking of light, while an image is formed by light rays successfully crossing through a hole"
+          "text": "The pinhole passes light from the flower. A shadow marks where the flower blocks light."
         },
         {
           "id": "B",
@@ -523,7 +523,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Shadows represent the absence of light rays, whereas the pinhole focuses intersecting light rays into a picture."
+      "explanation": "Light from different points on the flower passes through the hole to different points on the screen. The paths cross, producing an inverted image."
     },
     {
       "id": "22",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Virtual images are optical illusions created by the brain tracing diverging rays backward."
+      "explanation": "Reflected rays reaching the eye seem to come from behind the mirror. They do not actually converge there."
     },
     {
       "id": "25",
@@ -652,11 +652,11 @@
     },
     {
       "id": "27",
-      "question": "Why do modern LED lamps represent a significant technological evolution in artificial light sources?",
+      "question": "Why can an LED lamp use less electricity than a filament lamp of similar brightness?",
       "options": [
         {
           "id": "A",
-          "text": "They are highly efficient luminous objects that convert less energy to heat, provide bright light, and last longer, making them eco-friendly"
+          "text": "It converts a larger share of the electrical energy into visible light."
         },
         {
           "id": "B",
@@ -673,7 +673,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "LEDs represent a leap in solid-state lighting, vastly reducing global power consumption."
+      "explanation": "For the same light output, less energy is wasted as heat. LED lamps still need proper disposal or recycling."
     },
     {
       "id": "28",
@@ -702,32 +702,32 @@
     },
     {
       "id": "29",
-      "question": "You shine a blue light on a white cube, a green light on a red cube, and a white light on a black cube. What is the fundamental color of all three shadows cast on a white screen?",
+      "question": "A red lamp and a blue lamp both illuminate a white screen in a dark room. What colour appears where a ball blocks only the blue light?",
       "options": [
         {
           "id": "A",
-          "text": "Blue, Green, White"
+          "text": "Blue"
         },
         {
           "id": "B",
-          "text": "Black/Dark grey"
+          "text": "Red"
         },
         {
           "id": "C",
-          "text": "White, Red, Black"
+          "text": "Black"
         },
         {
           "id": "D",
-          "text": "Rainbow"
+          "text": "White"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "A shadow is defined solely by the absence of light; neither the object's pigment nor the light's wavelength tints the shadow."
+      "explanation": "The red light still reaches that part of the screen. A shadow from one lamp can be lit by another lamp."
     },
     {
       "id": "30",
-      "question": "How do non-luminous celestial bodies like Venus often outshine distant stars in the night sky?",
+      "question": "Why can Venus appear brighter than distant stars even though it produces no visible light of its own?",
       "options": [
         {
           "id": "A",
@@ -735,7 +735,7 @@
         },
         {
           "id": "B",
-          "text": "They are significantly closer to Earth and their atmospheres are highly reflective, efficiently bouncing sunlight to our eyes"
+          "text": "It is much closer to Earth and its clouds reflect sunlight well."
         },
         {
           "id": "C",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Proximity and high albedo (reflectivity) allow planets to appear incredibly bright despite generating no light."
+      "explanation": "A bright point need not be a star. Venus reflects a large share of the sunlight reaching its clouds."
     }
   ]
 }

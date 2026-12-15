@@ -2,7 +2,7 @@
   "questions": [
     {
       "id": "1",
-      "question": "What is the very first step in thinking like a scientist?",
+      "question": "Which habit helps you begin a scientific investigation?",
       "options": [
         {
           "id": "A",
@@ -23,7 +23,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Curiosity and asking \"why\" or \"how\" form the absolute foundation of scientific thinking."
+      "explanation": "A question about something you notice can lead to an investigation."
     },
     {
       "id": "2",
@@ -156,11 +156,11 @@
       "options": [
         {
           "id": "A",
-          "text": "A tree growing"
+          "text": "A sapling growing into a tree"
         },
         {
           "id": "B",
-          "text": "A baby growing"
+          "text": "A baby growing ten centimetres"
         },
         {
           "id": "C",
@@ -168,7 +168,7 @@
         },
         {
           "id": "D",
-          "text": "Rusting of an iron gate"
+          "text": "An iron gate rusting through"
         }
       ],
       "difficulty": "Easy",
@@ -177,23 +177,23 @@
     },
     {
       "id": "8",
-      "question": "What kind of change is the ripening of a mango?",
+      "question": "Can a ripe mango be changed back into the original unripe fruit?",
       "options": [
         {
           "id": "A",
-          "text": "Reversible"
+          "text": "Yes, by cooling it."
         },
         {
           "id": "B",
-          "text": "Physical"
+          "text": "Yes, by washing it."
         },
         {
           "id": "C",
-          "text": "Irreversible"
+          "text": "No, ripening is irreversible."
         },
         {
           "id": "D",
-          "text": "Quick"
+          "text": "Yes, by peeling it."
         }
       ],
       "difficulty": "Easy",
@@ -327,7 +327,7 @@
     },
     {
       "id": "14",
-      "question": "What happens when we wash a turmeric (haldi) stain on clothes with soap?",
+      "question": "What colour does a yellow turmeric stain turn when basic soap solution is applied?",
       "options": [
         {
           "id": "A",
@@ -348,11 +348,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The stain changes color because soap acts on the turmeric, serving as a gateway to studying chemical properties."
+      "explanation": "Turmeric acts as a natural indicator. It changes from yellow to red in a basic solution."
     },
     {
       "id": "15",
-      "question": "Which of these is an example of an irreversible change?",
+      "question": "Which change produces new substances and cannot be reversed simply by cooling or unfolding?",
       "options": [
         {
           "id": "A",
@@ -406,19 +406,19 @@
       "options": [
         {
           "id": "A",
-          "text": "The glass breaks"
+          "text": "The plastic case uses up the current."
         },
         {
           "id": "B",
-          "text": "The chemicals needed to supply current are used up."
+          "text": "Chemical changes reduce its ability to supply current."
         },
         {
           "id": "C",
-          "text": "They get too cold"
+          "text": "The wires store all the charge."
         },
         {
           "id": "D",
-          "text": "The switch gets tired"
+          "text": "The lamp stores the electricity."
         }
       ],
       "difficulty": "Medium",
@@ -427,15 +427,15 @@
     },
     {
       "id": "18",
-      "question": "Which of these materials allows electric current to pass through it?",
+      "question": "Which sample would conduct well enough to light a small lamp in a working cell circuit?",
       "options": [
         {
           "id": "A",
-          "text": "Wood"
+          "text": "Dry wood"
         },
         {
           "id": "B",
-          "text": "Rubber"
+          "text": "Plain rubber"
         },
         {
           "id": "C",
@@ -443,7 +443,7 @@
         },
         {
           "id": "D",
-          "text": "Plastic"
+          "text": "Ordinary plastic"
         }
       ],
       "difficulty": "Medium",
@@ -452,7 +452,7 @@
     },
     {
       "id": "19",
-      "question": "What is the main difference between melting ice and cooking food?",
+      "question": "How does melting ice differ from cooking an egg?",
       "options": [
         {
           "id": "A",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Thermal changes can be physical and reversible (melting) or chemical and irreversible (cooking)."
+      "explanation": "Water can be frozen back into ice. Cooling a cooked egg cannot restore the raw egg."
     },
     {
       "id": "20",
@@ -552,28 +552,28 @@
     },
     {
       "id": "23",
-      "question": "How does understanding the concept of heat help us in everyday life?",
+      "question": "Which two changes can both involve water gaining heat?",
       "options": [
         {
           "id": "A",
-          "text": "It helps us fly"
+          "text": "Water freezing and water vapour condensing"
         },
         {
           "id": "B",
-          "text": "It explains evaporation, cooking, and climate change"
+          "text": "Ice melting and water evaporating"
         },
         {
           "id": "C",
-          "text": "It tells us the time"
+          "text": "Ice melting and water freezing"
         },
         {
           "id": "D",
-          "text": "It helps us sleep"
+          "text": "Water evaporating and water vapour condensing"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Thermal science explains energy flow and how substances react to temperature changes."
+      "explanation": "An ice cube absorbs heat as it melts. Water at the sea surface also takes in energy as it evaporates."
     },
     {
       "id": "24",
@@ -602,28 +602,28 @@
     },
     {
       "id": "25",
-      "question": "Why are properties of materials (like conductivity or malleability) important to study?",
+      "question": "Which property makes copper suitable for the part of a wire that carries current?",
       "options": [
         {
           "id": "A",
-          "text": "To know their color"
+          "text": "Colour"
         },
         {
           "id": "B",
-          "text": "To understand why they behave the way they do in daily life"
+          "text": "Electrical conductivity"
         },
         {
           "id": "C",
-          "text": "To sell them"
+          "text": "Shininess"
         },
         {
           "id": "D",
-          "text": "To break them"
+          "text": "Hardness"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Analyzing properties allows us to comprehend and utilize common occurrences and tools."
+      "explanation": "Copper lets current pass through the wire in a closed circuit."
     },
     {
       "id": "26",
@@ -648,32 +648,32 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Science is perpetual because every answered question generates new inquiries."
+      "explanation": "An experiment can answer one question while suggesting several more."
     },
     {
       "id": "27",
-      "question": "A student playfully asks, \"Why did the cat need braces?\" What does this specific exercise encourage?",
+      "question": "In Activity 1.1 the given answer is “Because the cat’s teeth were crooked.” What are you asked to do?",
       "options": [
         {
           "id": "A",
-          "text": "Veterinary science"
+          "text": "Copy the answer exactly."
         },
         {
           "id": "B",
-          "text": "Creative thinking, imagination, and questioning skills"
+          "text": "Invent a question that could lead to the answer."
         },
         {
           "id": "C",
-          "text": "Dental hygiene"
+          "text": "Find a single compulsory question."
         },
         {
           "id": "D",
-          "text": "Pet care"
+          "text": "Measure the cat’s teeth."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The curriculum actively promotes unconstrained imagination to build a questioning mindset."
+      "explanation": "You could ask why a cartoon cat needed braces. Other imaginative questions can fit too."
     },
     {
       "id": "28",

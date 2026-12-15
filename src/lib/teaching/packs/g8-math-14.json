@@ -103,9 +103,9 @@
       "id": "A09",
       "marks": 2,
       "question": "Two triangles share a base and have equal perpendicular heights. Compare their areas.",
-      "solution": "Both use the same base times height. Their areas are equal.",
+      "solution": "Each area is half the common base times the equal height. Their areas are equal.",
       "rubric": [
-        "Both use the same base times height",
+        "Each area is half the common base times the equal height",
         "Their areas are equal"
       ]
     },
@@ -328,7 +328,7 @@
     {
       "id": "C09",
       "marks": 4,
-      "question": "A field measures 0.03 km². A rectangular pond is 80 m by 50 m. Find the remaining area in m² and km².",
+      "question": "A field measures 0.03 km². A rectangular pond entirely inside the field measures 80 m by 50 m. Find the remaining area in m² and km².",
       "solution": "Field area is 30,000 m². Pond area is 4,000 m². Remaining area is 26,000 m². This is 0.026 km².",
       "rubric": [
         "Field area is 30,000 m²",

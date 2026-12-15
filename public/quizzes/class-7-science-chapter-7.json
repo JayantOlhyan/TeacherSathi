@@ -27,7 +27,7 @@
     },
     {
       "id": "2",
-      "question": "Which specific instrument is required to accurately measure human body temperature?",
+      "question": "Which thermometer is designed for measuring human body temperature?",
       "options": [
         {
           "id": "A",
@@ -48,7 +48,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Clinical thermometers are calibrated specifically for the narrow range of human body heat."
+      "explanation": "A clinical thermometer is designed for the range of temperatures expected in the human body."
     },
     {
       "id": "3",
@@ -73,7 +73,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Conduction is the transfer of kinetic energy between adjacent atoms in a solid."
+      "explanation": "Conduction transfers energy along a metal spoon from hotter to cooler regions without the metal flowing from end to end."
     },
     {
       "id": "4",
@@ -110,7 +110,7 @@
         },
         {
           "id": "B",
-          "text": "Because they are poor conductors (insulators) and prevent the user from getting burned"
+          "text": "Suitable plastic and wood conduct heat poorly."
         },
         {
           "id": "C",
@@ -123,7 +123,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Insulators block the conduction of heat from the hot pan to the hand."
+      "explanation": "The handle slows the transfer of heat towards the hand. It can still get hot."
     },
     {
       "id": "6",
@@ -210,7 +210,7 @@
         },
         {
           "id": "B",
-          "text": "Wool acts as an insulator, trapping body heat and preventing it from escaping"
+          "text": "Wool traps air and slows heat loss from the body."
         },
         {
           "id": "C",
@@ -248,11 +248,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Heat transfer is the foundational concept of thermodynamics explored here."
+      "explanation": "For example, a cool spoon placed in warm soup gains energy from the soup."
     },
     {
       "id": "11",
-      "question": "How does heat transfer primarily occur in fluids (liquids and gases)?",
+      "question": "Which process carries heat by the movement of liquid or gas from one place to another?",
       "options": [
         {
           "id": "A",
@@ -273,7 +273,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Convection involves the actual bulk movement of heated particles transferring energy."
+      "explanation": "In convection, moving liquid or gas carries energy. Fluids can also transfer heat by conduction."
     },
     {
       "id": "12",
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "A",
-          "text": "At noon"
+          "text": "Only at noon"
         },
         {
           "id": "B",
@@ -339,41 +339,41 @@
         },
         {
           "id": "C",
-          "text": "In the morning"
+          "text": "Only when land is hotter than the sea"
         },
         {
           "id": "D",
-          "text": "During rain"
+          "text": "Only during rain"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "At night, the land cools faster than the sea, reversing the thermal gradient."
+      "explanation": "Land cools more quickly at night. Cooler air near the ground can move from land towards the warmer sea."
     },
     {
       "id": "15",
-      "question": "If you place a candle under a test tube of water, heating only the bottom, why does a thermometer at the top show a rapid temperature increase?",
+      "question": "In a teacher demonstration, room-temperature water is warmed from below. Why does a coloured streak near the heater rise?",
       "options": [
         {
           "id": "A",
-          "text": "Water is a good conductor"
+          "text": "Warm water becomes denser."
         },
         {
           "id": "B",
-          "text": "Hot water rises due to convection, rapidly carrying heat to the top"
+          "text": "Warmer water expands, becomes less dense and rises."
         },
         {
           "id": "C",
-          "text": "Radiation heats the glass"
+          "text": "Water cannot move while being heated."
         },
         {
           "id": "D",
-          "text": "The thermometer is broken"
+          "text": "The colour creates heat."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Convection currents physically move the heated water molecules to the upper regions."
+      "explanation": "The rising water carries the colour with it. Cooler water moves down to take its place."
     },
     {
       "id": "16",
@@ -423,36 +423,36 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The Second Law of Thermodynamics dictates heat flows from hot to cold."
+      "explanation": "The air and table are warmer than the ice. As the ice takes in heat at its melting point, it changes into liquid water."
     },
     {
       "id": "18",
-      "question": "Why are hollow bricks frequently used in building houses in regions with extreme climates?",
+      "question": "In the textbook comparison, which material lets water seep through fastest?",
       "options": [
         {
           "id": "A",
-          "text": "They are cheaper to make"
+          "text": "Clay"
         },
         {
           "id": "B",
-          "text": "They trap air, which is a poor conductor of heat, providing excellent building insulation"
+          "text": "Gravel"
         },
         {
           "id": "C",
-          "text": "They let wind pass through"
+          "text": "Sand"
         },
         {
           "id": "D",
-          "text": "They look better"
+          "text": "All three at the same rate"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The trapped air severely restricts conductive heat transfer through the walls."
+      "explanation": "The open spaces between gravel pieces let water pass more easily than the smaller spaces in sand or clay."
     },
     {
       "id": "19",
-      "question": "In the process of conduction, do the actual particles of the solid move from one end to the other?",
+      "question": "Does conduction along a solid strip require the solid itself to flow from one end to the other?",
       "options": [
         {
           "id": "A",
@@ -460,7 +460,7 @@
         },
         {
           "id": "B",
-          "text": "No, they remain fixed in a lattice and only vibrate, passing kinetic energy to neighbors"
+          "text": "No, energy passes along the strip while the material stays in place."
         },
         {
           "id": "C",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Conduction does not involve bulk movement; it relies on localized atomic vibrations."
+      "explanation": "Particles in the solid can vibrate around their positions. Heat can spread without the solid flowing like a liquid."
     },
     {
       "id": "20",
@@ -506,11 +506,11 @@
       "options": [
         {
           "id": "A",
-          "text": "It occurs in fluids (liquids and gases)"
+          "text": "It can occur in gases."
         },
         {
           "id": "B",
-          "text": "It involves the actual movement of particles"
+          "text": "It involves movement of fluid."
         },
         {
           "id": "C",
@@ -518,16 +518,16 @@
         },
         {
           "id": "D",
-          "text": "Warm fluids rise"
+          "text": "It occurs in water heated from below."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The vacuum of space lacks particles, making convection impossible; solar heat relies entirely on radiation."
+      "explanation": "Solar energy reaches Earth mainly by radiation. Convection requires moving material such as air or water."
     },
     {
       "id": "22",
-      "question": "Large water bodies prevent extreme temperatures in nearby coastal areas. What is the fundamental physical reason?",
+      "question": "Why can a large body of water moderate nearby coastal temperatures?",
       "options": [
         {
           "id": "A",
@@ -535,7 +535,7 @@
         },
         {
           "id": "B",
-          "text": "Water has a high heat capacity, heating up and cooling down much slower than land, creating moderating convection breezes"
+          "text": "Water usually warms and cools more slowly than nearby land."
         },
         {
           "id": "C",
@@ -548,7 +548,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Water's thermal inertia dampens extreme temperature swings, driving coastal breezes."
+      "explanation": "Water temperatures change more slowly during the day and night. Moving air can carry this moderating influence to the coast."
     },
     {
       "id": "23",
@@ -577,7 +577,7 @@
     },
     {
       "id": "24",
-      "question": "You drop pins fixed with wax along a metal strip, and heat one end. Why do the pins fall one by one in a specific sequence?",
+      "question": "In Activity 7.1, why do pins attached with wax fall in order when a teacher heats one end of the metal strip?",
       "options": [
         {
           "id": "A",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "This visually demonstrates the gradual propagation of kinetic energy through a solid."
+      "explanation": "The wax nearest the heated end melts first. As heat spreads along the strip by conduction, more pins fall."
     },
     {
       "id": "25",
@@ -627,7 +627,7 @@
     },
     {
       "id": "26",
-      "question": "What specific thermodynamic role does the Sun play in the global water cycle?",
+      "question": "How does the Sun help drive the water cycle?",
       "options": [
         {
           "id": "A",
@@ -639,7 +639,7 @@
         },
         {
           "id": "C",
-          "text": "Its radiant heat provides the vast energy required for evaporation, driving the entire cycle"
+          "text": "It supplies energy for water to evaporate."
         },
         {
           "id": "D",
@@ -648,11 +648,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Solar radiation is the primary thermal engine powering the hydrological cycle."
+      "explanation": "Solar energy helps water evaporate from oceans, lakes and wet ground."
     },
     {
       "id": "27",
-      "question": "Why would a house strategically designed with windows facing the sea be cooler during a hot summer day?",
+      "question": "Why can opening windows facing the sea cool a coastal home on a hot day?",
       "options": [
         {
           "id": "A",
@@ -673,7 +673,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Exploiting natural convection currents (sea breezes) provides passive cooling."
+      "explanation": "Air moving in from over the cooler sea can carry heat away as it flows through the house."
     },
     {
       "id": "28",
@@ -714,7 +714,7 @@
         },
         {
           "id": "C",
-          "text": "Copper is an excellent conductor; Bakelite is a superior insulator"
+          "text": "Copper conducts heat well and Bakelite conducts heat poorly."
         },
         {
           "id": "D",
@@ -723,7 +723,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "This combination optimizes heat transfer to the food while ensuring user safety."
+      "explanation": "The base transfers heat to the food. The insulating handle slows heat transfer to the hand."
     },
     {
       "id": "30",

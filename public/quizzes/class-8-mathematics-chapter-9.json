@@ -2,7 +2,7 @@
   "questions": [
     {
       "id": "1",
-      "question": "The widely utilized theorem $a^2 + b^2 = c^2$ applies exclusively to which specific type of geometric triangle?",
+      "question": "If a triangle has side lengths a, b and c with a² + b² = c², which description must apply?",
       "options": [
         {
           "id": "A",
@@ -27,7 +27,7 @@
     },
     {
       "id": "2",
-      "question": "Within the theorem formula $a^2 + b^2 = c^2$, what does the variable 'c' invariably represent?",
+      "question": "In the formula a² + b² = c² for a right triangle, which side has length c?",
       "options": [
         {
           "id": "A",
@@ -52,7 +52,7 @@
     },
     {
       "id": "3",
-      "question": "Geometrically, the hypotenuse is unequivocally the ________ side of a right triangle.",
+      "question": "Compared with the other sides of a right triangle, the hypotenuse is the:",
       "options": [
         {
           "id": "A",
@@ -77,7 +77,7 @@
     },
     {
       "id": "4",
-      "question": "The ancient Indian mathematician historically credited with stating this specific theorem well before Pythagoras is:",
+      "question": "Whose Śulba-Sūtra does the chapter cite for the relation between the sides of a right triangle?",
       "options": [
         {
           "id": "A",
@@ -148,11 +148,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "Using the theorem: $3^2 + 4^2 = 9 + 16 = 25$. $\\sqrt{25} = 5$."
+      "explanation": "The hypotenuse squared is 3² + 4² = 9 + 16 = 25. Its length is √25 = 5."
     },
     {
       "id": "7",
-      "question": "Evaluate the basic arithmetic expression $3^2 + 4^2$.",
+      "question": "What is the value of 3² + 4²?",
       "options": [
         {
           "id": "A",
@@ -173,15 +173,15 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "$3^2 + 4^2 = 9 + 16 = 25$."
+      "explanation": "3² + 4² = 9 + 16 = 25."
     },
     {
       "id": "8",
-      "question": "What shape is constructed on the diagonal of a square to get a figure with twice the original area?",
+      "question": "Which figure, built with the diagonal of a given square as one side, has twice the area of the given square?",
       "options": [
         {
           "id": "A",
-          "text": "A semicircle"
+          "text": "A regular hexagon"
         },
         {
           "id": "B",
@@ -202,7 +202,7 @@
     },
     {
       "id": "9",
-      "question": "Doubling the strict side length of any square makes its total internal area how many times larger?",
+      "question": "If the side length of a square doubles, by what factor does its area change?",
       "options": [
         {
           "id": "A",
@@ -223,11 +223,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Area $= s^2$. If side is $2s$, Area $= (2s)^2 = 4s^2$, which is 4 times larger."
+      "explanation": "A square of side s has area s². A square of side 2s has area (2s)² = 4s², four times the original area."
     },
     {
       "id": "10",
-      "question": "The side positioned directly opposite the 90-degree right angle is officially called the:",
+      "question": "What is the special name for the side opposite a right angle in a triangle?",
       "options": [
         {
           "id": "A",
@@ -239,7 +239,7 @@
         },
         {
           "id": "C",
-          "text": "Opposite"
+          "text": "Median"
         },
         {
           "id": "D",
@@ -252,7 +252,7 @@
     },
     {
       "id": "11",
-      "question": "If a defined right triangle features shorter sides of exactly 5 cm and 12 cm, what is the length of its hypotenuse?",
+      "question": "A right triangle has legs of lengths 5 cm and 12 cm. How long is the hypotenuse?",
       "options": [
         {
           "id": "A",
@@ -273,7 +273,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "$5^2 + 12^2 = 25 + 144 = 169$. $\\sqrt{169} = 13$."
+      "explanation": "The hypotenuse squared is 5² + 12² = 25 + 144 = 169. Its length is √169 = 13 cm."
     },
     {
       "id": "12",
@@ -298,11 +298,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "$15^2 - 9^2 = 225 - 81 = 144$. $\\sqrt{144} = 12$."
+      "explanation": "The missing leg has squared length 15² − 9² = 225 − 81 = 144. Its length is √144 = 12 cm."
     },
     {
       "id": "13",
-      "question": "How did the mathematician Baudhayana explicitly instruct one to construct a square possessing double the area of a given square?",
+      "question": "How did Baudhāyana construct a square with twice the area of a given square?",
       "options": [
         {
           "id": "A",
@@ -352,7 +352,7 @@
     },
     {
       "id": "15",
-      "question": "The exact length of the hypotenuse of an isosceles right triangle featuring a small side length of 'a' is:",
+      "question": "An isosceles right triangle has two equal legs of length a. What is its hypotenuse?",
       "options": [
         {
           "id": "A",
@@ -373,11 +373,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Using theorem: $a^2 + a^2 = 2a^2$. Hypotenuse = $\\sqrt{2a^2} = a\\sqrt{2}$."
+      "explanation": "The hypotenuse squared is a² + a² = 2a². Since a is positive, the hypotenuse is a√2."
     },
     {
       "id": "16",
-      "question": "If a specific isosceles right triangle possesses a hypotenuse measuring 6√2 cm, what are the precise lengths of its other two identical sides?",
+      "question": "An isosceles right triangle has hypotenuse 6√2 cm. How long is each leg?",
       "options": [
         {
           "id": "A",
@@ -398,11 +398,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Since hypotenuse is $a\\sqrt{2}$, if it is $6\\sqrt{2}$, then $a = 6$ cm."
+      "explanation": "If each leg measures a cm, the hypotenuse measures a√2 cm. Thus a√2 = 6√2, giving a = 6."
     },
     {
       "id": "17",
-      "question": "A physical ladder rests against a vertical wall. The ladder itself is 10 m long and its foot sits 6 m from the wall's base. How high up the wall does the ladder reach?",
+      "question": "A 10 m ladder leans against a vertical wall. Its foot is 6 m from the wall on level ground. How high up the wall does it reach?",
       "options": [
         {
           "id": "A",
@@ -423,11 +423,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "$10^2 - 6^2 = 100 - 36 = 64$. $\\sqrt{64} = 8$ m."
+      "explanation": "The height squared is 10² − 6² = 100 − 36 = 64. The height is √64 = 8 m."
     },
     {
       "id": "18",
-      "question": "Mathematically verify if the set (8, 15, 17) constitutes a valid Baudhayana triple.",
+      "question": "Is (8, 15, 17) a Baudhāyana triple?",
       "options": [
         {
           "id": "A",
@@ -448,11 +448,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "$8^2 + 15^2 = 64 + 225 = 289$. $17^2 = 289$."
+      "explanation": "8² + 15² = 64 + 225 = 289 = 17²."
     },
     {
       "id": "19",
-      "question": "Calculate the precise diagonal measurement of a square featuring a side length of 5 cm.",
+      "question": "What is the exact length of a diagonal of a square of side 5 cm?",
       "options": [
         {
           "id": "A",
@@ -473,11 +473,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Diagonal of square = $side \\times \\sqrt{2} = 5\\sqrt{2}$."
+      "explanation": "The diagonal has squared length 5² + 5² = 50. Its length is √50 = 5√2 cm."
     },
     {
       "id": "20",
-      "question": "In standard geometric definitions, the diagonals of a rhombus bisect each other at what specific angle?",
+      "question": "At what angle do the diagonals of a rhombus meet?",
       "options": [
         {
           "id": "A",
@@ -502,7 +502,7 @@
     },
     {
       "id": "21",
-      "question": "Deduce the exact side length of a rhombus whose two internal diagonals measure 16 cm and 12 cm respectively.",
+      "question": "A rhombus has diagonals of lengths 16 cm and 12 cm. How long is each side?",
       "options": [
         {
           "id": "A",
@@ -523,7 +523,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Diagonals bisect at 90°, forming right triangles with legs 8 cm and 6 cm. Side = $\\sqrt{8^2 + 6^2} = \\sqrt{64+36} = \\sqrt{100} = 10$ cm."
+      "explanation": "The diagonals bisect each other at right angles. Their half-lengths are 8 cm and 6 cm, so the side measures √(8² + 6²) = √100 = 10 cm."
     },
     {
       "id": "22",
@@ -552,7 +552,7 @@
     },
     {
       "id": "23",
-      "question": "Based on Bhaskaracharya's classical lotus problem: A 13-unit rigid stem protrudes exactly 5 units above the water line. Wind blows it such that the tip just touches the water's surface. What is the calculated depth of the water?",
+      "question": "A straight lotus stem rooted in the lake bed rises vertically 2 units above the water. When it tilts, its tip touches the surface 6 units horizontally from its original position. How deep is the water at the root?",
       "options": [
         {
           "id": "A",
@@ -573,7 +573,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Total length = 13. Let depth = x. $x + 5 = 13 \\implies x = 8$. (This evaluates depth based on problem statement logic provided)."
+      "explanation": "For depth d the stem length is d + 2. The tilted stem is the hypotenuse, so d² + 6² = (d + 2)². Cancelling d² gives 36 = 4d + 4, hence d = 8 units."
     },
     {
       "id": "24",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Using a right triangle with hypotenuse 13 (stem length) and depth 8. Lateral distance $d^2 + 8^2 = 13^2 \\implies d^2 = 169 - 64 = 105$. $d = \\sqrt{105}$."
+      "explanation": "The stem is the hypotenuse. The horizontal distance d satisfies d² + 8² = 13², so d² = 169 − 64 = 105. Hence d = √105 units."
     },
     {
       "id": "25",
@@ -648,11 +648,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Yes, $(ka)^2 + (kb)^2 = k^2a^2 + k^2b^2 = k^2(a^2 + b^2) = k^2c^2 = (kc)^2$."
+      "explanation": "Multiplying all lengths by k multiplies their squares by k². Thus (ka)² + (kb)² = k²(a² + b²) = k²c² = (kc)². All three lengths remain positive integers."
     },
     {
       "id": "27",
-      "question": "Calculating the area of a perfect equilateral triangle featuring a side length of 6 units requires first deducing its altitude. What is this exact altitude?",
+      "question": "What is the exact height of an equilateral triangle with side length 6 units?",
       "options": [
         {
           "id": "A",
@@ -673,7 +673,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Altitude bisects base into 3. Altitude $h^2 + 3^2 = 6^2 \\implies h^2 = 36 - 9 = 27$. $h = \\sqrt{27} = 3\\sqrt{3}$."
+      "explanation": "The altitude divides the base into two lengths of 3 units. Its square is 6² − 3² = 27, so its length is √27 = 3√3 units."
     },
     {
       "id": "28",
@@ -702,7 +702,7 @@
     },
     {
       "id": "29",
-      "question": "Analyzing the algebraic equation $(x+2)^2 = (x-2)^2 + x^2$, what exact numerical value does x represent if it denotes the side of a physical right triangle?",
+      "question": "The sides of a right triangle are x − 2, x and x + 2, with x > 2. If (x + 2)² = (x − 2)² + x², what is x?",
       "options": [
         {
           "id": "A",
@@ -723,11 +723,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "$x^2 + 4x + 4 = x^2 - 4x + 4 + x^2 \\implies 8x = x^2$. Since $x > 0$, $x = 8$."
+      "explanation": "Expanding gives x² + 4x + 4 = x² − 4x + 4 + x². This simplifies to 8x = x². Since x > 2, divide by x to get x = 8."
     },
     {
       "id": "30",
-      "question": "If an identified scaled mathematical triple is (16, 30, 34), what was the foundational primitive triple from which it was derived?",
+      "question": "Which primitive triple gives (16, 30, 34) when all three numbers are multiplied by the same positive integer?",
       "options": [
         {
           "id": "A",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Divide each term by their greatest common divisor (2): $16/2 = 8$, $30/2 = 15$, $34/2 = 17$."
+      "explanation": "The greatest common divisor of 16, 30 and 34 is 2. Dividing by 2 gives (8, 15, 17), which has no common factor greater than 1."
     }
   ]
 }

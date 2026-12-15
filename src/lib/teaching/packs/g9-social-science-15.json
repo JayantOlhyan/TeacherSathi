@@ -10,7 +10,7 @@
     "revision": [
       "Entrepreneurship. Organising resources to address a need under uncertainty.",
       "Customer research. Collecting evidence about potential users and needs.",
-      "Prototype. An early version made to test an idea.",
+      "Prototype. An early model of a product made to test a design before full production.",
       "Revenue. Receipts from sales before deducting costs."
     ],
     "misconception": "Do not label this case “customer research”. Students start a repair service for broken school bags. The stronger match is “entrepreneurship”. An observed problem becomes an opportunity.",
@@ -22,7 +22,7 @@
       "An observed problem becomes an opportunity."
     ],
     "exit": "An activity earns ₹500 in sales and costs ₹380 in total. Name the idea and explain its significance.",
-    "answer": "profit. The surplus is ₹120."
+    "answer": "profit. The surplus after costs is ₹500 − ₹380 = ₹120."
   },
   "questions": [
     {
@@ -69,10 +69,10 @@
       "id": "A08",
       "marks": 2,
       "question": "A student stall sells 40 bookmarks at ₹5 each. Identify the relevant idea and explain what follows from this example.",
-      "solution": "revenue. Sales revenue is ₹200.",
+      "solution": "revenue. Sales revenue before costs is 40 × ₹5 = ₹200.",
       "rubric": [
         "revenue.",
-        "Sales revenue is ₹200."
+        "Sales revenue before costs is 40 × ₹5 = ₹200."
       ]
     },
     {
@@ -89,9 +89,9 @@
       "id": "A05",
       "marks": 2,
       "question": "What does “prototype” mean in this chapter? Give an example.",
-      "solution": "An early version made to test an idea. A group tries one reusable notebook cover before producing more.",
+      "solution": "An early model of a product made to test a design before full production. A group tries one reusable notebook cover before producing more.",
       "rubric": [
-        "An early version made to test an idea.",
+        "An early model of a product made to test a design before full production.",
         "A group tries one reusable notebook cover before producing more."
       ]
     },
@@ -99,10 +99,10 @@
       "id": "A10",
       "marks": 2,
       "question": "An activity earns ₹500 in sales and costs ₹380 in total. Identify the relevant idea and explain what follows from this example.",
-      "solution": "profit. The surplus is ₹120.",
+      "solution": "profit. The surplus after costs is ₹500 − ₹380 = ₹120.",
       "rubric": [
         "profit.",
-        "The surplus is ₹120."
+        "The surplus after costs is ₹500 − ₹380 = ₹120."
       ]
     },
     {
@@ -140,17 +140,17 @@
       "id": "B07",
       "marks": 3,
       "question": "Use an example to explain “revenue”. Give its meaning, your example and one implication.",
-      "solution": "Receipts from sales before deducting costs. A student stall sells 40 bookmarks at ₹5 each. Sales revenue is ₹200.",
+      "solution": "Receipts from sales before deducting costs. A student stall sells 40 bookmarks at ₹5 each. Sales revenue before costs is 40 × ₹5 = ₹200.",
       "rubric": [
         "Receipts from sales before deducting costs.",
         "A student stall sells 40 bookmarks at ₹5 each.",
-        "Sales revenue is ₹200."
+        "Sales revenue before costs is 40 × ₹5 = ₹200."
       ]
     },
     {
       "id": "B10",
       "marks": 3,
-      "question": "A student writes “The surplus is ₹120.” Give the concept, explain it and supply a concrete case supporting this conclusion.",
+      "question": "A student writes “The surplus after costs is ₹500 − ₹380 = ₹120.” Give the concept, explain it and supply a concrete case supporting this conclusion.",
       "solution": "profit. Revenue remaining after all costs are deducted. An activity earns ₹500 in sales and costs ₹380 in total.",
       "rubric": [
         "profit.",
@@ -162,9 +162,9 @@
       "id": "B05",
       "marks": 3,
       "question": "Use an example to explain “prototype”. Give its meaning, your example and one implication.",
-      "solution": "An early version made to test an idea. A group tries one reusable notebook cover before producing more. Testing can expose flaws before larger expenditure.",
+      "solution": "An early model of a product made to test a design before full production. A group tries one reusable notebook cover before producing more. Testing can expose flaws before larger expenditure.",
       "rubric": [
-        "An early version made to test an idea.",
+        "An early model of a product made to test a design before full production.",
         "A group tries one reusable notebook cover before producing more.",
         "Testing can expose flaws before larger expenditure."
       ]
@@ -173,11 +173,11 @@
       "id": "B09",
       "marks": 3,
       "question": "Use an example to explain “profit”. Give its meaning, your example and one implication.",
-      "solution": "Revenue remaining after all costs are deducted. An activity earns ₹500 in sales and costs ₹380 in total. The surplus is ₹120.",
+      "solution": "Revenue remaining after all costs are deducted. An activity earns ₹500 in sales and costs ₹380 in total. The surplus after costs is ₹500 − ₹380 = ₹120.",
       "rubric": [
         "Revenue remaining after all costs are deducted.",
         "An activity earns ₹500 in sales and costs ₹380 in total.",
-        "The surplus is ₹120."
+        "The surplus after costs is ₹500 − ₹380 = ₹120."
       ]
     },
     {
@@ -228,10 +228,10 @@
       "id": "B06",
       "marks": 3,
       "question": "A student writes “Testing can expose flaws before larger expenditure.” Give the concept, explain it and supply a concrete case supporting this conclusion.",
-      "solution": "prototype. An early version made to test an idea. A group tries one reusable notebook cover before producing more.",
+      "solution": "prototype. An early model of a product made to test a design before full production. A group tries one reusable notebook cover before producing more.",
       "rubric": [
         "prototype.",
-        "An early version made to test an idea.",
+        "An early model of a product made to test a design before full production.",
         "A group tries one reusable notebook cover before producing more."
       ]
     },
@@ -239,12 +239,12 @@
       "id": "C04",
       "marks": 4,
       "question": "A team interviews pupils about common repair problems. A student stall sells 40 bookmarks at ₹5 each. Identify the main idea in each situation and explain one conclusion supported by each.",
-      "solution": "customer research. Feedback can change the proposed service. revenue. Sales revenue is ₹200.",
+      "solution": "customer research. Feedback can change the proposed service. revenue. Sales revenue before costs is 40 × ₹5 = ₹200.",
       "rubric": [
         "customer research.",
         "Feedback can change the proposed service.",
         "revenue.",
-        "Sales revenue is ₹200."
+        "Sales revenue before costs is 40 × ₹5 = ₹200."
       ]
     },
     {
@@ -274,13 +274,13 @@
     {
       "id": "C06",
       "marks": 4,
-      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) Testing can expose flaws before larger expenditure. (ii) The surplus is ₹120.",
-      "solution": "A group tries one reusable notebook cover before producing more. prototype. An activity earns ₹500 in sales and costs ₹380 in total. profit.",
+      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) Testing can expose flaws before larger expenditure. (ii) The surplus after costs is ₹500 − ₹380 = ₹120.",
+      "solution": "A group tries one reusable notebook cover before producing more. The concept is prototype. An early model of a product made to test a design before full production. An activity earns ₹500 in sales and costs ₹380 in total. The concept is profit. Revenue remaining after all costs are deducted.",
       "rubric": [
         "A group tries one reusable notebook cover before producing more.",
-        "prototype.",
+        "The concept is prototype. An early model of a product made to test a design before full production.",
         "An activity earns ₹500 in sales and costs ₹380 in total.",
-        "profit."
+        "The concept is profit. Revenue remaining after all costs are deducted."
       ]
     },
     {
@@ -298,23 +298,23 @@
     {
       "id": "C10",
       "marks": 4,
-      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) The surplus is ₹120. (ii) Feedback can change the proposed service.",
-      "solution": "An activity earns ₹500 in sales and costs ₹380 in total. profit. A team interviews pupils about common repair problems. customer research.",
+      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) The surplus after costs is ₹500 − ₹380 = ₹120. (ii) Feedback can change the proposed service.",
+      "solution": "An activity earns ₹500 in sales and costs ₹380 in total. The concept is profit. Revenue remaining after all costs are deducted. A team interviews pupils about common repair problems. The concept is customer research. Collecting evidence about potential users and needs.",
       "rubric": [
         "An activity earns ₹500 in sales and costs ₹380 in total.",
-        "profit.",
+        "The concept is profit. Revenue remaining after all costs are deducted.",
         "A team interviews pupils about common repair problems.",
-        "customer research."
+        "The concept is customer research. Collecting evidence about potential users and needs."
       ]
     },
     {
       "id": "C08",
       "marks": 4,
       "question": "A student stall sells 40 bookmarks at ₹5 each. Students start a repair service for broken school bags. Identify the main idea in each situation and explain one conclusion supported by each.",
-      "solution": "revenue. Sales revenue is ₹200. entrepreneurship. An observed problem becomes an opportunity.",
+      "solution": "revenue. Sales revenue before costs is 40 × ₹5 = ₹200. entrepreneurship. An observed problem becomes an opportunity.",
       "rubric": [
         "revenue.",
-        "Sales revenue is ₹200.",
+        "Sales revenue before costs is 40 × ₹5 = ₹200.",
         "entrepreneurship.",
         "An observed problem becomes an opportunity."
       ]
@@ -323,11 +323,11 @@
       "id": "C03",
       "marks": 4,
       "question": "Distinguish “customer research” from “prototype”. Explain each through a concrete example.",
-      "solution": "Collecting evidence about potential users and needs. A team interviews pupils about common repair problems. An early version made to test an idea. A group tries one reusable notebook cover before producing more.",
+      "solution": "Collecting evidence about potential users and needs. A team interviews pupils about common repair problems. An early model of a product made to test a design before full production. A group tries one reusable notebook cover before producing more.",
       "rubric": [
         "Collecting evidence about potential users and needs.",
         "A team interviews pupils about common repair problems.",
-        "An early version made to test an idea.",
+        "An early model of a product made to test a design before full production.",
         "A group tries one reusable notebook cover before producing more."
       ]
     },
@@ -335,9 +335,9 @@
       "id": "C05",
       "marks": 4,
       "question": "Distinguish “prototype” from “revenue”. Explain each through a concrete example.",
-      "solution": "An early version made to test an idea. A group tries one reusable notebook cover before producing more. Receipts from sales before deducting costs. A student stall sells 40 bookmarks at ₹5 each.",
+      "solution": "An early model of a product made to test a design before full production. A group tries one reusable notebook cover before producing more. Receipts from sales before deducting costs. A student stall sells 40 bookmarks at ₹5 each.",
       "rubric": [
-        "An early version made to test an idea.",
+        "An early model of a product made to test a design before full production.",
         "A group tries one reusable notebook cover before producing more.",
         "Receipts from sales before deducting costs.",
         "A student stall sells 40 bookmarks at ₹5 each."
@@ -347,12 +347,12 @@
       "id": "C02",
       "marks": 4,
       "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) An observed problem becomes an opportunity. (ii) Testing can expose flaws before larger expenditure.",
-      "solution": "Students start a repair service for broken school bags. entrepreneurship. A group tries one reusable notebook cover before producing more. prototype.",
+      "solution": "Students start a repair service for broken school bags. The concept is entrepreneurship. Organising resources to address a need under uncertainty. A group tries one reusable notebook cover before producing more. The concept is prototype. An early model of a product made to test a design before full production.",
       "rubric": [
         "Students start a repair service for broken school bags.",
-        "entrepreneurship.",
+        "The concept is entrepreneurship. Organising resources to address a need under uncertainty.",
         "A group tries one reusable notebook cover before producing more.",
-        "prototype."
+        "The concept is prototype. An early model of a product made to test a design before full production."
       ]
     }
   ]

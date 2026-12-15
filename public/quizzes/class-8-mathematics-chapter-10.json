@@ -23,7 +23,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Inverse proportion means as one goes up, the other goes down proportionately."
+      "explanation": "Their product stays fixed. Multiplying the first quantity by a factor greater than one divides the second by that factor."
     },
     {
       "id": "2",
@@ -77,7 +77,7 @@
     },
     {
       "id": "4",
-      "question": "The foundational algebraic equation for inverse proportion is commonly expressed as:",
+      "question": "Which equation represents inverse proportion between positive quantities x and y, with k a positive constant?",
       "options": [
         {
           "id": "A",
@@ -98,7 +98,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "For inverse proportions, the product of the two variables remains constant: $x \\times y = k$."
+      "explanation": "For inverse proportions, the product of the two variables remains constant: x × y = k."
     },
     {
       "id": "5",
@@ -123,7 +123,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Inverse proportion: $(20)(4) = 80$ worker-days. For 10 workers, $80 / 10 = 8$ days."
+      "explanation": "Inverse proportion: (20)(4) = 80 worker-days. For 10 workers, 80 / 10 = 8 days."
     },
     {
       "id": "6",
@@ -173,7 +173,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Total parts $= 1 + 3 + 5 = 9$."
+      "explanation": "Total parts = 1 + 3 + 5 = 9."
     },
     {
       "id": "8",
@@ -198,11 +198,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "$90 / 360 = 1/4$."
+      "explanation": "90 / 360 = 1/4."
     },
     {
       "id": "9",
-      "question": "Which of the following real-world relationships is definitively inversely proportional?",
+      "question": "Which pair of quantities varies in inverse proportion under the conditions given?",
       "options": [
         {
           "id": "A",
@@ -210,7 +210,7 @@
         },
         {
           "id": "B",
-          "text": "Speed of a vehicle and time taken for a fixed trip"
+          "text": "Average speed and travel time for a fixed distance"
         },
         {
           "id": "C",
@@ -223,11 +223,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Higher speed means less time taken for the same fixed distance."
+      "explanation": "For a fixed trip, average speed times travel time equals the fixed distance. Doubling the average speed halves the travel time."
     },
     {
       "id": "10",
-      "question": "In a multi-term mathematical ratio such as a:b:c, is it permissible for the terms to be scaled simultaneously by the exact same numerical factor?",
+      "question": "If all terms of a ratio a : b : c are multiplied by the same positive factor, is the new ratio equivalent to the original?",
       "options": [
         {
           "id": "A",
@@ -273,11 +273,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "$2.5 \\text{ cm} \\times 6,000,000 = 15,000,000 \\text{ cm} = 150,000 \\text{ m} = 150 \\text{ km}$."
+      "explanation": "2.5  cm × 6,000,000 = 15,000,000  cm = 150,000  m = 150  km."
     },
     {
       "id": "12",
-      "question": "Exactly 110 units of construction concrete are mixed in the precise ratio of 1:1.5:3. How much gravel (representing the 3 parts) is required?",
+      "question": "A concrete mix contains cement, sand and gravel in the mass ratio 1 : 1.5 : 3. For 110 kg of this dry mix, how many kilograms of gravel are needed?",
       "options": [
         {
           "id": "A",
@@ -298,11 +298,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Total parts $= 1 + 1.5 + 3 = 5.5$. Value of 1 part $= 110 / 5.5 = 20$. Gravel $= 3 \\times 20 = 60$ units."
+      "explanation": "There are 1 + 1.5 + 3 = 5.5 parts. Each part has mass 110 ÷ 5.5 = 20 kg. The gravel has mass 3 × 20 = 60 kg."
     },
     {
       "id": "13",
-      "question": "I possess 100 coins structured in the ratio ₹10 : ₹5 : ₹2 : ₹1 = 4:3:2:1. How many specific ₹10 coins do I hold?",
+      "question": "A collection has 100 coins. The numbers of ₹10, ₹5, ₹2 and ₹1 coins are in the ratio 4 : 3 : 2 : 1. How many ₹10 coins are there?",
       "options": [
         {
           "id": "A",
@@ -323,7 +323,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "D",
-      "explanation": "Total ratio parts $= 4 + 3 + 2 + 1 = 10$. Value of 1 part $= 100 / 10 = 10$. ₹10 coins (4 parts) $= 4 \\times 10 = 40$."
+      "explanation": "Total ratio parts = 4 + 3 + 2 + 1 = 10. Value of 1 part = 100 / 10 = 10. ₹10 coins (4 parts) = 4 × 10 = 40."
     },
     {
       "id": "14",
@@ -348,11 +348,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "Total $= 360$. Summer angle $= (90 / 360) \\times 360 = 90°$."
+      "explanation": "Total = 360. Summer angle = (90 / 360) × 360 = 90°."
     },
     {
       "id": "15",
-      "question": "A group of 80 students possesses enough food for 15 days. If 20 additional students join the group, how many days will the identical food supply last?",
+      "question": "Food for 80 students would last 15 days. If 20 more students join before any food is used, how long will it last with the same daily portion per student?",
       "options": [
         {
           "id": "A",
@@ -373,7 +373,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Total food $= 80 \\times 15 = 1200$ portions. For 100 students, $1200 / 100 = 12$ days."
+      "explanation": "Total food = 80 × 15 = 1200 portions. For 100 students, 1200 / 100 = 12 days."
     },
     {
       "id": "16",
@@ -398,7 +398,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "Inverse proportion: $2 \\times 18 = 36$ pump-hours. $36 / 4 = 9$ hours."
+      "explanation": "Inverse proportion: 2 × 18 = 36 pump-hours. 36 / 4 = 9 hours."
     },
     {
       "id": "17",
@@ -423,7 +423,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Total parts $= 1 + 3 + 5 = 9$. Sum of angles $= 180°$. One part $= 180 / 9 = 20°$. Largest $= 5 \\times 20 = 100°$."
+      "explanation": "Total parts = 1 + 3 + 5 = 9. Sum of angles = 180°. One part = 180 / 9 = 20°. Largest = 5 × 20 = 100°."
     },
     {
       "id": "18",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "$50\\% \\text{ of } 360° = 0.5 \\times 360 = 180°$."
+      "explanation": "50%  of  360° = 0.5 × 360 = 180°."
     },
     {
       "id": "20",
@@ -498,11 +498,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Combined rate $= 1 + 2/3 = 3/3 + 2/3 = 5/3$ units/hr."
+      "explanation": "Combined rate = 1 + 2/3 = 3/3 + 2/3 = 5/3 units/hr."
     },
     {
       "id": "21",
-      "question": "Is it geometrically possible to construct a valid physical triangle featuring side lengths in the precise ratio of 1:3:5?",
+      "question": "Can the side lengths of a triangle be in the ratio 1 : 3 : 5?",
       "options": [
         {
           "id": "A",
@@ -523,7 +523,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Triangle inequality theorem states sum of two shorter sides must be strictly greater than third side. $1+3$ is not greater than $5$."
+      "explanation": "Triangle inequality theorem states sum of two shorter sides must be strictly greater than third side. 1+3 is not greater than 5."
     },
     {
       "id": "22",
@@ -548,7 +548,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "$16 \\times 9 = 144$. So $12 \\times y = 144 \\implies y = 12$."
+      "explanation": "16 × 9 = 144. So 12 × y = 144 so y = 12."
     },
     {
       "id": "23",
@@ -573,11 +573,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Let numbers be $x, 2x, 3x$. Product $= 6x^3 = 1296 \\implies x^3 = 216 \\implies x = 6$. Sum $= 6 + 12 + 18 = 36$."
+      "explanation": "Write the numbers as x, 2x and 3x. Their product is 6x³ = 1296, so x³ = 216 and x = 6. The sum is 6 + 12 + 18 = 36."
     },
     {
       "id": "24",
-      "question": "An isolated camp of 200 soldiers holds food provisions for 200 days. After exactly 20 days have passed, 100 additional soldiers join. For how many subsequent days will the remaining food last?",
+      "question": "A camp has enough food for 200 people for 200 days. After 20 days, 100 more people join. At the same daily ration per person, how many more days will the food last?",
       "options": [
         {
           "id": "A",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Food remaining $= 200 \\times 180 = 36,000$ soldier-days. New troop size $= 300$. Duration $= 36,000 / 300 = 120$ days."
+      "explanation": "After 20 days there are 200 × 180 = 36,000 daily portions. For 300 people this gives 36,000 ÷ 300 = 120 more days."
     },
     {
       "id": "25",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Rate $P = 1/12$. Rate $Q = 1/36$. Combined $= 1/12 + 1/36 = 3/36 + 1/36 = 4/36 = 1/9$. Time $= 9$ hours."
+      "explanation": "Rate P = 1/12. Rate Q = 1/36. Combined = 1/12 + 1/36 = 3/36 + 1/36 = 4/36 = 1/9. Time = 9 hours."
     },
     {
       "id": "26",
@@ -652,7 +652,7 @@
     },
     {
       "id": "27",
-      "question": "When asserting that 2 pumps require 18 hours via inverse proportion, the mathematical model strictly assumes:",
+      "question": "Which assumption about pumps justifies modelling filling time as inversely proportional to the number of pumps for the same empty tank, with no leaks?",
       "options": [
         {
           "id": "A",
@@ -660,7 +660,7 @@
         },
         {
           "id": "B",
-          "text": "The pump rates are perfectly identical and constant"
+          "text": "All pumps have the same constant flow rate and their flows add"
         },
         {
           "id": "C",
@@ -668,12 +668,12 @@
         },
         {
           "id": "D",
-          "text": "Time operates in direct proportion to volume"
+          "text": "Each pump slows down when more pumps are added"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "For the basic $xy=k$ model to work reliably, all workers/pumps are assumed identical and constant."
+      "explanation": "If each pump supplies the same fixed volume per hour and their flows add, doubling the number of pumps halves the filling time."
     },
     {
       "id": "28",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Total parts $= 10$. 1 part $= 5$ ml. Part $b = 3 \\times 5 = 15$ ml."
+      "explanation": "Total parts = 10. 1 part = 5 ml. Part b = 3 × 5 = 15 ml."
     },
     {
       "id": "29",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "$4 \\times 5,000,000 = 20,000,000 \\text{ cm} = 200 \\text{ km}$."
+      "explanation": "4 × 5,000,000 = 20,000,000  cm = 200  km."
     }
   ]
 }

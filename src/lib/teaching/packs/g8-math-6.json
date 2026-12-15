@@ -23,9 +23,9 @@
       "id": "A01",
       "marks": 2,
       "question": "Expand 6(x + 4).",
-      "solution": "Multiply x by 6. The result is 6x + 24.",
+      "solution": "Multiply both x and 4 by 6. The result is 6x + 24.",
       "rubric": [
-        "Multiply x by 6",
+        "Multiply both x and 4 by 6",
         "The result is 6x + 24"
       ]
     },
@@ -144,12 +144,12 @@
     {
       "id": "B03",
       "marks": 3,
-      "question": "Why is (x − 4)² different from x² − 16? Give a numerical check.",
+      "question": "Why are (x − 4)² and x² − 16 not identical expressions? Give a numerical counterexample.",
       "solution": "The square expands to x² − 8x + 16. At x = 5 this is 1. x² − 16 gives 9 instead.",
       "rubric": [
-        "The square expands to x² − 8x + 16",
-        "At x = 5 this is 1",
-        "x² − 16 gives 9 instead"
+        "Expand to x² − 8x + 16",
+        "Evaluate at any x other than 4, for example x = 5 gives 1",
+        "Compare with x² − 16 at that value, for example 9 at x = 5"
       ]
     },
     {

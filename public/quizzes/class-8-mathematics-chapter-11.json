@@ -27,7 +27,7 @@
     },
     {
       "id": "2",
-      "question": "Which 3D solid uniquely features a profile with a perfectly circular outline from every conceivable viewpoint?",
+      "question": "Which solid has a circular outline in every orthogonal view?",
       "options": [
         {
           "id": "A",
@@ -48,7 +48,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "A sphere is perfectly symmetrical from every angle, always casting a circular shadow."
+      "explanation": "In a straight-on view from any direction, the outline of a sphere is a circle. A shadow on a tilted screen can look different."
     },
     {
       "id": "3",
@@ -77,7 +77,7 @@
     },
     {
       "id": "4",
-      "question": "Two geometric figures possessing exactly the same shape and exactly the same size are:",
+      "question": "Which term specifically means that two figures have both the same shape and the same size?",
       "options": [
         {
           "id": "A",
@@ -98,7 +98,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Congruent figures are identical in both shape and size."
+      "explanation": "Congruence requires the same shape and size. Similarity alone allows different sizes."
     },
     {
       "id": "5",
@@ -148,11 +148,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "A translation slides a figure laterally or vertically without twisting it."
+      "explanation": "In a translation every point moves the same distance in the same direction, including along a slant."
     },
     {
       "id": "7",
-      "question": "A 3D solid whose physical profile from the top is a circle and from the side is a triangle is undoubtedly a:",
+      "question": "Which of these solids can have a circular top view and a triangular side view?",
       "options": [
         {
           "id": "A",
@@ -202,7 +202,7 @@
     },
     {
       "id": "9",
-      "question": "Which specific geometric transformation actively changes the size/scale of the figure?",
+      "question": "Which transformation can enlarge or shrink a figure?",
       "options": [
         {
           "id": "A",
@@ -298,11 +298,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Each of the 3 triangles from Step 1 becomes 3 smaller triangles: $3 \\times 3 = 9$."
+      "explanation": "Each of the three triangles from Step 1 gives three smaller triangles, so Step 2 has 3 × 3 = 9."
     },
     {
       "id": "13",
-      "question": "The Koch Snowflake generation sequence universally initiates with which base shape?",
+      "question": "Which shape is used at Step 0 of the Koch snowflake in the chapter?",
       "options": [
         {
           "id": "A",
@@ -323,7 +323,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The Koch Snowflake always starts with a solid equilateral triangle."
+      "explanation": "The chapter starts with an equilateral triangle and adds a smaller equilateral bump to each side."
     },
     {
       "id": "14",
@@ -348,7 +348,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "D",
-      "explanation": "The original 3 sides each become 4 shorter segments. $3 \\times 4 = 12$ sides."
+      "explanation": "Each of three sides becomes four shorter segments. The new count is 3 × 4 = 12."
     },
     {
       "id": "15",
@@ -377,7 +377,7 @@
     },
     {
       "id": "16",
-      "question": "If a cube is tilted perfectly to look directly down one of its corners (body diagonal), its outer boundary silhouette forms a:",
+      "question": "In an orthogonal view of a cube along a body diagonal, what shape is its outline?",
       "options": [
         {
           "id": "A",
@@ -498,48 +498,48 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "$9 - 1 \\text{ (center)} = 8$ remaining squares."
+      "explanation": "The nine equal squares lose their centre square, leaving 9 − 1 = 8."
     },
     {
       "id": "21",
-      "question": "What is the calculated area of the remaining solid region at the $n^{th}$ step of the Sierpinski Triangle (assuming the initial step 0 area is exactly 1)?",
+      "question": "The Sierpinski triangle starts with area 1 at Step 0. What area remains after n steps?",
       "options": [
         {
           "id": "A",
-          "text": "(1/3)^n"
+          "text": "(1/3)ⁿ"
         },
         {
           "id": "B",
-          "text": "(2/3)^n"
+          "text": "(2/3)ⁿ"
         },
         {
           "id": "C",
-          "text": "(3/4)^n"
+          "text": "(3/4)ⁿ"
         },
         {
           "id": "D",
-          "text": "(4/3)^n"
+          "text": "(4/3)ⁿ"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "At each step, 1/4 of each solid triangle's area is removed, leaving 3/4. After n steps, area is $(3/4)^n$."
+      "explanation": "Each step keeps three of four equal areas. Starting at 1 and multiplying by 3/4 at each step gives (3/4)ⁿ."
     },
     {
       "id": "22",
-      "question": "The exact mathematical number of sides present in the $n^{th}$ step of the Koch Snowflake is given by the algebraic formula:",
+      "question": "The Koch snowflake starts with three sides at Step 0. Which expression gives its number of sides after n steps?",
       "options": [
         {
           "id": "A",
-          "text": "3 × 4^n"
+          "text": "3 × 4ⁿ"
         },
         {
           "id": "B",
-          "text": "4 × 3^n"
+          "text": "4 × 3ⁿ"
         },
         {
           "id": "C",
-          "text": "3 × n^4"
+          "text": "3 × n⁴"
         },
         {
           "id": "D",
@@ -548,7 +548,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Step 0 has 3 sides. Each step multiplies the number of sides by 4. Thus $3 \\times 4^n$."
+      "explanation": "Starting from three sides, multiply by 4 at each step. After n steps the count is 3 × 4ⁿ."
     },
     {
       "id": "23",
@@ -573,7 +573,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Perimeter at Step $n$ is $P_0 \\times (4/3)^n$. $3 \\times (4/3)^2 = 3 \\times 16/9 = 16/3$."
+      "explanation": "Each side becomes four segments, each one third as long. The perimeter therefore goes from 3 to 4, then to 4 × 4/3 = 16/3 units."
     },
     {
       "id": "24",
@@ -627,7 +627,7 @@
     },
     {
       "id": "26",
-      "question": "If the sides of an equilateral triangle are distinctly marked into thirds and the corners cut off precisely at the marks, the resulting shape is a:",
+      "question": "Divide each side of an equilateral triangle into thirds. At each corner cut along the straight line joining the two nearest division marks on the adjoining sides. What shape remains?",
       "options": [
         {
           "id": "A",
@@ -648,32 +648,32 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Truncating the corners of an equilateral triangle cleanly at one-third points produces a regular hexagon."
+      "explanation": "Each removed corner is an equilateral triangle with side one third of the original. Six equal sides remain, meeting at angles of 180° − 60° = 120°."
     },
     {
       "id": "27",
-      "question": "The perimeter of the Koch Snowflake mathematically approaches infinity, but its total bounded area:",
+      "question": "The Koch snowflake starts with a triangle of area 1 square unit. At Step 1, three outward triangles are added, each with side one third of the original. What is the new area in square units?",
       "options": [
         {
           "id": "A",
-          "text": "Also approaches infinity"
+          "text": "2"
         },
         {
           "id": "B",
-          "text": "Becomes absolutely zero"
+          "text": "10/9"
         },
         {
           "id": "C",
-          "text": "Remains finite"
+          "text": "4/3"
         },
         {
           "id": "D",
-          "text": "Becomes negative"
+          "text": "3/2"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Despite an infinitely long perimeter, the area converges to exactly $8/5$ of the original triangle's area."
+      "explanation": "Each new triangle has one third the base and one third the height, so its area is 1/9. Adding three such areas gives 1 + 3/9 = 4/3."
     },
     {
       "id": "28",
@@ -723,7 +723,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "By constructing a right triangle where hypotenuse is 7 and one leg is 5, the other leg satisfies $x^2 = 7^2 - 5^2$."
+      "explanation": "Use a right triangle with hypotenuse 7 and one leg 5. The other leg x satisfies x² = 7² − 5² = 24, so a square built on that leg has the required area."
     },
     {
       "id": "30",

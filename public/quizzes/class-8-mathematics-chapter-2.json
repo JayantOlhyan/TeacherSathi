@@ -23,7 +23,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Multiplying the base number 3 by itself 4 times is written as 3 raised to the power 4, or 3⁴."
+      "explanation": "Four factors of 3 give 3⁴. The base is 3 and the exponent is 4."
     },
     {
       "id": "2",
@@ -77,7 +77,7 @@
     },
     {
       "id": "4",
-      "question": "If a sheet of paper is 0.001 cm thick, its thickness after exactly one fold is:",
+      "question": "A sheet of paper is 0.001 cm thick. Assuming each fold doubles its thickness, how thick is it after one fold?",
       "options": [
         {
           "id": "A",
@@ -252,7 +252,7 @@
     },
     {
       "id": "11",
-      "question": "If paper thickness doubles with each fold, how many times thicker is it after 4 folds compared to its original state?",
+      "question": "If each fold doubles the thickness of a sheet of paper, how many times as thick as the original sheet is it after four folds?",
       "options": [
         {
           "id": "A",
@@ -452,7 +452,7 @@
     },
     {
       "id": "19",
-      "question": "A paper folded 10 times increases its initial thickness by a specific multiplier. What is it?",
+      "question": "If each fold doubles the thickness of a sheet of paper, by what factor does its thickness increase after ten folds?",
       "options": [
         {
           "id": "A",
@@ -498,7 +498,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Scientific notation requires a number between 1 and 10 multiplied by a power of 10. Moving the decimal point 4 places left gives 4.5 × 10⁴."
+      "explanation": "In standard scientific notation the coefficient is at least 1 and less than 10. Moving the decimal point four places left gives 4.5 × 10⁴."
     },
     {
       "id": "21",
@@ -573,11 +573,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Since 2⁷ = 128 and 2⁸ = 256, equating bases gives x = 8."
+      "explanation": "Since 256 = 2⁸, the equation becomes 2ˣ = 2⁸. The exponents must agree, so x = 8."
     },
     {
       "id": "24",
-      "question": "If paper thickness post 15 folds measures 32.768 cm, what was its precise thickness after 14 folds?",
+      "question": "Suppose each fold doubles the thickness of a sheet. If it is 32.768 cm thick after 15 folds, how thick was it after 14 folds?",
       "options": [
         {
           "id": "A",
@@ -673,7 +673,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Applying the power of a product rule (ab)ⁿ = aⁿbⁿ and power of a power rule: (x³)² × (y⁴)² = x³ × ² × y⁴ × ² = x⁶ × y⁸."
+      "explanation": "Square each factor and multiply each exponent by 2. The two new exponents are 3 × 2 = 6 and 4 × 2 = 8, giving x⁶ × y⁸."
     },
     {
       "id": "28",

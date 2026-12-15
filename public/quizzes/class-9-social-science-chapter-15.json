@@ -148,7 +148,7 @@
       ],
       "correctAnswerId": "A",
       "difficulty": "Medium",
-      "explanation": "Profit equals revenue minus total costs."
+      "explanation": "Profit is total revenue less total costs, or ₹900 − ₹650 = ₹250."
     },
     {
       "id": "7",
@@ -202,7 +202,7 @@
     },
     {
       "id": "9",
-      "question": "A school stall has fixed costs of ₹120. Each item costs ₹8 to make and sells for ₹14. How many must sell to cover all costs?",
+      "question": "A stall makes items to order. Fixed costs are ₹120, variable cost is ₹8 per item and each sells for ₹14. What is the minimum number of sales needed to cover costs?",
       "options": [
         {
           "id": "A",
@@ -223,7 +223,7 @@
       ],
       "correctAnswerId": "A",
       "difficulty": "Hard",
-      "explanation": "Each sale contributes ₹6 toward fixed costs. ₹120 divided by ₹6 gives 20."
+      "explanation": "Each sale contributes ₹14 − ₹8 = ₹6 towards fixed costs. The minimum is ₹120 ÷ ₹6 = 20 items."
     },
     {
       "id": "10",

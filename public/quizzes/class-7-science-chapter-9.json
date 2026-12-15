@@ -23,7 +23,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Nutrition provides the chemical fuel (glucose), and respiration releases energy from it using oxygen."
+      "explanation": "Nutrition supplies nutrients. In aerobic respiration, cells use oxygen to release energy from food substances such as glucose."
     },
     {
       "id": "2",
@@ -52,7 +52,7 @@
     },
     {
       "id": "3",
-      "question": "What is the long muscular tube that carries food from the mouth directly to the stomach?",
+      "question": "Which muscular tube carries swallowed food from the throat to the stomach?",
       "options": [
         {
           "id": "A",
@@ -73,11 +73,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The oesophagus acts as a transport conduit, bypassing the lungs."
+      "explanation": "Muscles in the food pipe contract in waves that move food towards the stomach."
     },
     {
       "id": "4",
-      "question": "The physical, muscular process of taking in oxygen and giving out carbon dioxide is called:",
+      "question": "What is the physical process of moving air into and out of the lungs called?",
       "options": [
         {
           "id": "A",
@@ -98,7 +98,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Breathing is the mechanical ventilation of the lungs, distinct from cellular respiration."
+      "explanation": "Breathing moves a mixture of gases into and out of the lungs. Respiration releases energy in cells."
     },
     {
       "id": "5",
@@ -127,7 +127,7 @@
     },
     {
       "id": "6",
-      "question": "What specialized organ do fish use to breathe dissolved oxygen underwater?",
+      "question": "Which organs do most fish use to obtain oxygen dissolved in water?",
       "options": [
         {
           "id": "A",
@@ -185,7 +185,7 @@
         },
         {
           "id": "B",
-          "text": "To absorb remaining water and form solid stool"
+          "text": "To absorb water and some salts and form semi-solid stool"
         },
         {
           "id": "C",
@@ -198,7 +198,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "It recovers vital water and electrolytes from indigestible matter prior to egestion."
+      "explanation": "Water is removed from undigested material. Stool is stored in the rectum before it leaves the body."
     },
     {
       "id": "9",
@@ -260,7 +260,7 @@
         },
         {
           "id": "B",
-          "text": "Saliva contains enzymes (amylase) that break down complex starch into simple sugars"
+          "text": "An enzyme in saliva breaks down some starch into sugars."
         },
         {
           "id": "C",
@@ -289,7 +289,7 @@
         },
         {
           "id": "C",
-          "text": "It moves down to expand the chest (inhalation) and up to push air out (exhalation)"
+          "text": "It moves down during inhalation and up during quiet exhalation."
         },
         {
           "id": "D",
@@ -298,7 +298,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "It acts as a vacuum pump, altering the pressure in the thoracic cavity."
+      "explanation": "When the diaphragm contracts, the space in the chest increases and air flows in. As it relaxes, the space decreases and air flows out."
     },
     {
       "id": "13",
@@ -377,7 +377,7 @@
     },
     {
       "id": "16",
-      "question": "Why do cows keep chewing continuously, even when they aren't eating fresh grass?",
+      "question": "Why do cows sometimes chew when they are no longer grazing?",
       "options": [
         {
           "id": "A",
@@ -385,7 +385,7 @@
         },
         {
           "id": "B",
-          "text": "They are \"ruminating\"—bringing partly digested food back from the stomach to chew again"
+          "text": "They bring partly digested food back to the mouth and chew it again."
         },
         {
           "id": "C",
@@ -398,7 +398,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Ruminants have complex stomachs to digest tough plant cellulose through repeated chewing."
+      "explanation": "This is rumination. Chewing breaks plant material into smaller pieces and microbes in the stomach help digest it."
     },
     {
       "id": "17",
@@ -427,7 +427,7 @@
     },
     {
       "id": "18",
-      "question": "Why do we violently sneeze when we inhale dust-laden air?",
+      "question": "Why can dust in the nose cause sneezing?",
       "options": [
         {
           "id": "A",
@@ -435,7 +435,7 @@
         },
         {
           "id": "B",
-          "text": "Hairs and mucus trap dust, irritating the nose, and a sneeze reflex forcefully clears the airway"
+          "text": "Dust can irritate the nasal lining and trigger a reflex."
         },
         {
           "id": "C",
@@ -448,7 +448,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Sneezing is a rapid neurological defense mechanism to expel harmful foreign particles."
+      "explanation": "Hairs and mucus trap many particles. A sneeze can help expel irritating material from the nose."
     },
     {
       "id": "19",
@@ -502,7 +502,7 @@
     },
     {
       "id": "21",
-      "question": "What is the complete, correct word equation for aerobic cellular respiration?",
+      "question": "Which word equation summarises aerobic respiration using glucose?",
       "options": [
         {
           "id": "A",
@@ -523,7 +523,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "This equation defines the fundamental metabolic process that sustains most animal life."
+      "explanation": "Cells use oxygen to break down glucose, producing carbon dioxide and water and releasing energy."
     },
     {
       "id": "22",
@@ -577,32 +577,32 @@
     },
     {
       "id": "24",
-      "question": "Which of the following statements about inhaled air is most scientifically accurate and nuanced?",
+      "question": "How does the oxygen content of inhaled air usually compare with that of exhaled air?",
       "options": [
         {
           "id": "A",
-          "text": "We inhale only pure 100% oxygen"
+          "text": "Inhaled air is pure oxygen."
         },
         {
           "id": "B",
-          "text": "We inhale a mixture of gases, but it is \"rich in oxygen\" compared to the air we exhale"
+          "text": "Inhaled air usually contains a larger fraction of oxygen."
         },
         {
           "id": "C",
-          "text": "We inhale only carbon dioxide"
+          "text": "Exhaled air has more oxygen."
         },
         {
           "id": "D",
-          "text": "We inhale liquid water vapor"
+          "text": "Exhaled air contains no oxygen."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Ambient air is roughly 78% nitrogen and 21% oxygen; we extract a fraction of that oxygen."
+      "explanation": "The chapter gives about 21% oxygen in inhaled air and about 16–17% in exhaled air. Both are mixtures of gases."
     },
     {
       "id": "25",
-      "question": "How does an amphibian like a frog manage to survive effectively both in water and on land?",
+      "question": "How does a typical adult frog exchange gases on land and underwater?",
       "options": [
         {
           "id": "A",
@@ -610,7 +610,7 @@
         },
         {
           "id": "B",
-          "text": "It develops lungs for land, and utilizes its highly vascularized moist skin to absorb oxygen in water"
+          "text": "It uses lungs on land and can exchange gases through moist skin underwater."
         },
         {
           "id": "C",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Frogs exhibit remarkable physiological adaptation, shifting between pulmonary and cutaneous respiration."
+      "explanation": "Moist skin allows gases to pass through it. Adult frogs can also breathe with lungs on land, while young tadpoles use gills."
     },
     {
       "id": "26",
@@ -677,7 +677,7 @@
     },
     {
       "id": "28",
-      "question": "Which of the following components is anatomically NOT part of the human respiratory system?",
+      "question": "Which part carries food instead of conducting air or exchanging gases?",
       "options": [
         {
           "id": "A",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The oesophagus is strictly a digestive conduit, situated dorsally to the trachea."
+      "explanation": "The oesophagus carries food to the stomach. The windpipe carries air towards the lungs."
     },
     {
       "id": "29",

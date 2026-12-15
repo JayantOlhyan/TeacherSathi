@@ -48,11 +48,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Area $= s^2 = 4 \\times 4 = 16\\text{ cm}^2$."
+      "explanation": "Area = s² = 4 × 4 = 16 cm²."
     },
     {
       "id": "3",
-      "question": "The flat, 2D space enclosed by a geometric shape is technically its:",
+      "question": "What measures how much of a flat surface lies inside a closed plane figure?",
       "options": [
         {
           "id": "A",
@@ -77,7 +77,7 @@
     },
     {
       "id": "4",
-      "question": "The standard formula for the area of a parallelogram is:",
+      "question": "Which formula gives the area of every parallelogram when the height is measured perpendicular to the chosen base?",
       "options": [
         {
           "id": "A",
@@ -89,7 +89,7 @@
         },
         {
           "id": "C",
-          "text": "Length × Width"
+          "text": "Base × sloping side"
         },
         {
           "id": "D",
@@ -98,7 +98,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "Area $= \\text{Base} \\times \\text{Perpendicular Height}$."
+      "explanation": "Area = Base × Perpendicular Height."
     },
     {
       "id": "5",
@@ -123,7 +123,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "A triangle is exactly half the area of a parallelogram enclosing it."
+      "explanation": "A triangle has half the area of a parallelogram with the same base and perpendicular height, so its area is ½ × base × height."
     },
     {
       "id": "6",
@@ -148,7 +148,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "$7 \\times 4 = 28$ cm²."
+      "explanation": "7 × 4 = 28 cm²."
     },
     {
       "id": "7",
@@ -198,11 +198,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "Yes. A $1 \\times 9$ rectangle and a $5 \\times 5$ square both have perimeter 20, but areas 9 and 25."
+      "explanation": "Yes. A 1 × 9 rectangle and a 5 × 5 square both have perimeter 20, but areas 9 and 25."
     },
     {
       "id": "9",
-      "question": "The measurement unit for area is always inherently:",
+      "question": "What kind of units do we use for area, such as cm² or m²?",
       "options": [
         {
           "id": "A",
@@ -273,11 +273,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Area $= b \\times h = 5 \\times 3 = 15$ cm²."
+      "explanation": "Area = b × h = 5 × 3 = 15 cm²."
     },
     {
       "id": "12",
-      "question": "Two distinct rectangles have a perimeter of 22 cm. One is $8 \\times 3$, the other is $7 \\times 4$. What are their respective areas?",
+      "question": "Two rectangles have perimeter 22 cm. One measures 8 cm by 3 cm and the other 7 cm by 4 cm. What are their respective areas in cm²?",
       "options": [
         {
           "id": "A",
@@ -298,7 +298,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Area 1 $= 8 \\times 3 = 24$. Area 2 $= 7 \\times 4 = 28$."
+      "explanation": "Area 1 = 8 × 3 = 24. Area 2 = 7 × 4 = 28."
     },
     {
       "id": "13",
@@ -323,32 +323,32 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "Area of rectangle $= 24$. One triangle $= 24 / 2 = 12$ cm²."
+      "explanation": "Area of rectangle = 24. One triangle = 24 / 2 = 12 cm²."
     },
     {
       "id": "14",
-      "question": "The area of a rhombus can be efficiently calculated utilizing its diagonals ($d_1, d_2$) as:",
+      "question": "A rhombus has diagonals of lengths d₁ and d₂. What is its area?",
       "options": [
         {
           "id": "A",
-          "text": "d1 × d2"
+          "text": "d₁ × d₂"
         },
         {
           "id": "B",
-          "text": "1/2 × (d1 + d2)"
+          "text": "1/2 × (d₁ + d₂)"
         },
         {
           "id": "C",
-          "text": "1/2 × d1 × d2"
+          "text": "1/2 × d₁ × d₂"
         },
         {
           "id": "D",
-          "text": "2 × d1 × d2"
+          "text": "2 × d₁ × d₂"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Area of a rhombus based on diagonals is $\\frac{1}{2}d_1 d_2$."
+      "explanation": "A diagonal splits the rhombus into two triangles. Their common base is d₁ and their heights add to d₂ because the diagonals are perpendicular. The area is ½ × d₁ × d₂."
     },
     {
       "id": "15",
@@ -373,7 +373,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "$1/2 \\times 20 \\times 15 = 10 \\times 15 = 150$ cm²."
+      "explanation": "1/2 × 20 × 15 = 10 × 15 = 150 cm²."
     },
     {
       "id": "16",
@@ -398,11 +398,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "$\\sqrt{3136} = 56$ m."
+      "explanation": "Since 56 × 56 = 3136, the side length is 56 m."
     },
     {
       "id": "17",
-      "question": "To calculate the area of a walking path running uniformly inside a rectangular park, you must logically:",
+      "question": "A path forms a rectangular border just inside all four sides of a rectangular park. Which operation on the outer and inner areas gives the area of the path?",
       "options": [
         {
           "id": "A",
@@ -448,7 +448,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "$50 = 1/2 \\times 10 \\times h \\implies 50 = 5h \\implies h = 10$ cm."
+      "explanation": "50 = 1/2 × 10 × h so 50 = 5h so h = 10 cm."
     },
     {
       "id": "19",
@@ -473,11 +473,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Both formulas resolve to $Base \\times Height$. They enclose equal area regardless of the slant."
+      "explanation": "Both formulas resolve to Base × Height. They enclose equal area regardless of the slant."
     },
     {
       "id": "20",
-      "question": "A geometric trapezium features parallel sides $a$ and $b$ and a perpendicular height $h$. Its area is:",
+      "question": "A geometric trapezium features parallel sides a and b and a perpendicular height h. Its area is:",
       "options": [
         {
           "id": "A",
@@ -498,7 +498,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Trapezium area is average of parallel bases multiplied by height: $1/2(a+b)h$."
+      "explanation": "Trapezium area is average of parallel bases multiplied by height: 1/2(a+b)h."
     },
     {
       "id": "21",
@@ -523,11 +523,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "New area $= (2L) \\times (W/2) = L \\times W = $ original area."
+      "explanation": "The new area is (2L) × (W/2) = L × W, exactly the original area."
     },
     {
       "id": "22",
-      "question": "The precise area of a perfect equilateral triangle featuring a side length $a$ is:",
+      "question": "What is the exact area of an equilateral triangle of side a?",
       "options": [
         {
           "id": "A",
@@ -548,7 +548,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "By Pythagoras, altitude is $(a\\sqrt{3})/2$. Area $= 1/2 \\times a \\times (a\\sqrt{3})/2 = (a^2\\sqrt{3})/4$."
+      "explanation": "The altitude bisects the base. Its square is a² − (a/2)² = 3a²/4, so its length is a√3/2. The area is ½ × a × (a√3/2) = a²√3/4."
     },
     {
       "id": "23",
@@ -573,7 +573,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Diagonals bisect at right angles. Legs are 12 and 35. $12^2 + 35^2 = 144 + 1225 = 1369$. $\\sqrt{1369} = 37$."
+      "explanation": "The diagonals bisect each other at right angles. Half-lengths of 12 cm and 35 cm give a squared side length of 12² + 35² = 1369. The side measures 37 cm."
     },
     {
       "id": "24",
@@ -602,32 +602,32 @@
     },
     {
       "id": "25",
-      "question": "A square and a circle have the same perimeter. Which encloses the larger area?",
+      "question": "A non-square rectangle and a square each have perimeter 40 cm. Which encloses the larger area?",
       "options": [
         {
           "id": "A",
-          "text": "The square"
+          "text": "The non-square rectangle"
         },
         {
           "id": "B",
-          "text": "The circle"
+          "text": "The square"
         },
         {
           "id": "C",
-          "text": "They are perfectly equal"
+          "text": "They always have equal areas"
         },
         {
           "id": "D",
-          "text": "Depends on the absolute size"
+          "text": "It depends on the rectangle’s length"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "For perimeter P, the square has area P²/16 and the circle has area P²/(4π). Since π is less than 4, the circle has the larger area."
+      "explanation": "The square has side 10 cm and area 100 cm². The rectangle’s sides sum to 20 cm, so write them as 10 + d and 10 − d cm with d positive. Its area is 100 − d² square centimetres, less than 100."
     },
     {
       "id": "26",
-      "question": "Determine the exact area of a regular hexagon with a side length of 6 cm by dividing it into six equilateral triangles.",
+      "question": "A regular hexagon has side length 6 cm. Divide it into six equilateral triangles to find its area in cm².",
       "options": [
         {
           "id": "A",
@@ -648,11 +648,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "$6 \\times [(\\sqrt{3}/4) \\times 6^2] = 6 \\times 9\\sqrt{3} = 54\\sqrt{3}$."
+      "explanation": "Each triangle has area (√3/4) × 6² = 9√3 cm². Six triangles give 54√3 cm²."
     },
     {
       "id": "27",
-      "question": "A rectangular park measures 45 m × 30 m. A path exactly 2.5 m wide is constructed immediately outside the park. Calculate the area of the path alone.",
+      "question": "A 45 m by 30 m rectangular park is surrounded by a path 2.5 m wide on every side. The outer boundary is also a rectangle. What is the area of the path alone?",
       "options": [
         {
           "id": "A",
@@ -673,7 +673,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Outer dimensions: $45+5 = 50$, $30+5 = 35$. Outer area $= 1750$. Inner area $= 1350$. Difference $= 400$ m²."
+      "explanation": "Outer dimensions: 45+5 = 50, 30+5 = 35. Outer area = 1750. Inner area = 1350. Difference = 400 m²."
     },
     {
       "id": "28",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "New Area $= 1/2 \\times (1.2b) \\times (0.8h) = 0.96 \\times (1/2 bh) = 96\\%$ of original area (4% decrease)."
+      "explanation": "New Area = 1/2 × (1.2b) × (0.8h) = 0.96 × (1/2 bh) = 96% of original area (4% decrease)."
     },
     {
       "id": "29",
@@ -723,7 +723,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Area $= 12 \\times 6 = 72$. Equating the other base/altitude: $8 \\times h = 72 \\implies h = 9$ cm."
+      "explanation": "Area = 12 × 6 = 72. Equating the other base/altitude: 8 × h = 72 so h = 9 cm."
     },
     {
       "id": "30",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Area of two triangles: $(1/2 \\times 24 \\times 8) + (1/2 \\times 24 \\times 13) = 96 + 156 = 252$ m²."
+      "explanation": "Area of two triangles: (1/2 × 24 × 8) + (1/2 × 24 × 13) = 96 + 156 = 252 m²."
     }
   ]
 }

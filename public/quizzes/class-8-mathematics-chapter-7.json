@@ -2,7 +2,7 @@
   "questions": [
     {
       "id": "1",
-      "question": "If two quantities x and y exist in direct proportion, which mathematical relationship strictly holds true?",
+      "question": "Which relationship always holds for positive quantities x and y that vary in direct proportion?",
       "options": [
         {
           "id": "A",
@@ -177,7 +177,7 @@
     },
     {
       "id": "8",
-      "question": "If 12 identical books weigh exactly 6 kg, what is the weight of 20 such books?",
+      "question": "Twelve identical books have a total mass of 6 kg. What is the mass of 20 such books?",
       "options": [
         {
           "id": "A",
@@ -198,7 +198,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Direct proportion: weight per book = 6 / 12 = 0.5 kg. Weight of 20 books = 20 × 0.5 = 10 kg."
+      "explanation": "Each book has mass 6 ÷ 12 = 0.5 kg. Twenty books have a mass of 20 × 0.5 = 10 kg."
     },
     {
       "id": "9",
@@ -423,7 +423,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Direct proportion between model and actual dimensions: Model Length / Actual Length = Model Mast / Actual Mast -> L / 28 = 9 / 12 -> L = 28 × (3/4) = 21 cm."
+      "explanation": "The actual mast is 1200 cm high and the ship is 2800 cm long. Multiply by the model scale 9/1200 to get 2800 × 9/1200 = 21 cm."
     },
     {
       "id": "18",
@@ -677,7 +677,7 @@
     },
     {
       "id": "28",
-      "question": "A spring stretches by a distance strictly proportional to the weight suspended from it. If a 15 kg weight stretches the spring by 4.2 cm, what weight is required to produce an elongation of 6.3 cm?",
+      "question": "The extension of a spring is directly proportional to the suspended mass. A mass of 15 kg extends it by 4.2 cm. What mass would extend it by 6.3 cm?",
       "options": [
         {
           "id": "A",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Direct proportion between stretch distance and weight: Weight / Stretch = Constant -> W / 6.3 = 15 / 4.2 -> W = 6.3 × (15 / 4.2) = 1.5 × 15 = 22.5 kg."
+      "explanation": "The extension increases by a factor of 6.3 ÷ 4.2 = 1.5. Multiply the mass by the same factor to get 15 × 1.5 = 22.5 kg."
     },
     {
       "id": "29",

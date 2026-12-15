@@ -184,12 +184,12 @@
     {
       "id": "B06",
       "marks": 3,
-      "question": "Why do both wires touching the same lamp contact fail to light the filament?",
-      "solution": "Both touch one end. The other end is unconnected. Current cannot pass through the filament.",
+      "question": "In a faulty circuit drawing, both wires from a cell touch the same lamp contact. Why would the lamp stay dark, and why must this circuit never be built?",
+      "solution": "Only one end of the filament is connected. Current cannot pass through the filament. The wires would short-circuit the cell and could overheat.",
       "rubric": [
-        "Both touch one end.",
-        "The other end is unconnected.",
-        "Current cannot pass through the filament."
+        "Only one end of the filament is connected.",
+        "Current cannot pass through the filament.",
+        "The wires would short-circuit the cell and could overheat."
       ]
     },
     {
@@ -275,7 +275,7 @@
     {
       "id": "C04",
       "marks": 4,
-      "question": "Trace current conventionally through a simple working torch.",
+      "question": "Trace conventional current in a torch where the switch lies between battery positive and the lamp.",
       "solution": "Start at battery positive. Follow the closed switch. Pass through the lamp. Return to battery negative.",
       "rubric": [
         "Start at battery positive.",

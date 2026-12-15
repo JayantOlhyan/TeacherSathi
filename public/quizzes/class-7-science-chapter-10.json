@@ -123,7 +123,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Stomata act as regulated doorways for gas exchange (CO2 in, O2 out)."
+      "explanation": "Stomata are openings for gas exchange. When photosynthesis exceeds respiration, carbon dioxide enters and oxygen leaves overall."
     },
     {
       "id": "6",
@@ -148,7 +148,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Xylem vessels form a continuous capillary network conducting water and dissolved minerals."
+      "explanation": "Xylem carries water and dissolved minerals from the roots through the stem to leaves."
     },
     {
       "id": "7",
@@ -177,7 +177,7 @@
     },
     {
       "id": "8",
-      "question": "What visibly happens to a healthy plant if it is locked in a completely dark room for two weeks?",
+      "question": "What may happen to a young green plant kept in darkness for many days despite regular watering?",
       "options": [
         {
           "id": "A",
@@ -185,7 +185,7 @@
         },
         {
           "id": "B",
-          "text": "It becomes pale, weak, and yellow"
+          "text": "It may become weak and pale."
         },
         {
           "id": "C",
@@ -198,27 +198,27 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Without light, chlorophyll degrades and the plant starves, losing its green color (etiolation)."
+      "explanation": "Without light, photosynthesis stops and the plant relies on stored food. New growth may look pale."
     },
     {
       "id": "9",
-      "question": "How do plants physically \"breathe\" or exchange gases with the air?",
+      "question": "Which structures allow gases to pass between the inside of a leaf and the surrounding air?",
       "options": [
         {
           "id": "A",
-          "text": "Through roots only"
+          "text": "Root hairs"
         },
         {
           "id": "B",
-          "text": "Through stomata on their leaves"
+          "text": "Stomata"
         },
         {
           "id": "C",
-          "text": "Through flowers"
+          "text": "Petals"
         },
         {
           "id": "D",
-          "text": "They don't exchange gases"
+          "text": "Xylem vessels"
         }
       ],
       "difficulty": "Easy",
@@ -227,7 +227,7 @@
     },
     {
       "id": "10",
-      "question": "In what chemical form do plants primarily store the excess food they make?",
+      "question": "Which carbohydrate can store food made by photosynthesis in leaves and potato tubers?",
       "options": [
         {
           "id": "A",
@@ -277,7 +277,7 @@
     },
     {
       "id": "12",
-      "question": "Why must a leaf be boiled in alcohol before applying the iodine test?",
+      "question": "Why does a teacher remove chlorophyll from a leaf before the iodine test?",
       "options": [
         {
           "id": "A",
@@ -285,7 +285,7 @@
         },
         {
           "id": "B",
-          "text": "To extract the green chlorophyll so the color change can be clearly seen"
+          "text": "So the blue-black colour of a positive starch test is easier to see."
         },
         {
           "id": "C",
@@ -298,7 +298,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The dark green pigment obscures the blue-black reaction; alcohol acts as a solvent to remove it."
+      "explanation": "Removing the green pigment makes a colour change easier to observe."
     },
     {
       "id": "13",
@@ -327,7 +327,7 @@
     },
     {
       "id": "14",
-      "question": "How are photosynthesis and respiration fundamentally related in plants?",
+      "question": "How are photosynthesis and aerobic respiration related in plants?",
       "options": [
         {
           "id": "A",
@@ -335,7 +335,7 @@
         },
         {
           "id": "B",
-          "text": "Photosynthesis creates food and oxygen; respiration breaks down that food using oxygen to release energy"
+          "text": "Photosynthesis makes food and oxygen. Aerobic respiration uses both to release energy."
         },
         {
           "id": "C",
@@ -348,11 +348,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "They are complementary processes; one stores solar energy in chemical bonds, the other releases it."
+      "explanation": "Photosynthesis stores energy in food. Respiration releases energy the plant can use."
     },
     {
       "id": "15",
-      "question": "A destarched plant with green and white leaf patches is exposed to sunlight for a few hours. Which patches should turn blue-black in a starch test?",
+      "question": "After destarching and exposure to light, where is starch most likely to be detected on a leaf with green and white patches?",
       "options": [
         {
           "id": "A",
@@ -360,7 +360,7 @@
         },
         {
           "id": "B",
-          "text": "Only the green parts"
+          "text": "In the green patches"
         },
         {
           "id": "C",
@@ -373,7 +373,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Only the green parts contain chlorophyll, proving the pigment is necessary for starch production."
+      "explanation": "Green patches often make enough starch to turn blue-black. A negative test in other patches does not prove that chlorophyll is entirely absent."
     },
     {
       "id": "16",
@@ -385,7 +385,7 @@
         },
         {
           "id": "B",
-          "text": "It provides a massive surface area to absorb maximum sunlight and facilitates rapid gas exchange"
+          "text": "A broad surface intercepts light and allows gas exchange."
         },
         {
           "id": "C",
@@ -398,11 +398,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Form follows function; flat leaves act like highly efficient solar panels."
+      "explanation": "The leaf spreads its light-absorbing tissues over a large area. Gases pass through stomata."
     },
     {
       "id": "17",
-      "question": "What happens if you enclose a leaf in a sealed bottle containing a chemical that completely absorbs Carbon Dioxide?",
+      "question": "Part of a destarched leaf is kept in light but deprived of carbon dioxide. Which result is expected for that part?",
       "options": [
         {
           "id": "A",
@@ -414,7 +414,7 @@
         },
         {
           "id": "C",
-          "text": "The leaf will fail to form starch because CO2 is missing"
+          "text": "Little or no starch is detected."
         },
         {
           "id": "D",
@@ -423,7 +423,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "This experiment isolates CO2, proving it is a mandatory reactant for synthesizing glucose."
+      "explanation": "Carbon dioxide is needed for photosynthesis. Compare the result with a region receiving both light and carbon dioxide."
     },
     {
       "id": "18",
@@ -435,7 +435,7 @@
         },
         {
           "id": "B",
-          "text": "Yes, if they contain chlorophyll they can photosynthesize"
+          "text": "Yes, if it has chlorophyll and the other required conditions."
         },
         {
           "id": "C",
@@ -477,7 +477,7 @@
     },
     {
       "id": "20",
-      "question": "Why do visible bubbles form when a submerged water plant (like Hydrilla) is kept in direct sunlight?",
+      "question": "What is the likely source of bubbles from an actively photosynthesising water plant in sunlight?",
       "options": [
         {
           "id": "A",
@@ -485,7 +485,7 @@
         },
         {
           "id": "B",
-          "text": "The plant is actively releasing oxygen gas as a by-product of photosynthesis"
+          "text": "The plant releases oxygen during photosynthesis."
         },
         {
           "id": "C",
@@ -498,7 +498,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Gathering these bubbles allows scientists to prove that oxygen is generated during the process."
+      "explanation": "Bubbles show that a gas is released. A separate test is needed to identify the gas."
     },
     {
       "id": "21",
@@ -552,57 +552,57 @@
     },
     {
       "id": "23",
-      "question": "In an enclosed experiment, Test Tube A has a plant, B has a snail, and C has both. Why does the snail in C survive significantly longer than the snail in B?",
+      "question": "In Fig. 10.12, tube A has a snail and tube C has a snail and a water plant. Why might carbon dioxide build up more slowly in C in bright light?",
       "options": [
         {
           "id": "A",
-          "text": "The plant provides shade"
+          "text": "The snail never respires in light."
         },
         {
           "id": "B",
-          "text": "They form a micro-ecosystem: the plant provides oxygen for the snail, while the snail provides CO2 for the plant"
+          "text": "The photosynthesising plant can use carbon dioxide released by the snail."
         },
         {
           "id": "C",
-          "text": "The snail eats the glass"
+          "text": "The plant prevents the snail from breathing."
         },
         {
           "id": "D",
-          "text": "The plant generates extra water"
+          "text": "The plant produces carbon dioxide during photosynthesis."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "This demonstrates the interdependence of plants and animals regarding respiratory gases."
+      "explanation": "Both organisms respire. With enough light, the plant can take up more carbon dioxide than it releases."
     },
     {
       "id": "24",
-      "question": "A student wants to definitively prove that the gas bubbles released by a water plant are oxygen. How can they test it?",
+      "question": "In a teacher demonstration, a flame burns more brightly in gas collected from a water plant in sunlight. Which inference is supported?",
       "options": [
         {
           "id": "A",
-          "text": "Smell it for a fresh scent"
+          "text": "The gas must be pure nitrogen."
         },
         {
           "id": "B",
-          "text": "Drink the water"
+          "text": "The plant has stopped respiration."
         },
         {
           "id": "C",
-          "text": "Bring a glowing matchstick near the trapped gas; it will reignite or burn brightly"
+          "text": "The collected gas is rich in oxygen."
         },
         {
           "id": "D",
-          "text": "Put lime water in it to see if it turns milky"
+          "text": "The bubbles contain only carbon dioxide."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Oxygen is an oxidizer that vigorously supports combustion, a classic chemical test."
+      "explanation": "Oxygen supports burning. The observation does not establish that the gas is pure oxygen."
     },
     {
       "id": "25",
-      "question": "Plants respire continuously, day and night. However, during a sunny day, they seem to release only oxygen. Why is this?",
+      "question": "Why can a leaf release oxygen overall in bright sunlight even though its cells are respiring?",
       "options": [
         {
           "id": "A",
@@ -610,7 +610,7 @@
         },
         {
           "id": "B",
-          "text": "The rate of photosynthesis vastly exceeds respiration, so they produce far more oxygen than they consume"
+          "text": "Photosynthesis can produce more oxygen than respiration uses."
         },
         {
           "id": "C",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The net gaseous exchange during the day is O2 out and CO2 in, masking the ongoing respiration."
+      "explanation": "The difference between oxygen production and use determines how much oxygen leaves the leaf."
     },
     {
       "id": "26",
@@ -723,11 +723,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "In aerobic respiration, glucose (fuel) is oxidized by oxygen to yield cellular energy (ATP)."
+      "explanation": "Cells use oxygen to break down glucose. Carbon dioxide and water form, and energy is released."
     },
     {
       "id": "30",
-      "question": "When heating alcohol to remove chlorophyll from a leaf, why must a water bath be used instead of placing the test tube directly over a flame?",
+      "question": "Why does the teacher keep alcohol away from flames during the starch test?",
       "options": [
         {
           "id": "A",
@@ -739,7 +739,7 @@
         },
         {
           "id": "C",
-          "text": "Alcohol is highly flammable and its vapors could easily catch fire on a direct flame"
+          "text": "Alcohol vapour can catch fire."
         },
         {
           "id": "D",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "A water bath provides indirect, controlled heating, a mandatory laboratory safety protocol."
+      "explanation": "Alcohol is flammable. Leave this part of the demonstration to the teacher."
     }
   ]
 }

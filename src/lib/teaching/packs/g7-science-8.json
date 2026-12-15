@@ -79,7 +79,7 @@
     {
       "id": "A06",
       "marks": 2,
-      "question": "What is the period of 10 swings in 18 s?",
+      "question": "A pendulum completes 10 full oscillations in 18 s. What is its time period?",
       "solution": "Divide total time by 10. The period is 1.8 s.",
       "rubric": [
         "Divide total time by 10.",
@@ -140,7 +140,7 @@
     {
       "id": "B02",
       "marks": 3,
-      "question": "A cart moves 2, 4 and 6 m in successive seconds. Is its motion uniform?",
+      "question": "A cart travels 2 m during the first second, 4 m during the next and 6 m during the third. Is its motion uniform?",
       "solution": "The intervals are equal. The distances differ. The motion is non-uniform.",
       "rubric": [
         "The intervals are equal.",
@@ -264,12 +264,12 @@
       "id": "C03",
       "marks": 4,
       "question": "Two pendulums take 24 and 30 s for 15 full oscillations. Compare periods.",
-      "solution": "The first period is 1.6 s. The second is 2 s. The second takes 0.4 s longer per swing. The first completes more swings in a fixed duration.",
+      "solution": "The first period is 24 ÷ 15 = 1.6 s. The second is 30 ÷ 15 = 2 s. The second takes 0.4 s longer per oscillation. In 8 s the first completes five oscillations and the second four.",
       "rubric": [
-        "The first period is 1.6 s.",
-        "The second is 2 s.",
-        "The second takes 0.4 s longer per swing.",
-        "The first completes more swings in a fixed duration."
+        "The first period is 24 ÷ 15 = 1.6 s.",
+        "The second is 30 ÷ 15 = 2 s.",
+        "The second takes 0.4 s longer per oscillation.",
+        "In 8 s the first completes five oscillations and the second four."
       ]
     },
     {
@@ -288,12 +288,12 @@
       "id": "C05",
       "marks": 4,
       "question": "Plan a test of how pendulum length affects period.",
-      "solution": "Keep the bob unchanged. Use different measured thread lengths. Use a similar small release angle. Time equal counts and compare periods.",
+      "solution": "Keep the same bob and location. Measure each length from the support to the centre of the bob. Release without pushing from the same small angle. Time ten full oscillations at each length and divide each time by ten to compare periods.",
       "rubric": [
-        "Keep the bob unchanged.",
-        "Use different measured thread lengths.",
-        "Use a similar small release angle.",
-        "Time equal counts and compare periods."
+        "Keep the same bob and location.",
+        "Measure each length from the support to the centre of the bob.",
+        "Release without pushing from the same small angle.",
+        "Time ten full oscillations at each length and divide each time by ten to compare periods."
       ]
     },
     {
@@ -335,7 +335,7 @@
     {
       "id": "C09",
       "marks": 4,
-      "question": "A pendulum moves from left to right in 0.8 s. Find the time for five complete oscillations assuming regular motion.",
+      "question": "A pendulum takes 0.8 s to travel from its left extreme to its right extreme. How long do five complete oscillations take if the motion is regular?",
       "solution": "The one-way trip is half a cycle. A full period is 1.6 s. Five periods take 5 × 1.6 s. Total time is 8 s.",
       "rubric": [
         "The one-way trip is half a cycle.",

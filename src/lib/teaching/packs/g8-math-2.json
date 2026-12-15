@@ -211,9 +211,9 @@
       "id": "B09",
       "marks": 3,
       "question": "A stack of 200 sheets is 0.02 m thick. Find one sheet’s thickness in scientific notation assuming identical sheets.",
-      "solution": "0.02 ÷ 200 m. 0.0001 m. 1 × 10⁻⁴ m.",
+      "solution": "Divide 0.02 m by 200. 0.0001 m. 1 × 10⁻⁴ m.",
       "rubric": [
-        "0.02 ÷ 200 m",
+        "Divide 0.02 m by 200",
         "0.0001 m",
         "1 × 10⁻⁴ m"
       ]
@@ -292,7 +292,7 @@
     {
       "id": "C06",
       "marks": 4,
-      "question": "A tank loses half its contents each hour from 160 L. When is it first below 15 L? Give a power expression and boundary check.",
+      "question": "A tank initially holds 160 L. Half the water remaining is removed at the end of each hour. After how many whole hours is the volume first below 15 L? Give a power expression and check the two values around the threshold.",
       "solution": "After n hours volume is 160 × 2⁻ⁿ L. After 3 hours it is 20 L. After 4 hours it is 10 L. The first whole hour below 15 L is hour 4.",
       "rubric": [
         "After n hours volume is 160 × 2⁻ⁿ L",

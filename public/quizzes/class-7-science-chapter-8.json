@@ -27,7 +27,7 @@
     },
     {
       "id": "2",
-      "question": "Which of the following is an ancient device used to measure time relying on the sun's shadow?",
+      "question": "Which ancient timekeeping device uses the changing shadow of a fixed object in sunlight?",
       "options": [
         {
           "id": "A",
@@ -77,7 +77,7 @@
     },
     {
       "id": "4",
-      "question": "What is the mathematical formula used to calculate speed?",
+      "question": "How do you calculate the average speed for a journey?",
       "options": [
         {
           "id": "A",
@@ -85,7 +85,7 @@
         },
         {
           "id": "B",
-          "text": "Speed = Distance / Time"
+          "text": "Average speed = total distance / total time"
         },
         {
           "id": "C",
@@ -98,7 +98,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Speed is defined as the rate of change of distance with respect to time."
+      "explanation": "Divide the entire distance travelled by the elapsed time, including any stops."
     },
     {
       "id": "5",
@@ -114,7 +114,7 @@
         },
         {
           "id": "C",
-          "text": "The instantaneous speed of the vehicle in km/h"
+          "text": "The current speed of the vehicle, often shown in km/h"
         },
         {
           "id": "D",
@@ -202,7 +202,7 @@
     },
     {
       "id": "9",
-      "question": "A train moving along a straight track covers exactly equal distances in equal intervals of time. This is called:",
+      "question": "A train covers equal distances in any equal time intervals, however short, along a straight track in one direction. What is this motion called?",
       "options": [
         {
           "id": "A",
@@ -323,7 +323,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "This constant duration allows pendulums to be used as reliable timekeepers."
+      "explanation": "At a given place, a pendulum of fixed length takes almost the same time for successive small oscillations."
     },
     {
       "id": "14",
@@ -377,7 +377,7 @@
     },
     {
       "id": "16",
-      "question": "Runner A completes 400m in 50s. Runner B completes 400m in 45s. Who is faster?",
+      "question": "Runner A completes 400 m in 50 s. Runner B completes 400 m in 45 s. Who has the higher average speed?",
       "options": [
         {
           "id": "A",
@@ -398,7 +398,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Runner B took less time to cover the same distance, resulting in a higher calculated speed."
+      "explanation": "A averages 400 ÷ 50 = 8 m/s. B averages 400 ÷ 45 ≈ 8.89 m/s, about 0.89 m/s faster."
     },
     {
       "id": "17",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "T1=50s, T2=100s. Time used = 150s. Time left = 200 - 150 = 50s. Speed = 1000m / 50s = 20 m/s."
+      "explanation": "The first two stretches take 500 ÷ 10 = 50 s and 500 ÷ 5 = 100 s. That leaves 50 s, so the required speed is 1,000 m ÷ 50 s = 20 m/s."
     },
     {
       "id": "25",
@@ -648,7 +648,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "He applied Galileo's observations of isochronism to create the first highly accurate mechanical clock."
+      "explanation": "Huygens developed the pendulum clock in 1656, inspired by Galileo’s study of pendulums. It was patented in 1657."
     },
     {
       "id": "27",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "When subjected to an electric current, quartz vibrates at highly consistent, measurable frequencies."
+      "explanation": "The clock circuit keeps a quartz crystal vibrating regularly and counts those vibrations to measure time."
     },
     {
       "id": "29",

@@ -55,8 +55,8 @@
       "question": "Give a multiple of 6 that is not a multiple of 9. Justify.",
       "solution": "12 = 6 × 2. 12 lies between 9 and 18.",
       "rubric": [
-        "12 = 6 × 2",
-        "12 lies between 9 and 18"
+        "Give a multiple of 6, such as 12 = 6 × 2",
+        "Show that it is not divisible by 9, for example 12 lies between 9 and 18"
       ]
     },
     {
@@ -155,7 +155,7 @@
     {
       "id": "B04",
       "marks": 3,
-      "question": "Find the smallest addition to 5,002 making it divisible by 9.",
+      "question": "What is the smallest positive integer you can add to 5,002 to make it divisible by 9?",
       "solution": "Digit sum is 7. The remainder is 7. Add 2 to reach 5,004.",
       "rubric": [
         "Digit sum is 7",
@@ -334,7 +334,7 @@
         "Digit sum is 10",
         "Equal alternating groups must each sum to 5",
         "Pair 1 with 4 and 2 with 3",
-        "1,243 works since 1 − 2 + 4 − 3 = 0"
+        "Any valid arrangement, such as 1,243 with 1 − 2 + 4 − 3 = 0"
       ]
     },
     {

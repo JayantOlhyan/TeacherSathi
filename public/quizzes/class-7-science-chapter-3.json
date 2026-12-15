@@ -102,7 +102,7 @@
     },
     {
       "id": "5",
-      "question": "In a circuit diagram, what does the longer straight line of a battery symbol represent?",
+      "question": "In the circuit symbol for a cell, what does the longer line represent?",
       "options": [
         {
           "id": "A",
@@ -223,11 +223,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "It possesses a positive terminal (metal cap) and a negative terminal (metal disc)."
+      "explanation": "A cell has a positive and a negative terminal. The cylindrical torch cell shown has a raised positive cap and a flat negative end."
     },
     {
       "id": "10",
-      "question": "What is an electric battery as defined in this chapter?",
+      "question": "What arrangement is called a battery in Fig. 3.3 of this chapter?",
       "options": [
         {
           "id": "A",
@@ -248,7 +248,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The chapter calls two or more electric cells connected together a battery."
+      "explanation": "Figure 3.3 shows two or more cells connected together. In everyday speech, even a single cell may be called a battery."
     },
     {
       "id": "11",
@@ -264,7 +264,7 @@
         },
         {
           "id": "C",
-          "text": "To prevent electric shocks"
+          "text": "To reduce the risk of electric shocks"
         },
         {
           "id": "D",
@@ -273,7 +273,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Insulators cover the live conductors to ensure human safety during handling."
+      "explanation": "Intact insulation separates people from the conducting wire. Never use wires with damaged insulation or experiment with a wall socket."
     },
     {
       "id": "12",
@@ -385,7 +385,7 @@
         },
         {
           "id": "B",
-          "text": "LED only conducts current in one specific direction (polarity)"
+          "text": "An ordinary LED needs the correct polarity to glow."
         },
         {
           "id": "C",
@@ -398,11 +398,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "LEDs are diodes and require correct polarity (positive to positive, negative to negative) to function."
+      "explanation": "A filament lamp works with either polarity. A standard LED in the classroom circuit glows only when connected the right way round."
     },
     {
       "id": "17",
-      "question": "What is the original source of energy stored inside an electric cell?",
+      "question": "Which form of energy does a torch cell convert into electrical energy?",
       "options": [
         {
           "id": "A",
@@ -423,11 +423,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Internal chemical reactions are converted into electrical energy."
+      "explanation": "Chemical reactions in the cell supply electrical energy to the circuit."
     },
     {
       "id": "18",
-      "question": "You connect a circuit, but the bulb doesn't glow. Which is NOT a logical reason for this failure?",
+      "question": "In a simple torch with a filament lamp, which condition by itself would not explain why the lamp stays dark?",
       "options": [
         {
           "id": "A",
@@ -435,20 +435,20 @@
         },
         {
           "id": "B",
-          "text": "The filament is fused"
+          "text": "The filament is broken."
         },
         {
           "id": "C",
-          "text": "The wire is broken"
+          "text": "A connecting wire is broken."
         },
         {
           "id": "D",
-          "text": "The cells are placed wrong"
+          "text": "Two identical cells are installed in opposition."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "A closed switch completes the circuit; if the bulb fails, the reason lies elsewhere."
+      "explanation": "A working closed switch connects its contacts. A break elsewhere or two matching cells opposing each other can keep the lamp dark."
     },
     {
       "id": "19",
@@ -577,7 +577,7 @@
     },
     {
       "id": "24",
-      "question": "A student connects the longer lead of an LED to the negative terminal and the shorter lead to the positive terminal. What occurs?",
+      "question": "In the low-voltage circuit in Fig. 3.10, what happens when the longer LED lead is connected to negative and the shorter one to positive?",
       "options": [
         {
           "id": "A",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Reversed polarity blocks the current in an LED, preventing it from glowing."
+      "explanation": "The LED is reversed. In this circuit it does not pass enough current to light up."
     },
     {
       "id": "25",
@@ -627,7 +627,7 @@
     },
     {
       "id": "26",
-      "question": "What happens if a rubber band is connected between the ends of an electric circuit?",
+      "question": "A dry rubber band replaces a metal link in a simple cell-and-lamp circuit. What happens?",
       "options": [
         {
           "id": "A",
@@ -639,7 +639,7 @@
         },
         {
           "id": "C",
-          "text": "Current stops because rubber acts as an insulator"
+          "text": "The lamp stays dark because rubber is an insulator."
         },
         {
           "id": "D",
@@ -648,7 +648,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The rubber introduces a gap of high resistance, halting the electron flow."
+      "explanation": "The rubber conducts too poorly to let enough current through to light the lamp."
     },
     {
       "id": "27",
@@ -677,57 +677,57 @@
     },
     {
       "id": "28",
-      "question": "Which of the following sources provides Direct Current (DC)?",
+      "question": "Which of these supplies direct current to a classroom torch circuit?",
       "options": [
         {
           "id": "A",
-          "text": "Wall socket"
+          "text": "A lamp"
         },
         {
           "id": "B",
-          "text": "Electric cell"
+          "text": "An electric cell"
         },
         {
           "id": "C",
-          "text": "Lightning"
+          "text": "An open switch"
         },
         {
           "id": "D",
-          "text": "Plastic rod"
+          "text": "A copper wire alone"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Cells and batteries produce DC, where electrons flow steadily in a single direction."
+      "explanation": "A cell supplies direct current. Home wall sockets supply alternating current and must never be used for classroom experiments."
     },
     {
       "id": "29",
-      "question": "You have six cells (A through F) and want to find which one is dead. How do you accurately test them?",
+      "question": "How can you check which of six similar torch cells can light a lamp?",
       "options": [
         {
           "id": "A",
-          "text": "Look at them"
+          "text": "Compare the colours of their labels."
         },
         {
           "id": "B",
-          "text": "Connect each one individually to a working bulb in a simple circuit"
+          "text": "Test each separately in the same working one-cell lamp circuit."
         },
         {
           "id": "C",
-          "text": "Shake them"
+          "text": "Test all six together."
         },
         {
           "id": "D",
-          "text": "Put them all in water"
+          "text": "Sort them by the letters printed on them."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Isolating each cell in a known working circuit provides empirical proof of its voltage capacity."
+      "explanation": "A glow shows the cell can power that lamp. A dark lamp may mean a weak cell or poor contact, so recheck the connections."
     },
     {
       "id": "30",
-      "question": "What physically creates the high resistance 'air gap' in an open circuit?",
+      "question": "What creates the air gap in the classroom switch when the lamp is turned off?",
       "options": [
         {
           "id": "A",

@@ -144,7 +144,7 @@
     {
       "id": "B03",
       "marks": 3,
-      "question": "A calendar row has three consecutive dates. Show the sum equals three times the middle date.",
+      "question": "A calendar row shows three consecutive dates in the same month. Show that their sum is three times the middle date.",
       "solution": "Write n − 1, n, n + 1. The offsets cancel. Sum is 3n.",
       "rubric": [
         "Write n − 1, n, n + 1",
@@ -274,7 +274,7 @@
         "Start with 3x + 12",
         "Dividing by 3 gives x + 4",
         "Subtracting 4 returns x",
-        "Starting at −2 gives −6, 6, 2, then −2"
+        "Check all steps with any negative starting value and recover the starting number"
       ]
     },
     {
@@ -309,8 +309,8 @@
       "rubric": [
         "The top equals 14 + 2x",
         "2x = 22 gives x = 11",
-        "One base is 4, 11, 10",
-        "Another is 6, 11, 8"
+        "Give a base with middle 11 and end values totalling 14",
+        "Give another distinct base satisfying the same conditions"
       ]
     },
     {
@@ -343,10 +343,10 @@
       "question": "Construct a trick that always gives 8 using multiplication, addition, division and subtraction of the starting number. Prove it.",
       "solution": "Triple the chosen number to get 3x. Add 24 to get 3x + 24. Divide by 3 to obtain x + 8. Subtract x to obtain 8 in every case.",
       "rubric": [
-        "Triple the chosen number to get 3x",
-        "Add 24 to get 3x + 24",
-        "Divide by 3 to obtain x + 8",
-        "Subtract x to obtain 8 in every case"
+        "Multiply the input by a nonzero factor",
+        "Choose an addition that will give 8 after division",
+        "Show algebraically that division produces the input plus 8",
+        "Subtract the input and justify why 8 remains for every starting number"
       ]
     }
   ],

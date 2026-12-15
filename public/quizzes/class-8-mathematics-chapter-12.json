@@ -73,7 +73,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Sum the values and divide by the count: $(a + b) / 2$."
+      "explanation": "Sum the values and divide by the count: (a + b) / 2."
     },
     {
       "id": "4",
@@ -98,7 +98,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "$(3 + 7) / 2 = 10 / 2 = 5$."
+      "explanation": "(3 + 7) / 2 = 10 / 2 = 5."
     },
     {
       "id": "5",
@@ -127,7 +127,7 @@
     },
     {
       "id": "6",
-      "question": "In a standard graph, the horizontal line is conventionally labeled the:",
+      "question": "In the usual coordinate plane, what is the horizontal axis called?",
       "options": [
         {
           "id": "A",
@@ -148,11 +148,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The horizontal axis is universally standard as the x-axis."
+      "explanation": "The usual coordinate plane has a horizontal x-axis and a vertical y-axis."
     },
     {
       "id": "7",
-      "question": "Which specific statistical graph utilizes a continuous line to denote changes over a period of time?",
+      "question": "Which graph joins successive observations with line segments to show a trend over time?",
       "options": [
         {
           "id": "A",
@@ -173,11 +173,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Line graphs are perfectly suited to show trends and continuous changes over time intervals."
+      "explanation": "A line graph connects recorded values to show changes between observations. Intermediate values may be estimates."
     },
     {
       "id": "8",
-      "question": "The exact middle value of an ordered statistical data set is formally called the:",
+      "question": "For an odd number of observations arranged in order, what is the middle value called?",
       "options": [
         {
           "id": "A",
@@ -198,11 +198,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "When data is sorted by size, the central value separating higher and lower halves is the median."
+      "explanation": "With an odd count there is one middle value. With an even count the median is the mean of the two middle values."
     },
     {
       "id": "9",
-      "question": "A line graph gives the water level in a tank over time. What does a horizontal segment show?",
+      "question": "A straight horizontal segment joins two recorded water levels on a time graph. What must be true?",
       "options": [
         {
           "id": "A",
@@ -210,7 +210,7 @@
         },
         {
           "id": "B",
-          "text": "The level remains constant"
+          "text": "The two recorded levels are equal"
         },
         {
           "id": "C",
@@ -223,7 +223,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "A horizontal segment stays at the same height, so the recorded water level stays the same."
+      "explanation": "Both endpoints have the same height. This gives zero net change, even if the level fluctuated between readings."
     },
     {
       "id": "10",
@@ -252,7 +252,7 @@
     },
     {
       "id": "11",
-      "question": "If you intentionally add a new number greater than the current mean to a data set, the new mean will definitively:",
+      "question": "A new value greater than the current mean is added to a list of positive numbers. How does the mean change?",
       "options": [
         {
           "id": "A",
@@ -298,7 +298,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Sum without x $= 83$. Total data points $= 11$. For mean $= 9$, Total sum must be $9 \\times 11 = 99$. Thus $x = 99 - 83 = 16$."
+      "explanation": "Sum without x = 83. Total data points = 11. For mean = 9, Total sum must be 9 × 11 = 99. Thus x = 99 - 83 = 16."
     },
     {
       "id": "13",
@@ -323,7 +323,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Total sum $=$ Mean $\\times$ Count $= 134 \\times 15 = 2010$."
+      "explanation": "Total sum = Mean × Count = 134 × 15 = 2010."
     },
     {
       "id": "14",
@@ -348,7 +348,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "A uniform translation shifts the entire dataset, shifting the mean identically by $+10$."
+      "explanation": "A uniform translation shifts the entire dataset, shifting the mean identically by +10."
     },
     {
       "id": "15",
@@ -377,7 +377,7 @@
     },
     {
       "id": "16",
-      "question": "What is the exact mathematical mean of the first 50 natural numbers?",
+      "question": "What is the arithmetic mean of the whole numbers from 1 to 50 inclusive?",
       "options": [
         {
           "id": "A",
@@ -398,7 +398,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Sum $= (n(n+1))/2$. Mean for contiguous set $= (1+50)/2 = 25.5$."
+      "explanation": "Pair 1 with 50, 2 with 49 and so on. Each of the 25 pairs sums to 51, so the mean is 25 × 51 ÷ 50 = 25.5."
     },
     {
       "id": "17",
@@ -473,11 +473,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Sum $= 70 + y$. Total count $= 8$. $70 + y = 10.375 \\times 8 = 83$. Thus $y = 13$."
+      "explanation": "Sum = 70 + y. Total count = 8. 70 + y = 10.375 × 8 = 83. Thus y = 13."
     },
     {
       "id": "20",
-      "question": "A frequency table lists distinct values in increasing order. Which calculation helps locate the middle observation without listing all observations?",
+      "question": "A frequency table lists values in increasing order and has an odd total frequency. Which calculation locates the middle observation without listing every observation?",
       "options": [
         {
           "id": "A",
@@ -573,7 +573,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The mean is the fulcrum; total physical deviation (distance) on left strictly balances total deviation on right."
+      "explanation": "Each dot contributes its distance from the mean. The total shortfall below the mean equals the total excess above it."
     },
     {
       "id": "24",
@@ -602,7 +602,7 @@
     },
     {
       "id": "25",
-      "question": "Algebraically, if a baseline mean $a = (x_1+x_2+...+x_n)/n$, then multiplying each $x$ by a factor of 5 yields a new mean of:",
+      "question": "A set of n observations has mean a. If each value is multiplied by 5, what is the new mean?",
       "options": [
         {
           "id": "A",
@@ -618,12 +618,12 @@
         },
         {
           "id": "D",
-          "text": "a^5"
+          "text": "a⁵"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "$ (5x_1 + 5x_2 + ...) / n = 5(x_1 + x_2 + ...) / n = 5a $."
+      "explanation": "The original sum is na. The new sum is 5na and the count is still n. Dividing by n gives 5a."
     },
     {
       "id": "26",
@@ -652,7 +652,7 @@
     },
     {
       "id": "27",
-      "question": "Adding four specific values completely below the median to an existing dataset will:",
+      "question": "Four values strictly below the current median are added to a data set. What must happen to the median?",
       "options": [
         {
           "id": "A",
@@ -673,7 +673,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Adding multiple lower values drags the central midpoint index downwards, resulting in a lower (or identical) median."
+      "explanation": "The added observations are all below the old median. The new middle position or positions therefore contain values no greater than the old median."
     },
     {
       "id": "28",
@@ -702,7 +702,7 @@
     },
     {
       "id": "29",
-      "question": "To find the mean of data provided with frequencies (e.g., 3 students have a family size of 4), you must structurally:",
+      "question": "A table lists family sizes and how many pupils report each size. Which calculation gives the mean family size reported by the pupils?",
       "options": [
         {
           "id": "A",
@@ -723,11 +723,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Weighted average formula: $\\sum (f_i \\times x_i) / \\sum f_i$."
+      "explanation": "Each pupil contributes one family size. Multiply each size by its frequency, add the products and divide by the total number of pupils."
     },
     {
       "id": "30",
-      "question": "If a linear graph represents distance vs. time at a constant speed, the physical slope of the plotted line directly represents:",
+      "question": "A graph plots cumulative distance vertically against time horizontally for a journey at constant speed. What does the slope represent?",
       "options": [
         {
           "id": "A",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Slope $= \\Delta y / \\Delta x = \\text{Distance} / \\text{Time} = \\text{Speed} $."
+      "explanation": "Slope is the change in distance divided by elapsed time. At constant speed this gives the speed throughout the journey."
     }
   ]
 }

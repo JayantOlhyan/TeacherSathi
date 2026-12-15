@@ -52,7 +52,7 @@
     },
     {
       "id": "3",
-      "question": "An algebraic expression containing exactly three distinct terms is classified as a:",
+      "question": "What is a polynomial with exactly three unlike terms called?",
       "options": [
         {
           "id": "A",
@@ -68,12 +68,12 @@
         },
         {
           "id": "D",
-          "text": "Polynomial of degree 1"
+          "text": "Constant"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The prefix 'tri-' indicates three, so a polynomial or algebraic expression with exactly three terms (e.g., x² + 2x + 1) is a trinomial."
+      "explanation": "A trinomial has three terms after combining like terms. One example is x² + 2x + 1."
     },
     {
       "id": "4",
@@ -410,7 +410,7 @@
         },
         {
           "id": "B",
-          "text": " -a - 12b"
+          "text": "-a - 12b"
         },
         {
           "id": "C",
@@ -452,7 +452,7 @@
     },
     {
       "id": "19",
-      "question": "Which algebraic identity is demonstrated by the area of a large square partitioned into regions of dimensions a², ab, ab, and b²?",
+      "question": "Which identity describes a square of side a + b split into four regions with areas a², ab, ab and b²?",
       "options": [
         {
           "id": "A",
@@ -602,7 +602,7 @@
     },
     {
       "id": "25",
-      "question": "Expand the trinomial square: (a + 2b - 3c)².",
+      "question": "Use the binomial square identities to expand ((a + 2b) − 3c)².",
       "options": [
         {
           "id": "A",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Using the identity (x + y + z)² = x² + y² + z² + 2xy + 2yz + 2zx where x=a, y=2b, z=-3c: a² + 4b² + 9c² + 2(a)(2b) + 2(2b)(-3c) + 2(-3c)(a) = a² + 4b² + 9c² + 4ab - 12bc - 6ac."
+      "explanation": "Treat a + 2b as one term. Squaring the difference gives (a + 2b)² − 6c(a + 2b) + 9c². Expanding gives a² + 4ab + 4b² − 6ac − 12bc + 9c²."
     },
     {
       "id": "26",
@@ -702,7 +702,7 @@
     },
     {
       "id": "29",
-      "question": "Determine the value of k such that 4x² + 12xy + k is a perfect square trinomial.",
+      "question": "Which term k completes 4x² + 12xy + k to make the square of a binomial?",
       "options": [
         {
           "id": "A",
@@ -723,7 +723,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "A perfect square trinomial takes the form (Ax + By)² = A²x² + 2ABxy + B²y². Since A²x² = 4x², A = 2. Then 2ABxy = 12xy -> 2(2)By = 12y -> 4By = 12y -> B = 3. Therefore, k = B²y² = (3y)² = 9y²."
+      "explanation": "Start with (2x + By)². The middle term is 4Bxy, so matching the coefficient 12 gives B = 3. The last term is (3y)² = 9y²."
     },
     {
       "id": "30",
