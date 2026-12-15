@@ -611,28 +611,28 @@
     },
     {
       "id": "265",
-      "question": "In triangle ABC, AB = AC and AD is both an altitude and a median to BC. Which rules prove triangle ABD congruent to triangle ACD?",
+      "question": "In triangle ABC, AB = AC. AD is both an altitude and a median to BC. Which list contains all the applicable rules among RHS, SSS and SAS for triangles ABD and ACD?",
       "options": [
         {
           "id": "A",
-          "text": "RHS"
+          "text": "RHS only"
         },
         {
           "id": "B",
-          "text": "SSS"
+          "text": "SSS only"
         },
         {
           "id": "C",
-          "text": "SAS"
+          "text": "SAS only"
         },
         {
           "id": "D",
-          "text": "All of the above"
+          "text": "RHS, SSS and SAS"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "D",
-      "explanation": "AD is shared and AB = AC. If D is also the midpoint, BD = CD and both angles at D are right angles. RHS, SSS and SAS all apply."
+      "explanation": "AD is shared, AB = AC, BD = CD and both angles at D are right angles. Equal hypotenuses and a leg give RHS, the three side pairs give SSS, and the two legs with the right angle give SAS."
     },
     {
       "id": "266",
@@ -686,28 +686,28 @@
     },
     {
       "id": "268",
-      "question": "Rectangle ABCD with diagonal AC. ∆ABC ≅ ∆CDA by:",
+      "question": "In rectangle ABCD, draw diagonal AC. Which list contains every rule among SSS, SAS and RHS that can prove triangles ABC and CDA congruent?",
       "options": [
         {
           "id": "A",
-          "text": "SSS"
+          "text": "SSS only"
         },
         {
           "id": "B",
-          "text": "SAS"
+          "text": "SAS only"
         },
         {
           "id": "C",
-          "text": "RHS"
+          "text": "RHS only"
         },
         {
           "id": "D",
-          "text": "Any of these"
+          "text": "SSS, SAS and RHS"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "D",
-      "explanation": "Opposite sides match, AC is common and angles B and D are right angles. These facts allow SSS, SAS or RHS."
+      "explanation": "Opposite sides are equal, the diagonal AC is shared, and the included angles at B and D are right angles. These facts establish all three criteria."
     },
     {
       "id": "269",

@@ -28,7 +28,7 @@ function chapterInfo({grade,subject,chapter,locale}:Params){
   const heading = hi ? info.hi : info.en;
   const description = hi ? info.descHi : info.descEn;
   const title = `NCERT ${classLabel} ${name} · ${number} · ${heading}`;
-  return {hi,info,base,url,className,subjectName,classLabel,name,number,heading,description,title};
+  return {author:entry.video?.author,hi,info,base,url,className,subjectName,classLabel,name,number,heading,description,title};
 }
 
 export function generateMetadata({params}:{params:Params}) {
@@ -42,7 +42,7 @@ export function generateMetadata({params}:{params:Params}) {
 
 export default function ChapterPage({params}:{params:Params}){
   const {grade,subject,chapter}=params;
-  const {hi,info,base,url,className,subjectName,classLabel,name,number,heading,description,title} = chapterInfo(params);
+  const {author,hi,info,base,url,className,subjectName,classLabel,name,number,heading,description,title} = chapterInfo(params);
   const {quiz,video,pack,qa}=availability(grade,subject,chapter);
   const otherTitle = hi ? info.en : info.hi;
   const subjectUrl = `/content/${grade}/${subject}`;
@@ -62,7 +62,7 @@ export default function ChapterPage({params}:{params:Params}){
     {icon:ClipboardList,label:t("Start quiz","प्रश्नोत्तरी शुरू करें"),detail:t("Instant feedback","तुरंत प्रतिक्रिया"),href:base+"/quiz"},
     {icon:Clock,label:t("Timed practice","समयबद्ध अभ्यास"),detail:t("30 min","30 मिनट"),href:base+"/test"},
   );
-  if (video) resources.push({icon:Play,label:t("Watch lesson","वीडियो पाठ"),detail:"English Chatterbox",href:base+"/video"});
+  if (video) resources.push({icon:Play,label:t("Watch lesson","वीडियो पाठ"),detail:author ?? "YouTube",href:base+"/video"});
   if (qa) resources.push({icon:BookOpen,label:t("Questions and answers","प्रश्न और उत्तर"),detail:t("Read or present","पढ़ें या दिखाएँ"),href:base+"/qa"});
   const sequence = NCERT_SYLLABUS[className][subjectName];
   const position = sequence.findIndex(c => c.id === info.id);

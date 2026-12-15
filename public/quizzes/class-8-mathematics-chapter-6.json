@@ -627,28 +627,28 @@
     },
     {
       "id": "26",
-      "question": "What is the remainder when the polynomial 2x³ - 5x² + x - 3 is divided by (x - 2)?",
+      "question": "Which expression is equivalent to (2x + 3)(x − 4) − 2x(x − 1)?",
       "options": [
         {
           "id": "A",
-          "text": "-5"
+          "text": "−3x − 12"
         },
         {
           "id": "B",
-          "text": "-1"
+          "text": "−7x − 12"
         },
         {
           "id": "C",
-          "text": "3"
+          "text": "−3x + 12"
         },
         {
           "id": "D",
-          "text": "-3"
+          "text": "4x² − 3x − 12"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "By the Remainder Theorem, the remainder when P(x) is divided by (x - c) equals P(c). Here c = 2: P(2) = 2(2)³ - 5(2)² + 2 - 3 = 2(8) - 5(4) + 2 - 3 = 16 - 20 + 2 - 3 = -5."
+      "explanation": "Expand to get 2x² − 8x + 3x − 12 − 2x² + 2x. The square terms cancel, leaving −3x − 12."
     },
     {
       "id": "27",
@@ -697,8 +697,8 @@
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "B",
-      "explanation": "Square the first equation: (3x - 4y)² = 10² -> 9x² - 24xy + 16y² = 100. Substitute xy = -1: 9x² - 24(-1) + 16y² = 100 -> 9x² + 24 + 16y² = 100 -> 9x² + 16y² = 76. Let's re-verify: 100 - 24 = 76. Option A is 76!"
+      "correctAnswerId": "A",
+      "explanation": "Squaring gives 9x² − 24xy + 16y² = 100. Since xy = −1, the middle term is +24. Thus 9x² + 16y² = 100 − 24 = 76."
     },
     {
       "id": "29",

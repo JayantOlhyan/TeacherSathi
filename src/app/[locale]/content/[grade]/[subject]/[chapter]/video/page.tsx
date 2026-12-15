@@ -1,7 +1,6 @@
-"use client";
-
-import { useState } from "react";
-import { ArrowLeft, ExternalLink, Play } from "lucide-react";
+import { getPack } from "@/lib/teaching";
+import LessonPlayer from "./LessonPlayer";
+import { ArrowLeft } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { getVideoChapter } from "@/lib/data/verifiedVideos";
 
@@ -10,6 +9,7 @@ type Params = { grade: string; subject: string; chapter: string; locale: string 
 export default function VideoPlayerPage({ params }: { params: Params }) {
   const { grade, subject, chapter, locale } = params;
   const lesson = getVideoChapter(grade, subject, chapter);
+  const checkpoint = getPack(grade, subject, chapter)?.lesson;
   const hi = locale === "hi";
   const title = hi ? lesson?.info.hi : lesson?.info.en;
   const back = lesson ? `/content/${grade}/${subject}/${chapter}` : "/content";
@@ -31,8 +31,23 @@ export default function VideoPlayerPage({ params }: { params: Params }) {
         <h1 className="mb-6 mt-2 text-3xl font-semibold sm:text-4xl">
           {title ?? (hi ? "अध्याय नहीं मिला" : "Chapter not found")}
         </h1>
-        {lesson?.videoId && title ? (
-          <LessonPlayer key={lesson.videoId} videoId={lesson.videoId} title={title} hi={hi} />
+        {lesson?.video && title ? (
+          <>
+            <LessonPlayer key={lesson.video.videoId} video={lesson.video} title={title} hi={hi} />
+            {checkpoint && (
+              <section className="mt-8 border-t border-white/20 pt-6">
+                <h2 className="text-xl font-semibold">{hi ? "अपनी समझ जाँचें" : "Check your understanding"}</h2>
+                <p className="my-4">{checkpoint.exit}</p>
+                <details>
+                  <summary className="cursor-pointer text-emerald-200 underline">{hi ? "उत्तर देखें" : "Reveal answer"}</summary>
+                  <p className="my-3">{checkpoint.answer}</p>
+                </details>
+                <Link href={back + "/quiz"} className="mt-5 inline-block underline">
+                  {hi ? "अध्याय की क्विज़ हल करें" : "Take the chapter quiz"}
+                </Link>
+              </section>
+            )}
+          </>
         ) : lesson ? (
           <p role="status" className="rounded-xl bg-white/10 p-6 text-emerald-50">
             {hi ? "इस अध्याय के लिए अभी तक कोई पूर्ण वीडियो पाठ सत्यापित नहीं हुआ है।" :
@@ -41,48 +56,5 @@ export default function VideoPlayerPage({ params }: { params: Params }) {
         ) : null}
       </div>
     </main>
-  );
-}
-
-function LessonPlayer({ videoId, title, hi }: { videoId: string; title: string; hi: boolean }) {
-  const [loaded, setLoaded] = useState(false);
-  function play() {
-    setLoaded(true);
-    try {
-      localStorage.setItem("last_sathi_view", window.location.pathname);
-      localStorage.setItem("last_sathi_view_title", `Video · ${title}`);
-    } catch {
-      // Lesson playback remains available when the browser blocks local storage.
-    }
-  }
-
-  return (
-    <section aria-label={title}>
-      <div className="aspect-video overflow-hidden rounded-xl border border-white/20 bg-black">
-        {loaded ? (
-          <iframe
-            src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1`}
-            className="h-full w-full"
-            title={title}
-            referrerPolicy="strict-origin-when-cross-origin"
-            allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
-            allowFullScreen
-          />
-        ) : (
-          <button type="button" onClick={play}
-            className="flex h-full w-full items-center justify-center gap-3 bg-[#103D2A] text-lg font-semibold hover:bg-[#155136] focus-visible:outline focus-visible:outline-4 focus-visible:-outline-offset-4">
-            <Play aria-hidden fill="currentColor" />
-            {hi ? "YouTube पर पाठ चलाएँ" : "Play YouTube lesson"}
-          </button>
-        )}
-      </div>
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-        <p className="text-emerald-100">English Chatterbox</p>
-        <a href={`https://www.youtube.com/watch?v=${videoId}`} target="_blank" rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 py-3 font-medium underline underline-offset-4">
-          {hi ? "YouTube पर अलग से खोलें" : "Open on YouTube"} <ExternalLink aria-hidden size={16} />
-        </a>
-      </div>
-    </section>
   );
 }

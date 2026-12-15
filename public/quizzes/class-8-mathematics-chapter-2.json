@@ -102,7 +102,7 @@
     },
     {
       "id": "5",
-      "question": "The mathematical expression y³ is commonly read as:",
+      "question": "Which phrase means y³?",
       "options": [
         {
           "id": "A",
@@ -110,20 +110,20 @@
         },
         {
           "id": "B",
-          "text": "y cubed"
+          "text": "three times y"
         },
         {
           "id": "C",
-          "text": "y to the third"
+          "text": "y plus three"
         },
         {
           "id": "D",
-          "text": "Both B and C"
+          "text": "y cubed"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "D",
-      "explanation": "Raising a variable or number to the power 3 is commonly spoken as either 'y cubed' or 'y to the third power'."
+      "explanation": "The exponent 3 in y³ means y × y × y, read as y cubed."
     },
     {
       "id": "6",
@@ -377,7 +377,7 @@
     },
     {
       "id": "16",
-      "question": "The simplification of (3²)³ results in:",
+      "question": "Write (3²)³ as a single power of 3.",
       "options": [
         {
           "id": "A",
@@ -385,20 +385,20 @@
         },
         {
           "id": "B",
-          "text": "3⁶"
+          "text": "3⁸"
         },
         {
           "id": "C",
-          "text": "9³"
+          "text": "3⁹"
         },
         {
           "id": "D",
-          "text": "Both B and C are mathematically equivalent"
+          "text": "3⁶"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "D",
-      "explanation": "By the power of a power rule (aᵐ)ⁿ = aᵐⁿ, (3²)³ = 3⁶. Since 3² = 9, it also equals 9³. Thus both B (3⁶ = 729) and C (9³ = 729) are mathematically equivalent."
+      "explanation": "There are three factors of 3², so the exponent is 2 + 2 + 2 = 6."
     },
     {
       "id": "17",

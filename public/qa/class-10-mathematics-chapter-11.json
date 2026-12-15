@@ -262,15 +262,15 @@
       "type": "long",
       "marks": 4,
       "difficulty": "Hard",
-      "question": "Analytical Challenge: A round table cover has six equal designs as shown in the standard figure. If the radius of the cover is $28\\text{ cm}$, find the cost of making the designs at the rate of $₹0.35$ per $\\text{cm}^2$. (Use $\\sqrt{3} = 1.7$)",
-      "questionHi": "विश्लेषणात्मक चुनौती: एक गोल मेज़पोश (table cover) पर छह समान डिज़ाइन बने हुए हैं जैसा कि मानक आकृति में दिखाया गया है। यदि मेज़पोश की त्रिज्या $28\\text{ सेमी}$ है, तो $₹0.35$ प्रति $\\text{सेमी}^2$ की दर से इन डिज़ाइनों को बनाने की लागत ज्ञात कीजिए। ($\\sqrt{3} = 1.7$ का प्रयोग करें)",
-      "answer": "The 6 equal designs lie exactly in the 6 identical segments formed by a regular hexagon inscribed inside the circular cover.\n\nAngle of one sector ($\\theta$) $= \\frac{360^\\circ}{6} = 60^\\circ$.\n\nThe triangle formed in one sector is equilateral ($r = 28\\text{ cm}, \\theta = 60^\\circ$).\n\n$$\\text{Area of 1 sector} = \\frac{60}{360} \\times \\frac{22}{7} \\times 28^2 = \\frac{1}{6} \\times \\frac{22}{7} \\times 784 = \\frac{1232}{3} \\approx 410.66\\text{ cm}^2$$\n\n$$\\text{Area of 1 equilateral } \\Delta = \\frac{\\sqrt{3}}{4} \\times 28^2 = \\frac{1.7}{4} \\times 784 = 1.7 \\times 196 = 333.2\\text{ cm}^2$$\n\n$$\\text{Area of 1 design segment} = 410.66 - 333.2 = 77.46\\text{ cm}^2$$\n\n$$\\text{Total Area of 6 designs} = 6 \\times 77.46 = 464.76\\text{ cm}^2$$\n\n$$\\text{Total Cost} = 464.76 \\times 0.35 = \\text{₹}162.66$$\n\nThe total cost of making the designs is approximately **₹162.68**. *(Slight decimal variations may occur based on rounding).* ",
-      "answerHi": "6 समान डिज़ाइन वृत्ताकार मेज़पोश के अंदर खुदे हुए एक सम षट्भुज (regular hexagon) द्वारा बने 6 समान वृत्तखंडों में ठीक-ठीक स्थित हैं।\n\nएक त्रिज्यखंड का कोण ($\\theta$) $= \\frac{360^\\circ}{6} = 60^\\circ$।\n\nएक त्रिज्यखंड में बना त्रिभुज समबाहु है ($r = 28\\text{ सेमी}, \\theta = 60^\\circ$)।\n\n$$\\text{1 त्रिज्यखंड का क्षेत्रफल} = \\frac{60}{360} \\times \\frac{22}{7} \\times 28^2 = \\frac{1}{6} \\times \\frac{22}{7} \\times 784 = \\frac{1232}{3} \\approx 410.66\\text{ सेमी}^2$$\n\n$$\\text{1 समबाहु } \\Delta \\text{ का क्षेत्रफल} = \\frac{\\sqrt{3}}{4} \\times 28^2 = \\frac{1.7}{4} \\times 784 = 1.7 \\times 196 = 333.2\\text{ सेमी}^2$$\n\n$$\\text{1 डिज़ाइन वृत्तखंड का क्षेत्रफल} = 410.66 - 333.2 = 77.46\\text{ सेमी}^2$$\n\n$$\\text{6 डिज़ाइनों का कुल क्षेत्रफल} = 6 \\times 77.46 = 464.76\\text{ सेमी}^2$$\n\n$$\\text{कुल लागत} = 464.76 \\times 0.35 = \\text{₹}162.66$$\n\nडिज़ाइन बनाने की कुल लागत लगभग **₹162.68** है। *(राउंडिंग के आधार पर मामूली दशमलव भिन्नताएँ हो सकती हैं)।*",
+      "question": "A regular hexagon is inscribed in a circular table cover of radius 28 cm. The six regions inside the circle but outside the hexagon are embroidered at ₹0.35 per cm². Find the total cost using $\\pi\\approx22/7$ and $\\sqrt{3}\\approx1.7$.",
+      "questionHi": "28 सेमी त्रिज्या वाले गोल मेज़पोश में एक सम षट्भुज अंकित है। वृत्त के अंदर और षट्भुज के बाहर के छह भागों पर ₹0.35 प्रति वर्ग सेमी की दर से कढ़ाई की जाती है। $\\pi\\approx22/7$ और $\\sqrt{3}\\approx1.7$ लेकर कुल लागत ज्ञात कीजिए।",
+      "answer": "The circle has area $(22/7)\\times28^2=2464$ cm² using the given approximation. Joining the centre to the vertices gives six equilateral triangles of side 28 cm. Each has area $(1.7/4)\\times28^2=333.2$ cm². The embroidered area is $2464-6\\times333.2=464.8$ cm². The estimated cost is ₹$464.8\\times0.35=$ ₹162.68.",
+      "answerHi": "दिए गए सन्निकट मान से वृत्त का क्षेत्रफल $(22/7)\\times28^2=2464$ वर्ग सेमी है। केंद्र को शीर्षों से जोड़ने पर 28 सेमी भुजा वाले छह समबाहु त्रिभुज बनते हैं। प्रत्येक का क्षेत्रफल $(1.7/4)\\times28^2=333.2$ वर्ग सेमी है। कढ़ाई का क्षेत्रफल $2464-6\\times333.2=464.8$ वर्ग सेमी है। अनुमानित लागत ₹$464.8\\times0.35=$ ₹162.68 है।",
       "keyPoints": [
-        "Calculate area of sector (60°).",
-        "Calculate area of equilateral triangle.",
-        "Design area = Sector - Triangle.",
-        "Multiply by 6 and then by cost rate."
+        "Area of circle = 2464 cm²",
+        "Area of hexagon = 6 × 333.2 cm²",
+        "Embroidered area = 464.8 cm²",
+        "Cost = ₹162.68"
       ]
     }
   ]

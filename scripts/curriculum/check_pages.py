@@ -15,6 +15,8 @@ def run(port):
     folder = APP / "src/lib/teaching"
     routes = json.loads((folder / "routes.json").read_text())
 
+    videos = json.loads((APP / "src/lib/data/videoLessons.json").read_text())
+
     def get(path):
         with urlopen(base + path, timeout=30) as response:
             if response.status != 200:
@@ -40,6 +42,12 @@ def run(port):
             pack = json.loads((folder / "packs" / (name + ".json")).read_text())
             path = "content/" + route
             for language in ("", "hi/"):
+                video = videos[route]
+                page = get(language + path + "/video").decode()
+                if ("watch?v=" + video["videoId"] not in page or "/channel/" + video["channelId"] not in page
+                        or ("<button" in page.split("<main")[-1].split("</main>")[0]) != video["embeddable"]
+                        or "<details" not in page):
+                    raise ValueError("missing video source, player or question")
                 revision = get(language + path + "/practice?view=revision").decode()
                 if diagram not in revision or pack["source"]["url"] not in revision:
                     raise ValueError(f"missing diagram or NCERT link in {language or 'en'}")
@@ -47,7 +55,7 @@ def run(port):
             if any("practice-" + q["id"] not in questions for q in pack["questions"]):
                 raise ValueError("incomplete Q&A")
             overview = get(path).decode()
-            if any(path + suffix not in overview for suffix in ("/qa", "/practice", "/quiz")):
+            if any(path + suffix not in overview for suffix in ("/qa", "/practice", "/quiz", "/video")):
                 raise ValueError("missing overview links")
             student = get(path + "/practice?view=worksheet").decode()
             teacher = get(path + "/practice?view=worksheet&key=1").decode()

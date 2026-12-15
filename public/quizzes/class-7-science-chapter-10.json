@@ -52,7 +52,7 @@
     },
     {
       "id": "3",
-      "question": "What are the three basic raw materials needed for photosynthesis?",
+      "question": "Which pair of raw materials and source of energy are needed for photosynthesis?",
       "options": [
         {
           "id": "A",
@@ -60,7 +60,7 @@
         },
         {
           "id": "B",
-          "text": "Carbon dioxide, Water, and Sunlight"
+          "text": "Carbon dioxide and water, with energy from sunlight"
         },
         {
           "id": "C",
@@ -73,7 +73,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Plants combine atmospheric CO2 and soil water, powered by sunlight, to create biomass."
+      "explanation": "Carbon dioxide and water supply matter. Chlorophyll absorbs the light energy needed to make food."
     },
     {
       "id": "4",
@@ -152,7 +152,7 @@
     },
     {
       "id": "7",
-      "question": "Which vascular structure transports the manufactured food (glucose) from leaves to the rest of the plant?",
+      "question": "Which tissue carries sugars from leaves to growing or storage regions of the plant?",
       "options": [
         {
           "id": "A",
@@ -173,7 +173,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Phloem distributes the energetic products of photosynthesis for growth and storage."
+      "explanation": "Phloem transports food, mainly in the form of dissolved sugars."
     },
     {
       "id": "8",
@@ -302,7 +302,7 @@
     },
     {
       "id": "13",
-      "question": "If you cover a part of a leaf with black paper and leave the plant in sunlight, what will happen to the covered part during an iodine test?",
+      "question": "Part of a destarched leaf is covered with opaque paper on both sides. After several hours in sunlight, what is expected in the covered area during a starch test?",
       "options": [
         {
           "id": "A",
@@ -314,7 +314,7 @@
         },
         {
           "id": "C",
-          "text": "It shows no color change because no starch was formed"
+          "text": "It does not turn blue-black."
         },
         {
           "id": "D",
@@ -323,7 +323,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "By blocking sunlight, you halt photosynthesis, proving light is an absolute requirement."
+      "explanation": "Without light the covered part cannot photosynthesise. Destarching first reduces the chance of detecting starch made earlier."
     },
     {
       "id": "14",
@@ -352,7 +352,7 @@
     },
     {
       "id": "15",
-      "question": "If a plant with variegated (green and white) leaves is tested for starch, which specific parts will turn blue-black?",
+      "question": "A destarched plant with green and white leaf patches is exposed to sunlight for a few hours. Which patches should turn blue-black in a starch test?",
       "options": [
         {
           "id": "A",
@@ -427,7 +427,7 @@
     },
     {
       "id": "18",
-      "question": "Do non-green parts of a plant, like young green stems, perform photosynthesis?",
+      "question": "Can a young green stem carry out photosynthesis in sunlight?",
       "options": [
         {
           "id": "A",
@@ -452,7 +452,7 @@
     },
     {
       "id": "19",
-      "question": "How does ambient temperature affect the transport of water upward in plants?",
+      "question": "How can a moderate rise in temperature affect water transport in a well-watered plant if its stomata remain open?",
       "options": [
         {
           "id": "A",
@@ -460,7 +460,7 @@
         },
         {
           "id": "B",
-          "text": "Warm conditions speed up water transport due to increased evaporation (transpiration pull)"
+          "text": "Faster evaporation can increase the upward movement of water."
         },
         {
           "id": "C",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Higher temperatures drive transpiration, creating a negative pressure that pulls water up the xylem faster."
+      "explanation": "Water lost from leaves by transpiration helps pull more water up the stem. Extreme heat or water shortage may close stomata."
     },
     {
       "id": "20",
@@ -502,7 +502,7 @@
     },
     {
       "id": "21",
-      "question": "What is the perfectly balanced chemical word equation for photosynthesis?",
+      "question": "Which word equation summarises photosynthesis in the presence of light and chlorophyll?",
       "options": [
         {
           "id": "A",
@@ -510,7 +510,7 @@
         },
         {
           "id": "B",
-          "text": "Carbon dioxide + Water + (Sunlight/Chlorophyll) → Glucose + Oxygen"
+          "text": "Carbon dioxide + water → glucose + oxygen"
         },
         {
           "id": "C",
@@ -523,11 +523,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "This equation encapsulates the conversion of inorganic matter into organic fuel using solar energy."
+      "explanation": "Light provides energy and chlorophyll absorbs it. Neither is a raw material consumed like carbon dioxide or water."
     },
     {
       "id": "22",
-      "question": "What would happen to life on Earth if a catastrophe caused all photosynthetic organisms to disappear?",
+      "question": "What would happen over time if all photosynthesis stopped on Earth?",
       "options": [
         {
           "id": "A",
@@ -535,7 +535,7 @@
         },
         {
           "id": "B",
-          "text": "Oxygen levels would plummet and the entire global food web would collapse, leading to mass extinction"
+          "text": "Many food chains would lose their food supply and oxygen production by photosynthesis would stop."
         },
         {
           "id": "C",
@@ -548,7 +548,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Plants are the foundational primary producers; without them, aerobic life and food chains cannot exist."
+      "explanation": "Most food chains depend on photosynthetic producers. Consumers would lose their source of food directly or indirectly."
     },
     {
       "id": "23",
@@ -627,32 +627,32 @@
     },
     {
       "id": "26",
-      "question": "Which specialized vascular tissue is responsible for moving the glucose manufactured in the leaves down to the roots for storage?",
+      "question": "A diagram shows water moving from roots to leaves along path X and food moving from leaves to a tuber along Y. Which tissues form X and Y?",
       "options": [
         {
           "id": "A",
-          "text": "Xylem"
+          "text": "Both are xylem."
         },
         {
           "id": "B",
-          "text": "Epidermis"
+          "text": "X is phloem and Y is xylem."
         },
         {
           "id": "C",
-          "text": "Phloem"
+          "text": "X is xylem and Y is phloem."
         },
         {
           "id": "D",
-          "text": "Cambium"
+          "text": "Both are phloem."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Phloem utilizes active transport to move sugary sap to sinks like roots and fruits."
+      "explanation": "Xylem supplies water to leaves, whereas phloem delivers sugars to storage organs such as potato tubers."
     },
     {
       "id": "27",
-      "question": "Potatoes grow deep underground in the dark, yet they are packed full of starch. How does the starch get there?",
+      "question": "How does starch accumulate in a potato tuber growing underground?",
       "options": [
         {
           "id": "A",
@@ -660,7 +660,7 @@
         },
         {
           "id": "B",
-          "text": "Glucose made in the sunlit leaves is transported via phloem to the underground stem, where it is converted and stored as starch"
+          "text": "Sugars made in leaves travel through phloem to the tuber, where they are converted to starch."
         },
         {
           "id": "C",
@@ -673,11 +673,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Tubers are storage organs that rely entirely on the photosynthetic output of the aerial leaves."
+      "explanation": "The tuber is a modified stem that stores food. The leaves use sunlight to make the food supplied to it."
     },
     {
       "id": "28",
-      "question": "Why must a potted plant be kept in a dark room for 36-48 hours before conducting a photosynthesis experiment (destarching)?",
+      "question": "Why is a potted plant kept in darkness before testing whether light is needed for starch formation?",
       "options": [
         {
           "id": "A",
@@ -685,7 +685,7 @@
         },
         {
           "id": "B",
-          "text": "To force the plant to use up all stored starch, ensuring any new starch detected was made strictly during the experiment"
+          "text": "To reduce the starch already present in the leaves"
         },
         {
           "id": "C",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Destarching establishes a zero-baseline, which is critical for experimental validity."
+      "explanation": "In darkness, leaves do not photosynthesise and previously stored starch is used up. A control test can check that the leaves are destarched."
     },
     {
       "id": "29",

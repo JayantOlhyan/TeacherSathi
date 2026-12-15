@@ -152,7 +152,7 @@
     },
     {
       "id": "7",
-      "question": "Which of these is a fast change?",
+      "question": "Which change usually takes the least time?",
       "options": [
         {
           "id": "A",
@@ -164,7 +164,7 @@
         },
         {
           "id": "C",
-          "text": "Melting of ice"
+          "text": "A small ice cube melting in a warm room"
         },
         {
           "id": "D",
@@ -173,7 +173,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Melting occurs rapidly compared to biological growth or chemical rusting."
+      "explanation": "A small ice cube can melt in minutes. Noticeable growth or rusting usually takes longer."
     },
     {
       "id": "8",
@@ -402,7 +402,7 @@
     },
     {
       "id": "17",
-      "question": "Why do devices like torch batteries eventually stop working?",
+      "question": "Why does a non-rechargeable torch cell eventually run down during use?",
       "options": [
         {
           "id": "A",
@@ -410,7 +410,7 @@
         },
         {
           "id": "B",
-          "text": "The material inside undergoes an irreversible change"
+          "text": "The chemicals needed to supply current are used up."
         },
         {
           "id": "C",
@@ -423,7 +423,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Batteries deplete their energy through irreversible chemical changes."
+      "explanation": "Chemical changes in the cell supply electrical energy. Ordinary non-rechargeable cells cannot be restored by charging."
     },
     {
       "id": "18",
@@ -702,28 +702,28 @@
     },
     {
       "id": "29",
-      "question": "How does the study of \"Changes Around Us\" link to groundwater?",
+      "question": "How could you test whether wing shape affects how far a paper plane travels?",
       "options": [
         {
           "id": "A",
-          "text": "Water moving underground is an invisible physical change"
+          "text": "Change the wing shape alone and compare repeated flights."
         },
         {
           "id": "B",
-          "text": "Groundwater is a chemical"
+          "text": "Change both the paper and wing shape."
         },
         {
           "id": "C",
-          "text": "It causes rust"
+          "text": "Compare the colours of two planes without flying them."
         },
         {
           "id": "D",
-          "text": "It makes the soil green"
+          "text": "Launch each design from a different height."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The text notes that some changes are imperceptible, like subterranean water movement."
+      "explanation": "Keeping the paper, launch height and throwing method the same helps isolate the effect of wing shape."
     },
     {
       "id": "30",

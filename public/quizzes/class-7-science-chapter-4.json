@@ -52,7 +52,7 @@
     },
     {
       "id": "3",
-      "question": "Which non-metal is absolutely essential for all living organisms to breathe?",
+      "question": "Which gaseous non-metal do humans use for aerobic respiration?",
       "options": [
         {
           "id": "A",
@@ -152,7 +152,7 @@
     },
     {
       "id": "7",
-      "question": "Which metal is uniquely liquid at normal room temperature?",
+      "question": "Which of these metals is liquid at 20 °C under normal atmospheric pressure?",
       "options": [
         {
           "id": "A",
@@ -302,7 +302,7 @@
     },
     {
       "id": "13",
-      "question": "Which of the following is a rare, very soft metal that can actually be cut with a knife?",
+      "question": "Which of these metals is soft enough to be cut with a knife?",
       "options": [
         {
           "id": "A",
@@ -327,28 +327,28 @@
     },
     {
       "id": "14",
-      "question": "How do the oxides of metals differ chemically from non-metal oxides?",
+      "question": "What do litmus tests show when magnesium oxide and sulphur dioxide are separately mixed with water?",
       "options": [
         {
           "id": "A",
-          "text": "Metal oxides are acidic, non-metal oxides are basic"
+          "text": "Magnesium oxide gives an acidic mixture and sulphur dioxide gives a basic solution."
         },
         {
           "id": "B",
-          "text": "Metal oxides are basic, non-metal oxides are acidic"
+          "text": "Magnesium oxide gives a basic mixture and sulphur dioxide gives an acidic solution."
         },
         {
           "id": "C",
-          "text": "Both are neutral"
+          "text": "Both mixtures are neutral."
         },
         {
           "id": "D",
-          "text": "Both are acidic"
+          "text": "Both mixtures are acidic."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "When dissolved in water, metal oxides form bases, while non-metal oxides form acids."
+      "explanation": "Magnesium oxide forms magnesium hydroxide in water, turning red litmus blue. Sulphur dioxide in water turns blue litmus red."
     },
     {
       "id": "15",
@@ -498,7 +498,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Sodium's extreme reactivity causes it to combust upon contact with ambient moisture."
+      "explanation": "Sodium reacts readily with oxygen and water. Kerosene keeps it away from air and moisture."
     },
     {
       "id": "21",
@@ -527,53 +527,53 @@
     },
     {
       "id": "22",
-      "question": "You place three iron nails in separate test tubes: one in oil, one in plain water, and one in vinegar. Which nail will completely resist rusting and why?",
+      "question": "Which of these iron nails is best protected against rusting in moist air?",
       "options": [
         {
           "id": "A",
-          "text": "The one in water"
+          "text": "An uncoated nail in water exposed to air"
         },
         {
           "id": "B",
-          "text": "The one in vinegar"
+          "text": "A nail wrapped in damp cotton"
         },
         {
           "id": "C",
-          "text": "The one in oil, because it forms a barrier blocking moisture and atmospheric oxygen"
+          "text": "A dry nail completely coated with oil"
         },
         {
           "id": "D",
-          "text": "All will rust"
+          "text": "A nail sprayed with salt water"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Rusting strictly requires both oxygen and water; oil deprives the iron of both."
+      "explanation": "Rusting needs both oxygen and moisture. An intact oil coating limits their contact with the iron."
     },
     {
       "id": "23",
-      "question": "Why can't sulphur be used instead of zinc to coat iron and prevent rusting?",
+      "question": "How does a continuous layer of zinc help protect iron from rusting?",
       "options": [
         {
           "id": "A",
-          "text": "Sulphur is too expensive"
+          "text": "It changes iron into a non-metal."
         },
         {
           "id": "B",
-          "text": "Sulphur is a brittle non-metal and cannot form a continuous, cohesive protective layer"
+          "text": "It separates the iron surface from air and moisture."
         },
         {
           "id": "C",
-          "text": "Sulphur directly causes rusting"
+          "text": "It makes iron absorb more moisture."
         },
         {
           "id": "D",
-          "text": "Sulphur dissolves in water"
+          "text": "It removes all oxygen from the air."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Unlike zinc (galvanization), non-metals lack the malleability to adhere as a protective film."
+      "explanation": "Coating iron with zinc is called galvanisation. The coating acts as a barrier against oxygen and water."
     },
     {
       "id": "24",
@@ -652,53 +652,53 @@
     },
     {
       "id": "27",
-      "question": "Why is copper often preferred over iron for the construction of high-end boiling pans?",
+      "question": "What property of copper helps a copper pan base spread heat quickly?",
       "options": [
         {
           "id": "A",
-          "text": "Copper rusts faster"
+          "text": "Copper is a thermal insulator."
         },
         {
           "id": "B",
-          "text": "Copper is cheaper"
+          "text": "Copper melts at the boiling point of water."
         },
         {
           "id": "C",
-          "text": "Copper conducts heat vastly better and is highly resistant to corrosive rusting compared to iron"
+          "text": "Copper is a good conductor of heat."
         },
         {
           "id": "D",
-          "text": "Copper is lighter"
+          "text": "Copper is magnetic."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Copper's superior thermal conductivity and chemical stability make it ideal for culinary applications."
+      "explanation": "Heat moves readily through copper from the hotter part of the base towards the cooler parts."
     },
     {
       "id": "28",
-      "question": "Which of the following pairs of non-metals are highly reactive and commonly utilized in the manufacturing of matchsticks?",
+      "question": "Which pair consists of two non-metals?",
       "options": [
         {
           "id": "A",
-          "text": "Sulphur and Phosphorus"
+          "text": "Sulphur and phosphorus"
         },
         {
           "id": "B",
-          "text": "Gold and Silver"
+          "text": "Gold and silver"
         },
         {
           "id": "C",
-          "text": "Nitrogen and Carbon"
+          "text": "Nitrogen and copper"
         },
         {
           "id": "D",
-          "text": "Chlorine and Iodine"
+          "text": "Iron and iodine"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Their low ignition temperatures and rapid reactivity make them perfect for combustion-based applications."
+      "explanation": "Sulphur and phosphorus are both non-metals. Each other pair contains at least one metal."
     },
     {
       "id": "29",

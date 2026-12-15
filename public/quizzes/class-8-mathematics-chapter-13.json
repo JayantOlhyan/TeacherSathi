@@ -52,7 +52,7 @@
     },
     {
       "id": "3",
-      "question": "What is the precise numerical coefficient of $x$ in the algebraic term $7x^2$?",
+      "question": "What is the coefficient of x² in the term 7x²?",
       "options": [
         {
           "id": "A",
@@ -73,7 +73,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The coefficient is the constant numerical multiplier at the front, which is 7."
+      "explanation": "Since 7x² = 7 × x², the coefficient of x² is 7."
     },
     {
       "id": "4",
@@ -277,7 +277,7 @@
     },
     {
       "id": "12",
-      "question": "In a 3-row number pyramid, the bottom row reads $a, b, c$. The top number is algebraically:",
+      "question": "A pyramid starts with a, b and c. Each block above is the sum of the two immediately below. Which expression gives the top number?",
       "options": [
         {
           "id": "A",
@@ -302,7 +302,7 @@
     },
     {
       "id": "13",
-      "question": "In a 3-row pyramid, the bottom row has $12, c, 8$. The final top number is 60. What is the value of $c$?",
+      "question": "A pyramid starts with 12, c and 8. Each block above adds the two immediately below. If the top is 60, what is c?",
       "options": [
         {
           "id": "A",
@@ -402,7 +402,7 @@
     },
     {
       "id": "17",
-      "question": "If a student's final calculated answer in the date trick is exactly 394, what date (M/D) did they choose?",
+      "question": "A date in a leap year is coded as 100M + D + 165, where M is the month number and D is the day. Which date (MM/DD) gives 394?",
       "options": [
         {
           "id": "A",
@@ -427,7 +427,7 @@
     },
     {
       "id": "18",
-      "question": "If the final answer in the date trick is 1269, what is the precise date?",
+      "question": "Dates are coded by 100M + D + 165, where M is the month number and D is the day. Decode 1269 as MM/DD.",
       "options": [
         {
           "id": "A",
@@ -527,7 +527,7 @@
     },
     {
       "id": "22",
-      "question": "If the first four Virahanka-Fibonacci numbers (1, 2, 3, 5) comprise the bottom of a 4-row pyramid, what is the exact top number?",
+      "question": "A number pyramid has 1, 2, 3 and 5 along its bottom row. Each block above is the sum of the two neighbouring blocks directly below it. What number is at the top?",
       "options": [
         {
           "id": "A",
@@ -547,8 +547,8 @@
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "C",
-      "explanation": "Top block evaluates based on pyramid summation structure."
+      "correctAnswerId": "B",
+      "explanation": "The next row contains 3, 5 and 8. Above that are 3 + 5 = 8 and 5 + 8 = 13. The top is 8 + 13 = 21."
     },
     {
       "id": "23",
@@ -602,7 +602,7 @@
     },
     {
       "id": "25",
-      "question": "How do you surgically alter the above trick so the final fixed answer is always 5?",
+      "question": "Multiply a number by 3, add 6, divide the result by 3 and subtract the original number. Which single change makes the result 5 for every starting number?",
       "options": [
         {
           "id": "A",
@@ -677,7 +677,7 @@
     },
     {
       "id": "28",
-      "question": "Using strict algebra, why does the 2x2 grid sum mentioned earlier always exactly equal $4a + 16$?",
+      "question": "The top left date in a 2 × 2 block of a seven-column calendar is a. Why is the sum of the four dates 4a + 16?",
       "options": [
         {
           "id": "A",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Simplifying the algebraic addition directly yields the constant expression $4a + 16$."
+      "explanation": "Dates increase by 1 across a row and by 7 down a column. The offsets from a are 0, 1, 7 and 8, which sum to 16."
     },
     {
       "id": "29",

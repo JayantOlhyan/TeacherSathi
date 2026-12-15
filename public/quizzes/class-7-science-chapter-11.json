@@ -52,7 +52,7 @@
     },
     {
       "id": "3",
-      "question": "Materials that allow light to pass through them completely unhindered, like clear glass, are:",
+      "question": "Which term describes materials such as clear glass that allow objects to be seen distinctly through them?",
       "options": [
         {
           "id": "A",
@@ -73,7 +73,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Transparent media transmit light without scattering, allowing for clear image formation."
+      "explanation": "Transparent materials transmit enough light with little scattering for objects behind them to be seen clearly."
     },
     {
       "id": "4",
@@ -385,7 +385,7 @@
         },
         {
           "id": "B",
-          "text": "Though non-luminous, they act as massive mirrors, reflecting sunlight to Earth"
+          "text": "They reflect sunlight towards Earth."
         },
         {
           "id": "C",
@@ -398,11 +398,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Planets are highly reflective bodies that shine with borrowed stellar light."
+      "explanation": "Planets are visible because some of the sunlight falling on them is reflected towards our eyes."
     },
     {
       "id": "17",
-      "question": "If you have two distinct torches shining on one ball from different angles in a dark room, what will you see on the screen?",
+      "question": "Two small torches shine on an opaque ball from different angles. Both beams reach a screen behind it. What can form if the shadow regions are well separated?",
       "options": [
         {
           "id": "A",
@@ -423,7 +423,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Each independent light source is blocked from a different angle, creating multiple shadows."
+      "explanation": "The ball blocks each beam in a different direction, producing two shadows on the screen."
     },
     {
       "id": "18",
@@ -527,7 +527,7 @@
     },
     {
       "id": "22",
-      "question": "You align three matchboxes with holes. Light passes through all three. You shift the middle box 2 centimeters. What happens and why?",
+      "question": "Three small holes lie in a straight line between a torch and an observer. What happens to the direct view of the torch if the middle hole moves fully out of line?",
       "options": [
         {
           "id": "A",
@@ -539,7 +539,7 @@
         },
         {
           "id": "C",
-          "text": "The light is blocked because light cannot curve around the newly formed obstacle"
+          "text": "The direct view is blocked."
         },
         {
           "id": "D",
@@ -548,7 +548,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "This is a classic experimental validation of the rectilinear propagation of light."
+      "explanation": "Light travels in straight lines through uniform air. The middle card now blocks the line of sight."
     },
     {
       "id": "23",

@@ -77,7 +77,7 @@
     },
     {
       "id": "4",
-      "question": "Which specific part of the electric bulb glows to give light?",
+      "question": "Which part of an incandescent bulb glows when current passes through it?",
       "options": [
         {
           "id": "A",
@@ -227,7 +227,7 @@
     },
     {
       "id": "10",
-      "question": "What exactly is a battery?",
+      "question": "What is an electric battery as defined in this chapter?",
       "options": [
         {
           "id": "A",
@@ -248,7 +248,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Multiple cells connected properly in series constitute a battery."
+      "explanation": "The chapter calls two or more electric cells connected together a battery."
     },
     {
       "id": "11",
@@ -277,7 +277,7 @@
     },
     {
       "id": "12",
-      "question": "In standard circuit diagrams, which direction is conventional electric current shown to flow?",
+      "question": "In the wires outside a single cell in a closed circuit, which way does conventional current flow?",
       "options": [
         {
           "id": "A",
@@ -298,7 +298,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Convention dictates current flows from the positive to the negative terminal."
+      "explanation": "Conventional current passes from the positive terminal through the external circuit to the negative terminal."
     },
     {
       "id": "13",
@@ -327,7 +327,7 @@
     },
     {
       "id": "14",
-      "question": "Which of the following connection setups will form a properly working battery?",
+      "question": "How should two cells be connected in series so that their voltages add?",
       "options": [
         {
           "id": "A",
@@ -348,11 +348,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Cells must be placed in series (positive to negative) to correctly compound their voltage."
+      "explanation": "Join the positive terminal of one cell to the negative terminal of the other. The remaining terminals connect to the circuit."
     },
     {
       "id": "15",
-      "question": "If a wooden stick is placed in a circuit instead of a connecting wire, will the bulb glow?",
+      "question": "Will a dry wooden stick normally light a bulb if it replaces one wire in a simple cell circuit?",
       "options": [
         {
           "id": "A",
@@ -373,7 +373,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Wood is a poor conductor (insulator) and will arrest the flow of current."
+      "explanation": "Dry wood is a poor conductor. Too little current passes through it to light the bulb."
     },
     {
       "id": "16",
@@ -602,7 +602,7 @@
     },
     {
       "id": "25",
-      "question": "What is the most reliable experimental method to test if a material is a conductor or an insulator?",
+      "question": "How can a student use a cell and a bulb to check whether a sample conducts enough current to light the bulb?",
       "options": [
         {
           "id": "A",
@@ -610,7 +610,7 @@
         },
         {
           "id": "B",
-          "text": "Connect it between two free ends of an open circuit with a working bulb"
+          "text": "Bridge a gap in a working cell-and-bulb circuit with the sample."
         },
         {
           "id": "C",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Using the material to bridge a gap will verify its conductivity based on whether the bulb lights up."
+      "explanation": "A glow indicates conduction. If the bulb stays dark, the current may be too small to light it."
     },
     {
       "id": "26",
@@ -652,28 +652,28 @@
     },
     {
       "id": "27",
-      "question": "Why do electricians specifically use screwdrivers with plastic or rubber handles?",
+      "question": "Which property makes plastic useful as a covering on electrical wires?",
       "options": [
         {
           "id": "A",
-          "text": "Plastic makes them lighter"
+          "text": "Plastic carries current easily."
         },
         {
           "id": "B",
-          "text": "Plastic is cheap"
+          "text": "Plastic is magnetic."
         },
         {
           "id": "C",
-          "text": "The material acts as an insulator, preventing current from entering the body"
+          "text": "Plastic is a poor conductor of electricity."
         },
         {
           "id": "D",
-          "text": "Plastic is a good conductor"
+          "text": "Plastic supplies electrical energy."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The handle breaks the conductive path between the live wire and the electrician's hand."
+      "explanation": "Metal carries current through the wire. The plastic coating helps insulate the metal."
     },
     {
       "id": "28",

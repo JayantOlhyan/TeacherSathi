@@ -52,7 +52,7 @@
     },
     {
       "id": "3",
-      "question": "If object A covers a certain distance in less time than object B, object A is moving:",
+      "question": "A covers the same distance as B in less time. On average, how fast does A move compared with B?",
       "options": [
         {
           "id": "A",
@@ -73,7 +73,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Taking less time for the same distance indicates a higher velocity or speed."
+      "explanation": "For a fixed distance, a shorter travel time means a higher average speed."
     },
     {
       "id": "4",
@@ -427,7 +427,7 @@
     },
     {
       "id": "18",
-      "question": "On what physical factor does the time period of a simple pendulum primarily depend?",
+      "question": "At a given place, which property of a simple pendulum determines its period for small swings?",
       "options": [
         {
           "id": "A",
@@ -435,7 +435,7 @@
         },
         {
           "id": "B",
-          "text": "The length of the suspending string"
+          "text": "The length from the suspension point to the centre of the bob"
         },
         {
           "id": "C",
@@ -448,7 +448,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Galileo discovered that the period depends squarely on the length, independent of mass."
+      "explanation": "A longer pendulum takes more time to complete each small oscillation."
     },
     {
       "id": "19",
@@ -552,7 +552,7 @@
     },
     {
       "id": "23",
-      "question": "During an experiment, why shouldn't you push a pendulum bob when releasing it?",
+      "question": "Why should a student release a pendulum bob gently from a small displacement?",
       "options": [
         {
           "id": "A",
@@ -560,7 +560,7 @@
         },
         {
           "id": "B",
-          "text": "It alters the natural periodic motion, yielding an inaccurate time period"
+          "text": "To keep the swings small and consistent between trials"
         },
         {
           "id": "C",
@@ -573,7 +573,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Adding an external force disrupts the gravity-driven simple harmonic motion."
+      "explanation": "A push can change the size and direction of the swing, making trials harder to compare."
     },
     {
       "id": "24",
@@ -602,7 +602,7 @@
     },
     {
       "id": "25",
-      "question": "Using the data from the previous question, what is the average speed of the vehicle for the ENTIRE 2 km journey?",
+      "question": "A vehicle travels 2 km in 200 s, including stops. What is its average speed in m/s?",
       "options": [
         {
           "id": "A",
@@ -652,7 +652,7 @@
     },
     {
       "id": "27",
-      "question": "A student records the distance covered by a car: 0s-0m, 10s-8m, 20s-16m, 30s-24m. What specific type of motion is this?",
+      "question": "A car travels in a straight line at a constant speed of 8 m every 10 s. What type of motion is this?",
       "options": [
         {
           "id": "A",
@@ -673,7 +673,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The car covers exactly 8m every 10s, maintaining equal distances in equal time intervals."
+      "explanation": "It covers equal distances in equal intervals of time, however short the intervals are."
     },
     {
       "id": "28",
@@ -702,7 +702,7 @@
     },
     {
       "id": "29",
-      "question": "Why are atomic clocks considered the most accurate timekeepers in human history?",
+      "question": "What makes an atomic clock a precise timekeeper?",
       "options": [
         {
           "id": "A",
@@ -710,7 +710,7 @@
         },
         {
           "id": "B",
-          "text": "They measure time based on the ultra-consistent microwave vibrations of specific atoms"
+          "text": "It uses a highly reproducible frequency associated with a transition in atoms."
         },
         {
           "id": "C",
@@ -723,7 +723,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Atomic resonance is so stable that these clocks lose only about one second over millions of years."
+      "explanation": "The SI second is defined using a particular transition in caesium-133 atoms."
     },
     {
       "id": "30",

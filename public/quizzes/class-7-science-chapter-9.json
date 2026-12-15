@@ -102,7 +102,7 @@
     },
     {
       "id": "5",
-      "question": "Which specific gas do animals need to take from the air for survival?",
+      "question": "Which gas do humans take in from the air for aerobic respiration?",
       "options": [
         {
           "id": "A",
@@ -123,7 +123,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Oxygen is the terminal electron acceptor required for cellular respiration."
+      "explanation": "Oxygen enters the blood in the lungs and is carried to cells for aerobic respiration."
     },
     {
       "id": "6",
@@ -452,7 +452,7 @@
     },
     {
       "id": "19",
-      "question": "If you chew chapati and then test it with iodine, why might it NOT turn a dark blue-black color?",
+      "question": "Why might chewed chapati give a weaker blue-black colour with iodine than unchewed chapati?",
       "options": [
         {
           "id": "A",
@@ -464,7 +464,7 @@
         },
         {
           "id": "C",
-          "text": "Saliva has already digested the starch into sugar, which doesn't react with iodine"
+          "text": "An enzyme in saliva has broken down some starch into sugars."
         },
         {
           "id": "D",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "This experiment visually proves that enzymatic digestion of starch has occurred in the mouth."
+      "explanation": "Iodine turns blue-black in the presence of starch. Digestion in the mouth can reduce the amount of starch remaining."
     },
     {
       "id": "20",
@@ -527,32 +527,32 @@
     },
     {
       "id": "22",
-      "question": "Anusha breathes much faster than Paridhi after running. What is the most scientifically sound physiological explanation?",
+      "question": "Why might a person breathe faster just after running than when resting?",
       "options": [
         {
           "id": "A",
-          "text": "Anusha has naturally larger lungs"
+          "text": "Working muscles stop using energy."
         },
         {
           "id": "B",
-          "text": "Anusha's body may be less efficient at oxygenating blood, or she has a condition like asthma, requiring a faster breathing rate to meet energy demands"
+          "text": "Working muscles need more oxygen and produce more carbon dioxide."
         },
         {
           "id": "C",
-          "text": "Paridhi did not run"
+          "text": "The lungs have stopped exchanging gases."
         },
         {
           "id": "D",
-          "text": "Anusha is holding her breath"
+          "text": "The blood no longer carries oxygen."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Increased respiratory rate compensates for a less efficient cardiovascular or pulmonary system."
+      "explanation": "Faster breathing helps supply oxygen and remove carbon dioxide during and after exercise."
     },
     {
       "id": "23",
-      "question": "In a lab experiment, exhaled air is blown through a straw into lime water, which then turns milky. What does this definitively prove?",
+      "question": "Exhaled air turns clear lime water milky. What does this observation indicate?",
       "options": [
         {
           "id": "A",
@@ -560,7 +560,7 @@
         },
         {
           "id": "B",
-          "text": "Exhaled air is rich in carbon dioxide, which reacts to precipitate calcium carbonate"
+          "text": "Exhaled air contains carbon dioxide."
         },
         {
           "id": "C",
@@ -573,7 +573,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "This is the standard chemical test confirming CO2 as a byproduct of respiration."
+      "explanation": "Carbon dioxide reacts with lime water, forming a white solid. This test alone does not measure its concentration."
     },
     {
       "id": "24",
@@ -727,28 +727,28 @@
     },
     {
       "id": "30",
-      "question": "If a person's small intestine was surgically shortened, what would be the primary, severe health consequence?",
+      "question": "Why are the tiny finger-like projections lining the small intestine useful?",
       "options": [
         {
           "id": "A",
-          "text": "They couldn't breathe"
+          "text": "They grind food like teeth."
         },
         {
           "id": "B",
-          "text": "They would suffer from severe malnutrition because the surface area for nutrient absorption into the blood would drop drastically"
+          "text": "They provide a large surface area for absorbing digested nutrients."
         },
         {
           "id": "C",
-          "text": "They would stop sweating"
+          "text": "They pump air into the lungs."
         },
         {
           "id": "D",
-          "text": "They couldn't chew food"
+          "text": "They store bile."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The massive length and villi of the small intestine are critical for caloric and nutrient uptake."
+      "explanation": "The projections, called villi, increase the area in contact with digested food."
     }
   ]
 }

@@ -152,7 +152,7 @@
     },
     {
       "id": "7",
-      "question": "The square of a number ending in an even number of zeros will have how many zeros?",
+      "question": "A positive integer ends in at least one zero. How many trailing zeros does its square have?",
       "options": [
         {
           "id": "A",
@@ -173,11 +173,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Squaring any number doubles the number of trailing zeros, guaranteeing that the squared number will end in an even number of zeros."
+      "explanation": "If there are k trailing zeros, squaring gives 2k trailing zeros. This is always even."
     },
     {
       "id": "8",
-      "question": "The number 27 is a perfect cube because it equals:",
+      "question": "Which expression shows 27 as a product of three equal whole numbers?",
       "options": [
         {
           "id": "A",
@@ -198,7 +198,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "A perfect cube is formed by multiplying an integer by itself three times: 3 × 3 × 3 = 3³ = 27."
+      "explanation": "The three factors in 3 × 3 × 3 are equal and their product is 27."
     },
     {
       "id": "9",
@@ -302,7 +302,7 @@
     },
     {
       "id": "13",
-      "question": "Which least number must be multiplied with 18 to make it a perfect square?",
+      "question": "What is the least positive integer by which 18 must be multiplied to obtain a perfect square?",
       "options": [
         {
           "id": "A",
@@ -352,7 +352,7 @@
     },
     {
       "id": "15",
-      "question": "The square root of 576 must end in which possible digits?",
+      "question": "A perfect square ends in 6, as 576 does. Which pair gives all possible units digits of its square root?",
       "options": [
         {
           "id": "A",
@@ -627,7 +627,7 @@
     },
     {
       "id": "26",
-      "question": "If x = √7921, the unit digit of x must be:",
+      "question": "Using only the last digit of the perfect square 7921, which pair of units digits is possible for its square root?",
       "options": [
         {
           "id": "A",
@@ -727,7 +727,7 @@
     },
     {
       "id": "30",
-      "question": "A square field of 3969 m² requires tree planting in 9 m × 9 m sections. How many trees will fit in a single row?",
+      "question": "A square field of area 3969 m² is divided into squares of side 9 m. A tree is planted at the centre of each small square. How many trees are in each row?",
       "options": [
         {
           "id": "A",

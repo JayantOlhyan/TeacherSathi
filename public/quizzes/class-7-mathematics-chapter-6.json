@@ -723,7 +723,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "For prime N above 3, the even neighbours N − 1 and N + 1 include a multiple of 4 and one is divisible by 3. Their product is divisible by 24."
+      "explanation": "The even neighbours N − 1 and N + 1 include a multiple of 4, so their product is divisible by 8. Since N is prime and greater than 3, one neighbour is divisible by 3. This gives a factor of 24. Taking N = 5 gives exactly 24, ruling out 48."
     },
     {
       "id": "180",

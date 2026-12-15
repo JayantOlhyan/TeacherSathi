@@ -102,7 +102,7 @@
     },
     {
       "id": "5",
-      "question": "A specific set of three integers that mathematically satisfy the equation $a^2 + b^2 = c^2$ is historically classified as a:",
+      "question": "What name is given to three positive integers a, b and c satisfying a² + b² = c² in the chapter on the Baudhāyana theorem?",
       "options": [
         {
           "id": "A",
@@ -177,28 +177,28 @@
     },
     {
       "id": "8",
-      "question": "In ancient Indian mathematical texts, this specific theorem was heavily utilized to construct what specific shapes for ceremonial fire altars?",
+      "question": "What shape is constructed on the diagonal of a square to get a figure with twice the original area?",
       "options": [
         {
           "id": "A",
-          "text": "Perfect circles"
+          "text": "A semicircle"
         },
         {
           "id": "B",
-          "text": "Spheres"
+          "text": "An equilateral triangle"
         },
         {
           "id": "C",
-          "text": "Squares"
+          "text": "A square"
         },
         {
           "id": "D",
-          "text": "Kites"
+          "text": "A regular pentagon"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The theorem was used to construct accurate geometric shapes, particularly squares for fire altars."
+      "explanation": "A square on the diagonal has area a² + a² = 2a² when the original square has side a."
     },
     {
       "id": "9",
@@ -327,7 +327,7 @@
     },
     {
       "id": "14",
-      "question": "Which of the following integer sets represents a legitimate primitive Baudhayana triple?",
+      "question": "Which of the following is a Baudhāyana triple?",
       "options": [
         {
           "id": "A",
@@ -348,7 +348,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "(6,8,10) satisfies $6^2 + 8^2 = 10^2$ (36+64=100), although it's a scaled version of (3,4,5)."
+      "explanation": "6² + 8² = 36 + 64 = 100 = 10². This triple is twice (3, 4, 5), so it is not primitive."
     },
     {
       "id": "15",
@@ -527,28 +527,28 @@
     },
     {
       "id": "22",
-      "question": "According to Fermat's Last Theorem, does the algebraic equation $x^n + y^n = z^n$ possess any positive integer solutions for conditions where n > 2?",
+      "question": "For an integer n greater than 2, does xⁿ + yⁿ = zⁿ have a solution in positive integers according to Fermat’s last theorem?",
       "options": [
         {
           "id": "A",
-          "text": "Yes, an infinite number"
+          "text": "Yes, for n = 3 only"
         },
         {
           "id": "B",
-          "text": "Yes, exactly one"
+          "text": "Yes, for every even n"
         },
         {
           "id": "C",
-          "text": "No valid integer solutions exist"
+          "text": "No positive integer solutions exist"
         },
         {
           "id": "D",
-          "text": "Only exists for prime values of n"
+          "text": "Yes, for every odd n"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Fermat's Last Theorem states there are no positive integer solutions for $n > 2$."
+      "explanation": "The theorem rules out positive integer solutions for each integer exponent n greater than 2. For n = 2, in contrast, 3² + 4² = 5²."
     },
     {
       "id": "23",
@@ -577,7 +577,7 @@
     },
     {
       "id": "24",
-      "question": "Referencing the same lotus problem, mathematically deduce how far the tip moved laterally from its original vertical position.",
+      "question": "A straight lotus stem 13 units long is rooted 8 units below the water surface. When its tip touches the surface, how far horizontally is the tip from the point directly above the root?",
       "options": [
         {
           "id": "A",
@@ -627,7 +627,7 @@
     },
     {
       "id": "26",
-      "question": "If the integer set (a, b, c) represents a primitive triple, will the mathematically scaled set (ka, kb, kc) also function universally as a valid triple for any positive integer k?",
+      "question": "If (a, b, c) is a Baudhāyana triple, is (ka, kb, kc) also a Baudhāyana triple for every positive integer k?",
       "options": [
         {
           "id": "A",
@@ -677,7 +677,7 @@
     },
     {
       "id": "28",
-      "question": "Which ancient historical text provides detailed instructions on how to construct a new square whose area is exactly triple the area of a given square?",
+      "question": "Which type of ancient Indian text describes geometric constructions such as making a square with three times the area of another square?",
       "options": [
         {
           "id": "A",

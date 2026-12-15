@@ -527,28 +527,28 @@
     },
     {
       "id": "202",
-      "question": "A pole breaks and the top touches level ground 5 m from the base. The broken part is 13 m long. If the lower part is vertical, how tall is it?",
+      "question": "Two sides of a triangle are 5 cm and 13 cm. What is the smallest possible whole-number length of its third side?",
       "options": [
         {
           "id": "A",
-          "text": "12m"
+          "text": "9 cm"
         },
         {
           "id": "B",
-          "text": "10m"
+          "text": "8 cm"
         },
         {
           "id": "C",
-          "text": "8m"
+          "text": "7 cm"
         },
         {
           "id": "D",
-          "text": "18m"
+          "text": "18 cm"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The upright part and the ground form a right angle, so the height squared is 13² − 5² = 144."
+      "explanation": "The third side must be greater than 13 − 5 = 8 cm and less than 13 + 5 = 18 cm. The smallest whole number in that range is 9."
     },
     {
       "id": "203",
@@ -577,28 +577,28 @@
     },
     {
       "id": "204",
-      "question": "Which can be sides of a right triangle?",
+      "question": "Which three lengths can be the sides of a triangle?",
       "options": [
         {
           "id": "A",
-          "text": "2, 3, 4"
+          "text": "4 cm, 6 cm, 10 cm"
         },
         {
           "id": "B",
-          "text": "5, 12, 13"
+          "text": "5 cm, 7 cm, 11 cm"
         },
         {
           "id": "C",
-          "text": "4, 5, 6"
+          "text": "3 cm, 5 cm, 9 cm"
         },
         {
           "id": "D",
-          "text": "7, 8, 9"
+          "text": "6 cm, 8 cm, 15 cm"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "5² + 12² = 25 + 144 = 169 = 13², so the converse of Pythagoras applies."
+      "explanation": "For sides 5, 7 and 11 cm, the two shorter sides add to 12 cm, more than 11 cm. In each other choice their sum is at most the longest side."
     },
     {
       "id": "205",
@@ -677,28 +677,28 @@
     },
     {
       "id": "208",
-      "question": "The longest side of a right-angled triangle is the:",
+      "question": "Two angles of a triangle are 32° and 58°. How is it classified by its angles?",
       "options": [
         {
           "id": "A",
-          "text": "Base"
+          "text": "Acute-angled"
         },
         {
           "id": "B",
-          "text": "Altitude"
+          "text": "Obtuse-angled"
         },
         {
           "id": "C",
-          "text": "Hypotenuse"
+          "text": "Right-angled"
         },
         {
           "id": "D",
-          "text": "Transversal"
+          "text": "These angles cannot form a triangle"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The side opposite the largest angle is longest, and the right angle is largest."
+      "explanation": "The angles add to 180°. The missing angle is 180° − 32° − 58° = 90°, so the triangle is right-angled."
     },
     {
       "id": "209",
@@ -727,28 +727,28 @@
     },
     {
       "id": "210",
-      "question": "Sum of lengths of altitudes compared to perimeter is:",
+      "question": "A triangle has perimeter 32 cm. Two of its sides are 9 cm and 11 cm. Does the third side satisfy the triangle inequality?",
       "options": [
         {
           "id": "A",
-          "text": "Greater"
+          "text": "No, the third side must exceed 20 cm"
         },
         {
           "id": "B",
-          "text": "Equal"
+          "text": "No, the third side must be shorter than 11 cm"
         },
         {
           "id": "C",
-          "text": "Less"
+          "text": "Yes, it is 12 cm and 9 + 11 > 12"
         },
         {
           "id": "D",
-          "text": "Cannot determine"
+          "text": "Yes, it is 14 cm and 9 + 11 > 14"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "A perpendicular is the shortest distance to a line. Thus the heights from A, B and C are at most AB, BC and CA respectively, and at least one is strictly shorter."
+      "explanation": "The third side is 32 − 9 − 11 = 12 cm. The shorter sides add to 20 cm, greater than 12 cm, so the triangle can be formed."
     }
   ]
 }

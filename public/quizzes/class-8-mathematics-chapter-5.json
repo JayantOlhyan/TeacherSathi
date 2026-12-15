@@ -348,32 +348,32 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Testing single digits where A × A ends in A: A can be 1, 5, or 6. If A=6: 16 × 6 = 96, which matches the pattern 9A. Thus A = 6."
+      "explanation": "The product must be at least 90. For A ≤ 5, the product is at most 15 × 5 = 75. For A ≥ 7 it is at least 17 × 7 = 119. Only A = 6 works, since 16 × 6 = 96."
     },
     {
       "id": "15",
-      "question": "Consider any three-digit number 'abc'. If you create all two cyclic permutations ('bca' and 'cab') and sum all three numbers, the resulting total is invariably divisible by:",
+      "question": "A three-digit number abc is added to its rotations bca and cab. Which number always divides the sum, even if one of the rotations starts with zero?",
       "options": [
         {
           "id": "A",
-          "text": "37 and 3"
+          "text": "9"
         },
         {
           "id": "B",
-          "text": "111 and 3"
+          "text": "11"
         },
         {
           "id": "C",
-          "text": "37, 3, and 111"
+          "text": "100"
         },
         {
           "id": "D",
-          "text": "All of the above"
+          "text": "111"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "D",
-      "explanation": "Let the number be 100a + 10b + c. Cyclic variations: 100b + 10c + a and 100c + 10a + b. Sum = 111a + 111b + 111c = 111(a + b + c) = 37 × 3 × (a + b + c). Thus it is divisible by 3, 37, and 111."
+      "explanation": "Each digit occurs once in each place, so the total is 111(a + b + c). For example, 100 + 001 + 010 = 111, which rules out the other options."
     },
     {
       "id": "16",
@@ -597,8 +597,8 @@
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "D",
-      "explanation": "In the ones column: 1 + B ends in 0, so 1 + B = 10, giving B = 9 (with carry 1). Tens column: 1 (carry) + A + 1 = B = 9, so A + 2 = 9, giving A = 7. Let's re-verify options: if A=7, B=9, 71 + 19 = 90 (matches B0 = 90). Option A is A=7, B=9."
+      "correctAnswerId": "A",
+      "explanation": "The units column gives 1 + B = 10, hence B = 9. Carrying 1 into the tens column gives A + 1 + 1 = 9, so A = 7. Indeed, 71 + 19 = 90."
     },
     {
       "id": "25",
@@ -672,8 +672,8 @@
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "For divisibility by 44, it must divide by 4 (last two digits x8 divisible by 4 -> x can be 0, 2, 4, 6, 8) and by 11. Alternating sum for 11: (2 + 7 + 8) - (4 + x) = 17 - 4 - x = 13 - x. For 13 - x to be a multiple of 11, x must equal 2 (13 - 2 = 11). Checking x=2: 28 is divisible by 4. Thus x = 2."
+      "correctAnswerId": "B",
+      "explanation": "The alternating digit sum is 2 − 4 + 7 − x + 8 = 13 − x. For a digit x, the only possible multiple of 11 is 11, so x = 2. The last two digits form 28, divisible by 4. Both tests pass, so 24728 is divisible by 44."
     },
     {
       "id": "28",
@@ -702,32 +702,32 @@
     },
     {
       "id": "29",
-      "question": "Prove algebraically why any palindrome of even length (such as the 4-digit 'abba') is always divisible by 11.",
+      "question": "Which calculation proves that every four-digit palindrome abba is divisible by 11?",
       "options": [
         {
           "id": "A",
-          "text": "Because 1001a + 110b = 11(91a + 10b)"
+          "text": "a + b + b + a = 0"
         },
         {
           "id": "B",
-          "text": "Because a + b - b - a = 0, which is divisible by 11"
+          "text": "a − b − b + a = 0"
         },
         {
           "id": "C",
-          "text": "Both A and B provide valid algebraic and divisibility rule proofs"
+          "text": "a − b + b − a = 0"
         },
         {
           "id": "D",
-          "text": "Because all palindromes are prime"
+          "text": "a + b + b − a = 0"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Both methods prove divisibility by 11: place-value expansion yields 1001a + 110b = 11(91a + 10b), and the alternating sum of digits (a - b + b - a = 0) is a multiple of 11."
+      "explanation": "The alternating sum of the digits is zero for any a and b, so the test for divisibility by 11 always succeeds."
     },
     {
       "id": "30",
-      "question": "In the multiplication puzzle:\n    A B\n×     5\n-------\n  C A B\nIf A, B, and C are distinct digits and C is non-zero, what is the value of C?",
+      "question": "The two-digit number AB is a multiple of 10. Multiplying it by 5 gives the three-digit number CAB. If different letters denote different digits, what is C?",
       "options": [
         {
           "id": "A",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "We have (10A + B) × 5 = 100C + 10A + B -> 50A + 5B = 100C + 10A + B -> 40A + 4B = 100C -> 10A + B = 25C. Since 10A + B is a two-digit number, 25C must be a two-digit number. If C=1, 10A+B = 25 (A=2, B=5); let's check: 25 × 5 = 125 (C=1, A=2, B=5). If C=2, 10A+B = 50 (A=5, B=0); check: 50 × 5 = 250 (C=2, A=5, B=0). If C=3, 10A+B = 75 (A=7, B=5); check: 75 × 5 = 375 (C=3, A=7, B=5). All C=1, 2, 3 give valid distinct digit solutions! Option B corresponds to C=2 (where 50 × 5 = 250)."
+      "explanation": "Writing N for AB gives 5N = 100C + N, so N = 25C. Of the two-digit multiples 25, 50 and 75, only 50 ends in zero. Thus 50 × 5 = 250 and C = 2."
     }
   ]
 }

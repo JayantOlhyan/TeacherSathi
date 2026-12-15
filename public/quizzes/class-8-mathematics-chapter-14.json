@@ -577,7 +577,7 @@
     },
     {
       "id": "24",
-      "question": "A complex polygon is split into two simpler triangles to deduce its total area. This physical deconstruction demonstrates the geometric application of which algebraic concept?",
+      "question": "Two triangles share a base of length b and lie on opposite sides of it. Their heights are h and k. Which property gives (b/2)h + (b/2)k = (b/2)(h + k) for their combined area?",
       "options": [
         {
           "id": "A",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Just as $A(B+C) = AB + AC$, spatial area is distributed sum of component shapes."
+      "explanation": "Taking the common factor b/2 out of both terms uses the distributive property."
     },
     {
       "id": "25",

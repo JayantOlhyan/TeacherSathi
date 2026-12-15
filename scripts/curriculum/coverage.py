@@ -5,14 +5,12 @@ import sys
 import re
 from collections import Counter, defaultdict
 from curriculum import APP, catalogue, pack_name
-from seed import slug
+from seed import slug, video_mappings
 
 
 def inventory(writer=None):
     routes = json.loads((APP / 'src/lib/teaching/routes.json').read_text())
-    video_code = (APP / 'src/lib/data/verifiedVideos.ts').read_text()
-    videos = {path: json.loads(value) for path, value in
-              re.findall(r'^  "([^"]+)": (\[.*\]),?$', video_code, re.M)}
+    videos = video_mappings()
     if not videos:
         raise ValueError("No video mappings parsed")
     groups = defaultdict(Counter)
@@ -52,9 +50,11 @@ if __name__ == '__main__':
     print("""# TeacherSathi curriculum inventory for 2026–27
 
 Generated from the active chapter list with `python3 -B scripts/curriculum/coverage.py`.
-The [chapter inventory](curriculum-chapters.csv) lists source PDFs and video gaps for each route.
+The [chapter inventory](curriculum-chapters.csv) lists source PDFs and YouTube IDs for each route.
 Each English text has its own route. Counts cover the five subjects offered in Classes 6–10.
-Sources count packs with an NCERT URL. Videos count matching titles in the reviewed mapping.
+Sources count packs with an NCERT URL. Videos count routes with a matching curriculum title and a YouTube ID.
+The [video catalogue](../src/lib/data/videoLessons.json) records the creator, channel, source title, duration and embed permission reported by YouTube on 15 December 2026. A source may change or become unavailable. The site offers direct links for all videos and embeds only where permitted.
+The question audits cover [mathematics](review-maths.md), [science and social science](review-sciences.md) and [languages](review-languages.md).
 Generic counts quiz explanations that only give an option letter or a standard NCERT referral.
 This limited check can miss other weak explanations and incorrect answers.
 

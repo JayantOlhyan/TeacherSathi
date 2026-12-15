@@ -27,28 +27,28 @@
     },
     {
       "id": "2",
-      "question": "When two quantities x and y exist in inverse proportion, how do they interact?",
+      "question": "If x and y are directly proportional and x triples, what happens to y?",
       "options": [
         {
           "id": "A",
-          "text": "As x increases, y increases proportionally"
+          "text": "It doubles"
         },
         {
           "id": "B",
-          "text": "As x increases, y decreases such that x × y = constant"
+          "text": "It triples"
         },
         {
           "id": "C",
-          "text": "Their ratio x / y remains constant"
+          "text": "It stays fixed"
         },
         {
           "id": "D",
-          "text": "Their sum x + y remains constant"
+          "text": "It becomes one third as large"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "In inverse proportion, one quantity increases while the other decreases proportionally such that their product is constant: x × y = k."
+      "explanation": "Multiplying both quantities by 3 keeps their ratio the same."
     },
     {
       "id": "3",
@@ -77,28 +77,28 @@
     },
     {
       "id": "4",
-      "question": "If 4 construction workers can build a wall in 12 days, how many days will 6 workers take to construct the same wall working at the same pace?",
+      "question": "A recipe uses two cups of rice for every three cups of water. How much water goes with 6 cups of rice?",
       "options": [
         {
           "id": "A",
-          "text": "8 days"
+          "text": "9 cups"
         },
         {
           "id": "B",
-          "text": "18 days"
+          "text": "4 cups"
         },
         {
           "id": "C",
-          "text": "6 days"
+          "text": "6 cups"
         },
         {
           "id": "D",
-          "text": "10 days"
+          "text": "12 cups"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "Inverse proportion: Total man-days required = 4 workers × 12 days = 48 man-days. Time taken by 6 workers = 48 / 6 = 8 days."
+      "explanation": "Using 6 cups of rice triples the recipe, so use 3 × 3 = 9 cups of water."
     },
     {
       "id": "5",
@@ -127,28 +127,28 @@
     },
     {
       "id": "6",
-      "question": "The relationship between the number of people sharing a fixed cake and the size of the slice each person receives is:",
+      "question": "What is the ratio of 75 cm to 1 m in simplest form?",
       "options": [
         {
           "id": "A",
-          "text": "Direct proportion"
+          "text": "75 : 1"
         },
         {
           "id": "B",
-          "text": "Inverse proportion"
+          "text": "3 : 4"
         },
         {
           "id": "C",
-          "text": "Linear addition"
+          "text": "4 : 3"
         },
         {
           "id": "D",
-          "text": "Constant multiplication"
+          "text": "3 : 5"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "As the number of people increases, the size of each individual slice decreases proportionally such that People × Slice Size = Total Cake (constant)."
+      "explanation": "Convert 1 m to 100 cm. Dividing 75 and 100 by 25 gives 3 : 4."
     },
     {
       "id": "7",
@@ -202,28 +202,28 @@
     },
     {
       "id": "9",
-      "question": "If 15 pumps can empty a reservoir in 24 hours, how many hours will 20 pumps take?",
+      "question": "Which ratio is equivalent to 5 : 8?",
       "options": [
         {
           "id": "A",
-          "text": "16 hours"
+          "text": "8 : 5"
         },
         {
           "id": "B",
-          "text": "18 hours"
+          "text": "15 : 24"
         },
         {
           "id": "C",
-          "text": "20 hours"
+          "text": "10 : 18"
         },
         {
           "id": "D",
-          "text": "32 hours"
+          "text": "7 : 10"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Inverse proportion: Total pump-hours = 15 × 24 = 360. Time for 20 pumps = 360 / 20 = 18 hours."
+      "explanation": "Multiplying each term of 5 : 8 by 3 gives 15 : 24."
     },
     {
       "id": "10",
@@ -252,103 +252,103 @@
     },
     {
       "id": "11",
-      "question": "A military garrison of 120 soldiers has enough provisions for 30 days. If 30 more soldiers join the garrison, how many days will the provisions last?",
+      "question": "Two classes share 120 notebooks in the ratio 3 : 5. How many does the smaller share contain?",
       "options": [
         {
           "id": "A",
-          "text": "20 days"
+          "text": "24"
         },
         {
           "id": "B",
-          "text": "24 days"
+          "text": "45"
         },
         {
           "id": "C",
-          "text": "25 days"
+          "text": "75"
         },
         {
           "id": "D",
-          "text": "28 days"
+          "text": "40"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Inverse proportion: Total provision man-days = 120 × 30 = 3600. New strength = 120 + 30 = 150 soldiers. Duration = 3600 / 150 = 24 days."
+      "explanation": "Each of 8 equal parts contains 120 ÷ 8 = 15 notebooks. The smaller share has 3 × 15 = 45."
     },
     {
       "id": "12",
-      "question": "If 8 workers complete a renovation job in 15 days, how many extra workers must be hired to complete the exact same job in 10 days?",
+      "question": "A tap supplies 18 litres in 4 minutes at a steady rate. How many litres does it supply in 14 minutes?",
       "options": [
         {
           "id": "A",
-          "text": "4 workers"
+          "text": "63"
         },
         {
           "id": "B",
-          "text": "6 workers"
+          "text": "56"
         },
         {
           "id": "C",
-          "text": "12 workers"
+          "text": "72"
         },
         {
           "id": "D",
-          "text": "10 workers"
+          "text": "45"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "Total worker-days required = 8 × 15 = 120. Workers needed for 10 days = 120 / 10 = 12 workers. Extra workers required = 12 - 8 = 4 workers."
+      "explanation": "In 2 minutes the tap supplies 9 litres. There are seven such intervals in 14 minutes, giving 7 × 9 = 63 litres."
     },
     {
       "id": "13",
-      "question": "A train traveling at a constant speed of 75 km/h covers a specific distance in 4 hours. At what speed must it travel to cover the exact same distance in 3 hours?",
+      "question": "A train travels 225 km in 3 hours at a constant speed. How far does it travel in 4 hours 20 minutes?",
       "options": [
         {
           "id": "A",
-          "text": "90 km/h"
+          "text": "300 km"
         },
         {
           "id": "B",
-          "text": "100 km/h"
+          "text": "325 km"
         },
         {
           "id": "C",
-          "text": "110 km/h"
+          "text": "320 km"
         },
         {
           "id": "D",
-          "text": "120 km/h"
+          "text": "350 km"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Inverse proportion between speed and time for a fixed distance: Distance = 75 × 4 = 300 km. Required speed = 300 km / 3 hours = 100 km/h."
+      "explanation": "It travels 75 km per hour and 25 km per 20 minutes. Thus it covers 4 × 75 + 25 = 325 km."
     },
     {
       "id": "14",
-      "question": "If x and y are in inverse proportion and x = 15 when y = 4, what is the exact value of x when y = 12?",
+      "question": "A bag contains only red and yellow counters in the ratio 4 : 7. What fraction of the counters are yellow?",
       "options": [
         {
           "id": "A",
-          "text": "3"
+          "text": "4/11"
         },
         {
           "id": "B",
-          "text": "5"
+          "text": "7/11"
         },
         {
           "id": "C",
-          "text": "6"
+          "text": "7/4"
         },
         {
           "id": "D",
-          "text": "8"
+          "text": "4/7"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Inverse proportion formula: x₁y₁ = x₂y₂ -> 15 × 4 = x₂ × 12 -> 60 = 12x₂ -> x₂ = 5."
+      "explanation": "Yellow counters account for 7 of the 4 + 7 = 11 equal parts."
     },
     {
       "id": "15",
@@ -377,28 +377,28 @@
     },
     {
       "id": "16",
-      "question": "A farmer has sufficient cattle feed to sustain 20 animals for 6 days. If he purchases 4 more animals, how long will the feed last?",
+      "question": "A farmer mixes two feeds in the ratio 5 : 3 by mass. The mixture contains 12 kg of the second feed. What is the total mass?",
       "options": [
         {
           "id": "A",
-          "text": "4 days"
+          "text": "20 kg"
         },
         {
           "id": "B",
-          "text": "5 days"
+          "text": "32 kg"
         },
         {
           "id": "C",
-          "text": "4.5 days"
+          "text": "24 kg"
         },
         {
           "id": "D",
-          "text": "5.5 days"
+          "text": "36 kg"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Inverse proportion: Total animal-days of feed = 20 × 6 = 120. New herd size = 20 + 4 = 24 animals. Duration = 120 / 24 = 5 days."
+      "explanation": "Three parts weigh 12 kg, so one weighs 4 kg. All eight parts weigh 32 kg."
     },
     {
       "id": "17",
@@ -427,28 +427,28 @@
     },
     {
       "id": "18",
-      "question": "If 6 pipes can fill a tank in 1 hour and 20 minutes, how long will 5 pipes of identical bore take to fill the same tank?",
+      "question": "Blue and white paints are mixed in the ratio 2 : 5 by volume. If the mixture contains 1.5 L of blue paint, how much white paint does it contain?",
       "options": [
         {
           "id": "A",
-          "text": "1 hour 36 minutes"
+          "text": "3.75 L"
         },
         {
           "id": "B",
-          "text": "1 hour 40 minutes"
+          "text": "0.6 L"
         },
         {
           "id": "C",
-          "text": "1 hour 45 minutes"
+          "text": "3 L"
         },
         {
           "id": "D",
-          "text": "2 hours"
+          "text": "5.25 L"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "Convert time to minutes: 1 hour 20 mins = 80 minutes. Inverse proportion: Total pipe-minutes = 6 × 80 = 480. Time for 5 pipes = 480 / 5 = 96 minutes = 1 hour 36 minutes."
+      "explanation": "One part is 1.5 ÷ 2 = 0.75 L. Five parts require 5 × 0.75 = 3.75 L."
     },
     {
       "id": "19",
@@ -502,178 +502,178 @@
     },
     {
       "id": "21",
-      "question": "A contractor estimated that 4 persons could complete a house wiring project in 3 days. If he deploys 6 persons from the very start instead, in how many days will the project finish?",
+      "question": "Two ropes have lengths in the ratio 7 : 4. The longer rope is 18 m longer than the shorter one. What is their combined length?",
       "options": [
         {
           "id": "A",
-          "text": "1.5 days"
+          "text": "42 m"
         },
         {
           "id": "B",
-          "text": "2 days"
+          "text": "66 m"
         },
         {
           "id": "C",
-          "text": "2.5 days"
+          "text": "24 m"
         },
         {
           "id": "D",
-          "text": "3 days"
+          "text": "54 m"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Inverse proportion between workers and time: Total man-days required = 4 × 3 = 12 man-days. Time taken by 6 persons = 12 / 6 = 2 days."
+      "explanation": "The difference of three parts is 18 m, so each part is 6 m. Together the ropes measure 11 × 6 = 66 m."
     },
     {
       "id": "22",
-      "question": "A school hostel featuring 75 students has sufficient food provisions for 24 days. If 15 students depart on vacation after 4 days, how many additional days will the remaining provisions last?",
+      "question": "A hostel needs 12 kg of rice for 75 students per day. If 15 students leave, how much rice will the remaining students need for 5 days at the same rate?",
       "options": [
         {
           "id": "A",
-          "text": "20 days"
+          "text": "60 kg"
         },
         {
           "id": "B",
-          "text": "22.5 days"
+          "text": "48 kg"
         },
         {
           "id": "C",
-          "text": "24 days"
+          "text": "36 kg"
         },
         {
           "id": "D",
-          "text": "25 days"
+          "text": "45 kg"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "After 4 days, provisions remaining = 75 students × (24 - 4) days = 75 × 20 = 1500 student-days. Remaining students = 75 - 15 = 60 students. Duration = 1500 / 60 = 25 days. Additional days beyond original plan = 25 - 20 = 5 days (total remaining duration = 25 days). Option B represents 22.5 days or let's verify exact option: Option B is 22.5 days, Option D is 25 days. Let's check which option matches 25 days: Option D (25 days)."
+      "explanation": "The remaining 60 students need 60/75 of 12 kg, or 9.6 kg per day. For 5 days this is 48 kg."
     },
     {
       "id": "23",
-      "question": "If 10 men or 15 women can complete a task in 30 days, how many days will 6 men and 9 women working together take to complete the same task?",
+      "question": "Three teams share 350 points. The first and second scores are in the ratio 2 : 3, and the second and third in the ratio 4 : 5. How many points does the third team have?",
       "options": [
         {
           "id": "A",
-          "text": "20 days"
+          "text": "120"
         },
         {
           "id": "B",
-          "text": "25 days"
+          "text": "150"
         },
         {
           "id": "C",
-          "text": "30 days"
+          "text": "180"
         },
         {
           "id": "D",
-          "text": "35 days"
+          "text": "135"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Equivalence: 10 men = 15 women -> 1 man = 1.5 women. Thus 6 men = 6 × 1.5 = 9 women. Total work force of (6 men + 9 women) = 9 women + 9 women = 18 women. Inverse proportion: 15 women × 30 days = 18 women × D -> 450 = 18D -> D = 25 days."
+      "explanation": "Make the middle term 12 to obtain 8 : 12 : 15. The third team has 15/35 × 350 = 150 points."
     },
     {
       "id": "24",
-      "question": "A gear wheel with 48 teeth rotates at 150 revolutions per minute (RPM). If it meshes with a smaller gear wheel possessing exactly 18 teeth, what is the rotational speed of the smaller gear?",
+      "question": "A map has scale 1 : 25000. A path measures 6.4 cm on the map. What is its actual length in kilometres?",
       "options": [
         {
           "id": "A",
-          "text": "300 RPM"
+          "text": "16 km"
         },
         {
           "id": "B",
-          "text": "360 RPM"
+          "text": "0.16 km"
         },
         {
           "id": "C",
-          "text": "400 RPM"
+          "text": "1.6 km"
         },
         {
           "id": "D",
-          "text": "450 RPM"
+          "text": "2.5 km"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "In meshing gears, RPM and number of teeth are inversely proportional (T₁ × R₁ = T₂ × R₂): 48 × 150 = 18 × R₂ -> 7200 = 18R₂ -> R₂ = 400 RPM."
+      "explanation": "The actual length is 6.4 × 25000 = 160000 cm, or 1600 m. This is 1.6 km."
     },
     {
       "id": "25",
-      "question": "If x is inversely proportional to the square of y (y²), and x = 4 when y = 3, what is the exact value of x when y = 6?",
+      "question": "A juice contains concentrate and water in the ratio 2 : 3. How much water must be added to 20 L of juice to make the ratio 1 : 2?",
       "options": [
         {
           "id": "A",
-          "text": "1"
+          "text": "4 L"
         },
         {
           "id": "B",
-          "text": "2"
+          "text": "8 L"
         },
         {
           "id": "C",
-          "text": "0.5"
+          "text": "6 L"
         },
         {
           "id": "D",
-          "text": "1.5"
+          "text": "12 L"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Since x × y² = k, k = 4 × 3² = 4 × 9 = 36. When y = 6, x × 6² = 36 -> x × 36 = 36 -> x = 1."
+      "explanation": "There are 8 L of concentrate and 12 L of water. The new mixture needs 16 L of water, so add 4 L."
     },
     {
       "id": "26",
-      "question": "If 5 pumps operating for 8 hours daily can drain a flooded quarry in 6 days, how many days will 4 identical pumps working 10 hours daily take to drain the same quarry?",
+      "question": "A bakery uses 1.8 kg of flour for 24 rolls. How many more rolls can it make with 4.5 kg than with 1.8 kg, using the same recipe?",
       "options": [
         {
           "id": "A",
-          "text": "5 days"
+          "text": "60"
         },
         {
           "id": "B",
-          "text": "6 days"
+          "text": "36"
         },
         {
           "id": "C",
-          "text": "7 days"
+          "text": "30"
         },
         {
           "id": "D",
-          "text": "8 days"
+          "text": "48"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Total pump-hours required to drain quarry = 5 pumps × 8 hours/day × 6 days = 240 pump-hours. For 4 pumps working 10 hours/day (40 pump-hours per day), days needed = 240 / 40 = 6 days."
+      "explanation": "The flour increases by a factor of 4.5/1.8 = 2.5. The new batch has 60 rolls, an increase of 60 − 24 = 36."
     },
     {
       "id": "27",
-      "question": "A variable P varies directly as Q and inversely as R. If P = 6 when Q = 12 and R = 4, what is P when Q = 20 and R = 5?",
+      "question": "A box contains ₹2 and ₹5 coins in the ratio 3 : 4 by number. The coins are worth ₹208 in total. How many coins are there?",
       "options": [
         {
           "id": "A",
-          "text": "6"
+          "text": "32"
         },
         {
           "id": "B",
-          "text": "8"
+          "text": "56"
         },
         {
           "id": "C",
-          "text": "10"
+          "text": "24"
         },
         {
           "id": "D",
-          "text": "12"
+          "text": "52"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Combined variation formula: P = k × (Q / R). Substituting initial values: 6 = k × (12 / 4) -> 6 = 3k -> k = 2. Now calculate P for new values: P = 2 × (20 / 5) = 2 × 4 = 8."
+      "explanation": "A group of 3 coins of ₹2 and 4 coins of ₹5 is worth ₹26. There are 208 ÷ 26 = 8 groups of 7 coins, hence 56 coins."
     },
     {
       "id": "28",
@@ -702,7 +702,7 @@
     },
     {
       "id": "29",
-      "question": "Two variables A and B satisfy the linear equation 3A - 4B = 0. What is their proportional relationship?",
+      "question": "For positive A and B, 3A = 4B. How does B vary with A, and what is the constant k in B = kA?",
       "options": [
         {
           "id": "A",
@@ -723,32 +723,32 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Rearranging the equation yields 3A = 4B, which gives A / B = 4 / 3 (or B / A = 3 / 4). Since the ratio of the two variables is constant, A and B are directly proportional."
+      "explanation": "Dividing both sides by 4 gives B = (3/4)A, so B is directly proportional to A with k = 3/4."
     },
     {
       "id": "30",
-      "question": "If the number of days required to build a bridge is inversely proportional to the cube root of the number of engineers assigned, and 8 engineers finish it in 60 days, how many days will 64 engineers take?",
+      "question": "Two numbers are in the ratio 3 : 5. Adding 6 to each changes the ratio to 2 : 3. What is the larger original number?",
       "options": [
         {
           "id": "A",
-          "text": "15 days"
+          "text": "18"
         },
         {
           "id": "B",
-          "text": "20 days"
+          "text": "24"
         },
         {
           "id": "C",
-          "text": "30 days"
+          "text": "30"
         },
         {
           "id": "D",
-          "text": "40 days"
+          "text": "36"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Let E = engineers and D = days. D × E^(1/3) = k. Initial state: 60 × 8^(1/3) = 60 × 2 = 120 (so k = 120). For E = 64: D × 64^(1/3) = 120 -> D × 4 = 120 -> D = 30 days."
+      "explanation": "Write the numbers as 3k and 5k. Then 3(3k + 6) = 2(5k + 6), so 9k + 18 = 10k + 12 and k = 6. The larger number is 5 × 6 = 30."
     }
   ]
 }

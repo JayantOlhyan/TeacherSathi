@@ -102,28 +102,28 @@
     },
     {
       "id": "5",
-      "question": "The designated origin on a standard 2D coordinate plane is the point:",
+      "question": "A dot plot shows two dots at 3 and three at 5. How many observations are there?",
       "options": [
         {
           "id": "A",
-          "text": "(1,1)"
+          "text": "8"
         },
         {
           "id": "B",
-          "text": "(0,1)"
+          "text": "15"
         },
         {
           "id": "C",
-          "text": "(1,0)"
+          "text": "2"
         },
         {
           "id": "D",
-          "text": "(0,0)"
+          "text": "5"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "D",
-      "explanation": "The origin is where the x and y axes intersect, representing coordinates $(0,0)$."
+      "explanation": "Each dot represents one observation, so the count is 2 + 3 = 5."
     },
     {
       "id": "6",
@@ -202,53 +202,53 @@
     },
     {
       "id": "9",
-      "question": "Nodes and edges are distinct terms utilized heavily in:",
+      "question": "A line graph gives the water level in a tank over time. What does a horizontal segment show?",
       "options": [
         {
           "id": "A",
-          "text": "Algebra"
+          "text": "The tank is empty"
         },
         {
           "id": "B",
-          "text": "Graph Theory"
+          "text": "The level remains constant"
         },
         {
           "id": "C",
-          "text": "Arithmetic"
+          "text": "The level is rising"
         },
         {
           "id": "D",
-          "text": "Calculus"
+          "text": "The level is falling"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "In mathematical graph theory, points are nodes (or vertices) connected by lines called edges."
+      "explanation": "A horizontal segment stays at the same height, so the recorded water level stays the same."
     },
     {
       "id": "10",
-      "question": "To accurately plot the coordinate (3, -2), you move from the origin:",
+      "question": "A line graph records temperatures of 18°C at noon and 13°C at 2 pm. What is the net change over this interval?",
       "options": [
         {
           "id": "A",
-          "text": "Right 3, Up 2"
+          "text": "A rise of 5°C"
         },
         {
           "id": "B",
-          "text": "Right 3, Down 2"
+          "text": "A fall of 5°C"
         },
         {
           "id": "C",
-          "text": "Left 3, Down 2"
+          "text": "A fall of 13°C"
         },
         {
           "id": "D",
-          "text": "Up 3, Right 2"
+          "text": "A rise of 31°C"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Positive x moves right (3), negative y moves down (2)."
+      "explanation": "Subtract the earlier reading from the later reading. The change is 13 − 18 = −5 degrees."
     },
     {
       "id": "11",
@@ -402,28 +402,28 @@
     },
     {
       "id": "17",
-      "question": "A linear graph representing the equation $y = mx$ always explicitly passes through:",
+      "question": "A dot plot has values 2, 4, 6, 6 and 7. Which single number could replace the 7 to make the mean 6?",
       "options": [
         {
           "id": "A",
-          "text": "(0,1)"
+          "text": "6"
         },
         {
           "id": "B",
-          "text": "(1,0)"
+          "text": "8"
         },
         {
           "id": "C",
-          "text": "(0,0)"
+          "text": "12"
         },
         {
           "id": "D",
-          "text": "(1,1)"
+          "text": "10"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "If $x=0$, $y=m(0)=0$. It passes perfectly through the origin."
+      "explanation": "The five numbers must total 5 × 6 = 30. The first four total 18, so the missing number is 12."
     },
     {
       "id": "18",
@@ -477,7 +477,7 @@
     },
     {
       "id": "20",
-      "question": "To calculate the median efficiently from a frequency table, you must first:",
+      "question": "A frequency table lists distinct values in increasing order. Which calculation helps locate the middle observation without listing all observations?",
       "options": [
         {
           "id": "A",
@@ -523,7 +523,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Adding one number below (40) and one number above (42) preserves the exact central balance point index of 41."
+      "explanation": "In the ordered list, 41 is sixth with five numbers on either side. Adding 40 and 42 puts six on each side, so 41 is now seventh and remains the median."
     },
     {
       "id": "22",
@@ -577,7 +577,7 @@
     },
     {
       "id": "24",
-      "question": "If an album's song lengths are 0.5, 0.75, 1.5, 1.5, 2, 3.75, 4.25, and 5 minutes, what is the calculated mean?",
+      "question": "Eight songs last 0.5, 0.75, 1.5, 1.5, 2, 3.75, 4.25 and 5 minutes. What is their mean duration in minutes, rounded to two decimal places?",
       "options": [
         {
           "id": "A",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Sum $= 19.25$. Count $= 8$. $19.25 / 8 \\approx 2.40625$, which rounds to 2.41."
+      "explanation": "The sum is 19.25 minutes. Dividing by 8 gives 2.40625 minutes, which rounds to 2.41 minutes."
     },
     {
       "id": "25",
@@ -627,28 +627,28 @@
     },
     {
       "id": "26",
-      "question": "In the genesis of graph theory, the famous Königsberg Bridge problem was elegantly solved utilizing abstract nodes and edges by:",
+      "question": "A graph of daily rainfall in millimetres uses a vertical scale starting at 48 mm. Rainfall rises from 50 mm to 52 mm. Why might the change look larger than it is?",
       "options": [
         {
           "id": "A",
-          "text": "Pythagoras"
+          "text": "The rainfall doubled"
         },
         {
           "id": "B",
-          "text": "Euler"
+          "text": "The vertical scale omits the first 48 mm"
         },
         {
           "id": "C",
-          "text": "Brahmagupta"
+          "text": "The increase was 48 mm"
         },
         {
           "id": "D",
-          "text": "Aryabhata"
+          "text": "The horizontal axis must show rainfall"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Leonhard Euler essentially invented Graph Theory resolving this bridge problem in 1736."
+      "explanation": "The heights above the baseline are 2 and 4 units, but the actual readings differ by only 2 mm. The starting value of the axis affects the visual comparison."
     },
     {
       "id": "27",
@@ -677,28 +677,28 @@
     },
     {
       "id": "28",
-      "question": "The coordinate point (-3, 4) lies distinctly in which geometric quadrant?",
+      "question": "A class of 20 pupils averaged 15 marks on a test. A group of 10 others averaged 12. What was the mean for all 30 pupils?",
       "options": [
         {
           "id": "A",
-          "text": "I"
+          "text": "13.5"
         },
         {
           "id": "B",
-          "text": "II"
+          "text": "14"
         },
         {
           "id": "C",
-          "text": "III"
+          "text": "13"
         },
         {
           "id": "D",
-          "text": "IV"
+          "text": "15"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Negative $x$ and Positive $y$ places the coordinate perfectly in the upper-left Quadrant II."
+      "explanation": "The totals are 20 × 15 = 300 and 10 × 12 = 120. Divide 420 by 30 to get 14 marks."
     },
     {
       "id": "29",

@@ -411,7 +411,7 @@
     },
     {
       "id": "407",
-      "question": "What angle is constructed by bisecting angle between 60° and 120° marks?",
+      "question": "From the same baseline, draw rays at 60° and 120°. What angle does the bisector of the smaller angle between the rays make with the baseline?",
       "options": [
         {
           "id": "A",
@@ -436,7 +436,7 @@
     },
     {
       "id": "408",
-      "question": "Construct unique triangle if given:",
+      "question": "Which given measurements determine a triangle uniquely up to congruence, assuming valid lengths and angles?",
       "options": [
         {
           "id": "A",
@@ -711,7 +711,7 @@
     },
     {
       "id": "419",
-      "question": "Which construction gives a 135° angle?",
+      "question": "All angles are measured anticlockwise from the same initial ray. Which construction produces a ray at 135°?",
       "options": [
         {
           "id": "A",
@@ -732,7 +732,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The gap between 90° and 180° is 90°. Adding half that gap to 90° gives 135°."
+      "explanation": "The rays at 90° and 180° enclose a right angle. Its bisector lies 45° beyond the 90° ray, at 135°."
     },
     {
       "id": "420",

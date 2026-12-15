@@ -152,7 +152,7 @@
     },
     {
       "id": "7",
-      "question": "Which symbol represents a revolutionary conceptual invention unique to the Hindu number system?",
+      "question": "Which digit marks the empty tens place in the decimal numeral 506?",
       "options": [
         {
           "id": "A",
@@ -173,7 +173,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The invention of zero ('0') both as a positional placeholder and as an independent numerical entity with its own arithmetic rules was India's revolutionary gift to mathematics."
+      "explanation": "In 506 there are five hundreds, zero tens and six ones."
     },
     {
       "id": "8",
@@ -527,28 +527,28 @@
     },
     {
       "id": "22",
-      "question": "The Bakhshali manuscript (circa 3rd century CE) holds immense historical significance because it documents:",
+      "question": "A dot marks an empty place in a decimal numeral. What is the value of 4●7 in this notation?",
       "options": [
         {
           "id": "A",
-          "text": "The first use of Roman numerals in Asia"
+          "text": "47"
         },
         {
           "id": "B",
-          "text": "The first known use of 0 depicted as a dot in a decimal place value system"
+          "text": "407"
         },
         {
           "id": "C",
-          "text": "The translation of Mesopotamian base-60 fractions"
+          "text": "470"
         },
         {
           "id": "D",
-          "text": "The mechanical invention of the abacus"
+          "text": "4.7"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Discovered in 1881 near Peshawar, the ancient birch-bark Bakhshali manuscript contains the earliest known written physical evidence of zero depicted as a solid circular dot (shunya-bindu) inside a decimal place-value system."
+      "explanation": "The dot holds the tens place, so 4●7 represents 4 × 100 + 0 × 10 + 7."
     },
     {
       "id": "23",

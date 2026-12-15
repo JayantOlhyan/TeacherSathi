@@ -1,22 +1,22 @@
 {
   "lesson": {
-    "objective": "Compute mean, median and mode and decide which value best represents a typical observation.",
+    "objective": "Compute mean, median and range and explain how an extreme value affects each measure.",
     "revision": [
       "Mean is total divided by the number of observations.",
       "Sort the values before locating the median.",
       "For an even count, average the two middle values.",
-      "A mode occurs most frequently. More than one value can share the highest frequency."
+      "The range is the largest value minus the smallest."
     ],
-    "misconception": "The largest value need not be the most frequent. Count occurrences before choosing the mode.",
+    "misconception": "A single large value can increase the mean and range without changing the middle value in an ordered list.",
     "activity": "Give five pupils 2, 3, 3, 4 and 8 counters. Redistribute equally to model the mean. Restore the piles and add ten to the largest. Compare how the mean and median change.",
-    "example": "Find mean, median and mode for 3, 8, 4, 2, 3.",
+    "example": "Find the mean, median and range of 3, 8, 4, 2, 3.",
     "steps": [
       "The total is 20, so the mean is 20 ÷ 5 = 4.",
       "In order the data are 2, 3, 3, 4, 8. The middle is 3.",
-      "Only 3 occurs twice, so the mode is 3."
+      "The range is 8 − 2 = 6."
     ],
     "exit": "If the 8 becomes 18, which measures change?",
-    "answer": "Mean rises to 30 ÷ 5 = 6. The median and mode stay at 3."
+    "answer": "The mean rises to 30 ÷ 5 = 6 and the range to 18 − 2 = 16. The median stays at 3."
   },
   "questions": [
     {
@@ -42,11 +42,11 @@
     {
       "id": "A03",
       "marks": 2,
-      "question": "Find the mode of 3, 2, 3, 9, 10. Justify.",
-      "solution": "3 occurs twice. Every other value appears once, so 3 is the mode.",
+      "question": "Find the range of 3, 2, 3, 9, 10. Show the subtraction.",
+      "solution": "The smallest value is 2 and the largest is 10. The range is 10 − 2 = 8.",
       "rubric": [
-        "3 occurs twice",
-        "Every other value appears once, so 3 is the mode"
+        "The smallest value is 2 and the largest is 10",
+        "The range is 10 − 2 = 8"
       ]
     },
     {
@@ -74,12 +74,12 @@
     {
       "id": "B03",
       "marks": 3,
-      "question": "For 3, 4, 3, 4, 6, find every mode and explain.",
-      "solution": "3 and 4 each occur twice. 6 occurs once. Both 3 and 4 are modes.",
+      "question": "Make a dot plot of 3, 4, 3, 4, 6 using one dot per observation. Which value between the extremes has no dot?",
+      "solution": "Put two dots above 3 and two above 4. Put one dot above 6. There is no dot above 5.",
       "rubric": [
-        "3 and 4 each occur twice",
-        "6 occurs once",
-        "Both 3 and 4 are modes"
+        "Put two dots above 3 and two above 4",
+        "Put one dot above 6",
+        "There is no dot above 5"
       ]
     },
     {
@@ -97,12 +97,12 @@
     {
       "id": "C02",
       "marks": 4,
-      "question": "Five groups have 3, 4, 4, 5, 9 books. Find mean, median and mode. How many books must move from the largest pile to make all groups equal?",
-      "solution": "Mean is 25 ÷ 5 = 5. Median is 4. Mode is 4. Move 4 books from the largest, giving 2, 1 and 1 to the first three.",
+      "question": "Five groups have 3, 4, 4, 5, 9 books. Find mean, median and range. How many books must move from the largest pile to make all groups equal?",
+      "solution": "Mean is 25 ÷ 5 = 5. Median is 4. The range is 9 − 3 = 6. Move 4 books from the largest, giving 2, 1 and 1 to the first three.",
       "rubric": [
         "Mean is 25 ÷ 5 = 5",
         "Median is 4",
-        "Mode is 4",
+        "The range is 9 − 3 = 6",
         "Move 4 books from the largest, giving 2, 1 and 1 to the first three"
       ]
     },
@@ -141,11 +141,11 @@
     {
       "id": "A06",
       "marks": 2,
-      "question": "Find the mode of 5, 2, 5, 9, 10. Justify.",
-      "solution": "5 occurs twice. Every other value appears once, so 5 is the mode.",
+      "question": "A dot plot has two dots at 5 and one dot each at 2, 9 and 10. List the observations in order and find their median.",
+      "solution": "The ordered list is 2, 5, 5, 9, 10. The third value is 5, so the median is 5.",
       "rubric": [
-        "5 occurs twice",
-        "Every other value appears once, so 5 is the mode"
+        "The ordered list is 2, 5, 5, 9, 10",
+        "The third value is 5, so the median is 5"
       ]
     },
     {
@@ -173,12 +173,12 @@
     {
       "id": "B06",
       "marks": 3,
-      "question": "For 5, 6, 5, 6, 8, find every mode and explain.",
-      "solution": "5 and 6 each occur twice. 8 occurs once. Both 5 and 6 are modes.",
+      "question": "The readings are 5, 6, 5, 6 and 8. If 8 is corrected to 18, how do the median and range change?",
+      "solution": "Originally the sorted values are 5, 5, 6, 6, 8 and the range is 8 − 5 = 3. The middle value remains 6 when 8 becomes 18. The new range is 18 − 5 = 13, an increase of 10.",
       "rubric": [
-        "5 and 6 each occur twice",
-        "8 occurs once",
-        "Both 5 and 6 are modes"
+        "Originally the sorted values are 5, 5, 6, 6, 8 and the range is 8 − 5 = 3",
+        "The middle value remains 6 when 8 becomes 18",
+        "The new range is 18 − 5 = 13, an increase of 10"
       ]
     },
     {
@@ -196,12 +196,12 @@
     {
       "id": "C05",
       "marks": 4,
-      "question": "Five groups have 5, 6, 6, 7, 11 books. Find mean, median and mode. How many books must move from the largest pile to make all groups equal?",
-      "solution": "Mean is 35 ÷ 5 = 7. Median is 6. Mode is 6. Move 4 books from the largest, giving 2, 1 and 1 to the first three.",
+      "question": "Five groups have 5, 6, 6, 7, 11 books. Find mean, median and range. How many books must move from the largest pile to make all groups equal?",
+      "solution": "Mean is 35 ÷ 5 = 7. Median is 6. The range is 11 − 5 = 6. Move 4 books from the largest, giving 2, 1 and 1 to the first three.",
       "rubric": [
         "Mean is 35 ÷ 5 = 7",
         "Median is 6",
-        "Mode is 6",
+        "The range is 11 − 5 = 6",
         "Move 4 books from the largest, giving 2, 1 and 1 to the first three"
       ]
     },
@@ -240,11 +240,11 @@
     {
       "id": "A09",
       "marks": 2,
-      "question": "Find the mode of 8, 2, 8, 9, 10. Justify.",
-      "solution": "8 occurs twice. Every other value appears once, so 8 is the mode.",
+      "question": "A clustered bar graph shows 8 books borrowed on Monday and 12 on Tuesday by Class A. Class B borrowed 9 and 10 respectively. Which class borrowed more in total and by how much?",
+      "solution": "The totals are 8 + 12 = 20 for A and 9 + 10 = 19 for B. Class A borrowed 20 − 19 = 1 more book.",
       "rubric": [
-        "8 occurs twice",
-        "Every other value appears once, so 8 is the mode"
+        "The totals are 8 + 12 = 20 for A and 9 + 10 = 19 for B",
+        "Class A borrowed 20 − 19 = 1 more book"
       ]
     },
     {
@@ -272,12 +272,12 @@
     {
       "id": "B09",
       "marks": 3,
-      "question": "For 8, 9, 8, 9, 11, find every mode and explain.",
-      "solution": "8 and 9 each occur twice. 11 occurs once. Both 8 and 9 are modes.",
+      "question": "Compare the sets 8, 9, 8, 9, 11 and 7, 8, 9, 10, 11. Do they have the same mean? Which is more spread out by range?",
+      "solution": "Each set totals 45 and has mean 45 ÷ 5 = 9. The ranges are 11 − 8 = 3 and 11 − 7 = 4. The second set has greater spread by range.",
       "rubric": [
-        "8 and 9 each occur twice",
-        "11 occurs once",
-        "Both 8 and 9 are modes"
+        "Each set totals 45 and has mean 45 ÷ 5 = 9",
+        "The ranges are 11 − 8 = 3 and 11 − 7 = 4",
+        "The second set has greater spread by range"
       ]
     },
     {
@@ -295,12 +295,12 @@
     {
       "id": "C08",
       "marks": 4,
-      "question": "Five groups have 8, 9, 9, 10, 14 books. Find mean, median and mode. How many books must move from the largest pile to make all groups equal?",
-      "solution": "Mean is 50 ÷ 5 = 10. Median is 9. Mode is 9. Move 4 books from the largest, giving 2, 1 and 1 to the first three.",
+      "question": "Five groups have 8, 9, 9, 10, 14 books. Find mean, median and range. How many books must move from the largest pile to make all groups equal?",
+      "solution": "Mean is 50 ÷ 5 = 10. Median is 9. The range is 14 − 8 = 6. Move 4 books from the largest, giving 2, 1 and 1 to the first three.",
       "rubric": [
         "Mean is 50 ÷ 5 = 10",
         "Median is 9",
-        "Mode is 9",
+        "The range is 14 − 8 = 6",
         "Move 4 books from the largest, giving 2, 1 and 1 to the first three"
       ]
     },
@@ -329,12 +329,12 @@
     {
       "id": "B10",
       "marks": 3,
-      "question": "A shoe shop sells sizes 6, 7, 6, 8, 6. Which measure tells the most sold size and why?",
-      "solution": "Use the mode. 6 occurs three times. Size 6 is therefore most sold.",
+      "question": "A shoe shop sells sizes 6, 7, 6, 8, 6. Draw a dot plot and explain which size sold most often.",
+      "solution": "Place three dots above 6 and one each above 7 and 8. The tallest stack is at 6, with three sales. Size 6 sold more often than either of the other sizes.",
       "rubric": [
-        "Use the mode",
-        "6 occurs three times",
-        "Size 6 is therefore most sold"
+        "Place three dots above 6 and one each above 7 and 8",
+        "The tallest stack is at 6, with three sales",
+        "Size 6 sold more often than either of the other sizes"
       ]
     },
     {

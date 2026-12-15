@@ -377,7 +377,7 @@
     },
     {
       "id": "16",
-      "question": "What products are formed during a neutralization reaction?",
+      "question": "Which substances form when hydrochloric acid is neutralised by sodium hydroxide?",
       "options": [
         {
           "id": "A",
@@ -385,7 +385,7 @@
         },
         {
           "id": "B",
-          "text": "Salt, water, and heat"
+          "text": "Salt and water"
         },
         {
           "id": "C",
@@ -398,7 +398,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "A complete neutralization yields a salt, water, and releases thermal energy (heat)."
+      "explanation": "The reaction produces sodium chloride and water. Heat is released, but it is not a substance."
     },
     {
       "id": "17",
@@ -452,7 +452,7 @@
     },
     {
       "id": "19",
-      "question": "A solution turns red litmus paper blue. To reverse this change back to red, what should you add?",
+      "question": "A dilute soap solution turns red litmus blue. Which liquid could make the mixture acidic if added in excess?",
       "options": [
         {
           "id": "A",
@@ -473,32 +473,32 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The blue color indicates a base. Adding vinegar (an acid) will neutralize the base and eventually restore acidity."
+      "explanation": "The acid in vinegar neutralises the base. Excess vinegar makes the mixture acidic, so blue litmus turns red."
     },
     {
       "id": "20",
-      "question": "Why do we apply baking soda to an ant bite?",
+      "question": "Which acid is associated with the sting of an ant in the textbook example?",
       "options": [
         {
           "id": "A",
-          "text": "To cool it down"
+          "text": "Citric acid"
         },
         {
           "id": "B",
-          "text": "To neutralize the injected formic acid"
+          "text": "Formic acid"
         },
         {
           "id": "C",
-          "text": "To clean the dirt"
+          "text": "Lactic acid"
         },
         {
           "id": "D",
-          "text": "To make it smell good"
+          "text": "Acetic acid"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Ants inject formic acid; applying a base like baking soda neutralizes it, relieving pain."
+      "explanation": "The acidic liquid in this example contains formic acid. Vinegar contains acetic acid instead."
     },
     {
       "id": "21",
@@ -585,7 +585,7 @@
         },
         {
           "id": "B",
-          "text": "By applying red rose extract to turn the acidic juice red"
+          "text": "Apply red rose extract so the acidic writing shows up in a shade of red."
         },
         {
           "id": "C",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Lemon juice is acidic; indicators like rose extract or beetroot juice will react to reveal the message."
+      "explanation": "Red rose extract is a natural indicator. It changes to a shade of red where the lemon juice makes the paper acidic."
     },
     {
       "id": "25",
@@ -614,7 +614,7 @@
         },
         {
           "id": "C",
-          "text": "The acidic amla juice neutralizes the basic Liquid X"
+          "text": "The mixture becomes acidic and the indicator turns a shade of red."
         },
         {
           "id": "D",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Liquid X is a base (turns rose green). Amla juice (acidic) neutralizes it."
+      "explanation": "Green indicates a base. Amla juice first neutralises the base, then excess juice leaves the mixture acidic."
     },
     {
       "id": "26",
@@ -702,7 +702,7 @@
     },
     {
       "id": "29",
-      "question": "You have three solutions: Acidic, Basic, and Neutral. Which one will absolutely not alter the color of either red or blue litmus paper?",
+      "question": "Which type of colourless solution leaves both red and blue litmus unchanged?",
       "options": [
         {
           "id": "A",
@@ -723,7 +723,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Neutral solutions lack the H+ or OH- ions required to trigger a color change in litmus dyes."
+      "explanation": "Acids turn blue litmus red and bases turn red litmus blue. Neither change occurs in a neutral solution."
     },
     {
       "id": "30",

@@ -427,7 +427,7 @@
     },
     {
       "id": "18",
-      "question": "During winter in the Northern Hemisphere, how many hours of sunlight does the North Pole receive during one full rotation?",
+      "question": "Around the December solstice, for how many hours in a day is the Sun above the horizon at the North Pole?",
       "options": [
         {
           "id": "A",
@@ -439,7 +439,7 @@
         },
         {
           "id": "C",
-          "text": "0 hours (it remains in complete darkness)"
+          "text": "0 hours"
         },
         {
           "id": "D",
@@ -448,7 +448,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Because the pole is tilted severely away from the Sun, it remains in the planet's shadow constantly."
+      "explanation": "The North Pole tilts away from the Sun in December. The Sun stays below the horizon throughout the day."
     },
     {
       "id": "19",
@@ -527,7 +527,7 @@
     },
     {
       "id": "22",
-      "question": "Why are total solar eclipses only visible from a very narrow path on Earth, while lunar eclipses are visible from the entire night side?",
+      "question": "Why can a total solar eclipse be seen from only a narrow path on Earth?",
       "options": [
         {
           "id": "A",
@@ -535,7 +535,7 @@
         },
         {
           "id": "B",
-          "text": "The Moon's dark shadow (umbra) is very small and traces a narrow path, whereas the Earth's shadow is massive and envelops the whole Moon"
+          "text": "Only a small part of Earth lies in the darkest part of the Moon’s shadow at any one time."
         },
         {
           "id": "C",
@@ -548,11 +548,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The geometry of the shadows dictates the viewing area; Earth's shadow dwarfs the Moon."
+      "explanation": "As the Moon moves, its dark central shadow sweeps out the path of totality."
     },
     {
       "id": "23",
-      "question": "Why do we always see the exact same side of the Moon from Earth, never its \"dark side\"?",
+      "question": "Why do we see nearly the same face of the Moon from Earth?",
       "options": [
         {
           "id": "A",
@@ -564,7 +564,7 @@
         },
         {
           "id": "C",
-          "text": "The Moon is \"tidally locked\"; its rotation period on its axis perfectly matches its orbital period around Earth (27.3 days)"
+          "text": "One lunar rotation takes the same time as one orbit around Earth."
         },
         {
           "id": "D",
@@ -573,36 +573,36 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Because it spins at the exact same rate it revolves, one hemisphere always faces us."
+      "explanation": "The Moon turns once during each orbit, keeping nearly the same side facing Earth. Both sides receive sunlight."
     },
     {
       "id": "24",
-      "question": "A student claims that summer happens because Earth gets physically closer to the Sun in July. How does a scientist correct this?",
+      "question": "Why does the Northern Hemisphere experience summer around June even though Earth is closest to the Sun in January?",
       "options": [
         {
           "id": "A",
-          "text": "Yes, that is absolutely correct"
+          "text": "The Sun produces extra energy only in June."
         },
         {
           "id": "B",
-          "text": "No, Earth is actually closest to the Sun in January (perihelion); seasons are strictly caused by the 23.5° axial tilt"
+          "text": "The Northern Hemisphere tilts towards the Sun around June."
         },
         {
           "id": "C",
-          "text": "Yes, but only in India"
+          "text": "Earth stops rotating in June."
         },
         {
           "id": "D",
-          "text": "No, the Sun gets hotter in July"
+          "text": "The Northern Hemisphere tilts away from the Sun in June."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Proximity to the sun has negligible effect compared to the directness of sunlight caused by the tilt."
+      "explanation": "Longer days and more direct sunlight raise the energy received per unit area. The two hemispheres have opposite seasons."
     },
     {
       "id": "25",
-      "question": "If Nandhini sees a specific constellation rising exactly at midnight on June 21, when will she see it rising at exactly midnight again?",
+      "question": "A constellation rises around midnight on 21 June. When will it next rise at approximately midnight?",
       "options": [
         {
           "id": "A",
@@ -614,7 +614,7 @@
         },
         {
           "id": "C",
-          "text": "Next year on June 21"
+          "text": "Around 21 June the following year"
         },
         {
           "id": "D",
@@ -623,11 +623,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "It takes exactly one year (365 days) for the Earth to return to the precise orbital position relative to distant stars."
+      "explanation": "As Earth completes one orbit around the Sun, the pattern of stars visible at a given time of night approximately repeats."
     },
     {
       "id": "26",
-      "question": "If the Earth's axis were completely straight (0° tilt) instead of tilted, what would happen to the global climate?",
+      "question": "If Earth had no axial tilt, what would happen to the seasonal variation of day length at most latitudes?",
       "options": [
         {
           "id": "A",
@@ -635,7 +635,7 @@
         },
         {
           "id": "B",
-          "text": "There would be no seasons; weather and daylight hours would remain almost constant year-round at any given latitude"
+          "text": "Day length would stay nearly constant throughout the year."
         },
         {
           "id": "C",
@@ -648,7 +648,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Without axial tilt, the angle of solar incidence would never change, eliminating seasonal variation."
+      "explanation": "Without axial tilt, neither hemisphere would tilt towards the Sun in turn. This would remove the usual seasonal change in daylight hours."
     },
     {
       "id": "27",
@@ -677,7 +677,7 @@
     },
     {
       "id": "28",
-      "question": "The 4-minute daily shift in star rising times adds up to exactly how much time over one full year?",
+      "question": "Stars rise about four minutes earlier each day. Over a year, this shift adds up to roughly how much time?",
       "options": [
         {
           "id": "A",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "4 minutes × 365 days ≈ 1440 minutes, which equals 24 hours. Earth effectively completes one extra rotation relative to the stars during its orbit."
+      "explanation": "The daily shift is just under four minutes. Over one orbit of Earth it adds up to approximately one day."
     },
     {
       "id": "29",
@@ -727,7 +727,7 @@
     },
     {
       "id": "30",
-      "question": "How do spring tides (the absolute highest and lowest tides) relate to the phases of the moon?",
+      "question": "Around which Moon phases do spring tides, with a larger than usual tidal range, occur?",
       "options": [
         {
           "id": "A",
@@ -739,7 +739,7 @@
         },
         {
           "id": "C",
-          "text": "They occur during full and new moons when the Sun, Earth, and Moon align in a straight line, combining their gravitational pulls"
+          "text": "New moon and full moon"
         },
         {
           "id": "D",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The vector addition of the Sun and Moon's gravity creates maximum tidal bulges during syzygy."
+      "explanation": "Near new and full moon the Sun, Earth and Moon are nearly aligned, so the tidal effects of the Sun and Moon reinforce one another."
     }
   ]
 }

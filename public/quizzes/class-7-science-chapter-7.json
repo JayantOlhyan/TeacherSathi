@@ -127,7 +127,7 @@
     },
     {
       "id": "6",
-      "question": "In which direction does heated air naturally move?",
+      "question": "Which way does a pocket of warm air tend to move in cooler, still air?",
       "options": [
         {
           "id": "A",
@@ -148,7 +148,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Thermal expansion makes hot air less dense, causing it to rise."
+      "explanation": "Warm air expands and is less dense than the surrounding cooler air, so it tends to rise."
     },
     {
       "id": "7",
@@ -277,7 +277,7 @@
     },
     {
       "id": "12",
-      "question": "Why does the smoke from a burning incense stick always rise, even if pointed downwards?",
+      "question": "Why does smoke from an incense stick tend to rise in still air?",
       "options": [
         {
           "id": "A",
@@ -285,7 +285,7 @@
         },
         {
           "id": "B",
-          "text": "The hot air around the flame is less dense and rises forcefully due to convection"
+          "text": "Rising warm air carries the smoke with it."
         },
         {
           "id": "C",
@@ -298,7 +298,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Convection currents physically carry the lighter, warmer smoke upward."
+      "explanation": "The air heated near the tip becomes less dense than the surrounding air. Its upward movement is an example of convection."
     },
     {
       "id": "13",
@@ -477,28 +477,28 @@
     },
     {
       "id": "20",
-      "question": "Why does the bottom of a cooking pot get black if kept on an open wood fire, and how does this help?",
+      "question": "Why do hollow bricks in an outer wall help keep a house cooler on a hot day?",
       "options": [
         {
           "id": "A",
-          "text": "It absorbs cold"
+          "text": "The bricks produce cold air."
         },
         {
           "id": "B",
-          "text": "It absorbs soot, and black surfaces are much better at absorbing radiant heat for cooking"
+          "text": "The cavities conduct heat better than solid brick."
         },
         {
           "id": "C",
-          "text": "It melts"
+          "text": "Air trapped in the cavities slows heat transfer."
         },
         {
           "id": "D",
-          "text": "It reflects light"
+          "text": "The wall stops all heat transfer."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Dark, matte surfaces are the most efficient absorbers of thermal radiation."
+      "explanation": "Still air is a poor conductor of heat. The pockets of air reduce the flow of heat from the hot exterior towards the cooler interior."
     },
     {
       "id": "21",
@@ -552,7 +552,7 @@
     },
     {
       "id": "23",
-      "question": "What happens mathematically to the rate of heat transfer through conduction if the thickness of the insulator is increased?",
+      "question": "For the same material, area and temperature difference, how does increasing the thickness of a uniform insulating layer affect the steady rate of heat conduction?",
       "options": [
         {
           "id": "A",
@@ -727,28 +727,28 @@
     },
     {
       "id": "30",
-      "question": "Where must a smoke detector be placed in a room for maximum life-saving effectiveness, and why?",
+      "question": "As warm air rises above a room heater, what happens to the cooler air nearby?",
       "options": [
         {
           "id": "A",
-          "text": "On the floor, because smoke is heavy"
+          "text": "It remains completely stationary."
         },
         {
           "id": "B",
-          "text": "On the ceiling, because hot smoke is less dense and rises rapidly due to convection"
+          "text": "It moves in to take the place of the rising air."
         },
         {
           "id": "C",
-          "text": "Near a window"
+          "text": "It disappears as the warm air rises."
         },
         {
           "id": "D",
-          "text": "Under a table"
+          "text": "It changes into a solid."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Understanding convection dictates that smoke will invariably pool at the highest point first."
+      "explanation": "The cooler air moves towards the heater, warms and rises in turn. This circulation is a convection current."
     }
   ]
 }

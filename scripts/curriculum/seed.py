@@ -1,6 +1,5 @@
 """Generate additive SQL for the catalogue and classroom release. No network access."""
 import json
-import re
 from curriculum import APP, EDITION, EXPECTED_ROWS, catalogue
 
 
@@ -8,10 +7,15 @@ def slug(s):
     return s.lower().replace(" ", "-")
 
 
+def video_mappings():
+    lessons = json.loads((APP / "src/lib/data/videoLessons.json").read_text())
+    return {path: (v["chapterTitle"], v["videoId"]) for path, v in lessons.items()}
+
+
 def render():
     syllabus = json.loads("{" + (APP/"src/lib/data/ncertSyllabus.ts").read_text().split("ClassSyllabus = {")[-1].split("};")[0]+"}")
     syllabus["Class 9"].update(json.loads(EDITION.read_text()))
-    videos = {path: json.loads(v) for path,v in re.findall(r'^  "([^"]+)": (\[.*\]),?$', (APP/"src/lib/data/verifiedVideos.ts").read_text(),re.M)}
+    videos = video_mappings()
     subjects={"Mathematics":"गणित","Science":"विज्ञान","English":"अंग्रेज़ी","Hindi":"हिंदी","Social Science":"सामाजिक विज्ञान"}
     routes=json.loads((APP/"src/lib/teaching/routes.json").read_text())
     rows=[]

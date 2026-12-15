@@ -2,7 +2,7 @@
   "questions": [
     {
       "id": "1",
-      "question": "In a strict inverse proportion relationship, if one specific quantity increases, the corresponding connected quantity must:",
+      "question": "Two positive quantities vary in inverse proportion. What must the second quantity do when the first increases?",
       "options": [
         {
           "id": "A",
@@ -527,7 +527,7 @@
     },
     {
       "id": "22",
-      "question": "If x: 16, 12 and y: 9, blank are inversely proportional (where product xy is constant), what is the missing value?",
+      "question": "When x = 16, y = 9. If x and y are inversely proportional, what is y when x = 12?",
       "options": [
         {
           "id": "A",
@@ -627,7 +627,7 @@
     },
     {
       "id": "26",
-      "question": "In the pie chart problem concerning 100 coins of total value ₹600 (ratio 4:3:2:1 for ₹10, ₹5, ₹2, ₹1 respectively), what is the central geometric angle for the ₹5 coin sector?",
+      "question": "The numbers of ₹10, ₹5, ₹2 and ₹1 coins in a collection are in the ratio 4 : 3 : 2 : 1. A pie chart shows the number of coins of each denomination. What angle represents ₹5 coins?",
       "options": [
         {
           "id": "A",
@@ -648,7 +648,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Total coins = 100. Ratio 4:3:2:1 (10 parts) means 30 coins are ₹5. In pie chart based on number of coins: $30/100 \\times 360 = 108°$."
+      "explanation": "There are 4 + 3 + 2 + 1 = 10 equal parts. The ₹5 coins account for 3 parts, so the sector angle is 3/10 × 360° = 108°."
     },
     {
       "id": "27",
@@ -702,28 +702,28 @@
     },
     {
       "id": "29",
-      "question": "To accurately calculate the collective work rate of 10 workers, the mathematical model inherently assumes:",
+      "question": "Which assumption justifies using inverse proportion to find how long a group of workers takes as the number of workers changes?",
       "options": [
         {
           "id": "A",
-          "text": "Each individual works at wildly different speeds"
+          "text": "The task grows with the group size"
         },
         {
           "id": "B",
-          "text": "Total work inherently increases with more workers"
+          "text": "Each worker needs more time as the group grows"
         },
         {
           "id": "C",
-          "text": "Work is divided equally and individual efficiency remains perfectly constant"
+          "text": "The task is fixed and divisible, and workers maintain equal constant rates"
         },
         {
           "id": "D",
-          "text": "Days required are directly proportional to workers"
+          "text": "Only one worker can work at a time"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The model relies on constant identical efficiency per worker."
+      "explanation": "For a fixed task that can be shared without delays, doubling the number of equally productive workers doubles the work completed per hour and halves the time."
     },
     {
       "id": "30",
