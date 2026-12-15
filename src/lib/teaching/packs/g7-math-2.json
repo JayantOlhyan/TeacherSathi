@@ -98,10 +98,10 @@
       "id": "C02",
       "marks": 4,
       "question": "A pupil evaluates 72 ÷ 3 × 2 as 12. Reconstruct the mistake, correct it and check by reversing the operations.",
-      "solution": "The pupil grouped 3 × 2. Division should come first, giving 24. Multiplication gives 48. 48 ÷ 2 × 3 = 72.",
+      "solution": "The pupil grouped 3 × 2. Division and multiplication have equal priority, so work left to right and divide first here, giving 24. Multiplication gives 48. 48 ÷ 2 × 3 = 72.",
       "rubric": [
         "The pupil grouped 3 × 2",
-        "Division should come first, giving 24",
+        "Division and multiplication have equal priority, so work left to right and divide first here, giving 24",
         "Multiplication gives 48",
         "48 ÷ 2 × 3 = 72"
       ]
@@ -197,10 +197,10 @@
       "id": "C05",
       "marks": 4,
       "question": "A pupil evaluates 72 ÷ 4 × 2 as 9. Reconstruct the mistake, correct it and check by reversing the operations.",
-      "solution": "The pupil grouped 4 × 2. Division should come first, giving 18. Multiplication gives 36. 36 ÷ 2 × 4 = 72.",
+      "solution": "The pupil grouped 4 × 2. Division and multiplication have equal priority, so work left to right and divide first here, giving 18. Multiplication gives 36. 36 ÷ 2 × 4 = 72.",
       "rubric": [
         "The pupil grouped 4 × 2",
-        "Division should come first, giving 18",
+        "Division and multiplication have equal priority, so work left to right and divide first here, giving 18",
         "Multiplication gives 36",
         "36 ÷ 2 × 4 = 72"
       ]
@@ -296,10 +296,10 @@
       "id": "C08",
       "marks": 4,
       "question": "A pupil evaluates 72 ÷ 6 × 2 as 6. Reconstruct the mistake, correct it and check by reversing the operations.",
-      "solution": "The pupil grouped 6 × 2. Division should come first, giving 12. Multiplication gives 24. 24 ÷ 2 × 6 = 72.",
+      "solution": "The pupil grouped 6 × 2. Division and multiplication have equal priority, so work left to right and divide first here, giving 12. Multiplication gives 24. 24 ÷ 2 × 6 = 72.",
       "rubric": [
         "The pupil grouped 6 × 2",
-        "Division should come first, giving 12",
+        "Division and multiplication have equal priority, so work left to right and divide first here, giving 12",
         "Multiplication gives 24",
         "24 ÷ 2 × 6 = 72"
       ]
@@ -343,10 +343,10 @@
       "question": "Use 2, 3 and 4 once each in order with addition, multiplication and brackets to give two different results using both operations. Show your steps.",
       "solution": "(2 + 3) × 4. 5 × 4 = 20. 2 + (3 × 4). 2 + 12 = 14.",
       "rubric": [
-        "(2 + 3) × 4",
-        "5 × 4 = 20",
-        "2 + (3 × 4)",
-        "2 + 12 = 14"
+        "Give an expression meeting the constraints",
+        "Evaluate the first expression correctly",
+        "Give another valid expression with a different value",
+        "Evaluate the second expression correctly"
       ]
     }
   ],

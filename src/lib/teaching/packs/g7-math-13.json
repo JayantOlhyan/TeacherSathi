@@ -74,7 +74,7 @@
     {
       "id": "B03",
       "marks": 3,
-      "question": "Make a dot plot of 3, 4, 3, 4, 6 using one dot per observation. Which value between the extremes has no dot?",
+      "question": "Make a dot plot of 3, 4, 3, 4, 6 using one dot per observation. Which whole number between the extremes has no dot?",
       "solution": "Put two dots above 3 and two above 4. Put one dot above 6. There is no dot above 5.",
       "rubric": [
         "Put two dots above 3 and two above 4",
@@ -109,7 +109,7 @@
     {
       "id": "C03",
       "marks": 4,
-      "question": "A set contains 3, 5, 7. Append 13. Find the original mean and the new mean and median. Compare the new measures.",
+      "question": "The full data list is 3, 5, 7. Append 13. Find the original mean and the new mean and median. Compare the new measures.",
       "solution": "Original mean is 5. New mean is 28 ÷ 4 = 7. New median is 6. The new mean exceeds the new median by 1.",
       "rubric": [
         "Original mean is 5",
@@ -208,7 +208,7 @@
     {
       "id": "C06",
       "marks": 4,
-      "question": "A set contains 5, 7, 9. Append 15. Find the original mean and the new mean and median. Compare the new measures.",
+      "question": "The full data list is 5, 7, 9. Append 15. Find the original mean and the new mean and median. Compare the new measures.",
       "solution": "Original mean is 7. New mean is 36 ÷ 4 = 9. New median is 8. The new mean exceeds the new median by 1.",
       "rubric": [
         "Original mean is 7",
@@ -307,7 +307,7 @@
     {
       "id": "C09",
       "marks": 4,
-      "question": "A set contains 8, 10, 12. Append 18. Find the original mean and the new mean and median. Compare the new measures.",
+      "question": "The full data list is 8, 10, 12. Append 18. Find the original mean and the new mean and median. Compare the new measures.",
       "solution": "Original mean is 10. New mean is 48 ÷ 4 = 12. New median is 11. The new mean exceeds the new median by 1.",
       "rubric": [
         "Original mean is 10",
@@ -322,8 +322,8 @@
       "question": "Can a mean lie between two values without appearing in the data? Give an example.",
       "solution": "Yes, take 2 and 4. Their mean is 3.",
       "rubric": [
-        "Yes, take 2 and 4",
-        "Their mean is 3"
+        "Choose data with a mean between two observations and absent from the data",
+        "Calculate the mean correctly and confirm the claim"
       ]
     },
     {

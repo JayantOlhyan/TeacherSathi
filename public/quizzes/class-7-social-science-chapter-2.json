@@ -102,7 +102,7 @@
     },
     {
       "id": "5",
-      "question": "What does an anemometer measure?",
+      "question": "What does a cup anemometer measure?",
       "options": [
         {
           "id": "A",
@@ -123,7 +123,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "An anemometer measures the velocity or speed of the wind using rotating cups or propellers."
+      "explanation": "The cups turn as air moves past them. Their rate of rotation indicates wind speed."
     },
     {
       "id": "6",
@@ -177,28 +177,28 @@
     },
     {
       "id": "8",
-      "question": "Which organization predicts weather in India?",
+      "question": "Which national department issues weather forecasts in India?",
       "options": [
         {
           "id": "A",
-          "text": "ISRO"
+          "text": "Department of Posts"
         },
         {
           "id": "B",
-          "text": "DRDO"
+          "text": "Department of School Education and Literacy"
         },
         {
           "id": "C",
-          "text": "IMD"
+          "text": "India Meteorological Department"
         },
         {
           "id": "D",
-          "text": "WHO"
+          "text": "Department of Commerce"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The India Meteorological Department (IMD) is the national agency responsible for meteorological observations and weather forecasting across India."
+      "explanation": "The India Meteorological Department collects observations and uses them to forecast the weather."
     },
     {
       "id": "9",
@@ -227,53 +227,53 @@
     },
     {
       "id": "10",
-      "question": "What is a common natural indicator of rain in forests?",
+      "question": "Which animal behaviour does the chapter mention as a traditional sign of possible rain?",
       "options": [
         {
           "id": "A",
-          "text": "Croaking frogs"
+          "text": "Frogs croaking loudly"
         },
         {
           "id": "B",
-          "text": "Shedding leaves"
+          "text": "Fish swimming upstream to breed"
         },
         {
           "id": "C",
-          "text": "Blooming lotuses"
+          "text": "Camels feeding on shrubs"
         },
         {
           "id": "D",
-          "text": "Hibernating bears"
+          "text": "Goats grazing at noon"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "In traditional and forest observations, increased croaking by frogs responsive to rising humidity often serves as a natural indicator of approaching rain."
+      "explanation": "The chapter gives the example of frogs in the Western Ghats. This observation alone cannot guarantee rain."
     },
     {
       "id": "11",
-      "question": "What does a relative humidity of 0% mean?",
+      "question": "Two places have the same air temperature. One has 84% relative humidity and the other 45%. Which is more humid?",
       "options": [
         {
           "id": "A",
-          "text": "Very humid"
+          "text": "The place at 45%"
         },
         {
           "id": "B",
-          "text": "Raining"
+          "text": "Both are equally humid"
         },
         {
           "id": "C",
-          "text": "No water vapor"
+          "text": "The place at 84%"
         },
         {
           "id": "D",
-          "text": "Freezing cold"
+          "text": "Neither contains water vapour"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "A relative humidity of 0% means there is absolutely zero moisture or water vapor contained in the air."
+      "explanation": "At the same temperature, the higher relative humidity indicates more water vapour per unit volume of air."
     },
     {
       "id": "12",
@@ -352,78 +352,78 @@
     },
     {
       "id": "15",
-      "question": "Why do meteorologists need to know wind direction?",
+      "question": "Which question can a wind vane answer directly?",
       "options": [
         {
           "id": "A",
-          "text": "To plan flights"
+          "text": "How fast is the wind blowing?"
         },
         {
           "id": "B",
-          "text": "Predict moisture movement"
+          "text": "From which direction is the wind blowing?"
         },
         {
           "id": "C",
-          "text": "Measure temperature"
+          "text": "How much rain fell today?"
         },
         {
           "id": "D",
-          "text": "Count clouds"
+          "text": "What is the air temperature?"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Knowing wind direction allows meteorologists to trace where air masses originate and predict whether they will bring dry heat, cold waves, or moisture."
+      "explanation": "The vane indicates where the wind comes from. Speed requires an anemometer."
     },
     {
       "id": "16",
-      "question": "What is the difference between a wind vane and an anemometer?",
+      "question": "A station records a west wind at 12 km/h. Which instruments give the direction and speed, in that order?",
       "options": [
         {
           "id": "A",
-          "text": "Vane=speed, Anem=dir"
+          "text": "Anemometer and wind vane"
         },
         {
           "id": "B",
-          "text": "Vane=dir, Anem=speed"
+          "text": "Wind vane and anemometer"
         },
         {
           "id": "C",
-          "text": "Both measure pressure"
+          "text": "Barometer and rain gauge"
         },
         {
           "id": "D",
-          "text": "Both measure rain"
+          "text": "Thermometer and hygrometer"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "A wind vane points to the direction from which the wind is blowing, while an anemometer specifically measures the speed of that wind."
+      "explanation": "The vane shows that air arrives from the west. The anemometer measures the speed of 12 km/h."
     },
     {
       "id": "17",
-      "question": "If the temperature is 29°C and humidity is 84%, what clothes are best?",
+      "question": "Which pair of instruments would give readings of 29°C and 84% relative humidity, respectively?",
       "options": [
         {
           "id": "A",
-          "text": "Woolen"
+          "text": "Wind vane and rain gauge"
         },
         {
           "id": "B",
-          "text": "Silk"
+          "text": "Hygrometer and barometer"
         },
         {
           "id": "C",
-          "text": "Cotton"
+          "text": "Thermometer and hygrometer"
         },
         {
           "id": "D",
-          "text": "Leather"
+          "text": "Barometer and thermometer"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Breathable cotton clothes absorb sweat easily and promote evaporation, making them ideal for hot and humid tropical weather."
+      "explanation": "Degrees Celsius indicate temperature. Relative humidity is reported as a percentage."
     },
     {
       "id": "18",
@@ -502,53 +502,53 @@
     },
     {
       "id": "21",
-      "question": "Why is the troposphere thicker at the equator than at the poles?",
+      "question": "Why is the troposphere generally thicker over the tropics than over the poles?",
       "options": [
         {
           "id": "A",
-          "text": "Less gravity"
+          "text": "Cold air expands more than warm air."
         },
         {
           "id": "B",
-          "text": "Warm air expands"
+          "text": "Warmer air expands."
         },
         {
           "id": "C",
-          "text": "More clouds"
+          "text": "The poles have no atmosphere."
         },
         {
           "id": "D",
-          "text": "Earth's rotation"
+          "text": "Clouds prevent air from rising in the tropics."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Intense solar heating at the equator causes the air to warm, expand, and rise higher, extending the tropospheric boundary up to 18 km compared to just 8 km at the cold poles."
+      "explanation": "The chapter contrasts the expansion of warm tropical air with the contraction of colder air near the poles."
     },
     {
       "id": "22",
-      "question": "How does high humidity affect the human body's ability to cool down?",
+      "question": "At the same temperature and wind speed, why can high humidity make a hot day feel more uncomfortable?",
       "options": [
         {
           "id": "A",
-          "text": "Speeds up sweating"
+          "text": "Sweat evaporates more quickly."
         },
         {
           "id": "B",
-          "text": "Evaporates sweat faster"
+          "text": "All the water vapour disappears."
         },
         {
           "id": "C",
-          "text": "Slows sweat evaporation"
+          "text": "Sweat evaporates more slowly."
         },
         {
           "id": "D",
-          "text": "Lowers temperature"
+          "text": "The air temperature must fall below freezing."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "When the air is already saturated with water vapor (high humidity), sweat evaporates from the skin very slowly, hindering the body's natural cooling mechanism."
+      "explanation": "When the surrounding air is more humid, evaporation slows and removes less heat from the skin. High humidity need not mean saturation."
     },
     {
       "id": "23",
@@ -577,28 +577,28 @@
     },
     {
       "id": "24",
-      "question": "If winds blow from the sea to the land, what weather change is likely?",
+      "question": "A wind carries moist air from the sea into a dry coastal town. What may increase as the air arrives?",
       "options": [
         {
           "id": "A",
-          "text": "Extreme dry heat"
+          "text": "The town’s altitude"
         },
         {
           "id": "B",
-          "text": "Increased moisture/rain"
+          "text": "Humidity"
         },
         {
           "id": "C",
-          "text": "Sudden snowfall"
+          "text": "The length of the day"
         },
         {
           "id": "D",
-          "text": "Drop in air pressure"
+          "text": "The distance to the sea"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Sea breezes or onshore winds carry abundant maritime moisture over the land surface, often resulting in cloud formation and precipitation."
+      "explanation": "Air from the sea can bring more water vapour. Rain also requires conditions that allow droplets to form and grow."
     },
     {
       "id": "25",
@@ -727,28 +727,28 @@
     },
     {
       "id": "30",
-      "question": "How do interconnected weather instruments provide a holistic forecast?",
+      "question": "Why does a forecaster compare changes in wind, humidity, temperature and pressure?",
       "options": [
         {
           "id": "A",
-          "text": "One measures everything"
+          "text": "Each instrument measures all four quantities."
         },
         {
           "id": "B",
-          "text": "Elements interact systemically"
+          "text": "Together they show how different weather conditions are changing."
         },
         {
           "id": "C",
-          "text": "They cancel errors"
+          "text": "Combining readings removes every error."
         },
         {
           "id": "D",
-          "text": "They are purely digital"
+          "text": "One reading guarantees tomorrow’s weather."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Temperature, pressure, humidity, and wind are dynamically interconnected; analyzing them together allows meteorologists to understand holistic atmospheric behavior."
+      "explanation": "A pressure fall may suggest a change. Wind and moisture observations help a forecaster interpret that change."
     }
   ]
 }

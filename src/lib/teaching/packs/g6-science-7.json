@@ -99,7 +99,7 @@
     {
       "id": "A08",
       "marks": 2,
-      "question": "What does a daily maximum and minimum describe?",
+      "question": "What do daily maximum and minimum air temperatures describe?",
       "solution": "The maximum is the highest temperature recorded that day. The minimum is the lowest.",
       "rubric": [
         "The maximum is the highest temperature recorded that day.",
@@ -240,12 +240,12 @@
       "id": "C01",
       "marks": 4,
       "question": "Draw a scale from 0 to 4 °C in half-degree steps and locate 2.5 °C. Describe your construction.",
-      "solution": "Draw a line with eight equal gaps. Label the ends 0 and 4 °C. Each gap is 0.5 °C. Mark the fifth gap above zero.",
+      "solution": "Draw a line with eight equal gaps. Label the ends 0 °C and 4 °C. Each gap is 0.5 °C. Label the mark five gaps above zero as 2.5 °C.",
       "rubric": [
         "Draw a line with eight equal gaps.",
-        "Label the ends 0 and 4 °C.",
+        "Label the ends 0 °C and 4 °C.",
         "Each gap is 0.5 °C.",
-        "Mark the fifth gap above zero."
+        "Label the mark five gaps above zero as 2.5 °C."
       ]
     },
     {
@@ -264,12 +264,12 @@
       "id": "C03",
       "marks": 4,
       "question": "A pupil touches the vessel with the bulb and removes the thermometer to read it. Explain both errors and corrections.",
-      "solution": "The vessel may differ in temperature. Keep the bulb away from the walls. The exposed bulb changes temperature in air. Read while the bulb remains immersed.",
+      "solution": "The vessel may differ in temperature from the water. Keep the bulb clear of the sides and base. The exposed bulb may change temperature in air. Read at eye level while the bulb remains immersed.",
       "rubric": [
-        "The vessel may differ in temperature.",
-        "Keep the bulb away from the walls.",
-        "The exposed bulb changes temperature in air.",
-        "Read while the bulb remains immersed."
+        "The vessel may differ in temperature from the water.",
+        "Keep the bulb clear of the sides and base.",
+        "The exposed bulb may change temperature in air.",
+        "Read at eye level while the bulb remains immersed."
       ]
     },
     {

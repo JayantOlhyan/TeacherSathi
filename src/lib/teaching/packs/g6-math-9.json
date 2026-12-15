@@ -171,7 +171,7 @@
     {
       "id": "B05",
       "marks": 3,
-      "question": "A plain square is turned clockwise through 45°, then another 45°, then another 90°. At which stages does it match its starting outline?",
+      "question": "A plain square is turned clockwise about its centre through 45°, then another 45°, then another 90°. At which stages does it match its starting outline?",
       "solution": "After the first turn the angle is 45°, so the outline does not match. After the second turn the total is 90°, giving a match. After the third the total is 180°, also a match.",
       "rubric": [
         "After the first turn the angle is 45°, so the outline does not match.",
@@ -196,9 +196,9 @@
       "question": "Give one shape with exactly one mirror line and describe the line. Does the shape match after half a turn?",
       "solution": "One example is a triangle with sides 5 cm, 5 cm and 8 cm. Its only mirror line joins the top vertex to the midpoint of the 8 cm base. A half-turn places the top vertex on the opposite side, so the outline does not match.",
       "rubric": [
-        "One example is a triangle with sides 5 cm, 5 cm and 8 cm.",
-        "Its only mirror line joins the top vertex to the midpoint of the 8 cm base.",
-        "A half-turn places the top vertex on the opposite side, so the outline does not match."
+        "Give any shape with exactly one mirror line",
+        "Describe its mirror line",
+        "Explain why a half-turn fails for that example"
       ]
     },
     {
@@ -298,7 +298,7 @@
       "id": "C06",
       "marks": 4,
       "question": "A wheel has eight identical equally spaced spokes. Exactly one spoke is painted blue. Compare the smallest matching turn and order before and after painting.",
-      "solution": "Before painting, the smallest turn is 360° ÷ 8 = 45°. The unpainted order is 8. After painting, the blue spoke can only return to its own position after 360° within one turn. The painted wheel has order 1.",
+      "solution": "Before painting, the smallest turn is 360° ÷ 8 = 45°. The unpainted order is 8. After painting, the blue spoke can only return to its own position after 360° within one turn. The painted wheel has order 1. A match only at 360° means there is no rotational symmetry before a full turn.",
       "rubric": [
         "Before painting, the smallest turn is 360° ÷ 8 = 45°.",
         "The unpainted order is 8.",

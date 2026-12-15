@@ -6,20 +6,20 @@
     "url": "https://ncert.nic.in/textbook/pdf/hees206.pdf"
   },
   "lesson": {
-    "objective": "Use examples to distinguish “population density” from “natural increase” and explain “population distribution”.",
+    "objective": "Use examples to distinguish “birth rate” from “natural increase” and explain “population distribution”.",
     "revision": [
-      "Population density. People per unit area.",
+      "Birth rate. Live births per 1,000 people in a year.",
       "Natural increase. Births minus deaths over a period.",
       "Net migration. Arrivals minus departures over a period.",
       "Age structure. The distribution of a population among age groups."
     ],
-    "misconception": "Do not label this case “natural increase”. An area of 20 square kilometres has 6,000 residents. The stronger match is “population density”. Average density is 300 people per square kilometre.",
-    "activity": "Give partners two cases without labels. A town receives 90 residents while 110 leave. A district has a growing share of young children. One pupil chooses between “net migration” and “age structure” for each. The other explains the decisive clue. Now swap cases and invent a new example.",
-    "example": "An area of 20 square kilometres has 6,000 residents. Which idea does this illustrate, and what can we learn from it?",
+    "misconception": "Do not label this case “natural increase”. A town of 6,000 people records 120 live births in one year. The stronger match is “birth rate”. There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year.",
+    "activity": "Give partners two cases without labels. In one year, 90 people move into a town and 110 move out. A district has a growing share of young children. One pupil chooses between “net migration” and “age structure” for each. The other explains the decisive clue. Now swap cases and invent a new example.",
+    "example": "A town of 6,000 people records 120 live births in one year. Which idea does this illustrate, and what can we learn from it?",
     "steps": [
-      "population density.",
-      "People per unit area.",
-      "Average density is 300 people per square kilometre."
+      "birth rate.",
+      "Live births per 1,000 people in a year.",
+      "There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year."
     ],
     "exit": "Most residents live near a river while uplands are sparsely settled. Name the idea and explain its significance.",
     "answer": "population distribution. A district average can hide local concentrations."
@@ -28,21 +28,21 @@
     {
       "id": "A01",
       "marks": 2,
-      "question": "What does “population density” mean in this chapter? Give an example.",
-      "solution": "People per unit area. An area of 20 square kilometres has 6,000 residents.",
+      "question": "What does “birth rate” mean in this chapter? Give an example.",
+      "solution": "Live births per 1,000 people in a year. A town of 6,000 people records 120 live births in one year.",
       "rubric": [
-        "People per unit area.",
-        "An area of 20 square kilometres has 6,000 residents."
+        "Live births per 1,000 people in a year.",
+        "A town of 6,000 people records 120 live births in one year."
       ]
     },
     {
       "id": "A06",
       "marks": 2,
-      "question": "A town receives 90 residents while 110 leave. Identify the relevant idea and explain what follows from this example.",
-      "solution": "net migration. Net migration is minus 20 residents.",
+      "question": "In one year, 90 people move into a town and 110 move out. Identify the relevant idea and explain what follows from this example.",
+      "solution": "net migration. Net migration is 90 − 110 = −20, so departures exceed arrivals by 20.",
       "rubric": [
         "net migration.",
-        "Net migration is minus 20 residents."
+        "Net migration is 90 − 110 = −20, so departures exceed arrivals by 20."
       ]
     },
     {
@@ -78,21 +78,21 @@
     {
       "id": "A02",
       "marks": 2,
-      "question": "An area of 20 square kilometres has 6,000 residents. Identify the relevant idea and explain what follows from this example.",
-      "solution": "population density. Average density is 300 people per square kilometre.",
+      "question": "A town of 6,000 people records 120 live births in one year. Identify the relevant idea and explain what follows from this example.",
+      "solution": "birth rate. There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year.",
       "rubric": [
-        "population density.",
-        "Average density is 300 people per square kilometre."
+        "birth rate.",
+        "There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year."
       ]
     },
     {
       "id": "A05",
       "marks": 2,
       "question": "What does “net migration” mean in this chapter? Give an example.",
-      "solution": "Arrivals minus departures over a period. A town receives 90 residents while 110 leave.",
+      "solution": "Arrivals minus departures over a period. In one year, 90 people move into a town and 110 move out.",
       "rubric": [
         "Arrivals minus departures over a period.",
-        "A town receives 90 residents while 110 leave."
+        "In one year, 90 people move into a town and 110 move out."
       ]
     },
     {
@@ -162,11 +162,11 @@
       "id": "B05",
       "marks": 3,
       "question": "Use an example to explain “net migration”. Give its meaning, your example and one implication.",
-      "solution": "Arrivals minus departures over a period. A town receives 90 residents while 110 leave. Net migration is minus 20 residents.",
+      "solution": "Arrivals minus departures over a period. In one year, 90 people move into a town and 110 move out. Net migration is 90 − 110 = −20, so departures exceed arrivals by 20.",
       "rubric": [
         "Arrivals minus departures over a period.",
-        "A town receives 90 residents while 110 leave.",
-        "Net migration is minus 20 residents."
+        "In one year, 90 people move into a town and 110 move out.",
+        "Net migration is 90 − 110 = −20, so departures exceed arrivals by 20."
       ]
     },
     {
@@ -183,23 +183,23 @@
     {
       "id": "B02",
       "marks": 3,
-      "question": "A student writes “Average density is 300 people per square kilometre.” Give the concept, explain it and supply a concrete case supporting this conclusion.",
-      "solution": "population density. People per unit area. An area of 20 square kilometres has 6,000 residents.",
+      "question": "A student writes “There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year.” Give the concept, explain it and supply a concrete case supporting this conclusion.",
+      "solution": "birth rate. Live births per 1,000 people in a year. A town of 6,000 people records 120 live births in one year.",
       "rubric": [
-        "population density.",
-        "People per unit area.",
-        "An area of 20 square kilometres has 6,000 residents."
+        "birth rate.",
+        "Live births per 1,000 people in a year.",
+        "A town of 6,000 people records 120 live births in one year."
       ]
     },
     {
       "id": "B01",
       "marks": 3,
-      "question": "Use an example to explain “population density”. Give its meaning, your example and one implication.",
-      "solution": "People per unit area. An area of 20 square kilometres has 6,000 residents. Average density is 300 people per square kilometre.",
+      "question": "Use an example to explain “birth rate”. Give its meaning, your example and one implication.",
+      "solution": "Live births per 1,000 people in a year. A town of 6,000 people records 120 live births in one year. There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year.",
       "rubric": [
-        "People per unit area.",
-        "An area of 20 square kilometres has 6,000 residents.",
-        "Average density is 300 people per square kilometre."
+        "Live births per 1,000 people in a year.",
+        "A town of 6,000 people records 120 live births in one year.",
+        "There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year."
       ]
     },
     {
@@ -216,23 +216,23 @@
     {
       "id": "B08",
       "marks": 3,
-      "question": "A student has mixed up two captions. (i) “population density” — A district has a growing share of young children. (ii) “age structure” — An area of 20 square kilometres has 6,000 residents. Correct the labels and explain the second choice.",
-      "solution": "age structure. population density. People per unit area.",
+      "question": "A student has mixed up two captions. (i) “birth rate” — A district has a growing share of young children. (ii) “age structure” — A town of 6,000 people records 120 live births in one year. Correct the labels and explain the second choice.",
+      "solution": "age structure. birth rate. Live births per 1,000 people in a year.",
       "rubric": [
         "age structure.",
-        "population density.",
-        "People per unit area."
+        "birth rate.",
+        "Live births per 1,000 people in a year."
       ]
     },
     {
       "id": "B06",
       "marks": 3,
-      "question": "A student writes “Net migration is minus 20 residents.” Give the concept, explain it and supply a concrete case supporting this conclusion.",
-      "solution": "net migration. Arrivals minus departures over a period. A town receives 90 residents while 110 leave.",
+      "question": "A student writes “Net migration is 90 − 110 = −20, so departures exceed arrivals by 20.” Give the concept, explain it and supply a concrete case supporting this conclusion.",
+      "solution": "net migration. Arrivals minus departures over a period. In one year, 90 people move into a town and 110 move out.",
       "rubric": [
         "net migration.",
         "Arrivals minus departures over a period.",
-        "A town receives 90 residents while 110 leave."
+        "In one year, 90 people move into a town and 110 move out."
       ]
     },
     {
@@ -262,35 +262,35 @@
     {
       "id": "C09",
       "marks": 4,
-      "question": "Distinguish “population distribution” from “population density”. Explain each through a concrete example.",
-      "solution": "The spatial pattern of settlement. Most residents live near a river while uplands are sparsely settled. People per unit area. An area of 20 square kilometres has 6,000 residents.",
+      "question": "Distinguish “population distribution” from “birth rate”. Explain each through a concrete example.",
+      "solution": "The spatial pattern of settlement. Most residents live near a river while uplands are sparsely settled. Live births per 1,000 people in a year. A town of 6,000 people records 120 live births in one year.",
       "rubric": [
         "The spatial pattern of settlement.",
         "Most residents live near a river while uplands are sparsely settled.",
-        "People per unit area.",
-        "An area of 20 square kilometres has 6,000 residents."
+        "Live births per 1,000 people in a year.",
+        "A town of 6,000 people records 120 live births in one year."
       ]
     },
     {
       "id": "C06",
       "marks": 4,
-      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) Net migration is minus 20 residents. (ii) A district average can hide local concentrations.",
-      "solution": "A town receives 90 residents while 110 leave. net migration. Most residents live near a river while uplands are sparsely settled. population distribution.",
+      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) Net migration is 90 − 110 = −20, so departures exceed arrivals by 20. (ii) A district average can hide local concentrations.",
+      "solution": "In one year, 90 people move into a town and 110 move out. The term “net migration” means arrivals minus departures over a period. Most residents live near a river while uplands are sparsely settled. The term “population distribution” means the spatial pattern of settlement.",
       "rubric": [
-        "A town receives 90 residents while 110 leave.",
-        "net migration.",
+        "In one year, 90 people move into a town and 110 move out.",
+        "The term “net migration” means arrivals minus departures over a period.",
         "Most residents live near a river while uplands are sparsely settled.",
-        "population distribution."
+        "The term “population distribution” means the spatial pattern of settlement."
       ]
     },
     {
       "id": "C01",
       "marks": 4,
-      "question": "Distinguish “population density” from “natural increase”. Explain each through a concrete example.",
-      "solution": "People per unit area. An area of 20 square kilometres has 6,000 residents. Births minus deaths over a period. A settlement records 120 births and 80 deaths in a year.",
+      "question": "Distinguish “birth rate” from “natural increase”. Explain each through a concrete example.",
+      "solution": "Live births per 1,000 people in a year. A town of 6,000 people records 120 live births in one year. Births minus deaths over a period. A settlement records 120 births and 80 deaths in a year.",
       "rubric": [
-        "People per unit area.",
-        "An area of 20 square kilometres has 6,000 residents.",
+        "Live births per 1,000 people in a year.",
+        "A town of 6,000 people records 120 live births in one year.",
         "Births minus deaths over a period.",
         "A settlement records 120 births and 80 deaths in a year."
       ]
@@ -299,46 +299,46 @@
       "id": "C10",
       "marks": 4,
       "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) A district average can hide local concentrations. (ii) Natural increase is 40 people before migration.",
-      "solution": "Most residents live near a river while uplands are sparsely settled. population distribution. A settlement records 120 births and 80 deaths in a year. natural increase.",
+      "solution": "Most residents live near a river while uplands are sparsely settled. The term “population distribution” means the spatial pattern of settlement. A settlement records 120 births and 80 deaths in a year. The term “natural increase” means births minus deaths over a period.",
       "rubric": [
         "Most residents live near a river while uplands are sparsely settled.",
-        "population distribution.",
+        "The term “population distribution” means the spatial pattern of settlement.",
         "A settlement records 120 births and 80 deaths in a year.",
-        "natural increase."
+        "The term “natural increase” means births minus deaths over a period."
       ]
     },
     {
       "id": "C08",
       "marks": 4,
-      "question": "A district has a growing share of young children. An area of 20 square kilometres has 6,000 residents. Identify the main idea in each situation and explain one conclusion supported by each.",
-      "solution": "age structure. Demand for primary classrooms may rise. population density. Average density is 300 people per square kilometre.",
+      "question": "A district has a growing share of young children. A town of 6,000 people records 120 live births in one year. Identify the main idea in each situation and explain one conclusion supported by each.",
+      "solution": "age structure. Demand for primary classrooms may rise. birth rate. There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year.",
       "rubric": [
         "age structure.",
         "Demand for primary classrooms may rise.",
-        "population density.",
-        "Average density is 300 people per square kilometre."
+        "birth rate.",
+        "There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year."
       ]
     },
     {
       "id": "C03",
       "marks": 4,
       "question": "Distinguish “natural increase” from “net migration”. Explain each through a concrete example.",
-      "solution": "Births minus deaths over a period. A settlement records 120 births and 80 deaths in a year. Arrivals minus departures over a period. A town receives 90 residents while 110 leave.",
+      "solution": "Births minus deaths over a period. A settlement records 120 births and 80 deaths in a year. Arrivals minus departures over a period. In one year, 90 people move into a town and 110 move out.",
       "rubric": [
         "Births minus deaths over a period.",
         "A settlement records 120 births and 80 deaths in a year.",
         "Arrivals minus departures over a period.",
-        "A town receives 90 residents while 110 leave."
+        "In one year, 90 people move into a town and 110 move out."
       ]
     },
     {
       "id": "C05",
       "marks": 4,
       "question": "Distinguish “net migration” from “age structure”. Explain each through a concrete example.",
-      "solution": "Arrivals minus departures over a period. A town receives 90 residents while 110 leave. The distribution of a population among age groups. A district has a growing share of young children.",
+      "solution": "Arrivals minus departures over a period. In one year, 90 people move into a town and 110 move out. The distribution of a population among age groups. A district has a growing share of young children.",
       "rubric": [
         "Arrivals minus departures over a period.",
-        "A town receives 90 residents while 110 leave.",
+        "In one year, 90 people move into a town and 110 move out.",
         "The distribution of a population among age groups.",
         "A district has a growing share of young children."
       ]
@@ -346,13 +346,13 @@
     {
       "id": "C02",
       "marks": 4,
-      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) Average density is 300 people per square kilometre. (ii) Net migration is minus 20 residents.",
-      "solution": "An area of 20 square kilometres has 6,000 residents. population density. A town receives 90 residents while 110 leave. net migration.",
+      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year. (ii) Net migration is 90 − 110 = −20, so departures exceed arrivals by 20.",
+      "solution": "A town of 6,000 people records 120 live births in one year. The term “birth rate” means live births per 1,000 people in a year. In one year, 90 people move into a town and 110 move out. The term “net migration” means arrivals minus departures over a period.",
       "rubric": [
-        "An area of 20 square kilometres has 6,000 residents.",
-        "population density.",
-        "A town receives 90 residents while 110 leave.",
-        "net migration."
+        "A town of 6,000 people records 120 live births in one year.",
+        "The term “birth rate” means live births per 1,000 people in a year.",
+        "In one year, 90 people move into a town and 110 move out.",
+        "The term “net migration” means arrivals minus departures over a period."
       ]
     }
   ]

@@ -32,7 +32,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "Every digit gains ten times its place value, equivalent to moving the point one place right."
+      "explanation": "Each digit takes ten times its previous place value. This is equivalent to moving the decimal point one place right."
     },
     {
       "id": "332",
@@ -386,7 +386,7 @@
     },
     {
       "id": "346",
-      "question": "Car travels 43.2 km in 2.4 hrs. Speed (km/h)?",
+      "question": "A car travels 43.2 km in 2.4 hours. What is its average speed?",
       "options": [
         {
           "id": "A",
@@ -611,7 +611,7 @@
     },
     {
       "id": "355",
-      "question": "Thickness of 50 sheets is 7.5mm. One sheet?",
+      "question": "A stack of 50 identical sheets measures 7.5 mm thick. With no gaps, how thick is one sheet?",
       "options": [
         {
           "id": "A",

@@ -1,4 +1,4 @@
-"""Produce a transaction for the 7007809 release using its generated seed SQL."""
+"""Produce a transaction from the prior release’s generated seed SQL."""
 import json
 import sys
 from pathlib import Path
@@ -54,9 +54,12 @@ BEGIN
  OR (SELECT count(DISTINCT qid) FROM edits)<>{count}
  OR (SELECT count(*) FROM public.questions q JOIN edits ON q.id=qid AND q.chapter_id=cid
  WHERE q.source='Teacher Sathi practice 1' AND q.text_en=a->>'t' AND q.model_answer_en=a->>'a'
- AND q.explanation_en=a->>'x' AND q.difficulty::text=a->>'d' AND q.marks=(a->>'m')::int)<>{count}
+ AND q.explanation_en=a->>'x' AND q.difficulty::text=a->>'d'
+ AND (s<>'hindi' OR (q.text_hi,q.model_answer_hi,q.explanation_hi)
+ IS NOT DISTINCT FROM (a->>'t',a->>'a',a->>'x')) AND q.marks=(a->>'m')::int)<>{count}
  OR (SELECT count(*) FROM public.question_options JOIN edits ON question_id=qid
- WHERE text_en=(a->'o')->>(ascii(option_key::text)-65) AND is_correct=(option_key::text=a->>'k'))
+ WHERE text_en=(a->'o')->>(ascii(option_key::text)-65) AND is_correct=(option_key::text=a->>'k')
+ AND (s<>'hindi' OR text_hi IS NOT DISTINCT FROM (a->'o')->>(ascii(option_key::text)-65)))
  <> 4*(SELECT count(*) FROM edits WHERE a->>'m'='1')
  THEN RAISE EXCEPTION 'Unexpected catalogue baseline'; END IF;
 END $guard$;
@@ -79,9 +82,12 @@ UPDATE public.question_options o SET text_en=(b->'o')->>(ascii(option_key::text)
 DO $verify$
 BEGIN
  IF (SELECT count(*) FROM public.questions q JOIN edits ON q.id=qid AND q.chapter_id=cid
- WHERE q.text_en=b->>'t' AND q.model_answer_en=b->>'a' AND q.explanation_en=b->>'x' AND q.difficulty::text=b->>'d')<>{count}
+ WHERE q.text_en=b->>'t' AND q.model_answer_en=b->>'a' AND q.explanation_en=b->>'x' AND q.difficulty::text=b->>'d'
+ AND (s<>'hindi' OR (q.text_hi,q.model_answer_hi,q.explanation_hi)
+ IS NOT DISTINCT FROM (b->>'t',b->>'a',b->>'x')))<>{count}
  OR (SELECT count(*) FROM public.question_options JOIN edits ON question_id=qid
- WHERE text_en=(b->'o')->>(ascii(option_key::text)-65) AND is_correct=(option_key::text=b->>'k'))
+ WHERE text_en=(b->'o')->>(ascii(option_key::text)-65) AND is_correct=(option_key::text=b->>'k')
+ AND (s<>'hindi' OR text_hi IS NOT DISTINCT FROM (b->'o')->>(ascii(option_key::text)-65)))
  <> 4*(SELECT count(*) FROM edits WHERE b->>'m'='1')
  OR (SELECT count(*) FROM public.chapters JOIN lessons ON id=cid WHERE video_id=video)<>368
  OR EXISTS (SELECT FROM lessons WHERE goal IS NOT NULL AND NOT EXISTS

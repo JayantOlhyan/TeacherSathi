@@ -29,7 +29,7 @@
     {
       "id": "A01",
       "marks": 2,
-      "question": "Why do handspans give different lengths?",
+      "question": "Why can different people count different numbers of handspans along the same edge?",
       "solution": "Hands differ in size. The number of spans therefore varies.",
       "rubric": [
         "Hands differ in size.",
@@ -151,12 +151,12 @@
     {
       "id": "B03",
       "marks": 3,
-      "question": "Explain how a tree appears to move to a bus passenger.",
-      "solution": "The passenger uses the bus as reference. The tree changes position relative to the bus. It remains at rest relative to the road.",
+      "question": "Why does a roadside tree appear to move backwards to a passenger on a bus going straight ahead?",
+      "solution": "The passenger uses the bus as a reference. As the bus moves ahead, the tree falls behind relative to the passenger. The tree stays at rest relative to the road.",
       "rubric": [
-        "The passenger uses the bus as reference.",
-        "The tree changes position relative to the bus.",
-        "It remains at rest relative to the road."
+        "The passenger uses the bus as a reference.",
+        "As the bus moves ahead, the tree falls behind relative to the passenger.",
+        "The tree stays at rest relative to the road."
       ]
     },
     {
@@ -184,7 +184,7 @@
     {
       "id": "B06",
       "marks": 3,
-      "question": "Describe how to measure a notebook accurately.",
+      "question": "Describe how to measure the length of one straight edge of a notebook with an intact ruler longer than that edge.",
       "solution": "Align the scale along its edge. Use the zero mark at one end. Read vertically above the other end and include the unit.",
       "rubric": [
         "Align the scale along its edge.",
@@ -251,12 +251,12 @@
     {
       "id": "C02",
       "marks": 4,
-      "question": "Compare a passenger’s motion relative to a seat and to a roadside sign during a bus ride.",
-      "solution": "The passenger stays seated. Distance from the seat stays fixed. Position relative to the sign changes. The passenger is moving relative to the sign.",
+      "question": "Compare a seated passenger’s motion relative to the seat and to a roadside sign while the bus moves past it.",
+      "solution": "The passenger’s position relative to the seat stays fixed. The passenger is at rest relative to the seat. The passenger’s position relative to the sign changes. The passenger is moving relative to the sign.",
       "rubric": [
-        "The passenger stays seated.",
-        "Distance from the seat stays fixed.",
-        "Position relative to the sign changes.",
+        "The passenger’s position relative to the seat stays fixed.",
+        "The passenger is at rest relative to the seat.",
+        "The passenger’s position relative to the sign changes.",
         "The passenger is moving relative to the sign."
       ]
     },

@@ -159,19 +159,19 @@
     },
     {
       "id": "7",
-      "question": "Which traditional unit used the distance from the elbow to the end of the middle finger?",
+      "question": "Which traditional unit in the chapter means a finger width?",
       "options": [
         {
           "id": "A",
-          "text": "Hand span"
+          "text": "Handspan"
         },
         {
           "id": "B",
-          "text": "Pace"
+          "text": "Stride"
         },
         {
           "id": "C",
-          "text": "Cubit"
+          "text": "Angula"
         },
         {
           "id": "D",
@@ -180,7 +180,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "A cubit was based on the forearm length from the elbow to the tip of the middle finger."
+      "explanation": "An angula is a finger width. Four such widths are called char angula."
     },
     {
       "id": "8",
@@ -284,7 +284,7 @@
     },
     {
       "id": "12",
-      "question": "The back-and-forth motion of a swinging pendulum in a grandfather clock is a classic example of:",
+      "question": "Which term describes a clock pendulum’s repeated to-and-fro motion about a central position?",
       "options": [
         {
           "id": "A",
@@ -296,7 +296,7 @@
         },
         {
           "id": "C",
-          "text": "Periodic (Oscillatory) motion"
+          "text": "Oscillatory motion"
         },
         {
           "id": "D",
@@ -338,7 +338,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Measurement is impossible."
+          "text": "Measurement is impossible"
         },
         {
           "id": "B",
@@ -346,11 +346,11 @@
         },
         {
           "id": "C",
-          "text": "Guess the missing measurement."
+          "text": "Start at 1 cm and add 1 cm to the final reading"
         },
         {
           "id": "D",
-          "text": "Start from the exact middle of the scale."
+          "text": "Start at 1 cm and use the final reading unchanged"
         }
       ],
       "difficulty": "Medium",
@@ -363,11 +363,11 @@
       "options": [
         {
           "id": "A",
-          "text": "The length of a brand new pencil"
+          "text": "The straight length of a pencil"
         },
         {
           "id": "B",
-          "text": "The microscopic thickness of a coin"
+          "text": "The thickness of a coin"
         },
         {
           "id": "C",
@@ -375,7 +375,7 @@
         },
         {
           "id": "D",
-          "text": "The straight-line distance between two distant cities"
+          "text": "The road distance between two cities"
         }
       ],
       "difficulty": "Medium",
@@ -409,28 +409,28 @@
     },
     {
       "id": "17",
-      "question": "Which quantity does a vehicle’s odometer record?",
+      "question": "A bicycle wheel rolls without slipping for ten complete turns. How can you find the distance travelled?",
       "options": [
         {
           "id": "A",
-          "text": "The engine's internal temperature"
+          "text": "Divide the distance around the wheel by the number of turns"
         },
         {
           "id": "B",
-          "text": "The total distance the vehicle has traveled"
+          "text": "Multiply the distance around the wheel by the number of complete turns"
         },
         {
           "id": "C",
-          "text": "The total weight of the vehicle"
+          "text": "Use the radius as the distance per turn"
         },
         {
           "id": "D",
-          "text": "The instantaneous direction of travel"
+          "text": "Count the spokes and report that number in metres"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "An odometer adds up the length of the route travelled by the vehicle, including bends and turns."
+      "explanation": "In one full turn the wheel covers a distance equal to its circumference. Repeating this for each full turn gives the distance for those turns."
     },
     {
       "id": "18",

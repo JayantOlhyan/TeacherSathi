@@ -2,53 +2,53 @@
   "questions": [
     {
       "id": "31",
-      "question": "Which rule determines the order of mathematical operations?",
+      "question": "Which part of 25 + 4 × 3 should be evaluated first?",
       "options": [
         {
           "id": "A",
-          "text": "ABCD"
+          "text": "25 + 4"
         },
         {
           "id": "B",
-          "text": "BODMAS"
+          "text": "4 × 3"
         },
         {
           "id": "C",
-          "text": "LCM"
+          "text": "25 + 3"
         },
         {
           "id": "D",
-          "text": "HCF"
+          "text": "25 × 4"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "BODMAS groups operations by priority. Work left to right within equal priorities."
+      "explanation": "The product is one term. Compute 4 × 3 = 12 before adding 25."
     },
     {
       "id": "32",
-      "question": "In BODMAS, what does the 'B' stand for?",
+      "question": "What makes 5 × (2 + 4) different from 5 × 2 + 4?",
       "options": [
         {
           "id": "A",
-          "text": "Basic"
+          "text": "The order of the digits"
         },
         {
           "id": "B",
-          "text": "Beyond"
+          "text": "A change of signs"
         },
         {
           "id": "C",
-          "text": "Brackets"
+          "text": "The brackets around the sum"
         },
         {
           "id": "D",
-          "text": "Bottom"
+          "text": "An extra multiplication sign"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Evaluate a bracketed group before using its result outside."
+      "explanation": "The brackets make 5 multiply the entire sum, giving 30. Without them only 2 is multiplied by 5, giving 14."
     },
     {
       "id": "33",
@@ -673,7 +673,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The first sum loses 1 on the first term but gains 2 on the second, so it is 1 larger."
+      "explanation": "The first term decreases by 1 and the second increases by 2, so the total increases by 1, from 951 to 952."
     },
     {
       "id": "58",

@@ -329,7 +329,7 @@
     {
       "id": "B10",
       "marks": 3,
-      "question": "Write the next three consecutive whole numbers after n.",
+      "question": "Let n be a whole number. Write the next three consecutive whole numbers after n.",
       "solution": "n + 1. n + 2. n + 3.",
       "rubric": [
         "n + 1",
@@ -340,7 +340,7 @@
     {
       "id": "C10",
       "marks": 4,
-      "question": "A line of n adjoining triangles starts with one triangle and each new triangle shares exactly one side with the previous figure. Derive the stick count, simplify and test on four triangles.",
+      "question": "Use one stick per side to make a row of n triangles. Each new triangle shares exactly one side with the existing row. Derive and simplify the stick count, then test it on four triangles.",
       "solution": "The first takes three sticks. Each later one adds two. 3 + 2(n − 1) = 2n + 1. Four triangles take 9 sticks.",
       "rubric": [
         "The first takes three sticks",

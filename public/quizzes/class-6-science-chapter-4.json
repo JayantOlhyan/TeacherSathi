@@ -9,7 +9,7 @@
   "questions": [
     {
       "id": "1",
-      "question": "Which object can attract an iron clip without touching it?",
+      "question": "Which object can attract an iron clip by magnetic force across a small gap?",
       "options": [
         {
           "id": "A",
@@ -130,7 +130,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "A plain plastic ruler lacks magnetic iron parts, unlike an iron nail or a common steel clip."
+      "explanation": "A classroom magnet attracts iron and cobalt. A ruler made entirely of ordinary plastic shows no noticeable attraction."
     },
     {
       "id": "6",
@@ -363,7 +363,7 @@
       "options": [
         {
           "id": "A",
-          "text": "By washing it with pure water"
+          "text": "Marking the north pole with paint"
         },
         {
           "id": "B",
@@ -371,16 +371,16 @@
         },
         {
           "id": "C",
-          "text": "By placing it in a freezer"
+          "text": "Storing the magnet with a soft iron keeper"
         },
         {
           "id": "D",
-          "text": "By keeping it near iron"
+          "text": "Placing it on a wooden desk"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Heat and hard impacts can weaken the ordered magnetism of a permanent magnet, so it should be handled gently."
+      "explanation": "Heat and hard impacts can weaken a permanent magnet. Handle it gently and store it as advised."
     },
     {
       "id": "16",
@@ -559,28 +559,28 @@
     },
     {
       "id": "23",
-      "question": "Why do iron filings in a classroom photograph form curved patterns around a bar magnet?",
+      "question": "A, B and C are the left end, middle and right end of a bar magnet. Which counts of identical clips at A, B and C best fit the expected pattern?",
       "options": [
         {
           "id": "A",
-          "text": "The paper contains microscopic grooves."
+          "text": "10, 10, 2"
         },
         {
           "id": "B",
-          "text": "They line up with the magnetic field around the magnet"
+          "text": "10, 2, 10"
         },
         {
           "id": "C",
-          "text": "Iron filings are naturally manufactured in curved shapes."
+          "text": "2, 10, 10"
         },
         {
           "id": "D",
-          "text": "Gravity pulls them into curves."
+          "text": "2, 10, 2"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Each small iron filing becomes temporarily magnetised and tends to line up with the local magnetic field, revealing a pattern."
+      "explanation": "Attraction is usually strongest near both poles. The expected counts are higher at A and C than at B."
     },
     {
       "id": "24",
@@ -634,28 +634,28 @@
     },
     {
       "id": "26",
-      "question": "Why might a working compass indicate a direction slightly different from true geographic north?",
+      "question": "Once a compass needle settles, how do you read the other directions on the dial?",
       "options": [
         {
           "id": "A",
-          "text": "The local magnetic field need not point exactly towards geographic north"
+          "text": "Turn the box gently so N on the dial matches the north-seeking end"
         },
         {
           "id": "B",
-          "text": "Because commercial compasses are poorly calibrated."
+          "text": "Point E on the dial towards the north-seeking end"
         },
         {
           "id": "C",
-          "text": "Because the needle is too heavy to point perfectly straight."
+          "text": "Turn the box until both ends point east"
         },
         {
           "id": "D",
-          "text": "Solar winds push the needle off course."
+          "text": "Move a bar magnet close to the needle"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "A compass follows the local magnetic field. Its direction can differ from geographic north, which is defined by Earth’s rotation axis."
+      "explanation": "Aligning N and S with the corresponding needle ends lets you read east and west on the dial."
     },
     {
       "id": "27",
@@ -684,28 +684,28 @@
     },
     {
       "id": "28",
-      "question": "Why can a magnet separate iron filings from a dry mixture of iron and sulphur?",
+      "question": "A compass needle turns near a bar magnet. Both objects stay fixed while a thin plastic sheet is inserted in the gap. What is likely to happen?",
       "options": [
         {
           "id": "A",
-          "text": "The magnet chemically dissolves the sulfur."
+          "text": "The needle reverses because plastic swaps the poles"
         },
         {
           "id": "B",
-          "text": "It attracts the iron and leaves the sulphur behind"
+          "text": "The needle keeps nearly the same deflection"
         },
         {
           "id": "C",
-          "text": "The magnet generates wind to blow the sulfur away."
+          "text": "The needle loses its magnetism"
         },
         {
           "id": "D",
-          "text": "The sulfur becomes magnetic via induction."
+          "text": "The needle points east regardless of the magnet"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Iron is strongly attracted by a magnet while sulphur is not. The components can be separated without making a new substance."
+      "explanation": "A thin plastic sheet does not appreciably block the magnetic effect when the distance is unchanged."
     },
     {
       "id": "29",
@@ -734,7 +734,7 @@
     },
     {
       "id": "30",
-      "question": "An ordinary soft iron nail has been magnetised by a teacher. What is likely to happen?",
+      "question": "A teacher magnetises an iron needle and moves the bar magnet away. What would suggest that the needle has become a magnet?",
       "options": [
         {
           "id": "A",
@@ -746,7 +746,7 @@
         },
         {
           "id": "C",
-          "text": "It can temporarily attract small iron objects"
+          "text": "It now attracts small iron clips"
         },
         {
           "id": "D",
@@ -755,7 +755,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Soft iron readily becomes magnetised near a magnet but tends to lose much of that magnetism once the magnet is removed."
+      "explanation": "Test the needle with the bar magnet away from it. Attraction of small iron clips now suggests the needle is magnetised."
     }
   ]
 }

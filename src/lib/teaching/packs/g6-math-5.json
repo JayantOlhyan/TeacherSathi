@@ -87,11 +87,11 @@
     {
       "id": "A07",
       "marks": 2,
-      "question": "Use the digit sum to test whether 534 is divisible by 3.",
-      "solution": "The digits add to 5 + 3 + 4 = 12. Since 12 is divisible by 3, so is 534.",
+      "question": "Use 534 = 510 + 24 to check whether 3 is a factor of 534.",
+      "solution": "510 = 3 × 170 and 24 = 3 × 8. So 534 = 3 × 178, and 3 is a factor.",
       "rubric": [
-        "The digits add to 5 + 3 + 4 = 12.",
-        "Since 12 is divisible by 3, so is 534."
+        "510 = 3 × 170 and 24 = 3 × 8.",
+        "So 534 = 3 × 178, and 3 is a factor."
       ]
     },
     {
@@ -193,12 +193,12 @@
     {
       "id": "B07",
       "marks": 3,
-      "question": "Find all digits that can replace the box in 4□2 to make a multiple of 9.",
-      "solution": "The known digits add to 6. The digit sum lies between 6 and 15, so it must equal 9. The missing digit is 9 − 6 = 3, giving 432.",
+      "question": "Find all digits that can replace the box in 4□2 to make a multiple of 9. List the multiples from 400 through 499.",
+      "solution": "9 × 44 = 396 and 9 × 45 = 405. The multiples in range are 405, 414, 423, 432, 441, 450, 459, 468, 477, 486 and 495. Only 432 ends in 2, so the missing digit is 3.",
       "rubric": [
-        "The known digits add to 6.",
-        "The digit sum lies between 6 and 15, so it must equal 9.",
-        "The missing digit is 9 − 6 = 3, giving 432."
+        "9 × 44 = 396 and 9 × 45 = 405.",
+        "The multiples in range are 405, 414, 423, 432, 441, 450, 459, 468, 477, 486 and 495.",
+        "Only 432 ends in 2, so the missing digit is 3."
       ]
     },
     {
@@ -286,12 +286,12 @@
       "id": "C05",
       "marks": 4,
       "question": "A number between 40 and 70 is divisible by 5 and 3 but not by 2. Find it and verify all conditions.",
-      "solution": "Multiples of 5 strictly inside the range are 45, 50, 55, 60 and 65. Removing even numbers leaves 45, 55 and 65. Their digit sums are 9, 10 and 11, so only 45 is divisible by 3. Check that 45 = 5 × 9 = 3 × 15 and 45 is odd.",
+      "solution": "Multiples of 5 in the range are 45, 50, 55, 60 and 65. Removing even numbers leaves 45, 55 and 65. 55 = 3 × 18 + 1 and 65 = 3 × 21 + 2. Only 45 works because 45 = 5 × 9 = 3 × 15 and it is odd.",
       "rubric": [
-        "Multiples of 5 strictly inside the range are 45, 50, 55, 60 and 65.",
+        "Multiples of 5 in the range are 45, 50, 55, 60 and 65.",
         "Removing even numbers leaves 45, 55 and 65.",
-        "Their digit sums are 9, 10 and 11, so only 45 is divisible by 3.",
-        "Check that 45 = 5 × 9 = 3 × 15 and 45 is odd."
+        "55 = 3 × 18 + 1 and 65 = 3 × 21 + 2.",
+        "Only 45 works because 45 = 5 × 9 = 3 × 15 and it is odd."
       ]
     },
     {
@@ -310,11 +310,11 @@
       "id": "C07",
       "marks": 4,
       "question": "Find the smallest two-digit multiple of 7 that is also a multiple of 3. Is it divisible by 6? Give reasons.",
-      "solution": "Two-digit multiples of 7 begin with 14 and 21. The digit sum of 14 is 5, so 3 does not divide it. The digit sum of 21 is 3, so 21 is the first match. It is odd, so it cannot be divisible by 6.",
+      "solution": "Two-digit multiples of 7 begin with 14 and 21. 14 = 3 × 4 + 2, so 3 does not divide 14. 21 = 3 × 7, so 21 is the first match. It is odd, so it cannot be divisible by 6.",
       "rubric": [
         "Two-digit multiples of 7 begin with 14 and 21.",
-        "The digit sum of 14 is 5, so 3 does not divide it.",
-        "The digit sum of 21 is 3, so 21 is the first match.",
+        "14 = 3 × 4 + 2, so 3 does not divide 14.",
+        "21 = 3 × 7, so 21 is the first match.",
         "It is odd, so it cannot be divisible by 6."
       ]
     },

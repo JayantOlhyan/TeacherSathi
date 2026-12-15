@@ -51,3 +51,81 @@ Checked quiz 1–10 with all options, keys and explanations, written A01–C10 w
 - **q11–q20** · Recounted 7/3/8/2 and supplied the missing fifth strokes. Temperature gap 11°C, trees 440 and 800, symbols 2½/1½/3¾, bicycle bars 8/6/9/11/12, title context, marks 385 with spread 35, comparisons on one scale, 70 families with at least two children, and survey-to-graph workflow.
 - **q21–q30** · Weekend borrowing is a hypothesis needing evidence. The book gap is 350. Corrected truncated heights to 4/6. Bulb revenue totals ₹90,000 and sales doubled. Robotics rises to 4 cm. Rainfall totals 78 and key 3 gives whole symbols for every month. Attendance peak exceeds minimum by 8. Doubling distance per cm halves lengths. Fruit shares total 16/16, with 16 symbols. Games sum to 120 and the two highest counts total 54. Three tally groups plus two give 17.
 - **Scope** · 21 supplemental and three written entries changed. Range in q12 names the difference between extremes, and q28 also uses fraction simplification from Chapter 7. Hindi was checked against English. The registered pack and quiz inventory tests passed 374 checks.
+
+## 5 · Prime Time
+
+Read all ten quiz prompts with choices, keys and explanations, 30 written solutions and rubrics, and q1–q30 including English, Hindi and all key points. Checked [Ganita Prakash, Chapter 5](https://ncert.nic.in/textbook/pdf/fegp105.pdf), reprint 2026–27, printed pp. 111–114, 117, 121, 125–126, 128 in fegp105.pages. Page 125 explicitly leaves shortcuts for divisibility by 3, 6, 7 and 9 to later classes. Direct multiplication and division still work for these numbers.
+
+- **Quiz 1–10** · D C D B A C A B B C. Checked 29, one factor, 56, coprime 8/15, 84 as 4 × 21, 513 as 9 × 57, shared factor 14, first match at 36 minutes, 48 with digit sum 12 and kits of 6 + 5. Reworked explanation 6 to use multiplication.
+- **A01–A10** · Factor pairs of 14, multiples through 28, one factor of 1, remainder 5, 27 as 3 × 9, even 318, 534 as 3 × 178, final zero, 3 × 7 and the single even prime. Reworked A07.
+- **B01–B10** · Eight factors of 24, greatest shared factor 4, coprime composites, primes 23 and 29, first shared multiple 24, prime leaves of 84, 432 by listing, 60 and 72, twin primes and square root pair 6 × 6. Reworked B07.
+- **C01–C10** · Six packs, first shared blink after 36 minutes, 1 plus multiples of 12 through 49, closest sides 6 and 8, odd 45, identical factor trees up to order, odd 21, two composite pairs, ten pieces and three distinct prime pairs. Removed digit tests from C05 and C07.
+- **q1–q10** · Checked prime and composite examples, 1's single factor, six primes in the interval, six possible twin pairs, coprime 15 and 28, positive multiples of 12 and factors of 36, endings 5 and 44/144, four prime sums of 36, and 120 as 8 × 15.
+- **q11–q20** · Checked 808 = 8 × 101, shared 9, first common multiple 360, shared factors 1/2/3/6, extrema 1008 and 960, missing digits 1/3/5/7/9, equal remainders 3 modulo 4, bells after 180 minutes and 35 cm whole tape repeats.
+- **q21–q30** · The sieve leaves 15 primes. Shared factor and multiple change from 24/144 to 12/432 with a third number. Checked 31 boxes, four events before 1,800 seconds, 6,930 cm, nine cartons, 364 pupils, 24,680 divisible by all five specified numbers, and 55 stacks. The old q30 missed the quotient-zero case. The first two answers are 7 and 607.
+- **Scope** · One quiz explanation, four written entries and 18 supplemental items changed. Common-factor and multiple applications use HCF/LCM vocabulary beyond the text's elementary examples. Recomputed selected greatest factors and least multiples with Euclid's algorithm and checked q27 and q30 by enumeration. Hindi checked against English. Both test suites passed 374 checks.
+
+## 6 · Perimeter and Area
+
+Checked all quiz choices, keys, explanations, written prompts, solutions, rubrics and q1–q30 including English, Hindi and all key points against [Ganita Prakash, Chapter 6](https://ncert.nic.in/textbook/pdf/fegp106.pdf), reprint 2026–27. Used printed pp. 130, 132, 137, 139–142 and 150 in fegp106.pages for polygon perimeters, wire reshaping, area subtraction, grid estimation, equal-area rearrangements and diagonal cuts.
+
+- **Quiz 1–10** · A B D B C C C D A D. Checked m², 28 cm, 24 squares, 42 m, width 7 cm, length 8 m, 81 m², joined perimeter 36 cm, path 140 − 60 and square gain 144 − 135.
+- **A01–A10** · 19 cm, 36 cm, 55 cm², 7 m, 96 m, 12 square units, 8 cm, grass in m², 24 cm and side 5 with perimeter 20.
+- **B01–B10** · 8 cm and 104 cm², 79 m costing ₹3,160, 72 cm of ribbon, side gap 3 cm, 550 cm and 15,000 cm², 12 × 8 tiles, equal sides 12 cm, 68 cm² remaining, halves of 48 cm² and octagon.
+- **C01–C10** · Minimum 18 cm, path 36 m² at ₹1,800, area gap 4 cm², joined rectangle 30 cm² with 22 cm boundary, ₹1,300, perimeter reduced 6 cm without area change, runner gap 32 m, doubling sides quadruples area, strip adds 20 m² and 4 m boundary, and 72 whole tiles plus 48 m edging. C10 now specifies parallel edges so the grid fits.
+- **q1–q10** · Boundary sum 12 cm, 46 cm, six equal sides and angles, 37.5 cm, 15 cm, square units, 108 cm², 400 m², 6 cm and a 20 × 10 grid. Limited the sum-of-sides instruction to polygons.
+- **q11–q20** · Checked 40 m by 24 m, 70 m perimeter, 850 m at ₹10,200, differences 16 cm and 64 cm², area gain 81 cm², doubled length with halved breadth, 4 × 4 carpets, 240 m of wire at ₹6,000 and 7.5 m around 3.375 m². Corrected q16, where two 8 cm by 2 cm rectangles sharing 2 cm have perimeter 40 − 4 = 36 cm and area 32 cm². Fixed Hindi fence wording in q13 and q19.
+- **q21–q30** · Half-square rounding matches the text. Wall 255 m costs ₹38,250. Separate fields differ by 1,500 m². A 12 × 8 grid costs ₹7,680. Crossing strips cover 291 m², cost ₹14,550 and leave 2,109 m². Track area 984 m². Equal perimeters of 240 m yield different areas. Painting 102 m² costs ₹2,040. A 4 × 3 sheet grid needs 720 cm of ribbon. Tripling gives a 3 × 3 array, and equal areas of 36 cm² allow perimeters 30 and 26 cm.
+- **Scope** · 16 supplemental entries and one written item changed. Applied problems include mixed units, decimal measures and a supplied hectare conversion. Hindi checked against English. Both test suites passed 374 checks.
+
+## 7 · Fractions
+
+Inspected all quiz choices, keys and explanations, A01–C10 prompts, solutions and scoring, and q1–q30 with both languages and key points against [Ganita Prakash, Chapter 7](https://ncert.nic.in/textbook/pdf/fegp107.pdf). Used printed pp. 152, 159, 161, 163, 173, 175 and 180 in fegp107.pages covering fractional units, number lines, mixed numbers, equivalent fractions, ordering and operations.
+
+- **Quiz 1–10** · A A B A B C D D C D. Results 3/8, 1/7, 9/15, 3 2/5, 5/6 greatest, 5/8, 1/2 m, 7/12 L, 4/15 of route and 7/8.
+- **A01–A10** · 3/8, 2/5, 2 3/5, 23/7, 6/8 and 15/20, 3/4, 1/6 > 1/9 for a fixed whole, 6/10 = 3/5, 2/3 and 1/2. Clarified A07 slice size.
+- **B01–B10** · Unequal pieces cannot establish quarters, diagonals divide a square into quarters, 8 < 9 < 10 in twelfths, 7/4 nearest 2, 25/40, 7/12 L and 7/12 m, two halves, intermediate 5/12, 3/4 sheet and 3/10 left.
+- **C01–C10** · Path 7/24 with herbs 1/24 more, 3 5/12 L, gaps from one 9/45 versus 10/45, 5/12 km, 7/8 exceeds 5/6 by 1/24, six boxes and 1/4, 7/15 and 8/15, 15/25, increase 1/10 and 1/24 roll remains.
+- **q1–q10** · Included fractions above one, seven twelfths, four internal marks for fifths, classification including 7/7, explicit 3 + 4/7, 35/8, 6/10 and 9/15, 48/60 reduced by 12, denominator grouping and 15/24 > 14/24.
+- **q11–q20** · 10/11, 2/7, 23/12, 29/12, 13/20, 11/40 m, 36/60 twice, 9/12 and 3/4, ordered numerators 6, 8, 9, 10 over 12, and 16 of 40. Replaced mandated cross multiplication with equivalent fractions and specified disjoint subject choices.
+- **q21–q30** · Descending 33, 30, 28 over 36, 53/12, Aman 2/7 and Sneha largest, 200 L + 150 L leaves 150 L, 41/8 m with gap 3/2 m, 15 + 18 kg leaves 12 kg, 85 min, missing 31/12 and 31/8, 13 bananas of 60 and sums 3/5 or 17/12 with perimeter 127/3 m. Added LCM working and clarified initial quantities.
+- **Scope** · 12 supplemental items and one written solution edited. Proper/improper terminology and values questions are enrichment. Hindi checked against English. Both test suites passed 374 checks.
+
+## 8 · Playing with Constructions
+
+Read quiz options, keys and explanations, written tasks, solutions and mark points and q1–q30 including both languages and key points. Used [Ganita Prakash, Chapter 8](https://ncert.nic.in/textbook/pdf/fegp108.pdf), fegp108.pages printed pp. 188, 193, 195, 197–198, 204–206, 209, 212–213 and 215–216. Checked constructions by geometric reasoning, without physical drawings.
+
+- **Quiz 1–10** · D A A A D B B C B C. Compass, radius, right angle, 8 cm diameter, 4.5 cm half, transfer from A, 7 and 4 cm, 6 > 5, 3 + 4 < 8, two mirrored positions.
+- **A01–A10** · 3 cm, 5 cm, inside/outside, 4 cm halves, 90°, 5 × 4, rotations preserve lengths and angles, AC/BD, 9 and 4.5 cm, two 5 cm radii. Allowed alternate valid properties in A07.
+- **B01–B10** · Equal 4 cm perpendiculars, 3 cm perpendiculars to 6 cm, 3 cm radial gap, midpoint with 4 cm opening, two 4 cm arcs cross over 6 cm base, 60° rhombus counterexample, cuts at 3 and 6 cm, halves 4 cm and diagonals 8 cm, half-turn matches triangles, and 2 cm gap.
+- **C01–C10** · 3 cm halves at 90°, 3 cm inscribed radius, equal half diagonals, 4 cm perpendicular half diagonals, 5 cm halves with 60° crossing, one then zero intersections, 6 and 4 cm squares leave 4 × 2, match heights at 3 or 5, opposite centres 4 cm apart, 3–4–5 triangles give unequal 6 and 8 cm diagonals.
+- **q1–q10** · Checked tool functions, tracing versus fixed radius, 6.5 cm transfer, direct comparison, 3 and 5 cm concentric circles, 90° edges, CD = PQ, zero-based protractor choice, two set squares and radius 4 cm. Corrected unsupported guarantees of error-free measurement.
+- **q11–q20** · Equal-radius arcs give perpendiculars through or outside a line and halves of 3.8 cm. Replaced q14–q20 angle constructions with 30° remaining, 45° twice, valid boundary order, 7 cm unchanged span, 10 cm diagonal, impossible 5 cm diagonal over 6 cm, and a 5 cm roof using arcs.
+- **q21–q30** · Replaced repeated bisection with a 45° diagonal making a square. Checked 6 × 4 rectangle and diagonal about 7.21 cm, six 60° steps, parallel sides, equal distances from corners, hexagon radius 5 cm, four 45° sectors in a semicircle, four 3 cm radii, two 4 cm circles with centres 6 cm apart, parallel 8 cm edges 3 cm apart. Removed unsupported wheel balance and sport claims, distinguished chords from petals and replaced a general theorem claim with a measurement check.
+- **Scope** · 22 supplemental records and one written rubric edited. Compass bisectors, set-square technique and regular hexagons remain applications extending the core text. Hindi checked against English. Both test suites passed 374 checks.
+
+## 9 · Symmetry
+
+Read all choices, keys, explanations, written tasks, solutions and rubrics, and all supplemental bilingual content and key points. Compared with [Ganita Prakash, Chapter 9](https://ncert.nic.in/textbook/pdf/fegp109.pdf), fegp109.pages printed pp. 218, 221, 230, 232, 237 and 241. Checked mirror partners, invariant positions, equal angular steps and exclusions at the ends of a full turn.
+
+- **Quiz 1–10** · C B C B A C B D D A. Four axes, all diameters, 180°, 180°, one axis, six spaces, 60°, one fixed diagonal, 90°, four interior multiples of 72°.
+- **A01–A10** · Exact fold, three spaces right, square four, point fixed, 90° and 270°, 120° and 240°, infinite diameters, unequal sides exclude axes, half-turn order two and left-pointing arrow of unchanged length.
+- **B01–B10** · Two midpoint axes, 3 cm halves, 72° with order five and next 144°, perpendicular at 7 cm, cumulative 45° then 90° and 180°, multiples of 60°, one-axis triangle, two coloured partners, equal areas without reflection and one axis through the spot. Clarified rotation centre and permitted alternative examples.
+- **C01–C10** · Square 4/90° versus rectangle 2/180°, hexagon 6/60°, same colour gives two diagonals and 180°, different colours give one and 360° only, four holes, wheel 8 to 1, alternating border 60° order six, hexagon counters order three claim, two axes with black diameter, grid lengths 3 and 8. Clarified that order one gives no nontrivial rotation.
+- **q1–q10** · Distinguished rotation and reflection, square and non-square rectangle, equal image distances, mirrored lettering, triangles with 3/1/0 axes, idealised block lettering and ink folds.
+- **q11–q20** · Regular polygons give n axes, Z has half-turn symmetry, diameters are segments, non-square rhombus diagonals work, pinwheel lacks reflection, grid partners, two holes at the same vertical distance below the top, kite axis joins equal-side vertices regardless of diagonal length, two triangle axes force a third, and windows match at equal heights.
+- **q21–q30** · 3/4/5/6 axes, rangoli 4 to 0, grid copies of length 3 instead of coordinate transformations, two then one axis, central 3 cm hole, diagonal shading, alternating sectors with 3 axes and 120° turns, four red spokes, quadrilateral counts 4/2/2/0/1/1 and marked octagon 8/1/8. Removed unwarranted claims about architectural stability, kaleidoscopes and road signs.
+- **Scope** · 23 supplemental records and three written records changed. Polygon classification, order terminology and optical analogies extend the core text. Letter symmetries depend on drawing style. Hindi checked against English. Both test suites passed 374 checks.
+
+## 10 · The Other Side of Zero
+
+Read all quiz options, keys and explanations, A01–C10 solutions, marking criteria and prompts and q1–q30 with all bilingual fields and key points. Used [Ganita Prakash, Chapter 10](https://ncert.nic.in/textbook/pdf/fegp110.pdf), fegp110.pages printed pp. 256, 259, 267, 269–271 covering token pairs, credits and debits, addition, subtraction, signed movement, comparison and games.
+
+- **Quiz 1–10** · D B A A C B C D D C. −6, −2, +13, 5°C, ten steps, −4, −5, −6°C, −9 and cancellation leaves −7 − 6 = −13.
+- **A01–A10** · +14 and −8, −4 greater, −17, four integers, +3, −13 and −11, −4 points, ±6, −12 and +8.
+- **B01–B10** · −6 < −1 < 0 < 3 < 8, rise 11°C, −4 then −2 net −5, +3 checked by adding −7, five red tokens, 5 m depth, total zero, gap four gives −6/−2/+2, −15 < −5 and starting −14.
+- **C01–C10** · 47 m descent ends after climb at +8 m net −27, +50/−25/+5 net +95, +7/−4/−7 range 11, add five zero pairs to get seven, round net zero ends −5, positions 0/3/6, −9 and 5, −13 versus −9, two ways to total −6 and reverse lift to −2. C09 rubric now allows all valid pairs.
+- **q1–q10** · Signs relative to zero, integer membership, equal intervals, inverse −8 and +15, six degrees below zero, +3200 and −1800 m, +4500 and −1200, −2 > −10, −25 < 0, 0 and −11. Distinguished inverse from identity and removed guaranteed frost.
+- **q11–q20** · ±7, −4 with zero for equal magnitudes, +8 and −6, depth 18 m, 14 points, zero, floor +1, >/>/< with −12 < −4, distance 13 and change −3, and 32 − 28 = 4.
+- **q21–q30** · Corrected value versus magnitude, temperature span 18°C with noon +2 and −5, replaced misleading BCE and launch analogies with four signed contexts, −1 needs six, ₹8,200 less ₹5,500 leaves ₹2,700, token totals −5/+2/+6, depth 660 m versus 1,040 m travelled, −3°C up one, minimum −12 with eight more needed, score 160 qualifies by ten. Fixed false signed sums in q25 and q30.
+- **Scope** · 26 supplemental records including notation fixes and one written rubric changed. Hindi checked against English. Both test suites passed 374 checks. The ten chapters together cover 700 distinct question records. Applications and enrichment noted above are not verbatim textbook exercises.

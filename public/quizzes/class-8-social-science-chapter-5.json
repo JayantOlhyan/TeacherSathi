@@ -2,32 +2,32 @@
   "questions": [
     {
       "id": "1",
-      "question": "What does Universal Adult Franchise mean?",
+      "question": "What does universal adult franchise mean?",
       "options": [
         {
           "id": "A",
-          "text": "Only government employees can vote."
+          "text": "Only people with jobs may vote."
         },
         {
           "id": "B",
-          "text": "Every adult citizen has the right to vote, regardless of caste, religion, gender or wealth."
+          "text": "All adult citizens who meet the legal conditions have an equal right to vote."
         },
         {
           "id": "C",
-          "text": "Only educated people can vote."
+          "text": "Only graduates may vote."
         },
         {
           "id": "D",
-          "text": "Only rich people can vote."
+          "text": "Only property owners may vote."
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Adult citizens who meet the legal conditions can vote regardless of wealth, caste or gender."
+      "explanation": "Caste, religion, gender and wealth do not determine the value of a citizen’s vote."
     },
     {
       "id": "2",
-      "question": "What is the minimum voting age in India?",
+      "question": "What is the minimum age for registering as a voter in India?",
       "options": [
         {
           "id": "A",
@@ -48,7 +48,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The voting age was reduced from 21 to 18 by the 61st Amendment."
+      "explanation": "India lowered the minimum voting age from 21 to 18. Eligible citizens must also register."
     },
     {
       "id": "3",
@@ -127,28 +127,28 @@
     },
     {
       "id": "6",
-      "question": "Which document is used as proof of identity during voting?",
+      "question": "What must a polling official check before a person votes?",
       "options": [
         {
           "id": "A",
-          "text": "School ID Card"
+          "text": "A school report and a birth certificate"
         },
         {
           "id": "B",
-          "text": "Library Card"
+          "text": "A library card alone"
         },
         {
           "id": "C",
-          "text": "Voter ID Card (EPIC)"
+          "text": "The voter list and proof of identity"
         },
         {
           "id": "D",
-          "text": "Bus Pass"
+          "text": "Only a bus ticket"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "EPIC stands for Electors Photo Identity Card and helps verify the elector's identity."
+      "explanation": "The official matches the voter to the list. The voter’s eventual choice remains private."
     },
     {
       "id": "7",
@@ -377,28 +377,28 @@
     },
     {
       "id": "16",
-      "question": "Why should every eligible citizen vote?",
+      "question": "What does casting a vote enable a citizen to do?",
       "options": [
         {
           "id": "A",
-          "text": "Voting strengthens democracy and ensures representation."
+          "text": "Participate in choosing a representative"
         },
         {
           "id": "B",
-          "text": "Voting has no impact on governance."
+          "text": "Guarantee the preferred candidate wins"
         },
         {
           "id": "C",
-          "text": "Voting is only for government officials."
+          "text": "Decide the result alone"
         },
         {
           "id": "D",
-          "text": "Voting is optional for democracy to function."
+          "text": "Change a law immediately"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "Wider participation brings more citizens' preferences into the count."
+      "explanation": "Counting each valid vote lets citizens’ preferences contribute to the result."
     },
     {
       "id": "17",
@@ -727,28 +727,28 @@
     },
     {
       "id": "30",
-      "question": "Which statement best summarizes the main idea of this chapter?",
+      "question": "Which combination best protects an elector’s freedom of choice?",
       "options": [
         {
           "id": "A",
-          "text": "Voting is important only for political leaders."
+          "text": "Public voting and unequal votes"
         },
         {
           "id": "B",
-          "text": "Elections are useful only during political crises."
+          "text": "Wealth qualifications and public voting"
         },
         {
           "id": "C",
-          "text": "Universal Adult Franchise and an independent electoral system ensure that every eligible citizen can participate equally in choosing a representative government, making democracy stronger and more accountable."
+          "text": "Equal voting rights and a secret ballot"
         },
         {
           "id": "D",
-          "text": "Democracy can function effectively without citizen participation."
+          "text": "Votes cast by employers on behalf of workers"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Equal voting rights and credible election procedures work together to give people a voice."
+      "explanation": "Equal voting rights give each elector a voice and secrecy protects individual choices."
     }
   ]
 }

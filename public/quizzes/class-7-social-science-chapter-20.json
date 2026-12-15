@@ -83,7 +83,7 @@
     },
     {
       "id": "4",
-      "question": "A customer deposits ₹500 at 4% annual interest for one year. With no fees or other transactions, how much interest is earned?",
+      "question": "A ₹500 deposit earns 4% interest, credited once at the end of one year. With no fees or other transactions, how much interest is earned?",
       "options": [
         {
           "id": "A",
@@ -104,7 +104,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "D",
-      "explanation": "Four per cent of ₹500 is 4 × 500 ÷ 100 = ₹20. The balance including the original deposit is ₹520. (p. 197)"
+      "explanation": "Four per cent of ₹500 is ₹20. Adding it to the deposit gives a balance of ₹520. (p. 197)"
     },
     {
       "id": "5",
@@ -233,7 +233,7 @@
     },
     {
       "id": "10",
-      "question": "In a simplified example, a bank pays 3% on a ₹1,000 deposit and receives 7% on a ₹1,000 loan over one year. What is the difference in interest before costs?",
+      "question": "A bank pays 3% simple interest on a ₹1,000 deposit and receives 7% simple interest on a ₹1,000 loan over one year. What is the difference in interest before costs?",
       "options": [
         {
           "id": "A",
@@ -254,7 +254,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The bank receives ₹70 and pays ₹30. The difference is ₹40 before operating costs and any other expenses. (pp. 199–200)"
+      "explanation": "The bank receives ₹70 and pays ₹30. Subtracting gives ₹40 before expenses. (pp. 199–200)"
     }
   ]
 }

@@ -111,7 +111,7 @@
     },
     {
       "id": "395",
-      "question": "Line that divides an angle into two equal halves:",
+      "question": "What is the ray that divides an angle into two equal angles called?",
       "options": [
         {
           "id": "A",
@@ -161,7 +161,7 @@
     },
     {
       "id": "397",
-      "question": "Sum of angles meeting at a vertex in a tiling without gaps:",
+      "question": "What is the sum of all the tile angles around an interior vertex of an edge-to-edge tiling?",
       "options": [
         {
           "id": "A",
@@ -186,23 +186,23 @@
     },
     {
       "id": "398",
-      "question": "Can equilateral triangles tile a plane with no gaps?",
+      "question": "Which arrangement tiles the entire plane with equilateral triangles alone?",
       "options": [
         {
           "id": "A",
-          "text": "Yes (60° × 6 = 360°)"
+          "text": "Alternating upright and inverted triangles in rows"
         },
         {
           "id": "B",
-          "text": "No"
+          "text": "Four corners at each vertex"
         },
         {
           "id": "C",
-          "text": "Only with squares"
+          "text": "Five corners at each vertex"
         },
         {
           "id": "D",
-          "text": "Never"
+          "text": "Seven corners at each vertex"
         }
       ],
       "difficulty": "Easy",
@@ -211,7 +211,7 @@
     },
     {
       "id": "399",
-      "question": "To construct triangle by SSS, what tool is essential along with ruler?",
+      "question": "Which tool draws the intersecting arcs used to construct a triangle from its three side lengths?",
       "options": [
         {
           "id": "A",
@@ -236,7 +236,7 @@
     },
     {
       "id": "400",
-      "question": "Which quadrilaterals can tile a plane using identical copies?",
+      "question": "Which simple quadrilaterals can tile a plane using identical copies?",
       "options": [
         {
           "id": "A",
@@ -311,7 +311,7 @@
     },
     {
       "id": "403",
-      "question": "Why can't regular pentagons tile a plane without gaps?",
+      "question": "Why can identical regular pentagons alone never tile a plane edge to edge?",
       "options": [
         {
           "id": "A",
@@ -336,7 +336,7 @@
     },
     {
       "id": "404",
-      "question": "How many equilateral triangles meet at a vertex in pure tiling?",
+      "question": "How many equilateral triangles meet at each interior vertex of an edge-to-edge tiling made only of these triangles?",
       "options": [
         {
           "id": "A",
@@ -361,7 +361,7 @@
     },
     {
       "id": "405",
-      "question": "How many regular hexagons meet at a vertex in pure tiling?",
+      "question": "How many regular hexagons meet at each interior vertex of an edge-to-edge tiling made only of these hexagons?",
       "options": [
         {
           "id": "A",
@@ -411,7 +411,7 @@
     },
     {
       "id": "407",
-      "question": "From the same baseline, draw rays at 60° and 120°. What angle does the bisector of the smaller angle between the rays make with the baseline?",
+      "question": "Draw rays at 60° and 120° anticlockwise from the same initial ray. What angle does the bisector of the smaller angle between them make with the initial ray?",
       "options": [
         {
           "id": "A",
@@ -561,7 +561,7 @@
     },
     {
       "id": "413",
-      "question": "Distinct points P and Q are each equally distant from A and B. What is line PQ?",
+      "question": "A and B are distinct. Each of two distinct points P and Q is equally far from A and B. What is line PQ?",
       "options": [
         {
           "id": "A",
@@ -661,7 +661,7 @@
     },
     {
       "id": "417",
-      "question": "To construct line parallel to l through point P not on l, use property of equal:",
+      "question": "A transversal crosses two lines at different points. Which pair of angles, if equal, guarantees that the lines are parallel?",
       "options": [
         {
           "id": "A",
@@ -677,7 +677,7 @@
         },
         {
           "id": "D",
-          "text": "Obtuse angles"
+          "text": "Any two obtuse angles"
         }
       ],
       "difficulty": "Hard",

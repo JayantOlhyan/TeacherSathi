@@ -2,15 +2,15 @@
   "questions": [
     {
       "id": "1",
-      "question": "What type of government is elected by the people?",
+      "question": "Which form of government takes the people as its ultimate source of authority?",
       "options": [
         {
           "id": "A",
-          "text": "Monarchy"
+          "text": "Absolute monarchy"
         },
         {
           "id": "B",
-          "text": "Dictatorship"
+          "text": "Military dictatorship"
         },
         {
           "id": "C",
@@ -18,16 +18,16 @@
         },
         {
           "id": "D",
-          "text": "Theocracy"
+          "text": "Rule by a hereditary elite"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "In a democracy (from Greek 'demos' = people, 'kratos' = rule), citizens hold the supreme power to elect their political leaders and representatives through free and fair voting."
+      "explanation": "In a democracy, citizens can participate directly or choose representatives in free and fair elections."
     },
     {
       "id": "2",
-      "question": "In which government does a king or queen rule by birthright?",
+      "question": "In which system does the position of king or queen usually pass within a family?",
       "options": [
         {
           "id": "A",
@@ -39,41 +39,41 @@
         },
         {
           "id": "C",
-          "text": "Oligarchy"
+          "text": "Direct democracy"
         },
         {
           "id": "D",
-          "text": "Democracy"
+          "text": "Elected village council"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "A monarchy is a form of government where a single hereditary ruler (king, queen, or emperor) holds sovereign power passed down through royal bloodlines."
+      "explanation": "The crown is usually inherited. How much power the monarch exercises depends on the system."
     },
     {
       "id": "3",
-      "question": "What is a government ruled by one person with absolute power called?",
+      "question": "A leader bans opposition parties and rules without effective legal checks. Which feature does this illustrate?",
       "options": [
         {
           "id": "A",
-          "text": "Democracy"
+          "text": "Representative democracy"
         },
         {
           "id": "B",
-          "text": "Theocracy"
+          "text": "Judicial independence"
         },
         {
           "id": "C",
-          "text": "Dictatorship"
+          "text": "Dictatorial rule"
         },
         {
           "id": "D",
-          "text": "Republic"
+          "text": "Universal participation"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "A dictatorship is an autocratic system where a single individual (dictator) or military junta holds unchecked, absolute political power without constitutional limits or free elections."
+      "explanation": "Concentration of unchecked power in one leader or a small group is characteristic of dictatorship."
     },
     {
       "id": "4",
@@ -152,7 +152,7 @@
     },
     {
       "id": "7",
-      "question": "Which branch of government implements the laws?",
+      "question": "Which branch of government is responsible for putting laws into effect?",
       "options": [
         {
           "id": "A",
@@ -168,12 +168,12 @@
         },
         {
           "id": "D",
-          "text": "Police"
+          "text": "Press"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The Executive (comprising the President, Prime Minister, Council of Ministers, and civil service bureaucracy) is responsible for implementing, administering, and enforcing laws passed by the legislature."
+      "explanation": "Ministers and public officials organise the implementation of laws and policies."
     },
     {
       "id": "8",
@@ -227,28 +227,28 @@
     },
     {
       "id": "10",
-      "question": "Does India have a democratic government?",
+      "question": "Which example illustrates representative democracy in India?",
       "options": [
         {
           "id": "A",
-          "text": "Yes"
+          "text": "Voters elect members of the Lok Sabha."
         },
         {
           "id": "B",
-          "text": "No"
+          "text": "A crown passes to the eldest child."
         },
         {
           "id": "C",
-          "text": "It is a monarchy"
+          "text": "A single leader chooses every voter."
         },
         {
           "id": "D",
-          "text": "It is an oligarchy"
+          "text": "Only landowners may vote."
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "Yes, India is the world's largest sovereign democratic republic, operating under a parliamentary system where citizens elect representatives every five years."
+      "explanation": "Eligible voters choose representatives to debate and decide public matters in the Lok Sabha."
     },
     {
       "id": "11",
@@ -277,11 +277,11 @@
     },
     {
       "id": "12",
-      "question": "Why is Universal Adult Franchise important in a democracy?",
+      "question": "Why is universal adult franchise important?",
       "options": [
         {
           "id": "A",
-          "text": "Costs money"
+          "text": "It gives extra votes to graduates."
         },
         {
           "id": "B",
@@ -289,41 +289,41 @@
         },
         {
           "id": "C",
-          "text": "Makes voting hard"
+          "text": "It limits voting to property owners."
         },
         {
           "id": "D",
-          "text": "Allows rich to vote"
+          "text": "It guarantees everyone the same income."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Universal adult franchise recognises political equality at the ballot box. It does not guarantee equal wealth or influence."
+      "explanation": "Voting rights do not depend on wealth or educational qualifications. Political equality and income equality are different."
     },
     {
       "id": "13",
-      "question": "What is the difference between direct and representative democracy?",
+      "question": "What distinguishes a direct vote on a proposal from electing a representative?",
       "options": [
         {
           "id": "A",
-          "text": "Direct: people decide; Rep: elect leaders"
+          "text": "Voters decide the proposal themselves instead of choosing someone to decide for them."
         },
         {
           "id": "B",
-          "text": "They are exactly same"
+          "text": "Direct voting requires a king."
         },
         {
           "id": "C",
-          "text": "Direct has a king"
+          "text": "Representatives can never vote on proposals."
         },
         {
           "id": "D",
-          "text": "Rep has no voting"
+          "text": "Both votes always decide who holds office."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "In direct democracy, all citizens gather to vote on laws personally (as in ancient Athens or Swiss towns), whereas in representative democracy, citizens elect officials to make decisions on their behalf."
+      "explanation": "Direct democracy lets eligible voters decide issues. In a representative system, voters choose people who make decisions on their behalf."
     },
     {
       "id": "14",
@@ -377,28 +377,28 @@
     },
     {
       "id": "16",
-      "question": "In a monarchy, where does the power usually come from?",
+      "question": "How can a country have both a monarch and an elected government?",
       "options": [
         {
           "id": "A",
-          "text": "Elections"
+          "text": "The monarch must personally choose every voter."
         },
         {
           "id": "B",
-          "text": "Religious texts"
+          "text": "Elections must be forbidden."
         },
         {
           "id": "C",
-          "text": "Inheritance"
+          "text": "The monarch’s powers can be limited while elected leaders govern."
         },
         {
           "id": "D",
-          "text": "The military"
+          "text": "The country must have two separate populations."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "In monarchies, political legitimacy and sovereignty are derived through hereditary inheritance within a royal dynasty rather than public mandate or electoral voting."
+      "explanation": "A constitutional monarchy can combine an inherited crown with representative institutions."
     },
     {
       "id": "17",
@@ -427,28 +427,28 @@
     },
     {
       "id": "18",
-      "question": "If a country's leader makes all decisions without a constitution, it is a:",
+      "question": "Why is the existence of a written constitution alone insufficient to show that a country is democratic?",
       "options": [
         {
           "id": "A",
-          "text": "Democracy"
+          "text": "Every written constitution creates a monarchy."
         },
         {
           "id": "B",
-          "text": "Dictatorship"
+          "text": "We also need to check whether rights and electoral choices are respected."
         },
         {
           "id": "C",
-          "text": "Republic"
+          "text": "Only dictatorships can have written laws."
         },
         {
           "id": "D",
-          "text": "Legislature"
+          "text": "A document tells us how every election works in practice."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "When a ruler exercises unchecked personal command without any constitutional restraints, legislative oversight, or judicial review, the regime operates as an absolute dictatorship."
+      "explanation": "A government may disregard written rules. Citizens’ actual opportunities to choose leaders and question decisions matter."
     },
     {
       "id": "19",
@@ -477,28 +477,28 @@
     },
     {
       "id": "20",
-      "question": "Why do governments group their work into three main functions?",
+      "question": "What is one advantage of dividing public responsibilities among three branches?",
       "options": [
         {
           "id": "A",
-          "text": "Cause confusion"
+          "text": "Every branch must carry out the same task."
         },
         {
           "id": "B",
-          "text": "Organized way with checks/balances"
+          "text": "Different institutions can check how authority is used."
         },
         {
           "id": "C",
-          "text": "Spend more money"
+          "text": "Courts can never question officials."
         },
         {
           "id": "D",
-          "text": "Give king a break"
+          "text": "All decisions pass to a single person."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Dividing state duties into law-making (legislative), law-enforcing (executive), and law-interpreting (judicial) creates systematic organization and prevents tyranny via checks and balances."
+      "explanation": "Separating functions can limit misuse of power, though effective checks require institutions to carry out their roles."
     },
     {
       "id": "21",
@@ -552,28 +552,28 @@
     },
     {
       "id": "23",
-      "question": "Contrast a Theocracy with a Secular Democracy.",
+      "question": "What feature makes a system theocratic, even if it also has elections?",
       "options": [
         {
           "id": "A",
-          "text": "They are the same"
+          "text": "Citizens have different religious beliefs."
         },
         {
           "id": "B",
-          "text": "Theocracy: religious laws; Secular: separate"
+          "text": "Religious leaders and religious rules provide the highest political authority."
         },
         {
           "id": "C",
-          "text": "Secular has king"
+          "text": "Some people attend places of worship."
         },
         {
           "id": "D",
-          "text": "Theocracy has elections"
+          "text": "Candidates discuss a local road."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "A theocracy merges religion and state under clergy enforcing religious laws, whereas a secular democracy strictly separates state governance from institutional religion, guaranteeing equal religious freedom."
+      "explanation": "The key question is where governing authority comes from. The chapter describes how systems can combine features of different forms of government."
     },
     {
       "id": "24",
@@ -602,103 +602,103 @@
     },
     {
       "id": "25",
-      "question": "Why did the framers of the Indian system choose representative democracy?",
+      "question": "Why can elected representatives help a large population participate in government?",
       "options": [
         {
           "id": "A",
-          "text": "Lack of paper"
+          "text": "They remove the need for elections."
         },
         {
           "id": "B",
-          "text": "Vast scale required elected representation"
+          "text": "They can debate issues on behalf of people spread over many places."
         },
         {
           "id": "C",
-          "text": "Disliked public"
+          "text": "Only representatives have interests that matter."
         },
         {
           "id": "D",
-          "text": "British law"
+          "text": "They guarantee every voter agrees with every decision."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Recognizing India's continental geographic scale, massive demographic size, and complex diversity, the Constituent Assembly opted for representative parliamentary democracy as the only viable model."
+      "explanation": "Choosing representatives lets citizens take part without all meeting together to decide each issue."
     },
     {
       "id": "26",
-      "question": "How can an Oligarchy masquerade as a Democracy?",
+      "question": "Which evidence would suggest that a small elite controls political choices despite elections?",
       "options": [
         {
           "id": "A",
-          "text": "Having a king"
+          "text": "Every eligible citizen can vote freely."
         },
         {
           "id": "B",
-          "text": "Fake elections controlled by elites"
+          "text": "A few powerful families decide who is allowed to stand and prevent others from competing."
         },
         {
           "id": "C",
-          "text": "Banning voting"
+          "text": "Voters have a genuine choice of opposing candidates."
         },
         {
           "id": "D",
-          "text": "Writing a constitution"
+          "text": "Public debates are open to competing views."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "An oligarchy can stage superficial elections while elite cartels, wealthy oligarchs, or military insiders secretly control media, party nominations, and financial flows to retain real power."
+      "explanation": "Oligarchy means rule by a few. Restricting who can compete may leave real control with a small group."
     },
     {
       "id": "27",
-      "question": "What is the relationship between equality and universal adult franchise?",
+      "question": "Which election rule illustrates political equality?",
       "options": [
         {
           "id": "A",
-          "text": "Unrelated"
+          "text": "Higher earners have extra votes."
         },
         {
           "id": "B",
-          "text": "Franchise is practical political equality"
+          "text": "Each eligible voter has one vote of equal value."
         },
         {
           "id": "C",
-          "text": "Creates inequality"
+          "text": "Only graduates may vote."
         },
         {
           "id": "D",
-          "text": "Bans voting"
+          "text": "Only property owners may vote."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Universal adult franchise operationalizes moral and democratic equality by ensuring that a billionaire's vote carries exactly the same numerical weight as a daily wage laborer's vote."
+      "explanation": "Universal adult franchise gives eligible adults an equal say at the ballot box regardless of income or schooling."
     },
     {
       "id": "28",
-      "question": "Why might a dictatorship appear 'efficient' but be fundamentally flawed?",
+      "question": "Why might quick decisions alone be a poor test of a government’s quality?",
       "options": [
         {
           "id": "A",
-          "text": "No laws"
+          "text": "A quick decision is always correct."
         },
         {
           "id": "B",
-          "text": "Quick decisions but lacks accountability"
+          "text": "A decision can be made quickly without hearing those affected."
         },
         {
           "id": "C",
-          "text": "Too many elections"
+          "text": "Speed guarantees equal treatment."
         },
         {
           "id": "D",
-          "text": "Too democratic"
+          "text": "Every quick decision follows a public vote."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Dictators can issue rapid decrees without legislative debate, creating an illusion of efficiency; however, the absence of accountability, human rights, and corrective feedback ultimately leads to catastrophic governance errors."
+      "explanation": "A leader with unchecked authority may act quickly while leaving people little opportunity to question a mistake."
     },
     {
       "id": "29",
@@ -706,49 +706,49 @@
       "options": [
         {
           "id": "A",
-          "text": "No difference"
+          "text": "There is no monarch in either system."
         },
         {
           "id": "B",
-          "text": "Monarch's power limited by constitution"
+          "text": "Constitutional rules limit the monarch’s authority."
         },
         {
           "id": "C",
-          "text": "Monarch elected"
+          "text": "Every monarch must be elected in a national vote."
         },
         {
           "id": "D",
-          "text": "Absolute has no king"
+          "text": "A constitutional monarch must control every court."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "In an absolute monarchy, the king's word is law; in a constitutional monarchy (like the UK or Japan), the monarch acts purely as a ceremonial figurehead while real power rests with an elected parliament."
+      "explanation": "The extent of the monarch’s powers varies. The defining feature is a constitutional limit on power."
     },
     {
       "id": "30",
-      "question": "Why is the journey \"from the rulers to the ruled\" a major human achievement?",
+      "question": "What shift does the chapter title From the Rulers to the Ruled invite us to consider?",
       "options": [
         {
           "id": "A",
-          "text": "More kings"
+          "text": "The disappearance of all governments"
         },
         {
           "id": "B",
-          "text": "Historical shift of power to common people"
+          "text": "People gaining a greater say in how they are governed"
         },
         {
           "id": "C",
-          "text": "Stopped trade"
+          "text": "Every country adopting identical laws"
         },
         {
           "id": "D",
-          "text": "Destroyed laws"
+          "text": "The end of public decision-making"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Transitioning from autocratic divine-right kingship to sovereign citizen democracy represents centuries of human struggle to assert individual dignity, self-determination, and popular sovereignty."
+      "explanation": "Democratic participation gives people a role in choosing and questioning those who govern. Countries have followed different political paths."
     }
   ]
 }

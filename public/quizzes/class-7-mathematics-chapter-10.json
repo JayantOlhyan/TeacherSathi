@@ -11,7 +11,7 @@
   "questions": [
     {
       "id": "271",
-      "question": "Multiplying a positive by a negative gives a:",
+      "question": "What is the sign of the product of a positive integer and a negative integer?",
       "options": [
         {
           "id": "A",
@@ -27,7 +27,7 @@
         },
         {
           "id": "D",
-          "text": "Fraction"
+          "text": "Depends on their sizes"
         }
       ],
       "difficulty": "Easy",
@@ -61,7 +61,7 @@
     },
     {
       "id": "273",
-      "question": "The product of two negative integers is:",
+      "question": "Which statement always applies to the product of two negative integers?",
       "options": [
         {
           "id": "A",
@@ -211,7 +211,7 @@
     },
     {
       "id": "279",
-      "question": "Multiplying three negative integers yields a _____ result.",
+      "question": "What sign must the product of three negative integers have?",
       "options": [
         {
           "id": "A",
@@ -227,7 +227,7 @@
         },
         {
           "id": "D",
-          "text": "Even"
+          "text": "Depends on their sizes"
         }
       ],
       "difficulty": "Easy",
@@ -436,7 +436,7 @@
     },
     {
       "id": "288",
-      "question": "Is integer division commutative (a÷b = b÷a)?",
+      "question": "Is a ÷ b = b ÷ a true for all nonzero integers a and b?",
       "options": [
         {
           "id": "A",
@@ -448,7 +448,7 @@
         },
         {
           "id": "C",
-          "text": "Only for 0"
+          "text": "Only when both are positive"
         },
         {
           "id": "D",
@@ -561,7 +561,7 @@
     },
     {
       "id": "293",
-      "question": "Elevator descends 6m/min from 10m above ground. Position at 20 mins?",
+      "question": "A mine lift starts 10 m above ground and descends 6 m per minute for 20 minutes. Taking ground level as zero and upward as positive, what is its final position?",
       "options": [
         {
           "id": "A",
@@ -636,7 +636,7 @@
     },
     {
       "id": "296",
-      "question": "Temp drops from 40°C at 5°C/hr. Temp after 10 hrs?",
+      "question": "A temperature starts at 40°C and falls 5°C each hour for 10 hours. What is the final temperature?",
       "options": [
         {
           "id": "A",
@@ -711,7 +711,7 @@
     },
     {
       "id": "299",
-      "question": "Month net: deposits +2000, +1500; withdraw -500, -1200. Net change?",
+      "question": "An account receives ₹2,000 and ₹1,500. The holder withdraws ₹500 and ₹1,200. What is the net change?",
       "options": [
         {
           "id": "A",

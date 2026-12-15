@@ -165,7 +165,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Adjacent"
+          "text": "Non-included"
         },
         {
           "id": "B",
@@ -236,28 +236,28 @@
     },
     {
       "id": "250",
-      "question": "CPCT stands for:",
+      "question": "Two triangles have two pairs of equal angles and one pair of equal corresponding sides outside those angles. Which condition describes the given information?",
       "options": [
         {
           "id": "A",
-          "text": "Corresponding Parts of Congruent Triangles"
+          "text": "AAS"
         },
         {
           "id": "B",
-          "text": "CCPT"
+          "text": "SSS"
         },
         {
           "id": "C",
-          "text": "CTPC"
+          "text": "SAS"
         },
         {
           "id": "D",
-          "text": "PCCT"
+          "text": "AAA"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "Once triangles are proved congruent, pairs of matching sides and angles are equal."
+      "explanation": "The side is not between the two given angles. This is angle-angle-side, or AAS."
     },
     {
       "id": "251",
@@ -386,7 +386,7 @@
     },
     {
       "id": "256",
-      "question": "To prove ∆ABC ≅ ∆DEF by ASA (∠B=∠E, ∠C=∠F), which side must be equal?",
+      "question": "Given ∠B = ∠E and ∠C = ∠F, which pair of included sides must we compare to apply ASA directly?",
       "options": [
         {
           "id": "A",
@@ -536,7 +536,7 @@
     },
     {
       "id": "262",
-      "question": "In a circle, two equal chords joined to the centre form triangles congruent by:",
+      "question": "Two equal chords of a circle are not diameters. Join their endpoints to the centre. Which test proves the two triangles congruent using side lengths alone?",
       "options": [
         {
           "id": "A",
@@ -711,7 +711,7 @@
     },
     {
       "id": "269",
-      "question": "If AB=QR, BC=PR, CA=PQ, then ∆ABC ≅ :",
+      "question": "Which congruence statement uses exactly the matching pairs AB = QR, BC = PR and CA = PQ?",
       "options": [
         {
           "id": "A",

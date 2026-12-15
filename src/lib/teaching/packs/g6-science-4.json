@@ -89,7 +89,7 @@
     {
       "id": "A07",
       "marks": 2,
-      "question": "Why can a compass needle turn?",
+      "question": "What is the needle in a magnetic compass, and how is it supported so it can turn?",
       "solution": "It is a small magnet. It rests on a pivot allowing free rotation.",
       "rubric": [
         "It is a small magnet.",
@@ -129,12 +129,12 @@
     {
       "id": "B01",
       "marks": 3,
-      "question": "How could you find north using an unmarked bar magnet and a compass?",
-      "solution": "Suspend the bar freely. Identify north with the compass well away from the bar. Mark the end settling towards north.",
+      "question": "How could you mark the north pole of an unmarked bar magnet using a compass?",
+      "solution": "Find the approximate north direction with the compass well away from the magnet. Remove the compass and suspend the magnet horizontally so it can turn freely. Once the magnet settles, mark the end pointing towards north.",
       "rubric": [
-        "Suspend the bar freely.",
-        "Identify north with the compass well away from the bar.",
-        "Mark the end settling towards north."
+        "Find the approximate north direction with the compass well away from the magnet.",
+        "Remove the compass and suspend the magnet horizontally so it can turn freely.",
+        "Once the magnet settles, mark the end pointing towards north."
       ]
     },
     {
@@ -207,11 +207,11 @@
       "id": "B08",
       "marks": 3,
       "question": "Describe how to move a toy boat without touching it using magnets.",
-      "solution": "Fix a light magnet to the boat. Bring a like pole near it from behind. Repulsion moves the boat away.",
+      "solution": "Fix a light magnet lengthwise to a toy boat with one pole facing backwards. Hold a matching pole behind the boat, keeping it close without touching. Repulsion can push the boat forwards.",
       "rubric": [
-        "Fix a light magnet to the boat.",
-        "Bring a like pole near it from behind.",
-        "Repulsion moves the boat away."
+        "Fix a light magnet lengthwise to a toy boat with one pole facing backwards.",
+        "Hold a matching pole behind the boat, keeping it close without touching.",
+        "Repulsion can push the boat forwards."
       ]
     },
     {
@@ -264,12 +264,12 @@
       "id": "C03",
       "marks": 4,
       "question": "Plan a test of whether increasing the gap changes magnetic attraction.",
-      "solution": "Keep a bar magnet fixed. Use the same iron clip. Increase the gap in measured steps. Record the largest gap at which the clip moves.",
+      "solution": "Keep a bar magnet fixed on a level surface. Use the same iron clip and reset it for each trial. Start the clip at different measured gaps from the same pole and release it without pushing. Record whether it moves at each gap and compare repeated trials.",
       "rubric": [
-        "Keep a bar magnet fixed.",
-        "Use the same iron clip.",
-        "Increase the gap in measured steps.",
-        "Record the largest gap at which the clip moves."
+        "Keep a bar magnet fixed on a level surface.",
+        "Use the same iron clip and reset it for each trial.",
+        "Start the clip at different measured gaps from the same pole and release it without pushing.",
+        "Record whether it moves at each gap and compare repeated trials."
       ]
     },
     {
@@ -312,12 +312,12 @@
       "id": "C07",
       "marks": 4,
       "question": "A magnet picks up a paper clip but fails through a thick book. Explain and test.",
-      "solution": "The clip is still magnetic material. The book increases the separation. Attraction becomes weaker at greater distances. Try increasing the number of loose pages gradually.",
+      "solution": "The clip still contains magnetic material. A thick book also increases the distance between the clip and magnet. A greater gap can weaken the pull enough that the clip stays still. Compare the result with and without the book while holding the gap fixed at the thickness of the book.",
       "rubric": [
-        "The clip is still magnetic material.",
-        "The book increases the separation.",
-        "Attraction becomes weaker at greater distances.",
-        "Try increasing the number of loose pages gradually."
+        "The clip still contains magnetic material.",
+        "A thick book also increases the distance between the clip and magnet.",
+        "A greater gap can weaken the pull enough that the clip stays still.",
+        "Compare the result with and without the book while holding the gap fixed at the thickness of the book."
       ]
     },
     {

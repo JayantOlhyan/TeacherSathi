@@ -97,7 +97,7 @@
     {
       "id": "C02",
       "marks": 4,
-      "question": "Use parity to predict term 11 of the sequence starting 1, 2 and adding the previous two. Show why the pattern repeats.",
+      "question": "Predict the parity of term 11 of the sequence starting 1, 2 and adding the previous two. Show why the pattern repeats.",
       "solution": "First labels are odd, even, odd. The next pair is odd, even again. The pair determines all later labels, so the period is three. Term 11 matches term 2 and is even.",
       "rubric": [
         "First labels are odd, even, odd",
@@ -196,7 +196,7 @@
     {
       "id": "C05",
       "marks": 4,
-      "question": "Use parity to predict term 12 of the sequence starting 1, 2 and adding the previous two. Show why the pattern repeats.",
+      "question": "Predict the parity of term 12 of the sequence starting 1, 2 and adding the previous two. Show why the pattern repeats.",
       "solution": "First labels are odd, even, odd. The next pair is odd, even again. The pair determines all later labels, so the period is three. Term 12 matches term 3 and is odd.",
       "rubric": [
         "First labels are odd, even, odd",
@@ -295,7 +295,7 @@
     {
       "id": "C08",
       "marks": 4,
-      "question": "Use parity to predict term 13 of the sequence starting 1, 2 and adding the previous two. Show why the pattern repeats.",
+      "question": "Predict the parity of term 13 of the sequence starting 1, 2 and adding the previous two. Show why the pattern repeats.",
       "solution": "First labels are odd, even, odd. The next pair is odd, even again. The pair determines all later labels, so the period is three. Term 13 matches term 1 and is odd.",
       "rubric": [
         "First labels are odd, even, odd",

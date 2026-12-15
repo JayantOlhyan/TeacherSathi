@@ -85,7 +85,7 @@
     {
       "id": "C01",
       "marks": 4,
-      "question": "Describe a compass construction of a triangle of sides 4, 5 and 7 cm. Explain why the arcs cross.",
+      "question": "Describe a ruler-and-compass construction of a triangle of sides 4, 5 and 7 cm. Explain why the arcs cross.",
       "solution": "Draw a 7 cm base. Use radius 4 cm at one end and 5 cm at the other. The base is between the difference 1 cm and sum 9 cm. Join either arc intersection to both ends.",
       "rubric": [
         "Draw a 7 cm base",
@@ -184,7 +184,7 @@
     {
       "id": "C04",
       "marks": 4,
-      "question": "Describe a compass construction of a triangle of sides 5, 6 and 9 cm. Explain why the arcs cross.",
+      "question": "Describe a ruler-and-compass construction of a triangle of sides 5, 6 and 9 cm. Explain why the arcs cross.",
       "solution": "Draw a 9 cm base. Use radius 5 cm at one end and 6 cm at the other. The base is between the difference 1 cm and sum 11 cm. Join either arc intersection to both ends.",
       "rubric": [
         "Draw a 9 cm base",
@@ -250,8 +250,8 @@
     {
       "id": "B07",
       "marks": 3,
-      "question": "An isosceles triangle has vertex angle 60°. Find its two base angles.",
-      "solution": "Together they measure 120°. They are equal. Each is 60°.",
+      "question": "Two sides of a triangle are equal. The angle between them is 60°. Find the other two angles.",
+      "solution": "Together they measure 120°. They are equal. Each is 60°. All three angles are equal, so the triangle is equilateral.",
       "rubric": [
         "Together they measure 120°",
         "They are equal",
@@ -283,10 +283,10 @@
     {
       "id": "C07",
       "marks": 4,
-      "question": "Describe a compass construction of a triangle of sides 6, 7 and 11 cm. Explain why the arcs cross.",
-      "solution": "Draw a 11 cm base. Use radius 6 cm at one end and 7 cm at the other. The base is between the difference 1 cm and sum 13 cm. Join either arc intersection to both ends.",
+      "question": "Describe a ruler-and-compass construction of a triangle of sides 6, 7 and 11 cm. Explain why the arcs cross.",
+      "solution": "Draw an 11 cm base. Use radius 6 cm at one end and 7 cm at the other. The base is between the difference 1 cm and sum 13 cm. Join either arc intersection to both ends.",
       "rubric": [
-        "Draw a 11 cm base",
+        "Draw an 11 cm base",
         "Use radius 6 cm at one end and 7 cm at the other",
         "The base is between the difference 1 cm and sum 13 cm",
         "Join either arc intersection to both ends"
@@ -346,7 +346,7 @@
         "The longest must be less than the sum of the other two",
         "It must be less than 5.5 cm",
         "The largest whole value is 5 cm",
-        "3, 3 and 5 cm work since 6 exceeds 5"
+        "Give any valid example with longest side 5 cm and perimeter 11 cm"
       ]
     }
   ],

@@ -53,11 +53,11 @@
       "id": "B01",
       "marks": 3,
       "question": "Add 2.3 and 1.03 in hundredths.",
-      "solution": "2.3 is 230 hundredths. 1.03 is 103 hundredths. The sum is 3.33.",
+      "solution": "2.3 is 230 hundredths. 1.03 is 103 hundredths. The sum is 333 hundredths, or 3.33.",
       "rubric": [
         "2.3 is 230 hundredths",
         "1.03 is 103 hundredths",
-        "The sum is 3.33"
+        "The sum is 333 hundredths, or 3.33"
       ]
     },
     {
@@ -152,11 +152,11 @@
       "id": "B04",
       "marks": 3,
       "question": "Add 2.5 and 1.05 in hundredths.",
-      "solution": "2.5 is 250 hundredths. 1.05 is 105 hundredths. The sum is 3.55.",
+      "solution": "2.5 is 250 hundredths. 1.05 is 105 hundredths. The sum is 355 hundredths, or 3.55.",
       "rubric": [
         "2.5 is 250 hundredths",
         "1.05 is 105 hundredths",
-        "The sum is 3.55"
+        "The sum is 355 hundredths, or 3.55"
       ]
     },
     {
@@ -173,7 +173,7 @@
     {
       "id": "B06",
       "marks": 3,
-      "question": "Find two consecutive tenths surrounding 1.05. Which is nearer?",
+      "question": "Find two consecutive tenths surrounding 1.05. Compare their distances from 1.05.",
       "solution": "The lower is 1.0. The upper is 1.1. The gaps are 0.05 and 0.05, so both are equally near.",
       "rubric": [
         "The lower is 1.0",
@@ -251,11 +251,11 @@
       "id": "B07",
       "marks": 3,
       "question": "Add 2.7 and 1.07 in hundredths.",
-      "solution": "2.7 is 270 hundredths. 1.07 is 107 hundredths. The sum is 3.77.",
+      "solution": "2.7 is 270 hundredths. 1.07 is 107 hundredths. The sum is 377 hundredths, or 3.77.",
       "rubric": [
         "2.7 is 270 hundredths",
         "1.07 is 107 hundredths",
-        "The sum is 3.77"
+        "The sum is 377 hundredths, or 3.77"
       ]
     },
     {
@@ -340,7 +340,7 @@
     {
       "id": "C10",
       "marks": 4,
-      "question": "A container holds 3 L. Pour in 1.08 L and 0.95 L. Would one more litre fit? Explain and give any overflow.",
+      "question": "An empty container has capacity 3 L. Pour in 1.08 L and 0.95 L. Would one more litre fit? Explain and give any overflow.",
       "solution": "The two pours total 2.03 L. Space left is 0.97 L. One litre will not fit. Overflow would be 0.03 L.",
       "rubric": [
         "The two pours total 2.03 L",

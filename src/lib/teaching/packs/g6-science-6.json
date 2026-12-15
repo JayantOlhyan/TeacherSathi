@@ -196,11 +196,11 @@
       "id": "B07",
       "marks": 3,
       "question": "How can one group coins, spoons and cups in two ways?",
-      "solution": "Group by material such as metal or plastic. Regroup by use such as eating or drinking. The same item belongs to different groups under different rules.",
+      "solution": "Group by material, such as metal or plastic. Regroup by use, such as paying, eating or drinking. A metal spoon belongs to the metal group by material and the eating group by use.",
       "rubric": [
-        "Group by material such as metal or plastic.",
-        "Regroup by use such as eating or drinking.",
-        "The same item belongs to different groups under different rules."
+        "Group by material, such as metal or plastic.",
+        "Regroup by use, such as paying, eating or drinking.",
+        "A metal spoon belongs to the metal group by material and the eating group by use."
       ]
     },
     {
@@ -252,12 +252,12 @@
       "id": "C02",
       "marks": 4,
       "question": "Choose materials for a pan body and handle and justify each choice.",
-      "solution": "Use metal for the body. It conducts heat to the food. Use suitable heat-resistant material for the handle. It slows heat transfer to the hand.",
+      "solution": "Use aluminium for the body. It conducts heat to the food. Use a handle made of suitable heat-resistant plastic. It slows heat transfer to the hand but can still get hot.",
       "rubric": [
-        "Use metal for the body.",
+        "Use aluminium for the body.",
         "It conducts heat to the food.",
-        "Use suitable heat-resistant material for the handle.",
-        "It slows heat transfer to the hand."
+        "Use a handle made of suitable heat-resistant plastic.",
+        "It slows heat transfer to the hand but can still get hot."
       ]
     },
     {
@@ -276,12 +276,12 @@
       "id": "C04",
       "marks": 4,
       "question": "How can a class compare which of two cloths absorbs more water?",
-      "solution": "Use equal-sized dry pieces. Dip them for equal times. Let both drip for the same duration. Compare increases in mass.",
+      "solution": "Use equal-sized dry pieces and measure their starting masses. Dip both fully in water for equal times. Let both drip for the same duration and weigh them again. Subtract each starting mass from its wet mass and compare the gains.",
       "rubric": [
-        "Use equal-sized dry pieces.",
-        "Dip them for equal times.",
-        "Let both drip for the same duration.",
-        "Compare increases in mass."
+        "Use equal-sized dry pieces and measure their starting masses.",
+        "Dip both fully in water for equal times.",
+        "Let both drip for the same duration and weigh them again.",
+        "Subtract each starting mass from its wet mass and compare the gains."
       ]
     },
     {
@@ -323,7 +323,7 @@
     {
       "id": "C08",
       "marks": 4,
-      "question": "Give a material and a reason for each part of a pencil with an eraser.",
+      "question": "Suggest a material and a reason for each of two pencil parts, the casing and the eraser.",
       "solution": "Wood can form the casing. It can be sharpened. Rubber can form the eraser. It removes graphite marks by rubbing.",
       "rubric": [
         "Wood can form the casing.",
@@ -348,12 +348,12 @@
       "id": "C10",
       "marks": 4,
       "question": "A child classifies a shiny metal lid as transparent. Explain the mistake and suggest a test.",
-      "solution": "Shine describes reflected light. Transparency requires light to pass through clearly. Place a word behind the lid. The hidden word shows the lid is opaque.",
+      "solution": "Shine describes reflected light. A transparent material allows a clear view through it. Hold the lid in front of a lit picture. If neither light from the picture nor its details can be seen through the lid, it is opaque.",
       "rubric": [
         "Shine describes reflected light.",
-        "Transparency requires light to pass through clearly.",
-        "Place a word behind the lid.",
-        "The hidden word shows the lid is opaque."
+        "A transparent material allows a clear view through it.",
+        "Hold the lid in front of a lit picture.",
+        "If neither light from the picture nor its details can be seen through the lid, it is opaque."
       ]
     }
   ]

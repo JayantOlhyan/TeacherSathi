@@ -345,8 +345,8 @@
     {
       "id": "C10",
       "marks": 4,
-      "question": "A square courtyard has side 9 m. A square pond of side 3 m lies in the centre. Find the area left for paving, the number of 1 m² tiles needed without waste and the total length of edging around both boundaries.",
-      "solution": "The courtyard covers 81 m² and the pond covers 9 m². The paving covers 81 − 9 = 72 m². At 1 m² per tile, 72 tiles are needed. The outer edge is 36 m and the pond edge is 12 m, giving 48 m altogether.",
+      "question": "A square courtyard has side 9 m. A square pond of side 3 m is centred in it with sides parallel to the courtyard edges. Find the area left for paving, the number of 1 m by 1 m tiles needed without cutting and the total length of edging around both boundaries.",
+      "solution": "The courtyard covers 81 m² and the pond covers 9 m². The paving covers 81 − 9 = 72 m². A 9 by 9 grid with the central 3 by 3 block omitted takes 72 whole tiles. The outer edge is 36 m and the pond edge is 12 m, giving 48 m altogether.",
       "rubric": [
         "The courtyard covers 81 m² and the pond covers 9 m².",
         "The paving covers 81 − 9 = 72 m².",

@@ -284,28 +284,28 @@
     },
     {
       "id": "12",
-      "question": "What was the purpose of the narrow kink in older mercury clinical thermometers?",
+      "question": "How does a digital clinical thermometer detect temperature?",
       "options": [
         {
           "id": "A",
-          "text": "It kept the mercury from immediately falling back before the reading was taken"
+          "text": "It uses an electronic sensor"
         },
         {
           "id": "B",
-          "text": "It makes the thermometer aesthetically pleasing."
+          "text": "It counts heartbeats"
         },
         {
           "id": "C",
-          "text": "It helps the glass withstand boiling water."
+          "text": "It measures the length of the patient"
         },
         {
           "id": "D",
-          "text": "It prevents the glass from breaking."
+          "text": "It judges skin colour"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "A constriction in older mercury clinical thermometers held the column near its highest reading after removal. Digital devices work differently."
+      "explanation": "A temperature-sensitive sensor provides the signal used to calculate the displayed reading."
     },
     {
       "id": "13",
@@ -313,19 +313,19 @@
       "options": [
         {
           "id": "A",
-          "text": "35°C to 42°C"
+          "text": "35 °C to 42 °C"
         },
         {
           "id": "B",
-          "text": "0°C to 10°C"
+          "text": "0 °C to 10 °C"
         },
         {
           "id": "C",
-          "text": "-10°C to 110°C"
+          "text": "−10 °C to 110 °C"
         },
         {
           "id": "D",
-          "text": "100°C to 200°C"
+          "text": "100 °C to 200 °C"
         }
       ],
       "difficulty": "Medium",
@@ -363,19 +363,19 @@
       "options": [
         {
           "id": "A",
-          "text": "10°C"
+          "text": "10 °C"
         },
         {
           "id": "B",
-          "text": "5°C"
+          "text": "5 °C"
         },
         {
           "id": "C",
-          "text": "1°C"
+          "text": "1 °C"
         },
         {
           "id": "D",
-          "text": "0.1°C"
+          "text": "0.1 °C"
         }
       ],
       "difficulty": "Medium",
@@ -430,7 +430,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "A reading of 101 °F is a possible human body temperature reading. The numerical values on the Celsius and kelvin scales would be very different."
+      "explanation": "The unit °F stands for degrees Fahrenheit. The number alone would not specify the temperature scale."
     },
     {
       "id": "18",
@@ -446,7 +446,7 @@
         },
         {
           "id": "C",
-          "text": "It drops back down to 0°C."
+          "text": "It drops back down to 0 °C."
         },
         {
           "id": "D",
@@ -538,19 +538,19 @@
       "options": [
         {
           "id": "A",
-          "text": "0.5°C"
+          "text": "0.5 °C"
         },
         {
           "id": "B",
-          "text": "1°C"
+          "text": "1 °C"
         },
         {
           "id": "C",
-          "text": "2°C"
+          "text": "2 °C"
         },
         {
           "id": "D",
-          "text": "5°C"
+          "text": "5 °C"
         }
       ],
       "difficulty": "Hard",
@@ -738,19 +738,19 @@
       "options": [
         {
           "id": "A",
-          "text": "1.0°C"
+          "text": "1.0 °C"
         },
         {
           "id": "B",
-          "text": "0.5°C"
+          "text": "0.5 °C"
         },
         {
           "id": "C",
-          "text": "0.1°C"
+          "text": "0.1 °C"
         },
         {
           "id": "D",
-          "text": "5.0°C"
+          "text": "5.0 °C"
         }
       ],
       "difficulty": "Hard",

@@ -85,8 +85,8 @@
       "type": "short",
       "marks": 2,
       "difficulty": "Easy",
-      "question": "Write the first five multiples of 12 and all the factors of 36.",
-      "questionHi": "12 के प्रथम पाँच गुणज (Multiples) और 36 के सभी गुणनखंड (Factors) लिखिए।",
+      "question": "Write the first five positive multiples of 12 and all the positive factors of 36.",
+      "questionHi": "12 के पहले पाँच धनात्मक गुणज और 36 के सभी धनात्मक गुणनखंड लिखिए।",
       "answer": "1. First five multiples of 12:\nTo find multiples, multiply 12 by 1, 2, 3, 4, and 5:\n12 × 1 = 12, 12 × 2 = 24, 12 × 3 = 36, 12 × 4 = 48, 12 × 5 = 60.\nSo, first five multiples of 12 are: 12, 24, 36, 48, 60.\n\n2. All factors of 36:\nWe write 36 as product of two numbers: 1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6.\nSo, all factors of 36 are: 1, 2, 3, 4, 6, 9, 12, 18, and 36.",
       "answerHi": "1. 12 के प्रथम पाँच गुणज:\nगुणज ज्ञात करने के लिए 12 को 1, 2, 3, 4 और 5 से गुणा करते हैं:\n12 × 1 = 12, 12 × 2 = 24, 12 × 3 = 36, 12 × 4 = 48, 12 × 5 = 60।\nअतः 12 के प्रथम पाँच गुणज हैं: 12, 24, 36, 48, 60।\n\n2. 36 के सभी गुणनखंड:\nहम 36 को दो संख्याओं के गुणनफल के रूप में लिखते हैं: 1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6।\nअतः 36 के सभी गुणनखंड हैं: 1, 2, 3, 4, 6, 9, 12, 18 और 36।",
       "keyPoints": [
@@ -100,15 +100,14 @@
       "type": "short",
       "marks": 2,
       "difficulty": "Medium",
-      "question": "Without actual division, test whether the number 5445 is divisible by 3 and 5.",
-      "questionHi": "वास्तविक विभाजन किए बिना, जाँच कीजिए कि क्या संख्या 5445, 3 और 5 से विभाज्य है।",
-      "answer": "1. Test of divisibility by 3:\nA number is divisible by 3 if the sum of its digits is a multiple of 3.\nSum of digits of 5445 = 5 + 4 + 4 + 5 = 18.\nSince 18 is divisible by 3 (18 ÷ 3 = 6), 5445 is divisible by 3.\n\n2. Test of divisibility by 5:\nA number is divisible by 5 if its unit (ones) digit is either 0 or 5.\nIn 5445, the unit digit is 5.\nTherefore, 5445 is divisible by 5.",
-      "answerHi": "1. 3 से विभाज्यता की जाँच:\nकोई संख्या 3 से विभाज्य होती है यदि उसके अंकों का योग 3 का गुणज हो।\n5445 के अंकों का योग = 5 + 4 + 4 + 5 = 18।\nचूँकि 18, 3 से विभाज्य है (18 ÷ 3 = 6), इसलिए 5445 भी 3 से विभाज्य है।\n\n2. 5 से विभाज्यता की जाँच:\nकोई संख्या 5 से विभाज्य होती है यदि उसका इकाई का अंक 0 या 5 हो।\n5445 में इकाई का अंक 5 है।\nअतः 5445, 5 से विभाज्य है।",
+      "question": "Without long division, check whether 5,445 is divisible by 5 and by 10. Explain.",
+      "questionHi": "लंबी भाग विधि के बिना जाँचिए कि 5,445 संख्या 5 और 10 में से किनसे विभाज्य है। कारण बताइए।",
+      "answer": "The last digit is 5. Numbers ending in 0 or 5 are multiples of 5. A multiple of 10 must end in 0. Thus 5 divides 5,445 and 10 does not.",
+      "answerHi": "अंतिम अंक 5 है। 0 या 5 पर समाप्त होने वाली संख्याएँ 5 के गुणज हैं। 10 के गुणज का अंतिम अंक 0 होना चाहिए। इसलिए 5,445 संख्या 5 से विभाज्य है और 10 से नहीं।",
       "keyPoints": [
-        "Divisibility by 3: Sum of digits must be a multiple of 3. / 3 से विभाज्यता: अंकों का योग 3 का गुणज होना चाहिए।",
-        "5 + 4 + 4 + 5 = 18 (Divisible by 3). / 5 + 4 + 4 + 5 = 18 (3 से विभाज्य)।",
-        "Divisibility by 5: Unit digit must be 0 or 5. / 5 से विभाज्यता: इकाई का अंक 0 या 5 होना चाहिए।",
-        "Unit digit is 5, so divisible by 5. / इकाई अंक 5 है, अतः 5 से विभाज्य है।"
+        "अंतिम अंक (Last digit) 5",
+        "5 का गुणज (Multiple of 5)",
+        "10 का गुणज नहीं (Not a multiple of 10)"
       ]
     },
     {
@@ -116,15 +115,13 @@
       "type": "short",
       "marks": 2,
       "difficulty": "Medium",
-      "question": "Check whether the number 297144 is divisible by 6 using divisibility rules.",
-      "questionHi": "विभाज्यता के नियमों का उपयोग करते हुए जाँच कीजिए कि क्या संख्या 297144, 6 से विभाज्य है।",
-      "answer": "Rule: A number is divisible by 6 if it is divisible by both 2 and 3.\n1. Divisibility by 2:\nThe unit digit of 297144 is 4 (an even number). Hence, it is divisible by 2.\n2. Divisibility by 3:\nSum of digits = 2 + 9 + 7 + 1 + 4 + 4 = 27.\nSince 27 is divisible by 3 (27 ÷ 3 = 9), the number is divisible by 3.\n\nConclusion: Since 297144 is divisible by both 2 and 3, it is divisible by 6.",
-      "answerHi": "नियम: कोई संख्या 6 से विभाज्य होती है यदि वह 2 और 3 दोनों से विभाज्य हो।\n1. 2 से विभाज्यता:\n297144 का इकाई अंक 4 (सम संख्या) है। अतः यह 2 से विभाज्य है।\n2. 3 से विभाज्यता:\nअंकों का योग = 2 + 9 + 7 + 1 + 4 + 4 = 27।\nचूँकि 27, 3 से विभाज्य है (27 ÷ 3 = 9), अतः संख्या 3 से विभाज्य है।\n\nनिष्कर्ष: चूँकि 297144 संख्या 2 और 3 दोनों से विभाज्य है, इसलिए यह 6 से भी विभाज्य है।",
+      "question": "Check whether 2,97,144 is divisible by 4 and by 8 using its final digits.",
+      "questionHi": "अंतिम अंकों की सहायता से जाँचिए कि 2,97,144 संख्या 4 और 8 से विभाज्य है या नहीं।",
+      "answer": "The last two digits give 44 = 4 × 11. The last three give 144 = 8 × 18. Thus both 4 and 8 divide the number.",
+      "answerHi": "अंतिम दो अंकों से 44 = 4 × 11 और अंतिम तीन से 144 = 8 × 18 मिलता है। इसलिए संख्या 4 और 8 दोनों से विभाज्य है।",
       "keyPoints": [
-        "Divisibility by 6 = Must be divisible by BOTH 2 and 3. / 6 से विभाज्यता = 2 और 3 दोनों से विभाज्य होना अनिवार्य है।",
-        "Unit digit 4 -> Divisible by 2. / इकाई अंक 4 -> 2 से विभाज्य।",
-        "Sum of digits = 27 -> Divisible by 3. / अंकों का योग = 27 -> 3 से विभाज्य।",
-        "Therefore, 297144 is divisible by 6. / अतः 297144, 6 से विभाज्य है।"
+        "44 = 4 × 11",
+        "144 = 8 × 18"
       ]
     },
     {
@@ -163,15 +160,14 @@
       "type": "short",
       "marks": 3,
       "difficulty": "Medium",
-      "question": "Using the divisibility test, determine whether the number 61809 is divisible by 11.",
-      "questionHi": "विभाज्यता की जाँच का उपयोग करते हुए ज्ञात कीजिए कि क्या संख्या 61809, 11 से विभाज्य है।",
-      "answer": "Divisibility rule for 11: Find the difference between the sum of digits at odd places (from the right) and the sum of digits at even places (from the right). If the difference is 0 or divisible by 11, the number is divisible by 11.\n\nNumber: 6 1 8 0 9\nDigits from right to left: 9 (1st), 0 (2nd), 8 (3rd), 1 (4th), 6 (5th).\nSum of digits at odd places = 9 + 8 + 6 = 23.\nSum of digits at even places = 0 + 1 = 1.\n\nDifference = 23 - 1 = 22.\nSince 22 is divisible by 11 (22 ÷ 11 = 2), the number 61809 is divisible by 11.",
-      "answerHi": "11 से विभाज्यता का नियम: दाएँ से विषम स्थानों के अंकों के योग और सम स्थानों के अंकों के योग का अंतर ज्ञात कीजिए। यदि अंतर 0 हो या 11 से विभाज्य हो, तो संख्या 11 से विभाज्य होती है।\n\nसंख्या: 6 1 8 0 9\nदाएँ से बाएँ अंक: 9 (पहला), 0 (दूसरा), 8 (तीसरा), 1 (चौथा), 6 (पाँचवाँ)।\nविषम स्थानों के अंकों का योग = 9 + 8 + 6 = 23।\nसम स्थानों के अंकों का योग = 0 + 1 = 1।\n\nअंतर = 23 - 1 = 22।\nचूँकि 22, 11 से विभाज्य है (22 ÷ 11 = 2), इसलिए संख्या 61809, 11 से विभाज्य है।",
+      "question": "Use the last digits of 61,808 to test divisibility by 2, 4 and 8. Show each check.",
+      "questionHi": "61,808 के अंतिम अंकों से 2, 4 और 8 की विभाज्यता जाँचिए। हर जाँच दिखाइए।",
+      "answer": "The last digit 8 is even. The last two digits 08 give 8 = 4 × 2. The last three digits give 808 = 8 × 101. Thus all three divide 61,808.",
+      "answerHi": "अंतिम अंक 8 सम है। अंतिम दो अंकों 08 से 8 = 4 × 2 और अंतिम तीन से 808 = 8 × 101 मिलता है। इसलिए 61,808 तीनों से विभाज्य है।",
       "keyPoints": [
-        "Sum of digits at odd places (from right) = 9 + 8 + 6 = 23. / विषम स्थानों के अंकों का योग = 23।",
-        "Sum of digits at even places (from right) = 0 + 1 = 1. / सम स्थानों के अंकों का योग = 1।",
-        "Difference = 23 - 1 = 22. / अंतर = 23 - 1 = 22।",
-        "Since 22 is a multiple of 11, 61809 is divisible by 11. / चूँकि 22, 11 का गुणज है, अतः 61809, 11 से विभाज्य है।"
+        "सम अंक (Even digit) 8",
+        "08 = 4 × 2",
+        "808 = 8 × 101"
       ]
     },
     {
@@ -187,7 +183,7 @@
         "36 = 2 × 2 × 3 × 3 / 36 का अभाज्य गुणनखंडन = 2 × 2 × 3 × 3",
         "54 = 2 × 3 × 3 × 3 / 54 का अभाज्य गुणनखंडन = 2 × 3 × 3 × 3",
         "81 = 3 × 3 × 3 × 3 / 81 का अभाज्य गुणनखंडन = 3 × 3 × 3 × 3",
-        "Common prime factors = 3 × 3 = 9. Hence, HCF = 9. / सार्व अभाज्य गुणनखंड = 3 × 3 = 9। अतः म.स. = 9।"
+        "The shared copies of 3 give 3 × 3 = 9. / तीनों में 3 की दो-दो प्रतियाँ मिलती हैं, इसलिए 3 × 3 = 9।"
       ]
     },
     {
@@ -195,14 +191,14 @@
       "type": "short",
       "marks": 3,
       "difficulty": "Medium",
-      "question": "Find the Lowest Common Multiple (LCM) of 24, 36, and 40 using the common division method.",
-      "questionHi": "संयुक्त विभाजन विधि (Common Division Method) का उपयोग करके 24, 36 और 40 का लघुत्तम समापवर्त्य (ल.स. / LCM) ज्ञात कीजिए।",
-      "answer": "Using the common division method:\nDivide by prime numbers step-by-step:\n2 | 24, 36, 40\n2 | 12, 18, 20\n2 |  6,  9, 10\n3 |  3,  9,  5\n3 |  1,  3,  5\n5 |  1,  1,  5\n  |  1,  1,  1\n\nNow, multiply all the divisors:\nLCM = 2 × 2 × 2 × 3 × 3 × 5\nLCM = 8 × 9 × 5 = 360.\n\nTherefore, the LCM of 24, 36, and 40 is 360.",
-      "answerHi": "संयुक्त विभाजन विधि का उपयोग:\nअभाज्य संख्याओं से चरणबद्ध विभाजन:\n2 | 24, 36, 40\n2 | 12, 18, 20\n2 |  6,  9, 10\n3 |  3,  9,  5\n3 |  1,  3,  5\n5 |  1,  1,  5\n  |  1,  1,  1\n\nअब, सभी भाजकों का गुणा करें:\nल.स. (LCM) = 2 × 2 × 2 × 3 × 3 × 5\nल.स. = 8 × 9 × 5 = 360।\n\nअतः 24, 36 और 40 का लघुत्तम समापवर्त्य 360 है।",
+      "question": "Find the smallest positive common multiple of 24, 36 and 40. Use their prime factors to explain why it is the smallest.",
+      "questionHi": "24, 36 और 40 का सबसे छोटा धनात्मक उभयनिष्ठ गुणज निकालिए। अभाज्य गुणनखंडों से समझाइए कि यह सबसे छोटा क्यों है।",
+      "answer": "24 = 2 × 2 × 2 × 3, 36 = 2 × 2 × 3 × 3 and 40 = 2 × 2 × 2 × 5. A common multiple must have at least three 2s, two 3s and a 5. Their product 8 × 9 × 5 = 360 is enough for all three.",
+      "answerHi": "24 = 2 × 2 × 2 × 3, 36 = 2 × 2 × 3 × 3 और 40 = 2 × 2 × 2 × 5। उभयनिष्ठ गुणज में कम से कम तीन 2, दो 3 और एक 5 चाहिए। इनका गुणनफल 8 × 9 × 5 = 360 तीनों के लिए पर्याप्त है।",
       "keyPoints": [
-        "Divide simultaneously by common prime factors: 2, 2, 2, 3, 3, 5. / सार्व अभाज्य गुणनखंडों से एक साथ भाग दें: 2, 2, 2, 3, 3, 5।",
-        "LCM = Product of all divisors = 2 × 2 × 2 × 3 × 3 × 5 = 360. / ल.स. = सभी भाजकों का गुणनफल = 360।",
-        "Continue division until you get 1, 1, 1 at the bottom. / तब तक भाग दें जब तक अंत में 1, 1, 1 न प्राप्त हो जाए।"
+        "अभाज्य गुणनखंड (Prime factors)",
+        "तीन 2, दो 3 और एक 5 (Three 2s, two 3s and one 5)",
+        "360"
       ]
     },
     {
@@ -210,15 +206,14 @@
       "type": "short",
       "marks": 3,
       "difficulty": "Hard",
-      "question": "The HCF of two numbers is 6 and their LCM is 180. If one of the numbers is 30, find the other number.",
-      "questionHi": "दो संख्याओं का महत्तम समापवर्तक (म.स.) 6 है और उनका लघुत्तम समापवर्त्य (ल.स.) 180 है। यदि उनमें से एक संख्या 30 है, तो दूसरी संख्या ज्ञात कीजिए।",
-      "answer": "We know the fundamental property of HCF and LCM for two numbers:\nProduct of two numbers = HCF × LCM\n\nLet the first number be A and the second number be B.\nGiven: HCF = 6, LCM = 180, First number (A) = 30.\n\nSubstituting the values in the formula:\n30 × B = 6 × 180\n30 × B = 1080\nB = 1080 ÷ 30\nB = 36.\n\nTherefore, the other number is 36.",
-      "answerHi": "हम जानते हैं कि दो संख्याओं के म.स. और ल.स. का मूलभूत गुणधर्म है:\nदो संख्याओं का गुणनफल = म.स. × ल.स.\n\nमाना पहली संख्या A और दूसरी संख्या B है।\nदिया गया है: म.स. = 6, ल.स. = 180, पहली संख्या (A) = 30।\n\nसूत्र में मान रखने पर:\n30 × B = 6 × 180\n30 × B = 1080\nB = 1080 ÷ 30\nB = 36।\n\nअतः दूसरी संख्या 36 है।",
+      "question": "List the common factors of 30 and 36. Is 180 a common multiple? Give a reason.",
+      "questionHi": "30 और 36 के उभयनिष्ठ गुणनखंड लिखिए। क्या 180 उनका उभयनिष्ठ गुणज है? कारण बताइए।",
+      "answer": "30 has factors 1, 2, 3, 5, 6, 10, 15, 30. Of these only 1, 2, 3 and 6 divide 36. Since 180 = 30 × 6 = 36 × 5, it is a common multiple.",
+      "answerHi": "30 के गुणनखंड 1, 2, 3, 5, 6, 10, 15, 30 हैं। इनमें केवल 1, 2, 3 और 6 से 36 विभाज्य है। चूँकि 180 = 30 × 6 = 36 × 5 है, 180 उभयनिष्ठ गुणज है।",
       "keyPoints": [
-        "Formula: First Number × Second Number = HCF × LCM / सूत्र: पहली संख्या × दूसरी संख्या = म.स. × ल.स.",
-        "30 × Second Number = 6 × 180 = 1080 / 30 × दूसरी संख्या = 6 × 180 = 1080",
-        "Second Number = 1080 ÷ 30 = 36. / दूसरी संख्या = 1080 ÷ 30 = 36।",
-        "Always verify: 30 × 36 = 1080 and 6 × 180 = 1080 (Verified). / हमेशा जाँचें: 30 × 36 = 1080 और 6 × 180 = 1080 (सत्यापित)।"
+        "उभयनिष्ठ (Common) 1, 2, 3, 6",
+        "30 × 6 = 180",
+        "36 × 5 = 180"
       ]
     },
     {
@@ -258,15 +253,14 @@
       "type": "short",
       "marks": 3,
       "difficulty": "Medium",
-      "question": "Replace the blank space by the smallest digit so that the number 4765_2 is divisible by both 3 and 9.",
-      "questionHi": "रिक्त स्थान पर वह सबसे छोटा अंक लिखिए जिससे संख्या 4765_2, 3 और 9 दोनों से पूर्णतः विभाज्य हो जाए।",
-      "answer": "Rule: If a number is divisible by 9, it is automatically divisible by 3 (since 9 is a multiple of 3). So we only need to ensure divisibility by 9.\nFor a number to be divisible by 9, the sum of its digits must be divisible by 9.\n\nLet the missing digit be x.\nSum of digits = 4 + 7 + 6 + 5 + x + 2 = 24 + x.\n\nWe need (24 + x) to be a multiple of 9.\nThe multiples of 9 greater than 24 are 27, 36, 45...\nSince x must be a single digit (0 to 9), we set:\n24 + x = 27\nx = 27 - 24 = 3.\n\nIf x = 3, sum of digits = 27 (divisible by 9 and 3).\nTherefore, the smallest digit to replace the blank space is 3, making the number 476532.",
-      "answerHi": "नियम: यदि कोई संख्या 9 से विभाज्य है, तो वह स्वतः ही 3 से भी विभाज्य होगी (क्योंकि 9, 3 का गुणज है)। अतः हमें केवल 9 से विभाज्यता सुनिश्चित करनी है।\nकिसी संख्या के 9 से विभाज्य होने के लिए, उसके अंकों का योग 9 से विभाज्य होना चाहिए।\n\nमाना अज्ञात अंक x है।\nअंकों का योग = 4 + 7 + 6 + 5 + x + 2 = 24 + x।\n\nहमें (24 + x) को 9 का गुणज बनाना है।\n24 से बड़े 9 के गुणज 27, 36, 45... हैं।\nचूँकि x एक अकेला अंक (0 से 9 तक) होना चाहिए, हम रखते हैं:\n24 + x = 27\nx = 27 - 24 = 3।\n\nयदि x = 3 हो, तो अंकों का योग = 27 (जो 9 और 3 दोनों से विभाज्य है)।\nअतः रिक्त स्थान पर आने वाला सबसे छोटा अंक 3 है, जिससे संख्या 476532 बन जाएगी।",
+      "question": "Which digits can replace □ in 4765□2 to give a multiple of 4? Find the smallest resulting number.",
+      "questionHi": "4765□2 में □ की जगह कौन-से अंक रखने पर 4 का गुणज बनेगा? बनी संख्याओं में सबसे छोटी बताइए।",
+      "answer": "Only the final two digits matter. Among 02, 12, 22, 32, 42, 52, 62, 72, 82 and 92, the multiples of 4 are 12, 32, 52, 72 and 92. The digits are 1, 3, 5, 7 and 9. The smallest number is 4,76,512.",
+      "answerHi": "केवल अंतिम दो अंक देखिए। 02, 12, 22, 32, 42, 52, 62, 72, 82 और 92 में से 12, 32, 52, 72 और 92 संख्या 4 के गुणज हैं। अंक 1, 3, 5, 7 और 9 हैं। सबसे छोटी संख्या 4,76,512 है।",
       "keyPoints": [
-        "Divisibility by 9 implies divisibility by 3. / 9 से विभाज्यता का अर्थ है 3 से भी विभाज्य होना।",
-        "Sum of known digits = 4 + 7 + 6 + 5 + 2 = 24. / ज्ञात अंकों का योग = 24।",
-        "Next multiple of 9 after 24 is 27. / 24 के बाद 9 का अगला गुणज 27 है।",
-        "Required missing digit = 27 - 24 = 3. / अभीष्ट अज्ञात अंक = 27 - 24 = 3।"
+        "अंतिम दो अंक (Last two digits)",
+        "1, 3, 5, 7, 9",
+        "4,76,512"
       ]
     },
     {
@@ -276,8 +270,8 @@
       "difficulty": "Hard",
       "question": "Find the greatest number that will divide 43, 91, and 183 so as to leave the same remainder in each case.",
       "questionHi": "वह सबसे बड़ी संख्या ज्ञात कीजिए जिससे 43, 91 और 183 को भाग देने पर प्रत्येक स्थिति में समान शेषफल बचे।",
-      "answer": "To find the greatest number dividing three given numbers leaving the same remainder in each case, we find the HCF of the absolute differences between the numbers taken in pairs.\n\nStep 1: Find the differences between pairs of numbers:\nDifference 1: 91 - 43 = 48\nDifference 2: 183 - 91 = 92\nDifference 3: 183 - 43 = 140\n\nStep 2: Find the HCF of 48, 92, and 140.\nPrime factorizations:\n48 = 2⁴ × 3 = 16 × 3\n92 = 2² × 23 = 4 × 23\n140 = 2² × 5 × 7 = 4 × 35\n\nThe common prime factor with the lowest power is 2² = 4.\nTherefore, HCF(48, 92, 140) = 4.\n\nConclusion: The greatest number that divides 43, 91, and 183 leaving the same remainder is 4. (Verification: 43 ÷ 4 leaves remainder 3; 91 ÷ 4 leaves remainder 3; 183 ÷ 4 leaves remainder 3).",
-      "answerHi": "तीन दी गई संख्याओं को भाग देने पर प्रत्येक स्थिति में समान शेषफल छोड़ने वाली सबसे बड़ी संख्या ज्ञात करने के लिए, हम संख्याओं को युग्मों (जोड़ों) में लेकर उनके आपसी अंतरों का महत्तम समापवर्तक (म.स. / HCF) ज्ञात करते हैं।\n\nचरण 1: संख्याओं के जोड़ों के बीच का अंतर ज्ञात कीजिए:\nअंतर 1: 91 - 43 = 48\nअंतर 2: 183 - 91 = 92\nअंतर 3: 183 - 43 = 140\n\nचरण 2: 48, 92 और 140 का म.स. ज्ञात कीजिए।\nअभाज्य गुणनखंडन:\n48 = 2⁴ × 3 = 16 × 3\n92 = 2² × 23 = 4 × 23\n140 = 2² × 5 × 7 = 4 × 35\n\nन्यूनतम घात वाला उभयनिष्ठ गुणनखंड 2² = 4 है।\nअतः म.स.(48, 92, 140) = 4।\n\nनिष्कर्ष: 43, 91 और 183 को भाग देने पर समान शेषफल छोड़ने वाली सबसे बड़ी संख्या 4 है। (सत्यापन: 43 ÷ 4 में शेषफल 3; 91 ÷ 4 में शेषफल 3; 183 ÷ 4 में शेषफल 3 बचता है)।",
+      "answer": "Equal remainders cancel on subtraction, so the divisor must divide every difference.\nTo find the greatest number dividing three given numbers leaving the same remainder in each case, we find the HCF of the absolute differences between the numbers taken in pairs.\n\nStep 1: Find the differences between pairs of numbers:\nDifference 1: 91 - 43 = 48\nDifference 2: 183 - 91 = 92\nDifference 3: 183 - 43 = 140\n\nStep 2: Find the HCF of 48, 92, and 140.\nPrime factorizations:\n48 = 2⁴ × 3 = 16 × 3\n92 = 2² × 23 = 4 × 23\n140 = 2² × 5 × 7 = 4 × 35\n\nOnly 2 is a shared prime and it occurs at least twice in each number. The greatest shared product is 2 × 2 = 4.\nTherefore, HCF(48, 92, 140) = 4.\n\nConclusion: The greatest number that divides 43, 91, and 183 leaving the same remainder is 4. (Verification: 43 ÷ 4 leaves remainder 3; 91 ÷ 4 leaves remainder 3; 183 ÷ 4 leaves remainder 3).",
+      "answerHi": "घटाने पर समान शेषफल कट जाते हैं, इसलिए हर अंतर उस भाजक से विभाज्य होगा।\nतीन दी गई संख्याओं को भाग देने पर प्रत्येक स्थिति में समान शेषफल छोड़ने वाली सबसे बड़ी संख्या ज्ञात करने के लिए, हम संख्याओं को युग्मों (जोड़ों) में लेकर उनके आपसी अंतरों का महत्तम समापवर्तक (म.स. / HCF) ज्ञात करते हैं।\n\nचरण 1: संख्याओं के जोड़ों के बीच का अंतर ज्ञात कीजिए:\nअंतर 1: 91 - 43 = 48\nअंतर 2: 183 - 91 = 92\nअंतर 3: 183 - 43 = 140\n\nचरण 2: 48, 92 और 140 का म.स. ज्ञात कीजिए।\nअभाज्य गुणनखंडन:\n48 = 2⁴ × 3 = 16 × 3\n92 = 2² × 23 = 4 × 23\n140 = 2² × 5 × 7 = 4 × 35\n\nन्यूनतम घात वाला उभयनिष्ठ गुणनखंड 2² = 4 है।\nअतः म.स.(48, 92, 140) = 4।\n\nनिष्कर्ष: 43, 91 और 183 को भाग देने पर समान शेषफल छोड़ने वाली सबसे बड़ी संख्या 4 है। (सत्यापन: 43 ÷ 4 में शेषफल 3; 91 ÷ 4 में शेषफल 3; 183 ÷ 4 में शेषफल 3 बचता है)।",
       "keyPoints": [
         "Take differences of numbers: 91 - 43 = 48; 183 - 91 = 92; 183 - 43 = 140. / संख्याओं का अंतर लें: 48, 92, 140।",
         "Required Number = HCF of (48, 92, 140). / अभीष्ट संख्या = (48, 92, 140) का म.स.।",
@@ -306,8 +300,8 @@
       "type": "short",
       "marks": 3,
       "difficulty": "Hard",
-      "question": "Determine the longest measuring tape which can be used to measure exactly the lengths 7 m, 3 m 85 cm, and 12 m 95 cm.",
-      "questionHi": "उस सबसे लंबे मापने वाले फीते (Tape) की लंबाई ज्ञात कीजिए जो 7 मीटर, 3 मीटर 85 सेमी और 12 मीटर 95 सेमी की लंबाइयों को पूरा-पूरा माप सके।",
+      "question": "What is the longest tape of whole-centimetre length that can measure 7 m, 3 m 85 cm and 12 m 95 cm using only whole repeats of its full length?",
+      "questionHi": "पूरे सेंटीमीटर में सबसे लंबे ऐसे फीते की लंबाई निकालिए जिसे हर बार पूरा रखकर 7 मीटर, 3 मीटर 85 सेमी और 12 मीटर 95 सेमी बिना किसी शेष के माप सकें।",
       "answer": "Step 1: Convert all lengths into a single unit (centimeters).\nWe know 1 m = 100 cm.\nLength 1 = 7 m = 700 cm.\nLength 2 = 3 m 85 cm = 300 cm + 85 cm = 385 cm.\nLength 3 = 12 m 95 cm = 1200 cm + 95 cm = 1295 cm.\n\nStep 2: Find the HCF of 700, 385, and 1295.\nPrime factorizations:\n700 = 2² × 5² × 7 = 4 × 25 × 7\n385 = 5 × 7 × 11\n1295 = 5 × 7 × 37\n\nCommon prime factors in all three numbers are 5 and 7.\nHCF(700, 385, 1295) = 5 × 7 = 35 cm.\n\nTherefore, the length of the longest measuring tape is 35 cm.",
       "answerHi": "चरण 1: सभी लंबाइयों को एक ही इकाई (सेंटीमीटर) में बदलिए।\nहम जानते हैं कि 1 मीटर = 100 सेमी।\nलंबाई 1 = 7 मीटर = 700 सेमी।\nलंबाई 2 = 3 मीटर 85 सेमी = 300 सेमी + 85 सेमी = 385 सेमी।\nलंबाई 3 = 12 मीटर 95 सेमी = 1200 सेमी + 95 सेमी = 1295 सेमी।\n\nचरण 2: 700, 385 और 1295 का म.स. (HCF) ज्ञात कीजिए।\nअभाज्य गुणनखंडन:\n700 = 2² × 5² × 7\n385 = 5 × 7 × 11\n1295 = 5 × 7 × 37\n\nतीनों संख्याओं में उभयनिष्ठ अभाज्य गुणनखंड 5 और 7 हैं।\nम.स.(700, 385, 1295) = 5 × 7 = 35 सेमी।\n\nअतः सबसे लंबे मापने वाले फीते की लंबाई 35 सेमी है।",
       "keyPoints": [
@@ -324,11 +318,11 @@
       "difficulty": "Medium",
       "question": "Explain the Sieve of Eratosthenes method to find all prime numbers from 1 to 50. List all the prime numbers obtained.",
       "questionHi": "1 से 50 तक की सभी अभाज्य संख्याओं को ज्ञात करने के लिए इरेटोस्थनीज की छलनी (Sieve of Eratosthenes) विधि को समझाइए। प्राप्त सभी अभाज्य संख्याओं की सूची बनाइए।",
-      "answer": "The Sieve of Eratosthenes is an ancient and simple algorithm to find all prime numbers up to a specified limit.\n\nSteps for finding primes from 1 to 50:\n1. Write all numbers from 1 to 50 in a table.\n2. Cross out 1, because 1 is neither prime nor composite.\n3. Circle 2 (the first prime number) and cross out all its multiples (4, 6, 8, 10, 12... 50).\n4. Circle the next unmarked number, which is 3, and cross out all its multiples (6, 9, 12, 15... 48).\n5. The next unmarked number is 5. Circle 5 and cross out all its multiples (10, 15, 20... 50).\n6. Circle the next unmarked number, 7, and cross out all its multiples (14, 21, 28, 35, 42, 49).\n7. Continue this process until all numbers up to 50 are either circled or crossed out.\n\nList of circled numbers (Prime numbers between 1 and 50):\nThere are exactly 15 prime numbers between 1 and 50:\n2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, and 47.",
-      "answerHi": "इरेटोस्थनीज की छलनी एक प्राचीन और सरल विधि है जिससे किसी तय सीमा तक की सभी अभाज्य संख्याएँ ज्ञात की जाती हैं।\n\n1 से 50 तक अभाज्य संख्याएँ ज्ञात करने के चरण:\n1. एक सारणी में 1 से 50 तक की सभी संख्याएँ लिखिए।\n2. 1 को काट दीजिए (क्रॉस करें), क्योंकि 1 न तो अभाज्य है और न ही भाज्य।\n3. 2 (पहली अभाज्य संख्या) पर गोला लगाइए और इसके सभी गुणजों (4, 6, 8, 10, 12... 50) को काट दीजिए।\n4. अगली बिना कटी संख्या 3 पर गोला लगाइए और इसके सभी गुणजों (6, 9, 12, 15... 48) को काट दीजिए।\n5. अगली बिना कटी संख्या 5 पर गोला लगाइए और इसके सभी गुणजों (10, 15, 20... 50) को काट दीजिए।\n6. अगली बिना कटी संख्या 7 पर गोला लगाइए और इसके सभी गुणजों (14, 21, 28, 35, 42, 49) को काट दीजिए।\n7. यह प्रक्रिया तब तक जारी रखिए जब तक 50 तक की सभी संख्याओं पर गोला या क्रॉस न लग जाए।\n\nगोला लगी संख्याओं की सूची (1 से 50 के बीच की अभाज्य संख्याएँ):\n1 से 50 के बीच कुल 15 अभाज्य संख्याएँ होती हैं:\n2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43 और 47।",
+      "answer": "The Sieve of Eratosthenes is an ancient and simple algorithm to find all prime numbers up to a specified limit.\n\nSteps for finding primes from 1 to 50:\n1. Write all numbers from 1 to 50 in a table.\n2. Cross out 1, because 1 is neither prime nor composite.\n3. Circle 2 (the first prime number) and cross out its larger multiples (4, 6, 8, 10, 12... 50).\n4. Circle the next unmarked number, which is 3, and cross out its larger multiples (6, 9, 12, 15... 48).\n5. The next unmarked number is 5. Circle 5 and cross out its larger multiples (10, 15, 20... 50).\n6. Circle the next unmarked number, 7, and cross out its larger multiples (14, 21, 28, 35, 42, 49).\n7. Continue this process until all numbers up to 50 are either circled or crossed out.\n\nList of circled numbers (Prime numbers between 1 and 50):\nThere are exactly 15 prime numbers between 1 and 50:\n2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, and 47.",
+      "answerHi": "इरेटोस्थनीज की छलनी एक प्राचीन और सरल विधि है जिससे किसी तय सीमा तक की सभी अभाज्य संख्याएँ ज्ञात की जाती हैं।\n\n1 से 50 तक अभाज्य संख्याएँ ज्ञात करने के चरण:\n1. एक सारणी में 1 से 50 तक की सभी संख्याएँ लिखिए।\n2. 1 को काट दीजिए (क्रॉस करें), क्योंकि 1 न तो अभाज्य है और न ही भाज्य।\n3. 2 (पहली अभाज्य संख्या) पर गोला लगाइए और इसके सभी बड़े गुणजों (4, 6, 8, 10, 12... 50) को काट दीजिए।\n4. अगली बिना कटी संख्या 3 पर गोला लगाइए और इसके सभी बड़े गुणजों (6, 9, 12, 15... 48) को काट दीजिए।\n5. अगली बिना कटी संख्या 5 पर गोला लगाइए और इसके सभी बड़े गुणजों (10, 15, 20... 50) को काट दीजिए।\n6. अगली बिना कटी संख्या 7 पर गोला लगाइए और इसके सभी बड़े गुणजों (14, 21, 28, 35, 42, 49) को काट दीजिए।\n7. यह प्रक्रिया तब तक जारी रखिए जब तक 50 तक की सभी संख्याओं पर गोला या क्रॉस न लग जाए।\n\nगोला लगी संख्याओं की सूची (1 से 50 के बीच की अभाज्य संख्याएँ):\n1 से 50 के बीच कुल 15 अभाज्य संख्याएँ होती हैं:\n2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43 और 47।",
       "keyPoints": [
         "Step 1: Cross out 1 (neither prime nor composite). / चरण 1: 1 को काटें (न अभाज्य, न भाज्य)।",
-        "Step 2: Circle prime p (2, 3, 5, 7) and cross out all its multiples. / चरण 2: अभाज्य p (2, 3, 5, 7) पर गोला लगाएँ और उसके सभी गुणज काटें।",
+        "Circle each prime and cross out its larger multiples. / हर अभाज्य संख्या पर गोला लगाकर उससे बड़े उसके गुणज काटिए।",
         "Total prime numbers from 1 to 50 = 15. / 1 से 50 तक कुल अभाज्य संख्याएँ = 15।",
         "Primes: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47."
       ]
@@ -338,15 +332,15 @@
       "type": "long",
       "marks": 4,
       "difficulty": "Hard",
-      "question": "Find the HCF and LCM of 48, 72, and 108. Also verify whether the product of HCF and LCM is equal to the product of the numbers for any two numbers taking 48 and 72 as an example.",
-      "questionHi": "48, 72 और 108 का म.स. (HCF) और ल.स. (LCM) ज्ञात कीजिए। साथ ही, 48 और 72 को उदाहरण के रूप में लेकर सत्यापित कीजिए कि क्या किन्हीं दो संख्याओं के लिए म.स. और ल.स. का गुणनफल उन संख्याओं के गुणनफल के बराबर होता है।",
-      "answer": "Part 1: Find HCF and LCM of 48, 72, and 108.\nPrime factorizations:\n48 = 2⁴ × 3\n72 = 2³ × 3²\n108 = 2² × 3³\n\n1. HCF (Lowest powers of common primes):\nHCF = 2² × 3¹ = 4 × 3 = 12.\n\n2. LCM (Highest powers of all primes involved):\nLCM = 2⁴ × 3³ = 16 × 27 = 432.\nSo, HCF(48, 72, 108) = 12 and LCM(48, 72, 108) = 432.\n\nPart 2: Verification for two numbers (48 and 72):\nLet A = 48 and B = 72.\nFirst, find HCF and LCM of only 48 and 72:\n48 = 2⁴ × 3, 72 = 2³ × 3²\nHCF(48, 72) = 2³ × 3 = 8 × 3 = 24.\nLCM(48, 72) = 2⁴ × 3² = 16 × 9 = 144.\n\nNow, calculate both products:\nProduct of numbers = 48 × 72 = 3456.\nProduct of HCF and LCM = 24 × 144 = 3456.\n\nSince 3456 = 3456, it is verified that for two numbers: HCF × LCM = Product of numbers.",
-      "answerHi": "भाग 1: 48, 72 और 108 का म.स. और ल.स. ज्ञात करना।\nअभाज्य गुणनखंडन:\n48 = 2⁴ × 3\n72 = 2³ × 3²\n108 = 2² × 3³\n\n1. म.स. (HCF - उभयनिष्ठ अभाज्य गुणनखंडों की न्यूनतम घात):\nम.स. = 2² × 3¹ = 4 × 3 = 12।\n\n2. ल.स. (LCM - सभी अभाज्य गुणनखंडों की अधिकतम घात):\nल.स. = 2⁴ × 3³ = 16 × 27 = 432।\nअतः म.स.(48, 72, 108) = 12 और ल.स.(48, 72, 108) = 432।\n\nभाग 2: दो संख्याओं (48 और 72) के लिए सत्यापन:\nमाना A = 48 और B = 72।\nपहले केवल 48 और 72 का म.स. और ल.स. ज्ञात करें:\n48 = 2⁴ × 3, 72 = 2³ × 3²\nम.स.(48, 72) = 2³ × 3 = 8 × 3 = 24।\nल.स.(48, 72) = 2⁴ × 3² = 16 × 9 = 144।\n\nअब दोनों गुणनफल निकालें:\nसंख्याओं का गुणनफल = 48 × 72 = 3456।\nम.स. × ल.स. का गुणनफल = 24 × 144 = 3456।\n\nचूँकि 3456 = 3456, अतः सत्यापित होता है कि दो संख्याओं के लिए: म.स. × ल.स. = संख्याओं का गुणनफल।",
+      "question": "Using prime factors, find the greatest common factor and smallest positive common multiple of 48 and 72. Repeat after including 108. Explain why the answers changed.",
+      "questionHi": "अभाज्य गुणनखंडों से 48 और 72 का सबसे बड़ा उभयनिष्ठ गुणनखंड और सबसे छोटा धनात्मक उभयनिष्ठ गुणज निकालिए। अब 108 भी शामिल करके दोहराइए। उत्तर क्यों बदले?",
+      "answer": "48 = 2 × 2 × 2 × 2 × 3 and 72 = 2 × 2 × 2 × 3 × 3. The shared factors give 8 × 3 = 24. Including enough copies for both gives 16 × 9 = 144. Now 108 = 2 × 2 × 3 × 3 × 3. Only two copies of 2 remain shared, giving 4 × 3 = 12. We now need three copies of 3 for the multiple, giving 16 × 27 = 432.",
+      "answerHi": "48 = 2 × 2 × 2 × 2 × 3 और 72 = 2 × 2 × 2 × 3 × 3। साझा गुणनखंडों से 8 × 3 = 24 मिलता है। दोनों के लिए पर्याप्त गुणनखंड लेने पर 16 × 9 = 144 है। अब 108 = 2 × 2 × 3 × 3 × 3। तीनों में केवल दो 2 साझा हैं, इसलिए 4 × 3 = 12 मिलता है। गुणज में अब तीन 3 चाहिए, इसलिए 16 × 27 = 432 मिलता है।",
       "keyPoints": [
-        "For 3 numbers (48, 72, 108): HCF = 12, LCM = 432. / 3 संख्याओं (48, 72, 108) के लिए: म.स. = 12, ल.स. = 432।",
-        "For 2 numbers (48, 72): HCF = 24, LCM = 144. / 2 संख्याओं (48, 72) के लिए: म.स. = 24, ल.स. = 144।",
-        "48 × 72 = 3456 and 24 × 144 = 3456. / 48 × 72 = 3456 और 24 × 144 = 3456।",
-        "Rule: HCF × LCM = Product of Two Numbers is true ONLY for TWO numbers! / नियम: म.स. × ल.स. = दो संख्याओं का गुणनफल केवल दो संख्याओं के लिए ही सत्य है!"
+        "दो संख्याएँ (Two numbers) 24, 144",
+        "108 = 4 × 27",
+        "तीनों (All three) 12, 432",
+        "गुणनखंडों की गिनती (Count repeated prime factors)"
       ]
     },
     {
@@ -354,15 +348,15 @@
       "type": "value-based",
       "marks": 4,
       "difficulty": "Medium",
-      "question": "In a school library, there are 780 English books, 600 Hindi books, and 480 Science books. The librarian wants to pack them in boxes such that each box contains the same number of books of only one subject and no books are left over. \n(a) What is the maximum number of books that can be put in each box?\n(b) How many boxes will be required in total?\n(c) What value is demonstrated by the librarian in organizing the books systematically?",
-      "questionHi": "एक विद्यालय के पुस्तकालय में 780 अंग्रेजी की पुस्तकें, 600 हिंदी की पुस्तकें और 480 विज्ञान की पुस्तकें हैं। पुस्तकालयाध्यक्ष (Librarian) उन्हें बक्सों में इस प्रकार पैक करना चाहते हैं कि प्रत्येक बक्से में केवल एक ही विषय की समान संख्या में पुस्तकें हों और कोई भी पुस्तक शेष न बचे।\n(a) प्रत्येक बक्से में अधिकतम कितनी पुस्तकें रखी जा सकती हैं?\n(b) कुल कितने बक्सों की आवश्यकता होगी?\n(c) पुस्तकों को व्यवस्थित रूप से रखने में पुस्तकालयाध्यक्ष द्वारा कौन-सा मूल्य (Value) प्रदर्शित होता है?",
-      "answer": "(a) To find the maximum number of books in each box, we must find the HCF of 780, 600, and 480.\nPrime factorizations:\n780 = 2² × 3 × 5 × 13\n600 = 2³ × 3 × 5²\n480 = 2⁵ × 3 × 5\n\nCommon factors with lowest powers = 2² × 3 × 5 = 4 × 3 × 5 = 60.\nTherefore, the maximum number of books in each box is 60.\n\n(b) Number of boxes required for each subject:\nBoxes for English = 780 ÷ 60 = 13 boxes.\nBoxes for Hindi = 600 ÷ 60 = 10 boxes.\nBoxes for Science = 480 ÷ 60 = 8 boxes.\nTotal boxes required = 13 + 10 + 8 = 31 boxes.\n\n(c) Value Demonstrated:\nThe librarian demonstrates values of systematic organization, equality, discipline, resource management, and dedication to maintaining cleanliness and orderliness in an educational environment.",
-      "answerHi": "(a) प्रत्येक बक्से में पुस्तकों की अधिकतम संख्या ज्ञात करने के लिए, हमें 780, 600 और 480 का म.स. (HCF) ज्ञात करना होगा।\nअभाज्य गुणनखंडन:\n780 = 2² × 3 × 5 × 13\n600 = 2³ × 3 × 5²\n480 = 2⁵ × 3 × 5\n\nन्यूनतम घात वाले उभयनिष्ठ गुणनखंड = 2² × 3 × 5 = 4 × 3 × 5 = 60।\nअतः प्रत्येक बक्से में अधिकतम 60 पुस्तकें रखी जा सकती हैं।\n\n(b) प्रत्येक विषय के लिए आवश्यक बक्सों की संख्या:\nअंग्रेजी के लिए बक्से = 780 ÷ 60 = 13 बक्से।\nहिंदी के लिए बक्से = 600 ÷ 60 = 10 बक्से।\nविज्ञान के लिए बक्से = 480 ÷ 60 = 8 बक्से।\nकुल आवश्यक बक्से = 13 + 10 + 8 = 31 बक्से।\n\n(c) प्रदर्शित मूल्य (Value):\nपुस्तकालयाध्यक्ष व्यवस्थित संगठन, समानता, अनुशासन, संसाधन प्रबंधन तथा शैक्षिक वातावरण में स्वच्छता और व्यवस्था बनाए रखने के प्रति समर्पण का मूल्य प्रदर्शित करते हैं।",
+      "question": "In a school library, there are 780 English books, 600 Hindi books, and 480 Science books. The librarian wants to pack them in boxes such that each box contains the same number of books of only one subject and no books are left over. \n(a) What is the maximum number of books that can be put in each box?\n(b) How many boxes will be required in total?\n(c) Check the total number of books using the packed boxes.",
+      "questionHi": "एक विद्यालय के पुस्तकालय में 780 अंग्रेजी की पुस्तकें, 600 हिंदी की पुस्तकें और 480 विज्ञान की पुस्तकें हैं। पुस्तकालयाध्यक्ष (Librarian) उन्हें बक्सों में इस प्रकार पैक करना चाहते हैं कि प्रत्येक बक्से में केवल एक ही विषय की समान संख्या में पुस्तकें हों और कोई भी पुस्तक शेष न बचे।\n(a) प्रत्येक बक्से में अधिकतम कितनी पुस्तकें रखी जा सकती हैं?\n(b) कुल कितने बक्सों की आवश्यकता होगी?\n(c) भरे हुए बक्सों से पुस्तकों की कुल संख्या जाँचिए।",
+      "answer": "(a) To find the maximum number of books in each box, we must find the HCF of 780, 600, and 480.\nPrime factorizations:\n780 = 2² × 3 × 5 × 13\n600 = 2³ × 3 × 5²\n480 = 2⁵ × 3 × 5\n\nCommon factors with lowest powers = 2² × 3 × 5 = 4 × 3 × 5 = 60.\nTherefore, the maximum number of books in each box is 60.\n\n(b) Number of boxes required for each subject:\nBoxes for English = 780 ÷ 60 = 13 boxes.\nBoxes for Hindi = 600 ÷ 60 = 10 boxes.\nBoxes for Science = 480 ÷ 60 = 8 boxes.\nTotal boxes required = 13 + 10 + 8 = 31 boxes.\n\n(c) 31 × 60 = 1,860 books, matching 780 + 600 + 480 = 1,860.",
+      "answerHi": "(a) प्रत्येक बक्से में पुस्तकों की अधिकतम संख्या ज्ञात करने के लिए, हमें 780, 600 और 480 का म.स. (HCF) ज्ञात करना होगा।\nअभाज्य गुणनखंडन:\n780 = 2² × 3 × 5 × 13\n600 = 2³ × 3 × 5²\n480 = 2⁵ × 3 × 5\n\nन्यूनतम घात वाले उभयनिष्ठ गुणनखंड = 2² × 3 × 5 = 4 × 3 × 5 = 60।\nअतः प्रत्येक बक्से में अधिकतम 60 पुस्तकें रखी जा सकती हैं।\n\n(b) प्रत्येक विषय के लिए आवश्यक बक्सों की संख्या:\nअंग्रेजी के लिए बक्से = 780 ÷ 60 = 13 बक्से।\nहिंदी के लिए बक्से = 600 ÷ 60 = 10 बक्से।\nविज्ञान के लिए बक्से = 480 ÷ 60 = 8 बक्से।\nकुल आवश्यक बक्से = 13 + 10 + 8 = 31 बक्से।\n\n(c) 31 × 60 = 1,860 पुस्तकें हैं, जो 780 + 600 + 480 = 1,860 के बराबर हैं।",
       "keyPoints": [
         "Maximum books per box = HCF(780, 600, 480) = 60 books. / प्रति बक्से अधिकतम पुस्तकें = म.स.(780, 600, 480) = 60 पुस्तकें।",
         "English boxes = 780 ÷ 60 = 13; Hindi = 600 ÷ 60 = 10; Science = 480 ÷ 60 = 8.",
         "Total boxes = 13 + 10 + 8 = 31 boxes. / कुल बक्से = 13 + 10 + 8 = 31 बक्से।",
-        "Value: Systematic organization and equality. / मूल्य: व्यवस्थित संगठन और समानता।"
+        "कुल (Total) 31 × 60 = 1,860"
       ]
     },
     {
@@ -378,7 +372,7 @@
         "LCM(48, 72, 108) = 432 seconds. / ल.स.(48, 72, 108) = 432 सेकंड।",
         "432 seconds = 7 minutes 12 seconds. / 432 सेकंड = 7 मिनट 12 सेकंड।",
         "Next change time = 7:07:12 AM. / अगला बदलाव समय = प्रातः 7:07:12 बजे।",
-        "In 30 mins (1800 sec): 1800 ÷ 432 = 4 times! / 30 मिनट (1800 सेकंड) में: 1800 ÷ 432 = 4 बार!"
+        "चार बार (Four times) 432 × 4 = 1,728 ≤ 1,800 < 432 × 5"
       ]
     },
     {
@@ -402,15 +396,15 @@
       "type": "value-based",
       "marks": 4,
       "difficulty": "Medium",
-      "question": "An NGO is distributing flood relief food packages to two affected villages. Village A receives 288 packets of dry rations and Village B receives 360 packets. The NGO wants to divide the packets equally among families in each village such that every family gets the maximum possible identical share and no packet is wasted.\n(a) What is the maximum number of packets each family will receive?\n(b) How many families will benefit in Village A and Village B respectively?\n(c) What moral value is highlighted by the NGO's effort?",
-      "questionHi": "एक गैर-सरकारी संगठन (NGO) बाढ़ प्रभावित दो गाँवों में राहत भोजन पैकेट वितरित कर रहा है। गाँव A को सूखा राशन के 288 पैकेट और गाँव B को 360 पैकेट मिलते हैं। संगठन इन पैकेटों को प्रत्येक गाँव के परिवारों में इस प्रकार बराबर बाँटना चाहता है कि प्रत्येक परिवार को अधिकतम संभव एक समान पैकेट मिलें और कोई भी पैकेट बेकार न जाए।\n(a) प्रत्येक परिवार को अधिकतम कितने पैकेट मिलेंगे?\n(b) गाँव A और गाँव B में क्रमशः कितने परिवार लाभान्वित होंगे?\n(c) संगठन के इस प्रयास द्वारा कौन-सा नैतिक मूल्य उजागर होता है?",
-      "answer": "(a) To find the maximum number of packets per family, we find the HCF of 288 and 360.\nPrime factorizations:\n288 = 2⁵ × 3² = 32 × 9\n360 = 2³ × 3² × 5 = 8 × 9 × 5\n\nCommon prime factors with lowest powers = 2³ × 3² = 8 × 9 = 72.\nTherefore, each family will receive a maximum of 72 packets.\n\n(b) Number of benefiting families:\nFamilies in Village A = 288 ÷ 72 = 4 families.\nFamilies in Village B = 360 ÷ 72 = 5 families.\nTotal benefiting families = 4 + 5 = 9 families.\n\n(c) Moral Value Highlighted:\nThe NGO highlights the values of empathy, social responsibility, fairness, equal distribution of resources without discrimination, and helping victims during natural disasters.",
-      "answerHi": "(a) प्रति परिवार पैकेटों की अधिकतम संख्या ज्ञात करने के लिए, हम 288 और 360 का म.स. (HCF) ज्ञात करते हैं।\nअभाज्य गुणनखंडन:\n288 = 2⁵ × 3² = 32 × 9\n360 = 2³ × 3² × 5 = 8 × 9 × 5\n\nन्यूनतम घात वाले उभयनिष्ठ अभाज्य गुणनखंड = 2³ × 3² = 8 × 9 = 72।\nअतः प्रत्येक परिवार को अधिकतम 72 पैकेट मिलेंगे।\n\n(b) लाभान्वित परिवारों की संख्या:\nगाँव A में परिवार = 288 ÷ 72 = 4 परिवार।\nगाँव B में परिवार = 360 ÷ 72 = 5 परिवार।\nकुल लाभान्वित परिवार = 4 + 5 = 9 परिवार।\n\n(c) उजागर नैतिक मूल्य:\nसंगठन सहानुभूति, सामाजिक उत्तरदायित्व, निष्पक्षता, बिना किसी भेदभाव के संसाधनों के समान वितरण तथा प्राकृतिक आपदाओं के दौरान पीड़ितों की सहायता करने का मूल्य उजागर करता है।",
+      "question": "A warehouse has 288 packets for village A and 360 for village B. Use cartons holding equal numbers of packets, keeping the villages separate and leaving nothing over. Find the greatest possible number of packets per carton. How many cartons go to each village? Check the total.",
+      "questionHi": "एक गोदाम में गाँव A के लिए 288 और गाँव B के लिए 360 पैकेट हैं। दोनों गाँवों के पैकेट अलग रखकर हर डिब्बे में समान संख्या में पैकेट भरिए। कोई पैकेट न बचे। एक डिब्बे में अधिकतम कितने पैकेट होंगे? कितने डिब्बे किस गाँव में जाएँगे? कुल जाँचिए।",
+      "answer": "The number per carton must divide both totals, so it divides their difference 360 − 288 = 72. As 288 = 4 × 72 and 360 = 5 × 72, the largest size is 72. A gets four cartons and B gets five. Together 9 × 72 = 648 = 288 + 360.",
+      "answerHi": "हर डिब्बे के पैकेटों की संख्या दोनों कुलों को विभाजित करेगी, इसलिए उनके अंतर 360 − 288 = 72 को भी विभाजित करेगी। 288 = 4 × 72 और 360 = 5 × 72 हैं, इसलिए अधिकतम संख्या 72 है। A को चार और B को पाँच डिब्बे मिलेंगे। कुल 9 × 72 = 648 = 288 + 360 है।",
       "keyPoints": [
-        "Maximum packets per family = HCF(288, 360) = 72 packets. / प्रति परिवार अधिकतम पैकेट = म.स.(288, 360) = 72 पैकेट।",
-        "Village A families = 288 ÷ 72 = 4 families. / गाँव A के परिवार = 4 परिवार।",
-        "Village B families = 360 ÷ 72 = 5 families. / गाँव B के परिवार = 5 परिवार।",
-        "Value: Empathy, fairness, and social responsibility. / मूल्य: सहानुभूति, निष्पक्षता और सामाजिक उत्तरदायित्व।"
+        "अंतर (Difference) 72",
+        "4 × 72 = 288",
+        "5 × 72 = 360",
+        "कुल (Total) 648"
       ]
     },
     {
@@ -434,15 +428,15 @@
       "type": "long",
       "marks": 4,
       "difficulty": "Hard",
-      "question": "Test the divisibility of the number 7138965 by 11. Also, explain why the number 24680 is divisible by 4 and 8, but not by 9. Show all working steps clearly.",
-      "questionHi": "संख्या 7138965 की 11 से विभाज्यता की जाँच कीजिए। साथ ही, स्पष्ट कीजिए कि संख्या 24680, 4 और 8 से विभाज्य क्यों है, लेकिन 9 से विभाज्य क्यों नहीं है। सभी कार्य-चरण स्पष्ट रूप से दिखाइए।",
-      "answer": "Part 1: Divisibility of 7138965 by 11:\nWrite digits from right to left: 5 (1st), 6 (2nd), 9 (3rd), 8 (4th), 3 (5th), 1 (6th), 7 (7th).\nSum of digits at odd places = 5 + 9 + 3 + 7 = 24.\nSum of digits at even places = 6 + 8 + 1 = 15.\n\nDifference = 24 - 15 = 9.\nSince the difference 9 is neither 0 nor a multiple of 11, the number 7138965 is NOT divisible by 11.\n\nPart 2: Checking 24680 for divisibility by 4, 8, and 9:\n1. Divisibility by 4:\nA number is divisible by 4 if the number formed by its last two digits is divisible by 4.\nLast two digits of 24680 = 80.\nSince 80 is divisible by 4 (80 ÷ 4 = 20), 24680 is divisible by 4.\n\n2. Divisibility by 8:\nA number is divisible by 8 if the number formed by its last three digits is divisible by 8.\nLast three digits of 24680 = 680.\nSince 680 is divisible by 8 (680 ÷ 8 = 85), 24680 is divisible by 8.\n\n3. Divisibility by 9:\nA number is divisible by 9 if the sum of its digits is divisible by 9.\nSum of digits of 24680 = 2 + 4 + 6 + 8 + 0 = 20.\nSince 20 is not divisible by 9, the number 24680 is NOT divisible by 9.",
-      "answerHi": "भाग 1: 7138965 की 11 से विभाज्यता:\nदाएँ से बाएँ अंक: 5 (पहला), 6 (दूसरा), 9 (तीसरा), 8 (चौथा), 3 (पाँचवाँ), 1 (छठा), 7 (सातवाँ)।\nविषम स्थानों के अंकों का योग = 5 + 9 + 3 + 7 = 24।\nसम स्थानों के अंकों का योग = 6 + 8 + 1 = 15।\n\nअंतर = 24 - 15 = 9।\nचूँकि अंतर 9 न तो 0 है और न ही 11 का गुणज है, इसलिए संख्या 7138965, 11 से विभाज्य नहीं है।\n\nभाग 2: 24680 की 4, 8 और 9 से विभाज्यता की जाँच:\n1. 4 से विभाज्यता:\nकोई संख्या 4 से विभाज्य होती है यदि उसके अंतिम दो अंकों से बनी संख्या 4 से विभाज्य हो।\n24680 के अंतिम दो अंक = 80।\nचूँकि 80, 4 से विभाज्य है (80 ÷ 4 = 20), अतः 24680, 4 से विभाज्य है।\n\n2. 8 से विभाज्यता:\nकोई संख्या 8 से विभाज्य होती है यदि उसके अंतिम तीन अंकों से बनी संख्या 8 से विभाज्य हो।\n24680 के अंतिम तीन अंक = 680।\nचूँकि 680, 8 से विभाज्य है (680 ÷ 8 = 85), अतः 24680, 8 से विभाज्य है।\n\n3. 9 से विभाज्यता:\nकोई संख्या 9 से विभाज्य होती है यदि उसके अंकों का योग 9 से विभाज्य हो।\n24680 के अंकों का योग = 2 + 4 + 6 + 8 + 0 = 20।\nचूँकि 20, 9 से विभाज्य नहीं है, अतः संख्या 24680, 9 से विभाज्य नहीं है।",
+      "question": "Check whether 24,680 is divisible by 2, 4, 5, 8 and 10. Explain how checking only 8 and 10 settles all five questions.",
+      "questionHi": "जाँचिए कि 24,680 संख्या 2, 4, 5, 8 और 10 से विभाज्य है या नहीं। केवल 8 और 10 की जाँच से पाँचों के उत्तर कैसे मिलेंगे?",
+      "answer": "The last three digits give 680 = 8 × 85, so 8 divides 24,680. Its final zero shows that 10 divides it. Every multiple of 8 is also a multiple of 4 and 2, and every multiple of 10 is a multiple of 5. All five divide 24,680.",
+      "answerHi": "अंतिम तीन अंकों से 680 = 8 × 85 मिलता है, इसलिए 24,680 संख्या 8 से विभाज्य है। अंतिम शून्य से 10 की विभाज्यता पता चलती है। 8 का हर गुणज 4 और 2 का भी गुणज है। 10 का हर गुणज 5 का गुणज है। इसलिए पाँचों से 24,680 विभाज्य है।",
       "keyPoints": [
-        "7138965: Difference of odd/even sums = 24 - 15 = 9 -> Not divisible by 11. / 7138965: अंतर = 9 -> 11 से विभाज्य नहीं।",
-        "24680: Last 2 digits (80) divisible by 4 -> Divisible by 4. / अंतिम 2 अंक (80) 4 से विभाज्य -> 4 से विभाज्य।",
-        "24680: Last 3 digits (680) divisible by 8 -> Divisible by 8. / अंतिम 3 अंक (680) 8 से विभाज्य -> 8 से विभाज्य।",
-        "24680: Sum of digits = 20 -> Not divisible by 9. / अंकों का योग = 20 -> 9 से विभाज्य नहीं।"
+        "680 = 8 × 85",
+        "अंतिम अंक (Final digit) 0",
+        "8 = 2 × 4",
+        "10 = 2 × 5"
       ]
     },
     {
@@ -450,15 +444,15 @@
       "type": "case-study",
       "marks": 4,
       "difficulty": "Medium",
-      "question": "Case Study: Sweet Shop Tray Arrangement.\nA sweet shop maker has 420 Kaju Katlis and 130 Badam Bahars. He wants to stack them in such a way that each stack has the same number of sweets, contains only one type of sweet, and they take up the least area of the tray.\n(a) What is the maximum number of sweets that can be placed in each stack to take up the least area?\n(b) How many stacks of Kaju Katli and Badam Bahar will be formed respectively?\n(c) What is the total number of stacks formed in the tray?",
-      "questionHi": "केस स्टडी: मिठाई की दुकान में ट्रे की सजावट।\nएक मिठाई विक्रेता के पास 420 काजू कतली और 130 बादाम बहार हैं। वह उन्हें इस प्रकार ढेर (Stack) के रूप में लगाना चाहता है कि प्रत्येक ढेर में मिठाइयों की संख्या समान हो, प्रत्येक ढेर में केवल एक ही प्रकार की मिठाई हो, तथा वे ट्रे का न्यूनतम क्षेत्रफल घेरें।\n(a) ट्रे का न्यूनतम क्षेत्रफल घेरने के लिए प्रत्येक ढेर में रखी जा सकने वाली मिठाइयों की अधिकतम संख्या क्या है?\n(b) काजू कतली और बादाम बहार के क्रमशः कितने ढेर बनेंगे?\n(c) ट्रे में कुल कितने ढेर बनेंगे?",
-      "answer": "(a) To take up the least area of the tray, the number of sweets in each stack must be the maximum possible. This maximum number is given by the HCF of 420 and 130.\nPrime factorizations:\n420 = 2² × 3 × 5 × 7\n130 = 2 × 5 × 13\n\nCommon prime factors with lowest powers = 2 × 5 = 10.\nTherefore, the maximum number of sweets in each stack is 10.\n\n(b) Number of stacks for each type:\nStacks of Kaju Katli = 420 ÷ 10 = 42 stacks.\nStacks of Badam Bahar = 130 ÷ 10 = 13 stacks.\n\n(c) Total number of stacks:\nTotal stacks = 42 + 13 = 55 stacks.",
-      "answerHi": "(a) ट्रे का न्यूनतम क्षेत्रफल घेरने के लिए, प्रत्येक ढेर में मिठाइयों की संख्या अधिकतम होनी चाहिए। यह अधिकतम संख्या 420 और 130 के म.स. (HCF) के बराबर होगी।\nअभाज्य गुणनखंडन:\n420 = 2² × 3 × 5 × 7\n130 = 2 × 5 × 13\n\nन्यूनतम घात वाले उभयनिष्ठ अभाज्य गुणनखंड = 2 × 5 = 10।\nअतः प्रत्येक ढेर में अधिकतम 10 मिठाइयाँ रखी जा सकती हैं।\n\n(b) प्रत्येक प्रकार के ढेरों की संख्या:\nकाजू कतली के ढेर = 420 ÷ 10 = 42 ढेर।\nबादाम बहार के ढेर = 130 ÷ 10 = 13 ढेर।\n\n(c) ढेरों की कुल संख्या:\nकुल ढेर = 42 + 13 = 55 ढेर।",
+      "question": "Pack 420 kaju katlis and 130 badam bahars in equal-sized stacks with no leftovers or mixing. What is the largest number of sweets per stack? Find the number of stacks of each type and the total.",
+      "questionHi": "420 काजू कतली और 130 बादाम बहार के अलग-अलग ढेर बनाइए। हर ढेर में समान संख्या में मिठाइयाँ हों और कोई न बचे। प्रति ढेर अधिकतम कितनी मिठाइयाँ होंगी? हर प्रकार के और कुल ढेर निकालिए।",
+      "answer": "420 = 2 × 2 × 3 × 5 × 7 and 130 = 2 × 5 × 13. The common prime factors give a maximum of 2 × 5 = 10 sweets per stack. This makes 420 ÷ 10 = 42 kaju katli stacks and 130 ÷ 10 = 13 badam bahar stacks, or 55 in all.",
+      "answerHi": "420 = 2 × 2 × 3 × 5 × 7 और 130 = 2 × 5 × 13। उभयनिष्ठ अभाज्य गुणनखंडों से प्रति ढेर अधिकतम 2 × 5 = 10 मिठाइयाँ मिलती हैं। काजू कतली के 420 ÷ 10 = 42 और बादाम बहार के 130 ÷ 10 = 13 ढेर हैं। कुल 55 ढेर हैं।",
       "keyPoints": [
-        "Least area -> Maximum sweets per stack -> HCF(420, 130). / न्यूनतम क्षेत्रफल -> प्रति ढेर अधिकतम मिठाई -> म.स.(420, 130)।",
-        "HCF of 420 and 130 = 10 sweets per stack. / 420 और 130 का म.स. = प्रति ढेर 10 मिठाइयाँ।",
-        "Kaju Katli stacks = 420 ÷ 10 = 42; Badam Bahar stacks = 130 ÷ 10 = 13.",
-        "Total stacks in tray = 42 + 13 = 55 stacks. / ट्रे में कुल ढेर = 42 + 13 = 55 ढेर।"
+        "साझा गुणनखंड (Shared factors) 2, 5",
+        "प्रति ढेर (Per stack) 10",
+        "42 + 13",
+        "कुल (Total) 55"
       ]
     },
     {
@@ -466,15 +460,15 @@
       "type": "long",
       "marks": 4,
       "difficulty": "Hard",
-      "question": "(a) Find the smallest number which when divided by 25, 40, and 60 leaves remainder 7 in each case.\n(b) Can two numbers have 16 as their HCF and 380 as their LCM? Give mathematical reason to justify your answer.",
-      "questionHi": "(a) वह सबसे छोटी संख्या ज्ञात कीजिए जिसे 25, 40 और 60 से भाग देने पर प्रत्येक स्थिति में 7 शेषफल बचे।\n(b) क्या किन्हीं दो संख्याओं का महत्तम समापवर्तक (म.स.) 16 और लघुत्तम समापवर्त्य (ल.स.) 380 हो सकता है? अपने उत्तर की पुष्टि के लिए गणितीय कारण दीजिए।",
-      "answer": "(a) Finding the smallest number leaving remainder 7:\nStep 1: Find the LCM of 25, 40, and 60.\nPrime factorizations:\n25 = 5²\n40 = 2³ × 5\n60 = 2² × 3 × 5\nLCM(25, 40, 60) = 2³ × 3 × 5² = 8 × 3 × 25 = 600.\n\nStep 2: Add the required remainder (7) to the LCM.\nRequired smallest number = LCM + Remainder = 600 + 7 = 607.\n(Verification: 607 ÷ 25 leaves remainder 7; 607 ÷ 40 leaves remainder 7; 607 ÷ 60 leaves remainder 7).\n\n(b) Checking if HCF = 16 and LCM = 380 is possible:\nMathematical Rule: The HCF of two or more numbers must ALWAYS be a factor of their LCM (i.e., LCM must be completely divisible by HCF without any remainder).\nLet us divide 380 by 16:\n380 ÷ 16:\n16 × 23 = 368\nRemainder = 380 - 368 = 12.\nSince 380 is NOT completely divisible by 16 (it leaves a remainder of 12), 16 is not a factor of 380.\n\nConclusion: No, two numbers cannot have 16 as their HCF and 380 as their LCM.",
-      "answerHi": "(a) 7 शेषफल छोड़ने वाली सबसे छोटी संख्या ज्ञात करना:\nचरण 1: 25, 40 और 60 का ल.स. (LCM) ज्ञात कीजिए।\nअभाज्य गुणनखंडन:\n25 = 5²\n40 = 2³ × 5\n60 = 2² × 3 × 5\nल.स.(25, 40, 60) = 2³ × 3 × 5² = 8 × 3 × 25 = 600।\n\nचरण 2: ल.स. में अभीष्ट शेषफल (7) जोड़िए।\nअभीष्ट सबसे छोटी संख्या = ल.स. + शेषफल = 600 + 7 = 607।\n(सत्यापन: 607 ÷ 25 में शेषफल 7; 607 ÷ 40 में शेषफल 7; 607 ÷ 60 में शेषफल 7 बचता है)।\n\n(b) जाँच करना कि क्या म.स. = 16 और ल.स. = 380 संभव है:\nगणितीय नियम: किन्हीं दो या अधिक संख्याओं का महत्तम समापवर्तक (म.स.) सदैव उनके लघुत्तम समापवर्त्य (ल.स.) का एक गुणनखंड होना चाहिए (अर्थात् ल.स., म.स. से पूर्णतः विभाज्य होना चाहिए)।\nआइए 380 को 16 से भाग दें:\n380 ÷ 16:\n16 × 23 = 368\nशेषफल = 380 - 368 = 12।\nचूँकि 380, 16 से पूर्णतः विभाज्य नहीं है (शेषफल 12 बचता है), इसलिए 16, 380 का गुणनखंड नहीं है।\n\nनिष्कर्ष: नहीं, किन्हीं दो संख्याओं का म.स. 16 और ल.स. 380 नहीं हो सकता।",
+      "question": "Find the two smallest positive whole numbers that leave remainder 7 when divided by each of 25, 40 and 60. Explain why no number between your answers works.",
+      "questionHi": "ऐसी दो सबसे छोटी धनात्मक पूर्ण संख्याएँ निकालिए जिन्हें 25, 40 और 60 में से हर एक से भाग देने पर 7 शेष बचे। बताइए कि दोनों उत्तरों के बीच कोई संख्या क्यों नहीं चलेगी।",
+      "answer": "The first is 7 itself, since each quotient is 0 with remainder 7. Subtracting 7 from any answer gives a common multiple. Since 25 = 5 × 5, 40 = 2 × 2 × 2 × 5 and 60 = 2 × 2 × 3 × 5, the smallest positive common multiple is 8 × 3 × 25 = 600. Therefore the next answer is 607. A number in between would need a positive common multiple below 600.",
+      "answerHi": "पहली संख्या स्वयं 7 है क्योंकि हर बार भागफल 0 और शेष 7 है। किसी उत्तर में से 7 घटाने पर उभयनिष्ठ गुणज मिलता है। 25 = 5 × 5, 40 = 2 × 2 × 2 × 5 और 60 = 2 × 2 × 3 × 5 हैं। इसलिए सबसे छोटा धनात्मक उभयनिष्ठ गुणज 8 × 3 × 25 = 600 है। अगला उत्तर 607 है। बीच में किसी उत्तर के लिए 600 से छोटा धनात्मक उभयनिष्ठ गुणज चाहिए, जो संभव नहीं है।",
       "keyPoints": [
-        "Part (a): LCM(25, 40, 60) = 600. / भाग (a): ल.स.(25, 40, 60) = 600।",
-        "Required number = LCM + Remainder = 600 + 7 = 607. / अभीष्ट संख्या = 600 + 7 = 607।",
-        "Part (b): Golden Rule -> HCF MUST divide LCM completely! / भाग (b): सुनहरा नियम -> म.स. सदैव ल.स. को पूर्णतः विभाजित करता है!",
-        "380 is NOT divisible by 16 (Remainder = 12). Hence, not possible! / 380, 16 से विभाज्य नहीं है (शेषफल 12)। अतः यह संभव नहीं है!"
+        "पहला उत्तर (First) 7",
+        "7 घटाएँ (Subtract 7)",
+        "गुणज (Multiple) 600",
+        "अगला उत्तर (Next) 607"
       ]
     }
   ]
