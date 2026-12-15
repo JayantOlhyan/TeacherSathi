@@ -27,28 +27,28 @@
     },
     {
       "id": "2",
-      "question": "Activities that involve processing raw materials and transforming them into finished goods (like manufacturing in large factories) belong to which economic sector?",
+      "question": "Which sector includes manufacturing furniture from timber?",
       "options": [
         {
           "id": "A",
-          "text": "Primary Sector"
+          "text": "Primary sector"
         },
         {
           "id": "B",
-          "text": "Secondary Sector"
+          "text": "Secondary sector"
         },
         {
           "id": "C",
-          "text": "Tertiary Sector"
+          "text": "Tertiary sector"
         },
         {
           "id": "D",
-          "text": "Service Sector"
+          "text": "Service sector"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Secondary activities process raw materials into new goods."
+      "explanation": "A furniture maker processes a material into a new product. Manufacturing is a secondary activity."
     },
     {
       "id": "3",
@@ -177,28 +177,28 @@
     },
     {
       "id": "8",
-      "question": "Which of the following is strictly a Tertiary Sector economic activity?",
+      "question": "Which is a tertiary activity?",
       "options": [
         {
           "id": "A",
-          "text": "Catching fish in the deep ocean"
+          "text": "Catching fish at sea"
         },
         {
           "id": "B",
-          "text": "Weaving raw cotton into fine cloth"
+          "text": "Weaving cotton yarn into cloth"
         },
         {
           "id": "C",
-          "text": "Treating sick patients in a modern hospital (Healthcare)"
+          "text": "Treating patients at a hospital"
         },
         {
           "id": "D",
-          "text": "Raising a herd of cows for fresh milk"
+          "text": "Raising cattle for milk"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Healthcare supplies expertise and care as a service."
+      "explanation": "Healthcare is a service. Fishing and animal rearing are primary activities, while weaving is secondary."
     },
     {
       "id": "9",
@@ -252,28 +252,28 @@
     },
     {
       "id": "11",
-      "question": "How are the three main economic sectors (Primary, Secondary, Tertiary) functionally related to each other in a real-world economy?",
+      "question": "What does a dairy buying milk from farms and using trucks to deliver cheese illustrate?",
       "options": [
         {
           "id": "A",
-          "text": "They operate in total isolation and do not interact at all"
+          "text": "The factory supplies all its own raw materials."
         },
         {
           "id": "B",
-          "text": "They aggressively compete to destroy each other"
+          "text": "Transport is a form of farming."
         },
         {
           "id": "C",
-          "text": "They are highly interdependent; every single sector relies heavily on the output and services of the others to function"
+          "text": "Economic sectors depend on one another."
         },
         {
           "id": "D",
-          "text": "Only the Primary sector actually matters to survival"
+          "text": "Milk processing needs no services."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Producers need inputs and services from other sectors to reach consumers."
+      "explanation": "Farms supply milk, the dairy makes cheese and transport connects the dairy with markets."
     },
     {
       "id": "12",
@@ -302,28 +302,28 @@
     },
     {
       "id": "13",
-      "question": "Why is the Secondary Sector frequently referred to by economists as the \"industrial\" or \"manufacturing\" sector?",
+      "question": "Why is making a chair by hand a secondary activity?",
       "options": [
         {
           "id": "A",
-          "text": "Because it only involves planting trees"
+          "text": "It extracts timber directly from a forest."
         },
         {
           "id": "B",
-          "text": "Because it bridges the critical gap between raw natural materials and consumers by using heavy industries and machinery to process and manufacture finished goods"
+          "text": "It transforms wood into a new product."
         },
         {
           "id": "C",
-          "text": "Because it provides financial services like banking"
+          "text": "It provides a banking service."
         },
         {
           "id": "D",
-          "text": "Because it only operates within mega-cities"
+          "text": "It transports chairs between shops."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Manufacturing converts primary products into goods ready for use or further processing."
+      "explanation": "Changing a material into a product is manufacturing, whether a worker uses hand tools or factory machines."
     },
     {
       "id": "14",
@@ -352,28 +352,28 @@
     },
     {
       "id": "15",
-      "question": "What vital, sustaining role does the Tertiary Sector play for the other two production-based sectors?",
+      "question": "Which service helps both farmers and manufacturers reach customers?",
       "options": [
         {
           "id": "A",
-          "text": "It systematically destroys their products to keep prices high"
+          "text": "Growing wheat"
         },
         {
           "id": "B",
-          "text": "It provides absolutely essential support services like massive transportation networks, fast communication, and global trade to help them physically operate and sell their goods"
+          "text": "Transporting produce and finished goods to markets"
         },
         {
           "id": "C",
-          "text": "It grows the raw materials for them in fields"
+          "text": "Manufacturing machine tools"
         },
         {
           "id": "D",
-          "text": "It physically manufactures heavy machines for them"
+          "text": "Mining iron ore"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Services such as transport and storage connect farms, factories and markets."
+      "explanation": "Transport is a tertiary activity that moves goods from farms and factories to buyers."
     },
     {
       "id": "16",
@@ -477,28 +477,28 @@
     },
     {
       "id": "20",
-      "question": "Why do massive secondary sector factories desperately depend on tertiary communication and banking services?",
+      "question": "How can a bank help a factory buy supplies?",
       "options": [
         {
           "id": "A",
-          "text": "To catch fish in the nearby rivers"
+          "text": "Grow cotton for the factory"
         },
         {
           "id": "B",
-          "text": "To securely process massive financial payments, secure corporate loans, and instantly communicate with global suppliers and buyers"
+          "text": "Arrange payments and provide a loan"
         },
         {
           "id": "C",
-          "text": "To grow crops inside the factory"
+          "text": "Weave the factory’s cloth"
         },
         {
           "id": "D",
-          "text": "To physically mine iron ore"
+          "text": "Extract coal from a mine"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Banking supports payments and record keeping across a network of suppliers."
+      "explanation": "A bank provides financial services. These can help a manufacturer pay suppliers and finance purchases."
     },
     {
       "id": "21",
@@ -627,128 +627,128 @@
     },
     {
       "id": "26",
-      "question": "Why are the specific tertiary sub-sectors of massive transportation and warehousing considered the absolute, crucial 'links' in any global economy?",
+      "question": "How do warehouses and transport support trade?",
       "options": [
         {
           "id": "A",
-          "text": "Because they magically manufacture new goods out of thin air"
+          "text": "Both turn cotton into cloth."
         },
         {
           "id": "B",
-          "text": "Because they physically and logistically connect the isolated primary producers to the secondary factories, and the factories to the final retail consumers, ensuring the delicate supply chain does not break"
+          "text": "Warehouses hold goods until needed and transport moves them to buyers."
         },
         {
           "id": "C",
-          "text": "Because they extract resources from the earth"
+          "text": "Both extract minerals from the ground."
         },
         {
           "id": "D",
-          "text": "Because they operate entirely for free"
+          "text": "Warehouses grow crops and trucks process them."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Transport and communication link producers to suppliers and customers."
+      "explanation": "Storage helps bridge the time between production and sale. Transport links places of production and sale."
     },
     {
       "id": "27",
-      "question": "What does it mean to export garments from India?",
+      "question": "Which example is an export of garments from India?",
       "options": [
         {
           "id": "A",
-          "text": "To sell garments from India to buyers abroad"
+          "text": "Selling shirts made in India to a buyer in Nepal"
         },
         {
           "id": "B",
-          "text": "Cheap goods aggressively bought from another country"
+          "text": "Buying shirts from Nepal for sale in India"
         },
         {
           "id": "C",
-          "text": "Defective goods thrown away into the ocean"
+          "text": "Sending shirts from Delhi to Jaipur"
         },
         {
           "id": "D",
-          "text": "Stolen goods hidden secretly in a warehouse"
+          "text": "Selling shirts to a local shop in Chennai"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The destination across a national border defines the export. The quality and profit can vary."
+      "explanation": "The exported shirts are sold from India to a buyer abroad. Bringing goods into India is an import."
     },
     {
       "id": "28",
-      "question": "The massive, generational shift of a developing country's workforce from basic subsistence farming to factory labor, and eventually to high-tech IT services, represents a macroeconomic transition from:",
+      "question": "In one family, a grandparent grew cotton, a parent worked in a textile mill making cloth and a child grew up to teach at a school. Which sequence describes their activities?",
       "options": [
         {
           "id": "A",
-          "text": "Tertiary to Primary"
+          "text": "Tertiary, secondary, primary"
         },
         {
           "id": "B",
-          "text": "Primary to Secondary to Tertiary"
+          "text": "Primary, secondary, tertiary"
         },
         {
           "id": "C",
-          "text": "Secondary to Tertiary to Primary"
+          "text": "Secondary, tertiary, primary"
         },
         {
           "id": "D",
-          "text": "Primary to Primary"
+          "text": "Primary, tertiary, secondary"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The sequence moves from obtaining natural products to manufacturing and finally providing services."
+      "explanation": "Growing cotton provides raw material, making cloth processes it and teaching provides a service."
     },
     {
       "id": "29",
-      "question": "A skilled mobile phone repair technician provides a diagnostic service. However, the complex microchip spare parts he installs are manufactured goods. This common scenario best illustrates:",
+      "question": "A technician repairs a phone using a replacement part made in a factory. Which sectors provide the repair and the part, respectively?",
       "options": [
         {
           "id": "A",
-          "text": "That the primary sector is utterly useless in the modern world"
+          "text": "Primary and secondary"
         },
         {
           "id": "B",
-          "text": "The incredibly deep, unavoidable interdependence between the secondary sector (manufacturing the parts) and the tertiary sector (providing the repair service)"
+          "text": "Tertiary and secondary"
         },
         {
           "id": "C",
-          "text": "That repairing electronics is actually a primary agricultural activity"
+          "text": "Secondary and primary"
         },
         {
           "id": "D",
-          "text": "That microchips grow organically on trees"
+          "text": "Primary and tertiary"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "A disruption in one sector can interrupt production and delivery in others."
+      "explanation": "Repair is a service. Producing the replacement part is manufacturing."
     },
     {
       "id": "30",
-      "question": "Beyond just moving physical goods, how does the tertiary sector directly and profoundly improve the fundamental quality of life and build 'human capital' within a nation?",
+      "question": "Which pair of tertiary activities directly helps people develop skills and stay healthy?",
       "options": [
         {
           "id": "A",
-          "text": "By aggressively mining more coal"
+          "text": "Mining and forestry"
         },
         {
           "id": "B",
-          "text": "Through vital, life-altering services like advanced education (schools/universities) and expert healthcare (hospitals) which structurally build a highly skilled, intelligent, and healthy population capable of extreme innovation"
+          "text": "Teaching and healthcare"
         },
         {
           "id": "C",
-          "text": "By rapidly cutting down ancient forests"
+          "text": "Weaving and furniture making"
         },
         {
           "id": "D",
-          "text": "By creating massive amounts of industrial pollution"
+          "text": "Fishing and crop farming"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Education develops skills and healthcare supports people's ability to learn and work."
+      "explanation": "Teaching helps people learn and healthcare supports their well-being. Both provide services."
     }
   ]
 }

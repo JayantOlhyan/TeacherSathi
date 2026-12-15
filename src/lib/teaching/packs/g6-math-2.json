@@ -117,11 +117,11 @@
     {
       "id": "A10",
       "marks": 2,
-      "question": "What is the smaller angle between clock hands at 6 o’clock? Explain.",
-      "solution": "One hand points to 12 and the other to 6, so they point in opposite directions. The opening is a straight angle of 180°.",
+      "question": "What angle do the clock hands form at 6 o’clock? Explain why both routes give the same angle.",
+      "solution": "The hands point to 12 and 6, in opposite directions. Each route is half a turn, a straight angle of 180°.",
       "rubric": [
-        "One hand points to 12 and the other to 6, so they point in opposite directions",
-        "The opening is a straight angle of 180°"
+        "The hands point in opposite directions",
+        "Each route is half a turn of 180°"
       ]
     },
     {
@@ -138,7 +138,7 @@
     {
       "id": "B02",
       "marks": 3,
-      "question": "A protractor shows 68° and 112° at the same mark. The angle looks wider than a right angle. Which reading is correct and how can you check?",
+      "question": "A protractor is centred at the vertex with one arm on a zero mark. The other arm passes through the 68° and 112° marks. The angle is wider than a right angle and smaller than a straight angle. Which reading is correct and how can you check?",
       "solution": "The angle is obtuse, so the reading must exceed 90°. The correct reading is 112°. Check that the chosen scale starts at zero along the first arm.",
       "rubric": [
         "The angle is obtuse, so the reading must exceed 90°",

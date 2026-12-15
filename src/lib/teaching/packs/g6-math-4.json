@@ -128,7 +128,7 @@
       "id": "B01",
       "marks": 3,
       "question": "Organise these goals per match into a frequency table and check its total. The data are 2, 1, 0, 2, 3, 1, 2, 0.",
-      "solution": "The categories are 0, 1, 2 and 3 goals. Their frequencies are 2, 2, 3 and 1. The sum 2 + 2 + 3 + 1 = 8 matches the eight matches.",
+      "solution": "Goals per match → number of matches\n0 → 2\n1 → 2\n2 → 3\n3 → 1\nThe total 2 + 2 + 3 + 1 = 8 agrees with the eight matches.",
       "rubric": [
         "Include zero through three",
         "Record four frequencies",
@@ -160,7 +160,7 @@
     {
       "id": "B04",
       "marks": 3,
-      "question": "A club recorded 13 votes for art, 9 for music and an unknown number for drama. Each of 36 members voted once. Find drama votes, rank the clubs by votes and check the total.",
+      "question": "A club recorded 13 votes for art, 9 for music and an unknown number for drama. Each of 36 members voted once. Find drama votes, rank the three activities by votes and check the total.",
       "solution": "Drama received 36 − 13 − 9 = 14 votes. The descending order is drama, art, music. The total is 14 + 13 + 9 = 36.",
       "rubric": [
         "Find 14",
@@ -274,7 +274,7 @@
       "id": "C04",
       "marks": 4,
       "question": "Each of 48 pupils chose one game. Chess received 12 votes, kho-kho 16 and badminton the rest. Find the missing count, then represent all three counts in a pictograph with one star per 4 votes and check the total stars.",
-      "solution": "Badminton received 48 − 12 − 16 = 20. Use a key of one star for 4 votes. The rows need 3, 4 and 5 stars respectively. The 12 stars represent 12 × 4 = 48 votes.",
+      "solution": "Badminton received 48 − 12 − 16 = 20 votes. Each star represents 4 votes.\nChess ★★★\nKho-kho ★★★★\nBadminton ★★★★★\nThe 12 stars represent 12 × 4 = 48 votes.",
       "rubric": [
         "Find 20",
         "Give key",

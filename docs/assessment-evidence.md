@@ -2,7 +2,20 @@
 
 The [item register](assessment-items.csv) covers the 20,212 items published in 368 routes. It separates chapter lookup from academic judgement. See the review notes for [languages](review-languages.md), [mathematics](review-maths.md), and [science and social science](review-sciences.md). Those notes cover successive reviews and their edits can overlap.
 
-Against commit 7e79538 the release changes 363 MCQs, 32 written items and 60 supplemental Q&As. This includes clarity and formatting changes. The IDs and marks stay fixed. The register has 18,874 rows with some word overlap in each field group and 1,338 with a gap in at least one group. These are retrieval statistics. Full independent verification is outstanding across all subjects.
+The earlier release 837d6e8 against 7e79538 changed 363 MCQs, 32 written items and 60 supplemental Q&As. This includes clarity and formatting changes. The IDs and marks stay fixed. That version of the register had 18,874 rows with some word overlap in each field group and 1,338 with a gap in at least one group. These are retrieval statistics. Full independent verification is outstanding across all subjects.
+
+## Direct review after 837d6e8
+
+The [bank register](direct-review.csv) records 2,310 questions in 37 Class 6 chapters. These include 990 quizzes with 3,960 choices, 1,110 written exercises with marking points, and 210 supplemental bilingual questions. Reviewers checked the material against the linked chapters, with repeated written exercises in Social Science checked as template families. This records one subject review per bank. It does not certify that two reviewers independently solved each item or that Hindi equivalents were compared to a separate Hindi edition. Another 17,902 items remain outside this pass.
+
+- [English](direct-g6-english.md) covers chapters 1–16.
+- [Social Science](direct-g6-social.md) covers chapters 1–14.
+- [Mathematics](direct-g6-maths.md) covers chapters 1–4.
+- [Science](direct-g6-science.md) covers chapters 1–3.
+
+Changes from 837d6e8 affect 345 quiz questions, 472 written answers or prompts and 186 supplemental entries, including wording changes. IDs and marks are unchanged. The new item register contains 18,882 overlap signals and 1,330 rows with gaps. These statistics do not change the direct review count.
+
+After regenerating the item register, run `python3 -B scripts/curriculum/check_reviews.py`. It rejects repeated banks and stale fingerprints. Each SHA-256 covers the ordered ID, item hash, official URL and PDF hash, separated by tabs and terminated by a newline for every item. Only enter a new digest after checking the affected material and recording the evidence in the subject notes.
 
 ## Reproducing the item register
 

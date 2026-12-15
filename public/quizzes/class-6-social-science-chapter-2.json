@@ -102,7 +102,7 @@
     },
     {
       "id": "5",
-      "question": "Which ocean is recognized as the largest and deepest on the planet?",
+      "question": "Which ocean covers the greatest area on Earth?",
       "options": [
         {
           "id": "A",
@@ -123,7 +123,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The Pacific covers the greatest area and contains the Mariana Trench."
+      "explanation": "The Pacific stretches between Asia and Australia on one side and the Americas on the other. It has the largest surface area of the five oceans."
     },
     {
       "id": "6",
@@ -202,15 +202,15 @@
     },
     {
       "id": "9",
-      "question": "Which of these marine organisms makes oxygen by photosynthesis in sunlit water?",
+      "question": "Which group includes microscopic organisms that release oxygen as they make food using sunlight in the ocean?",
       "options": [
         {
           "id": "A",
-          "text": "Mangroves"
+          "text": "Dolphins"
         },
         {
           "id": "B",
-          "text": "Seaweeds"
+          "text": "Starfish"
         },
         {
           "id": "C",
@@ -218,12 +218,12 @@
         },
         {
           "id": "D",
-          "text": "Corals"
+          "text": "Penguins"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Tiny marine algae use sunlight to make food and release oxygen in the process."
+      "explanation": "Many microscopic algae carry out photosynthesis and release oxygen. The three animals listed get food by consuming other organisms."
     },
     {
       "id": "10",
@@ -377,32 +377,32 @@
     },
     {
       "id": "16",
-      "question": "Africa is often historically referred to as \"the Cradle of Humankind\" because:",
+      "question": "Why can a shortage of drinking water occur on a planet covered mostly by water?",
       "options": [
         {
           "id": "A",
-          "text": "It is the smallest continent"
+          "text": "All ocean water is fresh."
         },
         {
           "id": "B",
-          "text": "It is believed to be the geographic origin of human life"
+          "text": "Most of the water is salty, and much freshwater is hard to access."
         },
         {
           "id": "C",
-          "text": "It has no deserts"
+          "text": "All freshwater lies in easily accessible lakes."
         },
         {
           "id": "D",
-          "text": "It is completely covered in forests"
+          "text": "Groundwater is the only form of freshwater."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Early human fossils and other evidence trace human origins to Africa."
+      "explanation": "Most water is in the oceans. Only a small portion is fresh, and some of that is frozen in glaciers or stored underground."
     },
     {
       "id": "17",
-      "question": "The Mariana Trench, representing the deepest known point on Earth, is located within which ocean?",
+      "question": "Which ocean lies between the Americas on one side and Europe and Africa on the other?",
       "options": [
         {
           "id": "A",
@@ -410,11 +410,11 @@
         },
         {
           "id": "B",
-          "text": "Atlantic Ocean"
+          "text": "Arctic Ocean"
         },
         {
           "id": "C",
-          "text": "Pacific Ocean"
+          "text": "Atlantic Ocean"
         },
         {
           "id": "D",
@@ -423,7 +423,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Challenger Deep lies within this trench in the western Pacific."
+      "explanation": "On the world map, the Atlantic meets the east coasts of North and South America and the west coasts of Europe and Africa."
     },
     {
       "id": "18",
@@ -452,7 +452,7 @@
     },
     {
       "id": "19",
-      "question": "Which continent is the smallest by land area and is often referred to as Oceania when grouped with surrounding islands?",
+      "question": "In the seven-continent model used in the chapter, which continent has the smallest land area?",
       "options": [
         {
           "id": "A",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "D",
-      "explanation": "Australia is the smallest continent in the seven-continent model. Oceania includes surrounding island regions."
+      "explanation": "The size diagram in the chapter assigns Australia fewer squares than any of the other six continents."
     },
     {
       "id": "20",
@@ -502,28 +502,28 @@
     },
     {
       "id": "21",
-      "question": "What is the profound environmental consequence of the unequal distribution of land and water between the Northern and Southern Hemispheres?",
+      "question": "Compare the two hemispheres divided by the Equator. Which statement describes their water cover?",
       "options": [
         {
           "id": "A",
-          "text": "It has no measurable effect"
+          "text": "Both hemispheres contain exactly the same area of ocean."
         },
         {
           "id": "B",
-          "text": "It significantly dictates global climate patterns, biodiversity distribution, and the historical emergence of human civilisation"
+          "text": "A greater fraction of the Southern Hemisphere is water."
         },
         {
           "id": "C",
-          "text": "It causes the Earth's rotation to completely stop"
+          "text": "Most of the Southern Hemisphere is land."
         },
         {
           "id": "D",
-          "text": "It turns the entire Southern Hemisphere into a desert"
+          "text": "The Northern Hemisphere has no large oceans."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Water heats and cools more slowly than land, moderating temperatures in ocean-dominated regions."
+      "explanation": "Each hemisphere has the same total surface area. The map shows a larger share of ocean south of the Equator, particularly around Antarctica."
     },
     {
       "id": "22",
@@ -577,32 +577,32 @@
     },
     {
       "id": "24",
-      "question": "How do the world's oceans act as a critical regulatory mechanism for the Earth's global climate?",
+      "question": "How do oceans help supply water for rainfall on land?",
       "options": [
         {
           "id": "A",
-          "text": "They generate high-altitude winds"
+          "text": "Winds carry whole ocean currents inland."
         },
         {
           "id": "B",
-          "text": "They freeze completely to cool the planet during summer"
+          "text": "Salt evaporates and turns into fresh water."
         },
         {
           "id": "C",
-          "text": "They absorb massive amounts of solar heat and distribute it globally via interconnected currents"
+          "text": "Water evaporates from the sea and winds carry water vapour towards land."
         },
         {
           "id": "D",
-          "text": "They reflect all incoming solar radiation back into space"
+          "text": "All the rain on land comes from melting glaciers."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Ocean water stores heat and currents move it between warmer and cooler regions."
+      "explanation": "Water evaporates from the ocean. Moist air can move inland and cool, allowing water vapour to condense into droplets that can fall as rain."
     },
     {
       "id": "25",
-      "question": "The geographical term 'Eurasia' is utilized to conceptually combine which two distinct landmasses?",
+      "question": "Which two continents form the continuous landmass called Eurasia?",
       "options": [
         {
           "id": "A",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Europe and Asia share a continuous landmass whose division is partly conventional."
+      "explanation": "Europe and Asia share a land boundary. Some conventions count the combined landmass as one continent."
     },
     {
       "id": "26",
@@ -652,32 +652,32 @@
     },
     {
       "id": "27",
-      "question": "The Mid-Atlantic Ridge, a massive underwater mountain range, is a defining geological feature of which water body?",
+      "question": "Why can a tsunami warning system benefit countries far from the site of an undersea earthquake?",
       "options": [
         {
           "id": "A",
-          "text": "Pacific Ocean"
+          "text": "The earthquake must move from one coast to another."
         },
         {
           "id": "B",
-          "text": "Atlantic Ocean"
+          "text": "Tsunami waves can travel across an ocean to distant coasts."
         },
         {
           "id": "C",
-          "text": "Indian Ocean"
+          "text": "Every earthquake causes a tsunami of the same height."
         },
         {
           "id": "D",
-          "text": "Arctic Ocean"
+          "text": "Waves stop when they cross a boundary on a map."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "This underwater ridge runs along much of the Atlantic seafloor."
+      "explanation": "An earthquake that suddenly displaces seawater can generate waves that travel far from the source. Early detection can give distant coastal communities time to respond."
     },
     {
       "id": "28",
-      "question": "Which continent is geographically dominated by the vast Sahara Desert and the extensive Nile River system?",
+      "question": "On a world map, which continent has the Atlantic to its west and the Indian Ocean to its east?",
       "options": [
         {
           "id": "A",
@@ -693,16 +693,16 @@
         },
         {
           "id": "D",
-          "text": "North America"
+          "text": "Australia"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The Sahara covers much of northern Africa and the Nile flows through northeastern Africa."
+      "explanation": "The western coast of Africa faces the Atlantic. Its eastern coast faces the Indian Ocean."
     },
     {
       "id": "29",
-      "question": "Since 1981, India has maintained a dedicated scientific presence in extreme climatic conditions by sending expeditions to which continent?",
+      "question": "Which continent has India explored through its Antarctic programme since 1981?",
       "options": [
         {
           "id": "A",
@@ -723,15 +723,15 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "India began its Antarctic expeditions in 1981 to study the polar environment."
+      "explanation": "India began sending scientific expeditions to Antarctica in 1981. Researchers study its very cold environment."
     },
     {
       "id": "30",
-      "question": "The Amazon Rainforest, renowned for its immense biodiversity, and the Andes Mountains are major physical features of which continent?",
+      "question": "Which continent lies south of North America and has coastlines on both the Pacific and Atlantic oceans?",
       "options": [
         {
           "id": "A",
-          "text": "Africa"
+          "text": "Europe"
         },
         {
           "id": "B",
@@ -739,7 +739,7 @@
         },
         {
           "id": "C",
-          "text": "North America"
+          "text": "Australia"
         },
         {
           "id": "D",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "D",
-      "explanation": "The Andes run along the western side of South America and the Amazon basin lies mainly to their east."
+      "explanation": "The Pacific borders South America on the west and the Atlantic on the east. The two Americas are joined by a narrow strip of land."
     }
   ]
 }

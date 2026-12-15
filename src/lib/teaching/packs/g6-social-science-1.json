@@ -9,20 +9,20 @@
     "objective": "Use examples to distinguish “map scale” from “direction” and explain “standard time”.",
     "revision": [
       "Map scale. A ratio linking map distance to actual distance.",
-      "Direction. A way to describe position relative to a reference point.",
+      "Direction. The way one faces or travels from a starting point, such as north or east.",
       "Latitude. Angular distance north or south of the Equator.",
       "Longitude. Angular position east or west of the prime meridian."
     ],
-    "misconception": "Do not label this case “direction”. On a map where 1 cm represents 2 km, a route measures 4 cm. The stronger match is “map scale”. The route represents 8 km on the ground.",
+    "misconception": "Do not label this case “direction”. On a map where 1 cm represents 2 km, a route measures 4 cm. The stronger match is “map scale”. Multiplying 4 by 2 gives a ground distance of 8 km.",
     "activity": "Give partners two cases without labels. A town lies at 20° N. Two towns on the Equator are at 10° E and 25° E. One pupil chooses between “latitude” and “longitude” for each. The other explains the decisive clue. Now swap cases and invent a new example.",
     "example": "On a map where 1 cm represents 2 km, a route measures 4 cm. Which idea does this illustrate, and what can we learn from it?",
     "steps": [
       "map scale.",
       "A ratio linking map distance to actual distance.",
-      "The route represents 8 km on the ground."
+      "Multiplying 4 by 2 gives a ground distance of 8 km."
     ],
     "exit": "India uses a standard meridian of 82°30′ E. Name the idea and explain its significance.",
-    "answer": "standard time. Indian Standard Time is five and a half hours ahead of UTC."
+    "answer": "standard time. At four minutes per degree, 82.5° east gives 330 minutes, so Indian Standard Time is 5 hours 30 minutes ahead of GMT."
   },
   "questions": [
     {
@@ -59,9 +59,9 @@
       "id": "A03",
       "marks": 2,
       "question": "What does “direction” mean in this chapter? Give an example.",
-      "solution": "A way to describe position relative to a reference point. A pupil faces north and turns right through a quarter circle.",
+      "solution": "The way one faces or travels from a starting point, such as north or east. A pupil faces north and turns right through a quarter circle.",
       "rubric": [
-        "A way to describe position relative to a reference point.",
+        "The way one faces or travels from a starting point, such as north or east.",
         "A pupil faces north and turns right through a quarter circle."
       ]
     },
@@ -69,20 +69,20 @@
       "id": "A08",
       "marks": 2,
       "question": "Two towns on the Equator are at 10° E and 25° E. Identify the relevant idea and explain what follows from this example.",
-      "solution": "longitude. Their difference in longitude is 15°.",
+      "solution": "longitude. Both towns are east of Greenwich, so their longitudes differ by 25° − 10° = 15°.",
       "rubric": [
         "longitude.",
-        "Their difference in longitude is 15°."
+        "Both towns are east of Greenwich, so their longitudes differ by 25° − 10° = 15°."
       ]
     },
     {
       "id": "A02",
       "marks": 2,
       "question": "On a map where 1 cm represents 2 km, a route measures 4 cm. Identify the relevant idea and explain what follows from this example.",
-      "solution": "map scale. The route represents 8 km on the ground.",
+      "solution": "map scale. Multiplying 4 by 2 gives a ground distance of 8 km.",
       "rubric": [
         "map scale.",
-        "The route represents 8 km on the ground."
+        "Multiplying 4 by 2 gives a ground distance of 8 km."
       ]
     },
     {
@@ -99,10 +99,10 @@
       "id": "A10",
       "marks": 2,
       "question": "India uses a standard meridian of 82°30′ E. Identify the relevant idea and explain what follows from this example.",
-      "solution": "standard time. Indian Standard Time is five and a half hours ahead of UTC.",
+      "solution": "standard time. At four minutes per degree, 82.5° east gives 330 minutes, so Indian Standard Time is 5 hours 30 minutes ahead of GMT.",
       "rubric": [
         "standard time.",
-        "Indian Standard Time is five and a half hours ahead of UTC."
+        "At four minutes per degree, 82.5° east gives 330 minutes, so Indian Standard Time is 5 hours 30 minutes ahead of GMT."
       ]
     },
     {
@@ -129,9 +129,9 @@
       "id": "B03",
       "marks": 3,
       "question": "Use an example to explain “direction”. Give its meaning, your example and one implication.",
-      "solution": "A way to describe position relative to a reference point. A pupil faces north and turns right through a quarter circle. The pupil now faces east.",
+      "solution": "The way one faces or travels from a starting point, such as north or east. A pupil faces north and turns right through a quarter circle. The pupil now faces east.",
       "rubric": [
-        "A way to describe position relative to a reference point.",
+        "The way one faces or travels from a starting point, such as north or east.",
         "A pupil faces north and turns right through a quarter circle.",
         "The pupil now faces east."
       ]
@@ -140,17 +140,17 @@
       "id": "B07",
       "marks": 3,
       "question": "Use an example to explain “longitude”. Give its meaning, your example and one implication.",
-      "solution": "Angular position east or west of the prime meridian. Two towns on the Equator are at 10° E and 25° E. Their difference in longitude is 15°.",
+      "solution": "Angular position east or west of the prime meridian. Two towns on the Equator are at 10° E and 25° E. Both towns are east of Greenwich, so their longitudes differ by 25° − 10° = 15°.",
       "rubric": [
         "Angular position east or west of the prime meridian.",
         "Two towns on the Equator are at 10° E and 25° E.",
-        "Their difference in longitude is 15°."
+        "Both towns are east of Greenwich, so their longitudes differ by 25° − 10° = 15°."
       ]
     },
     {
       "id": "B10",
       "marks": 3,
-      "question": "A student writes “Indian Standard Time is five and a half hours ahead of UTC.” Give the concept, explain it and supply a concrete case supporting this conclusion.",
+      "question": "A student writes “At four minutes per degree, 82.5° east gives 330 minutes, so Indian Standard Time is 5 hours 30 minutes ahead of GMT.” Give the concept, explain it and supply a concrete case supporting this conclusion.",
       "solution": "standard time. A common clock time adopted across a region. India uses a standard meridian of 82°30′ E.",
       "rubric": [
         "standard time.",
@@ -173,17 +173,17 @@
       "id": "B09",
       "marks": 3,
       "question": "Use an example to explain “standard time”. Give its meaning, your example and one implication.",
-      "solution": "A common clock time adopted across a region. India uses a standard meridian of 82°30′ E. Indian Standard Time is five and a half hours ahead of UTC.",
+      "solution": "A common clock time adopted across a region. India uses a standard meridian of 82°30′ E. At four minutes per degree, 82.5° east gives 330 minutes, so Indian Standard Time is 5 hours 30 minutes ahead of GMT.",
       "rubric": [
         "A common clock time adopted across a region.",
         "India uses a standard meridian of 82°30′ E.",
-        "Indian Standard Time is five and a half hours ahead of UTC."
+        "At four minutes per degree, 82.5° east gives 330 minutes, so Indian Standard Time is 5 hours 30 minutes ahead of GMT."
       ]
     },
     {
       "id": "B02",
       "marks": 3,
-      "question": "A student writes “The route represents 8 km on the ground.” Give the concept, explain it and supply a concrete case supporting this conclusion.",
+      "question": "A student writes “Multiplying 4 by 2 gives a ground distance of 8 km.” Give the concept, explain it and supply a concrete case supporting this conclusion.",
       "solution": "map scale. A ratio linking map distance to actual distance. On a map where 1 cm represents 2 km, a route measures 4 cm.",
       "rubric": [
         "map scale.",
@@ -195,11 +195,11 @@
       "id": "B01",
       "marks": 3,
       "question": "Use an example to explain “map scale”. Give its meaning, your example and one implication.",
-      "solution": "A ratio linking map distance to actual distance. On a map where 1 cm represents 2 km, a route measures 4 cm. The route represents 8 km on the ground.",
+      "solution": "A ratio linking map distance to actual distance. On a map where 1 cm represents 2 km, a route measures 4 cm. Multiplying 4 by 2 gives a ground distance of 8 km.",
       "rubric": [
         "A ratio linking map distance to actual distance.",
         "On a map where 1 cm represents 2 km, a route measures 4 cm.",
-        "The route represents 8 km on the ground."
+        "Multiplying 4 by 2 gives a ground distance of 8 km."
       ]
     },
     {
@@ -239,12 +239,12 @@
       "id": "C04",
       "marks": 4,
       "question": "A pupil faces north and turns right through a quarter circle. Two towns on the Equator are at 10° E and 25° E. Identify the main idea in each situation and explain one conclusion supported by each.",
-      "solution": "direction. The pupil now faces east. longitude. Their difference in longitude is 15°.",
+      "solution": "direction. The pupil now faces east. longitude. Both towns are east of Greenwich, so their longitudes differ by 25° − 10° = 15°.",
       "rubric": [
         "direction.",
         "The pupil now faces east.",
         "longitude.",
-        "Their difference in longitude is 15°."
+        "Both towns are east of Greenwich, so their longitudes differ by 25° − 10° = 15°."
       ]
     },
     {
@@ -274,58 +274,58 @@
     {
       "id": "C06",
       "marks": 4,
-      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) The town is in the Northern Hemisphere. (ii) Indian Standard Time is five and a half hours ahead of UTC.",
-      "solution": "A town lies at 20° N. latitude. India uses a standard meridian of 82°30′ E. standard time.",
+      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) The town is in the Northern Hemisphere. (ii) At four minutes per degree, 82.5° east gives 330 minutes, so Indian Standard Time is 5 hours 30 minutes ahead of GMT.",
+      "solution": "A town lies at 20° N. This illustrates latitude, meaning angular distance north or south of the Equator. India uses a standard meridian of 82°30′ E. This illustrates standard time, meaning a common clock time adopted across a region.",
       "rubric": [
         "A town lies at 20° N.",
-        "latitude.",
+        "This illustrates latitude, meaning angular distance north or south of the Equator.",
         "India uses a standard meridian of 82°30′ E.",
-        "standard time."
+        "This illustrates standard time, meaning a common clock time adopted across a region."
       ]
     },
     {
       "id": "C01",
       "marks": 4,
       "question": "Distinguish “map scale” from “direction”. Explain each through a concrete example.",
-      "solution": "A ratio linking map distance to actual distance. On a map where 1 cm represents 2 km, a route measures 4 cm. A way to describe position relative to a reference point. A pupil faces north and turns right through a quarter circle.",
+      "solution": "A ratio linking map distance to actual distance. On a map where 1 cm represents 2 km, a route measures 4 cm. The way one faces or travels from a starting point, such as north or east. A pupil faces north and turns right through a quarter circle.",
       "rubric": [
         "A ratio linking map distance to actual distance.",
         "On a map where 1 cm represents 2 km, a route measures 4 cm.",
-        "A way to describe position relative to a reference point.",
+        "The way one faces or travels from a starting point, such as north or east.",
         "A pupil faces north and turns right through a quarter circle."
       ]
     },
     {
       "id": "C10",
       "marks": 4,
-      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) Indian Standard Time is five and a half hours ahead of UTC. (ii) The pupil now faces east.",
-      "solution": "India uses a standard meridian of 82°30′ E. standard time. A pupil faces north and turns right through a quarter circle. direction.",
+      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) At four minutes per degree, 82.5° east gives 330 minutes, so Indian Standard Time is 5 hours 30 minutes ahead of GMT. (ii) The pupil now faces east.",
+      "solution": "India uses a standard meridian of 82°30′ E. This illustrates standard time, meaning a common clock time adopted across a region. A pupil faces north and turns right through a quarter circle. This illustrates direction, meaning the way one faces or travels from a starting point, such as north or east.",
       "rubric": [
         "India uses a standard meridian of 82°30′ E.",
-        "standard time.",
+        "This illustrates standard time, meaning a common clock time adopted across a region.",
         "A pupil faces north and turns right through a quarter circle.",
-        "direction."
+        "This illustrates direction, meaning the way one faces or travels from a starting point, such as north or east."
       ]
     },
     {
       "id": "C08",
       "marks": 4,
       "question": "Two towns on the Equator are at 10° E and 25° E. On a map where 1 cm represents 2 km, a route measures 4 cm. Identify the main idea in each situation and explain one conclusion supported by each.",
-      "solution": "longitude. Their difference in longitude is 15°. map scale. The route represents 8 km on the ground.",
+      "solution": "longitude. Both towns are east of Greenwich, so their longitudes differ by 25° − 10° = 15°. map scale. Multiplying 4 by 2 gives a ground distance of 8 km.",
       "rubric": [
         "longitude.",
-        "Their difference in longitude is 15°.",
+        "Both towns are east of Greenwich, so their longitudes differ by 25° − 10° = 15°.",
         "map scale.",
-        "The route represents 8 km on the ground."
+        "Multiplying 4 by 2 gives a ground distance of 8 km."
       ]
     },
     {
       "id": "C03",
       "marks": 4,
       "question": "Distinguish “direction” from “latitude”. Explain each through a concrete example.",
-      "solution": "A way to describe position relative to a reference point. A pupil faces north and turns right through a quarter circle. Angular distance north or south of the Equator. A town lies at 20° N.",
+      "solution": "The way one faces or travels from a starting point, such as north or east. A pupil faces north and turns right through a quarter circle. Angular distance north or south of the Equator. A town lies at 20° N.",
       "rubric": [
-        "A way to describe position relative to a reference point.",
+        "The way one faces or travels from a starting point, such as north or east.",
         "A pupil faces north and turns right through a quarter circle.",
         "Angular distance north or south of the Equator.",
         "A town lies at 20° N."
@@ -346,13 +346,13 @@
     {
       "id": "C02",
       "marks": 4,
-      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) The route represents 8 km on the ground. (ii) The town is in the Northern Hemisphere.",
-      "solution": "On a map where 1 cm represents 2 km, a route measures 4 cm. map scale. A town lies at 20° N. latitude.",
+      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) Multiplying 4 by 2 gives a ground distance of 8 km. (ii) The town is in the Northern Hemisphere.",
+      "solution": "On a map where 1 cm represents 2 km, a route measures 4 cm. This illustrates map scale, meaning a ratio linking map distance to actual distance. A town lies at 20° N. This illustrates latitude, meaning angular distance north or south of the Equator.",
       "rubric": [
         "On a map where 1 cm represents 2 km, a route measures 4 cm.",
-        "map scale.",
+        "This illustrates map scale, meaning a ratio linking map distance to actual distance.",
         "A town lies at 20° N.",
-        "latitude."
+        "This illustrates latitude, meaning angular distance north or south of the Equator."
       ]
     }
   ]

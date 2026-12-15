@@ -27,28 +27,28 @@
     },
     {
       "id": "2",
-      "question": "What are the imaginary horizontal lines drawn on the globe called?",
+      "question": "What do we call the imaginary circles on a globe that run parallel to the Equator?",
       "options": [
         {
           "id": "A",
-          "text": "Longitudes"
+          "text": "Meridians of longitude"
         },
         {
           "id": "B",
-          "text": "Latitudes"
+          "text": "Parallels of latitude"
         },
         {
           "id": "C",
-          "text": "Meridians"
+          "text": "Time zones"
         },
         {
           "id": "D",
-          "text": "Time Zones"
+          "text": "Poles"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Parallels circle the globe at fixed angular distances north or south of the Equator."
+      "explanation": "Each circle links places at the same latitude. Whether it looks horizontal depends on how the globe is held."
     },
     {
       "id": "3",
@@ -252,28 +252,28 @@
     },
     {
       "id": "11",
-      "question": "If a traveler moves from the Prime Meridian towards the East, what happens to their local time?",
+      "question": "Two towns are on the Equator at 0° and 15° E. When it is noon at 0°, what is the local solar time at 15° E?",
       "options": [
         {
           "id": "A",
-          "text": "It becomes ahead of the Prime Meridian time"
+          "text": "1 pm"
         },
         {
           "id": "B",
-          "text": "It becomes behind the Prime Meridian time"
+          "text": "11 am"
         },
         {
           "id": "C",
-          "text": "It remains exactly the same"
+          "text": "Noon"
         },
         {
           "id": "D",
-          "text": "Time completely stops"
+          "text": "3 pm"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "Places farther east face the Sun earlier in Earth's daily rotation."
+      "explanation": "Local solar time advances by four minutes per degree to the east. The difference is 15 × 4 = 60 minutes. Official clocks may use a common standard time."
     },
     {
       "id": "12",
@@ -302,7 +302,7 @@
     },
     {
       "id": "13",
-      "question": "By how many minutes does the local time change for every 1° of longitude?",
+      "question": "Using the 24-hour model of Earth’s rotation, how much does local solar time change for each degree of longitude?",
       "options": [
         {
           "id": "A",
@@ -323,7 +323,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Dividing 1,440 minutes by 360 degrees gives four minutes per degree."
+      "explanation": "A day has 24 × 60 = 1,440 minutes. Dividing by 360° gives four minutes per degree."
     },
     {
       "id": "14",
@@ -502,53 +502,53 @@
     },
     {
       "id": "21",
-      "question": "If a nation is geographically vast and spans across 45 degrees of longitude, what is the most scientifically sound approach for its timekeeping?",
+      "question": "A country spans 45° of longitude. Why might it choose several standard time zones?",
       "options": [
         {
           "id": "A",
-          "text": "It must strictly use the time of London"
+          "text": "Its north and south poles have different longitudes."
         },
         {
           "id": "B",
-          "text": "It may need to establish multiple time zones to align local time with solar time"
+          "text": "Solar time differs by about three hours between its eastern and western ends."
         },
         {
           "id": "C",
-          "text": "It should ignore standard time altogether"
+          "text": "Each degree of longitude creates a full hour of time difference."
         },
         {
           "id": "D",
-          "text": "It should follow the lunar cycle"
+          "text": "Its cities must all observe noon at the same instant."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "A span of 45° gives three hours of solar time difference, which can justify multiple zones."
+      "explanation": "At four minutes per degree, 45° corresponds to 180 minutes. Several zones can keep clock times closer to local solar times. The country decides how many to adopt."
     },
     {
       "id": "22",
-      "question": "How does the Earth's rotation influence the global perception of sunrise?",
+      "question": "Two places on the Equator are 15° apart in longitude, with clear, level horizons. Why does the eastern place see sunrise first?",
       "options": [
         {
           "id": "A",
-          "text": "Because the Earth rotates from West to East, places situated to the East experience sunrise earlier than places to the West"
+          "text": "Earth rotates from west to east."
         },
         {
           "id": "B",
-          "text": "Places in the West experience sunrise first"
+          "text": "Earth rotates from east to west."
         },
         {
           "id": "C",
-          "text": "The entire Earth experiences sunrise at the exact same moment"
+          "text": "The Sun moves around Earth once a day."
         },
         {
           "id": "D",
-          "text": "Sunrise is determined by the phases of the moon"
+          "text": "The eastern place is closer to the North Pole."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Earth turns eastward, bringing eastern places into sunlight earlier at a given latitude."
+      "explanation": "As Earth turns eastward, the eastern place faces the Sun first. Comparing places at the same latitude avoids differences caused by latitude."
     },
     {
       "id": "23",
@@ -577,7 +577,7 @@
     },
     {
       "id": "24",
-      "question": "A student observes that the time is 12:04 pm at 1° East longitude. What is the exact time at 1° West longitude if both are calculated relative to 12:00 noon at the Prime Meridian?",
+      "question": "At noon on the Prime Meridian, the local solar time at 1° E is 12:04 pm. What is the local solar time at 1° W?",
       "options": [
         {
           "id": "A",
@@ -598,32 +598,32 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "One degree west is four minutes before noon at Greenwich, so the time is 11:56 am."
+      "explanation": "The western location is one degree west of Greenwich, so subtract four minutes from noon. It is two degrees, or eight minutes, behind the eastern location."
     },
     {
       "id": "25",
-      "question": "Why are conventional symbols critically referred to as the \"universal language\" of maps?",
+      "question": "How can shared map symbols help readers who speak different languages?",
       "options": [
         {
           "id": "A",
-          "text": "Because they use English letters exclusively"
+          "text": "Every map uses identical signs without exception."
         },
         {
           "id": "B",
-          "text": "Because they transcend language barriers, enabling users of diverse linguistic backgrounds to understand spatial data seamlessly"
+          "text": "Readers can recognise features using signs explained in a map key."
         },
         {
           "id": "C",
-          "text": "Because they were designed for space exploration"
+          "text": "A symbol tells the reader every place name."
         },
         {
           "id": "D",
-          "text": "Because they are only understood by cartographers"
+          "text": "Symbols remove the need to show distances."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Shared signs reduce dependence on written labels, though readers should still check the legend."
+      "explanation": "A familiar sign can convey information without a long label. Maps can use different conventions, so the reader should consult the key."
     },
     {
       "id": "26",
@@ -677,28 +677,28 @@
     },
     {
       "id": "28",
-      "question": "Without a scale or another distance reference, what cannot be calculated from a map measurement alone?",
+      "question": "On an unscaled map, a student measures 6 cm between two towns. Without another distance reference, which fact cannot be determined?",
       "options": [
         {
           "id": "A",
-          "text": "The corresponding ground distance"
+          "text": "The distance in kilometres represented by the line"
         },
         {
           "id": "B",
-          "text": "The map would automatically morph into a globe"
+          "text": "The length on the paper in millimetres"
         },
         {
           "id": "C",
-          "text": "All conventional symbols would disappear"
+          "text": "The number of towns named in the question"
         },
         {
           "id": "D",
-          "text": "The cardinal directions would reverse"
+          "text": "Whether the measured line is longer than 5 cm"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "A ruler gives the length on paper. A conversion factor is needed to find the actual distance."
+      "explanation": "Six centimetres equals 60 mm on the paper. Converting this measurement to a ground distance requires a scale or a known reference distance."
     },
     {
       "id": "29",

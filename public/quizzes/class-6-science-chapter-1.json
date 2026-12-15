@@ -9,28 +9,28 @@
   "questions": [
     {
       "id": "1",
-      "question": "What often motivates people to begin a scientific investigation?",
+      "question": "What do we call the desire to find out how or why something happens?",
       "options": [
         {
           "id": "A",
-          "text": "Reading textbooks"
+          "text": "A measurement"
         },
         {
           "id": "B",
-          "text": "Human curiosity"
+          "text": "Curiosity"
         },
         {
           "id": "C",
-          "text": "Sleeping"
+          "text": "A result"
         },
         {
           "id": "D",
-          "text": "Writing poetry"
+          "text": "A prediction"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Curiosity makes us ask why something happens and look for evidence to explain it."
+      "explanation": "Curiosity encourages us to ask questions and look for evidence."
     },
     {
       "id": "2",
@@ -155,7 +155,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Cells release usable energy from food during respiration. Green plants make their own food."
+      "explanation": "Food supplies energy for activities such as walking and provides materials for growth."
     },
     {
       "id": "7",
@@ -184,28 +184,28 @@
     },
     {
       "id": "8",
-      "question": "Which step can start an investigation by drawing attention to something unusual?",
+      "question": "A student notices that one flower opens earlier than another. What has the student just done?",
       "options": [
         {
           "id": "A",
-          "text": "Making an observation"
+          "text": "Made an observation"
         },
         {
           "id": "B",
-          "text": "Doing an experiment"
+          "text": "Designed an experiment"
         },
         {
           "id": "C",
-          "text": "Drawing a conclusion"
+          "text": "Proved an explanation"
         },
         {
           "id": "D",
-          "text": "Writing a book"
+          "text": "Changed the growing conditions"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "Noticing a pattern or an unexpected event often leads to a question that can be investigated."
+      "explanation": "Noticing a difference in opening times is an observation. It can lead to a question about why the times differ."
     },
     {
       "id": "9",
@@ -234,53 +234,53 @@
     },
     {
       "id": "10",
-      "question": "What name is given to a proposed explanation that can be tested?",
+      "question": "A bicycle tyre is flat. Which statement suggests a possible cause that can be checked?",
       "options": [
         {
           "id": "A",
-          "text": "Observation"
+          "text": "The tyre looks flat."
         },
         {
           "id": "B",
-          "text": "Hypothesis"
+          "text": "Air may have escaped through a small hole."
         },
         {
           "id": "C",
-          "text": "Question"
+          "text": "Why is the tyre flat?"
         },
         {
           "id": "D",
-          "text": "Conclusion"
+          "text": "The bicycle is blue."
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "A hypothesis is a possible explanation that can be checked against observations or experiments."
+      "explanation": "A hole is a possible explanation. Looking for a leak can help test it."
     },
     {
       "id": "11",
-      "question": "After noticing a puddle shrink, which step would help you decide what to investigate?",
+      "question": "A puddle is smaller this afternoon than it was this morning. Which question could you investigate by measuring puddles over time?",
       "options": [
         {
           "id": "A",
-          "text": "Testing it"
+          "text": "What is the prettiest shape for a puddle?"
         },
         {
           "id": "B",
-          "text": "Formulating a question"
+          "text": "Do puddles in the shade last longer than puddles in the sun?"
         },
         {
           "id": "C",
-          "text": "Telling a friend"
+          "text": "Which puddle would be most fun to jump in?"
         },
         {
           "id": "D",
-          "text": "Making a graph"
+          "text": "What name should we give this puddle?"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Turning an observation into a question helps decide which evidence to collect."
+      "explanation": "Measuring the time taken for similar puddles to disappear can help answer the question."
     },
     {
       "id": "12",
@@ -367,7 +367,7 @@
         },
         {
           "id": "B",
-          "text": "To ensure fair testing by keeping certain things constant"
+          "text": "To see more clearly what difference the factor being tested makes"
         },
         {
           "id": "C",
@@ -384,7 +384,7 @@
     },
     {
       "id": "16",
-      "question": "Which of these is a plant-based food source?",
+      "question": "Which food consists of edible seeds obtained directly from plants?",
       "options": [
         {
           "id": "A",
@@ -434,28 +434,28 @@
     },
     {
       "id": "18",
-      "question": "You notice a wet floor. What kind of statement is “someone probably spilled water”?",
+      "question": "A student notices a wet floor and suggests that someone spilled water. What does the suggestion represent?",
       "options": [
         {
           "id": "A",
-          "text": "Observation"
+          "text": "A direct measurement of the water"
         },
         {
           "id": "B",
-          "text": "Inference"
+          "text": "A possible explanation to check"
         },
         {
           "id": "C",
-          "text": "Measurement"
+          "text": "An observation of someone spilling water"
         },
         {
           "id": "D",
-          "text": "Experimentation"
+          "text": "A result that rules out every other cause"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The wet floor is the observation. Suggesting a spill as the cause is an interpretation of that evidence."
+      "explanation": "The student sees the wet floor. A spill is one possible cause, but water could also have come from a leak."
     },
     {
       "id": "19",
@@ -559,28 +559,28 @@
     },
     {
       "id": "23",
-      "question": "Which statement best differentiates an observation from an inference?",
+      "question": "Which pair gives an observation followed by a possible explanation?",
       "options": [
         {
           "id": "A",
-          "text": "Both are the same"
+          "text": "It may have rained. The school gate is wet."
         },
         {
           "id": "B",
-          "text": "An observation records what is noticed, while an inference interprets the evidence"
+          "text": "The school gate is wet. It may have rained."
         },
         {
           "id": "C",
-          "text": "Inference comes first"
+          "text": "The gate is wet. The path is wet."
         },
         {
           "id": "D",
-          "text": "Observation uses memories"
+          "text": "It may have rained. Someone may have washed the gate."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Seeing a puddle is an observation. Saying that it probably rained is an inference based on that observation."
+      "explanation": "Wetness can be seen. Rain is a possible cause that can be checked against other evidence."
     },
     {
       "id": "24",
@@ -609,7 +609,7 @@
     },
     {
       "id": "25",
-      "question": "In an experiment testing how sunlight affects plant growth, what is the 'independent variable'?",
+      "question": "A class wants to find out whether the amount of sunlight affects plant growth. What should the class deliberately vary between the groups?",
       "options": [
         {
           "id": "A",
@@ -630,7 +630,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The independent variable is the factor deliberately changed. Here that is the amount of sunlight."
+      "explanation": "Vary the sunlight and keep the soil, water and type of plant alike. Measure growth over the same period."
     },
     {
       "id": "26",
@@ -655,7 +655,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "A scientific hypothesis must allow evidence to support or challenge it. Testability alone does not show that it is true."
+      "explanation": "Observations or experiments can support an explanation or show that it needs revision."
     },
     {
       "id": "27",
@@ -684,7 +684,7 @@
     },
     {
       "id": "28",
-      "question": "Repeated careful tests disagree with a hypothesis. What is a reasonable next step?",
+      "question": "Repeated careful tests disagree with a proposed explanation. What is a reasonable next step?",
       "options": [
         {
           "id": "A",
@@ -696,7 +696,7 @@
         },
         {
           "id": "C",
-          "text": "Form a new hypothesis and retest"
+          "text": "Revise the explanation and test it again."
         },
         {
           "id": "D",
@@ -709,28 +709,28 @@
     },
     {
       "id": "29",
-      "question": "What role does a 'dependent variable' play in an experiment?",
+      "question": "Two groups of similar plants receive different amounts of light. Which record would help compare how much taller they grow in a week?",
       "options": [
         {
           "id": "A",
-          "text": "It is kept identical across tests"
+          "text": "Only the colour of the pots"
         },
         {
           "id": "B",
-          "text": "It is the specific outcome being measured"
+          "text": "The height of each plant at the start and end of the week"
         },
         {
           "id": "C",
-          "text": "It is changed on purpose"
+          "text": "Only the date the seeds were bought"
         },
         {
           "id": "D",
-          "text": "It is the core question"
+          "text": "Only the height of the plants before the test"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The dependent variable is the measured result, such as plant height in a study of light exposure."
+      "explanation": "Subtracting the starting height from the final height shows how much each plant grew."
     },
     {
       "id": "30",

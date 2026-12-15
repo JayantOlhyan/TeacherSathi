@@ -7,7 +7,7 @@ import { ArrowRight, Check, X, Loader2 } from "lucide-react";
 import { useLocale } from "next-intl";
 import { getChapterDetails } from "@/lib/data/chapters";
 import { SavePractice } from "@/components/dashboard/LastPractice";
-import { QuizData } from "@/lib/data/quizData";
+import { preparePracticeQuiz, type QuizData } from "@/lib/data/quizData";
 
 export default function QuickQuizPage() {
   const hi = useLocale() === "hi";
@@ -47,7 +47,7 @@ export default function QuickQuizPage() {
       fetch(`/quizzes/${encodeURIComponent(filename)}`, {signal: controller.signal})
         .then(res => res.ok ? res.json() : null)
         .then(data => {
-          if (!controller.signal.aborted && Array.isArray(data?.questions)) setQuizData(data);
+          if (!controller.signal.aborted && Array.isArray(data?.questions)) setQuizData(preparePracticeQuiz(data));
         })
         .catch(() => { if (!controller.signal.aborted) setQuizData(null); })
         .finally(() => { if (!controller.signal.aborted) setLoading(false); });
@@ -117,7 +117,8 @@ export default function QuickQuizPage() {
   const progressPercent = Math.round(((currentQuestionIndex + Number(isAnswerRevealed)) / quizData.questions.length) * 100);
   const isFinished = isAnswerRevealed && currentQuestionIndex === quizData.questions.length - 1;
   const details = getChapterDetails(grade, subject, chapter);
-  const correct = currentQuestion.options.find(o => o.id === currentQuestion.correctAnswerId);
+  const correctIndex = currentQuestion.options.findIndex(o => o.id === currentQuestion.correctAnswerId);
+  const correct = currentQuestion.options[correctIndex];
   const right = currentQuestion.correctAnswerId === selectedAnswerId;
   const language = /[\u0900-\u097f]/.test(currentQuestion.question) ? "hi" : "en";
   const difficulty = currentQuestion.difficulty;
@@ -153,7 +154,7 @@ export default function QuickQuizPage() {
             {currentQuestion.question}
           </h2>
           <div className={"grid gap-3 " + (shortAnswers ? "md:grid-cols-2" : "")}>
-            {currentQuestion.options.map(option => {
+            {currentQuestion.options.map((option, index) => {
               const isSelected = selectedAnswerId === option.id;
               const isCorrect = option.id === currentQuestion.correctAnswerId;
               const state = !isAnswerRevealed ? "border-[#BBCCBF] hover:border-[#285A40] hover:bg-[#F3F8EF]"
@@ -162,7 +163,7 @@ export default function QuickQuizPage() {
               return (
                 <button type="button" key={option.id} disabled={isAnswerRevealed} onClick={() => handleOptionClick(option.id)}
                   className={`flex min-h-16 w-full items-center gap-3 rounded-xl border p-3 text-left text-lg font-medium leading-snug sm:min-h-20 sm:gap-4 sm:p-4 sm:text-xl lg:text-2xl ${state}`}>
-                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-[#F0F3EE] text-lg font-semibold text-[#14532D]">{option.id}</span>
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-[#F0F3EE] text-lg font-semibold text-[#14532D]">{String.fromCharCode(65 + index)}</span>
                   <span className="min-w-0 flex-1 whitespace-pre-line [overflow-wrap:anywhere]" lang={language}>{option.text}</span>
                   {isAnswerRevealed && isCorrect && <Check aria-label={hi ? "सही" : "Correct"} className="shrink-0" />}
                   {isAnswerRevealed && isSelected && !isCorrect && <X aria-label={hi ? "गलत" : "Incorrect"} className="shrink-0" />}
@@ -174,7 +175,7 @@ export default function QuickQuizPage() {
             <div role="status" ref={feedback} tabIndex={-1} className="scroll-my-6 space-y-2 text-lg sm:text-xl">
               <p className={"font-semibold " + (right ? "text-[#14532D]" : "text-[#863722]")}>
                 {right ? (hi ? "सही उत्तर!" : "Correct!") : (hi ? "गलत। सही उत्तर है " : "Incorrect. The correct answer is ")}
-                {!right && <span lang={language}>{correct?.id} · {correct?.text}</span>}
+                {!right && <span lang={language}>{String.fromCharCode(65 + correctIndex)} · {correct?.text}</span>}
               </p>
               <p lang={language} className="whitespace-pre-line leading-relaxed [overflow-wrap:anywhere]">{currentQuestion.explanation}</p>
             </div>

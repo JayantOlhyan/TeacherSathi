@@ -97,7 +97,7 @@
     {
       "id": "A08",
       "marks": 2,
-      "question": "An initial Koch triangle has three segments. How many segments are in the first update, and why?",
+      "question": "The Koch snowflake starts with an equilateral triangle. How many boundary segments are there after the first update, and why?",
       "solution": "12. Each of the three original segments becomes four.",
       "rubric": [
         "12",
@@ -273,7 +273,7 @@
     {
       "id": "C04",
       "marks": 4,
-      "question": "At stage 0 a Koch snowflake is a triangle. List counts through stage 4. One learner claims the count grows by nine at each stage. Explain the claim's mistake.",
+      "question": "At stage 0 a Koch snowflake is a triangle. List the numbers of boundary segments from stage 0 through stage 4. One learner claims the count grows by nine at each stage. Explain the claim's mistake.",
       "solution": "Stage 0 and 1 are 3 and 12. Stage 2 and 3 are 48 and 192. Stage 4 is 768. Nine is the first increase, but each original segment is replaced by four at every stage.",
       "rubric": [
         "Stage 0 and 1 are 3 and 12",
@@ -285,7 +285,7 @@
     {
       "id": "C05",
       "marks": 4,
-      "question": "A 6-by-6 dot square is partitioned into adjacent triangular totals. Name those totals. Show how to obtain the same 36 dots by counting the diagonals.",
+      "question": "Split a 6-by-6 square of dots along a diagonal, keeping the dots on that diagonal in just one group. How many dots are in each triangular group? Show how to count the same 36 dots along parallel diagonals.",
       "solution": "Totals 21 and 15. Count 1 through 6 up and 5 through 1 down. Middle diagonal counted once. Total 36.",
       "rubric": [
         "Totals 21 and 15",

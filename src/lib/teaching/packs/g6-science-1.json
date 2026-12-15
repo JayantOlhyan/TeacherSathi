@@ -89,11 +89,11 @@
     {
       "id": "A07",
       "marks": 2,
-      "question": "Why should a group record a failed prediction?",
-      "solution": "It preserves the actual evidence. It helps the group revise its explanation.",
+      "question": "Why should a group record a result even if it disagrees with its prediction?",
+      "solution": "The record shows what actually happened. It helps the group decide whether to change its explanation.",
       "rubric": [
-        "It preserves the actual evidence.",
-        "It helps the group revise its explanation."
+        "The record shows what actually happened.",
+        "It helps the group decide whether to change its explanation."
       ]
     },
     {
@@ -130,11 +130,11 @@
       "id": "B01",
       "marks": 3,
       "question": "Design a test for whether folding changes how much a paper bridge can carry.",
-      "solution": "Use identical flat and folded sheets. Keep the gap between supports fixed. Count equal coins supported before collapse.",
+      "solution": "Start with two identical sheets and fold one into a ridged bridge. Use the same gap between supports and place the coins at the centre. Compare the number of identical coins each bridge holds before falling.",
       "rubric": [
-        "Use identical flat and folded sheets.",
-        "Keep the gap between supports fixed.",
-        "Count equal coins supported before collapse."
+        "Start with two identical sheets and fold one into a ridged bridge.",
+        "Use the same gap between supports and place the coins at the centre.",
+        "Compare the number of identical coins each bridge holds before falling."
       ]
     },
     {
@@ -162,7 +162,7 @@
     {
       "id": "B04",
       "marks": 3,
-      "question": "A student sees ants near sugar. Give an observation, an inference and an alternative explanation.",
+      "question": "A pupil sees ants near sugar. State the observation and suggest two possible explanations.",
       "solution": "Ants are near sugar. Sugar may attract them. Their usual route may pass that spot.",
       "rubric": [
         "Ants are near sugar.",
@@ -196,11 +196,11 @@
       "id": "B07",
       "marks": 3,
       "question": "How can we check whether a toy rolls farther on tile than on cloth?",
-      "solution": "Use one toy and a fixed ramp. Change only the surface beyond the ramp. Measure travel from the ramp end in repeated runs.",
+      "solution": "Release the same toy from the same point on a fixed ramp without pushing it. Change only the surface beyond the ramp. Measure the distance rolled from the ramp end in repeated trials.",
       "rubric": [
-        "Use one toy and a fixed ramp.",
+        "Release the same toy from the same point on a fixed ramp without pushing it.",
         "Change only the surface beyond the ramp.",
-        "Measure travel from the ramp end in repeated runs."
+        "Measure the distance rolled from the ramp end in repeated trials."
       ]
     },
     {
@@ -240,12 +240,12 @@
       "id": "C01",
       "marks": 4,
       "question": "An umbrella dries quickly on a sunny, windy day. Plan a test of air movement alone.",
-      "solution": "Use two identical damp fabric samples. Keep temperature and light similar. Direct a fan at only one. Repeat and compare drying times.",
+      "solution": "Wet identical pieces of fabric with equal amounts of water. Keep the temperature and light similar. Direct a fan at just one piece. Repeat and compare the times to reach the same degree of dryness.",
       "rubric": [
-        "Use two identical damp fabric samples.",
-        "Keep temperature and light similar.",
-        "Direct a fan at only one.",
-        "Repeat and compare drying times."
+        "Wet identical pieces of fabric with equal amounts of water.",
+        "Keep the temperature and light similar.",
+        "Direct a fan at just one piece.",
+        "Repeat and compare the times to reach the same degree of dryness."
       ]
     },
     {
@@ -263,7 +263,7 @@
     {
       "id": "C03",
       "marks": 4,
-      "question": "Use the times 8, 9, 8 seconds on tile and 13, 12, 13 on cloth for the same distance. Compare and qualify your conclusion.",
+      "question": "The same toy car covers a fixed distance in 8, 9 and 8 seconds on tile and 13, 12 and 13 seconds on cloth. Compare the times, draw a conclusion and name one condition to check.",
       "solution": "Tile times span 8–9 seconds. Cloth times span 12–13 seconds. The toy travelled faster on tile in these runs. Check equal starting pushes before blaming the surface.",
       "rubric": [
         "Tile times span 8–9 seconds.",
@@ -276,12 +276,12 @@
       "id": "C04",
       "marks": 4,
       "question": "How could a group investigate whether a larger parachute slows a toy’s fall indoors?",
-      "solution": "Make two different canopy sizes from the same material. Use the same toy and string length. Drop from the same safe height. Repeat and compare fall times.",
+      "solution": "Make two parachutes of the same shape and material with different canopy areas. Keep the total mass and string length the same for both. Release them from the same safe height in still air. Repeat and compare the times they take to reach the floor.",
       "rubric": [
-        "Make two different canopy sizes from the same material.",
-        "Use the same toy and string length.",
-        "Drop from the same safe height.",
-        "Repeat and compare fall times."
+        "Make two parachutes of the same shape and material with different canopy areas.",
+        "Keep the total mass and string length the same for both.",
+        "Release them from the same safe height in still air.",
+        "Repeat and compare the times they take to reach the floor."
       ]
     },
     {
