@@ -281,15 +281,14 @@
       "type": "short",
       "marks": 3,
       "difficulty": "Hard",
-      "question": "Two straight lines AB and CD intersect at point O. If angle AOC = 3x - 10° and angle BOD = 2x + 30°, find the algebraic value of x and the exact degree measure of angle AOC.",
-      "questionHi": "दो सीधी रेखाएँ AB और CD बिंदु O पर प्रतिच्छेद करती हैं। यदि कोण AOC = 3x - 10° और कोण BOD = 2x + 30° है, तो x का बीजीय मान और कोण AOC का सटीक अंश माप ज्ञात कीजिए।",
-      "answer": "When two straight lines intersect, vertically opposite angles are equal. Since ∠AOC and ∠BOD are vertically opposite angles, we set their expressions equal: 3x - 10° = 2x + 30°. \nSubtracting 2x from both sides gives: x - 10° = 30°. \nAdding 10° to both sides gives: x = 40°. \nTo find the degree measure of ∠AOC, substitute x = 40° into its expression: ∠AOC = 3(40°) - 10° = 120° - 10° = 110°. (Verification: ∠BOD = 2(40°) + 30° = 80° + 30° = 110°).",
-      "answerHi": "जब दो सीधी रेखाएँ काटती हैं, तो शीर्षाभिमुख कोण बराबर होते हैं। चूँकि ∠AOC और ∠BOD शीर्षाभिमुख कोण हैं, हम उन्हें बराबर रखते हैं: 3x - 10° = 2x + 30°।\nदोनों पक्षों से 2x घटाने पर: x - 10° = 30°।\nदोनों पक्षों में 10° जोड़ने पर: x = 40°।\n∠AOC का माप ज्ञात करने के लिए x = 40° का मान रखने पर: ∠AOC = 3(40°) - 10° = 120° - 10° = 110°। (जाँच: ∠BOD = 2(40°) + 30° = 110°)।",
+      "question": "One arm of an angle points to the right-hand zero of a protractor. The other arm passes through 110° on the scale beginning at that zero and 70° on the other scale. What is the angle? Explain your choice and classify it.",
+      "questionHi": "एक कोण की एक भुजा चाँदे के दाईं ओर के शून्य से गुजरती है। दूसरी भुजा इसी शून्य से शुरू होने वाले पैमाने पर 110° और दूसरे पैमाने पर 70° से गुजरती है। कोण का माप क्या है? कारण बताकर कोण का प्रकार लिखिए।",
+      "answer": "Read the scale beginning at the zero on the first arm. The angle measures 110°. It is obtuse because 90° < 110° < 180°. The reading 70° measures from the opposite end of the baseline.",
+      "answerHi": "पहली भुजा पर स्थित शून्य से शुरू होने वाला पैमाना पढ़िए। कोण का माप 110° है। चूँकि 90° < 110° < 180° है, यह अधिक कोण है। 70° का माप आधार रेखा के दूसरे सिरे से लिया गया है।",
       "keyPoints": [
-        "शीर्षाभिमुख कोण बराबर: 3x - 10° = 2x + 30° (Vertically opposite angles equal)",
-        "समीकरण हल: x = 40° (Solving equation: x = 40°)",
-        "कोण AOC की गणना: 3(40) - 10 = 110° (Calculation of ∠AOC = 110°)",
-        "जाँच: दोनों कोण 110° (Verification: both angles equal 110°)"
+        "Read from the correct zero / सही शून्य से पढ़ें",
+        "110°",
+        "Obtuse angle / अधिक कोण"
       ]
     },
     {

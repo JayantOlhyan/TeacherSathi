@@ -177,7 +177,7 @@
     },
     {
       "id": "8",
-      "question": "Which test determines if an integer is divisible by 5?",
+      "question": "Which test works for every whole number to decide whether it is divisible by 5?",
       "options": [
         {
           "id": "A",
@@ -189,11 +189,11 @@
         },
         {
           "id": "C",
-          "text": "The number is even and ends in 5"
+          "text": "The number ends in 2 or 8"
         },
         {
           "id": "D",
-          "text": "The last two digits divide by 5"
+          "text": "The last two digits form a multiple of 10"
         }
       ],
       "difficulty": "Easy",
@@ -602,7 +602,7 @@
     },
     {
       "id": "25",
-      "question": "Let N be a four-digit number 'abcd'. What is the algebraic remainder when N is divided by 9, expressed in terms of its digits?",
+      "question": "For any four-digit number with digits a, b, c and d in order, which expression always gives its remainder on division by 9? Here “mod 9” means the remainder after division by 9.",
       "options": [
         {
           "id": "A",
@@ -610,7 +610,7 @@
         },
         {
           "id": "B",
-          "text": "(10a + b + c + d) mod 9"
+          "text": "(2a + b + c + d) mod 9"
         },
         {
           "id": "C",

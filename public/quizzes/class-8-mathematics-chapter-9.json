@@ -602,28 +602,28 @@
     },
     {
       "id": "25",
-      "question": "To successfully halve a square's total area, the mathematician Baudhāyana geometrically suggested:",
+      "question": "Which construction makes a square with half the area of a given square?",
       "options": [
         {
           "id": "A",
-          "text": "Drawing a smaller square internally aligned directly with the original diagonals"
+          "text": "Join the midpoints of consecutive sides"
         },
         {
           "id": "B",
-          "text": "Slicing the square laterally in half"
+          "text": "Cut the square into two equal rectangles"
         },
         {
           "id": "C",
-          "text": "Dividing all perimeter side lengths by 2"
+          "text": "Make a square of half the original side length"
         },
         {
           "id": "D",
-          "text": "Inscribing circular arcs"
+          "text": "Use the original diagonal as the side of a new square"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Baudhayana described halving a square's area by constructing a square whose side is half the diagonal of the original."
+      "explanation": "Join the midpoints of adjacent sides. Each of the four corner triangles has area one eighth of the original square. The remaining square has half the original area."
     },
     {
       "id": "26",

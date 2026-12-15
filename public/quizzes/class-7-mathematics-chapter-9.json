@@ -111,7 +111,7 @@
     },
     {
       "id": "245",
-      "question": "If ∆ABC ≅ ∆XYZ, side AB corresponds to:",
+      "question": "If △ABC ≅ △XYZ, which side of △XYZ corresponds to AB?",
       "options": [
         {
           "id": "A",
@@ -127,7 +127,7 @@
         },
         {
           "id": "D",
-          "text": "ZX"
+          "text": "No side corresponds to AB"
         }
       ],
       "difficulty": "Easy",
@@ -311,7 +311,7 @@
     },
     {
       "id": "253",
-      "question": "In ∆DEF, the included angle between DE and EF is:",
+      "question": "In triangle DEF, which angle is included between sides DE and EF?",
       "options": [
         {
           "id": "A",
@@ -327,12 +327,12 @@
         },
         {
           "id": "D",
-          "text": "∠DEF"
+          "text": "The sum of ∠D and ∠F"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "DE and EF meet at E, so the angle between them is ∠DEF."
+      "explanation": "Both sides meet at E. The included angle is ∠DEF, also called ∠E."
     },
     {
       "id": "254",
@@ -411,78 +411,78 @@
     },
     {
       "id": "257",
-      "question": "Are two equilateral triangles with the same perimeter congruent?",
+      "question": "Two equilateral triangles have equal perimeters. Why must they be congruent?",
       "options": [
         {
           "id": "A",
-          "text": "Yes"
+          "text": "Each side equals one third of the common perimeter"
         },
         {
           "id": "B",
-          "text": "No"
+          "text": "Every triangle has the same perimeter"
         },
         {
           "id": "C",
-          "text": "Only if 90°"
+          "text": "Each angle is a right angle"
         },
         {
           "id": "D",
-          "text": "Never"
+          "text": "Equal angles alone guarantee congruence"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "Each side is one third of the common perimeter. All three sides therefore match by SSS."
+      "explanation": "Dividing either perimeter by 3 gives the same side length. The three pairs of equal sides establish SSS congruence."
     },
     {
       "id": "258",
-      "question": "Can two rectangles with the same area be non-congruent?",
+      "question": "Which example shows that two rectangles of equal area need not be congruent?",
       "options": [
         {
           "id": "A",
-          "text": "Yes"
+          "text": "2 × 6 and 3 × 4"
         },
         {
           "id": "B",
-          "text": "No"
+          "text": "2 × 6 and 6 × 2"
         },
         {
           "id": "C",
-          "text": "Only squares"
+          "text": "3 × 3 and 2 × 4"
         },
         {
           "id": "D",
-          "text": "Never"
+          "text": "5 × 2 and 5 × 2"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "A 2 × 6 rectangle and a 3 × 4 rectangle both have area 12 square units but different side lengths."
+      "explanation": "Both areas are 12 square units, but the shortest sides are 2 units and 3 units respectively. The rectangles cannot coincide."
     },
     {
       "id": "259",
-      "question": "Does SSA always guarantee congruence for arbitrary triangles?",
+      "question": "Does knowing two pairs of equal sides and a pair of equal non-included angles always establish triangle congruence?",
       "options": [
         {
           "id": "A",
-          "text": "Yes"
+          "text": "Yes, by SAS"
         },
         {
           "id": "B",
-          "text": "No"
+          "text": "No, two different triangles can fit the data"
         },
         {
           "id": "C",
-          "text": "Only in isosceles"
+          "text": "Yes, by ASA"
         },
         {
           "id": "D",
-          "text": "Yes, always"
+          "text": "No, these data can never form a triangle"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "When the angle is outside the two given sides, more than one triangle can sometimes fit the data."
+      "explanation": "For some choices of sides and a non-included angle, the third vertex can be placed in two different positions giving different triangles. SSA alone does not always prove congruence."
     },
     {
       "id": "260",
@@ -586,23 +586,23 @@
     },
     {
       "id": "264",
-      "question": "Two right triangles have one equal leg and equal hypotenuses. Congruent?",
+      "question": "Two right triangles have equal hypotenuses and one pair of equal corresponding legs. Which congruence criterion applies directly to these facts?",
       "options": [
         {
           "id": "A",
-          "text": "Yes, by RHS"
+          "text": "RHS"
         },
         {
           "id": "B",
-          "text": "No"
+          "text": "SAS"
         },
         {
           "id": "C",
-          "text": "Yes, by SSS"
+          "text": "SSS"
         },
         {
           "id": "D",
-          "text": "Yes, by ASA"
+          "text": "ASA"
         }
       ],
       "difficulty": "Hard",
@@ -636,28 +636,28 @@
     },
     {
       "id": "266",
-      "question": "Can overlapping triangles in a star be congruent?",
+      "question": "A copy of a triangle is rotated about its centre to make a star pattern. Does the copy remain congruent to the original?",
       "options": [
         {
           "id": "A",
-          "text": "Yes"
+          "text": "Yes, rotation preserves shape and size"
         },
         {
           "id": "B",
-          "text": "No"
+          "text": "No, the direction has changed"
         },
         {
           "id": "C",
-          "text": "Triangles can't overlap"
+          "text": "Only if the triangles do not overlap"
         },
         {
           "id": "D",
-          "text": "Always"
+          "text": "Only for a full turn"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Overlap describes position. Two identical triangles can overlap after one is rotated about its centre."
+      "explanation": "A rotation preserves every side length and angle. Overlapping the shapes does not affect their congruence."
     },
     {
       "id": "267",

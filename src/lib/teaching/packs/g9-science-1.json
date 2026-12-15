@@ -129,12 +129,12 @@
     {
       "id": "B01",
       "marks": 3,
-      "question": "How would you check a prediction of 10 m in 5 seconds?",
-      "solution": "Mark a starting position. Measure displacement after five seconds. Compare it with 10 m.",
+      "question": "A model predicts that a cart will move 10 m east in 5 s. How could you check that prediction?",
+      "solution": "Mark the starting position and the eastward direction. Measure the change in position after 5 s. Compare both magnitude and direction with the predicted 10 m east.",
       "rubric": [
-        "Mark a starting position.",
-        "Measure displacement after five seconds.",
-        "Compare it with 10 m."
+        "Mark the starting position and the eastward direction.",
+        "Measure the change in position after 5 s.",
+        "Compare both magnitude and direction with the predicted 10 m east."
       ]
     },
     {
@@ -151,7 +151,7 @@
     {
       "id": "B03",
       "marks": 3,
-      "question": "A graph rises by 6 m every 2 s. Find its constant slope and interpret.",
+      "question": "A model predicts that the position of a cart increases by 6 m every 2 s at a constant rate. What is the slope of its position–time graph and what does it mean?",
       "solution": "Divide position change by elapsed time. The slope is 3 m/s. Position increases by 3 m each second.",
       "rubric": [
         "Divide position change by elapsed time.",
@@ -263,13 +263,13 @@
     {
       "id": "C03",
       "marks": 4,
-      "question": "Design a test of a claim that distance scales with time for a cart.",
-      "solution": "Mark positions at equal time intervals. Use one straight path. Compare successive displacements. Equal displacements support constant velocity within measurement limits.",
+      "question": "A model predicts that distance travelled is proportional to elapsed time. How could you test this with a cart?",
+      "solution": "Start timing at a marked point on a straight track. Measure the distance from the start at equal time intervals, without the cart reversing. Compare the extra distance covered in each interval. Equal increments within measurement uncertainty support the model over the tested interval.",
       "rubric": [
-        "Mark positions at equal time intervals.",
-        "Use one straight path.",
-        "Compare successive displacements.",
-        "Equal displacements support constant velocity within measurement limits."
+        "Start timing at a marked point on a straight track.",
+        "Measure the distance from the start at equal time intervals, without the cart reversing.",
+        "Compare the extra distance covered in each interval.",
+        "Equal increments within measurement uncertainty support the model over the tested interval."
       ]
     },
     {

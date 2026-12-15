@@ -52,7 +52,7 @@
     },
     {
       "id": "3",
-      "question": "A distinct four-sided figure where all sides are equal length and all internal angles are 90° is a:",
+      "question": "Which is the most specific name for a quadrilateral with four equal sides and four right angles?",
       "options": [
         {
           "id": "A",
@@ -73,7 +73,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "A square is the ultimate regular quadrilateral: it combines the equal-side property of a rhombus with the 90-degree right angle property of a rectangle."
+      "explanation": "The equal sides and right angles together make a square. It is also a rectangle and a rhombus, but neither name alone states both properties."
     },
     {
       "id": "4",
@@ -152,7 +152,7 @@
     },
     {
       "id": "7",
-      "question": "A geometric figure exhibiting exactly two pairs of equal adjacent sides is classified as a:",
+      "question": "A quadrilateral has side lengths 4, 4, 7 and 7 cm in order. Which shape must it be?",
       "options": [
         {
           "id": "A",
@@ -173,7 +173,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "A kite is a quadrilateral with exactly two distinct pairs of adjacent sides that are equal in length."
+      "explanation": "The two adjacent sides of length 4 cm form one equal pair and the adjacent sides of length 7 cm form another. These are the defining side pairs of a kite."
     },
     {
       "id": "8",
@@ -193,7 +193,7 @@
         },
         {
           "id": "D",
-          "text": "Perpendicular"
+          "text": "Equal in length but never parallel"
         }
       ],
       "difficulty": "Easy",
@@ -252,7 +252,7 @@
     },
     {
       "id": "11",
-      "question": "If the diagonals of a quadrilateral bisect each other perfectly and are equal in absolute length, the shape must be a:",
+      "question": "The diagonals of a quadrilateral bisect each other and have equal length. Which is the most specific classification guaranteed by these facts?",
       "options": [
         {
           "id": "A",
@@ -477,7 +477,7 @@
     },
     {
       "id": "20",
-      "question": "In a perfect rectangle ABCD, if diagonal AC = 10 cm, what is the exact length of the corresponding diagonal BD?",
+      "question": "In rectangle ABCD, diagonal AC is 10 cm long. How long is BD?",
       "options": [
         {
           "id": "A",
@@ -627,7 +627,7 @@
     },
     {
       "id": "26",
-      "question": "If a perfect square and a non-square rhombus share identical side lengths, which figure encloses the larger geometric area?",
+      "question": "A square and a non-square rhombus have the same side length. Which has the larger area?",
       "options": [
         {
           "id": "A",
@@ -648,7 +648,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Area of a rhombus is base × height = s × s sin(θ). Since sin(90°) = 1 is the maximum value for any angle θ, a square (θ=90°) always encloses strictly greater area than any tilted rhombus (θ < 90°)."
+      "explanation": "Use the common side length as the base. The height of the square equals that length. The height of the non-square rhombus is shorter, so its area is smaller."
     },
     {
       "id": "27",
@@ -727,7 +727,7 @@
     },
     {
       "id": "30",
-      "question": "If the specific midpoints of the outer sides of a rhombus are connected sequentially in order, the resulting internal figure is definitively a:",
+      "question": "The midpoints of the sides of a rhombus are joined in order. Which is the most specific name guaranteed for the inner figure?",
       "options": [
         {
           "id": "A",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "By Varignon's Theorem, connecting the midpoints of any quadrilateral forms a parallelogram whose sides are parallel to the original diagonals. Because the diagonals of a rhombus intersect at 90°, this internal parallelogram has 90° angles, making it a rectangle."
+      "explanation": "Each side of the inner figure joins the midpoints of two sides of a triangle, so it is parallel to a diagonal of the rhombus. Since the diagonals are perpendicular, the inner figure has four right angles and is a rectangle."
     }
   ]
 }

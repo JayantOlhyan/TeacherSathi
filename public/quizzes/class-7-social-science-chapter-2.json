@@ -27,7 +27,7 @@
     },
     {
       "id": "2",
-      "question": "Which layer of the atmosphere contains all weather phenomena?",
+      "question": "In which layer of the atmosphere does most weather occur?",
       "options": [
         {
           "id": "A",
@@ -48,7 +48,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The troposphere is the lowest layer of Earth's atmosphere where clouds, wind, rain, and all dynamic weather events occur."
+      "explanation": "Clouds, rain and winds associated with everyday weather occur mainly in the troposphere."
     },
     {
       "id": "3",
@@ -452,7 +452,7 @@
     },
     {
       "id": "19",
-      "question": "What does a sudden drop in a barometer reading indicate?",
+      "question": "What can a rapid fall in atmospheric pressure at a coastal weather station indicate?",
       "options": [
         {
           "id": "A",
@@ -460,7 +460,7 @@
         },
         {
           "id": "B",
-          "text": "Upcoming storm"
+          "text": "A storm may be approaching."
         },
         {
           "id": "C",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "A rapid fall in atmospheric pressure signifies a low-pressure system moving in, which typically brings storms, strong winds, or heavy rainfall."
+      "explanation": "A sharp drop can signal a low-pressure system. Forecasters also check wind, rainfall and other observations."
     },
     {
       "id": "20",
@@ -677,28 +677,28 @@
     },
     {
       "id": "28",
-      "question": "Why might a barometer reading below 1000 mb concern farmers?",
+      "question": "A mountain station reports 980 mb. Why is this reading alone insufficient to predict a storm?",
       "options": [
         {
           "id": "A",
-          "text": "Extreme frost"
+          "text": "Air pressure is the same at every height."
         },
         {
           "id": "B",
-          "text": "Heavy storms/flooding"
+          "text": "Pressure is normally lower at higher elevations."
         },
         {
           "id": "C",
-          "text": "Total drought"
+          "text": "A barometer measures only wind speed."
         },
         {
           "id": "D",
-          "text": "High humidity"
+          "text": "Every reading below 1000 mb proves that flooding will occur."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "A low atmospheric pressure reading below 1000 mb signals an intense low-pressure depression or cyclone that can bring destructive winds and flooding rains damaging standing crops."
+      "explanation": "A forecaster checks the usual pressure at the station, recent changes and other observations before drawing a conclusion."
     },
     {
       "id": "29",

@@ -138,12 +138,12 @@
     {
       "id": "12",
       "marks": 3,
-      "question": "For classes 10–20, 20–30 and 30–40 with frequencies 4, 8 and 8, estimate the mean using 25 as the assumed mean.",
-      "solution": "The marks 15, 25 and 35 give deviations −10, 0 and 10. Their weighted sum is −40 + 80 = 40. Hence the mean is 25 + 40/20 = 27.",
+      "question": "For classes 10–20, 20–30 and 30–40 with frequencies 4, 7 and 9, estimate the mean using 25 as the assumed mean.",
+      "solution": "The class marks 15, 25 and 35 give deviations −10, 0 and 10. Their weighted sum is −40 + 0 + 90 = 50. The estimated mean is 25 + 50/20 = 27.5.",
       "rubric": [
         "Set up deviations",
-        "Obtain weighted sum 40",
-        "Recover mean 27"
+        "Obtain weighted sum 50",
+        "Recover mean 27.5"
       ]
     },
     {

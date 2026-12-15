@@ -152,7 +152,7 @@
     },
     {
       "id": "7",
-      "question": "Velocity changes from 3 to 15 m per second in 4 s. Find average acceleration in metres per second squared.",
+      "question": "A cyclist’s velocity along a straight road changes from +3 m/s to +15 m/s in 4 s. What is the average acceleration in m/s²?",
       "options": [
         {
           "id": "A",
@@ -173,7 +173,7 @@
       ],
       "correctAnswerId": "A",
       "difficulty": "Medium",
-      "explanation": "The change of 12 divided by 4 gives 3."
+      "explanation": "Average acceleration is the change in velocity divided by elapsed time. Here (15 − 3) m/s divided by 4 s gives +3 m/s²."
     },
     {
       "id": "8",

@@ -84,53 +84,53 @@
     },
     {
       "id": "4",
-      "question": "A standard day is astronomically measured based entirely on:",
+      "question": "What is the length of a mean solar day?",
       "options": [
         {
           "id": "A",
-          "text": "The Earth's revolution around the sun"
+          "text": "12 hours"
         },
         {
           "id": "B",
-          "text": "The Earth's rotation on its own axis"
+          "text": "24 hours"
         },
         {
           "id": "C",
-          "text": "The Moon's orbit around Earth"
+          "text": "29.5 hours"
         },
         {
           "id": "D",
-          "text": "The Sun's birth"
+          "text": "365 hours"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Earth turns so the Sun appears to return to roughly the same position after one solar day."
+      "explanation": "The interval between successive local solar noons varies slightly. Its average gives the mean solar day."
     },
     {
       "id": "5",
-      "question": "A standard year is astronomically measured based entirely on:",
+      "question": "Which motion gives us the approximate length of a solar year?",
       "options": [
         {
           "id": "A",
-          "text": "The Moon's revolution"
+          "text": "Earth turning once on its axis"
         },
         {
           "id": "B",
-          "text": "The Earth's rotation"
+          "text": "The Moon orbiting Earth once"
         },
         {
           "id": "C",
-          "text": "The Earth's complete revolution around the Sun"
+          "text": "Earth’s revolution around the Sun"
         },
         {
           "id": "D",
-          "text": "A mechanical clock"
+          "text": "One complete cycle of lunar phases"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The annual cycle of seasons is linked to Earth’s journey around the Sun and its axial tilt."
+      "explanation": "One circuit of Earth around the Sun takes roughly 365¼ days."
     },
     {
       "id": "6",
@@ -634,28 +634,28 @@
     },
     {
       "id": "26",
-      "question": "What time is halfway between 23:59 and the following midnight?",
+      "question": "The shadow of a vertical stick is shortest at 12:10 p.m. on Monday and at 12:11 p.m. on Tuesday. What is the interval between these observations?",
       "options": [
         {
           "id": "A",
-          "text": "23:59:30"
+          "text": "24 hours and 1 minute"
         },
         {
           "id": "B",
-          "text": "23:30:00"
+          "text": "23 hours and 59 minutes"
         },
         {
           "id": "C",
-          "text": "12:00:00"
+          "text": "12 hours and 1 minute"
         },
         {
           "id": "D",
-          "text": "00:00:00"
+          "text": "Exactly 24 hours"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "There are 60 seconds between the two times. Half that interval is 30 seconds after 23:59."
+      "explanation": "The shortest shadow marks local solar noon. From Monday at 12:10 p.m. to Tuesday at 12:10 p.m. is 24 hours, with one more minute to add."
     },
     {
       "id": "27",
@@ -734,28 +734,28 @@
     },
     {
       "id": "30",
-      "question": "Long before mechanical clocks, how did natural biological cues assist ancient humans in long-term timekeeping?",
+      "question": "How can observing plants and animals help a community recognise a recurring season?",
       "options": [
         {
           "id": "A",
-          "text": "They provided absolutely no help"
+          "text": "Every plant flowers on the same date."
         },
         {
           "id": "B",
-          "text": "The seasonal blooming of specific plants, animal migration behaviors, and the shifting positions of constellations reliably marked long intervals and changing seasons"
+          "text": "Some plants flower or birds migrate at similar times in successive years."
         },
         {
           "id": "C",
-          "text": "Animals naturally carried internal clocks"
+          "text": "All animals migrate once a day."
         },
         {
           "id": "D",
-          "text": "Trees aggressively grew new rings every single day"
+          "text": "Each flower opens exactly once a year."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Recurring natural events such as flowering or migration helped communities recognise the return of a season."
+      "explanation": "Recording natural events over several years can reveal seasonal patterns. The exact dates can vary."
     }
   ]
 }

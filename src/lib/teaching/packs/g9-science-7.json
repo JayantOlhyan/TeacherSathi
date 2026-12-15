@@ -228,7 +228,7 @@
     {
       "id": "B10",
       "marks": 3,
-      "question": "Find effort for a balanced ideal lever with load 200 N at 0.3 m and perpendicular effort at 1.2 m.",
+      "question": "An ideal lever balances a load of 200 N at a perpendicular distance of 0.3 m from the pivot. The effort arm is 1.2 m. Find the effort.",
       "solution": "Load moment is 60 N m. Effort times 1.2 must equal 60. Effort is 50 N.",
       "rubric": [
         "Load moment is 60 N m.",
@@ -239,7 +239,7 @@
     {
       "id": "C01",
       "marks": 4,
-      "question": "A 4 kg object falls 5 m from rest. Ignore air resistance and use g = 10 m/s². Find energy loss and final speed.",
+      "question": "A 4 kg object falls 5 m from rest. Ignore air resistance and take g = 10 m/s². Find its loss of gravitational potential energy and its final speed.",
       "solution": "Potential energy falls by 200 J. Kinetic energy rises by 200 J. ½ × 4 × v² = 200. Final speed is 10 m/s.",
       "rubric": [
         "Potential energy falls by 200 J.",
@@ -251,7 +251,7 @@
     {
       "id": "C02",
       "marks": 4,
-      "question": "A 120 N load is moved up a frictionless 6 m ramp to height 2 m at steady speed. Find work, effort and advantage.",
+      "question": "A 120 N load is pushed parallel to a frictionless ramp of length 6 m and height 2 m at steady speed. Find the work done by the push, the effort and the mechanical advantage.",
       "solution": "Gain in potential energy is 240 J. Ideal effort work is 240 J. Effort is 40 N along the ramp. Mechanical advantage is 3.",
       "rubric": [
         "Gain in potential energy is 240 J.",

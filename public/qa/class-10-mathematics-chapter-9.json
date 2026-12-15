@@ -307,14 +307,15 @@
       "type": "long",
       "marks": 4,
       "difficulty": "Hard",
-      "question": "Real-Life Application / Case Based: An aeroplane at an altitude of $200\\text{ m}$ observes the angles of depression of two opposite points on the two banks of a river to be $45^\\circ$ and $60^\\circ$. Find the exact width of the river. (Use $\\sqrt{3} = 1.732$).",
-      "questionHi": "वास्तविक जीवन अनुप्रयोग / केस आधारित: $200\\text{ मीटर}$ की ऊँचाई पर एक हवाई जहाज नदी के दो किनारों पर विपरीत बिंदुओं के अवनमन कोणों को $45^\\circ$ और $60^\\circ$ देखता है। नदी की सटीक चौड़ाई ज्ञात कीजिए। ($\\sqrt{3} = 1.732$ का प्रयोग करें)।",
-      "answer": "Let the aeroplane be at point $A$, positioned vertically above a point $P$ on the river segment. The altitude $AP = 200\\text{ m}$. Let the two points on the opposite banks be $B$ and $C$.\n\nSince the angles of depression are $45^\\circ$ and $60^\\circ$, the alternate interior angles of elevation from the banks are also $45^\\circ$ and $60^\\circ$.\n\nIn $\\Delta APB$:\n\n$$\\tan 45^\\circ = \\frac{AP}{BP} \\implies 1 = \\frac{200}{BP} \\implies BP = 200\\text{ m}$$\n\nIn $\\Delta APC$:\n\n$$\\tan 60^\\circ = \\frac{AP}{PC} \\implies \\sqrt{3} = \\frac{200}{PC} \\implies PC = \\frac{200}{\\sqrt{3}} = \\frac{200\\sqrt{3}}{3}\\text{ m}$$\n\nThe width of the river is $BP + PC$:\n\n$$\\text{Width} = 200 + \\frac{200(1.732)}{3} = 200 + \\frac{346.4}{3} = 200 + 115.46 = 315.46\\text{ m}$$\n\nThe width of the river is approximately **$315.46\\text{ m}$**.",
-      "answerHi": "मान लीजिए हवाई जहाज बिंदु $A$ पर है, जो नदी खंड पर एक बिंदु $P$ के ठीक ऊपर लंबवत स्थित है। ऊँचाई $AP = 200\\text{ मीटर}$ है। मान लीजिए विपरीत किनारों पर दो बिंदु $B$ और $C$ हैं।\n\nचूँकि अवनमन कोण $45^\\circ$ और $60^\\circ$ हैं, किनारों से एकांतर अंतः उन्नयन कोण भी $45^\\circ$ और $60^\\circ$ होंगे।\n\n$\\Delta APB$ में:\n\n$$\\tan 45^\\circ = \\frac{AP}{BP} \\implies 1 = \\frac{200}{BP} \\implies BP = 200\\text{ मीटर}$$\n\n$\\Delta APC$ में:\n\n$$\\tan 60^\\circ = \\frac{AP}{PC} \\implies \\sqrt{3} = \\frac{200}{PC} \\implies PC = \\frac{200}{\\sqrt{3}} = \\frac{200\\sqrt{3}}{3}\\text{ मीटर}$$\n\nनदी की चौड़ाई $BP + PC$ है:\n\n$$\\text{चौड़ाई} = 200 + \\frac{200(1.732)}{3} = 200 + \\frac{346.4}{3} = 200 + 115.46 = 315.46\\text{ मीटर}$$\n\nनदी की चौड़ाई लगभग **$315.46\\text{ मीटर}$** है।",
+      "question": "An aeroplane is 200 m vertically above a point between the ends of a straight cross-section perpendicular to two parallel riverbanks. The angles of depression to the two ends are $45^\\circ$ and $60^\\circ$. Find the exact width of the river and round it to the nearest centimetre.",
+      "questionHi": "एक नदी के दोनों किनारे समांतर हैं। दोनों किनारों को लंबवत जोड़ने वाले रेखाखंड के सिरों के बीच स्थित एक बिंदु से 200 मीटर ठीक ऊपर एक विमान है। दोनों सिरों के अवनमन कोण $45^\\circ$ और $60^\\circ$ हैं। नदी की चौड़ाई का सटीक मान तथा निकटतम सेंटीमीटर तक उसका सन्निकट मान ज्ञात कीजिए।",
+      "answer": "Let P be the point directly below the plane and B and C the two ends of the cross-section. The angles of elevation at B and C equal the corresponding angles of depression. Hence $BP=200/\\tan45^\\circ=200$ m and $PC=200/\\tan60^\\circ=200/\\sqrt{3}$ m. Since P lies between the banks, the width is $BP+PC=200+200\\sqrt{3}/3$ m. Rounding once at the end gives 315.47 m.",
+      "answerHi": "विमान के ठीक नीचे बिंदु P तथा रेखाखंड के दोनों सिरे B और C मानिए। B और C पर उन्नयन कोण संगत अवनमन कोणों के बराबर हैं। इसलिए $BP=200/\\tan45^\\circ=200$ मीटर और $PC=200/\\tan60^\\circ=200/\\sqrt{3}$ मीटर हैं। P दोनों किनारों के बीच है, अतः चौड़ाई $BP+PC=200+200\\sqrt{3}/3$ मीटर है। अंत में निकटतम सेंटीमीटर तक पूर्णांकित करने पर 315.47 मीटर मिलता है।",
       "keyPoints": [
-        "Width = sum of base of two triangles.",
-        "Calculate using tan 45° and tan 60°.",
-        "Substitute $\\sqrt{3} = 1.732$."
+        "BP = 200 m",
+        "PC = 200/√3 m",
+        "BP + PC = 200 + 200√3/3 m",
+        "Rounded width = 315.47 m"
       ]
     },
     {

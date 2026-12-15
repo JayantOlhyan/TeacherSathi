@@ -427,28 +427,28 @@
     },
     {
       "id": "18",
-      "question": "Mathematically verify if the coordinate pairs x and y are in inverse proportion: (40, 20) and (80, 10).",
+      "question": "Which statement explains why the pairs (40, 20) and (80, 10) fit the same inverse proportion?",
       "options": [
         {
           "id": "A",
-          "text": "Yes, because 40 × 20 = 80 × 10"
+          "text": "Both products equal 800"
         },
         {
           "id": "B",
-          "text": "No, because the direct ratios differ"
+          "text": "Both sums equal 60"
         },
         {
           "id": "C",
-          "text": "They are in direct proportion"
+          "text": "Both ratios equal 2"
         },
         {
           "id": "D",
-          "text": "Cannot be determined definitively"
+          "text": "Both differences equal 20"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "$40 \\times 20 = 800$, and $80 \\times 10 = 800$. Since product is constant, they are inversely proportional."
+      "explanation": "Each pair has product 800. Both therefore satisfy the inverse proportion xy = 800."
     },
     {
       "id": "19",

@@ -60,7 +60,7 @@
         },
         {
           "id": "B",
-          "text": "cos 90°"
+          "text": "cos 60°"
         },
         {
           "id": "C",
@@ -68,11 +68,11 @@
         },
         {
           "id": "D",
-          "text": "cot 90°"
+          "text": "cot 45°"
         }
       ],
       "correctAnswerId": "A",
-      "explanation": "Since cos 90° = 0, its reciprocal sec 90° is undefined. The other three ratios are zero.",
+      "explanation": "Since cos 90° = 0, its reciprocal sec 90° is undefined. The other values are cos 60° = 1/2, sin 0° = 0 and cot 45° = 1.",
       "difficulty": "Easy"
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "id": "6",
-      "question": "For acute θ, which expression is equal to (1 − sin² θ)/cos θ?",
+      "question": "Which expression equals (1 − sin² θ)/cos θ for every acute angle θ?",
       "options": [
         {
           "id": "A",

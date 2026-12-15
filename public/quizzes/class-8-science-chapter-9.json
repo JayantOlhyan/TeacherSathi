@@ -584,28 +584,28 @@
     },
     {
       "id": "24",
-      "question": "How does applying immense physical pressure (like inside a sealed soda bottle) affect the solubility of carbon dioxide gas in the liquid?",
+      "question": "At a fixed temperature, what happens to the solubility of carbon dioxide in a fizzy drink when the pressure of carbon dioxide above it increases?",
       "options": [
         {
           "id": "A",
-          "text": "It severely decreases the gas's solubility"
+          "text": "Less carbon dioxide can dissolve."
         },
         {
           "id": "B",
-          "text": "It actively forces more gas molecules to dissolve into the solvent, vastly increasing solubility"
+          "text": "More carbon dioxide can dissolve."
         },
         {
           "id": "C",
-          "text": "It has absolutely no effect on the gas"
+          "text": "The solubility is unchanged at every pressure."
         },
         {
           "id": "D",
-          "text": "It compresses the gas into a hard solid"
+          "text": "The gas is converted to sugar."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "A sealed fizzy drink holds more carbon dioxide under pressure. Opening it lowers pressure and bubbles escape."
+      "explanation": "Higher carbon dioxide pressure increases its solubility. Opening a bottle lowers that pressure and some dissolved gas escapes as bubbles."
     },
     {
       "id": "25",
@@ -684,28 +684,28 @@
     },
     {
       "id": "28",
-      "question": "Assertion (A) Hot water holds more dissolved oxygen than cold water at the same pressure. Reason (R) Heating increases the solubility of every substance.",
+      "question": "Assertion (A) At the same air pressure, oxygen is more soluble in hot water than in cold water. Reason (R) Heating increases the solubility of every substance in water.",
       "options": [
         {
           "id": "A",
-          "text": ": Oxygen gas is highly soluble in violently boiling hot water. Reason (R): The solubility of all known substances always increases with added heat.(A) Both A and R are completely true"
+          "text": "Both A and R are true."
         },
         {
           "id": "B",
-          "text": "A is true, but R is false"
+          "text": "A is true, but R is false."
         },
         {
           "id": "C",
-          "text": "Both A and R are completely false"
+          "text": "Both A and R are false."
         },
         {
           "id": "D",
-          "text": "A is false, but R is true"
+          "text": "A is false, but R is true."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Warm water holds less dissolved oxygen at fixed pressure. Heating therefore does not increase every solubility."
+      "explanation": "Oxygen is less soluble in warmer water at a fixed air pressure. This is also a counterexample to the claim about every substance."
     },
     {
       "id": "29",

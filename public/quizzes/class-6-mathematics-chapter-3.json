@@ -152,7 +152,7 @@
     },
     {
       "id": "7",
-      "question": "Which number is divisible by both 3 and 5?",
+      "question": "Which three-digit number has a digit sum of 15?",
       "options": [
         {
           "id": "A",
@@ -172,7 +172,7 @@
         }
       ],
       "correctAnswerId": "A",
-      "explanation": "735 ends in 5 and its digit sum is 15, a multiple of 3.",
+      "explanation": "For 735, the sum is 7 + 3 + 5 = 15. The other three numbers have digit sums of 14, 12 and 13 respectively.",
       "difficulty": "Medium"
     },
     {

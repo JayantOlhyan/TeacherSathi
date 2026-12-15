@@ -27,15 +27,15 @@
     },
     {
       "id": "2",
-      "question": "Which of these was a common commodity used in the barter system?",
+      "question": "Which of these was used as a medium of exchange before modern banknotes?",
       "options": [
         {
           "id": "A",
-          "text": "Credit cards"
+          "text": "Debit cards"
         },
         {
           "id": "B",
-          "text": "UPI"
+          "text": "UPI codes"
         },
         {
           "id": "C",
@@ -43,12 +43,12 @@
         },
         {
           "id": "D",
-          "text": "Paper notes"
+          "text": "Bank cheques"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "In ancient societies before metal coins appeared, items with natural value or rarity—such as cattle, grain, salt, and cowrie shells—were commonly traded as commodity money."
+      "explanation": "People in some societies accepted cowrie shells in payment. Once a community uses an item as a common medium of exchange, it functions as money."
     },
     {
       "id": "3",
@@ -152,15 +152,15 @@
     },
     {
       "id": "7",
-      "question": "What is the modern digital payment system unique to India called?",
+      "question": "Which payment system allows instant transfers between linked bank accounts using a mobile app in India?",
       "options": [
         {
           "id": "A",
-          "text": "NEFT"
+          "text": "Barter"
         },
         {
           "id": "B",
-          "text": "RTGS"
+          "text": "A postal stamp"
         },
         {
           "id": "C",
@@ -168,12 +168,12 @@
         },
         {
           "id": "D",
-          "text": "Cheque"
+          "text": "A paper passbook"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Unified Payments Interface (UPI) is India's indigenous, instant real-time digital payment system developed by NPCI that allows direct bank-to-bank mobile transfers."
+      "explanation": "UPI stands for Unified Payments Interface. The bank balances change electronically without an exchange of notes or coins."
     },
     {
       "id": "8",
@@ -327,28 +327,28 @@
     },
     {
       "id": "14",
-      "question": "How does money act as a \"store of value\"?",
+      "question": "How does money serve as a store of value?",
       "options": [
         {
           "id": "A",
-          "text": "Rots quickly"
+          "text": "Its purchasing power can never change."
         },
         {
           "id": "B",
-          "text": "Save for years without spoiling"
+          "text": "It can be saved now and spent later."
         },
         {
           "id": "C",
-          "text": "Kept in a box"
+          "text": "It guarantees that prices will fall."
         },
         {
           "id": "D",
-          "text": "Loses value"
+          "text": "It must be spent as soon as it is received."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Unlike perishable barter goods such as vegetables or milk that rot rapidly, money can be stored safely in bank accounts or vaults for decades without physically spoiling."
+      "explanation": "Money lets people carry value from one transaction to a later one. Rising prices may reduce what the saved amount can buy."
     },
     {
       "id": "15",
@@ -527,28 +527,28 @@
     },
     {
       "id": "22",
-      "question": "What does an annual salary of 60 panas indicate about the currency?",
+      "question": "A yearly salary of 60 panas could be replaced by about 3 kg of grain per day. Assuming 360 days, roughly how much grain did one pana represent?",
       "options": [
         {
           "id": "A",
-          "text": "Worthless"
+          "text": "3 kg"
         },
         {
           "id": "B",
-          "text": "Pana had extremely high purchasing power"
+          "text": "18 kg"
         },
         {
           "id": "C",
-          "text": "Massive inflation"
+          "text": "6 kg"
         },
         {
           "id": "D",
-          "text": "Used paper"
+          "text": "60 kg"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Historical records in Kautilya's Arthashastra listing modest numerical salaries in silver panas prove that single silver coins possessed significant real purchasing power in ancient markets."
+      "explanation": "The yearly grain allowance is 360 × 3 = 1,080 kg. Dividing by 60 panas gives 18 kg per pana under the stated assumption."
     },
     {
       "id": "23",
@@ -627,78 +627,78 @@
     },
     {
       "id": "26",
-      "question": "Why did the transition to digital payments (UPI) represent a revolution?",
+      "question": "A customer pays the exact bill using UPI. Which difficulty of a cash sale does this avoid?",
       "options": [
         {
           "id": "A",
-          "text": "Slower"
+          "text": "Deciding on a price"
         },
         {
           "id": "B",
-          "text": "Removed physical friction from transactions"
+          "text": "Finding the correct change"
         },
         {
           "id": "C",
-          "text": "Uses more paper"
+          "text": "Checking which item was purchased"
         },
         {
           "id": "D",
-          "text": "Requires metals"
+          "text": "Having enough funds"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Digital payments eliminated physical cash handling costs, ATM dependency, exact change friction, and geographical barriers, democratizing financial access for millions of micro-merchants."
+      "explanation": "The agreed amount is transferred electronically. Neither person needs to find smaller notes or coins to settle the bill."
     },
     {
       "id": "27",
-      "question": "What risk is inherent in a barter economy that money mitigates?",
+      "question": "A potter needs rice, but the rice seller does not want pots. How can money help?",
       "options": [
         {
           "id": "A",
-          "text": "Inflation"
+          "text": "The seller must start collecting pots."
         },
         {
           "id": "B",
-          "text": "Inability to liquidate assets quickly"
+          "text": "The potter can sell pots to someone else and use the money to buy rice."
         },
         {
           "id": "C",
-          "text": "Too many banks"
+          "text": "The potter can take rice without paying."
         },
         {
           "id": "D",
-          "text": "Counterfeiting"
+          "text": "The price of rice becomes zero."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "In a barter economy, finding a matching trade partner can take days or weeks (illiquidity); money solves this by providing instant liquidity accepted everywhere immediately."
+      "explanation": "Money separates the sale and the purchase. The two people no longer need to want each other’s goods at the same time."
     },
     {
       "id": "28",
-      "question": "Why is the control of currency issuance crucial for a modern state?",
+      "question": "Why is it useful for people to recognise an authorised issuer of currency?",
       "options": [
         {
           "id": "A",
-          "text": "Print endless"
+          "text": "It guarantees that prices never change."
         },
         {
           "id": "B",
-          "text": "Maintain economic stability and sovereign authority"
+          "text": "It helps people trust the notes they accept in payment."
         },
         {
           "id": "C",
-          "text": "Make coins shiny"
+          "text": "It lets each shop print its own notes."
         },
         {
           "id": "D",
-          "text": "Ban trade"
+          "text": "It makes every product cost the same."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Unregulated money printing causes hyperinflation that destroys purchasing power; central bank control (RBI) ensures money supply grows steadily with economic productivity to preserve economic stability."
+      "explanation": "People can use common security features to recognise genuine notes. Trust in the issuer supports acceptance of the currency."
     },
     {
       "id": "29",

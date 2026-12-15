@@ -144,8 +144,8 @@
       "difficulty": "Medium",
       "question": "Observe the pattern: 1×1=1; 11×11=121; 111×111=12321. What will be the value of 1111×1111?",
       "questionHi": "पैटर्न का अवलोकन कीजिए: 1×1=1; 11×11=121; 111×111=12321। 1111×1111 का मान क्या होगा?",
-      "answer": "Following the palindromic number pattern where multiplying a number made of n ones by itself counts up to n and then backwards to 1, for four ones (1111 × 1111), the result will count up to 4 and then down: 1234321.",
-      "answerHi": "पैलिंड्रोमिक संख्या पैटर्न के अनुसार, जहाँ n बार 1 वाली संख्या को स्वयं से गुणा करने पर गिनती 1 से n तक बढ़ती है और फिर घटते हुए 1 तक आती है, चार बार 1 (1111 × 1111) के गुणनफल का मान 1234321 होगा।",
+      "answer": "Write 1111 × 1111 as 1111 + 11110 + 111100 + 1111000. The columns contain 1, 2, 3, 4, 3, 2 and 1 ones, so there is no carry. The product is 1234321. The same counting pattern works for up to 9 ones, after which carrying changes it.",
+      "answerHi": "1111 × 1111 को 1111 + 11110 + 111100 + 1111000 लिखिए। स्तंभों में क्रमशः 1, 2, 3, 4, 3, 2 और 1 बार अंक एक आता है, इसलिए कोई हासिल नहीं बनता। गुणनफल 1234321 है। यह पैटर्न 9 बार लिखे गए एक तक चलता है। इसके बाद हासिल बनने से पैटर्न बदल जाता है।",
       "keyPoints": [
         "पैलिंड्रोमिक पैटर्न की पहचान (Identification of palindromic pattern)",
         "4 अंकों तक आरोही और फिर अवरोही क्रम (Count up to 4, then down to 1)",

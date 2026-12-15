@@ -2,7 +2,7 @@
   "questions": [
     {
       "id": "1",
-      "question": "What stays constant in a balanced chemical equation?",
+      "question": "Which count must be the same on both sides of a balanced chemical equation?",
       "options": [
         {
           "id": "A",
@@ -18,11 +18,11 @@
         },
         {
           "id": "D",
-          "text": "Atoms of each element"
+          "text": "The number of atoms of each element"
         }
       ],
       "correctAnswerId": "D",
-      "explanation": "Atoms are rearranged during chemical reactions.",
+      "explanation": "The atoms are rearranged into products, so balancing preserves the count of each kind of atom.",
       "difficulty": "Easy"
     },
     {

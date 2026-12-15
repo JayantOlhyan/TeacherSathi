@@ -97,14 +97,13 @@
       "type": "short",
       "marks": 2,
       "difficulty": "Easy",
-      "question": "State the divisibility rules for 2 and 5. Is the number 34,570 divisible by both 2 and 5?",
-      "questionHi": "2 और 5 से विभाज्यता के नियम बताइए। क्या संख्या 34,570, 2 और 5 दोनों से विभाज्य है?",
-      "answer": "Divisibility rule for 2: A number is divisible by 2 if its ones (unit) digit is 0, 2, 4, 6, or 8 (an even digit). \nDivisibility rule for 5: A number is divisible by 5 if its ones (unit) digit is either 0 or 5. \nFor the number 34,570, the ones digit is 0. Since 0 satisfies both rules, 34,570 is divisible by both 2 and 5 (and hence by 10).",
-      "answerHi": "2 से विभाज्यता का नियम: यदि किसी संख्या का इकाई का अंक 0, 2, 4, 6 या 8 (सम अंक) हो, तो वह 2 से विभाज्य होती है।\n5 से विभाज्यता का नियम: यदि किसी संख्या का इकाई का अंक 0 या 5 हो, तो वह 5 से विभाज्य होती है।\nसंख्या 34,570 में इकाई का अंक 0 है। चूँकि 0 दोनों नियमों को पूरा करता है, अतः 34,570, 2 और 5 दोनों से पूर्णतः विभाज्य है।",
+      "question": "Find the digit sum of 34,570. Interchange the digits 3 and 7. Write the new number and explain what happens to its digit sum.",
+      "questionHi": "34,570 के अंकों का योग ज्ञात कीजिए। 3 और 7 के स्थान बदलकर नई संख्या लिखिए। समझाइए कि अंकों के योग पर क्या प्रभाव पड़ता है।",
+      "answer": "The digit sum is 3 + 4 + 5 + 7 + 0 = 19. Interchanging 3 and 7 gives 74,530. The same digits are added in a different order, so the sum remains 19.",
+      "answerHi": "अंकों का योग 3 + 4 + 5 + 7 + 0 = 19 है। 3 और 7 के स्थान बदलने पर 74,530 मिलता है। वही अंक दूसरे क्रम में जुड़ते हैं, इसलिए योग 19 ही रहता है।",
       "keyPoints": [
-        "2 का नियम: इकाई का अंक 0, 2, 4, 6, 8 (Rule for 2: unit digit is even)",
-        "5 का नियम: इकाई का अंक 0 या 5 (Rule for 5: unit digit is 0 or 5)",
-        "34,570 का इकाई अंक 0 है ➔ दोनों से विभाज्य (34,570 ends in 0 ➔ divisible by both 2 and 5)"
+        "Digit sum / अंकों का योग = 19",
+        "74,530 also has digit sum 19 / 74,530 के अंकों का योग भी 19 है"
       ]
     },
     {
@@ -284,15 +283,14 @@
       "type": "short",
       "marks": 3,
       "difficulty": "Medium",
-      "question": "Without actual division, explain how you can determine if a number is divisible by 9 and by 10. Check whether 81,450 is divisible by both 9 and 10.",
-      "questionHi": "बिना वास्तविक भाग दिए स्पष्ट कीजिए कि आप कैसे ज्ञात कर सकते हैं कि कोई संख्या 9 और 10 से विभाज्य है या नहीं। जाँच कीजिए कि क्या 81,450, 9 और 10 दोनों से विभाज्य है।",
-      "answer": "Divisibility rule for 9: A number is divisible by 9 if the sum of all its digits is a multiple of 9.\nDivisibility rule for 10: A number is divisible by 10 if and only if its ones (unit) digit is 0.\nChecking 81,450:\n1) Check for 10: The ones digit is 0, so 81,450 is exactly divisible by 10.\n2) Check for 9: Sum of digits = 8 + 1 + 4 + 5 + 0 = 18. Since 18 is a multiple of 9 (18 ÷ 9 = 2), 81,450 is exactly divisible by 9.\nTherefore, 81,450 is divisible by both 9 and 10 (and hence by 90).",
-      "answerHi": "9 से विभाज्यता का नियम: यदि किसी संख्या के सभी अंकों का योग 9 का गुणज हो, तो वह संख्या 9 से विभाज्य होती है।\n10 से विभाज्यता का नियम: कोई संख्या 10 से केवल तभी विभाज्य होती है जब उसका इकाई का अंक 0 हो।\n81,450 की जाँच:\n1) 10 से जाँच: इकाई का अंक 0 है, अतः संख्या 10 से पूर्णतः विभाज्य है।\n2) 9 से जाँच: अंकों का योग = 8 + 1 + 4 + 5 + 0 = 18। चूँकि 18, 9 का गुणज है (18 ÷ 9 = 2), अतः संख्या 9 से पूर्णतः विभाज्य है।\nअतः 81,450, 9 और 10 दोनों से पूर्णतः विभाज्य है।",
+      "question": "Use the digits of 81,450 exactly once to make the largest and smallest five-digit numbers. Explain where zero goes in the smaller number. Find the difference.",
+      "questionHi": "81,450 के प्रत्येक अंक का एक बार प्रयोग करके पाँच अंकों की सबसे बड़ी और सबसे छोटी संख्याएँ बनाइए। बताइए कि छोटी संख्या में शून्य कहाँ आएगा। दोनों संख्याओं का अंतर ज्ञात कीजिए।",
+      "answer": "Descending digits give 85,410. A five-digit number cannot start with 0, so start with 1 and put 0 immediately after it. The remaining digits go in increasing order, giving 10,458. The difference is 85,410 − 10,458 = 74,952.",
+      "answerHi": "घटते क्रम से 85,410 मिलता है। पाँच अंकों की संख्या 0 से शुरू नहीं हो सकती, इसलिए पहले 1 और उसके तुरंत बाद 0 लिखिए। शेष अंकों को बढ़ते क्रम में रखने से 10,458 मिलता है। अंतर 85,410 − 10,458 = 74,952 है।",
       "keyPoints": [
-        "9 का नियम: अंकों का योग 9 से विभाज्य (Rule for 9: sum of digits is a multiple of 9)",
-        "10 का नियम: इकाई का अंक 0 (Rule for 10: unit digit is 0)",
-        "अंकों का योग 18 ➔ 9 से विभाज्य (Sum of digits is 18 ➔ divisible by 9)",
-        "इकाई अंक 0 ➔ 10 से विभाज्य (Ends in 0 ➔ divisible by 10)"
+        "Largest / सबसे बड़ी = 85,410",
+        "Smallest / सबसे छोटी = 10,458",
+        "Difference / अंतर = 74,952"
       ]
     },
     {

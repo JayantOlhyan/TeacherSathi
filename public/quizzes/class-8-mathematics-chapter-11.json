@@ -352,7 +352,7 @@
     },
     {
       "id": "15",
-      "question": "If a standard 3D cube is viewed directly and flatly from one face, its 2D optical projection is a:",
+      "question": "When a cube is viewed directly along a line perpendicular to one face, what is the most specific name for its outline?",
       "options": [
         {
           "id": "A",
@@ -577,7 +577,7 @@
     },
     {
       "id": "24",
-      "question": "When a physical cube is angled symmetrically so its optical outline has 4 equal outer edges but contains no right angles, the projection is definitively a:",
+      "question": "A drawing of a solid has a four-sided outline with four equal sides and no right angles. Which is its most specific name?",
       "options": [
         {
           "id": "A",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "A rhombus has 4 equal sides but its interior angles are not necessarily 90°."
+      "explanation": "All four sides of the outline are equal, so it is a rhombus. As it has no right angles, it is not a square."
     },
     {
       "id": "25",
@@ -677,11 +677,11 @@
     },
     {
       "id": "28",
-      "question": "Which specific type of drafting projection aids designers in drawing 3D shapes where all edges of a cube appear strictly equal in length?",
+      "question": "Which drawing method shows a cube with the three projected axes equally scaled and 120° apart?",
       "options": [
         {
           "id": "A",
-          "text": "Orthographic"
+          "text": "Front view alone"
         },
         {
           "id": "B",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Isometric projection displays all three axes equally scaled (at 120° apart)."
+      "explanation": "An isometric drawing uses the same scale along all three axes. The three axes in the drawing are 120° apart."
     },
     {
       "id": "29",

@@ -602,7 +602,7 @@
     },
     {
       "id": "25",
-      "question": "If a perfect square and a perfect circle possess the exact same perimeter, which shape intrinsically encloses the larger area?",
+      "question": "A square and a circle have the same perimeter. Which encloses the larger area?",
       "options": [
         {
           "id": "A",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "A circle is the most efficient shape, enclosing the maximum possible 2D area for any given fixed perimeter."
+      "explanation": "For perimeter P, the square has area P²/16 and the circle has area P²/(4π). Since π is less than 4, the circle has the larger area."
     },
     {
       "id": "26",
@@ -727,7 +727,7 @@
     },
     {
       "id": "30",
-      "question": "The central diagonal of a quadrilateral-shaped field is 24 m, and the perpendiculars dropped onto it from the remaining opposite vertices are 8 m and 13 m respectively. The total area of the field is:",
+      "question": "A diagonal of a convex quadrilateral field is 24 m long. The perpendicular distances from the other two vertices to the diagonal are 8 m and 13 m. What is the area of the field?",
       "options": [
         {
           "id": "A",

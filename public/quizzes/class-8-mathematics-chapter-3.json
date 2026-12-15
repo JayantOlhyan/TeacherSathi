@@ -102,7 +102,7 @@
     },
     {
       "id": "5",
-      "question": "The indigenous Gumulgal people of Australia naturally counted utilizing a base of:",
+      "question": "In the Gumulgal number names described in the chapter, which group size is repeated when naming the numbers from 3 to 6?",
       "options": [
         {
           "id": "A",
@@ -123,7 +123,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The Gumulgal language of Australia traditionally utilized a binary (base-2) counting system where numbers were constructed from words for 1 ('urapon') and 2 ('ukasar')."
+      "explanation": "The name for 2 is ukasar. For example, 5 is counted as 2 + 2 + 1. This grouping in pairs is different from writing a number in binary place-value notation."
     },
     {
       "id": "6",
@@ -177,15 +177,15 @@
     },
     {
       "id": "8",
-      "question": "Roman numerals are notoriously inefficient because they lack a symbol for:",
+      "question": "Which of these numbers has no corresponding symbol in standard Roman numerals?",
       "options": [
         {
           "id": "A",
-          "text": "Ten"
+          "text": "One"
         },
         {
           "id": "B",
-          "text": "Fifty"
+          "text": "Five"
         },
         {
           "id": "C",
@@ -193,12 +193,12 @@
         },
         {
           "id": "D",
-          "text": "One Hundred"
+          "text": "Ten"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The Roman numeral system completely lacks a symbol or concept for zero, making positional arithmetic and complex calculations extremely cumbersome."
+      "explanation": "Standard Roman numerals use symbols such as I, V and X. They do not use a zero digit to mark an empty place."
     },
     {
       "id": "9",
@@ -252,7 +252,7 @@
     },
     {
       "id": "11",
-      "question": "Hypothetically, if human anatomy featured only 8 fingers, our default counting system would likely be:",
+      "question": "Which base uses exactly eight digits, from 0 through 7?",
       "options": [
         {
           "id": "A",
@@ -273,7 +273,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Base-10 evolved because humans possess 10 fingers on two hands. If humans naturally had only 8 digits, our foundational arithmetic would logically center around base-8 (octal)."
+      "explanation": "A positional numeral system in base b uses the digits from 0 to b − 1. The digits 0 through 7 give base 8."
     },
     {
       "id": "12",
@@ -377,28 +377,28 @@
     },
     {
       "id": "16",
-      "question": "The Mayan numerical system utilized a third landmark number of 360 rather than 400. This anomaly is directly tied to their:",
+      "question": "The chapter describes a Mayan counting system in which the third landmark is 360. Which calculation gives this number using groups of 20?",
       "options": [
         {
           "id": "A",
-          "text": "Polytheistic religion"
+          "text": "16 × 20"
         },
         {
           "id": "B",
-          "text": "Solar calendar system"
+          "text": "18 × 20"
         },
         {
           "id": "C",
-          "text": "Anatomical counting methods"
+          "text": "19 × 20"
         },
         {
           "id": "D",
-          "text": "Maritime trade routes"
+          "text": "20 × 20"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "While base-20 logically progresses from 1 to 20 to 400 (20²), the Mayans modified the third tier to 18 × 20 = 360 to align precisely with their solar calendar year."
+      "explanation": "There are 18 groups of 20 in 360. A strict base-20 system would instead use 20 × 20 = 400. The textbook mentions a possible link with calendars."
     },
     {
       "id": "17",
@@ -727,28 +727,28 @@
     },
     {
       "id": "30",
-      "question": "The Sanskrit term \"khanda-gunanam,\" utilized by the mathematician Brahmagupta, translates to which operational technique?",
+      "question": "In a decimal place-value system, why does moving every digit of 354 one place to the left and inserting a zero in the units place give 3540?",
       "options": [
         {
           "id": "A",
-          "text": "Creation of magic squares"
+          "text": "Every digit increases by one"
         },
         {
           "id": "B",
-          "text": "Multiplication by separated parts (distributivity)"
+          "text": "Each digit’s place value is multiplied by 10"
         },
         {
           "id": "C",
-          "text": "Subtracting complex fractions"
+          "text": "Each digit’s place value is divided by 10"
         },
         {
           "id": "D",
-          "text": "Factoring quadratic equations"
+          "text": "A zero adds ten units"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Brahmagupta defined 'khanda-gunanam' (breaking up the multiplier into parts) as the core geometric and algebraic justification for the distributive property: a(b+c) = ab + ac."
+      "explanation": "Each digit moves to a place worth ten times as much. The 3 now represents 3000, the 5 represents 500 and the 4 represents 40."
     }
   ]
 }

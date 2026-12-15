@@ -264,8 +264,8 @@
       "difficulty": "Hard",
       "question": "A regular hexagon is inscribed in a circular table cover of radius 28 cm. The six regions inside the circle but outside the hexagon are embroidered at ₹0.35 per cm². Find the total cost using $\\pi\\approx22/7$ and $\\sqrt{3}\\approx1.7$.",
       "questionHi": "28 सेमी त्रिज्या वाले गोल मेज़पोश में एक सम षट्भुज अंकित है। वृत्त के अंदर और षट्भुज के बाहर के छह भागों पर ₹0.35 प्रति वर्ग सेमी की दर से कढ़ाई की जाती है। $\\pi\\approx22/7$ और $\\sqrt{3}\\approx1.7$ लेकर कुल लागत ज्ञात कीजिए।",
-      "answer": "The circle has area $(22/7)\\times28^2=2464$ cm² using the given approximation. Joining the centre to the vertices gives six equilateral triangles of side 28 cm. Each has area $(1.7/4)\\times28^2=333.2$ cm². The embroidered area is $2464-6\\times333.2=464.8$ cm². The estimated cost is ₹$464.8\\times0.35=$ ₹162.68.",
-      "answerHi": "दिए गए सन्निकट मान से वृत्त का क्षेत्रफल $(22/7)\\times28^2=2464$ वर्ग सेमी है। केंद्र को शीर्षों से जोड़ने पर 28 सेमी भुजा वाले छह समबाहु त्रिभुज बनते हैं। प्रत्येक का क्षेत्रफल $(1.7/4)\\times28^2=333.2$ वर्ग सेमी है। कढ़ाई का क्षेत्रफल $2464-6\\times333.2=464.8$ वर्ग सेमी है। अनुमानित लागत ₹$464.8\\times0.35=$ ₹162.68 है।",
+      "answer": "The circle has area $(22/7)\\times28^2=2464$ cm² using the given approximation. Joining the centre to the vertices gives six equilateral triangles of side 28 cm. Each has area $(1.7/4)\\times28^2=333.2$ cm². The embroidered area is $2464-6\\times333.2=464.8$ cm². The estimated cost in rupees is $464.8\\times0.35=162.68$.",
+      "answerHi": "दिए गए सन्निकट मान से वृत्त का क्षेत्रफल $(22/7)\\times28^2=2464$ वर्ग सेमी है। केंद्र को शीर्षों से जोड़ने पर 28 सेमी भुजा वाले छह समबाहु त्रिभुज बनते हैं। प्रत्येक का क्षेत्रफल $(1.7/4)\\times28^2=333.2$ वर्ग सेमी है। कढ़ाई का क्षेत्रफल $2464-6\\times333.2=464.8$ वर्ग सेमी है। रुपये में रुपये में अनुमानित लागत $464.8\\times0.35=162.68$ है।",
       "keyPoints": [
         "Area of circle = 2464 cm²",
         "Area of hexagon = 6 × 333.2 cm²",

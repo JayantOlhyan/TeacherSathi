@@ -77,27 +77,27 @@
     },
     {
       "id": "4",
-      "question": "A spherical mirror has radius of curvature 40 cm. What is the magnitude of its focal length?",
+      "question": "A small-aperture concave mirror brings parallel rays close to its principal axis to a focus 15 cm from its pole. How far from the pole is its centre of curvature?",
       "options": [
         {
           "id": "A",
-          "text": "10 cm"
+          "text": "7.5 cm"
         },
         {
           "id": "B",
-          "text": "20 cm"
+          "text": "30 cm"
         },
         {
           "id": "C",
-          "text": "40 cm"
+          "text": "15 cm"
         },
         {
           "id": "D",
-          "text": "80 cm"
+          "text": "60 cm"
         }
       ],
       "correctAnswerId": "B",
-      "explanation": "The focal length of a spherical mirror is half its radius for paraxial rays.",
+      "explanation": "For this mirror the radius of curvature is twice the focal length in magnitude. The distance is 2 × 15 cm = 30 cm.",
       "difficulty": "Medium"
     },
     {

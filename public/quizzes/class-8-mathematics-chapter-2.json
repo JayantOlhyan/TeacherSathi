@@ -18,7 +18,7 @@
         },
         {
           "id": "D",
-          "text": "12¹"
+          "text": "3²"
         }
       ],
       "difficulty": "Easy",
@@ -43,7 +43,7 @@
         },
         {
           "id": "D",
-          "text": "Index"
+          "text": "Product"
         }
       ],
       "difficulty": "Easy",
@@ -277,11 +277,11 @@
     },
     {
       "id": "12",
-      "question": "Express the algebraic law xᵃ × xᵇ as a single power:",
+      "question": "For a nonzero x and integer exponents a and b, which single power equals xᵃ × xᵇ?",
       "options": [
         {
           "id": "A",
-          "text": "xᵃ × ᵇ"
+          "text": "xᵃᵇ"
         },
         {
           "id": "B",
@@ -293,7 +293,7 @@
         },
         {
           "id": "D",
-          "text": "xᵃ/ᵇ"
+          "text": "xᵇ⁻ᵃ"
         }
       ],
       "difficulty": "Medium",
@@ -402,7 +402,7 @@
     },
     {
       "id": "17",
-      "question": "A negative exponent, such as y⁻², is mathematically equivalent to:",
+      "question": "For y ≠ 0, which expression equals y⁻² for every y?",
       "options": [
         {
           "id": "A",
@@ -539,7 +539,7 @@
         },
         {
           "id": "C",
-          "text": "10²"
+          "text": "10³"
         },
         {
           "id": "D",
@@ -677,7 +677,7 @@
     },
     {
       "id": "28",
-      "question": "Erasing half of a 16-unit line three successive times is algebraically modeled as:",
+      "question": "A line segment is 16 units long. Half of the remaining length is erased at each of three steps. Which expression gives the final length?",
       "options": [
         {
           "id": "A",
@@ -693,7 +693,7 @@
         },
         {
           "id": "D",
-          "text": "4² ÷ 3"
+          "text": "16 − 3"
         }
       ],
       "difficulty": "Hard",

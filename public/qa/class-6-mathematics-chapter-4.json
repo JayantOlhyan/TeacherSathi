@@ -24,13 +24,12 @@
       "difficulty": "Easy",
       "question": "What are tally marks? Explain how the number 8 and the number 13 are represented using tally marks.",
       "questionHi": "मिलान चिह्न (Tally Marks) क्या होते हैं? स्पष्ट कीजिए कि संख्या 8 और संख्या 13 को मिलान चिह्नों द्वारा कैसे दर्शाया जाता है।",
-      "answer": "Tally marks are symbolic counting marks used to record and organize data rapidly into groups of five. The first four counts are represented by four vertical lines (||||), and the fifth count is represented by a diagonal line crossing across the four vertical lines (||||). \n- Number 8 is represented as: |||| ||| (one group of 5 plus 3 vertical lines).\n- Number 13 is represented as: |||| |||| ||| (two groups of 5 plus 3 vertical lines).",
-      "answerHi": "मिलान चिह्न (टैली चिह्न) तेजी से आँकड़ों को गिनने और उन्हें 5-5 के समूहों में व्यवस्थित करने के लिए प्रयुक्त सांकेतिक चिह्न हैं। पहली चार गिनती चार खड़ी रेखाओं (||||) से दर्शाई जाती है, और पाँचवीं गिनती इन चारों रेखाओं को काटती हुई एक तिरछी रेखा द्वारा दर्शाई जाती है (||||)।\n- संख्या 8 को इस प्रकार दर्शाया जाता है: |||| ||| (5 का 1 समूह + 3 खड़ी रेखाएँ)।\n- संख्या 13 को इस प्रकार दर्शाया जाता है: |||| |||| ||| (5 के 2 समूह + 3 खड़ी रेखाएँ)।",
+      "answer": "Tally marks record one count per stroke. Make 4 vertical strokes and draw the fifth diagonally across them to form a group of 5. For 8, draw 1 complete group and 3 extra strokes. For 13, draw 2 complete groups and 3 extra strokes.",
+      "answerHi": "मिलान चिह्नों में हर रेखा एक गिनती दिखाती है। पहले 4 खड़ी रेखाएँ खींचिए। पाँचवीं रेखा इन चारों को तिरछा काटती है और 5 का समूह पूरा करती है। 8 के लिए 1 पूरा समूह और 3 खड़ी रेखाएँ खींचिए। 13 के लिए 2 पूरे समूह और 3 खड़ी रेखाएँ खींचिए।",
       "keyPoints": [
-        "5-5 के समूहों में गिनती का सांकेतिक तरीका (Counting in groups of five using symbolic slashes)",
-        "4 खड़ी रेखाएँ + 1 तिरछी काटने वाली रेखा = 5 (Four vertical lines + one diagonal slash = group of 5)",
-        "संख्या 8 का निरूपण: |||| ||| (Representation of 8)",
-        "संख्या 13 का निरूपण: |||| |||| ||| (Representation of 13)"
+        "Cross the first four strokes with the fifth / पाँचवीं रेखा पहली चार रेखाओं को काटती है",
+        "8 = 5 + 3",
+        "13 = 5 + 5 + 3"
       ]
     },
     {
@@ -258,7 +257,7 @@
       "question": "A bar graph representing marks scored by a student out of 100 in five subjects shows the following bar heights (with scale: 1 cm = 10 marks): Hindi (7.5 cm), English (6.0 cm), Mathematics (9.5 cm), Science (8.5 cm), Social Science (7.0 cm). \n(a) Calculate the exact marks obtained in Mathematics and in Hindi. \n(b) Find the total marks obtained across all five subjects and calculate the student's average (mean) marks per subject.",
       "questionHi": "पाँच विषयों में 100 में से एक विद्यार्थी द्वारा प्राप्त अंकों को दर्शाने वाले दंड आलेख में दंडों की ऊँचाइयाँ इस प्रकार हैं (पैमाना: 1 सेमी = 10 अंक): हिंदी (7.5 सेमी), अंग्रेजी (6.0 सेमी), गणित (9.5 सेमी), विज्ञान (8.5 सेमी), सामाजिक विज्ञान (7.0 सेमी)।\n(क) गणित और हिंदी में प्राप्त सटीक अंक ज्ञात कीजिए।\n(ख) पाँचों विषयों में प्राप्त कुल अंक ज्ञात कीजिए तथा प्रति विषय विद्यार्थी के औसत (माध्य) अंक की गणना कीजिए।",
       "answer": "Given Scale: 1 cm bar height = 10 marks.\n(a) Marks Obtained in Mathematics and Hindi:\n- Mathematics marks = Height × Scale = 9.5 cm × 10 = 95 marks.\n- Hindi marks = Height × Scale = 7.5 cm × 10 = 75 marks.\n\n(b) Total Marks and Average (Mean):\n- English = 6.0 × 10 = 60 marks; Science = 8.5 × 10 = 85 marks; Social Science = 7.0 × 10 = 70 marks.\n- Total Marks = 75 + 60 + 95 + 85 + 70 = 385 marks.\n- Average (Mean) Marks = Total Marks ÷ Number of Subjects = 385 ÷ 5 = 77 marks per subject.",
-      "answerHi": "दिया गया पैमाना: 1 सेमी ऊँचाई = 10 अंक।\n(क) गणित और हिंदी में प्राप्त अंक:\n- गणित के अंक = ऊँचाई × पैमाना = 9.5 सेमी × 10 = 95 अंक।\n- हिंदी के अंक = ऊँचाई × पैमाना = 7.5 सेमी × 10 = 75 अंक।\n\n(ख) कुल अंक और औसत (माध्य):\n- अंग्रेजी = 60 अंक; विज्ञान = 85 अंक; सामाजिक विज्ञान = 70 अंक।\n- कुल प्राप्त अंक = 75 + 60 + 95 + 85 + 70 = 385 अंक।\n- औसत (माध्य) अंक = कुल अंक ÷ विषयों की संख्या = 385 ÷ 5 = 77 अंक प्रति विषय।",
+      "answerHi": "दिया गया पैमाना: 1 सेमी ऊँचाई = 10 अंक।\n(क) गणित और हिंदी में प्राप्त अंक:\n- गणित के अंक = ऊँचाई × पैमाना = 9.5 सेमी × 10 = 95 अंक।\n- हिंदी के अंक = ऊँचाई × पैमाना = 7.5 सेमी × 10 = 75 अंक।\n\n(ख) कुल अंक और औसत (माध्य):\n- अंग्रेजी में 6.0 × 10 = 60 अंक, विज्ञान में 8.5 × 10 = 85 अंक और सामाजिक विज्ञान में 7.0 × 10 = 70 अंक हैं।\n- कुल प्राप्त अंक = 75 + 60 + 95 + 85 + 70 = 385 अंक।\n- औसत (माध्य) अंक = कुल अंक ÷ विषयों की संख्या = 385 ÷ 5 = 77 अंक प्रति विषय।",
       "keyPoints": [
         "गणित के अंक: 9.5 × 10 = 95 अंक (Mathematics = 95 marks)",
         "हिंदी के अंक: 7.5 × 10 = 75 अंक (Hindi = 75 marks)",

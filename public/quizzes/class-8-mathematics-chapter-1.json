@@ -85,7 +85,7 @@
         },
         {
           "id": "B",
-          "text": "6 + 6"
+          "text": "6³"
         },
         {
           "id": "C",
@@ -277,7 +277,7 @@
     },
     {
       "id": "12",
-      "question": "Based on Queen Ratnamanjuri's locker puzzle, which lockers remain open?",
+      "question": "Lockers 1 to 100 start closed. On each round n from 1 to 100, every locker whose number is a multiple of n is toggled once. Which numbers label the lockers left open?",
       "options": [
         {
           "id": "A",
@@ -327,7 +327,7 @@
     },
     {
       "id": "14",
-      "question": "If a number possesses exactly 3 zeros at its end, how many zeros will its square contain?",
+      "question": "A positive integer ends in exactly three zeros. How many trailing zeros does its square have?",
       "options": [
         {
           "id": "A",
@@ -552,7 +552,7 @@
     },
     {
       "id": "23",
-      "question": "By what smallest integer must 2028 be divided to yield a perfect square?",
+      "question": "What is the smallest positive integer by which 2028 must be divided to give a perfect square?",
       "options": [
         {
           "id": "A",
@@ -677,7 +677,7 @@
     },
     {
       "id": "28",
-      "question": "To make 2³ × 3² × 5³ a perfect square, the least multiplier is:",
+      "question": "What is the least positive integer that multiplies 2³ × 3² × 5³ to give a perfect square?",
       "options": [
         {
           "id": "A",

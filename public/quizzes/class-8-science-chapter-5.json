@@ -517,7 +517,7 @@
         },
         {
           "id": "B",
-          "text": "The nail experiences a gravitational force greater than the displaced water's buoyant force, while the block does not"
+          "text": "The floating block displaces its own weight of water. The fully immersed nail displaces less than its weight."
         },
         {
           "id": "C",
@@ -559,11 +559,11 @@
     },
     {
       "id": "23",
-      "question": "Assertion",
+      "question": "Assertion (A) The same object weighs less on the Moon than on Earth. Reason (R) The Moon’s gravitational pull on the object at its surface is weaker than Earth’s at its surface.",
       "options": [
         {
           "id": "A",
-          "text": ": The measured weight of an object changes depending on its specific location in the universe. Reason (R): Weight is the gravitational force exerted on an object, and the strength of gravity varies by planet.(A) Both A and R are true, and R is the correct explanation"
+          "text": "Both A and R are true, and R explains A."
         },
         {
           "id": "B",
@@ -580,7 +580,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "An object with unchanged mass weighs less on the Moon because lunar gravity is weaker."
+      "explanation": "The object’s mass stays the same. Its weight on the Moon is about one-sixth of its weight on Earth because lunar gravity is weaker."
     },
     {
       "id": "24",

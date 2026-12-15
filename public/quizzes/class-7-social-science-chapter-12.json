@@ -385,7 +385,7 @@
         },
         {
           "id": "B",
-          "text": "Buy in bulk, providing immediate cash"
+          "text": "They can purchase large quantities from producers."
         },
         {
           "id": "C",
@@ -398,7 +398,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Wholesalers purchase entire harvests directly from farmers in bulk, absorbing storage risks and providing immediate cash flow so farmers can invest in next season's crop."
+      "explanation": "Bulk purchases allow a producer to sell to fewer buyers. The time of payment depends on the terms of the sale."
     },
     {
       "id": "17",
@@ -577,53 +577,53 @@
     },
     {
       "id": "24",
-      "question": "How does the rise of e-commerce disrupt the traditional wholesale chain?",
+      "question": "How can online sales change the route goods take to consumers?",
       "options": [
         {
           "id": "A",
-          "text": "Adds middlemen"
+          "text": "Every online order must pass through a village fair."
         },
         {
           "id": "B",
-          "text": "Connects producers directly to consumers"
+          "text": "An online seller may dispatch goods from a warehouse to a buyer."
         },
         {
           "id": "C",
-          "text": "Uses barter"
+          "text": "Online orders eliminate the need to transport physical goods."
         },
         {
           "id": "D",
-          "text": "Stops all trade"
+          "text": "Every producer must personally deliver each parcel."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Direct-to-consumer (D2C) e-commerce platforms allow manufacturers and artisans to bypass traditional wholesale middlemen and city distributors entirely, shipping directly to buyers via logistics networks."
+      "explanation": "Orders placed online may bypass a local shop, while storage, packing and delivery still connect producers to buyers."
     },
     {
       "id": "25",
-      "question": "Why might the government set a 'price floor' (like MSP) for crops?",
+      "question": "How can government procurement at a minimum support price help farmers when market prices fall?",
       "options": [
         {
           "id": "A",
-          "text": "Tax farmers"
+          "text": "It requires farmers to stop producing food."
         },
         {
           "id": "B",
-          "text": "Ensure farmers recover costs when prices crash"
+          "text": "Farmers who sell through that procurement receive the announced support price."
         },
         {
           "id": "C",
-          "text": "Make food expensive"
+          "text": "It makes every crop cost the same."
         },
         {
           "id": "D",
-          "text": "Ban farming"
+          "text": "It prevents all changes in the market price."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Minimum Support Price (MSP) acts as an agricultural safety net, guaranteeing farmers a remunerative floor price from the state so they do not suffer ruinous losses during market price crashes."
+      "explanation": "Procurement at the support price can protect participating farmers against a lower market price. It does not guarantee that every private sale receives that price."
     },
     {
       "id": "26",
@@ -652,53 +652,53 @@
     },
     {
       "id": "27",
-      "question": "What happens to prices in a market if a monopoly exists?",
+      "question": "Why might the only seller in a local market have more power to set prices?",
       "options": [
         {
           "id": "A",
-          "text": "Prices drop"
+          "text": "Buyers can always switch to many nearby sellers."
         },
         {
           "id": "B",
-          "text": "Seller inflates prices due to no competition"
+          "text": "Buyers have fewer alternatives if the seller raises the price."
         },
         {
           "id": "C",
-          "text": "Prices vanish"
+          "text": "A sole seller must give away goods."
         },
         {
           "id": "D",
-          "text": "Government pays"
+          "text": "Customers have unlimited money."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "In a monopoly, where a single seller controls the entire supply of a commodity without competition, the monopolist can artificially restrict output and inflate prices to extract excessive profits."
+      "explanation": "Limited competition can give the seller more influence over prices. It does not guarantee that customers will buy at any price."
     },
     {
       "id": "28",
-      "question": "How does advertising influence the demand side of a market?",
+      "question": "How can an advertisement affect demand for a product?",
       "options": [
         {
           "id": "A",
-          "text": "Stops buying"
+          "text": "It forces every viewer to buy the product."
         },
         {
           "id": "B",
-          "text": "Shapes preferences, artificially increasing demand"
+          "text": "It may change what buyers know or prefer."
         },
         {
           "id": "C",
-          "text": "Lowers prices"
+          "text": "It automatically doubles production."
         },
         {
           "id": "D",
-          "text": "Educates farmers"
+          "text": "It makes transport unnecessary."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Persuasive advertising and brand marketing shape consumer psychology, generating awareness and emotional attachment that stimulates higher market demand for specific products over competitors."
+      "explanation": "New information can influence buying choices, though seeing an advertisement does not ensure a purchase."
     },
     {
       "id": "29",
@@ -727,28 +727,28 @@
     },
     {
       "id": "30",
-      "question": "How does global inflation affect domestic markets?",
+      "question": "If an imported product becomes costlier for a local shop, what might happen to its retail price?",
       "options": [
         {
           "id": "A",
-          "text": "Things cheaper"
+          "text": "It must fall to zero."
         },
         {
           "id": "B",
-          "text": "Imported goods expensive, driving up cost of living"
+          "text": "It may rise if the shop passes the higher cost to customers."
         },
         {
           "id": "C",
-          "text": "No effect"
+          "text": "It must always double."
         },
         {
           "id": "D",
-          "text": "Increases supply"
+          "text": "Import costs can never affect a retail price."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "When global inflation raises international commodity prices (such as crude oil or fertilizer), importing nations experience imported inflation, raising domestic transport, manufacturing, and retail grocery costs."
+      "explanation": "Import costs can affect local prices. Competition and the seller’s margin affect how much of an increase reaches buyers."
     }
   ]
 }

@@ -227,7 +227,7 @@
     },
     {
       "id": "10",
-      "question": "The perimeter of a perfect square with a side represented by $s$ is algebraically:",
+      "question": "A square has side length s. Which expression gives its perimeter?",
       "options": [
         {
           "id": "A",
@@ -248,7 +248,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Perimeter $= s + s + s + s = 4s$."
+      "explanation": "The four sides are equal, so the perimeter is s + s + s + s = 4s."
     },
     {
       "id": "11",
@@ -552,7 +552,7 @@
     },
     {
       "id": "23",
-      "question": "The generalized algebraic formula for the top of a 4-row pyramid with a bottom row of $a, b, c, d$ is:",
+      "question": "Each block of a number pyramid equals the sum of the two blocks immediately below it. If the bottom row is a, b, c, d, what is the expression at the top?",
       "options": [
         {
           "id": "A",
@@ -573,7 +573,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "Expansion follows binomial coefficients: $1, 3, 3, 1$."
+      "explanation": "The next row is a + b, b + c, c + d. Adding neighbours again gives a + 2b + c and b + 2c + d. Together they give a + 3b + 3c + d."
     },
     {
       "id": "24",
@@ -627,7 +627,7 @@
     },
     {
       "id": "26",
-      "question": "If a massive 29-row pyramid features the first 29 Virahanka-Fibonacci numbers at the bottom, the generated numbers inside the pyramid are inherently:",
+      "question": "The bottom row of a number pyramid contains the first 29 Virahanka–Fibonacci numbers in order. Each block above is the sum of the two adjacent blocks below. Which description applies to every new block?",
       "options": [
         {
           "id": "A",
@@ -648,7 +648,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Due to the additive property $F_{n} + F_{n+1} = F_{n+2}$, the internal numbers inherently follow the same sequence."
+      "explanation": "Each pair of consecutive terms adds to the next term of the sequence. Each new row therefore consists of consecutive terms of the same sequence."
     },
     {
       "id": "27",
@@ -727,7 +727,7 @@
     },
     {
       "id": "30",
-      "question": "If you actively solve $(x+3)(x-2) = x^2 + x - 6$, you are deploying the:",
+      "question": "Which property lets us multiply each term in (x + 3) by each term in (x − 2) to get x² + x − 6?",
       "options": [
         {
           "id": "A",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Expanding $(x+3)(x-2)$ uses the distributive property multiplying terms across parentheses."
+      "explanation": "Distribute the two terms to get x² − 2x + 3x − 6. Combining the two terms in x gives x² + x − 6."
     }
   ]
 }

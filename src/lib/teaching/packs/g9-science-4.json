@@ -89,7 +89,7 @@
     {
       "id": "A07",
       "marks": 2,
-      "question": "An object starts from rest at 3 m/s² for 4 s. Find final speed.",
+      "question": "An object starts from rest and accelerates uniformly at 3 m/s² for 4 s along a line. Find its final speed.",
       "solution": "Use v = 0 + at. Speed reaches 12 m/s.",
       "rubric": [
         "Use v = 0 + at.",
@@ -129,12 +129,12 @@
     {
       "id": "B01",
       "marks": 3,
-      "question": "A bicycle slows from 12 to 4 m/s in 4 s. Calculate acceleration.",
-      "solution": "Velocity change is −8 m/s. Divide by 4 s. Acceleration is −2 m/s².",
+      "question": "A bicycle moving in a straight line slows from 12 m/s to 4 m/s in 4 s. Take forward as positive. Find its average acceleration.",
+      "solution": "The change in velocity is 4 − 12 = −8 m/s. Divide this change by the elapsed time of 4 s. The average acceleration is −2 m/s².",
       "rubric": [
-        "Velocity change is −8 m/s.",
-        "Divide by 4 s.",
-        "Acceleration is −2 m/s²."
+        "The change in velocity is 4 − 12 = −8 m/s.",
+        "Divide this change by the elapsed time of 4 s.",
+        "The average acceleration is −2 m/s²."
       ]
     },
     {
@@ -323,19 +323,19 @@
     {
       "id": "C08",
       "marks": 4,
-      "question": "A pupil uses v = u + at with the initial acceleration for a whole journey. When is this justified?",
-      "solution": "The equation applies directly for constant acceleration. The initial value must remain applicable. Stops or changes in acceleration invalidate that assumption. Analyse constant-acceleration intervals separately.",
+      "question": "A pupil uses the initial acceleration in v = u + at for an entire journey. When is this method reliable? Does reaching zero velocity necessarily break the assumption?",
+      "solution": "The method is reliable when acceleration is constant throughout the interval. A change of acceleration makes the initial value unreliable for the whole journey. Velocity can pass through zero even when acceleration stays constant, as at the top of a vertical throw without air resistance. If acceleration changes between stages, analyse the stages separately.",
       "rubric": [
-        "The equation applies directly for constant acceleration.",
-        "The initial value must remain applicable.",
-        "Stops or changes in acceleration invalidate that assumption.",
-        "Analyse constant-acceleration intervals separately."
+        "The method is reliable when acceleration is constant throughout the interval.",
+        "A change of acceleration makes the initial value unreliable for the whole journey.",
+        "Velocity can pass through zero even when acceleration stays constant, as at the top of a vertical throw without air resistance.",
+        "If acceleration changes between stages, analyse the stages separately."
       ]
     },
     {
       "id": "C09",
       "marks": 4,
-      "question": "Car A travels at 12 m/s. Car B starts 30 m behind at 15 m/s on the same straight road. When and where does B catch A relative to A’s start?",
+      "question": "Two cars travel in the same direction along a straight road at constant speeds. Car A travels at 12 m/s and car B starts 30 m behind it at 15 m/s. When and how far from A’s starting point does B catch A?",
       "solution": "The closing speed is 3 m/s. The initial gap is 30 m. Catch-up time is 10 s. A travels 120 m before they meet.",
       "rubric": [
         "The closing speed is 3 m/s.",

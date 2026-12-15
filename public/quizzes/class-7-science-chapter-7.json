@@ -377,7 +377,7 @@
     },
     {
       "id": "16",
-      "question": "How does a thermos flask successfully keep drinks hot for hours?",
+      "question": "How does a vacuum flask slow the cooling of a hot drink?",
       "options": [
         {
           "id": "A",
@@ -389,7 +389,7 @@
         },
         {
           "id": "C",
-          "text": "By using vacuums and reflective surfaces to prevent heat transfer through conduction, convection, and radiation"
+          "text": "A vacuum gap limits conduction and convection, and reflective surfaces reduce radiation."
         },
         {
           "id": "D",
@@ -398,7 +398,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Its engineered design systematically defeats all three modes of heat transfer."
+      "explanation": "The gap contains very little matter to carry heat. Reflective surfaces reduce energy transfer by radiation. Some heat can still escape, for example through the lid."
     },
     {
       "id": "17",
@@ -677,7 +677,7 @@
     },
     {
       "id": "28",
-      "question": "If a hot object is placed in a perfect vacuum chamber, which is the ONLY method by which it can lose its thermal energy?",
+      "question": "How can a hot object transfer energy across a vacuum gap without touching the cooler walls of a container?",
       "options": [
         {
           "id": "A",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Without atoms to conduct or convect, energy can only escape as electromagnetic radiation."
+      "explanation": "Thermal radiation crosses a vacuum. Conduction and convection require matter in the gap."
     },
     {
       "id": "29",
