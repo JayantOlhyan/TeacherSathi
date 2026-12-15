@@ -1,4 +1,13 @@
 {
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 2,
+    "edition": "October 2025 first edition",
+    "chapter": 3,
+    "title": "Finding Common Ground",
+    "pages": "47–66",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp203.pdf"
+  },
   "questions": [
     {
       "id": "301",
@@ -23,11 +32,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "HCF stands for highest common factor. It is the largest positive factor shared by the numbers."
     },
     {
       "id": "302",
-      "question": "The smallest number that is a multiple of two or more numbers is:",
+      "question": "What is the smallest positive multiple shared by two positive integers called?",
       "options": [
         {
           "id": "A",
@@ -48,7 +57,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "LCM means least common multiple. Specifying positive excludes zero, a multiple of every integer."
     },
     {
       "id": "303",
@@ -73,7 +82,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Split 12 into 3 × 4 and then 4 into 2 × 2. All remaining factors are prime."
     },
     {
       "id": "304",
@@ -98,7 +107,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Co-prime numbers share no prime factor, so their only common positive factor is 1."
     },
     {
       "id": "305",
@@ -123,7 +132,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "For co-prime numbers the HCF is 1. Their LCM therefore equals their product."
     },
     {
       "id": "306",
@@ -148,11 +157,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A factor pair for 29 other than 1 and 29 would need a prime factor no larger than 5. None of 2, 3 or 5 divides 29."
     },
     {
       "id": "307",
-      "question": "If one number is a multiple of another, their HCF is:",
+      "question": "If one positive number is a multiple of a smaller positive number, what is their HCF?",
       "options": [
         {
           "id": "A",
@@ -173,7 +182,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The smaller positive number divides itself and its multiple. No greater number can divide the smaller one."
     },
     {
       "id": "308",
@@ -198,7 +207,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The common factors are 1, 2 and 4. The largest is 4."
     },
     {
       "id": "309",
@@ -223,7 +232,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The multiples of 3 begin 3, 6, 9, 12, 15. The first of these divisible by 5 is 15."
     },
     {
       "id": "310",
@@ -248,7 +257,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Each branch splits a number into factors. The tree ends when every leaf is prime."
     },
     {
       "id": "311",
@@ -273,7 +282,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Write 24 = 2³ × 3 and 36 = 2² × 3². The shared prime powers give 2² × 3 = 12."
     },
     {
       "id": "312",
@@ -298,7 +307,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The LCM needs both the 2² in 12 and the 3² in 18, so it is 4 × 9 = 36."
     },
     {
       "id": "313",
@@ -323,7 +332,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Break 180 into 18 × 10 = (2 × 3²) × (2 × 5), giving 2² × 3² × 5."
     },
     {
       "id": "314",
@@ -348,7 +357,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "For two positive integers their product equals HCF × LCM. Here 6 × 36 = 216."
     },
     {
       "id": "315",
@@ -373,7 +382,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The first common positive multiple is 24, which is four intervals of 6 and three of 8."
     },
     {
       "id": "316",
@@ -398,7 +407,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A measuring length must divide both lengths. The HCF of 12 and 16 is 4, giving three and four equal units."
     },
     {
       "id": "317",
@@ -423,7 +432,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The numbers are 5 × 3, 5 × 5 and 5 × 7. The remaining factors share no factor larger than 1."
     },
     {
       "id": "318",
@@ -448,7 +457,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The LCM needs 2³ from 8 and 3 from 6. Their product 24 is also divisible by 4."
     },
     {
       "id": "319",
@@ -473,7 +482,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The product is 4 × 24 = 96. Dividing by the known number 8 gives 12."
     },
     {
       "id": "320",
@@ -498,11 +507,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The number 1 has only one positive factor, itself. A prime must have two distinct positive factors."
     },
     {
       "id": "321",
-      "question": "Smallest number which when divided by 12, 16, 24 leaves remainder 5:",
+      "question": "What is the smallest number greater than 24 that leaves remainder 5 when divided by each of 12, 16 and 24?",
       "options": [
         {
           "id": "A",
@@ -523,7 +532,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Subtracting 5 must leave a positive common multiple. The LCM of 12, 16 and 24 is 48, so the answer is 48 + 5 = 53."
     },
     {
       "id": "322",
@@ -548,7 +557,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The LCM is 2³ × 3 × 5 = 120. Eight multiples give 960, while the next multiple is 1,080."
     },
     {
       "id": "323",
@@ -573,7 +582,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Divide the lengths by 16 to get 4, 5 and 6. These share no factor greater than 1, so 16 cm is maximal."
     },
     {
       "id": "324",
@@ -598,11 +607,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Multiply 180 by 6 to get 1,080. Dividing by 30 gives the other number, 36."
     },
     {
       "id": "325",
-      "question": "Three runners take 12s, 15s, 18s per lap. When do they meet at start?",
+      "question": "Three runners start together and take 12, 15 and 18 seconds per lap. When will all three next be at the start together?",
       "options": [
         {
           "id": "A",
@@ -623,7 +632,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Take the highest prime powers in the lap times. Their LCM is 2² × 3² × 5 = 180 seconds."
     },
     {
       "id": "326",
@@ -648,11 +657,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Divide by 14 to find co-prime pairs summing to 10. Only 1 and 9 or 3 and 7 work. Multiply back by 14."
     },
     {
       "id": "327",
-      "question": "Smallest number divisible by all numbers from 1 to 10:",
+      "question": "What is the smallest positive integer divisible by every number from 1 to 10?",
       "options": [
         {
           "id": "A",
@@ -673,11 +682,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Use the highest powers of each prime up to 10. The product 8 × 9 × 5 × 7 = 2,520 is divisible by all ten numbers."
     },
     {
       "id": "328",
-      "question": "Minimum square tiles to pave a floor 15m 17cm by 9m 2cm:",
+      "question": "How many identical square tiles are needed at minimum to cover a floor 15 m 17 cm by 9 m 2 cm without cutting or gaps?",
       "options": [
         {
           "id": "A",
@@ -698,7 +707,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The floor measures 1,517 cm by 902 cm. Their HCF is 41, so the grid needs 37 × 22 = 814 tiles."
     },
     {
       "id": "329",
@@ -723,7 +732,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The HCF divides each number and therefore their LCM. But 380 = 16 × 23 + 12, leaving a remainder."
     },
     {
       "id": "330",
@@ -748,7 +757,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Divide the product by the LCM. Since 192 × 16 = 3,072, the HCF is 16."
     }
   ]
 }

@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Connect a linear polynomial with its value table, slope and zero.",
+    "revision": [
+      "For p(x) = ax + b with a nonzero, each unit increase in x changes p by a.",
+      "The constant b is the value at x = 0.",
+      "A zero is an input that produces output zero.",
+      "Two distinct lines with equal slopes are parallel."
+    ],
+    "misconception": "The zero is an input on the horizontal axis. The constant term is the output at input zero.",
+    "activity": "Give pairs values of 2x − 2 for x from −1 to 3. Build a table, plot the points and label the two axis crossings. Compare with 2x + 1.",
+    "example": "Where does y = 2x − 2 meet each axis?",
+    "steps": [
+      "At x = 0 the output is −2, giving (0, −2).",
+      "For the other crossing set 2x − 2 = 0.",
+      "Then x = 1 and the point is (1, 0)."
+    ],
+    "exit": "What is the zero of 9 − 3x? How does the output change as x increases by one?",
+    "answer": "The zero is 3. Each unit increase in x decreases the output by 3."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Identify the coefficient of x and constant in 7x − 4.",
+      "solution": "Coefficient 7. Constant −4.",
+      "rubric": [
+        "Coefficient 7",
+        "Constant −4"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Evaluate p(−2) for p(x) = 3x + 5.",
+      "solution": "3(−2) + 5. −1.",
+      "rubric": [
+        "3(−2) + 5",
+        "−1"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Find the zero of 4x − 12.",
+      "solution": "4x = 12. x = 3.",
+      "rubric": [
+        "4x = 12",
+        "x = 3"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Is x² + 2x linear? Explain.",
+      "solution": "Its highest power is 2. It is not linear.",
+      "rubric": [
+        "Its highest power is 2",
+        "It is not linear"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Give the slope and y-intercept of y = 5 − 2x.",
+      "solution": "Slope −2. The y-intercept is 5.",
+      "rubric": [
+        "Slope −2",
+        "The y-intercept is 5"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "What is the change in 6x + 1 when x increases by 2?",
+      "solution": "6 × 2. The output increases by 12.",
+      "rubric": [
+        "6 × 2",
+        "The output increases by 12"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Does (2, 7) lie on y = 3x + 1? Verify.",
+      "solution": "3 × 2 + 1 = 7. Yes, the output matches.",
+      "rubric": [
+        "3 × 2 + 1 = 7",
+        "Yes, the output matches"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "What constant c makes x + c vanish at 8?",
+      "solution": "8 + c = 0. c = −8.",
+      "rubric": [
+        "8 + c = 0",
+        "c = −8"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Write a linear polynomial with slope 3 passing through the origin.",
+      "solution": "The constant must be zero. p(x) = 3x.",
+      "rubric": [
+        "The constant must be zero",
+        "p(x) = 3x"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Find the constant difference and next term of 15, 11, 7, 3.",
+      "solution": "Common difference is −4. Next term is −1.",
+      "rubric": [
+        "Common difference is −4",
+        "Next term is −1"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Find the slope of a line through (1, 5) and (4, 14).",
+      "solution": "Rise is 9. Run is 3. Slope is 9/3 = 3.",
+      "rubric": [
+        "Rise is 9",
+        "Run is 3",
+        "Slope is 9/3 = 3"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Find p(0), p(2) and p(−2) for p(x) = 4 − x.",
+      "solution": "p(0) = 4. p(2) = 2. p(−2) = 6.",
+      "rubric": [
+        "p(0) = 4",
+        "p(2) = 2",
+        "p(−2) = 6"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Explain why 3x + 1 and 3x − 8 have parallel graphs.",
+      "solution": "Both slopes are 3. Intercepts are different. The lines therefore never meet.",
+      "rubric": [
+        "Both slopes are 3",
+        "Intercepts are different",
+        "The lines therefore never meet"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Form a linear polynomial with zero 4 and coefficient 5. Check.",
+      "solution": "Write 5x + b. 20 + b = 0 gives b = −20. 5x − 20 gives zero at 4.",
+      "rubric": [
+        "Write 5x + b",
+        "20 + b = 0 gives b = −20",
+        "5x − 20 gives zero at 4"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A taxi costs ₹40 plus ₹12 per kilometre. Write the cost for x km and evaluate for 7 km.",
+      "solution": "Fixed cost is ₹40. C(x) = 40 + 12x. C(7) = ₹124.",
+      "rubric": [
+        "Fixed cost is ₹40",
+        "C(x) = 40 + 12x",
+        "C(7) = ₹124"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A pupil gives the zero of 2x + 6 as 6. Diagnose and correct.",
+      "solution": "6 is the output at x = 0. Set 2x + 6 = 0. The zero is −3.",
+      "rubric": [
+        "6 is the output at x = 0",
+        "Set 2x + 6 = 0",
+        "The zero is −3"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Given a linear pattern 8, 13, 18, 23 beginning at n = 1, derive its nth term.",
+      "solution": "The change is 5. Use 5n + b and set 5 + b = 8. The rule is 5n + 3.",
+      "rubric": [
+        "The change is 5",
+        "Use 5n + b and set 5 + b = 8",
+        "The rule is 5n + 3"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Which line falls faster as x increases, y = 6 − 2x or y = 4 − 5x? Compare slopes.",
+      "solution": "First slope is −2. Second slope is −5. The second drops 5 per unit and falls faster.",
+      "rubric": [
+        "First slope is −2",
+        "Second slope is −5",
+        "The second drops 5 per unit and falls faster"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Find the x-intercept of y = 7 − 2x and verify.",
+      "solution": "Set y = 0. x = 7/2 gives (7/2, 0). 7 − 2 × 7/2 = 0.",
+      "rubric": [
+        "Set y = 0",
+        "x = 7/2 gives (7/2, 0)",
+        "7 − 2 × 7/2 = 0"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "For p(x) = ax + 3, find a if p(4) = 15 and then find p(5).",
+      "solution": "4a + 3 = 15. a = 3. p(5) = 18.",
+      "rubric": [
+        "4a + 3 = 15",
+        "a = 3",
+        "p(5) = 18"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A line has outputs 7 and 19 at inputs 2 and 5. Find its rule and zero.",
+      "solution": "Slope is 12 ÷ 3 = 4. 7 = 4 × 2 + b gives b = −1. The rule is 4x − 1. The zero is 1/4.",
+      "rubric": [
+        "Slope is 12 ÷ 3 = 4",
+        "7 = 4 × 2 + b gives b = −1",
+        "The rule is 4x − 1",
+        "The zero is 1/4"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A water tank contains 90 L and drains at 6 L per minute. Model the amount, find the emptying time and state the valid time interval.",
+      "solution": "V(t) = 90 − 6t. Set 90 − 6t = 0. The tank empties after 15 minutes. Use the model for 0 ≤ t ≤ 15.",
+      "rubric": [
+        "V(t) = 90 − 6t",
+        "Set 90 − 6t = 0",
+        "The tank empties after 15 minutes",
+        "Use the model for 0 ≤ t ≤ 15"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Plot y = −x + 2 using three points and explain its direction.",
+      "solution": "At x = 0 plot (0, 2). At x = 1 plot (1, 1). At x = 2 plot (2, 0) and draw their line. The slope −1 makes it fall to the right.",
+      "rubric": [
+        "At x = 0 plot (0, 2)",
+        "At x = 1 plot (1, 1)",
+        "At x = 2 plot (2, 0) and draw their line",
+        "The slope −1 makes it fall to the right"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Is the data set (0, 2), (1, 5), (3, 11), (4, 15) linear? Correct the last output if needed.",
+      "solution": "First slope is 3. From x = 1 to 3 the slope is 6/2 = 3. The rule 3x + 2 predicts 14 at x = 4. Replace 15 with 14 for linear data.",
+      "rubric": [
+        "First slope is 3",
+        "From x = 1 to 3 the slope is 6/2 = 3",
+        "The rule 3x + 2 predicts 14 at x = 4",
+        "Replace 15 with 14 for linear data"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "For p(x) = 2x − 5 and q(x) = 7 − x, find when their outputs agree. Verify the output.",
+      "solution": "Set 2x − 5 = 7 − x. 3x = 12 gives x = 4. p(4) = 3. q(4) = 3 also.",
+      "rubric": [
+        "Set 2x − 5 = 7 − x",
+        "3x = 12 gives x = 4",
+        "p(4) = 3",
+        "q(4) = 3 also"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Show why a nonconstant linear polynomial has exactly one zero.",
+      "solution": "Write ax + b with a nonzero. Solving ax + b = 0 gives x = −b/a. Substitution gives −b + b = 0. Any second zero would satisfy the same division and equal −b/a.",
+      "rubric": [
+        "Write ax + b with a nonzero",
+        "Solving ax + b = 0 gives x = −b/a",
+        "Substitution gives −b + b = 0",
+        "Any second zero would satisfy the same division and equal −b/a"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Two plans cost ₹100 plus ₹5 per visit and ₹40 plus ₹8 per visit. Compare at 10 and 30 visits and find the break-even count.",
+      "solution": "Costs are 100 + 5n and 40 + 8n. At 10 visits the second is cheaper, ₹120 versus ₹150. At 30 visits the first is cheaper, ₹250 versus ₹280. Equality gives 3n = 60, so 20 visits.",
+      "rubric": [
+        "Costs are 100 + 5n and 40 + 8n",
+        "At 10 visits the second is cheaper, ₹120 versus ₹150",
+        "At 30 visits the first is cheaper, ₹250 versus ₹280",
+        "Equality gives 3n = 60, so 20 visits"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A growing shape uses 7 sticks at stage 1 and adds 4 every stage. Find stage 20 and decide if exactly 100 sticks occur.",
+      "solution": "Rule is 7 + 4(n − 1) = 4n + 3. Stage 20 uses 83. 4n + 3 = 100 gives n = 97/4. This is not a whole stage, so 100 never occurs.",
+      "rubric": [
+        "Rule is 7 + 4(n − 1) = 4n + 3",
+        "Stage 20 uses 83",
+        "4n + 3 = 100 gives n = 97/4",
+        "This is not a whole stage, so 100 never occurs"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A line parallel to y = 2x − 7 passes through (−1, 5). Find its equation and both intercepts.",
+      "solution": "Use slope 2. 5 = −2 + b gives b = 7. The equation is y = 2x + 7 with y-intercept 7. The x-intercept is −7/2.",
+      "rubric": [
+        "Use slope 2",
+        "5 = −2 + b gives b = 7",
+        "The equation is y = 2x + 7 with y-intercept 7",
+        "The x-intercept is −7/2"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "The output of p(x) = ax + b falls by 12 as x rises by 4. If p(2) = 1, find a, b and the zero.",
+      "solution": "a = −12 ÷ 4 = −3. 1 = −6 + b gives b = 7. p(x) = −3x + 7. The zero is 7/3.",
+      "rubric": [
+        "a = −12 ÷ 4 = −3",
+        "1 = −6 + b gives b = 7",
+        "p(x) = −3x + 7",
+        "The zero is 7/3"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Manjari, Grade 9",
+    "part": 1,
+    "edition": "April 2026 first edition",
+    "chapter": 2,
+    "title": "Introduction to Linear Polynomials",
+    "pages": "16–40",
+    "url": "https://ncert.nic.in/textbook/pdf/iemh102.pdf"
+  }
+}

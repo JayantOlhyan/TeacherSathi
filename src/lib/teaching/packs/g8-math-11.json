@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Trace a repeated geometric rule and use nets and views to reason about solids.",
+    "revision": [
+      "A self-similar pattern repeats its structure at smaller scales.",
+      "A net lays the faces of a solid flat so they can be folded together.",
+      "Front, side and top views may hide different parts of a solid.",
+      "Unfolding adjacent faces changes a surface path into a planar path."
+    ],
+    "misconception": "A top view shows occupied positions but may hide extra cubes stacked directly above others.",
+    "activity": "Draw a square on a nine-by-nine grid. Shade the central three-by-three block as removed. Repeat within each remaining block of nine cells. Have pairs count what remains in two ways.",
+    "example": "What fraction remains after two rounds of removing the central ninth of each remaining square?",
+    "steps": [
+      "After one round eight of nine parts remain.",
+      "Each retained part leaves eight smaller squares in the next round.",
+      "64 out of the original 81 equal cells remain, a fraction of 64/81."
+    ],
+    "exit": "Two stacks occupy neighbouring grid cells. Can the top view alone reveal whether both are three cubes high?",
+    "answer": "No. Stacks of one and four cubes can occupy the same two cells in the top view."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "How many faces and edges does a cube have?",
+      "solution": "6 square faces. 12 edges.",
+      "rubric": [
+        "6 square faces",
+        "12 edges"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "A cube net uses six squares of side 3 cm. What is their total area?",
+      "solution": "Each square covers 9 cm². Six cover 54 cm².",
+      "rubric": [
+        "Each square covers 9 cm²",
+        "Six cover 54 cm²"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "A triangular pyramid has how many faces and what shape are they?",
+      "solution": "Four faces. Each is a triangle.",
+      "rubric": [
+        "Four faces",
+        "Each is a triangle"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Give a natural example of approximate self-similarity and explain.",
+      "solution": "A fern. Smaller leaflets resemble the larger leaf.",
+      "rubric": [
+        "A fern",
+        "Smaller leaflets resemble the larger leaf"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A square is cut into nine equal squares and the centre is removed. Find the fraction removed and the fraction left.",
+      "solution": "1/9 removed. 8/9 left.",
+      "rubric": [
+        "1/9 removed",
+        "8/9 left"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "A stack of six identical cubes stands vertically. How many unit squares appear in the top and front views?",
+      "solution": "Top shows one. Front shows six.",
+      "rubric": [
+        "Top shows one",
+        "Front shows six"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Name the flat shapes in a net for a closed circular cylinder.",
+      "solution": "Two equal circles. One rectangle.",
+      "rubric": [
+        "Two equal circles",
+        "One rectangle"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "A cube has edge length 4 cm. Find the sum of all edge lengths.",
+      "solution": "Twelve edges each measure 4 cm. Total 48 cm.",
+      "rubric": [
+        "Twelve edges each measure 4 cm",
+        "Total 48 cm"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "A triangular prism has two triangular ends. What other faces does a right triangular prism have?",
+      "solution": "Three more faces. They are rectangles.",
+      "rubric": [
+        "Three more faces",
+        "They are rectangles"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "How many vertices and square faces does a square-based pyramid have?",
+      "solution": "Five vertices. One square face.",
+      "rubric": [
+        "Five vertices",
+        "One square face"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A carpet pattern keeps eight of nine smaller squares per retained square each round. Count retained squares after three rounds.",
+      "solution": "First round gives 8. Second gives 64. Third gives 512.",
+      "rubric": [
+        "First round gives 8",
+        "Second gives 64",
+        "Third gives 512"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A cuboid is 6 units wide, 4 deep and 3 high. Give dimensions of its front, side and top views when aligned with the axes.",
+      "solution": "Front is 6 by 3. Side is 4 by 3. Top is 6 by 4.",
+      "rubric": [
+        "Front is 6 by 3",
+        "Side is 4 by 3",
+        "Top is 6 by 4"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A row of stacks has heights 2, 4 and 1. Give cube count, top-view cell count and maximum height.",
+      "solution": "There are 7 cubes. Top view shows 3 cells. Maximum height is 4.",
+      "rubric": [
+        "There are 7 cubes",
+        "Top view shows 3 cells",
+        "Maximum height is 4"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Explain why six squares in one straight strip cannot make a cube net.",
+      "solution": "Every fold line is parallel. Folding makes a band around the sides. There is no square to close either end without overlap.",
+      "rubric": [
+        "Every fold line is parallel",
+        "Folding makes a band around the sides",
+        "There is no square to close either end without overlap"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A cube of edge 2 cm is unfolded. Find the area of each face, total area and number of joins left in a connected net without cycles.",
+      "solution": "Each face has area 4 cm². All faces total 24 cm². Connecting six faces as a tree needs five joins.",
+      "rubric": [
+        "Each face has area 4 cm²",
+        "All faces total 24 cm²",
+        "Connecting six faces as a tree needs five joins"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "What features make a drawing of a cube isometric? Describe its three edge directions and lengths.",
+      "solution": "Three directions show the three dimensions. Parallel edges stay parallel. Equal cube edges have the same drawn length.",
+      "rubric": [
+        "Three directions show the three dimensions",
+        "Parallel edges stay parallel",
+        "Equal cube edges have the same drawn length"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A solid octahedron has eight triangular faces. How many edges does it have? Explain the shared-edge count.",
+      "solution": "Counting each triangle gives 24 edge appearances. Every edge belongs to two faces. 24 ÷ 2 = 12 edges.",
+      "rubric": [
+        "Counting each triangle gives 24 edge appearances",
+        "Every edge belongs to two faces",
+        "24 ÷ 2 = 12 edges"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A square of side 27 cm becomes a carpet by removing the centre ninth. Find the missing square’s side, area and remaining area.",
+      "solution": "Missing side is 9 cm. Removed area is 81 cm². 729 − 81 = 648 cm² remain.",
+      "rubric": [
+        "Missing side is 9 cm",
+        "Removed area is 81 cm²",
+        "729 − 81 = 648 cm² remain"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Give two stacks of different heights with the same top view. Why is a second view useful?",
+      "solution": "A stack of 2 cubes occupies one cell. A stack of 5 also occupies one cell. The front view reveals the height difference.",
+      "rubric": [
+        "A stack of 2 cubes occupies one cell",
+        "A stack of 5 also occupies one cell",
+        "The front view reveals the height difference"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A right square pyramid has four identical triangular side faces. Describe a net and count its faces.",
+      "solution": "Start with a square. Attach a suitable triangle to each side. The net has five faces.",
+      "rubric": [
+        "Start with a square",
+        "Attach a suitable triangle to each side",
+        "The net has five faces"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A cube of side 3 cm has opposite vertices P and Q. Find the shortest surface distance by unfolding two adjacent faces. Compare with an edge-only path.",
+      "solution": "Two faces unfold into a 6 by 3 rectangle. The diagonal is √45 = 3√5 cm. All choices of paired directions give this same distance by symmetry. An edge-only path needs at least 9 cm, which is longer.",
+      "rubric": [
+        "Two faces unfold into a 6 by 3 rectangle",
+        "The diagonal is √45 = 3√5 cm",
+        "All choices of paired directions give this same distance by symmetry",
+        "An edge-only path needs at least 9 cm, which is longer"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "In a 2 by 2 footprint the front row has heights 1 and 3, the back row 2 and 1. Give total cubes, front heights, side heights in front-to-back order and top count.",
+      "solution": "There are 7 cubes. Front heights are 2 and 3. Side heights are 3 and 2. All four top cells are occupied.",
+      "rubric": [
+        "There are 7 cubes",
+        "Front heights are 2 and 3",
+        "Side heights are 3 and 2",
+        "All four top cells are occupied"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A Sierpinski carpet starts with 81 cm². How much is removed in round 1, in round 2 alone and overall? How much remains?",
+      "solution": "Round 1 removes 9 cm². Round 2 removes one ninth of 72, or 8 cm². Total removed is 17 cm². 64 cm² remain.",
+      "rubric": [
+        "Round 1 removes 9 cm²",
+        "Round 2 removes one ninth of 72, or 8 cm²",
+        "Total removed is 17 cm²",
+        "64 cm² remain"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A cuboid measures 2 by 3 by 4 cm. Compare the three unfolded rectangle diagonals joining opposite vertices and choose the shortest.",
+      "solution": "Combining 2 and 3 gives √(5² + 4²) = √41. Combining 2 and 4 gives √(6² + 3²) = √45. Combining 3 and 4 gives √(7² + 2²) = √53. The shortest surface distance is √41 cm.",
+      "rubric": [
+        "Combining 2 and 3 gives √(5² + 4²) = √41",
+        "Combining 2 and 4 gives √(6² + 3²) = √45",
+        "Combining 3 and 4 gives √(7² + 2²) = √53",
+        "The shortest surface distance is √41 cm"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A cube net has four squares A, B, C, D in a row. E is above B and F below B. Identify all opposite pairs and justify.",
+      "solution": "The row folds into the four vertical sides. A faces C. B faces D. E and F close opposite ends.",
+      "rubric": [
+        "The row folds into the four vertical sides",
+        "A faces C",
+        "B faces D",
+        "E and F close opposite ends"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A branching pattern starts with one segment. Each tip grows two new segments per round. Find additions over three rounds and the total including the original.",
+      "solution": "Round 1 adds 2. Round 2 adds 4. Round 3 adds 8. Total is 1 + 2 + 4 + 8 = 15.",
+      "rubric": [
+        "Round 1 adds 2",
+        "Round 2 adds 4",
+        "Round 3 adds 8",
+        "Total is 1 + 2 + 4 + 8 = 15"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A 3 by 3 by 3 cube of small cubes is painted only on the exterior. Count cubes with three, two, one and zero painted faces.",
+      "solution": "Eight corner cubes have three. Twelve edge-middle cubes have two. Six face centres have one. One central cube has none.",
+      "rubric": [
+        "Eight corner cubes have three",
+        "Twelve edge-middle cubes have two",
+        "Six face centres have one",
+        "One central cube has none"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A triangular prism has two triangular bases and three rectangular sides. Count faces, vertices and edges and verify V − E + F.",
+      "solution": "Faces total 5. There are 6 vertices. Six base edges and three connecting edges make 9. 6 − 9 + 5 = 2.",
+      "rubric": [
+        "Faces total 5",
+        "There are 6 vertices",
+        "Six base edges and three connecting edges make 9",
+        "6 − 9 + 5 = 2"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Four unit cubes form a straight row. How many exposed square faces are there? Compare with a flat 2 by 2 arrangement.",
+      "solution": "Four separate cubes have 24 faces. The row has three contacts, hiding six faces, leaving 18. The 2 by 2 arrangement has four contacts, leaving 16. The row exposes two more faces.",
+      "rubric": [
+        "Four separate cubes have 24 faces",
+        "The row has three contacts, hiding six faces, leaving 18",
+        "The 2 by 2 arrangement has four contacts, leaving 16",
+        "The row exposes two more faces"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A square pattern retains four corner squares after dividing each square into nine. Find the retained count, side scale and total area fraction after two rounds. Compare with retaining all except the centre.",
+      "solution": "4² = 16 squares remain. Each side is 1/9 of the original. The total retained fraction is 16/81. Removing only centres would retain 64/81, four times as much.",
+      "rubric": [
+        "4² = 16 squares remain",
+        "Each side is 1/9 of the original",
+        "The total retained fraction is 16/81",
+        "Removing only centres would retain 64/81, four times as much"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 8",
+    "part": 2,
+    "edition": "December 2025 first edition",
+    "chapter": 4,
+    "title": "Exploring Some Geometric Themes",
+    "pages": "70–102",
+    "url": "https://ncert.nic.in/textbook/pdf/hegp204.pdf"
+  }
+}

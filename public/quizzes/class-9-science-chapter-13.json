@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which sphere includes glaciers and snow?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cryosphere"
+        },
+        {
+          "id": "B",
+          "text": "Atmosphere"
+        },
+        {
+          "id": "C",
+          "text": "Biosphere"
+        },
+        {
+          "id": "D",
+          "text": "Mantle"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "The cryosphere is Earth’s frozen water."
+    },
+    {
+      "id": "2",
+      "question": "What supplies most energy for weather at Earth’s surface?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Earthquakes"
+        },
+        {
+          "id": "B",
+          "text": "Sunlight"
+        },
+        {
+          "id": "C",
+          "text": "Moonlight"
+        },
+        {
+          "id": "D",
+          "text": "Ocean salt"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Uneven solar heating drives much atmospheric motion."
+    },
+    {
+      "id": "3",
+      "question": "Where do most weather events occur?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thermosphere"
+        },
+        {
+          "id": "B",
+          "text": "Stratosphere"
+        },
+        {
+          "id": "C",
+          "text": "Mesosphere"
+        },
+        {
+          "id": "D",
+          "text": "Troposphere"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Most atmospheric water vapour and clouds occur in the lowest layer."
+    },
+    {
+      "id": "4",
+      "question": "Which process transfers water from the ocean surface to the air as vapour?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Freezing"
+        },
+        {
+          "id": "B",
+          "text": "Condensation"
+        },
+        {
+          "id": "C",
+          "text": "Evaporation"
+        },
+        {
+          "id": "D",
+          "text": "Precipitation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Liquid water gains energy and enters the atmosphere as vapour."
+    },
+    {
+      "id": "5",
+      "question": "Which process moves carbon dioxide from air into plant sugars?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Combustion"
+        },
+        {
+          "id": "B",
+          "text": "Respiration"
+        },
+        {
+          "id": "C",
+          "text": "Photosynthesis"
+        },
+        {
+          "id": "D",
+          "text": "Erosion"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Plants use light energy to build organic compounds from carbon dioxide and water."
+    },
+    {
+      "id": "6",
+      "question": "Why is average sunlight less intense toward the poles?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oblique rays spread energy over more surface area."
+        },
+        {
+          "id": "B",
+          "text": "The poles are outside Earth’s atmosphere."
+        },
+        {
+          "id": "C",
+          "text": "Only the equator rotates."
+        },
+        {
+          "id": "D",
+          "text": "Polar areas never receive sunlight."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The angle of incoming sunlight affects energy received per unit area."
+    },
+    {
+      "id": "7",
+      "question": "What is a protective role of stratospheric ozone?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Producing all rainfall"
+        },
+        {
+          "id": "B",
+          "text": "Absorbing much harmful ultraviolet radiation"
+        },
+        {
+          "id": "C",
+          "text": "Blocking all sunlight"
+        },
+        {
+          "id": "D",
+          "text": "Preventing tides"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Ozone high in the atmosphere absorbs a large share of damaging ultraviolet radiation."
+    },
+    {
+      "id": "8",
+      "question": "How can clearing a forest increase rapid runoff after heavy rain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Soil immediately becomes solid rock."
+        },
+        {
+          "id": "B",
+          "text": "Trees produce all river water."
+        },
+        {
+          "id": "C",
+          "text": "Fewer trees cause all rain to freeze."
+        },
+        {
+          "id": "D",
+          "text": "Less vegetation intercepts rainfall and slows water."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Canopy and ground cover normally slow water movement and support infiltration."
+    },
+    {
+      "id": "9",
+      "question": "Why does melting land ice raise sea level more directly than melting floating sea ice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Floating ice contains no water."
+        },
+        {
+          "id": "B",
+          "text": "Land ice adds water that was previously stored on land."
+        },
+        {
+          "id": "C",
+          "text": "Land ice is always saltier."
+        },
+        {
+          "id": "D",
+          "text": "Floating ice never melts."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Floating ice already displaces roughly its own mass of water. Land ice adds mass to the ocean."
+    },
+    {
+      "id": "10",
+      "question": "An ocean warms, evaporation rises and rainfall patterns change. Which interpretation fits Earth-system thinking?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only solid Earth can affect rain."
+        },
+        {
+          "id": "B",
+          "text": "Each sphere changes independently."
+        },
+        {
+          "id": "C",
+          "text": "Energy transfer links oceans and atmosphere through water movement."
+        },
+        {
+          "id": "D",
+          "text": "Evaporation removes water from Earth forever."
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Heating supplies energy for evaporation, transferring water to the atmosphere and influencing precipitation."
+    }
+  ]
+}

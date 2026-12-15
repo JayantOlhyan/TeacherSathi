@@ -23,7 +23,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "BODMAS groups operations by priority. Work left to right within equal priorities."
     },
     {
       "id": "32",
@@ -48,7 +48,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Evaluate a bracketed group before using its result outside."
     },
     {
       "id": "33",
@@ -73,7 +73,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Combine 2 and 8 to make 10, then add the other 10."
     },
     {
       "id": "34",
@@ -98,7 +98,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Multiplication takes priority, so find 5 × 11 before adding 3."
     },
     {
       "id": "35",
@@ -123,7 +123,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "D",
-      "explanation": "The correct answer is D."
+      "explanation": "The values +1 and −1 cancel to make a zero pair."
     },
     {
       "id": "36",
@@ -148,7 +148,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "12 tens divided into 3 groups gives 4 tens per group."
     },
     {
       "id": "37",
@@ -173,7 +173,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Four groups of five make 20."
     },
     {
       "id": "38",
@@ -198,7 +198,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Subtracting 19 removes one less than subtracting 20, leaving one more."
     },
     {
       "id": "39",
@@ -223,7 +223,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "30 + 20 gives 50 and 5 + 5 gives another 10."
     },
     {
       "id": "40",
@@ -248,7 +248,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Two equal shares of 40 are 20 each."
     },
     {
       "id": "41",
@@ -273,7 +273,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Multiply 23 by the number of dosas and add the single tip once."
     },
     {
       "id": "42",
@@ -298,7 +298,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "7 × 23 = 161, then 161 + 5 = 166."
     },
     {
       "id": "43",
@@ -323,7 +323,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The first sum is 534 and the second is 531."
     },
     {
       "id": "44",
@@ -348,7 +348,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Three negative tokens and two more give five negative tokens."
     },
     {
       "id": "45",
@@ -373,7 +373,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Subtract and add from left to right, giving 21 + 8 = 29."
     },
     {
       "id": "46",
@@ -398,7 +398,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Combine both collections first, then subtract the ten given away."
     },
     {
       "id": "47",
@@ -423,19 +423,19 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Five pens cost ₹60 before the ₹6 reduction, leaving ₹54."
     },
     {
       "id": "48",
-      "question": "Write the terms of the expression: 6 × 3 - 4 × 8 × 5",
+      "question": "Write 6 × 3 − 4 × 8 × 5 as a sum. Which pair gives its signed terms?",
       "options": [
         {
           "id": "A",
-          "text": "6, 3, 4, 8, 5"
+          "text": "6 and 3"
         },
         {
           "id": "B",
-          "text": "6×3 and 4×8×5"
+          "text": "6 × 3 and −4 × 8 × 5"
         },
         {
           "id": "C",
@@ -443,12 +443,12 @@
         },
         {
           "id": "D",
-          "text": "None"
+          "text": "−6 × 3 and 4 × 8 × 5"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The subtraction separates two products. As signed terms these are 6 × 3 and −4 × 8 × 5."
     },
     {
       "id": "49",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "40 − 10 = 30, then adding 10 twice gives 50."
     },
     {
       "id": "50",
@@ -498,7 +498,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Removing three positive tokens from five leaves two."
     },
     {
       "id": "51",
@@ -523,7 +523,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Multiply first to get 39 − 12 + 11 = 38."
     },
     {
       "id": "52",
@@ -548,11 +548,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Both numbers decrease by 1 in the second subtraction, so the difference remains 128."
     },
     {
       "id": "53",
-      "question": "Evaluate: 48 - 10 × 2 + 16 + 2",
+      "question": "Evaluate 48 − 10 × 2 + 16 + 2.",
       "options": [
         {
           "id": "A",
@@ -564,16 +564,16 @@
         },
         {
           "id": "C",
-          "text": "36"
+          "text": "46"
         },
         {
           "id": "D",
-          "text": "46"
+          "text": "36"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "10 × 2 = 20, then 48 − 20 + 16 + 2 = 46."
     },
     {
       "id": "54",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Two positive tokens remain after subtraction and cancel the two negative tokens."
     },
     {
       "id": "55",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The values in order are e = 40, b = 47, a = 48, d = 55 and c = 60."
     },
     {
       "id": "56",
@@ -648,32 +648,32 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Four times four gives 16 and one more four gives 20."
     },
     {
       "id": "57",
-      "question": "Without fully solving, why is 363 + 589 larger than 364 + 587?",
+      "question": "What is the net change from 364 + 587 to 363 + 589?",
       "options": [
         {
           "id": "A",
-          "text": "589 is +2, 363 is -1; net +1"
+          "text": "Increase of 1"
         },
         {
           "id": "B",
-          "text": "Equal"
+          "text": "No change"
         },
         {
           "id": "C",
-          "text": "First is larger"
+          "text": "Decrease of 1"
         },
         {
           "id": "D",
-          "text": "None"
+          "text": "Increase of 3"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The first sum loses 1 on the first term but gains 2 on the second, so it is 1 larger."
     },
     {
       "id": "58",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The products are 18 and −160, whose sum is −142."
     },
     {
       "id": "59",
@@ -723,7 +723,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Grouping the subtraction gives 5 × 2 = 10."
     },
     {
       "id": "60",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Two negative tokens cancel two positive ones, leaving three positive tokens."
     }
   ]
 }

@@ -12,9 +12,11 @@ import SmartboardQRAuthModal from "@/components/auth/SmartboardQRAuthModal";
 import ClassroomControlPanel from "@/components/classroom/ClassroomControlPanel";
 import { getTeachingContext, setTeachingContext } from "@/lib/context/teachingContext";
 import { NCERT_SYLLABUS } from "@/lib/data/ncertSyllabus";
+import { quizCount } from "@/lib/data/availableQuizzes";
 import { getGuidance } from "@/lib/guidance";
 
 const slug = (s: string) => s.toLowerCase().replace(/\s+/g, "-");
+const subjectLabels: Record<string, string> = { mathematics: "गणित", science: "विज्ञान", english: "अंग्रेज़ी", hindi: "हिंदी", "social-science": "सामाजिक विज्ञान" };
 const courses = Object.entries(NCERT_SYLLABUS).flatMap(([gradeName, subjects]) =>
   Object.entries(subjects).map(([subjectName, entries]) => {
     const grade = slug(gradeName);
@@ -25,7 +27,7 @@ const courses = Object.entries(NCERT_SYLLABUS).flatMap(([gradeName, subjects]) =
       const packed = getGuidance({grade,subject,chapter,prompt:"lesson plan"}).links.length > 0;
       return { gradeName, subjectName, grade, subject, chapter, path, packed, item };
     });
-    const subjectHi = subject === "science" ? "विज्ञान" : "गणित";
+    const subjectHi = subjectLabels[subject] ?? subjectName;
     return {name: gradeName + " · " + subjectName, hindi:"कक्षा " + grade.slice(6) + " · " + subjectHi, chapters};
   })
 );
@@ -66,7 +68,7 @@ export default function DashboardPage() {
 
   useEffect(() => {
     const last = getTeachingContext();
-    const match = last && catalogue.find(ch => ch.path === [last.grade,last.subject,last.chapter].join("/"));
+    const match = last && catalogue.find(ch => ch.path === [last.grade,last.subject,last.chapter].join("/") && last.chapterTitle === ch.item.en);
     if (match?.packed) setLesson(match);
     else if (match) setRecent(match);
     setPromoFailed(new URLSearchParams(window.location.search).get("promo") === "unavailable");
@@ -118,10 +120,11 @@ export default function DashboardPage() {
   const course = available.find(c => c.chapters.some(row => row.path === path))!;
   const base = "/content/" + path;
   const practice = base + "/practice?view=";
+  const count = quizCount(grade, subject, chapter);
   const materials = [
     [BookOpen, "Lesson plan", "पाठ योजना", "40 min", "40 मिनट", "Open", "खोलें", practice+"lesson"],
     [FileText, "Worksheet", "कार्यपत्रक", "9 marks", "9 अंक", "View & print", "देखें व छापें", practice+"worksheet"],
-    [ClipboardCheck, "Quiz", "प्रश्नोत्तरी", "10 questions", "10 प्रश्न", "Start", "शुरू करें", base+"/quiz"],
+    [ClipboardCheck, "Quiz", "प्रश्नोत्तरी", count + " questions", count + " प्रश्न", "Start", "शुरू करें", base+"/quiz"],
     [Presentation, "Presentation", "प्रस्तुति", "PowerPoint", "पावरपॉइंट", "Download", "डाउनलोड", "/api/teaching/"+subject+"/"+chapter+"?grade="+grade],
     [NotebookPen, "Written questions", "लिखित प्रश्न", "30 questions", "30 प्रश्न", "Open", "खोलें", practice+"bank"],
     [ScrollText, "Revision", "पुनरावृत्ति", "Key ideas", "मुख्य बिंदु", "Review", "दोहराएँ", practice+"revision"],

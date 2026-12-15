@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Compute mean, median and mode and decide which value best represents a typical observation.",
+    "revision": [
+      "Mean is total divided by the number of observations.",
+      "Sort the values before locating the median.",
+      "For an even count, average the two middle values.",
+      "A mode occurs most frequently. More than one value can share the highest frequency."
+    ],
+    "misconception": "The largest value need not be the most frequent. Count occurrences before choosing the mode.",
+    "activity": "Give five pupils 2, 3, 3, 4 and 8 counters. Redistribute equally to model the mean. Restore the piles and add ten to the largest. Compare how the mean and median change.",
+    "example": "Find mean, median and mode for 3, 8, 4, 2, 3.",
+    "steps": [
+      "The total is 20, so the mean is 20 ÷ 5 = 4.",
+      "In order the data are 2, 3, 3, 4, 8. The middle is 3.",
+      "Only 3 occurs twice, so the mode is 3."
+    ],
+    "exit": "If the 8 becomes 18, which measures change?",
+    "answer": "Mean rises to 30 ÷ 5 = 6. The median and mode stay at 3."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Find the mean of 3, 5 and 7.",
+      "solution": "Total is 15. Divide by 3 to get 5.",
+      "rubric": [
+        "Total is 15",
+        "Divide by 3 to get 5"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Find the median of 7, 3, 4.",
+      "solution": "Order is 3, 4, 7. The middle is 4.",
+      "rubric": [
+        "Order is 3, 4, 7",
+        "The middle is 4"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Find the mode of 3, 2, 3, 9, 10. Justify.",
+      "solution": "3 occurs twice. Every other value appears once, so 3 is the mode.",
+      "rubric": [
+        "3 occurs twice",
+        "Every other value appears once, so 3 is the mode"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Compute the median of 9, 5, 3, 6.",
+      "solution": "Order is 3, 5, 6, 9. Middle values are 5 and 6. Their average is 5.5.",
+      "rubric": [
+        "Order is 3, 5, 6, 9",
+        "Middle values are 5 and 6",
+        "Their average is 5.5"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Four scores have mean 6. Three scores are 3, 4, 7. Find the fourth.",
+      "solution": "Required total is 24. Known scores total 14. Missing score is 10.",
+      "rubric": [
+        "Required total is 24",
+        "Known scores total 14",
+        "Missing score is 10"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "For 3, 4, 3, 4, 6, find every mode and explain.",
+      "solution": "3 and 4 each occur twice. 6 occurs once. Both 3 and 4 are modes.",
+      "rubric": [
+        "3 and 4 each occur twice",
+        "6 occurs once",
+        "Both 3 and 4 are modes"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Waiting times in minutes are 3, 3, 4, 5, 25. Find mean and median. Which better represents the four short waits, and why?",
+      "solution": "The total is 40 minutes. Mean is 8 minutes. Median is 4 minutes. The median lies among the four short waits while the long wait pulls the mean up.",
+      "rubric": [
+        "The total is 40 minutes",
+        "Mean is 8 minutes",
+        "Median is 4 minutes",
+        "The median lies among the four short waits while the long wait pulls the mean up"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Five groups have 3, 4, 4, 5, 9 books. Find mean, median and mode. How many books must move from the largest pile to make all groups equal?",
+      "solution": "Mean is 25 ÷ 5 = 5. Median is 4. Mode is 4. Move 4 books from the largest, giving 2, 1 and 1 to the first three.",
+      "rubric": [
+        "Mean is 25 ÷ 5 = 5",
+        "Median is 4",
+        "Mode is 4",
+        "Move 4 books from the largest, giving 2, 1 and 1 to the first three"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A set contains 3, 5, 7. Append 13. Find the original mean and the new mean and median. Compare the new measures.",
+      "solution": "Original mean is 5. New mean is 28 ÷ 4 = 7. New median is 6. The new mean exceeds the new median by 1.",
+      "rubric": [
+        "Original mean is 5",
+        "New mean is 28 ÷ 4 = 7",
+        "New median is 6",
+        "The new mean exceeds the new median by 1"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Find the mean of 5, 7 and 9.",
+      "solution": "Total is 21. Divide by 3 to get 7.",
+      "rubric": [
+        "Total is 21",
+        "Divide by 3 to get 7"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Find the median of 9, 5, 6.",
+      "solution": "Order is 5, 6, 9. The middle is 6.",
+      "rubric": [
+        "Order is 5, 6, 9",
+        "The middle is 6"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Find the mode of 5, 2, 5, 9, 10. Justify.",
+      "solution": "5 occurs twice. Every other value appears once, so 5 is the mode.",
+      "rubric": [
+        "5 occurs twice",
+        "Every other value appears once, so 5 is the mode"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Compute the median of 11, 7, 5, 8.",
+      "solution": "Order is 5, 7, 8, 11. Middle values are 7 and 8. Their average is 7.5.",
+      "rubric": [
+        "Order is 5, 7, 8, 11",
+        "Middle values are 7 and 8",
+        "Their average is 7.5"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Four scores have mean 8. Three scores are 5, 6, 9. Find the fourth.",
+      "solution": "Required total is 32. Known scores total 20. Missing score is 12.",
+      "rubric": [
+        "Required total is 32",
+        "Known scores total 20",
+        "Missing score is 12"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "For 5, 6, 5, 6, 8, find every mode and explain.",
+      "solution": "5 and 6 each occur twice. 8 occurs once. Both 5 and 6 are modes.",
+      "rubric": [
+        "5 and 6 each occur twice",
+        "8 occurs once",
+        "Both 5 and 6 are modes"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Waiting times in minutes are 5, 5, 6, 7, 27. Find mean and median. Which better represents the four short waits, and why?",
+      "solution": "The total is 50 minutes. Mean is 10 minutes. Median is 6 minutes. The median lies among the four short waits while the long wait pulls the mean up.",
+      "rubric": [
+        "The total is 50 minutes",
+        "Mean is 10 minutes",
+        "Median is 6 minutes",
+        "The median lies among the four short waits while the long wait pulls the mean up"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Five groups have 5, 6, 6, 7, 11 books. Find mean, median and mode. How many books must move from the largest pile to make all groups equal?",
+      "solution": "Mean is 35 ÷ 5 = 7. Median is 6. Mode is 6. Move 4 books from the largest, giving 2, 1 and 1 to the first three.",
+      "rubric": [
+        "Mean is 35 ÷ 5 = 7",
+        "Median is 6",
+        "Mode is 6",
+        "Move 4 books from the largest, giving 2, 1 and 1 to the first three"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A set contains 5, 7, 9. Append 15. Find the original mean and the new mean and median. Compare the new measures.",
+      "solution": "Original mean is 7. New mean is 36 ÷ 4 = 9. New median is 8. The new mean exceeds the new median by 1.",
+      "rubric": [
+        "Original mean is 7",
+        "New mean is 36 ÷ 4 = 9",
+        "New median is 8",
+        "The new mean exceeds the new median by 1"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Find the mean of 8, 10 and 12.",
+      "solution": "Total is 30. Divide by 3 to get 10.",
+      "rubric": [
+        "Total is 30",
+        "Divide by 3 to get 10"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Find the median of 12, 8, 9.",
+      "solution": "Order is 8, 9, 12. The middle is 9.",
+      "rubric": [
+        "Order is 8, 9, 12",
+        "The middle is 9"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Find the mode of 8, 2, 8, 9, 10. Justify.",
+      "solution": "8 occurs twice. Every other value appears once, so 8 is the mode.",
+      "rubric": [
+        "8 occurs twice",
+        "Every other value appears once, so 8 is the mode"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Compute the median of 14, 10, 8, 11.",
+      "solution": "Order is 8, 10, 11, 14. Middle values are 10 and 11. Their average is 10.5.",
+      "rubric": [
+        "Order is 8, 10, 11, 14",
+        "Middle values are 10 and 11",
+        "Their average is 10.5"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Four scores have mean 11. Three scores are 8, 9, 12. Find the fourth.",
+      "solution": "Required total is 44. Known scores total 29. Missing score is 15.",
+      "rubric": [
+        "Required total is 44",
+        "Known scores total 29",
+        "Missing score is 15"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "For 8, 9, 8, 9, 11, find every mode and explain.",
+      "solution": "8 and 9 each occur twice. 11 occurs once. Both 8 and 9 are modes.",
+      "rubric": [
+        "8 and 9 each occur twice",
+        "11 occurs once",
+        "Both 8 and 9 are modes"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Waiting times in minutes are 8, 8, 9, 10, 30. Find mean and median. Which better represents the four short waits, and why?",
+      "solution": "The total is 65 minutes. Mean is 13 minutes. Median is 9 minutes. The median lies among the four short waits while the long wait pulls the mean up.",
+      "rubric": [
+        "The total is 65 minutes",
+        "Mean is 13 minutes",
+        "Median is 9 minutes",
+        "The median lies among the four short waits while the long wait pulls the mean up"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Five groups have 8, 9, 9, 10, 14 books. Find mean, median and mode. How many books must move from the largest pile to make all groups equal?",
+      "solution": "Mean is 50 ÷ 5 = 10. Median is 9. Mode is 9. Move 4 books from the largest, giving 2, 1 and 1 to the first three.",
+      "rubric": [
+        "Mean is 50 ÷ 5 = 10",
+        "Median is 9",
+        "Mode is 9",
+        "Move 4 books from the largest, giving 2, 1 and 1 to the first three"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A set contains 8, 10, 12. Append 18. Find the original mean and the new mean and median. Compare the new measures.",
+      "solution": "Original mean is 10. New mean is 48 ÷ 4 = 12. New median is 11. The new mean exceeds the new median by 1.",
+      "rubric": [
+        "Original mean is 10",
+        "New mean is 48 ÷ 4 = 12",
+        "New median is 11",
+        "The new mean exceeds the new median by 1"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Can a mean lie between two values without appearing in the data? Give an example.",
+      "solution": "Yes, take 2 and 4. Their mean is 3.",
+      "rubric": [
+        "Yes, take 2 and 4",
+        "Their mean is 3"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A shoe shop sells sizes 6, 7, 6, 8, 6. Which measure tells the most sold size and why?",
+      "solution": "Use the mode. 6 occurs three times. Size 6 is therefore most sold.",
+      "rubric": [
+        "Use the mode",
+        "6 occurs three times",
+        "Size 6 is therefore most sold"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "The mean of six values was reported as 15. One value was recorded as 20 instead of 8. Correct the mean and explain the size of the change.",
+      "solution": "Reported total is 90. Corrected total is 90 − 20 + 8 = 78. Corrected mean is 13. A drop of 12 in total lowers the mean by 12 ÷ 6 = 2.",
+      "rubric": [
+        "Reported total is 90",
+        "Corrected total is 90 − 20 + 8 = 78",
+        "Corrected mean is 13",
+        "A drop of 12 in total lowers the mean by 12 ÷ 6 = 2"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 2,
+    "edition": "October 2025 first edition",
+    "chapter": 5,
+    "title": "Connecting the Dots…",
+    "pages": "97–135",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp205.pdf"
+  }
+}

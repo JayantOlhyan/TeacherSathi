@@ -1,4 +1,11 @@
 {
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Temperature and its Measurement",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu107.pdf",
+    "pages": "123–142"
+  },
   "questions": [
     {
       "id": "1",
@@ -23,11 +30,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Temperature indicates how hot or cold something is. It does not measure its size, speed or mass."
     },
     {
       "id": "2",
-      "question": "What scientific instrument is universally used to accurately measure temperature?",
+      "question": "Which instrument measures temperature?",
       "options": [
         {
           "id": "A",
@@ -48,7 +55,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A thermometer provides a temperature reading on a scale such as degrees Celsius."
     },
     {
       "id": "3",
@@ -73,11 +80,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A clinical thermometer is designed for the range and measurement conditions of human body temperature."
     },
     {
       "id": "4",
-      "question": "What is the widely accepted normal temperature of a healthy human body on the Celsius scale?",
+      "question": "Which value is commonly used as an approximate reference for human body temperature?",
       "options": [
         {
           "id": "A",
@@ -98,11 +105,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "About 37 °C is a familiar average. A healthy person’s actual temperature can vary with time and measurement method."
     },
     {
       "id": "5",
-      "question": "What is the exact freezing point of pure water on the Celsius scale at sea level?",
+      "question": "At standard atmospheric pressure, what is the usual freezing point of pure water?",
       "options": [
         {
           "id": "A",
@@ -123,11 +130,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "At standard atmospheric pressure, pure water and ice can coexist at about 0 °C."
     },
     {
       "id": "6",
-      "question": "What is the exact boiling point of pure water on the Celsius scale at sea level?",
+      "question": "At approximately what temperature does pure water boil at standard atmospheric pressure?",
       "options": [
         {
           "id": "A",
@@ -148,11 +155,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "At standard atmospheric pressure, pure water boils at about 100 °C. The boiling point changes with pressure."
     },
     {
       "id": "7",
-      "question": "Why is the human sense of touch considered a scientifically unreliable way to measure temperature?",
+      "question": "Why is touch unreliable for measuring temperature?",
       "options": [
         {
           "id": "A",
@@ -160,7 +167,7 @@
         },
         {
           "id": "B",
-          "text": "Because touch is highly subjective and depends entirely on relative differences from previous states."
+          "text": "The same water can feel different to hands that began at different temperatures"
         },
         {
           "id": "C",
@@ -173,7 +180,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "How warm water feels depends partly on how warm or cool the hand was beforehand. A thermometer provides a numerical comparison."
     },
     {
       "id": "8",
@@ -198,36 +205,36 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Mercury is a metal that is liquid at ordinary room temperature. It was used in traditional glass clinical thermometers."
     },
     {
       "id": "9",
-      "question": "For hygiene and accuracy, what must you do immediately before using a standard clinical thermometer?",
+      "question": "Which step helps keep a contact clinical thermometer hygienic?",
       "options": [
         {
           "id": "A",
-          "text": "Heat it over an open fire."
+          "text": "Heat it over a flame"
         },
         {
           "id": "B",
-          "text": "Wash its tip carefully with soap and water or an antiseptic/disinfectant."
+          "text": "Clean its tip according to the manufacturer’s instructions"
         },
         {
           "id": "C",
-          "text": "Submerge it in boiling water."
+          "text": "Boil every type of thermometer"
         },
         {
           "id": "D",
-          "text": "Freeze it solid."
+          "text": "Put it in a freezer"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A contact thermometer can carry contamination between uses. Cleaning instructions differ by instrument, so follow the device guidance."
     },
     {
       "id": "10",
-      "question": "What is the standard SI (International System) base unit of temperature primarily used by scientists globally?",
+      "question": "What is the SI base unit of temperature?",
       "options": [
         {
           "id": "A",
@@ -239,7 +246,7 @@
         },
         {
           "id": "C",
-          "text": "Kelvin"
+          "text": "kelvin"
         },
         {
           "id": "D",
@@ -248,40 +255,40 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The kelvin, symbol K, is the SI base unit of temperature. Celsius is also widely used in daily life."
     },
     {
       "id": "11",
-      "question": "Why must you never use a standard laboratory thermometer to measure human body temperature?",
+      "question": "Why should a clinical thermometer be chosen for measuring body temperature?",
       "options": [
         {
           "id": "A",
-          "text": "It is physically too small to read the numbers."
+          "text": "Every laboratory thermometer measures only ice"
         },
         {
           "id": "B",
-          "text": "It lacks a kink (constriction), so the liquid level drops immediately when removed from the heat source (the mouth), giving a false low reading."
+          "text": "A clinical thermometer is designed for body-temperature measurements"
         },
         {
           "id": "C",
-          "text": "It measures distance in kilometers."
+          "text": "Laboratory thermometers measure only length"
         },
         {
           "id": "D",
-          "text": "It only measures freezing temperatures."
+          "text": "A clinical thermometer measures atmospheric pressure"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A clinical thermometer is designed for body-temperature measurement. A glass laboratory thermometer is meant for experiments and must remain in the sample during a reading."
     },
     {
       "id": "12",
-      "question": "What is the critical structural purpose of the \"kink\" (constriction) in the glass tube of a clinical thermometer?",
+      "question": "What was the purpose of the narrow kink in older mercury clinical thermometers?",
       "options": [
         {
           "id": "A",
-          "text": "It prevents the mercury/liquid level from dropping on its own after removal from the patient, allowing time to read it."
+          "text": "It kept the mercury from immediately falling back before the reading was taken"
         },
         {
           "id": "B",
@@ -298,11 +305,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A constriction in older mercury clinical thermometers held the column near its highest reading after removal. Digital devices work differently."
     },
     {
       "id": "13",
-      "question": "What is the typical, broad temperature range marked on a standard laboratory thermometer?",
+      "question": "Which range is typical of the laboratory thermometer shown in this chapter?",
       "options": [
         {
           "id": "A",
@@ -323,11 +330,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A common laboratory thermometer covers temperatures below water’s freezing point and above its usual boiling point. Actual instruments vary."
     },
     {
       "id": "14",
-      "question": "What is the strictly correct technique to read a laboratory thermometer while conducting an experiment?",
+      "question": "How should an upright liquid-in-glass laboratory thermometer be read?",
       "options": [
         {
           "id": "A",
@@ -335,7 +342,7 @@
         },
         {
           "id": "B",
-          "text": "Read it while the bulb is still fully immersed in the substance, holding the thermometer perfectly vertically at eye level."
+          "text": "Read at eye level with the bulb immersed and clear of the vessel"
         },
         {
           "id": "C",
@@ -348,11 +355,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The bulb can change temperature after removal. Read the column at eye level while the bulb stays in the liquid away from the sides and base."
     },
     {
       "id": "15",
-      "question": "If a thermometer's scale has 10 small division lines marked between the 30°C and 40°C numbers, what exact value does one small division line represent?",
+      "question": "A thermometer has 10 equal intervals from 30 °C to 40 °C. What does one interval represent?",
       "options": [
         {
           "id": "A",
@@ -373,15 +380,15 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The labelled values differ by 10 °C. Dividing by 10 equal gaps gives 1 °C per gap."
     },
     {
       "id": "16",
-      "question": "Why do modern digital thermometers have a significant safety advantage over traditional glass mercury thermometers?",
+      "question": "What is a safety advantage of digital clinical thermometers over older glass mercury ones?",
       "options": [
         {
           "id": "A",
-          "text": "They do not contain highly toxic mercury, eliminating the danger of poisonous spills if broken."
+          "text": "They do not contain mercury"
         },
         {
           "id": "B",
@@ -398,11 +405,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A digital clinical thermometer uses an electronic sensor, avoiding the risk of a mercury spill from a broken glass thermometer."
     },
     {
       "id": "17",
-      "question": "If a person states they have a severe fever of \"101 degrees,\" which temperature scale are they commonly using?",
+      "question": "A body thermometer displays 101 °F. Which temperature scale is being used?",
       "options": [
         {
           "id": "A",
@@ -423,11 +430,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A reading of 101 °F is a possible human body temperature reading. The numerical values on the Celsius and kelvin scales would be very different."
     },
     {
       "id": "18",
-      "question": "What physically happens to the temperature of water while it is in the process of boiling?",
+      "question": "What happens to the temperature of pure water boiling steadily at standard atmospheric pressure?",
       "options": [
         {
           "id": "A",
@@ -435,7 +442,7 @@
         },
         {
           "id": "B",
-          "text": "It remains perfectly constant at 100°C until all the liquid water has turned into vapor."
+          "text": "It stays close to 100 °C while liquid and vapour coexist"
         },
         {
           "id": "C",
@@ -448,11 +455,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "During steady boiling at fixed pressure, incoming heat changes liquid water into vapour. The boiling temperature remains nearly constant."
     },
     {
       "id": "19",
-      "question": "When correctly writing a temperature measurement in Celsius, what is the proper typographical format?",
+      "question": "Which form follows the standard spacing for degrees Celsius?",
       "options": [
         {
           "id": "A",
@@ -473,11 +480,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The number and unit are separated by a space. The degree sign and C stay together as the unit symbol °C."
     },
     {
       "id": "20",
-      "question": "Why is it incorrect to hold a thermometer by its sensitive bulb while trying to take a reading?",
+      "question": "Why avoid holding a laboratory thermometer by its bulb?",
       "options": [
         {
           "id": "A",
@@ -485,7 +492,7 @@
         },
         {
           "id": "B",
-          "text": "Your own body heat will transfer into the bulb, causing the liquid to expand and altering the final reading."
+          "text": "Heat exchange with the hand can change the reading"
         },
         {
           "id": "C",
@@ -498,11 +505,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Heat can pass between a hand and the bulb. This can alter the reading in either direction depending on their temperatures."
     },
     {
       "id": "21",
-      "question": "An experiment: A student dips their left hand in ice water and right hand in hot water for two minutes, then dips both simultaneously into lukewarm tap water. What will their nervous system tell them?",
+      "question": "A pupil’s left hand was in cool water and the right in comfortably warm water. How might the same lukewarm water now feel?",
       "options": [
         {
           "id": "A",
@@ -510,7 +517,7 @@
         },
         {
           "id": "B",
-          "text": "The left hand will feel the water as warm, while the right hand will feel it as cold, proving touch is relative."
+          "text": "Warmer to the left hand and cooler to the right"
         },
         {
           "id": "C",
@@ -523,11 +530,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A previously cool hand gains heat from the lukewarm water while a previously warm hand loses heat to it. The sensations can differ."
     },
     {
       "id": "22",
-      "question": "If a high-precision laboratory thermometer has exactly 50 small division lines spanning the space between 0°C and 100°C, what is the smallest temperature change it can accurately measure?",
+      "question": "A thermometer has 50 equal gaps from 0 °C to 100 °C. What is the value of one gap?",
       "options": [
         {
           "id": "A",
@@ -548,36 +555,36 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Divide the scale difference of 100 °C by the 50 equal intervals. Each interval represents 2 °C."
     },
     {
       "id": "23",
-      "question": "Why were infrared (non-contact) thermometers considered critical medical tools during viral pandemics like COVID-19?",
+      "question": "What makes a non-contact infrared thermometer different from a contact thermometer?",
       "options": [
         {
           "id": "A",
-          "text": "They emit lasers that instantly cure viral infections."
+          "text": "It measures only length"
         },
         {
           "id": "B",
-          "text": "They accurately measure surface temperature from a distance, drastically reducing the risk of physical cross-infection between patients and doctors."
+          "text": "It can detect temperature from thermal radiation without touching the surface"
         },
         {
           "id": "C",
-          "text": "They are the only thermometers programmed in Celsius."
+          "text": "It must be immersed in water"
         },
         {
           "id": "D",
-          "text": "They require the patient to swallow a tracking chip."
+          "text": "It requires contact with the tongue"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A non-contact infrared thermometer uses thermal radiation from a surface. It can take a reading without touching that surface."
     },
     {
       "id": "24",
-      "question": "The scientific formula to convert Celsius to Kelvin is K = °C + 273.15. If the boiling point of pure water is 100°C, what is this exact temperature expressed in Kelvin?",
+      "question": "To convert a Celsius reading to kelvin, add 273.15. What is 100 °C in kelvin?",
       "options": [
         {
           "id": "A",
@@ -598,11 +605,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Adding 273.15 to the Celsius value gives 100 + 273.15 = 373.15 K."
     },
     {
       "id": "25",
-      "question": "\"Absolute zero\" is theoretically defined as 0 K, the point where all molecular motion stops. What is this extreme temperature equivalent to on the standard Celsius scale?",
+      "question": "Absolute zero is 0 K. Using Celsius value = kelvin value − 273.15, what is this on the Celsius scale?",
       "options": [
         {
           "id": "A",
@@ -623,61 +630,61 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Subtracting 273.15 from a kelvin reading gives its Celsius value. Thus 0 K corresponds to −273.15 °C."
     },
     {
       "id": "26",
-      "question": "When writing scientific reports using the Kelvin scale, why do scientists intentionally omit the degree symbol (°)?",
+      "question": "Which is the correct way to write a temperature of three hundred kelvin?",
       "options": [
         {
           "id": "A",
-          "text": "Because Kelvin is a hypothetical, not real, temperature."
+          "text": "300 °K"
         },
         {
           "id": "B",
-          "text": "It is the strict international convention for the SI base unit of thermodynamic temperature."
+          "text": "300 K"
         },
         {
           "id": "C",
-          "text": "The scientists who invented it forgot to include the symbol."
+          "text": "300 K°"
         },
         {
           "id": "D",
-          "text": "Kelvin is only utilized to measure freezing objects."
+          "text": "300 °C"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The unit is called the kelvin and its symbol is K. A degree sign is used for °C and °F but not K."
     },
     {
       "id": "27",
-      "question": "A curious student attempts to measure the temperature of actively boiling water using a standard clinical thermometer. What is the most likely, dangerous outcome?",
+      "question": "Why is a body thermometer rated from 35 °C to 42 °C unsuitable for boiling water?",
       "options": [
         {
           "id": "A",
-          "text": "The thermometer will read 100°C with perfect accuracy."
+          "text": "It will show 100 °C accurately"
         },
         {
           "id": "B",
-          "text": "The thermometer will likely shatter because its maximum range is usually 42°C; the rapidly expanding liquid will break the narrow glass tube."
+          "text": "Boiling water is outside its measuring range and could damage it"
         },
         {
           "id": "C",
-          "text": "The thermometer will default to showing 0°C."
+          "text": "It changes boiling water into ice"
         },
         {
           "id": "D",
-          "text": "The boiling water will instantly cool down to 42°C."
+          "text": "It will always display 0 °C"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Boiling water can be far hotter than the range for which a clinical thermometer is designed. An appropriate laboratory instrument is needed instead."
     },
     {
       "id": "28",
-      "question": "How does the physical expansion of a liquid inside a thermometer's tube correlate directly to an accurate temperature measurement?",
+      "question": "Why does the liquid in a laboratory thermometer usually rise as it warms?",
       "options": [
         {
           "id": "A",
@@ -685,7 +692,7 @@
         },
         {
           "id": "B",
-          "text": "As temperature increases, increased thermal energy causes the liquid's molecules to move further apart, forcing the liquid to expand uniformly up the calibrated capillary tube."
+          "text": "The liquid expands and moves up the narrow tube"
         },
         {
           "id": "C",
@@ -698,11 +705,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The thermometer liquid generally expands as it warms. Its height in the narrow tube can be compared with calibrated scale marks."
     },
     {
       "id": "29",
-      "question": "Why does the temperature of a block of ice remain perfectly constant at 0°C while it is in the process of melting, even though heat is continuously being added by a burner?",
+      "question": "Why does a well-mixed sample of pure ice and water remain near 0 °C while the ice melts at standard pressure?",
       "options": [
         {
           "id": "A",
@@ -710,7 +717,7 @@
         },
         {
           "id": "B",
-          "text": "The added thermal energy is entirely consumed as \"latent heat\" to break the solid molecular bonds and change the state to liquid, rather than raising the kinetic temperature."
+          "text": "Energy is used to change ice into liquid water"
         },
         {
           "id": "C",
@@ -723,11 +730,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "As pure ice melts at standard pressure, supplied energy helps change the solid into liquid without immediately raising the temperature."
     },
     {
       "id": "30",
-      "question": "You are examining a thermometer where exactly 10 small lines exist evenly spaced between the 10°C and 15°C marks. What exact temperature value does each small line increment represent?",
+      "question": "A thermometer has 10 equal intervals from 10 °C to 15 °C. What is one interval worth?",
       "options": [
         {
           "id": "A",
@@ -748,7 +755,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The two marks differ by 5 °C. Ten equal intervals each represent 5 ÷ 10 = 0.5 °C."
     }
   ]
 }

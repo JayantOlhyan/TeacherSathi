@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Separate a conditional proposition from its converse and test each direction with a proof or counterexample.",
+    "revision": [
+      "A proposition has a truth value.",
+      "A conditional states that a hypothesis implies a conclusion.",
+      "The converse swaps hypothesis and conclusion.",
+      "To refute an implication, find a case satisfying the hypothesis but failing the conclusion."
+    ],
+    "misconception": "Checking that a square is a rectangle proves nothing about whether every rectangle is a square.",
+    "activity": "Sort number cards from 1 to 24 into multiples of 4 and multiples of 2. Point to a card that disproves the reversed inclusion. Ask whether the finite collection proves the original for every integer.",
+    "example": "Does every multiple of 4 have to be even? What about the converse?",
+    "steps": [
+      "Write a multiple as 4k = 2(2k), proving it is even.",
+      "The converse claims every even integer is a multiple of 4.",
+      "Six is even but not divisible by 4, refuting the converse."
+    ],
+    "exit": "Write and test the converse of “Every square is a rectangle.”",
+    "answer": "The converse says every rectangle is a square. A 3 by 5 rectangle refutes it."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Is “17 is prime” a proposition? State its truth value.",
+      "solution": "Yes, it makes a definite claim. It is true.",
+      "rubric": [
+        "Yes, it makes a definite claim",
+        "It is true"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Is “Please draw a circle” a proposition? Explain.",
+      "solution": "It is a request. It has no truth value, so no.",
+      "rubric": [
+        "It is a request",
+        "It has no truth value, so no"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Write the converse of “If an integer ends in 0, then it is divisible by 5.”",
+      "solution": "The new hypothesis is divisibility by 5. The converse says every integer divisible by 5 ends in 0.",
+      "rubric": [
+        "The new hypothesis is divisibility by 5",
+        "The converse says every integer divisible by 5 ends in 0"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Refute the claim that all primes are odd.",
+      "solution": "2 is prime. 2 is even.",
+      "rubric": [
+        "2 is prime",
+        "2 is even"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "State the hypothesis and conclusion of “If x = 3, then x² = 9.”",
+      "solution": "Hypothesis x = 3. Conclusion x² = 9.",
+      "rubric": [
+        "Hypothesis x = 3",
+        "Conclusion x² = 9"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Is a false statement still a proposition? Give an example.",
+      "solution": "Yes, it has a truth value. For example, 8 is prime is false.",
+      "rubric": [
+        "Yes, it has a truth value",
+        "For example, 8 is prime is false"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Give a counterexample to “Every positive integer is greater than 1.”",
+      "solution": "1 is a positive integer. It equals 1 rather than exceeding 1.",
+      "rubric": [
+        "1 is a positive integer",
+        "It equals 1 rather than exceeding 1"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Is “What is the sum of 3 and 5?” a proposition? Why?",
+      "solution": "It asks a question. It asserts nothing true or false.",
+      "rubric": [
+        "It asks a question",
+        "It asserts nothing true or false"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Test the converse of “If x = 5, then x² = 25” for real x.",
+      "solution": "The converse requires x = 5 whenever x² = 25. x = −5 refutes it.",
+      "rubric": [
+        "The converse requires x = 5 whenever x² = 25",
+        "x = −5 refutes it"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "What two conditions must a counterexample to “If P then Q” meet?",
+      "solution": "P must be true. Q must be false.",
+      "rubric": [
+        "P must be true",
+        "Q must be false"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Test “If an integer is divisible by 6, then it is divisible by 3” and its converse.",
+      "solution": "6k = 3(2k) proves the original. The converse says a multiple of 3 is divisible by 6. 9 refutes the converse.",
+      "rubric": [
+        "6k = 3(2k) proves the original",
+        "The converse says a multiple of 3 is divisible by 6",
+        "9 refutes the converse"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Show that the sum of two odd integers is even.",
+      "solution": "Write 2m + 1 and 2n + 1. Add to obtain 2(m + n + 1). The sum has factor 2.",
+      "rubric": [
+        "Write 2m + 1 and 2n + 1",
+        "Add to obtain 2(m + n + 1)",
+        "The sum has factor 2"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A triangle has three equal sides. Write the conclusion about its angles and state whether the converse holds.",
+      "solution": "All three angles are equal. The converse says equal angles imply equal sides. Both directions hold because equal sides and opposite equal angles correspond.",
+      "rubric": [
+        "All three angles are equal",
+        "The converse says equal angles imply equal sides",
+        "Both directions hold because equal sides and opposite equal angles correspond"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Why does 12 fail as a counterexample to “Every multiple of 3 is even”? Give a valid example.",
+      "solution": "12 satisfies the hypothesis. It also satisfies the conclusion. 9 is divisible by 3 but odd.",
+      "rubric": [
+        "12 satisfies the hypothesis",
+        "It also satisfies the conclusion",
+        "9 is divisible by 3 but odd"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Test “A number divisible by 2 and 3 is divisible by 6” for integers. Give the converse.",
+      "solution": "2 and 3 are coprime with LCM 6. Their common multiples are divisible by 6. The converse holds since 2 and 3 both divide 6.",
+      "rubric": [
+        "2 and 3 are coprime with LCM 6",
+        "Their common multiples are divisible by 6",
+        "The converse holds since 2 and 3 both divide 6"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Can both a proposition and its converse be false? Use multiples of 2 and 3.",
+      "solution": "Claim every multiple of 2 is divisible by 3. 4 refutes the claim. 9 refutes its converse.",
+      "rubric": [
+        "Claim every multiple of 2 is divisible by 3",
+        "4 refutes the claim",
+        "9 refutes its converse"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Test the statement that all rectangles have equal diagonals. Does this make equal diagonals sufficient for a rectangle?",
+      "solution": "Rectangles have equal diagonals. An isosceles trapezium with unequal bases also has equal diagonals. Equal diagonals alone are insufficient.",
+      "rubric": [
+        "Rectangles have equal diagonals",
+        "An isosceles trapezium with unequal bases also has equal diagonals",
+        "Equal diagonals alone are insufficient"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "State whether “x + 1 = 4” has a fixed truth value for unspecified x. Give two examples.",
+      "solution": "Its truth depends on x. At 3 the equality holds. At 5 it fails.",
+      "rubric": [
+        "Its truth depends on x",
+        "At 3 the equality holds",
+        "At 5 it fails"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Why do 100 successful examples generally fail to prove a statement about all positive integers?",
+      "solution": "Only finitely many inputs were checked. There are unchecked integers. A general argument is needed to exclude every counterexample.",
+      "rubric": [
+        "Only finitely many inputs were checked",
+        "There are unchecked integers",
+        "A general argument is needed to exclude every counterexample"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Give the converse of “If a quadrilateral is a square, then all sides are equal” and assess both directions.",
+      "solution": "The original holds by definition. Converse claims equal sides imply a square. A rhombus with a 60° angle refutes it.",
+      "rubric": [
+        "The original holds by definition",
+        "Converse claims equal sides imply a square",
+        "A rhombus with a 60° angle refutes it"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "For integers test both directions of “If n is odd then n² is odd.”",
+      "solution": "Odd n = 2k + 1 gives n² = 2(2k² + 2k) + 1. Hence the forward implication holds. Even n = 2k has even square 4k². Thus an odd square forces n to be odd.",
+      "rubric": [
+        "Odd n = 2k + 1 gives n² = 2(2k² + 2k) + 1",
+        "Hence the forward implication holds",
+        "Even n = 2k has even square 4k²",
+        "Thus an odd square forces n to be odd"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Evaluate “If a real number is positive then its square is positive.” Give the converse, refute it and repair it.",
+      "solution": "A positive number times itself is positive. Converse says positive square implies positive number. −2 gives 4 and refutes the converse. Replace the conclusion by nonzero, or restrict the domain to nonnegative numbers.",
+      "rubric": [
+        "A positive number times itself is positive",
+        "Converse says positive square implies positive number",
+        "−2 gives 4 and refutes the converse",
+        "Replace the conclusion by nonzero, or restrict the domain to nonnegative numbers"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "An integer ends in 5. Test whether its square ends in 5 and whether the reverse holds.",
+      "solution": "Squaring an ending 5 gives final digit 5. For the converse, inspect possible last digits 0 through 9. Their squares end in 0, 1, 4, 9, 6, 5, 6, 9, 4, 1. Only 5 works, so the reverse holds.",
+      "rubric": [
+        "Squaring an ending 5 gives final digit 5",
+        "For the converse, inspect possible last digits 0 through 9",
+        "Their squares end in 0, 1, 4, 9, 6, 5, 6, 9, 4, 1",
+        "Only 5 works, so the reverse holds"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Show that “The product is even” does not imply that both integer factors are even. State and prove a correct weaker conclusion.",
+      "solution": "2 × 3 = 6 is even. Only one factor is even. If both were odd their product would be odd, since (2a + 1)(2b + 1) = 2(2ab + a + b) + 1. Thus at least one factor is even.",
+      "rubric": [
+        "2 × 3 = 6 is even",
+        "Only one factor is even",
+        "If both were odd their product would be odd, since (2a + 1)(2b + 1) = 2(2ab + a + b) + 1",
+        "Thus at least one factor is even"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Write the converse of “If a triangle is right-angled, its longest side squared equals the sum of the other two squares.” Test both directions on 5, 12, 13 and explain the general basis.",
+      "solution": "The converse infers a right angle from the squared equality. 5² + 12² = 169 = 13². The example is right-angled. The theorem and its converse justify both general directions.",
+      "rubric": [
+        "The converse infers a right angle from the squared equality",
+        "5² + 12² = 169 = 13²",
+        "The example is right-angled",
+        "The theorem and its converse justify both general directions"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A pupil claims n² + n + 41 is prime for all whole numbers. Test n = 0, 1 and 41. Conclude.",
+      "solution": "At 0 the value is 41, prime. At 1 it is 43, prime. At 41 it is 41 × 43, composite. The universal claim is false.",
+      "rubric": [
+        "At 0 the value is 41, prime",
+        "At 1 it is 43, prime",
+        "At 41 it is 41 × 43, composite",
+        "The universal claim is false"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "For positive integers test both directions of “If n divides 12, then n divides 36.” Show why checking only 1, 2 and 3 is inadequate.",
+      "solution": "12 = nk implies 36 = n(3k). The converse asks whether every divisor of 36 divides 12. 9 divides 36 but fails for 12. Checking only common divisors misses the counterexample.",
+      "rubric": [
+        "12 = nk implies 36 = n(3k)",
+        "The converse asks whether every divisor of 36 divides 12",
+        "9 divides 36 but fails for 12",
+        "Checking only common divisors misses the counterexample"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A pupil claims that any quadrilateral with perpendicular diagonals is a rhombus. Refute with vertices (0, 3), (2, 0), (0, −1), (−2, 0) in order.",
+      "solution": "The diagonals lie along the coordinate axes. They meet at a right angle. Adjacent side lengths are √13 and √5. The sides differ, so the quadrilateral is not a rhombus.",
+      "rubric": [
+        "The diagonals lie along the coordinate axes",
+        "They meet at a right angle",
+        "Adjacent side lengths are √13 and √5",
+        "The sides differ, so the quadrilateral is not a rhombus"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Distinguish a converse from a negation using “All squares are rectangles.” Give each and assess it.",
+      "solution": "The converse says all rectangles are squares. It is false because a 2 by 3 rectangle is not square. The negation says at least one square is not a rectangle. This is false by the definition of a square.",
+      "rubric": [
+        "The converse says all rectangles are squares",
+        "It is false because a 2 by 3 rectangle is not square",
+        "The negation says at least one square is not a rectangle",
+        "This is false by the definition of a square"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A student argues that since a square has equal diagonals, a quadrilateral with equal diagonals must be square. Identify the logical error and give a stronger sufficient set of conditions.",
+      "solution": "The student assumes the converse. A 2 by 5 rectangle has equal diagonals but is not square. Require all sides equal and all angles right. These conditions ensure a square by definition.",
+      "rubric": [
+        "The student assumes the converse",
+        "A 2 by 5 rectangle has equal diagonals but is not square",
+        "Require all sides equal and all angles right",
+        "These conditions ensure a square by definition"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Manjari, Grade 9",
+    "part": 2,
+    "edition": "August 2026 first edition",
+    "chapter": 9,
+    "title": "Propositions and their Converses",
+    "pages": "1–7",
+    "url": "https://ncert.nic.in/textbook/pdf/iemh201.pdf"
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Use a rectangle to account for every term when multiplying two binomials.",
+    "revision": [
+      "Distribute each term of one factor over every term of the other.",
+      "(a + b)² = a² + 2ab + b².",
+      "(a − b)² = a² − 2ab + b².",
+      "(a + b)(a − b) = a² − b²."
+    ],
+    "misconception": "Squaring a sum creates two equal cross products. Omitting both misses two strips of the square.",
+    "activity": "Draw a square of side 13 on grid paper. Split each edge into 10 and 3. Colour the four regions and use their areas to calculate 13² without long multiplication.",
+    "example": "How does a partitioned square show that 13² equals 169?",
+    "steps": [
+      "The two square regions have areas 100 and 9.",
+      "The remaining strips each have area 10 × 3 = 30.",
+      "Adding all four gives 100 + 30 + 30 + 9 = 169."
+    ],
+    "exit": "Use an identity to multiply 47 by 53.",
+    "answer": "(50 − 3)(50 + 3) = 50² − 3² = 2,491."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Expand 6(x + 4).",
+      "solution": "Multiply x by 6. The result is 6x + 24.",
+      "rubric": [
+        "Multiply x by 6",
+        "The result is 6x + 24"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Factor 12p + 18 using the greatest common integer factor.",
+      "solution": "The common factor is 6. 6(2p + 3).",
+      "rubric": [
+        "The common factor is 6",
+        "6(2p + 3)"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Simplify 7(a − 2) + 14.",
+      "solution": "7a − 14 + 14. 7a.",
+      "rubric": [
+        "7a − 14 + 14",
+        "7a"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "What is the middle term of (x + 8)²? Show its origin.",
+      "solution": "x × 8 and 8 × x. Together they give 16x.",
+      "rubric": [
+        "x × 8 and 8 × x",
+        "Together they give 16x"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Find 101 × 99 mentally.",
+      "solution": "100² − 1². 9,999.",
+      "rubric": [
+        "100² − 1²",
+        "9,999"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Expand (m + 3)(m − 3).",
+      "solution": "The cross products cancel. m² − 9.",
+      "rubric": [
+        "The cross products cancel",
+        "m² − 9"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Use distribution to multiply 19 by 8.",
+      "solution": "20 × 8 − 8. 152.",
+      "rubric": [
+        "20 × 8 − 8",
+        "152"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "What is the constant term in (p − 5)(p + 2)? Explain.",
+      "solution": "Multiply the two constants. −5 × 2 = −10.",
+      "rubric": [
+        "Multiply the two constants",
+        "−5 × 2 = −10"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Write y² − 49 as a product.",
+      "solution": "49 = 7². (y − 7)(y + 7).",
+      "rubric": [
+        "49 = 7²",
+        "(y − 7)(y + 7)"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Expand −3(2x − 5).",
+      "solution": "−3 × 2x = −6x. The second term is positive, giving −6x + 15.",
+      "rubric": [
+        "−3 × 2x = −6x",
+        "The second term is positive, giving −6x + 15"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Expand (x + 2)(x + 7).",
+      "solution": "x(x + 7) = x² + 7x. 2(x + 7) = 2x + 14. Combine to get x² + 9x + 14.",
+      "rubric": [
+        "x(x + 7) = x² + 7x",
+        "2(x + 7) = 2x + 14",
+        "Combine to get x² + 9x + 14"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Use an identity to square 98.",
+      "solution": "98 = 100 − 2. 10,000 − 400 + 4. 9,604.",
+      "rubric": [
+        "98 = 100 − 2",
+        "10,000 − 400 + 4",
+        "9,604"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Why is (x − 4)² different from x² − 16? Give a numerical check.",
+      "solution": "The square expands to x² − 8x + 16. At x = 5 this is 1. x² − 16 gives 9 instead.",
+      "rubric": [
+        "The square expands to x² − 8x + 16",
+        "At x = 5 this is 1",
+        "x² − 16 gives 9 instead"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Simplify (a + 5)² − a².",
+      "solution": "Expand a² + 10a + 25. Cancel the a² terms. 10a + 25.",
+      "rubric": [
+        "Expand a² + 10a + 25",
+        "Cancel the a² terms",
+        "10a + 25"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Find the product (2m + 1)(m − 4).",
+      "solution": "2m² − 8m. Add m − 4. 2m² − 7m − 4.",
+      "rubric": [
+        "2m² − 8m",
+        "Add m − 4",
+        "2m² − 7m − 4"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Calculate 64 × 37 + 36 × 37 efficiently.",
+      "solution": "Factor 37. 37 × (64 + 36). 3,700.",
+      "rubric": [
+        "Factor 37",
+        "37 × (64 + 36)",
+        "3,700"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "What number k makes (x + k)² = x² + 12x + 36 for every x? Explain.",
+      "solution": "The middle coefficient is 2k. 2k = 12 gives k = 6. The constant is 6² = 36.",
+      "rubric": [
+        "The middle coefficient is 2k",
+        "2k = 12 gives k = 6",
+        "The constant is 6² = 36"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Find the area of a rectangle of sides x + 4 and x + 1 metres. Evaluate at x = 6.",
+      "solution": "Area is (x + 4)(x + 1) m². Expand to x² + 5x + 4. At 6 this is 70 m².",
+      "rubric": [
+        "Area is (x + 4)(x + 1) m²",
+        "Expand to x² + 5x + 4",
+        "At 6 this is 70 m²"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Factor 9a² − 25b² and verify the cancellation.",
+      "solution": "The squares are (3a)² and (5b)². Factors are (3a + 5b)(3a − 5b). The cross terms −15ab and 15ab cancel.",
+      "rubric": [
+        "The squares are (3a)² and (5b)²",
+        "Factors are (3a + 5b)(3a − 5b)",
+        "The cross terms −15ab and 15ab cancel"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Simplify 4(2x + 1) − 3(x + 5).",
+      "solution": "Expand to 8x + 4 − 3x − 15. Collect variable terms as 5x. The result is 5x − 11.",
+      "rubric": [
+        "Expand to 8x + 4 − 3x − 15",
+        "Collect variable terms as 5x",
+        "The result is 5x − 11"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A square courtyard of side x m is enlarged by 2 m along each dimension. Derive the increase in area and evaluate for x = 12.",
+      "solution": "Original area is x². New area is x² + 4x + 4. Increase is 4x + 4 m². At 12 the increase is 52 m².",
+      "rubric": [
+        "Original area is x²",
+        "New area is x² + 4x + 4",
+        "Increase is 4x + 4 m²",
+        "At 12 the increase is 52 m²"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Show that (a + b)² − (a − b)² equals 4ab. Test a = 5, b = 2.",
+      "solution": "First square gives a² + 2ab + b². Subtract a² − 2ab + b² as a group. The square terms cancel, leaving 4ab. 49 − 9 = 40 = 4 × 5 × 2.",
+      "rubric": [
+        "First square gives a² + 2ab + b²",
+        "Subtract a² − 2ab + b² as a group",
+        "The square terms cancel, leaving 4ab",
+        "49 − 9 = 40 = 4 × 5 × 2"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Explain why 39 × 41 is one less than 40² and state a general rule.",
+      "solution": "Write (40 − 1)(40 + 1). Use difference of squares. The product is 1,600 − 1 = 1,599. In general (n − 1)(n + 1) = n² − 1.",
+      "rubric": [
+        "Write (40 − 1)(40 + 1)",
+        "Use difference of squares",
+        "The product is 1,600 − 1 = 1,599",
+        "In general (n − 1)(n + 1) = n² − 1"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A learner expands (3x − 2)² as 9x² − 4. Identify both errors and verify the correction at x = 2.",
+      "solution": "The missing cross term is −12x. Squaring −2 gives positive 4. Correct expansion is 9x² − 12x + 4. At x = 2 both correct forms give 16.",
+      "rubric": [
+        "The missing cross term is −12x",
+        "Squaring −2 gives positive 4",
+        "Correct expansion is 9x² − 12x + 4",
+        "At x = 2 both correct forms give 16"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Compare (x + 2)(x + 8) and (x + 5)² for any x. Give the constant difference and explain.",
+      "solution": "First product is x² + 10x + 16. Second is x² + 10x + 25. Variable terms agree. The square always exceeds the product by 9.",
+      "rubric": [
+        "First product is x² + 10x + 16",
+        "Second is x² + 10x + 25",
+        "Variable terms agree",
+        "The square always exceeds the product by 9"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Calculate 203² in two ways using 200 and 210 as reference values.",
+      "solution": "Use (200 + 3)². 40,000 + 1,200 + 9 = 41,209. Alternatively use (210 − 7)². 44,100 − 2,940 + 49 = 41,209.",
+      "rubric": [
+        "Use (200 + 3)²",
+        "40,000 + 1,200 + 9 = 41,209",
+        "Alternatively use (210 − 7)²",
+        "44,100 − 2,940 + 49 = 41,209"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Derive a rule for the product of two consecutive odd numbers using their even midpoint 2n. Test 17 and 19.",
+      "solution": "Numbers are 2n − 1 and 2n + 1. The product is (2n)² − 1. This equals 4n² − 1. 17 × 19 = 18² − 1 = 323.",
+      "rubric": [
+        "Numbers are 2n − 1 and 2n + 1",
+        "The product is (2n)² − 1",
+        "This equals 4n² − 1",
+        "17 × 19 = 18² − 1 = 323"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "An outer square has side x + 6 and a centred inner square has side x, in centimetres. Find border area by subtraction and by factoring. Test x = 4.",
+      "solution": "Subtract x² from (x + 6)². Expansion gives 12x + 36 cm². Factoring gives 6(2x + 6) cm². At 4 both give 84 cm².",
+      "rubric": [
+        "Subtract x² from (x + 6)²",
+        "Expansion gives 12x + 36 cm²",
+        "Factoring gives 6(2x + 6) cm²",
+        "At 4 both give 84 cm²"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A rectangle of sides a + b and c + d is split at a and c. Name the four areas and show how grouping recovers the product.",
+      "solution": "One pair has areas ac and ad. The other has bc and bd. Group as a(c + d) + b(c + d). This is (a + b)(c + d).",
+      "rubric": [
+        "One pair has areas ac and ad",
+        "The other has bc and bd",
+        "Group as a(c + d) + b(c + d)",
+        "This is (a + b)(c + d)"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "For positive integers n, show why the difference of consecutive squares is odd. Find the difference for 100 and 101.",
+      "solution": "Write (n + 1)² − n². Expand to n² + 2n + 1 − n². The result 2n + 1 is one more than an even number. At n = 100 the difference is 201.",
+      "rubric": [
+        "Write (n + 1)² − n²",
+        "Expand to n² + 2n + 1 − n²",
+        "The result 2n + 1 is one more than an even number",
+        "At n = 100 the difference is 201"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 8",
+    "part": 1,
+    "edition": "January 2026 reprint",
+    "chapter": 6,
+    "title": "We Distribute, Yet Things Multiply",
+    "pages": "136–158",
+    "url": "https://ncert.nic.in/textbook/pdf/hegp106.pdf"
+  }
+}

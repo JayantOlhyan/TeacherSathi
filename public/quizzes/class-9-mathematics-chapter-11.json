@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is an algorithm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A precise sequence of steps to solve a problem"
+        },
+        {
+          "id": "B",
+          "text": "A random guess"
+        },
+        {
+          "id": "C",
+          "text": "A number with no divisors"
+        },
+        {
+          "id": "D",
+          "text": "A geometric shape"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Its instructions specify how to process the input and obtain an answer."
+    },
+    {
+      "id": "2",
+      "question": "Find 17 mod 5.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Dividing 17 by 5 leaves 2."
+    },
+    {
+      "id": "3",
+      "question": "Which number divides both 18 and 30?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "The quotients 3 and 5 are both integers."
+    },
+    {
+      "id": "4",
+      "question": "Find gcd(24, 36).",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Twelve divides both and no larger common divisor exists."
+    },
+    {
+      "id": "5",
+      "question": "In Euclid’s remainder algorithm, which pair follows (48, 18)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(12, 6)"
+        },
+        {
+          "id": "B",
+          "text": "(18, 6)"
+        },
+        {
+          "id": "C",
+          "text": "(30, 18)"
+        },
+        {
+          "id": "D",
+          "text": "(18, 12)"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Replace the pair by the smaller number and the remainder 48 mod 18."
+    },
+    {
+      "id": "6",
+      "question": "What is gcd(19, 0)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Undefined"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "19"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Every divisor of 19 divides zero, so the greatest common divisor is 19."
+    },
+    {
+      "id": "7",
+      "question": "An algorithm starts at 2 and repeats “double, then add 1” twice. What is its output?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The first round gives 5 and the second gives 11."
+    },
+    {
+      "id": "8",
+      "question": "Why is 1 not prime?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It has no positive divisor."
+        },
+        {
+          "id": "B",
+          "text": "It has just one positive divisor."
+        },
+        {
+          "id": "C",
+          "text": "It is even."
+        },
+        {
+          "id": "D",
+          "text": "It has three divisors."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "A prime must have exactly two distinct positive divisors."
+    },
+    {
+      "id": "9",
+      "question": "Why does Euclid’s algorithm on positive integers terminate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The quotient is always zero."
+        },
+        {
+          "id": "B",
+          "text": "The numbers always become equal after one step."
+        },
+        {
+          "id": "C",
+          "text": "Every divisor is prime."
+        },
+        {
+          "id": "D",
+          "text": "Each nonzero remainder is smaller than the previous divisor."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "A strictly decreasing sequence of nonnegative integer remainders must reach zero."
+    },
+    {
+      "id": "10",
+      "question": "A florist has 84 red and 60 white flowers. How many identical bunches are possible at most if all flowers are used?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "The greatest common divisor is 12. Each bunch gets seven red and five white flowers."
+    }
+  ]
+}

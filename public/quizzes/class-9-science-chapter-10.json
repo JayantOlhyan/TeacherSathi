@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What produces sound in a ringing bell?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Still air alone"
+        },
+        {
+          "id": "B",
+          "text": "Vibrations"
+        },
+        {
+          "id": "C",
+          "text": "Light rays"
+        },
+        {
+          "id": "D",
+          "text": "Gravity alone"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Moving parts of the bell disturb the surrounding air."
+    },
+    {
+      "id": "2",
+      "question": "What unit measures frequency?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Second"
+        },
+        {
+          "id": "B",
+          "text": "Metre"
+        },
+        {
+          "id": "C",
+          "text": "Hertz"
+        },
+        {
+          "id": "D",
+          "text": "Newton"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "One hertz means one cycle per second."
+    },
+    {
+      "id": "3",
+      "question": "Which property most directly determines pitch?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Source size alone"
+        },
+        {
+          "id": "B",
+          "text": "Amplitude"
+        },
+        {
+          "id": "C",
+          "text": "Distance travelled"
+        },
+        {
+          "id": "D",
+          "text": "Frequency"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Higher frequency generally gives a higher perceived pitch."
+    },
+    {
+      "id": "4",
+      "question": "Why cannot ordinary sound pass through a vacuum?",
+      "options": [
+        {
+          "id": "A",
+          "text": "There are no particles to transmit the disturbance."
+        },
+        {
+          "id": "B",
+          "text": "A vacuum absorbs all light."
+        },
+        {
+          "id": "C",
+          "text": "Frequency becomes infinite."
+        },
+        {
+          "id": "D",
+          "text": "There is too much air."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Sound is mechanical and requires a material medium."
+    },
+    {
+      "id": "5",
+      "question": "In a longitudinal sound wave, how do air particles vibrate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Parallel to wave travel"
+        },
+        {
+          "id": "B",
+          "text": "Only perpendicular to travel"
+        },
+        {
+          "id": "C",
+          "text": "Continuously forward with the wave"
+        },
+        {
+          "id": "D",
+          "text": "They remain still."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Particles move back and forth along the wave direction."
+    },
+    {
+      "id": "6",
+      "question": "What happens when amplitude rises at fixed frequency in the same medium?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pitch doubles."
+        },
+        {
+          "id": "B",
+          "text": "Sound intensity increases."
+        },
+        {
+          "id": "C",
+          "text": "The wavelength halves."
+        },
+        {
+          "id": "D",
+          "text": "The wave stops."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Larger pressure oscillations transfer greater energy per unit area per second."
+    },
+    {
+      "id": "7",
+      "question": "A source makes 300 vibrations in 2 seconds. Find its frequency.",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 Hz"
+        },
+        {
+          "id": "B",
+          "text": "600 Hz"
+        },
+        {
+          "id": "C",
+          "text": "302 Hz"
+        },
+        {
+          "id": "D",
+          "text": "150 Hz"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Divide cycles by elapsed time."
+    },
+    {
+      "id": "8",
+      "question": "A sound travels at 340 m per second and has frequency 170 Hz. Find its wavelength.",
+      "options": [
+        {
+          "id": "A",
+          "text": "170 m"
+        },
+        {
+          "id": "B",
+          "text": "0.5 m"
+        },
+        {
+          "id": "C",
+          "text": "2 m"
+        },
+        {
+          "id": "D",
+          "text": "510 m"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Wave speed divided by frequency gives wavelength."
+    },
+    {
+      "id": "9",
+      "question": "An echo returns in 0.4 s at a sound speed of 340 m per second. How far away is the reflecting wall?",
+      "options": [
+        {
+          "id": "A",
+          "text": "34 m"
+        },
+        {
+          "id": "B",
+          "text": "136 m"
+        },
+        {
+          "id": "C",
+          "text": "68 m"
+        },
+        {
+          "id": "D",
+          "text": "85 m"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "The round trip is 136 m, twice the wall distance."
+    },
+    {
+      "id": "10",
+      "question": "Two sounds travel at the same speed. One has twice the other’s frequency. How does its wavelength compare?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Four times as long"
+        },
+        {
+          "id": "B",
+          "text": "Twice as long"
+        },
+        {
+          "id": "C",
+          "text": "The same"
+        },
+        {
+          "id": "D",
+          "text": "Half as long"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "The product of frequency and wavelength stays fixed at the wave speed."
+    }
+  ]
+}

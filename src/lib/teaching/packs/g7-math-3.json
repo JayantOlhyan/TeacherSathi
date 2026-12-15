@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Compare decimals and add or subtract measurements using equal place values.",
+    "revision": [
+      "A tenth contains ten hundredths.",
+      "A zero at the right end of a fractional part keeps the value unchanged.",
+      "Align decimal points so that like places meet.",
+      "One centimetre is one hundredth of a metre."
+    ],
+    "misconception": "0.8 is greater than 0.35 because eight tenths are eighty hundredths.",
+    "activity": "Mark a metre strip in centimetres. Locate 0.4 m, 0.04 m and 0.44 m. Have a partner measure the gap between each pair.",
+    "example": "How much longer is 1.3 m than 0.87 m?",
+    "steps": [
+      "Write 1.3 m as 1.30 m.",
+      "Subtract 87 hundredths from 130 hundredths.",
+      "The difference is 43 hundredths of a metre, or 0.43 m."
+    ],
+    "exit": "Place 2.07, 2.7 and 2.17 in increasing order.",
+    "answer": "2.07 < 2.17 < 2.70. The fractional parts are 7, 17 and 70 hundredths."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Write 0.3 as hundredths and as a fraction with denominator 100.",
+      "solution": "30 hundredths. 30/100.",
+      "rubric": [
+        "30 hundredths",
+        "30/100"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Compare 2.3 and 2.29. Explain.",
+      "solution": "2.3 equals 2.30. 2.30 exceeds 2.29 by 0.01.",
+      "rubric": [
+        "2.3 equals 2.30",
+        "2.30 exceeds 2.29 by 0.01"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Convert 1.03 m to centimetres. Show the parts.",
+      "solution": "1 m is 100 cm. Add 3 cm to get 103 cm.",
+      "rubric": [
+        "1 m is 100 cm",
+        "Add 3 cm to get 103 cm"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Add 2.3 and 1.03 in hundredths.",
+      "solution": "2.3 is 230 hundredths. 1.03 is 103 hundredths. The sum is 3.33.",
+      "rubric": [
+        "2.3 is 230 hundredths",
+        "1.03 is 103 hundredths",
+        "The sum is 3.33"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Find the change from ₹5 for an item costing ₹1.03. Check.",
+      "solution": "Write ₹5 as ₹5.00. 5.00 − 1.03 = ₹3.97. ₹3.97 + ₹1.03 = ₹5.",
+      "rubric": [
+        "Write ₹5 as ₹5.00",
+        "5.00 − 1.03 = ₹3.97",
+        "₹3.97 + ₹1.03 = ₹5"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Find two consecutive tenths surrounding 1.03. Which is nearer?",
+      "solution": "The lower is 1.0. The upper is 1.1. The gaps are 0.03 and 0.07, so 1.0 is nearer.",
+      "rubric": [
+        "The lower is 1.0",
+        "The upper is 1.1",
+        "The gaps are 0.03 and 0.07, so 1.0 is nearer"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A roll is 2.3 m long. Two lengths of 1.03 m are cut. How much is left in metres and centimetres? Check.",
+      "solution": "Together the cuts measure 2.06 m. The remainder is 0.24 m. This is 24 cm. 2.06 + 0.24 = 2.3 m.",
+      "rubric": [
+        "Together the cuts measure 2.06 m",
+        "The remainder is 0.24 m",
+        "This is 24 cm",
+        "2.06 + 0.24 = 2.3 m"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A runner covers 2.3 km, then 1.03 km. Find the distance still needed for 5 km. Express it in metres and check.",
+      "solution": "Covered 3.33 km. Remaining 1.67 km. This is 1670 m. 3.33 + 1.67 = 5 km.",
+      "rubric": [
+        "Covered 3.33 km",
+        "Remaining 1.67 km",
+        "This is 1670 m",
+        "3.33 + 1.67 = 5 km"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Which is longer, 2.3 m or 2 m 3 cm? Find the difference in both units and explain the error in treating the lengths as equal.",
+      "solution": "2.3 m is 230 cm. The second is 203 cm. The first exceeds it by 27 cm or 0.27 m. A tenth of a metre contains ten centimetres.",
+      "rubric": [
+        "2.3 m is 230 cm",
+        "The second is 203 cm",
+        "The first exceeds it by 27 cm or 0.27 m",
+        "A tenth of a metre contains ten centimetres"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Write 0.5 as hundredths and as a fraction with denominator 100.",
+      "solution": "50 hundredths. 50/100.",
+      "rubric": [
+        "50 hundredths",
+        "50/100"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Compare 2.5 and 2.49. Explain.",
+      "solution": "2.5 equals 2.50. 2.50 exceeds 2.49 by 0.01.",
+      "rubric": [
+        "2.5 equals 2.50",
+        "2.50 exceeds 2.49 by 0.01"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Convert 1.05 m to centimetres. Show the parts.",
+      "solution": "1 m is 100 cm. Add 5 cm to get 105 cm.",
+      "rubric": [
+        "1 m is 100 cm",
+        "Add 5 cm to get 105 cm"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Add 2.5 and 1.05 in hundredths.",
+      "solution": "2.5 is 250 hundredths. 1.05 is 105 hundredths. The sum is 3.55.",
+      "rubric": [
+        "2.5 is 250 hundredths",
+        "1.05 is 105 hundredths",
+        "The sum is 3.55"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Find the change from ₹5 for an item costing ₹1.05. Check.",
+      "solution": "Write ₹5 as ₹5.00. 5.00 − 1.05 = ₹3.95. ₹3.95 + ₹1.05 = ₹5.",
+      "rubric": [
+        "Write ₹5 as ₹5.00",
+        "5.00 − 1.05 = ₹3.95",
+        "₹3.95 + ₹1.05 = ₹5"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Find two consecutive tenths surrounding 1.05. Which is nearer?",
+      "solution": "The lower is 1.0. The upper is 1.1. The gaps are 0.05 and 0.05, so both are equally near.",
+      "rubric": [
+        "The lower is 1.0",
+        "The upper is 1.1",
+        "The gaps are 0.05 and 0.05, so both are equally near"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A roll is 2.5 m long. Two lengths of 1.05 m are cut. How much is left in metres and centimetres? Check.",
+      "solution": "Together the cuts measure 2.10 m. The remainder is 0.40 m. This is 40 cm. 2.10 + 0.40 = 2.5 m.",
+      "rubric": [
+        "Together the cuts measure 2.10 m",
+        "The remainder is 0.40 m",
+        "This is 40 cm",
+        "2.10 + 0.40 = 2.5 m"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A runner covers 2.5 km, then 1.05 km. Find the distance still needed for 5 km. Express it in metres and check.",
+      "solution": "Covered 3.55 km. Remaining 1.45 km. This is 1450 m. 3.55 + 1.45 = 5 km.",
+      "rubric": [
+        "Covered 3.55 km",
+        "Remaining 1.45 km",
+        "This is 1450 m",
+        "3.55 + 1.45 = 5 km"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Which is longer, 2.5 m or 2 m 5 cm? Find the difference in both units and explain the error in treating the lengths as equal.",
+      "solution": "2.5 m is 250 cm. The second is 205 cm. The first exceeds it by 45 cm or 0.45 m. A tenth of a metre contains ten centimetres.",
+      "rubric": [
+        "2.5 m is 250 cm",
+        "The second is 205 cm",
+        "The first exceeds it by 45 cm or 0.45 m",
+        "A tenth of a metre contains ten centimetres"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Write 0.7 as hundredths and as a fraction with denominator 100.",
+      "solution": "70 hundredths. 70/100.",
+      "rubric": [
+        "70 hundredths",
+        "70/100"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Compare 2.7 and 2.69. Explain.",
+      "solution": "2.7 equals 2.70. 2.70 exceeds 2.69 by 0.01.",
+      "rubric": [
+        "2.7 equals 2.70",
+        "2.70 exceeds 2.69 by 0.01"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Convert 1.07 m to centimetres. Show the parts.",
+      "solution": "1 m is 100 cm. Add 7 cm to get 107 cm.",
+      "rubric": [
+        "1 m is 100 cm",
+        "Add 7 cm to get 107 cm"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Add 2.7 and 1.07 in hundredths.",
+      "solution": "2.7 is 270 hundredths. 1.07 is 107 hundredths. The sum is 3.77.",
+      "rubric": [
+        "2.7 is 270 hundredths",
+        "1.07 is 107 hundredths",
+        "The sum is 3.77"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Find the change from ₹5 for an item costing ₹1.07. Check.",
+      "solution": "Write ₹5 as ₹5.00. 5.00 − 1.07 = ₹3.93. ₹3.93 + ₹1.07 = ₹5.",
+      "rubric": [
+        "Write ₹5 as ₹5.00",
+        "5.00 − 1.07 = ₹3.93",
+        "₹3.93 + ₹1.07 = ₹5"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Find two consecutive tenths surrounding 1.07. Which is nearer?",
+      "solution": "The lower is 1.0. The upper is 1.1. The gaps are 0.07 and 0.03, so 1.1 is nearer.",
+      "rubric": [
+        "The lower is 1.0",
+        "The upper is 1.1",
+        "The gaps are 0.07 and 0.03, so 1.1 is nearer"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A roll is 2.7 m long. Two lengths of 1.07 m are cut. How much is left in metres and centimetres? Check.",
+      "solution": "Together the cuts measure 2.14 m. The remainder is 0.56 m. This is 56 cm. 2.14 + 0.56 = 2.7 m.",
+      "rubric": [
+        "Together the cuts measure 2.14 m",
+        "The remainder is 0.56 m",
+        "This is 56 cm",
+        "2.14 + 0.56 = 2.7 m"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A runner covers 2.7 km, then 1.07 km. Find the distance still needed for 5 km. Express it in metres and check.",
+      "solution": "Covered 3.77 km. Remaining 1.23 km. This is 1230 m. 3.77 + 1.23 = 5 km.",
+      "rubric": [
+        "Covered 3.77 km",
+        "Remaining 1.23 km",
+        "This is 1230 m",
+        "3.77 + 1.23 = 5 km"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Which is longer, 2.7 m or 2 m 7 cm? Find the difference in both units and explain the error in treating the lengths as equal.",
+      "solution": "2.7 m is 270 cm. The second is 207 cm. The first exceeds it by 63 cm or 0.63 m. A tenth of a metre contains ten centimetres.",
+      "rubric": [
+        "2.7 m is 270 cm",
+        "The second is 207 cm",
+        "The first exceeds it by 63 cm or 0.63 m",
+        "A tenth of a metre contains ten centimetres"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "State the place and value of 6 in 4.065.",
+      "solution": "Hundredths. 0.06.",
+      "rubric": [
+        "Hundredths",
+        "0.06"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Find a decimal exactly halfway between 0.2 and 0.3 and justify it.",
+      "solution": "0.25. 0.25 − 0.20 = 0.05. 0.30 − 0.25 = 0.05.",
+      "rubric": [
+        "0.25",
+        "0.25 − 0.20 = 0.05",
+        "0.30 − 0.25 = 0.05"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A container holds 3 L. Pour in 1.08 L and 0.95 L. Would one more litre fit? Explain and give any overflow.",
+      "solution": "The two pours total 2.03 L. Space left is 0.97 L. One litre will not fit. Overflow would be 0.03 L.",
+      "rubric": [
+        "The two pours total 2.03 L",
+        "Space left is 0.97 L",
+        "One litre will not fit",
+        "Overflow would be 0.03 L"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 1,
+    "edition": "January 2026 reprint",
+    "chapter": 3,
+    "title": "A Peek Beyond the Point",
+    "pages": "46–80",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp103.pdf"
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which expression equals (x + y)²?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x² − y²"
+        },
+        {
+          "id": "B",
+          "text": "x² + y²"
+        },
+        {
+          "id": "C",
+          "text": "x² − 2xy + y²"
+        },
+        {
+          "id": "D",
+          "text": "x² + 2xy + y²"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Expanding the product gives the two cross terms xy and yx."
+    },
+    {
+      "id": "2",
+      "question": "Factor a² − b².",
+      "options": [
+        {
+          "id": "A",
+          "text": "(a − b)(a + b)"
+        },
+        {
+          "id": "B",
+          "text": "(a − b)²"
+        },
+        {
+          "id": "C",
+          "text": "(a + b)²"
+        },
+        {
+          "id": "D",
+          "text": "a(a − b)"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "The mixed terms cancel when the sum and difference are multiplied."
+    },
+    {
+      "id": "3",
+      "question": "What is the middle term of (x − 4)²?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−4x"
+        },
+        {
+          "id": "B",
+          "text": "8x"
+        },
+        {
+          "id": "C",
+          "text": "−8x"
+        },
+        {
+          "id": "D",
+          "text": "−16x"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "The cross term is twice x times −4."
+    },
+    {
+      "id": "4",
+      "question": "Expand (2x + 3)².",
+      "options": [
+        {
+          "id": "A",
+          "text": "4x² + 9"
+        },
+        {
+          "id": "B",
+          "text": "2x² + 12x + 9"
+        },
+        {
+          "id": "C",
+          "text": "4x² + 6x + 9"
+        },
+        {
+          "id": "D",
+          "text": "4x² + 12x + 9"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The middle term is 2 × 2x × 3 = 12x."
+    },
+    {
+      "id": "5",
+      "question": "Find 103 × 97 using an identity.",
+      "options": [
+        {
+          "id": "A",
+          "text": "9997"
+        },
+        {
+          "id": "B",
+          "text": "10009"
+        },
+        {
+          "id": "C",
+          "text": "9991"
+        },
+        {
+          "id": "D",
+          "text": "9409"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "The factors are 100 + 3 and 100 − 3, giving 10000 − 9."
+    },
+    {
+      "id": "6",
+      "question": "Which square equals x² − 10x + 25?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(x + 5)²"
+        },
+        {
+          "id": "B",
+          "text": "(x − 5)²"
+        },
+        {
+          "id": "C",
+          "text": "(x − 10)²"
+        },
+        {
+          "id": "D",
+          "text": "(5x − 1)²"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "The constant is 5² and the cross term is −2 × 5 × x."
+    },
+    {
+      "id": "7",
+      "question": "Simplify (a + b)² − (a − b)².",
+      "options": [
+        {
+          "id": "A",
+          "text": "2ab"
+        },
+        {
+          "id": "B",
+          "text": "4ab"
+        },
+        {
+          "id": "C",
+          "text": "2a² + 2b²"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "The squares cancel while 2ab − (−2ab) leaves 4ab."
+    },
+    {
+      "id": "8",
+      "question": "What is the coefficient of x in (x + 6)(x − 2)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "−12"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "−4"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The linear terms are 6x and −2x."
+    },
+    {
+      "id": "9",
+      "question": "If a + b = 11 and ab = 24, find a² + b².",
+      "options": [
+        {
+          "id": "A",
+          "text": "97"
+        },
+        {
+          "id": "B",
+          "text": "73"
+        },
+        {
+          "id": "C",
+          "text": "121"
+        },
+        {
+          "id": "D",
+          "text": "169"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Subtract twice the product from the square of the sum to get 121 − 48."
+    },
+    {
+      "id": "10",
+      "question": "A square’s side grows from x to x + 3. How much area is added?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6x + 9"
+        },
+        {
+          "id": "B",
+          "text": "3x + 9"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "6x + 3"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "The difference (x + 3)² − x² represents two strips of area 3x and a corner of area 9."
+    }
+  ]
+}

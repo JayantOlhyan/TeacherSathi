@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Model a number puzzle with letters and explain why the same pattern holds for every starting value.",
+    "revision": [
+      "A letter can stand for an arbitrary starting number.",
+      "Use brackets to keep a multi-step operation together.",
+      "In a sum pyramid every box adds its two supports.",
+      "A two-digit number with tens a and units b equals 10a + b."
+    ],
+    "misconception": "One example can disprove a universal claim. Several successful examples alone cannot prove it.",
+    "activity": "Give pairs a three-cell bottom row. Ask one to change only the middle number by 1, the other only an end number by 1. Compare the change at the top and trace the paths.",
+    "example": "A sum pyramid has base a, b, c. Why does changing b by 1 change the top by 2?",
+    "steps": [
+      "The middle row is a + b and b + c.",
+      "The top is a + 2b + c.",
+      "Increasing b by 1 raises both middle entries and hence the top by 2."
+    ],
+    "exit": "The bottom row is 4, x, 9 and the top is 25. Find x.",
+    "answer": "4 + 2x + 9 = 25, so 2x = 12 and x = 6."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Triple x and add five. Write the expression and evaluate for x = 4.",
+      "solution": "3x + 5. 17.",
+      "rubric": [
+        "3x + 5",
+        "17"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "A sum pyramid has base 2, 3, 4. Find the middle row and top.",
+      "solution": "5 and 7. Top is 12.",
+      "rubric": [
+        "5 and 7",
+        "Top is 12"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Represent a two-digit number with tens digit t and units digit u, then reverse the digits.",
+      "solution": "10t + u. 10u + t.",
+      "rubric": [
+        "10t + u",
+        "10u + t"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Add 7 to n, then subtract n. What remains?",
+      "solution": "n + 7 − n. 7.",
+      "rubric": [
+        "n + 7 − n",
+        "7"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Two neighbouring numbers in a row increase by 1. Write them starting at n and give their sum.",
+      "solution": "n and n + 1. 2n + 1.",
+      "rubric": [
+        "n and n + 1",
+        "2n + 1"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Find the missing support of a sum-pyramid box 18 if one support is 7.",
+      "solution": "18 − 7. 11.",
+      "rubric": [
+        "18 − 7",
+        "11"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Express four times the sum of y and 3 in two forms.",
+      "solution": "4(y + 3). 4y + 12.",
+      "rubric": [
+        "4(y + 3)",
+        "4y + 12"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Which is larger, 42 × 3 or 32 × 4? Calculate both.",
+      "solution": "42 × 3 = 126. 32 × 4 = 128 is larger.",
+      "rubric": [
+        "42 × 3 = 126",
+        "32 × 4 = 128 is larger"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "What changes in 10a + b if a increases by one while remaining a digit?",
+      "solution": "New expression 10(a + 1) + b. It increases by 10.",
+      "rubric": [
+        "New expression 10(a + 1) + b",
+        "It increases by 10"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "For an integer n, classify 2n + 1 by parity and explain.",
+      "solution": "2n is even. Adding one makes it odd.",
+      "rubric": [
+        "2n is even",
+        "Adding one makes it odd"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Choose a number, double it, add 10, halve and subtract the original. Prove the result.",
+      "solution": "Start with 2x + 10. Halving gives x + 5. Subtract x to get 5.",
+      "rubric": [
+        "Start with 2x + 10",
+        "Halving gives x + 5",
+        "Subtract x to get 5"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "The base of a sum pyramid is 8, x, 5. Its top is 31. Find x.",
+      "solution": "Top is 8 + 2x + 5. 2x = 18. x = 9.",
+      "rubric": [
+        "Top is 8 + 2x + 5",
+        "2x = 18",
+        "x = 9"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A calendar row has three consecutive dates. Show the sum equals three times the middle date.",
+      "solution": "Write n − 1, n, n + 1. The offsets cancel. Sum is 3n.",
+      "rubric": [
+        "Write n − 1, n, n + 1",
+        "The offsets cancel",
+        "Sum is 3n"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Find a three-digit repeated numeral AAA in terms of A. Show it is divisible by 3.",
+      "solution": "AAA = 100A + 10A + A. This is 111A. 111A = 3 × 37A.",
+      "rubric": [
+        "AAA = 100A + 10A + A",
+        "This is 111A",
+        "111A = 3 × 37A"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Explain why the sum of a two-digit number and its reversal is divisible by 11.",
+      "solution": "Add 10a + b and 10b + a. The sum is 11a + 11b. 11(a + b) is divisible by 11.",
+      "rubric": [
+        "Add 10a + b and 10b + a",
+        "The sum is 11a + 11b",
+        "11(a + b) is divisible by 11"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A number is doubled and 8 is subtracted. The result is 30. Recover the number and check.",
+      "solution": "2x − 8 = 30. 2x = 38, so x = 19. 38 − 8 = 30.",
+      "rubric": [
+        "2x − 8 = 30",
+        "2x = 38, so x = 19",
+        "38 − 8 = 30"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "In a grid increasing by 1 to the right and 10 down, give the other three entries of a 2 by 2 block starting at 27 in the top left.",
+      "solution": "Top right 28. Bottom left 37. Bottom right 38.",
+      "rubric": [
+        "Top right 28",
+        "Bottom left 37",
+        "Bottom right 38"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Use the digits 2, 4 and 7 once each. For multiplier 7, choose the larger possible two-digit factor and compare products.",
+      "solution": "Choose 42 over 24. 42 × 7 = 294. 24 × 7 = 168 is smaller.",
+      "rubric": [
+        "Choose 42 over 24",
+        "42 × 7 = 294",
+        "24 × 7 = 168 is smaller"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Show that the sum of two consecutive odd numbers is divisible by 4.",
+      "solution": "Write 2n + 1 and 2n + 3. Sum is 4n + 4. Factor as 4(n + 1).",
+      "rubric": [
+        "Write 2n + 1 and 2n + 3",
+        "Sum is 4n + 4",
+        "Factor as 4(n + 1)"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A machine adds 3 and then doubles. Another doubles and then adds 3. Compare their results for any input.",
+      "solution": "First gives 2(x + 3) = 2x + 6. Second gives 2x + 3. First is always 3 greater.",
+      "rubric": [
+        "First gives 2(x + 3) = 2x + 6",
+        "Second gives 2x + 3",
+        "First is always 3 greater"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A sum pyramid has four base entries a, b, c, d. Derive its top and explain the effect of increasing b by 2.",
+      "solution": "Next row is a + b, b + c, c + d. Then a + 2b + c and b + 2c + d. Top is a + 3b + 3c + d. Increasing b by 2 adds 6 at the top.",
+      "rubric": [
+        "Next row is a + b, b + c, c + d",
+        "Then a + 2b + c and b + 2c + d",
+        "Top is a + 3b + 3c + d",
+        "Increasing b by 2 adds 6 at the top"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A calendar block has top left x with a step of 1 right and 7 down. Show why diagonal sums agree in a 2 by 2 block.",
+      "solution": "Other entries are x + 1, x + 7, x + 8. One diagonal totals 2x + 8. The other totals (x + 1) + (x + 7). Both are 2x + 8.",
+      "rubric": [
+        "Other entries are x + 1, x + 7, x + 8",
+        "One diagonal totals 2x + 8",
+        "The other totals (x + 1) + (x + 7)",
+        "Both are 2x + 8"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Use digits 2, 5 and 8 once each to maximise a two-digit number times a single digit. Justify all choices.",
+      "solution": "For a fixed multiplier put the larger remaining digit first. 82 × 5 = 410. 85 × 2 = 170 and 52 × 8 = 416. The maximum is 416.",
+      "rubric": [
+        "For a fixed multiplier put the larger remaining digit first",
+        "82 × 5 = 410",
+        "85 × 2 = 170 and 52 × 8 = 416",
+        "The maximum is 416"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A trick triples a number, adds 12, divides by 3 and subtracts 4. Explain what happens and test a negative starting value.",
+      "solution": "Start with 3x + 12. Dividing by 3 gives x + 4. Subtracting 4 returns x. Starting at −2 gives −6, 6, 2, then −2.",
+      "rubric": [
+        "Start with 3x + 12",
+        "Dividing by 3 gives x + 4",
+        "Subtracting 4 returns x",
+        "Starting at −2 gives −6, 6, 2, then −2"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Find two consecutive positive integers with sum 51. Compare their product with a pair having the same sum and a difference of 3.",
+      "solution": "2n + 1 = 51 gives n = 25. 25 × 26 = 650. The other pair is 24 and 27. 24 × 27 = 648, smaller by 2.",
+      "rubric": [
+        "2n + 1 = 51 gives n = 25",
+        "25 × 26 = 650",
+        "The other pair is 24 and 27",
+        "24 × 27 = 648, smaller by 2"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A two-digit number exceeds its reversal by 27. Its digits total 11. Find it and verify.",
+      "solution": "9(a − b) = 27 gives a − b = 3. Also a + b = 11. Adding gives 2a = 14, so a = 7 and b = 4. 74 − 47 = 27.",
+      "rubric": [
+        "9(a − b) = 27 gives a − b = 3",
+        "Also a + b = 11",
+        "Adding gives 2a = 14, so a = 7 and b = 4",
+        "74 − 47 = 27"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "In a sum pyramid with three bottom cells, the two ends total 14 and the top is 36. Find the middle base value and give two possible bases.",
+      "solution": "The top equals 14 + 2x. 2x = 22 gives x = 11. One base is 4, 11, 10. Another is 6, 11, 8.",
+      "rubric": [
+        "The top equals 14 + 2x",
+        "2x = 22 gives x = 11",
+        "One base is 4, 11, 10",
+        "Another is 6, 11, 8"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A player doubles a score then pays 6 points each round. Starting with x, find the result after two rounds and the starting score that stays unchanged.",
+      "solution": "First result is 2x − 6. Second is 4x − 18. Set 4x − 18 = x, giving x = 6. At 6 every round returns 12 − 6 = 6.",
+      "rubric": [
+        "First result is 2x − 6",
+        "Second is 4x − 18",
+        "Set 4x − 18 = x, giving x = 6",
+        "At 6 every round returns 12 − 6 = 6"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Show why any three consecutive whole numbers contain a multiple of 3. Explain all possible remainders of the first.",
+      "solution": "The first has remainder 0, 1 or 2. At remainder 0 the first is a multiple. At remainder 1 the third is a multiple. At remainder 2 the second is a multiple.",
+      "rubric": [
+        "The first has remainder 0, 1 or 2",
+        "At remainder 0 the first is a multiple",
+        "At remainder 1 the third is a multiple",
+        "At remainder 2 the second is a multiple"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Construct a trick that always gives 8 using multiplication, addition, division and subtraction of the starting number. Prove it.",
+      "solution": "Triple the chosen number to get 3x. Add 24 to get 3x + 24. Divide by 3 to obtain x + 8. Subtract x to obtain 8 in every case.",
+      "rubric": [
+        "Triple the chosen number to get 3x",
+        "Add 24 to get 3x + 24",
+        "Divide by 3 to obtain x + 8",
+        "Subtract x to obtain 8 in every case"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 8",
+    "part": 2,
+    "edition": "December 2025 first edition",
+    "chapter": 6,
+    "title": "Algebra Play",
+    "pages": "135–147",
+    "url": "https://ncert.nic.in/textbook/pdf/hegp206.pdf"
+  }
+}

@@ -1,4 +1,11 @@
 {
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Nature of Matter: Elements, Compounds, and Mixtures",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu108.pdf",
+    "pages": "116–133"
+  },
   "questions": [
     {
       "id": "1",
@@ -23,7 +30,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A pure substance has a definite composition and can be either an element or a compound."
     },
     {
       "id": "2",
@@ -48,7 +55,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "D",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A sample containing only H₂O is pure even though each molecule contains two different elements."
     },
     {
       "id": "3",
@@ -73,7 +80,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The components of a mixture remain separate substances and may be present in different proportions."
     },
     {
       "id": "4",
@@ -98,7 +105,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Chemical reactions can rearrange atoms, but they cannot split an element into simpler substances."
     },
     {
       "id": "5",
@@ -123,7 +130,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A uniform solution has the same composition in each small sample taken from it."
     },
     {
       "id": "6",
@@ -148,7 +155,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A piece of pure iron contains only iron atoms, represented by the symbol Fe."
     },
     {
       "id": "7",
@@ -173,7 +180,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Each water molecule contains hydrogen and oxygen atoms chemically joined in a fixed ratio."
     },
     {
       "id": "8",
@@ -198,7 +205,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Nitrogen, oxygen and other gases are mixed in air. Their proportions can vary."
     },
     {
       "id": "9",
@@ -223,7 +230,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Separation uses differences in properties such as solubility or boiling point without breaking chemical bonds."
     },
     {
       "id": "10",
@@ -248,11 +255,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Every molecule of a particular compound has the same number of each kind of atom."
     },
     {
       "id": "11",
-      "question": "Why is a shiny metal like stainless steel technically considered an alloy (a uniform mixture) and not a pure chemical compound?",
+      "question": "Why is stainless steel classified as an alloy?",
       "options": [
         {
           "id": "A",
@@ -260,7 +267,7 @@
         },
         {
           "id": "B",
-          "text": "Its components (iron, nickel, chromium) do not react chemically, they retain their individual properties, and are just mixed uniformly"
+          "text": "It contains iron and other elements in proportions that can vary between grades."
         },
         {
           "id": "C",
@@ -273,11 +280,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Different grades of stainless steel can contain different amounts of chromium and nickel. A single compound has a fixed composition."
     },
     {
       "id": "12",
-      "question": "If you take iron filings and yellow sulfur powder and heat them strongly together, what occurs?",
+      "question": "What forms when iron and sulphur react on heating?",
       "options": [
         {
           "id": "A",
@@ -285,7 +292,7 @@
         },
         {
           "id": "B",
-          "text": "They undergo a violent chemical reaction to form an entirely new compound, iron sulfide"
+          "text": "A new compound called iron sulphide"
         },
         {
           "id": "C",
@@ -298,7 +305,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Iron sulphide has different properties from a mixture of iron and sulphur. A magnet cannot simply remove the chemically combined iron."
     },
     {
       "id": "13",
@@ -323,7 +330,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "One spoonful may have more sprouts and another more vegetables. The composition varies from place to place."
     },
     {
       "id": "14",
@@ -348,7 +355,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Oxygen supports ordinary burning and helps human cells release energy from food."
     },
     {
       "id": "15",
@@ -360,7 +367,7 @@
         },
         {
           "id": "B",
-          "text": "In a chemical compound, the original elements completely lose their individual properties to form an entirely new substance"
+          "text": "Hydrogen and oxygen are chemically joined in a new substance with its own properties."
         },
         {
           "id": "C",
@@ -373,7 +380,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Chemical bonding gives water properties different from those of either gas. For example, water is liquid at room temperature."
     },
     {
       "id": "16",
@@ -398,7 +405,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Brass combines copper and zinc. Changing the proportions can alter the properties of the alloy."
     },
     {
       "id": "17",
@@ -423,7 +430,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Carbon dioxide reacts with limewater to produce a white solid, calcium carbonate, that makes it cloudy."
     },
     {
       "id": "18",
@@ -448,7 +455,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "An element contains one type of atom. A compound must include atoms of at least two different elements."
     },
     {
       "id": "19",
@@ -473,7 +480,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Copper carries current well and can be drawn into long, flexible wires."
     },
     {
       "id": "20",
@@ -498,11 +505,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The elements become chemically joined, so C has its own composition and properties."
     },
     {
       "id": "21",
-      "question": "If the water in our oceans were merely a physical mixture of hydrogen and oxygen gases instead of a chemical compound, how would it drastically affect life on Earth?",
+      "question": "How would a mixture of hydrogen and oxygen at room temperature differ from liquid water?",
       "options": [
         {
           "id": "A",
@@ -510,7 +517,7 @@
         },
         {
           "id": "B",
-          "text": "It would exist as a highly flammable and explosive mix of gases, making liquid oceans and life completely impossible"
+          "text": "The two gases would retain their own properties until they reacted."
         },
         {
           "id": "C",
@@ -523,7 +530,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "An unreacted mixture retains hydrogen and oxygen as gases. Water molecules form only when the gases react."
     },
     {
       "id": "22",
@@ -548,7 +555,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Boiling changes liquid water into water vapour. The particles are still H₂O, so a chemical change is needed to separate the elements."
     },
     {
       "id": "23",
@@ -573,7 +580,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Different compositions in different parts of a sample show that its components are distributed unevenly."
     },
     {
       "id": "24",
@@ -598,7 +605,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Unadulterated milk still contains several substances. A commercial purity claim can have a different meaning from chemical purity."
     },
     {
       "id": "25",
@@ -610,7 +617,7 @@
         },
         {
           "id": "B",
-          "text": "Alloys (uniform mixtures of metals)"
+          "text": "Alloys"
         },
         {
           "id": "C",
@@ -623,7 +630,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "An alloy is a mixture containing a metal and one or more other elements. Brass is one example."
     },
     {
       "id": "26",
@@ -648,7 +655,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Chemical decomposition shows that Y is a compound. The inability to decompose X chemically identifies it as an element."
     },
     {
       "id": "27",
@@ -673,11 +680,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Water dissolves salt but leaves sand behind. A filter retains the sand and evaporation leaves the salt."
     },
     {
       "id": "28",
-      "question": "Nitrogen gas makes up 78% of our air mixture but does not support combustion. Why doesn't the highly reactive 21% oxygen burn up everything on Earth instantly?",
+      "question": "How does nitrogen in air affect ordinary burning compared with pure oxygen?",
       "options": [
         {
           "id": "A",
@@ -685,7 +692,7 @@
         },
         {
           "id": "B",
-          "text": "The massive amount of nitrogen acts as a crucial diluent, safely controlling and preventing uncontrollable burning"
+          "text": "It dilutes the oxygen so many materials burn less vigorously in air."
         },
         {
           "id": "C",
@@ -698,7 +705,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Nitrogen makes the oxygen less concentrated. Burning also requires suitable fuel and enough energy to start the reaction."
     },
     {
       "id": "29",
@@ -723,11 +730,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Silicon is a metalloid. It has a metallic appearance but is brittle and conducts electricity differently from typical metals."
     },
     {
       "id": "30",
-      "question": "The universal chemical formula for water is always H2O (a strict ratio of 2:1). What fundamental rule of compounds does this demonstrate?",
+      "question": "What does the formula H₂O show about the composition of water?",
       "options": [
         {
           "id": "A",
@@ -735,7 +742,7 @@
         },
         {
           "id": "B",
-          "text": "The elements in a compound always combine in a fixed, definite proportion by mass/atoms"
+          "text": "The numbers of hydrogen and oxygen atoms are in a fixed ratio of 2 to 1."
         },
         {
           "id": "C",
@@ -748,7 +755,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Two hydrogen atoms combine with one oxygen atom per molecule. By mass the ratio is about 1 to 8."
     }
   ]
 }

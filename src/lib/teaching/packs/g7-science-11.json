@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Light: Shadows and Reflections",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu111.pdf",
+    "pages": "153–168"
+  },
+  "lesson": {
+    "objective": "Use straight light paths to explain shadows, mirror images and a pinhole camera.",
+    "revision": [
+      "Luminous objects emit light. Most visible objects reflect light.",
+      "Light travels in straight lines in a uniform transparent material.",
+      "A shadow marks a region where direct light is blocked.",
+      "A plane mirror produces an upright virtual image of equal size at equal distance behind it."
+    ],
+    "misconception": "A shadow shows blocked light. A mirror image carries details because reflected rays reach the eye.",
+    "activity": "Arrange a small torch, cardboard cut-out and wall screen. Move only the cut-out, trace its shadow and compare sizes. Keep light away from eyes.",
+    "example": "Why does the shadow of a cut-out grow as it approaches a small light source?",
+    "steps": [
+      "Light spreads out from the source.",
+      "The nearer object blocks a wider spread of directions.",
+      "The blocked region on the fixed wall becomes larger."
+    ],
+    "exit": "Why does a pinhole image appear upside down?",
+    "answer": "Straight rays from the top and bottom of the object cross at the opening."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "What makes an object luminous? Give an example.",
+      "solution": "It emits its own light. A glowing lamp is luminous.",
+      "rubric": [
+        "It emits its own light.",
+        "A glowing lamp is luminous."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Why can we see the Moon?",
+      "solution": "Sunlight falls on it. It reflects some light towards us.",
+      "rubric": [
+        "Sunlight falls on it.",
+        "It reflects some light towards us."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Compare translucent and opaque sheets.",
+      "solution": "A translucent sheet lets some light through diffusely. An opaque sheet blocks direct transmission.",
+      "rubric": [
+        "A translucent sheet lets some light through diffusely.",
+        "An opaque sheet blocks direct transmission."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "What is a shadow?",
+      "solution": "It is a region receiving less light. An obstruction blocks light from a source.",
+      "rubric": [
+        "It is a region receiving less light.",
+        "An obstruction blocks light from a source."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Give two features of a plane mirror image.",
+      "solution": "It is upright. It is the same size as the object.",
+      "rubric": [
+        "It is upright.",
+        "It is the same size as the object."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "An object stands 30 cm from a plane mirror. Locate its image.",
+      "solution": "It appears behind the mirror. Its distance behind is 30 cm.",
+      "rubric": [
+        "It appears behind the mirror.",
+        "Its distance behind is 30 cm."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "What is reflection? Give an example.",
+      "solution": "Light returns from a surface. A polished mirror reflects light.",
+      "rubric": [
+        "Light returns from a surface.",
+        "A polished mirror reflects light."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Why is the inside of a pinhole camera kept dark?",
+      "solution": "Unwanted light is excluded. The image becomes easier to distinguish.",
+      "rubric": [
+        "Unwanted light is excluded.",
+        "The image becomes easier to distinguish."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Why can differently coloured identical cut-outs cast similar shadows?",
+      "solution": "Both block light over the same area. Their surface colours are absent from the silhouette.",
+      "rubric": [
+        "Both block light over the same area.",
+        "Their surface colours are absent from the silhouette."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "What is lateral inversion?",
+      "solution": "A plane mirror image appears reversed sideways. A printed letter such as F illustrates it.",
+      "rubric": [
+        "A plane mirror image appears reversed sideways.",
+        "A printed letter such as F illustrates it."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Describe a test of straight-line travel with three cards.",
+      "solution": "Align three small openings. View a lamp through all openings. Shift one card and observe loss of direct light.",
+      "rubric": [
+        "Align three small openings.",
+        "View a lamp through all openings.",
+        "Shift one card and observe loss of direct light."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Name three requirements for viewing a shadow on a wall.",
+      "solution": "There must be a source. An object must block some light. The wall provides a screen.",
+      "rubric": [
+        "There must be a source.",
+        "An object must block some light.",
+        "The wall provides a screen."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A student is 2 m from a mirror. Find the student-to-image distance.",
+      "solution": "The image appears 2 m behind. The pupil stands 2 m in front. Separation is 4 m.",
+      "rubric": [
+        "The image appears 2 m behind.",
+        "The pupil stands 2 m in front.",
+        "Separation is 4 m."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Explain how a periscope helps someone see over a barrier.",
+      "solution": "An upper mirror intercepts light. It reflects light down the tube. A lower mirror redirects light to the eye.",
+      "rubric": [
+        "An upper mirror intercepts light.",
+        "It reflects light down the tube.",
+        "A lower mirror redirects light to the eye."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Why can a clear glass sheet give a faint shadow?",
+      "solution": "Most visible light passes through. Some light is reflected or absorbed. The screen receives slightly less light there.",
+      "rubric": [
+        "Most visible light passes through.",
+        "Some light is reflected or absorbed.",
+        "The screen receives slightly less light there."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Compare a mirror image and a shadow.",
+      "solution": "The mirror image shows details. A shadow generally shows an outline. Reflection forms the image while blocking produces a shadow.",
+      "rubric": [
+        "The mirror image shows details.",
+        "A shadow generally shows an outline.",
+        "Reflection forms the image while blocking produces a shadow."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Describe an image in a simple pinhole camera.",
+      "solution": "It appears on a screen. It is inverted. It can show object colours.",
+      "rubric": [
+        "It appears on a screen.",
+        "It is inverted.",
+        "It can show object colours."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "How does a torch make a non-luminous page visible?",
+      "solution": "The torch emits light. The page scatters it. Some scattered light enters the eye.",
+      "rubric": [
+        "The torch emits light.",
+        "The page scatters it.",
+        "Some scattered light enters the eye."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A small hole is widened in a pinhole camera. Predict the result.",
+      "solution": "More light enters. Light from each point spreads over more screen area. The image becomes brighter but less sharp.",
+      "rubric": [
+        "More light enters.",
+        "Light from each point spreads over more screen area.",
+        "The image becomes brighter but less sharp."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Why may a ball and a disc cast matching shadows?",
+      "solution": "A ball can present a circular outline. A disc facing the light also presents a circle. Similar shadows do not establish identical three-dimensional shapes.",
+      "rubric": [
+        "A ball can present a circular outline.",
+        "A disc facing the light also presents a circle.",
+        "Similar shadows do not establish identical three-dimensional shapes."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Trace rays from the ends of an upright arrow through a pinhole.",
+      "solution": "The upper tip sends light to the hole. That path continues to the lower screen. The lower end sends light to the upper screen. The resulting image is inverted.",
+      "rubric": [
+        "The upper tip sends light to the hole.",
+        "That path continues to the lower screen.",
+        "The lower end sends light to the upper screen.",
+        "The resulting image is inverted."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A child walks from 3 m to 1 m from a plane mirror. Compare separations.",
+      "solution": "The initial image is 3 m behind. Initial separation is 6 m. Final separation is 2 m. Separation falls by 4 m.",
+      "rubric": [
+        "The initial image is 3 m behind.",
+        "Initial separation is 6 m.",
+        "Final separation is 2 m.",
+        "Separation falls by 4 m."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Plan a test of how distance affects shadow size.",
+      "solution": "Fix a small light and screen. Use one opaque cut-out. Move it along the line between them. Record distance and shadow height at each position.",
+      "rubric": [
+        "Fix a small light and screen.",
+        "Use one opaque cut-out.",
+        "Move it along the line between them.",
+        "Record distance and shadow height at each position."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Why can a mirror image appear behind a wall without light passing through it?",
+      "solution": "Light from the object reaches the mirror. The surface reflects it to the eye. The reflected paths appear to originate behind the mirror. The image is virtual.",
+      "rubric": [
+        "Light from the object reaches the mirror.",
+        "The surface reflects it to the eye.",
+        "The reflected paths appear to originate behind the mirror.",
+        "The image is virtual."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Compare a plane mirror with a pinhole camera using orientation and screen formation.",
+      "solution": "A plane mirror image is upright. It cannot be caught directly on a screen. A pinhole image is inverted. It forms on a screen.",
+      "rubric": [
+        "A plane mirror image is upright.",
+        "It cannot be caught directly on a screen.",
+        "A pinhole image is inverted.",
+        "It forms on a screen."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "How does rotating a rectangular card change its shadow without changing the source?",
+      "solution": "Face-on placement blocks a large area. Tilting reduces the projected width. Edge-on placement blocks a narrow strip. The shadow depends on orientation.",
+      "rubric": [
+        "Face-on placement blocks a large area.",
+        "Tilting reduces the projected width.",
+        "Edge-on placement blocks a narrow strip.",
+        "The shadow depends on orientation."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A pupil sees two shadows of one pencil. Give a possible setup and check.",
+      "solution": "Two separate lamps illuminate a screen. The pencil blocks each from different directions. Each lamp produces a displaced shadow. Switch off one and look for a single shadow.",
+      "rubric": [
+        "Two separate lamps illuminate a screen.",
+        "The pencil blocks each from different directions.",
+        "Each lamp produces a displaced shadow.",
+        "Switch off one and look for a single shadow."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Explain how to compare transmission through four classroom materials.",
+      "solution": "Use one fixed light and screen. Insert each material at the same position. Compare brightness and visible detail. Classify clear, diffuse and blocked transmission.",
+      "rubric": [
+        "Use one fixed light and screen.",
+        "Insert each material at the same position.",
+        "Compare brightness and visible detail.",
+        "Classify clear, diffuse and blocked transmission."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Why can a pinhole camera display a coloured flower while its shadow lacks petal markings?",
+      "solution": "Different flower regions reflect coloured light. The pinhole separates paths from different regions. The screen records a coloured image. A shadow records where light was blocked.",
+      "rubric": [
+        "Different flower regions reflect coloured light.",
+        "The pinhole separates paths from different regions.",
+        "The screen records a coloured image.",
+        "A shadow records where light was blocked."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Describe a simple two-mirror periscope drawing.",
+      "solution": "Draw two parallel mirrors sloping at 45 degrees inside a tube. Show light entering horizontally at the top. Redirect it vertically downwards. Redirect it horizontally towards the viewer at the bottom.",
+      "rubric": [
+        "Draw two parallel mirrors sloping at 45 degrees inside a tube.",
+        "Show light entering horizontally at the top.",
+        "Redirect it vertically downwards.",
+        "Redirect it horizontally towards the viewer at the bottom."
+      ]
+    }
+  ]
+}

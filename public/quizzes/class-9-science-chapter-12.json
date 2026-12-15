@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What does biological classification do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Groups organisms by shared features"
+        },
+        {
+          "id": "B",
+          "text": "Arranges all organisms by age alone"
+        },
+        {
+          "id": "C",
+          "text": "Measures only height"
+        },
+        {
+          "id": "D",
+          "text": "Counts only animals"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Classification organises diversity using meaningful similarities and differences."
+    },
+    {
+      "id": "2",
+      "question": "Which kingdom contains mushrooms in the five-kingdom system?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plantae"
+        },
+        {
+          "id": "B",
+          "text": "Fungi"
+        },
+        {
+          "id": "C",
+          "text": "Monera"
+        },
+        {
+          "id": "D",
+          "text": "Animalia"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Mushrooms obtain nutrients by absorption and belong to Fungi."
+    },
+    {
+      "id": "3",
+      "question": "Which feature identifies a vertebrate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Backbone"
+        },
+        {
+          "id": "B",
+          "text": "Wings"
+        },
+        {
+          "id": "C",
+          "text": "Jointed legs"
+        },
+        {
+          "id": "D",
+          "text": "Shell"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "A vertebral column distinguishes vertebrates from invertebrates."
+    },
+    {
+      "id": "4",
+      "question": "Which group produces flowers and seeds enclosed in fruits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Angiosperms"
+        },
+        {
+          "id": "B",
+          "text": "Gymnosperms"
+        },
+        {
+          "id": "C",
+          "text": "Mosses"
+        },
+        {
+          "id": "D",
+          "text": "Ferns"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Flowering plants enclose their seeds within fruits."
+    },
+    {
+      "id": "5",
+      "question": "How do gymnosperms differ from angiosperms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They all live underwater."
+        },
+        {
+          "id": "B",
+          "text": "They have no vascular tissues."
+        },
+        {
+          "id": "C",
+          "text": "They never form seeds."
+        },
+        {
+          "id": "D",
+          "text": "Their seeds are not enclosed in fruits."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Gymnosperm seeds commonly develop exposed on cone scales."
+    },
+    {
+      "id": "6",
+      "question": "A small animal has three pairs of jointed legs and a body divided into head, thorax and abdomen. Which group fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Spiders"
+        },
+        {
+          "id": "B",
+          "text": "Insects"
+        },
+        {
+          "id": "C",
+          "text": "Earthworms"
+        },
+        {
+          "id": "D",
+          "text": "Snails"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Six legs and these three body regions are typical insect features."
+    },
+    {
+      "id": "7",
+      "question": "In Whittaker’s classification, where were organisms without a membrane-bound nucleus placed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fungi"
+        },
+        {
+          "id": "B",
+          "text": "Protista"
+        },
+        {
+          "id": "C",
+          "text": "Monera"
+        },
+        {
+          "id": "D",
+          "text": "Plantae"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "The historical five-kingdom scheme grouped prokaryotes under Monera."
+    },
+    {
+      "id": "8",
+      "question": "Why is a whale classified with mammals despite living in water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It has fins."
+        },
+        {
+          "id": "B",
+          "text": "It breathes air with lungs and nurses its young."
+        },
+        {
+          "id": "C",
+          "text": "It moves through water."
+        },
+        {
+          "id": "D",
+          "text": "It eats other animals."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Milk production is a defining mammalian feature. Habitat alone is insufficient."
+    },
+    {
+      "id": "9",
+      "question": "A fern has vascular tissues and reproduces by spores. Why is it distinct from both mosses and pine trees?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It has seeds but no leaves."
+        },
+        {
+          "id": "B",
+          "text": "It has flowers but no roots."
+        },
+        {
+          "id": "C",
+          "text": "It has conducting tissue but lacks seeds."
+        },
+        {
+          "id": "D",
+          "text": "It lacks both spores and conducting tissue."
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Mosses lack true vascular tissue, while pines produce seeds."
+    },
+    {
+      "id": "10",
+      "question": "Why can conserving a small unique habitat be vital for an endemic species?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Endemic species need no resources."
+        },
+        {
+          "id": "B",
+          "text": "An endemic species occurs equally everywhere."
+        },
+        {
+          "id": "C",
+          "text": "All habitats support exactly the same species."
+        },
+        {
+          "id": "D",
+          "text": "Most or all of its natural range may be there."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "A restricted range makes local habitat loss a threat to much of the species, as illustrated by the Sangai deer."
+    }
+  ]
+}

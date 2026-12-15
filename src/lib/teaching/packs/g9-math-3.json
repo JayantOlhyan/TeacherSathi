@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Distinguish rational from irrational numbers and justify the classification using decimal patterns or fractions.",
+    "revision": [
+      "A rational number is p/q with integers p, q and q nonzero.",
+      "A rational decimal terminates or eventually repeats.",
+      "A nonterminating decimal with no eventual repetition is irrational.",
+      "Between distinct rational numbers their average gives another rational number."
+    ],
+    "misconception": "An endless decimal can be rational. The crucial question is whether a fixed block eventually repeats.",
+    "activity": "Write 1/3, 2/3 and 1/2 on the board. Insert averages between neighbouring values. Ask whether repeating the process ever produces a pair with no rational number between them.",
+    "example": "How can we prove that 0.272727… with block 27 repeating is rational?",
+    "steps": [
+      "Set x = 0.272727… and shift two places, giving 100x = 27.272727… .",
+      "Subtract x to obtain 99x = 27.",
+      "Then x = 27/99 = 3/11."
+    ],
+    "exit": "Find a rational number between 5/8 and 3/4.",
+    "answer": "Their average is (10/16 + 12/16) ÷ 2 = 11/16."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Write −8 as a rational number and identify the denominator.",
+      "solution": "−8/1. Denominator 1.",
+      "rubric": [
+        "−8/1",
+        "Denominator 1"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Why is 5/0 not rational?",
+      "solution": "A rational denominator must be nonzero. No number multiplied by zero gives 5.",
+      "rubric": [
+        "A rational denominator must be nonzero",
+        "No number multiplied by zero gives 5"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Convert 0.125 to a simplified fraction.",
+      "solution": "125/1,000. 1/8.",
+      "rubric": [
+        "125/1,000",
+        "1/8"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Is √49 irrational? Explain.",
+      "solution": "√49 = 7. It is rational since 7 = 7/1.",
+      "rubric": [
+        "√49 = 7",
+        "It is rational since 7 = 7/1"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Give an irrational number between 2 and 3 and bound it.",
+      "solution": "√5 is irrational because 5 is not a perfect square. 4 < 5 < 9 gives 2 < √5 < 3.",
+      "rubric": [
+        "√5 is irrational because 5 is not a perfect square",
+        "4 < 5 < 9 gives 2 < √5 < 3"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Find a rational number strictly between 1/3 and 1/2.",
+      "solution": "Write 4/12 and 6/12. 5/12 lies between them.",
+      "rubric": [
+        "Write 4/12 and 6/12",
+        "5/12 lies between them"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Compare −3/4 with −2/3.",
+      "solution": "Their twelfths are −9/12 and −8/12. −3/4 is smaller.",
+      "rubric": [
+        "Their twelfths are −9/12 and −8/12",
+        "−3/4 is smaller"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Find the additive and multiplicative inverses of −5/7.",
+      "solution": "Additive inverse 5/7. Multiplicative inverse −7/5.",
+      "rubric": [
+        "Additive inverse 5/7",
+        "Multiplicative inverse −7/5"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Classify 0.121212… when 12 repeats forever. Explain.",
+      "solution": "The decimal has a repeating block. It is rational.",
+      "rubric": [
+        "The decimal has a repeating block",
+        "It is rational"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Calculate (−3/5) ÷ (9/10).",
+      "solution": "Multiply −3/5 by 10/9. −2/3.",
+      "rubric": [
+        "Multiply −3/5 by 10/9",
+        "−2/3"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Convert 0.666… with 6 repeating to a fraction.",
+      "solution": "Set x = 0.666…. 10x − x = 6. x = 6/9 = 2/3.",
+      "rubric": [
+        "Set x = 0.666…",
+        "10x − x = 6",
+        "x = 6/9 = 2/3"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Explain why 7/40 terminates and find its decimal form.",
+      "solution": "40 = 2³ × 5. Multiply numerator and denominator by 25. 175/1,000 = 0.175.",
+      "rubric": [
+        "40 = 2³ × 5",
+        "Multiply numerator and denominator by 25",
+        "175/1,000 = 0.175"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "State whether 14/42 terminates in decimal form. Justify after simplifying.",
+      "solution": "14/42 = 1/3. The reduced denominator has a factor 3. It repeats as 0.333….",
+      "rubric": [
+        "14/42 = 1/3",
+        "The reduced denominator has a factor 3",
+        "It repeats as 0.333…"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Give three distinct rational numbers between 0.2 and 0.3. Show their common denominator.",
+      "solution": "Endpoints are 20/100 and 30/100. Choose 21/100 and 22/100. 23/100 is a third interior value.",
+      "rubric": [
+        "Endpoints are 20/100 and 30/100",
+        "Choose 21/100 and 22/100",
+        "23/100 is a third interior value"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Locate √10 between consecutive tenths using squares.",
+      "solution": "3.1² = 9.61. 3.2² = 10.24. 3.1 < √10 < 3.2.",
+      "rubric": [
+        "3.1² = 9.61",
+        "3.2² = 10.24",
+        "3.1 < √10 < 3.2"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Give a counterexample to the claim that adding two irrational numbers always gives an irrational number.",
+      "solution": "Take √2 and −√2. Both are irrational. Their sum is zero, a rational number.",
+      "rubric": [
+        "Take √2 and −√2",
+        "Both are irrational",
+        "Their sum is zero, a rational number"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Evaluate 2/3 − (−5/6) and classify the result.",
+      "solution": "Use denominator 6. 4/6 + 5/6 = 9/6. 3/2 is rational.",
+      "rubric": [
+        "Use denominator 6",
+        "4/6 + 5/6 = 9/6",
+        "3/2 is rational"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Explain how to construct a segment of length √5 using right angles and unit lengths.",
+      "solution": "Draw a segment of length 2. At one end erect a perpendicular of length 1. Join free ends to get √(4 + 1) = √5.",
+      "rubric": [
+        "Draw a segment of length 2",
+        "At one end erect a perpendicular of length 1",
+        "Join free ends to get √(4 + 1) = √5"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Is 22/7 exactly π? State each number’s type and explain.",
+      "solution": "22/7 is rational. π is irrational. They cannot be equal, though the fraction approximates π.",
+      "rubric": [
+        "22/7 is rational",
+        "π is irrational",
+        "They cannot be equal, though the fraction approximates π"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Order √2, 1.4 and 3/2. Explain.",
+      "solution": "1.4² = 1.96. 1.5² = 2.25. Thus 1.4 < √2 < 3/2.",
+      "rubric": [
+        "1.4² = 1.96",
+        "1.5² = 2.25",
+        "Thus 1.4 < √2 < 3/2"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Prove that √2 cannot be expressed as a fraction of integers in lowest terms.",
+      "solution": "Suppose √2 = a/b with coprime positive integers a, b. Then a² = 2b², making a even. Substitute a = 2k to obtain b² = 2k², so b is even. Both share 2, contradicting lowest terms.",
+      "rubric": [
+        "Suppose √2 = a/b with coprime positive integers a, b",
+        "Then a² = 2b², making a even",
+        "Substitute a = 2k to obtain b² = 2k², so b is even",
+        "Both share 2, contradicting lowest terms"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Convert 0.1666… with only 6 repeating into a fraction and verify.",
+      "solution": "Let x be the number. Then 10x = 1.666…. 100x = 16.666…, so subtraction gives 90x = 15. x = 1/6. Long division of 1 by 6 gives 0.1666….",
+      "rubric": [
+        "Let x be the number. Then 10x = 1.666…",
+        "100x = 16.666…, so subtraction gives 90x = 15",
+        "x = 1/6",
+        "Long division of 1 by 6 gives 0.1666…"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Prove that a rational number plus an irrational number is irrational.",
+      "solution": "Let r be rational and t irrational. Suppose r + t = s is rational. Then t = s − r would be rational by closure. This contradiction proves the claim.",
+      "rubric": [
+        "Let r be rational and t irrational",
+        "Suppose r + t = s is rational",
+        "Then t = s − r would be rational by closure",
+        "This contradiction proves the claim"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A pupil says the product of two irrational numbers must be rational. Give examples of both outcomes.",
+      "solution": "√2 × √2 = 2. This is rational. √2 × √3 = √6. Since 6 is not a square, √6 is irrational and refutes the claim.",
+      "rubric": [
+        "√2 × √2 = 2",
+        "This is rational",
+        "√2 × √3 = √6",
+        "Since 6 is not a square, √6 is irrational and refutes the claim"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Explain why the average of rational a and b with a < b is rational and strictly between them.",
+      "solution": "The sum a + b is rational. Dividing by 2 preserves rationality. From 2a < a + b < 2b. Dividing by 2 gives a < (a + b)/2 < b.",
+      "rubric": [
+        "The sum a + b is rational",
+        "Dividing by 2 preserves rationality",
+        "From 2a < a + b < 2b",
+        "Dividing by 2 gives a < (a + b)/2 < b"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A decimal begins 0.101001000100001… with one extra zero between successive ones each time. Classify it.",
+      "solution": "Ones continue to appear forever. The gaps between them grow without bound. An eventual repeating block containing a one would give bounded gaps. The decimal neither terminates nor repeats, so it is irrational.",
+      "rubric": [
+        "Ones continue to appear forever",
+        "The gaps between them grow without bound",
+        "An eventual repeating block containing a one would give bounded gaps",
+        "The decimal neither terminates nor repeats, so it is irrational"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Show why 0.999… with 9 repeating forever equals 1 using algebra and explain why a finite string differs.",
+      "solution": "Let x = 0.999…. 10x − x = 9. 9x = 9 gives x = 1. A finite string of n nines is smaller than 1 by 1/10ⁿ.",
+      "rubric": [
+        "Let x = 0.999…",
+        "10x − x = 9",
+        "9x = 9 gives x = 1",
+        "A finite string of n nines is smaller than 1 by 1/10ⁿ"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Find a rational and an irrational number between 1.5 and 1.6. Justify both.",
+      "solution": "1.55 = 31/20 lies inside. 1.5² = 2.25 and 1.6² = 2.56. √(5/2) lies inside since 2.5 is between these squares. It equals √10/2 and is irrational.",
+      "rubric": [
+        "1.55 = 31/20 lies inside",
+        "1.5² = 2.25 and 1.6² = 2.56",
+        "√(5/2) lies inside since 2.5 is between these squares",
+        "It equals √10/2 and is irrational"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Explain why multiplying an irrational number by a nonzero rational number cannot give a rational result. What if the factor is zero?",
+      "solution": "Let t be irrational and r rational and nonzero. If rt were rational, division by r would be allowed. This would make t rational, a contradiction. With r = 0 the product is 0, which is rational.",
+      "rubric": [
+        "Let t be irrational and r rational and nonzero",
+        "If rt were rational, division by r would be allowed",
+        "This would make t rational, a contradiction",
+        "With r = 0 the product is 0, which is rational"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Use successive averages to insert three evenly spaced rationals between 2/5 and 3/5. Show the spacing.",
+      "solution": "The midpoint is 1/2. The left midpoint is 9/20. The right midpoint is 11/20. In twentieths the values are 8, 9, 10, 11, 12, so gaps are 1/20.",
+      "rubric": [
+        "The midpoint is 1/2",
+        "The left midpoint is 9/20",
+        "The right midpoint is 11/20",
+        "In twentieths the values are 8, 9, 10, 11, 12, so gaps are 1/20"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Manjari, Grade 9",
+    "part": 1,
+    "edition": "April 2026 first edition",
+    "chapter": 3,
+    "title": "The World of Numbers",
+    "pages": "41–67",
+    "url": "https://ncert.nic.in/textbook/pdf/iemh103.pdf"
+  }
+}

@@ -1,6 +1,8 @@
+import routes from "@/lib/teaching/routes.json"
+import { subjectLabel } from "../../../../Library"
 import Image from "next/image"
 import { notFound } from "next/navigation"
-import { ArrowLeft, Download, Play, Sprout } from "lucide-react"
+import { ArrowLeft, BookOpen, Download, Play, Sprout } from "lucide-react"
 import { Link } from "@/i18n/routing"
 import { getPack, paper } from "@/lib/teaching"
 import { getChapterDetails } from "@/lib/data/chapters"
@@ -17,12 +19,14 @@ type Props = {
 export default function Practice({params, searchParams}: Props) {
   const {grade, subject, chapter} = params
   const hi = params.locale === "hi"
+  const language = subject === "hindi" ? "hi" : "en"
   const pack = getPack(grade,subject,chapter)
   if (!pack) notFound()
   const {lesson: l, questions} = pack
   const details = getChapterDetails(grade,subject,chapter)
   const title = hi && details.titleHi ? details.titleHi : details.title
-  const course = subject === "mathematics" ? (hi ? "गणित" : "Mathematics") : (hi ? "विज्ञान" : "Science")
+  const course = subjectLabel(subject.split("-").map(word => word[0].toUpperCase() + word.slice(1)).join(" "), hi)
+  const diagram = routes[`${grade}/${subject}/${chapter}` as keyof typeof routes]
   const base = `/content/${grade}/${subject}/${chapter}`
   const view = searchParams.view || "lesson"
   const key = searchParams.key === "1"
@@ -47,15 +51,15 @@ export default function Practice({params, searchParams}: Props) {
   ]
   const sheet = paper(questions,"worksheet")[0]
   const stages = [
-    [5, hi?"याद करें":"Recall", <p key="recall" lang="en">{l.revision[0]} Ask for an example and have a partner explain why it fits.</p>],
-    [10, hi?"विधि समझाएँ":"Model the method", <div key="model" lang="en"><p>{l.example}</p>
+    [5, hi?"याद करें":"Recall", <p key="recall" lang={language}>{l.revision[0]} {language === "hi" ? "एक उदाहरण पूछें और साथी से उसका कारण समझाने को कहें।" : "Ask for an example and have a partner explain why it fits."}</p>],
+    [10, hi?"विधि समझाएँ":"Model the method", <div key="model" lang={language}><p>{l.example}</p>
       <ol className="mt-3 list-decimal space-y-1 pl-6 marker:font-semibold">{l.steps.map(s=><li key={s}>{s}</li>)}</ol></div>],
-    [10, hi?"जोड़ी में गतिविधि":"Pair activity", <p key="activity" lang="en">{l.activity}</p>],
-    [10, hi?"स्वतंत्र अभ्यास":"Independent practice", <div key="practice"><p lang="en">{sheet.question}</p>
-      <aside className="mt-4 border-l-2 border-[#BE8211] pl-4"><p className="font-semibold">{hi?"इस गलती पर ध्यान दें":"Watch for this mistake"}</p><p lang="en">{l.misconception}</p></aside></div>],
-    [5, hi?"अंतिम प्रश्न":"Exit ticket", <div key="exit"><p lang="en">{l.exit}</p>
+    [10, hi?"जोड़ी में गतिविधि":"Pair activity", <p key="activity" lang={language}>{l.activity}</p>],
+    [10, hi?"स्वतंत्र अभ्यास":"Independent practice", <div key="practice"><p lang={language}>{sheet.question}</p>
+      <aside className="mt-4 border-l-2 border-[#BE8211] pl-4"><p className="font-semibold">{hi?"इस गलती पर ध्यान दें":"Watch for this mistake"}</p><p lang={language}>{l.misconception}</p></aside></div>],
+    [5, hi?"अंतिम प्रश्न":"Exit ticket", <div key="exit"><p lang={language}>{l.exit}</p>
       <details className="mt-3"><summary>{hi?"शिक्षक के लिए उत्तर":"Teacher answers"}</summary>
-        <p lang="en">{sheet.solution}</p><p lang="en">{l.answer}</p></details></div>]
+        <p lang={language}>{sheet.solution}</p><p lang={language}>{l.answer}</p></details></div>]
   ] as const
 
   return <article className="teaching mx-auto max-w-6xl px-4 pb-16 pt-5 leading-relaxed text-[#182F24] sm:px-8">
@@ -63,21 +67,22 @@ export default function Practice({params, searchParams}: Props) {
       <Link className="inline-flex min-h-11 items-center gap-2 font-medium text-[#14532D] hover:underline" href={base}><ArrowLeft size={18} aria-hidden/>{hi?"अध्याय पर लौटें":"Chapter overview"}</Link>
       <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
         <Link className="inline-flex min-h-11 items-center gap-2 font-semibold text-[#14532D] hover:underline" href={base+"/quiz"}><Play size={17} aria-hidden/>{hi?"क्विज़ शुरू करें":"Start quiz"}</Link>
+        <a className="inline-flex min-h-11 items-center gap-2 font-semibold text-[#14532D] hover:underline" href={pack.source.url} target="_blank" rel="noopener noreferrer"><BookOpen size={17} aria-hidden/>{hi?"एनसीईआरटी पाठ (PDF)":"NCERT text (PDF)"}</a>
         <a className="inline-flex min-h-11 items-center gap-2 font-semibold text-[#14532D] hover:underline" href={`/api/teaching/${subject}/${chapter}?grade=${grade}`} download><Download size={18} aria-hidden/>{hi?"PPTX डाउनलोड करें":"Download PPTX"}</a>
         {view!=="board" && <PrintButton/>}
       </div>
     </div>
-    <p className="mt-7 flex items-center gap-2 text-base font-medium text-[#365C47]"><Sprout aria-hidden size={20} className="print:hidden"/>{hi?"कक्षा":"Class"} {grade.slice(6)} · {course} · {hi?"अध्याय":"Chapter"} {chapter.slice(8)}{hi && " · सामग्री अंग्रेज़ी में"}</p>
+    <p className="mt-7 flex items-center gap-2 text-base font-medium text-[#365C47]"><Sprout aria-hidden size={20} className="print:hidden"/>{hi?"कक्षा":"Class"} {grade.slice(6)} · {course} · {hi?"अध्याय":"Chapter"} {chapter.slice(8)}{hi && language === "en" && " · सामग्री अंग्रेज़ी में"}</p>
     <h1 className="font-editorial mb-6 mt-2 text-3xl font-semibold leading-tight text-[#14532D] sm:text-5xl">{title}</h1>
     <nav aria-label={hi?"शिक्षण सामग्री":"Teaching materials"} className="mb-6 flex flex-wrap gap-1.5 print:hidden">
       {tabs.map(([v,name,hindi]) => <Link key={v} scroll={false} aria-current={v===view?"page":undefined} href={base+"/practice?view="+v}
         className={"inline-flex min-h-11 items-center rounded-lg border px-3 py-2 font-medium "+(v===view?"border-[#14532D] bg-[#14532D] text-white":"border-brand-border bg-white hover:bg-[#E8F3EA]")}>{hi ? hindi : name}</Link>)}
     </nav>
-    {view==="board" ? <Board key={base} slides={slides} title={title}/> : <div className="teaching-paper rounded-2xl border border-brand-border bg-white px-5 py-7 text-[1.125rem] [overflow-wrap:anywhere] sm:px-10 lg:px-16 lg:py-10">
+    {view==="board" ? <Board key={base} slides={slides} title={title} language={language}/> : <div className="teaching-paper rounded-2xl border border-brand-border bg-white px-5 py-7 text-[1.125rem] [overflow-wrap:anywhere] sm:px-10 lg:px-16 lg:py-10">
     {view==="lesson" && <>
       <div className="rounded-xl bg-[#E8F3EA] p-5 sm:p-7">
         <h2 className="mb-2 font-semibold text-[#14532D]">{hi?"40 मिनट का पाठ · सीखने का लक्ष्य":"40-minute lesson · Learning goal"}</h2>
-        <p lang="en" className="text-xl font-medium leading-snug sm:text-2xl">{l.objective}</p>
+        <p lang={language} className="text-xl font-medium leading-snug sm:text-2xl">{l.objective}</p>
       </div>
       {stages.map(([mins, name, body]) => <section key={name} className="grid gap-1 border-b border-brand-border py-6 last:border-0 sm:grid-cols-[7rem_1fr] sm:gap-6">
         <p className="font-semibold tabular-nums text-[#42604E]">{mins} {hi?"मिनट":"min"}</p>
@@ -86,16 +91,16 @@ export default function Practice({params, searchParams}: Props) {
     </>}
     {view==="revision" && <>
       <h2 className="mb-4 text-2xl font-semibold">{hi?"चार बातें याद रखें":"Four ideas to remember"}</h2>
-      <ol lang="en" className="list-decimal space-y-3 pl-6 marker:font-semibold">{l.revision.map(s=><li key={s} className="pl-2">{s}</li>)}</ol>
-      <Image unoptimized className="my-6 h-auto w-full rounded-xl border border-brand-border" width={900} height={420} src={`/teaching/${grade==="class-6"?"g6-":""}${subject==="mathematics"?"math":"science"}-${chapter.slice(8)}.svg`} alt={title+" concept diagram"}/>
-      <h3 className={heading}>{hi?"हल सहित उदाहरण":"Worked example"}</h3><p lang="en">{l.example}</p>
-      <ol lang="en" className="mt-2 list-decimal pl-6">{l.steps.map(s=><li key={s}>{s}</li>)}</ol>
-      <h3 className={heading}>{hi?"सामान्य गलती":"Common mistake"}</h3><p lang="en">{l.misconception}</p>
-      <h3 className={heading}>{hi?"स्वयं जाँचें":"Self-check"}</h3><p lang="en">{l.exit}</p><details><summary>{hi?"उत्तर देखें":"Show answer"}</summary><p lang="en">{l.answer}</p></details>
+      <ol lang={language} className="list-decimal space-y-3 pl-6 marker:font-semibold">{l.revision.map(s=><li key={s} className="pl-2">{s}</li>)}</ol>
+      <Image unoptimized className="my-6 h-auto w-full rounded-xl border border-brand-border" width={900} height={420} src={`/teaching/${diagram}.svg`} alt={title+" concept diagram"}/>
+      <h3 className={heading}>{hi?"हल सहित उदाहरण":"Worked example"}</h3><p lang={language}>{l.example}</p>
+      <ol lang={language} className="mt-2 list-decimal pl-6">{l.steps.map(s=><li key={s}>{s}</li>)}</ol>
+      <h3 className={heading}>{hi?"सामान्य गलती":"Common mistake"}</h3><p lang={language}>{l.misconception}</p>
+      <h3 className={heading}>{hi?"स्वयं जाँचें":"Self-check"}</h3><p lang={language}>{l.exit}</p><details><summary>{hi?"उत्तर देखें":"Show answer"}</summary><p lang={language}>{l.answer}</p></details>
     </>}
     {view==="bank" && [2,3,4].map(m=><section key={m}>
       <h2 className="mb-2 rounded-lg bg-[#E8F3EA] px-4 py-3 text-xl font-semibold">{m}{hi?" अंक के प्रश्न":"-mark questions"}</h2>
-      {questions.filter(q=>q.marks===m).map((q,i)=><details key={q.id} lang="en" className="border-b border-brand-border py-3 last:mb-6 last:border-0">
+      {questions.filter(q=>q.marks===m).map((q,i)=><details key={q.id} lang={language} className="border-b border-brand-border py-3 last:mb-6 last:border-0">
         <summary>{i+1}. {q.question}</summary>
         <p className="my-3 whitespace-pre-line">{q.solution}</p>
         <ul className="list-disc pl-6 text-base text-[#365C47]">{q.rubric.map((r,j)=><li key={j}>{r} (1 mark)</li>)}</ul>
@@ -107,7 +112,7 @@ export default function Practice({params, searchParams}: Props) {
         <Link className="inline-flex min-h-11 items-center font-semibold text-[#14532D] underline underline-offset-4 print:hidden" href={base+"/practice?view="+view+(key?"":"&key=1")}>{key?(hi?"विद्यार्थी प्रति खोलें":"Open student copy"):(hi?"अंक योजना खोलें":"Open marking guide")}</Link>
       </div>
       {!key && <p className="my-5">{hi?"नाम":"Name"} ____________________ &nbsp; {hi?"दिनांक":"Date"} __________<br/>{hi?"सभी प्रश्नों के उत्तर अलग कागज़ पर लिखें।":"Attempt all questions. Write your answers on separate paper."}</p>}
-      {sheets.map((q,i)=><section key={q.id} lang="en" className="break-inside-avoid border-b border-brand-border py-5 last:border-0">
+      {sheets.map((q,i)=><section key={q.id} lang={language} className="break-inside-avoid border-b border-brand-border py-5 last:border-0">
         <p className="whitespace-pre-line font-medium">{i+1}. {q.question} [{q.marks}]</p>
         {key && <><p className="my-2 whitespace-pre-line">{q.solution}</p>
           <ol className="list-decimal pl-6 text-base">{q.rubric.map((r,j)=><li key={j}>{r} (1 mark)</li>)}</ol></>}

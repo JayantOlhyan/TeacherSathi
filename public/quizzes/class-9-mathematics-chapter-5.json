@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which segment is the longest chord of a circle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Any side of an inscribed square"
+        },
+        {
+          "id": "B",
+          "text": "Radius"
+        },
+        {
+          "id": "C",
+          "text": "Diameter"
+        },
+        {
+          "id": "D",
+          "text": "A chord missing the centre"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "A diameter passes through the centre and spans the full width."
+    },
+    {
+      "id": "2",
+      "question": "How many circles pass through three non-collinear points?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two"
+        },
+        {
+          "id": "B",
+          "text": "One"
+        },
+        {
+          "id": "C",
+          "text": "None"
+        },
+        {
+          "id": "D",
+          "text": "Infinitely many"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Two perpendicular bisectors meet at the unique centre."
+    },
+    {
+      "id": "3",
+      "question": "How many lines of reflection symmetry has a circle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two"
+        },
+        {
+          "id": "B",
+          "text": "Four"
+        },
+        {
+          "id": "C",
+          "text": "Infinitely many"
+        },
+        {
+          "id": "D",
+          "text": "One"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Every line through the centre divides the circle into mirror halves."
+    },
+    {
+      "id": "4",
+      "question": "A perpendicular from the centre cuts a 14 cm chord. What is each part?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7 cm"
+        },
+        {
+          "id": "B",
+          "text": "14 cm"
+        },
+        {
+          "id": "C",
+          "text": "28 cm"
+        },
+        {
+          "id": "D",
+          "text": "3.5 cm"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "A perpendicular from the centre bisects the chord."
+    },
+    {
+      "id": "5",
+      "question": "An arc makes an angle of 110° at the centre. What angle does that arc subtend at a point on the remaining arc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "70°"
+        },
+        {
+          "id": "B",
+          "text": "110°"
+        },
+        {
+          "id": "C",
+          "text": "220°"
+        },
+        {
+          "id": "D",
+          "text": "55°"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "An inscribed angle is half the central angle on the same arc."
+    },
+    {
+      "id": "6",
+      "question": "AB is a diameter and C another point on the circle. Find angle ACB.",
+      "options": [
+        {
+          "id": "A",
+          "text": "90°"
+        },
+        {
+          "id": "B",
+          "text": "180°"
+        },
+        {
+          "id": "C",
+          "text": "45°"
+        },
+        {
+          "id": "D",
+          "text": "60°"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "An angle in a semicircle is a right angle."
+    },
+    {
+      "id": "7",
+      "question": "Two equal chords of a circle are how far from its centre?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Always zero units apart from it"
+        },
+        {
+          "id": "B",
+          "text": "Equally far"
+        },
+        {
+          "id": "C",
+          "text": "One radius away"
+        },
+        {
+          "id": "D",
+          "text": "One diameter away"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Equal chords have equal perpendicular distances from the centre."
+    },
+    {
+      "id": "8",
+      "question": "A cyclic quadrilateral has one angle of 72°. Find the opposite angle.",
+      "options": [
+        {
+          "id": "A",
+          "text": "18°"
+        },
+        {
+          "id": "B",
+          "text": "72°"
+        },
+        {
+          "id": "C",
+          "text": "108°"
+        },
+        {
+          "id": "D",
+          "text": "144°"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Opposite angles of a cyclic quadrilateral sum to 180°."
+    },
+    {
+      "id": "9",
+      "question": "A chord is 12 cm long in a circle of radius 10 cm. Find its distance from the centre.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 cm"
+        },
+        {
+          "id": "B",
+          "text": "8 cm"
+        },
+        {
+          "id": "C",
+          "text": "4 cm"
+        },
+        {
+          "id": "D",
+          "text": "2 cm"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Half the chord is 6 cm. The perpendicular distance is √(100 − 36) cm."
+    },
+    {
+      "id": "10",
+      "question": "Opposite angles in a cyclic quadrilateral are 3x and 2x. Find the larger angle.",
+      "options": [
+        {
+          "id": "A",
+          "text": "120°"
+        },
+        {
+          "id": "B",
+          "text": "72°"
+        },
+        {
+          "id": "C",
+          "text": "36°"
+        },
+        {
+          "id": "D",
+          "text": "108°"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Since 5x = 180°, x = 36° and 3x = 108°."
+    }
+  ]
+}

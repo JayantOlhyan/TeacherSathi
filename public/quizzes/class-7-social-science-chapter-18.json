@@ -1,754 +1,260 @@
 {
+  "source": {
+    "book": "Exploring Society: India and Beyond, Grade 7, Part 2",
+    "title": "The State, the Government, and You",
+    "url": "https://ncert.nic.in/textbook/pdf/gees206.pdf",
+    "chapter": 6
+  },
   "questions": [
     {
       "id": "1",
-      "question": "Who founded the Mughal Empire in India?",
+      "question": "Which is one of the four features of a state in the political sense?",
       "options": [
         {
           "id": "A",
-          "text": "Babur"
+          "text": "A common religion"
         },
         {
           "id": "B",
-          "text": "Akbar"
+          "text": "A single language"
         },
         {
           "id": "C",
-          "text": "Humayun"
+          "text": "A hereditary ruler"
         },
         {
           "id": "D",
-          "text": "Sher Shah Suri"
+          "text": "A defined territory"
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "A state has territory, a permanent population, a government and sovereignty. (p. 146)"
     },
     {
       "id": "2",
-      "question": "Which battle led to the establishment of the Mughal Empire in India?",
+      "question": "Which branch of government makes laws?",
       "options": [
         {
           "id": "A",
-          "text": "First Battle of Panipat"
+          "text": "Legislature"
         },
         {
           "id": "B",
-          "text": "Battle of Plassey"
+          "text": "Judiciary"
         },
         {
           "id": "C",
-          "text": "Battle of Buxar"
+          "text": "Civil service"
         },
         {
           "id": "D",
-          "text": "Third Battle of Panipat"
+          "text": "Police department"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Law-making is the task of the legislature. Courts interpret laws and the executive implements them. (pp. 152–153, 160–161)"
     },
     {
       "id": "3",
-      "question": "Which Mughal emperor is known for his policy of religious tolerance?",
+      "question": "Which list gives India’s three levels of government?",
       "options": [
         {
           "id": "A",
-          "text": "Akbar"
+          "text": "Executive, legislature and judiciary"
         },
         {
           "id": "B",
-          "text": "Babur"
+          "text": "Mayor, councillor and ward"
         },
         {
           "id": "C",
-          "text": "Aurangzeb"
+          "text": "Union, state and local"
         },
         {
           "id": "D",
-          "text": "Humayun"
+          "text": "Village, city and district"
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "C",
+      "explanation": "Levels describe where authority operates. Branches describe different kinds of work. (pp. 161–166)"
     },
     {
       "id": "4",
-      "question": "Who built the Taj Mahal?",
+      "question": "An election brings new ministers into office. What continues to exist despite the change of government?",
       "options": [
         {
           "id": "A",
-          "text": "Shah Jahan"
+          "text": "The exact same council of ministers"
         },
         {
           "id": "B",
-          "text": "Akbar"
+          "text": "The state as a political entity"
         },
         {
           "id": "C",
-          "text": "Babur"
+          "text": "The former ministers’ official positions"
         },
         {
           "id": "D",
-          "text": "Jahangir"
+          "text": "The old election campaign"
         }
       ],
-      "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "difficulty": "Medium",
+      "correctAnswerId": "B",
+      "explanation": "The government is one component of the state. Changes in office holders do not create a new country. (p. 146)"
     },
     {
       "id": "5",
-      "question": "Which city served as the Mughal capital for a long period?",
+      "question": "A civil servant continues organising a programme after a change of ministers. Which term explains this role?",
       "options": [
         {
           "id": "A",
-          "text": "Delhi"
+          "text": "Political executive"
         },
         {
           "id": "B",
-          "text": "Chennai"
+          "text": "Legislative opposition"
         },
         {
           "id": "C",
-          "text": "Kolkata"
+          "text": "Judiciary"
         },
         {
           "id": "D",
-          "text": "Bengaluru"
+          "text": "Permanent executive"
         }
       ],
-      "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "difficulty": "Medium",
+      "correctAnswerId": "D",
+      "explanation": "Civil servants provide continuity because their appointments are separate from the election of political leaders. (p. 153)"
     },
     {
       "id": "6",
-      "question": "Which emperor built the Red Fort in Delhi?",
+      "question": "Residents want official records of expenditure on a public road. Which mechanism in the chapter fits this aim?",
       "options": [
         {
           "id": "A",
-          "text": "Shah Jahan"
+          "text": "A request under the Right to Information Act"
         },
         {
           "id": "B",
-          "text": "Babur"
+          "text": "A campaign for a new road"
         },
         {
           "id": "C",
-          "text": "Humayun"
+          "text": "An election speech"
         },
         {
           "id": "D",
-          "text": "Akbar"
+          "text": "A petition to rename the road"
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The chapter uses road expenditure as an example of how citizens can request information about public work. (p. 158)"
     },
     {
       "id": "7",
-      "question": "Which language was widely used in the Mughal court?",
+      "question": "What is the purpose of a public grievance portal?",
       "options": [
         {
           "id": "A",
-          "text": "Persian"
+          "text": "To elect a minister"
         },
         {
           "id": "B",
-          "text": "English"
+          "text": "To enact new laws directly"
         },
         {
           "id": "C",
-          "text": "French"
+          "text": "To lodge a complaint with the department concerned"
         },
         {
           "id": "D",
-          "text": "Portuguese"
+          "text": "To replace all courts"
         }
       ],
-      "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "difficulty": "Medium",
+      "correctAnswerId": "C",
+      "explanation": "A grievance system lets people report service problems and seek a response from the responsible department. (p. 157)"
     },
     {
       "id": "8",
-      "question": "The Mughal Empire is well known for its _____.",
+      "question": "Why might a country with diverse villages and cities distribute responsibilities across levels?",
       "options": [
         {
           "id": "A",
-          "text": "Architecture and administration"
+          "text": "To give each town a separate national constitution"
         },
         {
           "id": "B",
-          "text": "Railways"
+          "text": "To let local needs receive attention closer to residents"
         },
         {
           "id": "C",
-          "text": "Air transport"
+          "text": "To make every decision in one capital"
         },
         {
           "id": "D",
-          "text": "Space technology"
+          "text": "To let all departments perform identical tasks"
         }
       ],
-      "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "difficulty": "Medium",
+      "correctAnswerId": "B",
+      "explanation": "Different levels can address local concerns while wider issues receive attention at state or Union level. (pp. 161–164)"
     },
     {
       "id": "9",
-      "question": "Which emperor introduced the policy of 'Sulh-i-Kul' (universal peace)?",
+      "question": "A department publishes project costs. Its officers then explain a delay at a public meeting. Which principle is shown by each action, in order?",
       "options": [
         {
           "id": "A",
-          "text": "Akbar"
+          "text": "Transparency, then accountability"
         },
         {
           "id": "B",
-          "text": "Aurangzeb"
+          "text": "Accountability, then sovereignty"
         },
         {
           "id": "C",
-          "text": "Babur"
+          "text": "Sovereignty, then transparency"
         },
         {
           "id": "D",
-          "text": "Humayun"
+          "text": "Decentralisation, then elections"
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Sharing records makes spending visible. Answering questions about decisions demonstrates accountability. (p. 158)"
     },
     {
       "id": "10",
-      "question": "The Mughal Empire contributed greatly to _____.",
+      "question": "A classmate calls the judiciary a fourth level of government. What is the best correction?",
       "options": [
         {
           "id": "A",
-          "text": "Art, architecture and administration"
+          "text": "Courts are departments of village councils."
         },
         {
           "id": "B",
-          "text": "Aviation"
+          "text": "The judiciary is another name for the Union government."
         },
         {
           "id": "C",
-          "text": "Digital technology"
+          "text": "Courts make all decisions for every elected body."
         },
         {
           "id": "D",
-          "text": "Industrial production"
-        }
-      ],
-      "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "11",
-      "question": "Why is Akbar regarded as one of the greatest Mughal rulers?",
-      "options": [
-        {
-          "id": "A",
-          "text": "He strengthened the empire through efficient administration and religious tolerance."
-        },
-        {
-          "id": "B",
-          "text": "He ruled only one city."
-        },
-        {
-          "id": "C",
-          "text": "He discouraged trade."
-        },
-        {
-          "id": "D",
-          "text": "He abolished administration."
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "12",
-      "question": "Why is the Taj Mahal considered a masterpiece?",
-      "options": [
-        {
-          "id": "A",
-          "text": "It is an outstanding example of Mughal architecture."
-        },
-        {
-          "id": "B",
-          "text": "It was built as a fort."
-        },
-        {
-          "id": "C",
-          "text": "It served as a market."
-        },
-        {
-          "id": "D",
-          "text": "It was built during British rule."
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "13",
-      "question": "What was the main purpose of Akbar's policy of Sulh-i-Kul?",
-      "options": [
-        {
-          "id": "A",
-          "text": "To promote peace and harmony among people of different religions."
-        },
-        {
-          "id": "B",
-          "text": "To increase taxes."
-        },
-        {
-          "id": "C",
-          "text": "To stop trade."
-        },
-        {
-          "id": "D",
-          "text": "To reduce agriculture."
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "14",
-      "question": "Why were Mughal gardens famous?",
-      "options": [
-        {
-          "id": "A",
-          "text": "They reflected Persian influence and advanced landscape design."
-        },
-        {
-          "id": "B",
-          "text": "They were only military camps."
-        },
-        {
-          "id": "C",
-          "text": "They had no artistic value."
-        },
-        {
-          "id": "D",
-          "text": "They were used only for farming."
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "15",
-      "question": "Which factor contributed to the prosperity of the Mughal Empire?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Efficient administration, agriculture and trade"
-        },
-        {
-          "id": "B",
-          "text": "Isolation from other regions"
-        },
-        {
-          "id": "C",
-          "text": "Closing markets"
-        },
-        {
-          "id": "D",
-          "text": "Discouraging farming"
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "16",
-      "question": "Why are Mughal monuments important historical sources?",
-      "options": [
-        {
-          "id": "A",
-          "text": "They provide evidence of architecture, culture and history."
-        },
-        {
-          "id": "B",
-          "text": "They explain weather conditions."
-        },
-        {
-          "id": "C",
-          "text": "They contain no historical information."
-        },
-        {
-          "id": "D",
-          "text": "They describe only battles."
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "17",
-      "question": "Which statement about the Mughal Empire is correct?",
-      "options": [
-        {
-          "id": "A",
-          "text": "It promoted art, architecture, literature and administration."
-        },
-        {
-          "id": "B",
-          "text": "It had no influence on Indian culture."
-        },
-        {
-          "id": "C",
-          "text": "It discouraged urban development."
-        },
-        {
-          "id": "D",
-          "text": "It abolished trade."
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "18",
-      "question": "Why did Mughal rulers encourage artists and scholars?",
-      "options": [
-        {
-          "id": "A",
-          "text": "To promote cultural and intellectual development."
-        },
-        {
-          "id": "B",
-          "text": "To discourage education."
-        },
-        {
-          "id": "C",
-          "text": "To reduce trade."
-        },
-        {
-          "id": "D",
-          "text": "To weaken administration."
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "19",
-      "question": "Which value is reflected in Akbar's policy of Sulh-i-Kul?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Religious tolerance and mutual respect"
-        },
-        {
-          "id": "B",
-          "text": "Conflict"
-        },
-        {
-          "id": "C",
-          "text": "Discrimination"
-        },
-        {
-          "id": "D",
-          "text": "Isolation"
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "20",
-      "question": "What is the central idea of this chapter?",
-      "options": [
-        {
-          "id": "A",
-          "text": "The Mughal Empire strengthened India through efficient administration, cultural achievements and architectural excellence."
-        },
-        {
-          "id": "B",
-          "text": "It focused only on wars."
-        },
-        {
-          "id": "C",
-          "text": "It discouraged trade and education."
-        },
-        {
-          "id": "D",
-          "text": "It had no influence on Indian history."
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "21",
-      "question": "Why is the Mughal Empire considered one of the most influential periods in Indian history?",
-      "options": [
-        {
-          "id": "A",
-          "text": "It combined strong administration, economic prosperity and remarkable cultural achievements."
-        },
-        {
-          "id": "B",
-          "text": "It influenced only military history."
-        },
-        {
-          "id": "C",
-          "text": "It discouraged architecture."
-        },
-        {
-          "id": "D",
-          "text": "It had no lasting impact."
+          "text": "The judiciary is a branch that resolves disputes, while levels refer to the areas governments serve."
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "22",
-      "question": "If Akbar had not adopted the policy of Sulh-i-Kul, what would most likely have been affected?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Social harmony and political stability within the empire."
-        },
-        {
-          "id": "B",
-          "text": "The climate of India."
-        },
-        {
-          "id": "C",
-          "text": "River systems."
-        },
-        {
-          "id": "D",
-          "text": "Agricultural seasons."
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "23",
-      "question": "Which example best demonstrates the Mughal contribution to architecture?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Construction of monuments such as the Taj Mahal and the Red Fort."
-        },
-        {
-          "id": "B",
-          "text": "Building only village houses."
-        },
-        {
-          "id": "C",
-          "text": "Constructing railways."
-        },
-        {
-          "id": "D",
-          "text": "Building airports."
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "24",
-      "question": "Why did the Mughal Empire become economically prosperous?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Agriculture, trade, efficient revenue collection and urban growth strengthened the economy."
-        },
-        {
-          "id": "B",
-          "text": "Trade was completely banned."
-        },
-        {
-          "id": "C",
-          "text": "Agriculture declined."
-        },
-        {
-          "id": "D",
-          "text": "Markets were permanently closed."
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "25",
-      "question": "Which statement best explains the significance of Mughal art and architecture?",
-      "options": [
-        {
-          "id": "A",
-          "text": "They blended different artistic traditions and influenced later Indian architecture."
-        },
-        {
-          "id": "B",
-          "text": "They had no cultural importance."
-        },
-        {
-          "id": "C",
-          "text": "They existed only for military purposes."
-        },
-        {
-          "id": "D",
-          "text": "They were copied entirely from Europe."
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "26",
-      "question": "A ruler promotes education, supports artists, ensures justice and develops trade. Which principle of governance is demonstrated?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Balanced political, cultural and economic development"
-        },
-        {
-          "id": "B",
-          "text": "Military expansion only"
-        },
-        {
-          "id": "C",
-          "text": "Religious intolerance"
-        },
-        {
-          "id": "D",
-          "text": "Economic isolation"
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "27",
-      "question": "Which lesson from this chapter is most relevant today?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Inclusive governance, cultural respect and efficient administration strengthen a nation."
-        },
-        {
-          "id": "B",
-          "text": "Culture has no role in development."
-        },
-        {
-          "id": "C",
-          "text": "Trade should be discouraged."
-        },
-        {
-          "id": "D",
-          "text": "Public welfare is unnecessary."
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "28",
-      "question": "Why do historians study Mughal monuments and paintings?",
-      "options": [
-        {
-          "id": "A",
-          "text": "They provide evidence about society, culture, technology and architecture."
-        },
-        {
-          "id": "B",
-          "text": "They only describe weather."
-        },
-        {
-          "id": "C",
-          "text": "They have no historical value."
-        },
-        {
-          "id": "D",
-          "text": "They explain modern politics."
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "29",
-      "question": "Which action would have strengthened the Mughal Empire the most?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Supporting agriculture, trade, justice and religious harmony."
-        },
-        {
-          "id": "B",
-          "text": "Closing markets permanently."
-        },
-        {
-          "id": "C",
-          "text": "Discouraging education."
-        },
-        {
-          "id": "D",
-          "text": "Preventing cultural exchanges."
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "30",
-      "question": "Which statement best summarizes the main idea of this chapter?",
-      "options": [
-        {
-          "id": "A",
-          "text": "The Mughal Empire left a lasting legacy through effective administration, economic prosperity, religious tolerance and magnificent achievements in art and architecture."
-        },
-        {
-          "id": "B",
-          "text": "The empire is remembered only for military campaigns."
-        },
-        {
-          "id": "C",
-          "text": "It had little influence on Indian culture."
-        },
-        {
-          "id": "D",
-          "text": "Architecture was unimportant during the Mughal period."
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "The judiciary has a distinct function. Union, state and local identify the three tiers of governance. (pp. 160–166)"
     }
   ]
 }

@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Exploration",
+    "edition": "NCERT First Edition, April 2026",
+    "title": "Exploring Mixtures and their Separation",
+    "url": "https://ncert.nic.in/textbook/pdf/iesc105.pdf",
+    "pages": "72–93"
+  },
+  "lesson": {
+    "objective": "Choose separation methods using particle size, solubility, miscibility, volatility and light scattering.",
+    "revision": [
+      "Homogeneous mixtures are uniform at the scale considered. Suspensions and colloids contain dispersed particles.",
+      "A solution’s mass percentage uses solute mass divided by total solution mass times 100.",
+      "Distillation uses differences in volatility. Crystallisation recovers a solid from solution.",
+      "Colloids and suspensions can scatter visible light, revealing the beam path."
+    ],
+    "misconception": "A clear-looking liquid can contain dissolved substances. A visible light path alone cannot distinguish all dispersed mixtures.",
+    "activity": "Examine records for salt water, muddy water and diluted milk. Compare settling, ordinary filtration and visibility of a side-lit beam. Build a classification key with more than one test.",
+    "example": "A solution contains 15 g sugar and 85 g water. A second contains 15 g sugar and 135 g water. Which has greater mass percentage?",
+    "steps": [
+      "The solution masses are 100 g and 150 g.",
+      "The sugar percentages are 15 and 10 respectively.",
+      "The first has a greater mass fraction despite equal sugar masses."
+    ],
+    "exit": "Why does a separating funnel fail with salt water?",
+    "answer": "Salt and water form one liquid phase, so there are no separate liquid layers to drain."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Why is filtered salt solution described as homogeneous?",
+      "solution": "Its composition is uniform. Salt and water form one phase.",
+      "rubric": [
+        "Its composition is uniform.",
+        "Salt and water form one phase."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "What is the Tyndall effect?",
+      "solution": "Dispersed particles scatter light. The beam path becomes visible from the side.",
+      "rubric": [
+        "Dispersed particles scatter light.",
+        "The beam path becomes visible from the side."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Define solute and solvent.",
+      "solution": "A solute is dissolved. A solvent is the medium that dissolves it.",
+      "rubric": [
+        "A solute is dissolved.",
+        "A solvent is the medium that dissolves it."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "What property permits oil and water separation in a funnel?",
+      "solution": "They are immiscible. Their different densities produce layers.",
+      "rubric": [
+        "They are immiscible.",
+        "Their different densities produce layers."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Why can a suspension settle?",
+      "solution": "Its dispersed particles are relatively large. Gravity can separate them over time.",
+      "rubric": [
+        "Its dispersed particles are relatively large.",
+        "Gravity can separate them over time."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "How does sublimation differ from melting?",
+      "solution": "Sublimation changes a solid directly to vapour. Melting produces liquid.",
+      "rubric": [
+        "Sublimation changes a solid directly to vapour.",
+        "Melting produces liquid."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Find the mass percentage of 5 g sugar in 50 g solution.",
+      "solution": "Use 5 ÷ 50 × 100. The result is 10 percent.",
+      "rubric": [
+        "Use 5 ÷ 50 × 100.",
+        "The result is 10 percent."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Why can a coloured solution be homogeneous?",
+      "solution": "Dissolved colouring material can be uniformly distributed. Colour alone does not imply separate phases.",
+      "rubric": [
+        "Dissolved colouring material can be uniformly distributed.",
+        "Colour alone does not imply separate phases."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Name the two main changes of state in distillation.",
+      "solution": "Liquid vaporises. Vapour condenses.",
+      "rubric": [
+        "Liquid vaporises.",
+        "Vapour condenses."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "What is a saturated solution at a specified temperature?",
+      "solution": "It contains the maximum dissolved solute for the solvent amount. Extra solute will not dissolve at equilibrium.",
+      "rubric": [
+        "It contains the maximum dissolved solute for the solvent amount.",
+        "Extra solute will not dissolve at equilibrium."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Explain why ordinary filtration separates sand but not dissolved salt from water.",
+      "solution": "Sand grains exceed the pore size. Dissolved salt passes through. The filtrate retains salt.",
+      "rubric": [
+        "Sand grains exceed the pore size.",
+        "Dissolved salt passes through.",
+        "The filtrate retains salt."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A solution has 12 g salt and 48 g water. Calculate mass percentage.",
+      "solution": "Solution mass is 60 g. Divide 12 by 60. Multiply by 100 to obtain 20 percent.",
+      "rubric": [
+        "Solution mass is 60 g.",
+        "Divide 12 by 60.",
+        "Multiply by 100 to obtain 20 percent."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Why can ink give several bands on paper?",
+      "solution": "Ink may contain several dyes. They differ in attraction to paper and solvent. They travel different distances.",
+      "rubric": [
+        "Ink may contain several dyes.",
+        "They differ in attraction to paper and solvent.",
+        "They travel different distances."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Compare a suspension and a colloid on standing.",
+      "solution": "Suspension particles often settle. Colloidal particles usually remain dispersed. Both can scatter light.",
+      "rubric": [
+        "Suspension particles often settle.",
+        "Colloidal particles usually remain dispersed.",
+        "Both can scatter light."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Why use crystallisation rather than simply drying an impure solution?",
+      "solution": "A desired solid forms crystals. Some soluble impurities remain in liquid. The recovered solid can be purer.",
+      "rubric": [
+        "A desired solid forms crystals.",
+        "Some soluble impurities remain in liquid.",
+        "The recovered solid can be purer."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Explain the principle of centrifugation.",
+      "solution": "A mixture is spun rapidly. Components differ in density or particle behaviour. Separation proceeds faster than ordinary settling.",
+      "rubric": [
+        "A mixture is spun rapidly.",
+        "Components differ in density or particle behaviour.",
+        "Separation proceeds faster than ordinary settling."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "How is evaporation different from distillation when recovering salt and water?",
+      "solution": "Evaporation leaves salt. Water vapour usually escapes. Distillation collects condensed water as well.",
+      "rubric": [
+        "Evaporation leaves salt.",
+        "Water vapour usually escapes.",
+        "Distillation collects condensed water as well."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A 200 g solution contains 8 percent sugar by mass. Find sugar and water masses.",
+      "solution": "Sugar is 0.08 × 200. Sugar mass is 16 g. Water mass is 184 g.",
+      "rubric": [
+        "Sugar is 0.08 × 200.",
+        "Sugar mass is 16 g.",
+        "Water mass is 184 g."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Why does fog reveal a light beam?",
+      "solution": "Tiny droplets are dispersed in air. The droplets scatter incoming light. Some scattered light reaches an observer to the side.",
+      "rubric": [
+        "Tiny droplets are dispersed in air.",
+        "The droplets scatter incoming light.",
+        "Some scattered light reaches an observer to the side."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "How can coagulation help remove finely dispersed particles?",
+      "solution": "Small particles gather into larger groups. Larger groups settle more readily. The clearer upper liquid can be separated.",
+      "rubric": [
+        "Small particles gather into larger groups.",
+        "Larger groups settle more readily.",
+        "The clearer upper liquid can be separated."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A mixture contains gravel, sand and salt. Propose an ordered separation with reasons.",
+      "solution": "Sieve gravel using size differences. Add sufficient water to dissolve salt. Filter out insoluble sand. Recover salt by crystallisation.",
+      "rubric": [
+        "Sieve gravel using size differences.",
+        "Add sufficient water to dissolve salt.",
+        "Filter out insoluble sand.",
+        "Recover salt by crystallisation."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Three samples show no scattering, persistent scattering, and scattering followed by settling. Classify cautiously.",
+      "solution": "No detectable scattering fits a true solution. Persistent scattering fits a colloid. Settling suggests a suspension. Use filtration and longer observation to strengthen the conclusions.",
+      "rubric": [
+        "No detectable scattering fits a true solution.",
+        "Persistent scattering fits a colloid.",
+        "Settling suggests a suspension.",
+        "Use filtration and longer observation to strengthen the conclusions."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A 100 g solution contains 20 g sugar. Add 60 g water and then evaporate 35 g water. Find the final mass percentage.",
+      "solution": "Sugar mass remains 20 g. Mass after dilution is 160 g. Final mass is 125 g. 20 ÷ 125 × 100 gives 16 percent.",
+      "rubric": [
+        "Sugar mass remains 20 g.",
+        "Mass after dilution is 160 g.",
+        "Final mass is 125 g.",
+        "20 ÷ 125 × 100 gives 16 percent."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Why might a single chromatography spot fail to establish purity?",
+      "solution": "Different substances can travel similar distances. Some components may be colourless. Small quantities may escape detection. Additional evidence is needed before claiming purity.",
+      "rubric": [
+        "Different substances can travel similar distances.",
+        "Some components may be colourless.",
+        "Small quantities may escape detection.",
+        "Additional evidence is needed before claiming purity."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "How would you distinguish two clear samples known to be pure water and a non-volatile salt solution using evaporation records?",
+      "solution": "Compare equal measured portions. Check residue after complete evaporation. The salt solution leaves solid. Pure water leaves none in clean containers.",
+      "rubric": [
+        "Compare equal measured portions.",
+        "Check residue after complete evaporation.",
+        "The salt solution leaves solid.",
+        "Pure water leaves none in clean containers."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Explain why distillation suits a salt solution but a separating funnel suits oil and water.",
+      "solution": "Dissolved salt and water form one phase. Water is much more volatile than salt. Oil and water instead form separate layers. The denser liquid can be drained from below.",
+      "rubric": [
+        "Dissolved salt and water form one phase.",
+        "Water is much more volatile than salt.",
+        "Oil and water instead form separate layers.",
+        "The denser liquid can be drained from below."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A solid dissolves at 60 g per 100 g water when warm and 25 g when cool. How much crystallises from 150 g warm saturated solution on cooling with no water loss?",
+      "solution": "Warm solution contains 60 g solid per 160 g solution. 150 g contains 56.25 g solid and 93.75 g water. Cool water retains about 23.44 g solid. About 32.81 g crystallises.",
+      "rubric": [
+        "Warm solution contains 60 g solid per 160 g solution.",
+        "150 g contains 56.25 g solid and 93.75 g water.",
+        "Cool water retains about 23.44 g solid.",
+        "About 32.81 g crystallises."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Two 10 percent and 30 percent sugar solutions weighing 100 and 200 g are mixed. Find final concentration by mass.",
+      "solution": "First contains 10 g sugar. Second contains 60 g sugar. Combined mass is 300 g with 70 g sugar. Mass percentage is about 23.33 percent.",
+      "rubric": [
+        "First contains 10 g sugar.",
+        "Second contains 60 g sugar.",
+        "Combined mass is 300 g with 70 g sugar.",
+        "Mass percentage is about 23.33 percent."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Why is a beam visible in diluted milk but difficult to see in a true sugar solution under similar conditions?",
+      "solution": "Milk contains dispersed particles. These scatter light strongly enough to reveal the path. Dissolved sugar particles are much smaller. They do not normally show a visible Tyndall beam.",
+      "rubric": [
+        "Milk contains dispersed particles.",
+        "These scatter light strongly enough to reveal the path.",
+        "Dissolved sugar particles are much smaller.",
+        "They do not normally show a visible Tyndall beam."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A pupil selects one method for every mixture. Use four examples to challenge this.",
+      "solution": "Sieving exploits particle size in gravel and sand. A funnel separates immiscible oil and water layers. Distillation exploits volatility in salt water. Chromatography exploits differing movement of ink components.",
+      "rubric": [
+        "Sieving exploits particle size in gravel and sand.",
+        "A funnel separates immiscible oil and water layers.",
+        "Distillation exploits volatility in salt water.",
+        "Chromatography exploits differing movement of ink components."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Multiply decimal measurements and divide by a decimal using an equivalent whole-number divisor.",
+    "revision": [
+      "A tenth of a tenth is a hundredth.",
+      "Use a whole-number product and restore the place values of both factors.",
+      "Scaling dividend and divisor by the same nonzero factor preserves their quotient.",
+      "Estimate first to catch a misplaced decimal point."
+    ],
+    "misconception": "If you multiply a decimal divisor by ten, multiply the dividend by ten as well.",
+    "activity": "Draw a square grid of ten rows and ten columns. Shade six tenths vertically and four tenths horizontally. Count the overlap as a fraction of the whole.",
+    "example": "Why is 0.6 × 0.4 equal to 0.24?",
+    "steps": [
+      "Six tenths times four tenths gives 24 hundredths.",
+      "On the grid six columns meet four rows in 24 squares.",
+      "24/100 = 0.24."
+    ],
+    "exit": "How many portions of 0.4 L fit into 2.4 L?",
+    "answer": "2.4 ÷ 0.4 = 24 ÷ 4 = 6 portions."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Find 0.3 × 0.7 using hundredths.",
+      "solution": "3 × 7 gives 21 hundredths. The product is 0.21.",
+      "rubric": [
+        "3 × 7 gives 21 hundredths",
+        "The product is 0.21"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Divide 1.5 by 10. Explain the digit shift.",
+      "solution": "Each digit takes one tenth of its former value. The result is 0.15.",
+      "rubric": [
+        "Each digit takes one tenth of its former value",
+        "The result is 0.15"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Calculate 2.7 ÷ 0.3 by making the divisor whole.",
+      "solution": "Multiply both by ten to obtain 27 ÷ 3. The quotient is 9.",
+      "rubric": [
+        "Multiply both by ten to obtain 27 ÷ 3",
+        "The quotient is 9"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Find the cost of 1.5 kg of apples at ₹80 per kg. Show the decimal adjustment.",
+      "solution": "Multiply 15 × 80 = 1200. Divide the product by ten. Cost is ₹120.",
+      "rubric": [
+        "Multiply 15 × 80 = 1200",
+        "Divide the product by ten",
+        "Cost is ₹120"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Find 1.5 × 0.25 by interpreting 0.25 as a fraction. Verify.",
+      "solution": "0.25 = 1/4. 1.5 ÷ 4 = 0.375. 0.375 × 4 = 1.5.",
+      "rubric": [
+        "0.25 = 1/4",
+        "1.5 ÷ 4 = 0.375",
+        "0.375 × 4 = 1.5"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Compare 0.3 × 0.1 and 0.3 ÷ 0.1. By what factor is the larger greater?",
+      "solution": "The product is 0.03. The quotient is 3. The quotient is 100 times the product.",
+      "rubric": [
+        "The product is 0.03",
+        "The quotient is 3",
+        "The quotient is 100 times the product"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A rectangular mat measures 1.5 m by 0.3 m. Find the area, explain the decimal places and check by division.",
+      "solution": "Multiply 15 by 3 to get 45. Each factor has one decimal place, so divide that product by 100. Area is 0.45 m². 0.45 ÷ 0.3 = 1.5 m.",
+      "rubric": [
+        "Multiply 15 by 3 to get 45",
+        "Each factor has one decimal place, so divide that product by 100",
+        "Area is 0.45 m²",
+        "0.45 ÷ 0.3 = 1.5 m"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A jar contains 2.2 L. How many full 0.3 L bottles can it fill? Give the remainder and check why an extra bottle cannot be filled.",
+      "solution": "Scale both by ten to obtain 22 ÷ 3. This gives 7 full bottles. The remainder is 1 tenth, or 0.1 L. 0.1 L is less than 0.3 L.",
+      "rubric": [
+        "Scale both by ten to obtain 22 ÷ 3",
+        "This gives 7 full bottles",
+        "The remainder is 1 tenth, or 0.1 L",
+        "0.1 L is less than 0.3 L"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Each of four packets weighs 1.5 kg. A shop sells the contents in 0.2 kg portions. Find the total mass and number of portions. Check.",
+      "solution": "Total is 6.0 kg. Scale the division to 60 ÷ 2. There are 30 portions. 30 × 0.2 = 6.0 kg.",
+      "rubric": [
+        "Total is 6.0 kg",
+        "Scale the division to 60 ÷ 2",
+        "There are 30 portions",
+        "30 × 0.2 = 6.0 kg"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Find 0.5 × 0.7 using hundredths.",
+      "solution": "5 × 7 gives 35 hundredths. The product is 0.35.",
+      "rubric": [
+        "5 × 7 gives 35 hundredths",
+        "The product is 0.35"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Divide 1.7 by 10. Explain the digit shift.",
+      "solution": "Each digit takes one tenth of its former value. The result is 0.17.",
+      "rubric": [
+        "Each digit takes one tenth of its former value",
+        "The result is 0.17"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Calculate 4.5 ÷ 0.5 by making the divisor whole.",
+      "solution": "Multiply both by ten to obtain 45 ÷ 5. The quotient is 9.",
+      "rubric": [
+        "Multiply both by ten to obtain 45 ÷ 5",
+        "The quotient is 9"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Find the cost of 1.7 kg of apples at ₹80 per kg. Show the decimal adjustment.",
+      "solution": "Multiply 17 × 80 = 1360. Divide the product by ten. Cost is ₹136.",
+      "rubric": [
+        "Multiply 17 × 80 = 1360",
+        "Divide the product by ten",
+        "Cost is ₹136"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Find 1.7 × 0.25 by interpreting 0.25 as a fraction. Verify.",
+      "solution": "0.25 = 1/4. 1.7 ÷ 4 = 0.425. 0.425 × 4 = 1.7.",
+      "rubric": [
+        "0.25 = 1/4",
+        "1.7 ÷ 4 = 0.425",
+        "0.425 × 4 = 1.7"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Compare 0.5 × 0.1 and 0.5 ÷ 0.1. By what factor is the larger greater?",
+      "solution": "The product is 0.05. The quotient is 5. The quotient is 100 times the product.",
+      "rubric": [
+        "The product is 0.05",
+        "The quotient is 5",
+        "The quotient is 100 times the product"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A rectangular mat measures 1.7 m by 0.5 m. Find the area, explain the decimal places and check by division.",
+      "solution": "Multiply 17 by 5 to get 85. Each factor has one decimal place, so divide that product by 100. Area is 0.85 m². 0.85 ÷ 0.5 = 1.7 m.",
+      "rubric": [
+        "Multiply 17 by 5 to get 85",
+        "Each factor has one decimal place, so divide that product by 100",
+        "Area is 0.85 m²",
+        "0.85 ÷ 0.5 = 1.7 m"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A jar contains 3.6 L. How many full 0.5 L bottles can it fill? Give the remainder and check why an extra bottle cannot be filled.",
+      "solution": "Scale both by ten to obtain 36 ÷ 5. This gives 7 full bottles. The remainder is 1 tenth, or 0.1 L. 0.1 L is less than 0.5 L.",
+      "rubric": [
+        "Scale both by ten to obtain 36 ÷ 5",
+        "This gives 7 full bottles",
+        "The remainder is 1 tenth, or 0.1 L",
+        "0.1 L is less than 0.5 L"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Each of four packets weighs 1.7 kg. A shop sells the contents in 0.2 kg portions. Find the total mass and number of portions. Check.",
+      "solution": "Total is 6.8 kg. Scale the division to 68 ÷ 2. There are 34 portions. 34 × 0.2 = 6.8 kg.",
+      "rubric": [
+        "Total is 6.8 kg",
+        "Scale the division to 68 ÷ 2",
+        "There are 34 portions",
+        "34 × 0.2 = 6.8 kg"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Find 0.8 × 0.7 using hundredths.",
+      "solution": "8 × 7 gives 56 hundredths. The product is 0.56.",
+      "rubric": [
+        "8 × 7 gives 56 hundredths",
+        "The product is 0.56"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Divide 2 by 10. Explain the digit shift.",
+      "solution": "Each digit takes one tenth of its former value. The result is 0.2.",
+      "rubric": [
+        "Each digit takes one tenth of its former value",
+        "The result is 0.2"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Calculate 7.2 ÷ 0.8 by making the divisor whole.",
+      "solution": "Multiply both by ten to obtain 72 ÷ 8. The quotient is 9.",
+      "rubric": [
+        "Multiply both by ten to obtain 72 ÷ 8",
+        "The quotient is 9"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Find the cost of 2 kg of apples at ₹80 per kg. Show the decimal adjustment.",
+      "solution": "Multiply 20 × 80 = 1600. Divide the product by ten. Cost is ₹160.",
+      "rubric": [
+        "Multiply 20 × 80 = 1600",
+        "Divide the product by ten",
+        "Cost is ₹160"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Find 2 × 0.25 by interpreting 0.25 as a fraction. Verify.",
+      "solution": "0.25 = 1/4. 2 ÷ 4 = 0.5. 0.5 × 4 = 2.",
+      "rubric": [
+        "0.25 = 1/4",
+        "2 ÷ 4 = 0.5",
+        "0.5 × 4 = 2"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Compare 0.8 × 0.1 and 0.8 ÷ 0.1. By what factor is the larger greater?",
+      "solution": "The product is 0.08. The quotient is 8. The quotient is 100 times the product.",
+      "rubric": [
+        "The product is 0.08",
+        "The quotient is 8",
+        "The quotient is 100 times the product"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A rectangular mat measures 2 m by 0.8 m. Find the area, explain the decimal places and check by division.",
+      "solution": "Multiply 20 by 8 to get 160. Each factor has one decimal place, so divide that product by 100. Area is 1.6 m². 1.6 ÷ 0.8 = 2 m.",
+      "rubric": [
+        "Multiply 20 by 8 to get 160",
+        "Each factor has one decimal place, so divide that product by 100",
+        "Area is 1.6 m²",
+        "1.6 ÷ 0.8 = 2 m"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A jar contains 5.7 L. How many full 0.8 L bottles can it fill? Give the remainder and check why an extra bottle cannot be filled.",
+      "solution": "Scale both by ten to obtain 57 ÷ 8. This gives 7 full bottles. The remainder is 1 tenth, or 0.1 L. 0.1 L is less than 0.8 L.",
+      "rubric": [
+        "Scale both by ten to obtain 57 ÷ 8",
+        "This gives 7 full bottles",
+        "The remainder is 1 tenth, or 0.1 L",
+        "0.1 L is less than 0.8 L"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Each of four packets weighs 2 kg. A shop sells the contents in 0.2 kg portions. Find the total mass and number of portions. Check.",
+      "solution": "Total is 8 kg. Scale the division to 80 ÷ 2. There are 40 portions. 40 × 0.2 = 8 kg.",
+      "rubric": [
+        "Total is 8 kg",
+        "Scale the division to 80 ÷ 2",
+        "There are 40 portions",
+        "40 × 0.2 = 8 kg"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Write 0.04 × 100 and explain the change.",
+      "solution": "4. A hundred hundredths make one whole, so four hundredths become four wholes.",
+      "rubric": [
+        "4",
+        "A hundred hundredths make one whole, so four hundredths become four wholes"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Correct the claim 0.12 × 0.3 = 0.36.",
+      "solution": "12 × 3 gives 36. There are three fractional places in all. 36 thousandths equals 0.036.",
+      "rubric": [
+        "12 × 3 gives 36",
+        "There are three fractional places in all",
+        "36 thousandths equals 0.036"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A cyclist covers 7.5 km in 0.5 hour at a steady speed. Find the distance per hour and in 1.2 hours. Check the speed.",
+      "solution": "7.5 ÷ 0.5 = 75 ÷ 5. Speed is 15 km per hour. 15 × 1.2 = 18 km. 15 × 0.5 = 7.5 km.",
+      "rubric": [
+        "7.5 ÷ 0.5 = 75 ÷ 5",
+        "Speed is 15 km per hour",
+        "15 × 1.2 = 18 km",
+        "15 × 0.5 = 7.5 km"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 2,
+    "edition": "October 2025 first edition",
+    "chapter": 4,
+    "title": "Another Peek Beyond the Point",
+    "pages": "67–96",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp204.pdf"
+  }
+}

@@ -64,7 +64,9 @@ export default function ChapterPage({params}:{params:Params}){
   );
   if (video) resources.push({icon:Play,label:t("Watch lesson","वीडियो पाठ"),detail:"English Chatterbox",href:base+"/video"});
   if (qa) resources.push({icon:BookOpen,label:t("Questions and answers","प्रश्न और उत्तर"),detail:t("Read or present","पढ़ें या दिखाएँ"),href:base+"/qa"});
-  const adjacent = NCERT_SYLLABUS[className][subjectName].filter(c=>Math.abs(c.id-info.id)===1);
+  const sequence = NCERT_SYLLABUS[className][subjectName];
+  const position = sequence.findIndex(c => c.id === info.id);
+  const adjacent = sequence.filter((_, index) => Math.abs(index - position) === 1);
   const schema = {"@context":"https://schema.org","@type":"LearningResource",name:title,description,url,educationalLevel:className,about:subjectName,
     hasPart:resources.map(r=>({"@type":"LearningResource",name:r.label,url:"https://teacher-sathi.online"+r.href}))};
   return <article className="min-h-[70vh] bg-[#F8FAFC] text-[#14532D]">

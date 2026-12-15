@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react";
 import { z } from "zod";
 import { Link } from "@/i18n/routing";
+import { getVideoChapter } from "@/lib/data/verifiedVideos";
+import { hasQuiz } from "@/lib/data/availableQuizzes";
 import { supabase } from "@/lib/supabase";
 
 // User-editable metadata is only a personal reminder. Never use it for grades.
@@ -13,6 +15,7 @@ const summary = z.object({
   score: z.number().int().nonnegative(),
   total: z.number().int().positive().max(500),
   savedAt: z.iso.datetime(),
+  title: z.string().max(300).optional(),
 }).refine(value => value.score <= value.total);
 type Practice = z.infer<typeof summary>;
 
@@ -90,7 +93,7 @@ export function SavePractice({ result }: { result: Omit<Practice, "savedAt"> | n
     if (!supabase || status === "saving") return;
     setStatus("saving");
     try {
-      const record = summary.parse({ ...result, savedAt: new Date().toISOString() });
+      const record = summary.parse({ ...result, title: getVideoChapter(result.grade, result.subject, result.chapter)?.info.en, savedAt: new Date().toISOString() });
       const teacher = await getTeacher();
       const session = await supabase.auth.getSession();
       if (teacher?.id !== id || session.error || session.data.session?.user.id !== id) {
@@ -126,13 +129,17 @@ export default function LastPractice() {
   if (!parsed.success) {
     return <p role="status">{message ?? (record == null ? "No practice saved yet. Choose Save my practice after the last question." : "This summary could not be read. Save a new practice quiz to replace it.")}</p>;
   }
-  const { grade, subject, chapter, score, total, savedAt } = parsed.data;
+  const { grade, subject, chapter, score, total, savedAt, title } = parsed.data;
+  const current = getVideoChapter(grade, subject, chapter)?.info.en;
+  const changed = grade === "class-9" && subject !== "hindi" ||
+    grade === "class-8" && subject === "hindi" && ["chapter-4", "chapter-10"].includes(chapter);
+  const canReplay = current && hasQuiz(grade, subject, chapter) && (title ? title === current : !changed);
   return (
     <div className="space-y-3">
       <h2 className="text-xl font-bold capitalize">{[grade, subject, chapter].join(" · ").replaceAll("-", " ")}</h2>
       <p className="text-3xl font-bold text-green-900">{score} / {total} correct</p>
       <p>Saved <time dateTime={savedAt}>{new Date(savedAt).toLocaleString()}</time></p>
-      <Link className="inline-block font-bold text-green-800 underline" href={`/content/${grade}/${subject}/${chapter}/quiz`}>Practise again</Link>
+      {canReplay ? <Link className="inline-block font-bold text-green-800 underline" href={`/content/${grade}/${subject}/${chapter}/quiz`}>Practise again</Link> : <p>This saved result belongs to an earlier textbook listing.</p>}
     </div>
   );
 }

@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Electricity: Magnetic and Heating Effects",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu104.pdf",
+    "pages": "46–61"
+  },
+  "lesson": {
+    "objective": "Distinguish magnetic and heating effects of current and relate them to devices.",
+    "revision": [
+      "A current-carrying wire produces a magnetic field.",
+      "A coil can magnetise a soft iron core while current flows.",
+      "Current through a resistive conductor can produce heat.",
+      "Cells convert chemical energy into electrical energy in a connected circuit."
+    ],
+    "misconception": "A compass deflection near a wire shows a magnetic effect. It does not measure wire temperature.",
+    "activity": "Analyse teacher-provided diagrams showing a compass beside an open circuit, a closed circuit and a reversed current. Match each to a needle position. Do not use mains wiring or deliberately heat wires.",
+    "example": "A coil lifts iron clips when switched on and releases most when switched off. Why?",
+    "steps": [
+      "Current produces a magnetic field around the coil.",
+      "The iron core strengthens the magnetic effect.",
+      "Opening the switch removes current and greatly reduces magnetism in soft iron."
+    ],
+    "exit": "Why use a heat-resistant material around a heater element?",
+    "answer": "The element converts electrical energy to heat and its supports must tolerate high temperatures."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "What does a compass near a current-carrying wire indicate?",
+      "solution": "Its needle can deflect. This reveals a magnetic field.",
+      "rubric": [
+        "Its needle can deflect.",
+        "This reveals a magnetic field."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "What is an electromagnet?",
+      "solution": "It uses electric current to produce magnetism. A coil around iron is one example.",
+      "rubric": [
+        "It uses electric current to produce magnetism.",
+        "A coil around iron is one example."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Name two devices using electrical heating.",
+      "solution": "An electric iron uses it. An electric kettle uses it.",
+      "rubric": [
+        "An electric iron uses it.",
+        "An electric kettle uses it."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "What energy conversion occurs in a cell supplying a circuit?",
+      "solution": "Chemical energy decreases. Electrical energy is supplied.",
+      "rubric": [
+        "Chemical energy decreases.",
+        "Electrical energy is supplied."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Why use insulated wire in a coil?",
+      "solution": "Adjacent turns must remain electrically separate. Insulation prevents current bypassing turns.",
+      "rubric": [
+        "Adjacent turns must remain electrically separate.",
+        "Insulation prevents current bypassing turns."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "What is nichrome used for and why?",
+      "solution": "It is used in heating elements. It withstands high operating temperatures.",
+      "rubric": [
+        "It is used in heating elements.",
+        "It withstands high operating temperatures."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "How does an open switch affect an electromagnet?",
+      "solution": "The current stops. The magnetic effect of the current disappears.",
+      "rubric": [
+        "The current stops.",
+        "The magnetic effect of the current disappears."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Give two materials attracted to an electromagnet.",
+      "solution": "Iron is attracted. Many common steels are attracted.",
+      "rubric": [
+        "Iron is attracted.",
+        "Many common steels are attracted."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "How can the poles of a coil be reversed?",
+      "solution": "Reverse current direction. The previous north and south ends interchange.",
+      "rubric": [
+        "Reverse current direction.",
+        "The previous north and south ends interchange."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Why is excess heating in wires undesirable?",
+      "solution": "It wastes electrical energy. It may damage insulation.",
+      "rubric": [
+        "It wastes electrical energy.",
+        "It may damage insulation."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Explain how a current affects a compass needle.",
+      "solution": "Current produces a magnetic field. The needle is magnetic. It turns towards the combined local field.",
+      "rubric": [
+        "Current produces a magnetic field.",
+        "The needle is magnetic.",
+        "It turns towards the combined local field."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Why use a soft iron core in a switchable magnet?",
+      "solution": "It magnetises readily. It strengthens the coil’s effect. It loses most magnetism when current stops.",
+      "rubric": [
+        "It magnetises readily.",
+        "It strengthens the coil’s effect.",
+        "It loses most magnetism when current stops."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "How can electrical heating be useful and unwanted?",
+      "solution": "A kettle uses heating intentionally. Connecting wires can warm unintentionally. This can waste energy.",
+      "rubric": [
+        "A kettle uses heating intentionally.",
+        "Connecting wires can warm unintentionally.",
+        "This can waste energy."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Explain the role of a heating element.",
+      "solution": "Current passes through resistive material. Electrical energy becomes thermal energy. Heat transfers to the intended object.",
+      "rubric": [
+        "Current passes through resistive material.",
+        "Electrical energy becomes thermal energy.",
+        "Heat transfers to the intended object."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "What would be observed in a compass record when current reverses?",
+      "solution": "The wire’s field reverses. The magnetic influence on the needle changes direction. The needle deflects towards the other side in a suitable arrangement.",
+      "rubric": [
+        "The wire’s field reverses.",
+        "The magnetic influence on the needle changes direction.",
+        "The needle deflects towards the other side in a suitable arrangement."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A coil attracts pins only while the switch is closed. Interpret.",
+      "solution": "Closing permits current. The coil produces a field. Opening removes the current-produced field.",
+      "rubric": [
+        "Closing permits current.",
+        "The coil produces a field.",
+        "Opening removes the current-produced field."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Compare a permanent magnet with an electromagnet.",
+      "solution": "A permanent magnet retains magnetism without current. An electromagnet relies on current for its main effect. It can be switched on and off.",
+      "rubric": [
+        "A permanent magnet retains magnetism without current.",
+        "An electromagnet relies on current for its main effect.",
+        "It can be switched on and off."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Why should a wire never connect cell terminals directly?",
+      "solution": "A low-resistance path can form. Excessive current may flow. Heating can damage components.",
+      "rubric": [
+        "A low-resistance path can form.",
+        "Excessive current may flow.",
+        "Heating can damage components."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "What roles do the two electrodes and conducting medium play in a simple chemical cell?",
+      "solution": "Electrodes participate in electrical connections. Chemical processes create a potential difference. The medium permits movement of ions.",
+      "rubric": [
+        "Electrodes participate in electrical connections.",
+        "Chemical processes create a potential difference.",
+        "The medium permits movement of ions."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "How can a chart of coil turns and lifted clips be interpreted fairly?",
+      "solution": "Check that current was constant. Check identical cores and clips. Compare repeated counts for each turn number.",
+      "rubric": [
+        "Check that current was constant.",
+        "Check identical cores and clips.",
+        "Compare repeated counts for each turn number."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A diagram shows a working coil, a soft iron core and an open switch. Predict changes after closing and reopening.",
+      "solution": "Closing completes the circuit. Current creates a magnetic field. Iron becomes strongly magnetised. Reopening removes most of the magnetic effect.",
+      "rubric": [
+        "Closing completes the circuit.",
+        "Current creates a magnetic field.",
+        "Iron becomes strongly magnetised.",
+        "Reopening removes most of the magnetic effect."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Compare an electric iron and a lifting electromagnet by input and useful effect.",
+      "solution": "Both use electrical energy. The iron uses heating. The electromagnet uses a magnetic field. The latter can attract suitable metal objects.",
+      "rubric": [
+        "Both use electrical energy.",
+        "The iron uses heating.",
+        "The electromagnet uses a magnetic field.",
+        "The latter can attract suitable metal objects."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Why does comparing two coils fed by different currents not isolate turn number?",
+      "solution": "Turn count differs. Current also affects field strength. Use equal measured currents. Keep core material and geometry alike.",
+      "rubric": [
+        "Turn count differs.",
+        "Current also affects field strength.",
+        "Use equal measured currents.",
+        "Keep core material and geometry alike."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Teacher data show 4, 8 and 11 clips held at 20, 40 and 60 turns under matched conditions. Analyse.",
+      "solution": "The count rises with turns. The first increase is four clips. The next increase is three. The results do not show exact proportionality.",
+      "rubric": [
+        "The count rises with turns.",
+        "The first increase is four clips.",
+        "The next increase is three.",
+        "The results do not show exact proportionality."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Trace energy from a cell to warmed water in a simplified diagram.",
+      "solution": "A chemical change occurs in the cell. Electrical energy reaches an element. The element heats through current. Energy transfers to water.",
+      "rubric": [
+        "A chemical change occurs in the cell.",
+        "Electrical energy reaches an element.",
+        "The element heats through current.",
+        "Energy transfers to water."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "How can an observer distinguish heating from magnetic evidence in records?",
+      "solution": "Check for a thermometer rise. That indicates warming. Check for a nearby compass deflection linked to switching. That indicates a magnetic effect.",
+      "rubric": [
+        "Check for a thermometer rise.",
+        "That indicates warming.",
+        "Check for a nearby compass deflection linked to switching.",
+        "That indicates a magnetic effect."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Explain why different parts of an electric heater use different materials.",
+      "solution": "The element needs suitable resistance. It must tolerate heat. Supply conductors should carry current with little heating. Insulation limits unwanted contact.",
+      "rubric": [
+        "The element needs suitable resistance.",
+        "It must tolerate heat.",
+        "Supply conductors should carry current with little heating.",
+        "Insulation limits unwanted contact."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A compass turns before current is switched on. How should the evidence be assessed?",
+      "solution": "Earth already has a magnetic field. Nearby magnets may affect the compass. Record a baseline with current off. Compare repeated changes when current is switched.",
+      "rubric": [
+        "Earth already has a magnetic field.",
+        "Nearby magnets may affect the compass.",
+        "Record a baseline with current off.",
+        "Compare repeated changes when current is switched."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A diagram shows two equal coils with reversed current directions. Predict polarity and attraction.",
+      "solution": "The coil fields point in opposite directions for matching winding orientation. Corresponding ends have opposite poles. Both can attract unmagnetised iron. Attraction to iron alone does not identify polarity.",
+      "rubric": [
+        "The coil fields point in opposite directions for matching winding orientation.",
+        "Corresponding ends have opposite poles.",
+        "Both can attract unmagnetised iron.",
+        "Attraction to iron alone does not identify polarity."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Why does a cell eventually stop powering a device? Include another possible cause of failure.",
+      "solution": "Chemical processes supply energy. Available reactants become depleted. The cell may no longer maintain suitable current. A break in the external circuit can also stop operation.",
+      "rubric": [
+        "Chemical processes supply energy.",
+        "Available reactants become depleted.",
+        "The cell may no longer maintain suitable current.",
+        "A break in the external circuit can also stop operation."
+      ]
+    }
+  ]
+}

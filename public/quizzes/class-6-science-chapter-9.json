@@ -1,4 +1,11 @@
 {
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Methods of Separation in Everyday Life",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu109.pdf",
+    "pages": "163–182"
+  },
   "questions": [
     {
       "id": "1",
@@ -23,7 +30,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A few visible stones can be picked out one at a time without discarding the grains."
     },
     {
       "id": "2",
@@ -48,11 +55,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Threshing loosens grains from stalks. Winnowing can then separate loose husk from grain."
     },
     {
       "id": "3",
-      "question": "What natural, environmental force is utilized during the process of winnowing to separate lighter husk from heavier grain?",
+      "question": "What carries the husk away during winnowing?",
       "options": [
         {
           "id": "A",
@@ -73,7 +80,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Moving air pushes the husk farther sideways than it pushes the grain."
     },
     {
       "id": "4",
@@ -98,7 +105,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Small grains of sand pass through the mesh while larger stones remain on top."
     },
     {
       "id": "5",
@@ -123,7 +130,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A magnet attracts iron but leaves the wood particles behind."
     },
     {
       "id": "6",
@@ -148,7 +155,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Sand sinks through still water under gravity and forms a layer of sediment."
     },
     {
       "id": "7",
@@ -173,7 +180,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Tilting the vessel slowly helps leave the settled material undisturbed."
     },
     {
       "id": "8",
@@ -198,7 +205,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A strainer traps the large leaves while liquid tea passes through its openings."
     },
     {
       "id": "9",
@@ -223,7 +230,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Water escapes as vapour. As the remaining solution becomes concentrated, salt crystals form."
     },
     {
       "id": "10",
@@ -248,7 +255,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Churning brings tiny droplets of fat together into lumps that can be collected."
     },
     {
       "id": "11",
@@ -260,7 +267,7 @@
         },
         {
           "id": "B",
-          "text": "Because the lighter husk is blown away by the wind, while the heavier wheat falls straight down due to gravity."
+          "text": "Husk travels farther with the wind while grain falls nearer the farmer."
         },
         {
           "id": "C",
@@ -273,11 +280,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A light, broad piece of husk is carried farther by moving air than a compact grain."
     },
     {
       "id": "12",
-      "question": "If a mixture contains a suspension of sand and water, which sequential combination of methods is best to separate them completely?",
+      "question": "Which sequence removes sand from water without heating it?",
       "options": [
         {
           "id": "A",
@@ -298,11 +305,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Settling removes most sand from the upper water. A filter traps grains still carried in the poured liquid."
     },
     {
       "id": "13",
-      "question": "In which of the following practical situations would you definitely use a sieve instead of the handpicking method?",
+      "question": "When would sieving save the most work compared with handpicking? ",
       "options": [
         {
           "id": "A",
@@ -310,7 +317,7 @@
         },
         {
           "id": "B",
-          "text": "When the particles to be separated are very small and present in massive quantities (like bran in flour)."
+          "text": "Separating many coarse pieces of bran from fine flour."
         },
         {
           "id": "C",
@@ -323,7 +330,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A mesh sorts many particles at once if the coarse pieces are too large to pass through."
     },
     {
       "id": "14",
@@ -348,36 +355,36 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Oil and water do not mix evenly. The less dense oil collects above the water."
     },
     {
       "id": "15",
-      "question": "What is the specific purpose of the process called 'loading' in domestic water purification?",
+      "question": "Why might muddy water still look cloudy after passing through coarse cloth?",
       "options": [
         {
           "id": "A",
-          "text": "Adding heavy rocks to water to make the bucket heavy."
+          "text": "The cloth turns water into mud."
         },
         {
           "id": "B",
-          "text": "Adding a chemical like alum, which attaches to fine, suspended clay particles, making them heavier so they settle down faster."
+          "text": "Fine particles pass through the gaps."
         },
         {
           "id": "C",
-          "text": "Boiling the water to kill germs."
+          "text": "The cloth removes dissolved salt."
         },
         {
           "id": "D",
-          "text": "Freezing the water into blocks."
+          "text": "The water becomes oil."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A filter traps particles larger than its openings. Finer particles may pass through."
     },
     {
       "id": "16",
-      "question": "Which two distinct physical processes are working together sequentially when obtaining pure, drinkable water from a salty solution?",
+      "question": "Which processes recover liquid water from a solution of salt in water?",
       "options": [
         {
           "id": "A",
@@ -398,7 +405,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Salt stays behind when water evaporates. Cooling the vapour collects water as liquid again."
     },
     {
       "id": "17",
@@ -423,7 +430,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Threshing frees attached grain from stalks. Here both types of rice are already loose."
     },
     {
       "id": "18",
@@ -448,36 +455,36 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Removing stones improves food quality. Churning shows that both separated parts can also be useful."
     },
     {
       "id": "19",
-      "question": "How are traditional medicinal practices, like Ayurveda, directly reliant on the concept of evaporation?",
+      "question": "How can harvested herbs dry in the shade?",
       "options": [
         {
           "id": "A",
-          "text": "Herbs are boiled until they vanish into the air completely."
+          "text": "All the leaves turn into vapour."
         },
         {
           "id": "B",
-          "text": "Plant materials are dried in the shade to slowly remove excess moisture via evaporation while preserving delicate medicinal properties."
+          "text": "Water evaporates from the leaves."
         },
         {
           "id": "C",
-          "text": "Medicines are vigorously mixed with salt."
+          "text": "Leaves turn water into salt."
         },
         {
           "id": "D",
-          "text": "Herbs are stored permanently underwater."
+          "text": "Water freezes in the leaves."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Water evaporates even below its boiling point, so leaves can lose moisture in the shade."
     },
     {
       "id": "20",
-      "question": "A student accidentally mixes fine chalk powder into a glass of water. It does not dissolve. How can the chalk be completely removed?",
+      "question": "How can a student collect suspended chalk particles larger than the pores of filter paper without heating the water?",
       "options": [
         {
           "id": "A",
@@ -498,11 +505,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Chalk particles larger than the pores stay on the paper as water flows through."
     },
     {
       "id": "21",
-      "question": "You are given a complex mixture of fine sand, salt, and iron filings. What is the correct, most efficient sequence of methods to separate all three components into pure piles?",
+      "question": "How can you separate iron filings, sand and salt using a magnet, water and a filter?",
       "options": [
         {
           "id": "A",
@@ -523,11 +530,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Magnetism separates iron, solubility distinguishes salt from sand, and evaporation recovers the salt."
     },
     {
       "id": "22",
-      "question": "Why does the sieving method completely fail to separate a dry mixture of fine wheat flour and finely ground table salt?",
+      "question": "Why does a sieve fail to separate flour and fine salt when both powders are smaller than its openings?",
       "options": [
         {
           "id": "A",
@@ -548,36 +555,36 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A sieve sorts by size. A mesh that admits both powders cannot separate them."
     },
     {
       "id": "23",
-      "question": "What is the fundamental, defining difference between a soluble and an insoluble solid when an engineer is choosing a separation method for liquids?",
+      "question": "How do sand and dissolved salt behave during ordinary filtration? ",
       "options": [
         {
           "id": "A",
-          "text": "Soluble solids can be filtered; insoluble solids must be evaporated."
+          "text": "Only salt is caught."
         },
         {
           "id": "B",
-          "text": "Insoluble solids can be separated by physical barriers (filtration) or gravity (sedimentation), while soluble solids require thermal phase changes (evaporation or distillation)."
+          "text": "Sand stays on the paper and dissolved salt passes through."
         },
         {
           "id": "C",
-          "text": "There is no scientific difference in the methods used."
+          "text": "Both remain on the paper."
         },
         {
           "id": "D",
-          "text": "Insoluble solids are always magnetic."
+          "text": "Both evaporate immediately."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Grains of sand can be trapped by paper. Dissolved salt travels through with the water."
     },
     {
       "id": "24",
-      "question": "In a large, modern agricultural setting, massive \"combine harvesters\" are used in fields. Which two traditional, manual separation methods do these machines combine into one automated process?",
+      "question": "Which separation methods can a combine harvester perform?",
       "options": [
         {
           "id": "A",
@@ -598,7 +605,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The machine detaches grains from stalks and uses moving air to clear away light chaff."
     },
     {
       "id": "25",
@@ -623,132 +630,132 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Escaping water vapour must be cooled into drops if the water is to be collected too."
     },
     {
       "id": "26",
-      "question": "Why is 'loading' with a chemical like alum highly effective on extremely muddy water where simple sedimentation is too slow?",
+      "question": "Why might filtration help even after muddy water has stood still?",
       "options": [
         {
           "id": "A",
-          "text": "Alum acts as a powerful magnet to pull dirt to the surface."
+          "text": "It turns mud into water."
         },
         {
           "id": "B",
-          "text": "Alum chemically dissolves the dirt into nothingness."
+          "text": "It dissolves all sediment."
         },
         {
           "id": "C",
-          "text": "Alum particles physically attach to the microscopic, suspended clay particles, drastically increasing their mass and causing them to sink rapidly due to gravity."
+          "text": "It can trap particles still suspended in the upper water."
         },
         {
           "id": "D",
-          "text": "Alum causes the water to boil instantly."
+          "text": "It heats the water."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The smallest particles remain suspended longer. Filtering after settling can remove more of them."
     },
     {
       "id": "27",
-      "question": "In the textbook story \"Intelligent Leela,\" she purifies highly muddy water to make it safe and fit for drinking. What is the scientifically correct sequence of her actions?",
+      "question": "In the story Intelligent Leela, what sequence does Leela follow? ",
       "options": [
         {
           "id": "A",
-          "text": "Boil it, churn it, filter it."
+          "text": "Boil, churn and filter."
         },
         {
           "id": "B",
-          "text": "Allow for sedimentation (settling), perform filtration (using a fine muslin cloth), and finally boil it (to kill pathogens)."
+          "text": "Settle, filter through muslin, boil, cool and filter again."
         },
         {
           "id": "C",
-          "text": "Evaporate it, condense it, winnow it."
+          "text": "Evaporate, condense and winnow."
         },
         {
           "id": "D",
-          "text": "Thresh it, sieve it, decant it."
+          "text": "Thresh, sieve and decant."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Leela first lets mud settle and strains the water. After boiling and cooling, she filters again. Cloth alone cannot remove all germs."
     },
     {
       "id": "28",
-      "question": "Which of the following statements regarding the physical principles of separation is scientifically FALSE?",
+      "question": "Which proposed method is unsuitable?",
       "options": [
         {
           "id": "A",
-          "text": "Handpicking is only efficient and practical for small quantities of distinct impurities."
+          "text": "Pick a few stones out of rice by hand."
         },
         {
           "id": "B",
-          "text": "Winnowing strictly requires a significant difference in mass/weight between the mixed components."
+          "text": "Use wind to separate husk from grain."
         },
         {
           "id": "C",
-          "text": "A liquid mixture of mustard oil and lemon water can be easily separated by passing it through filter paper."
+          "text": "Use ordinary filter paper to separate mustard oil from lemon water."
         },
         {
           "id": "D",
-          "text": "Sieving strictly requires a noticeable difference in particle size."
+          "text": "Sieve gravel from fine sand."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Oil and water can form layers. Ordinary filter paper is meant to trap suspended solids, so careful decantation is more useful here."
     },
     {
       "id": "29",
-      "question": "By what specific physical mechanism does churning separate solid butter from liquid milk or curd?",
+      "question": "Why does butter become easy to collect when curd is churned?",
       "options": [
         {
           "id": "A",
-          "text": "It heats the milk rapidly until the butter evaporates."
+          "text": "The fat evaporates."
         },
         {
           "id": "B",
-          "text": "It violently agitates the liquid, causing the lighter, hydrophobic fat particles to collide, clump together, and float to the top based on density differences."
+          "text": "Tiny fat droplets join together into larger lumps."
         },
         {
           "id": "C",
-          "text": "It filters the milk through a microscopic internal sieve."
+          "text": "A hidden sieve catches the fat."
         },
         {
           "id": "D",
-          "text": "It freezes the milk into a solid block of butter."
+          "text": "The curd freezes."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The dispersed fat gathers into larger masses during churning, making it easier to skim off."
     },
     {
       "id": "30",
-      "question": "If you attempt to separate a fully dissolved mixture of sugar and water by passing it through standard laboratory filter paper, what will be the exact result?",
+      "question": "What happens when sugar solution passes through ordinary filter paper? ",
       "options": [
         {
           "id": "A",
-          "text": "The sugar crystals will stay on the paper and pure water will pass through."
+          "text": "Sugar remains on the paper."
         },
         {
           "id": "B",
-          "text": "The water will stay on the paper and solid sugar will pass through."
+          "text": "Water stays behind and dry sugar passes through."
         },
         {
           "id": "C",
-          "text": "The entire sugar solution will pass straight through the filter paper because the dissolved sugar molecules are vastly too small to be trapped by the pores."
+          "text": "The liquid that passes through still contains sugar."
         },
         {
           "id": "D",
-          "text": "The filter paper will spontaneously combust."
+          "text": "The paper turns the sugar into salt."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Dissolving breaks up the sugar crystals into particles small enough to move through the pores with water."
     }
   ]
 }

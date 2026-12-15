@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Translate a situation into a one-variable equation, solve by maintaining equality and verify.",
+    "revision": [
+      "An equation says two expressions have equal value.",
+      "The same addition or subtraction on both sides preserves equality.",
+      "Multiplying or dividing both sides by the same nonzero number preserves equality.",
+      "Substitute the proposed answer into the original equation to check it."
+    ],
+    "misconception": "In 3x + 5, the 5 is added once. In 3(x + 5), it is included three times.",
+    "activity": "Put equal numbers of counters into three opaque cups. Add five loose counters. Tell the class the total is 26. Ask pupils to model removing five and splitting the remainder into equal groups.",
+    "example": "Three identical notebooks and a ₹5 pencil cost ₹26. Find one notebook’s price.",
+    "steps": [
+      "Let x be the notebook price in rupees, so 3x + 5 = 26.",
+      "Subtract 5 from both sides to get 3x = 21.",
+      "Divide both sides by 3. Each notebook costs ₹7."
+    ],
+    "exit": "Solve 4x − 3 = 17 and check.",
+    "answer": "Add 3 to get 4x = 20. Divide by 4 to get x = 5. Check 4 × 5 − 3 = 17."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Solve x + 3 = 8.",
+      "solution": "Subtract 3 from both sides. x = 5.",
+      "rubric": [
+        "Subtract 3 from both sides",
+        "x = 5"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Solve 3x = 15.",
+      "solution": "Divide both sides by 3. x = 5.",
+      "rubric": [
+        "Divide both sides by 3",
+        "x = 5"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Is x = 3 a solution of 2x − 1 = 7? Justify.",
+      "solution": "The left side becomes 5. It differs from 7, so no.",
+      "rubric": [
+        "The left side becomes 5",
+        "It differs from 7, so no"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Solve x/3 + 2 = 7. Check.",
+      "solution": "Subtract 2 to obtain x/3 = 5. Multiply by 3 to get x = 15. 15/3 + 2 = 7.",
+      "rubric": [
+        "Subtract 2 to obtain x/3 = 5",
+        "Multiply by 3 to get x = 15",
+        "15/3 + 2 = 7"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A number decreased by 3 gives 14. Write an equation, solve and verify.",
+      "solution": "x − 3 = 14. x = 17. 17 − 3 = 14.",
+      "rubric": [
+        "x − 3 = 14",
+        "x = 17",
+        "17 − 3 = 14"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Solve 3x − 4 = 11. Show the reverse operations and check.",
+      "solution": "Add 4 to get 3x = 15. Divide to get x = 5. 3 × 5 − 4 = 11.",
+      "rubric": [
+        "Add 4 to get 3x = 15",
+        "Divide to get x = 5",
+        "3 × 5 − 4 = 11"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "3 equal tickets and a ₹12 fee cost ₹162. Define a variable, write an equation, solve and check.",
+      "solution": "Let x be one ticket price in rupees. 3x + 12 = 162. 3x = 150, so x = 50. 3 × 50 + 12 = 162 rupees.",
+      "rubric": [
+        "Let x be one ticket price in rupees",
+        "3x + 12 = 162",
+        "3x = 150, so x = 50",
+        "3 × 50 + 12 = 162 rupees"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A rectangle has length 9 cm and perimeter 28 cm. Form an equation for width w in centimetres, solve and check.",
+      "solution": "2(w + 9) = 28. Divide by 2 to get w + 9 = 14. w = 5 cm. 2 × (5 + 9) = 28 cm.",
+      "rubric": [
+        "2(w + 9) = 28",
+        "Divide by 2 to get w + 9 = 14",
+        "w = 5 cm",
+        "2 × (5 + 9) = 28 cm"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A pupil solves 3(x + 2) = 15 by first subtracting 2 from the right and then dividing by 3. Explain the error, solve correctly and verify.",
+      "solution": "The factor 3 multiplies the entire bracket. Divide both sides by 3 to get x + 2 = 5. Subtract 2 to get x = 3. 3 × (3 + 2) = 15.",
+      "rubric": [
+        "The factor 3 multiplies the entire bracket",
+        "Divide both sides by 3 to get x + 2 = 5",
+        "Subtract 2 to get x = 3",
+        "3 × (3 + 2) = 15"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Solve x + 5 = 12.",
+      "solution": "Subtract 5 from both sides. x = 7.",
+      "rubric": [
+        "Subtract 5 from both sides",
+        "x = 7"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Solve 5x = 35.",
+      "solution": "Divide both sides by 5. x = 7.",
+      "rubric": [
+        "Divide both sides by 5",
+        "x = 7"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Is x = 5 a solution of 2x − 1 = 11? Justify.",
+      "solution": "The left side becomes 9. It differs from 11, so no.",
+      "rubric": [
+        "The left side becomes 9",
+        "It differs from 11, so no"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Solve x/5 + 2 = 9. Check.",
+      "solution": "Subtract 2 to obtain x/5 = 7. Multiply by 5 to get x = 35. 35/5 + 2 = 9.",
+      "rubric": [
+        "Subtract 2 to obtain x/5 = 7",
+        "Multiply by 5 to get x = 35",
+        "35/5 + 2 = 9"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A number decreased by 5 gives 14. Write an equation, solve and verify.",
+      "solution": "x − 5 = 14. x = 19. 19 − 5 = 14.",
+      "rubric": [
+        "x − 5 = 14",
+        "x = 19",
+        "19 − 5 = 14"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Solve 5x − 4 = 31. Show the reverse operations and check.",
+      "solution": "Add 4 to get 5x = 35. Divide to get x = 7. 5 × 7 − 4 = 31.",
+      "rubric": [
+        "Add 4 to get 5x = 35",
+        "Divide to get x = 7",
+        "5 × 7 − 4 = 31"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "5 equal tickets and a ₹12 fee cost ₹362. Define a variable, write an equation, solve and check.",
+      "solution": "Let x be one ticket price in rupees. 5x + 12 = 362. 5x = 350, so x = 70. 5 × 70 + 12 = 362 rupees.",
+      "rubric": [
+        "Let x be one ticket price in rupees",
+        "5x + 12 = 362",
+        "5x = 350, so x = 70",
+        "5 × 70 + 12 = 362 rupees"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A rectangle has length 11 cm and perimeter 36 cm. Form an equation for width w in centimetres, solve and check.",
+      "solution": "2(w + 11) = 36. Divide by 2 to get w + 11 = 18. w = 7 cm. 2 × (7 + 11) = 36 cm.",
+      "rubric": [
+        "2(w + 11) = 36",
+        "Divide by 2 to get w + 11 = 18",
+        "w = 7 cm",
+        "2 × (7 + 11) = 36 cm"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A pupil solves 5(x + 2) = 35 by first subtracting 2 from the right and then dividing by 5. Explain the error, solve correctly and verify.",
+      "solution": "The factor 5 multiplies the entire bracket. Divide both sides by 5 to get x + 2 = 7. Subtract 2 to get x = 5. 5 × (5 + 2) = 35.",
+      "rubric": [
+        "The factor 5 multiplies the entire bracket",
+        "Divide both sides by 5 to get x + 2 = 7",
+        "Subtract 2 to get x = 5",
+        "5 × (5 + 2) = 35"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Solve x + 7 = 16.",
+      "solution": "Subtract 7 from both sides. x = 9.",
+      "rubric": [
+        "Subtract 7 from both sides",
+        "x = 9"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Solve 7x = 63.",
+      "solution": "Divide both sides by 7. x = 9.",
+      "rubric": [
+        "Divide both sides by 7",
+        "x = 9"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Is x = 7 a solution of 2x − 1 = 15? Justify.",
+      "solution": "The left side becomes 13. It differs from 15, so no.",
+      "rubric": [
+        "The left side becomes 13",
+        "It differs from 15, so no"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Solve x/7 + 2 = 11. Check.",
+      "solution": "Subtract 2 to obtain x/7 = 9. Multiply by 7 to get x = 63. 63/7 + 2 = 11.",
+      "rubric": [
+        "Subtract 2 to obtain x/7 = 9",
+        "Multiply by 7 to get x = 63",
+        "63/7 + 2 = 11"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A number decreased by 7 gives 14. Write an equation, solve and verify.",
+      "solution": "x − 7 = 14. x = 21. 21 − 7 = 14.",
+      "rubric": [
+        "x − 7 = 14",
+        "x = 21",
+        "21 − 7 = 14"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Solve 7x − 4 = 59. Show the reverse operations and check.",
+      "solution": "Add 4 to get 7x = 63. Divide to get x = 9. 7 × 9 − 4 = 59.",
+      "rubric": [
+        "Add 4 to get 7x = 63",
+        "Divide to get x = 9",
+        "7 × 9 − 4 = 59"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "7 equal tickets and a ₹12 fee cost ₹642. Define a variable, write an equation, solve and check.",
+      "solution": "Let x be one ticket price in rupees. 7x + 12 = 642. 7x = 630, so x = 90. 7 × 90 + 12 = 642 rupees.",
+      "rubric": [
+        "Let x be one ticket price in rupees",
+        "7x + 12 = 642",
+        "7x = 630, so x = 90",
+        "7 × 90 + 12 = 642 rupees"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A rectangle has length 13 cm and perimeter 44 cm. Form an equation for width w in centimetres, solve and check.",
+      "solution": "2(w + 13) = 44. Divide by 2 to get w + 13 = 22. w = 9 cm. 2 × (9 + 13) = 44 cm.",
+      "rubric": [
+        "2(w + 13) = 44",
+        "Divide by 2 to get w + 13 = 22",
+        "w = 9 cm",
+        "2 × (9 + 13) = 44 cm"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A pupil solves 7(x + 2) = 63 by first subtracting 2 from the right and then dividing by 7. Explain the error, solve correctly and verify.",
+      "solution": "The factor 7 multiplies the entire bracket. Divide both sides by 7 to get x + 2 = 9. Subtract 2 to get x = 7. 7 × (7 + 2) = 63.",
+      "rubric": [
+        "The factor 7 multiplies the entire bracket",
+        "Divide both sides by 7 to get x + 2 = 9",
+        "Subtract 2 to get x = 7",
+        "7 × (7 + 2) = 63"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Solve x − 9 = 0. Explain your step.",
+      "solution": "Add 9 to both sides. x = 9.",
+      "rubric": [
+        "Add 9 to both sides",
+        "x = 9"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Solve 20 − x = 6 and verify.",
+      "solution": "Add x to obtain 20 = 6 + x. Subtract 6 to get x = 14. 20 − 14 = 6.",
+      "rubric": [
+        "Add x to obtain 20 = 6 + x",
+        "Subtract 6 to get x = 14",
+        "20 − 14 = 6"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Two consecutive whole numbers total 41. Form an equation, find both numbers and verify.",
+      "solution": "Let the smaller be n, giving n + (n + 1) = 41. 2n = 40. The numbers are 20 and 21. 20 + 21 = 41 and they differ by 1.",
+      "rubric": [
+        "Let the smaller be n, giving n + (n + 1) = 41",
+        "2n = 40",
+        "The numbers are 20 and 21",
+        "20 + 21 = 41 and they differ by 1"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 2,
+    "edition": "October 2025 first edition",
+    "chapter": 7,
+    "title": "Finding the Unknown",
+    "pages": "164–190",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp207.pdf"
+  }
+}

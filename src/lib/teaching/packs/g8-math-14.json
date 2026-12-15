@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Choose a perpendicular height and use decomposition to find the area of a quadrilateral.",
+    "revision": [
+      "Area counts square units. Perimeter measures the boundary.",
+      "A triangle has half the area of a parallelogram with the same base and height.",
+      "For a trapezium multiply the average parallel side length by the perpendicular separation.",
+      "The area of a rhombus is half the product of its diagonals."
+    ],
+    "misconception": "A sloping side usually differs from the perpendicular height. Mark the right angle before multiplying.",
+    "activity": "Draw two identical trapezia on paper. Rotate one by half a turn and fit the sloping sides together. Label the combined base and unchanged height. Explain the factor of one half.",
+    "example": "A trapezium has parallel sides 6 cm and 10 cm, separated by 4 cm. Find its area.",
+    "steps": [
+      "Two copies form a parallelogram with base 6 + 10 = 16 cm.",
+      "The area of both copies together is 16 × 4 = 64 cm².",
+      "One trapezium has area 32 cm²."
+    ],
+    "exit": "Find the height of a triangle of area 42 cm² on a base of 12 cm.",
+    "answer": "Twice the area is 84 cm², so the height is 84 ÷ 12 = 7 cm."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Find the area of a triangle with base 14 cm and height 5 cm.",
+      "solution": "14 × 5 ÷ 2. 35 cm².",
+      "rubric": [
+        "14 × 5 ÷ 2",
+        "35 cm²"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "A parallelogram has base 12 m and height 4 m. Find its area.",
+      "solution": "12 × 4. 48 m².",
+      "rubric": [
+        "12 × 4",
+        "48 m²"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "A rhombus has diagonals 10 and 16 cm. Find area.",
+      "solution": "10 × 16 ÷ 2. 80 cm².",
+      "rubric": [
+        "10 × 16 ÷ 2",
+        "80 cm²"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Convert 3 m² into cm².",
+      "solution": "Each m² contains 100 × 100 cm². 30,000 cm².",
+      "rubric": [
+        "Each m² contains 100 × 100 cm²",
+        "30,000 cm²"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A square has area 144 m². Find its perimeter.",
+      "solution": "Side is 12 m. Perimeter is 48 m.",
+      "rubric": [
+        "Side is 12 m",
+        "Perimeter is 48 m"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "What is the area of a trapezium with bases 7 and 13 cm and height 6 cm?",
+      "solution": "Average base is 10 cm. Area is 60 cm².",
+      "rubric": [
+        "Average base is 10 cm",
+        "Area is 60 cm²"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "A triangle’s base doubles while height stays fixed. What happens to area?",
+      "solution": "Area equals half base times height. It doubles.",
+      "rubric": [
+        "Area equals half base times height",
+        "It doubles"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "A rectangle has area 72 cm² and width 8 cm. Find length.",
+      "solution": "Length is area divided by width. 9 cm.",
+      "rubric": [
+        "Length is area divided by width",
+        "9 cm"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Two triangles share a base and have equal perpendicular heights. Compare their areas.",
+      "solution": "Both use the same base times height. Their areas are equal.",
+      "rubric": [
+        "Both use the same base times height",
+        "Their areas are equal"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "How many square metres are in 1 km²?",
+      "solution": "Each side of the unit square is 1,000 m. 1,000 × 1,000 = 1,000,000 m².",
+      "rubric": [
+        "Each side of the unit square is 1,000 m",
+        "1,000 × 1,000 = 1,000,000 m²"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A triangle has area 60 cm² and height 8 cm. Find the base and verify.",
+      "solution": "Double the area to get 120 cm². 120 ÷ 8 = 15 cm. 15 × 8 ÷ 2 = 60 cm².",
+      "rubric": [
+        "Double the area to get 120 cm²",
+        "120 ÷ 8 = 15 cm",
+        "15 × 8 ÷ 2 = 60 cm²"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A trapezium has area 54 m² and bases 6 m and 12 m. Find its height.",
+      "solution": "The bases total 18 m. Average base is 9 m. Height is 54 ÷ 9 = 6 m.",
+      "rubric": [
+        "The bases total 18 m",
+        "Average base is 9 m",
+        "Height is 54 ÷ 9 = 6 m"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Explain why a parallelogram of base 9 cm and height 5 cm has area 45 cm² by using a diagonal.",
+      "solution": "A diagonal makes two triangles. Each has area 9 × 5 ÷ 2 = 22.5 cm². Together they cover 45 cm².",
+      "rubric": [
+        "A diagonal makes two triangles",
+        "Each has area 9 × 5 ÷ 2 = 22.5 cm²",
+        "Together they cover 45 cm²"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Find the second diagonal of a rhombus with area 84 cm² and one diagonal 12 cm.",
+      "solution": "Twice the area is 168 cm². Divide by 12 to get 14 cm. Check 12 × 14 ÷ 2 = 84 cm².",
+      "rubric": [
+        "Twice the area is 168 cm²",
+        "Divide by 12 to get 14 cm",
+        "Check 12 × 14 ÷ 2 = 84 cm²"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A rectangle 8 cm by 6 cm loses a 3 cm by 2 cm corner. Find the remaining area.",
+      "solution": "Original area is 48 cm². Removed area is 6 cm². 42 cm² remain.",
+      "rubric": [
+        "Original area is 48 cm²",
+        "Removed area is 6 cm²",
+        "42 cm² remain"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "How many square tiles of side 25 cm exactly cover a floor 3 m by 2 m in straight rows?",
+      "solution": "Lengths are 300 and 200 cm. 12 tiles fit by 8 tiles. 96 tiles cover the floor.",
+      "rubric": [
+        "Lengths are 300 and 200 cm",
+        "12 tiles fit by 8 tiles",
+        "96 tiles cover the floor"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "An obtuse triangle has base 9 cm and perpendicular height 4 cm outside it. Does the formula still work? Find the area.",
+      "solution": "Yes, use the perpendicular distance to the extended base line. 9 × 4 ÷ 2. 18 cm².",
+      "rubric": [
+        "Yes, use the perpendicular distance to the extended base line",
+        "9 × 4 ÷ 2",
+        "18 cm²"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Compare areas of a square of side 6 cm and a rectangle of sides 4 and 9 cm. Do their perimeters match?",
+      "solution": "Each has area 36 cm². Square perimeter is 24 cm. Rectangle perimeter is 26 cm, so no.",
+      "rubric": [
+        "Each has area 36 cm²",
+        "Square perimeter is 24 cm",
+        "Rectangle perimeter is 26 cm, so no"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A triangle has base 1.2 m and height 50 cm. Give its area in m².",
+      "solution": "50 cm = 0.5 m. Multiply 1.2 by 0.5 to get 0.6. Half gives 0.3 m².",
+      "rubric": [
+        "50 cm = 0.5 m",
+        "Multiply 1.2 by 0.5 to get 0.6",
+        "Half gives 0.3 m²"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A field of area 250 m² costs ₹16 per m² to plant. A path takes 25 m². Find the planting cost.",
+      "solution": "Plantable area is 225 m². Multiply by ₹16 per m². The cost is ₹3,600.",
+      "rubric": [
+        "Plantable area is 225 m²",
+        "Multiply by ₹16 per m²",
+        "The cost is ₹3,600"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A convex quadrilateral has diagonal 12 m. The other vertices have perpendicular distances 3 m and 7 m to it. Find the area and explain the method.",
+      "solution": "The diagonal splits the figure into triangles. One area is 12 × 3 ÷ 2 = 18 m². The other is 12 × 7 ÷ 2 = 42 m². Total area is 60 m².",
+      "rubric": [
+        "The diagonal splits the figure into triangles",
+        "One area is 12 × 3 ÷ 2 = 18 m²",
+        "The other is 12 × 7 ÷ 2 = 42 m²",
+        "Total area is 60 m²"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A trapezium has height 8 cm and area 100 cm². One base is 11 cm. Find the other and check.",
+      "solution": "Twice area is 200 cm². Sum of bases is 200 ÷ 8 = 25 cm. The other base is 14 cm. Half of 25 × 8 is 100 cm².",
+      "rubric": [
+        "Twice area is 200 cm²",
+        "Sum of bases is 200 ÷ 8 = 25 cm",
+        "The other base is 14 cm",
+        "Half of 25 × 8 is 100 cm²"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A path 1 m wide runs inside all four edges of a 20 m by 14 m garden. Find the path area and paving cost at ₹50 per m².",
+      "solution": "Outer area is 280 m². Inside rectangle is 18 by 12 with area 216 m². Path area is 64 m². Cost is ₹3,200.",
+      "rubric": [
+        "Outer area is 280 m²",
+        "Inside rectangle is 18 by 12 with area 216 m²",
+        "Path area is 64 m²",
+        "Cost is ₹3,200"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Explain the rhombus diagonal formula using its four smaller triangles. Test diagonals 8 and 18 cm.",
+      "solution": "Diagonals bisect each other at right angles. Each triangle has legs d₁/2 and d₂/2. Four times d₁d₂/8 gives d₁d₂/2. 8 × 18 ÷ 2 = 72 cm².",
+      "rubric": [
+        "Diagonals bisect each other at right angles",
+        "Each triangle has legs d₁/2 and d₂/2",
+        "Four times d₁d₂/8 gives d₁d₂/2",
+        "8 × 18 ÷ 2 = 72 cm²"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A rectangle has length 15 m and width 8 m. Increase its length by 20% and decrease its width by 25%. Compare areas.",
+      "solution": "Original area is 120 m². New dimensions are 18 m and 6 m. New area is 108 m². Area falls by 12 m², or 10%.",
+      "rubric": [
+        "Original area is 120 m²",
+        "New dimensions are 18 m and 6 m",
+        "New area is 108 m²",
+        "Area falls by 12 m², or 10%"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A wall is a rectangle 10 m wide and 4 m tall topped by a triangle of the same width and height 3 m. Remove a 2 m by 1 m doorway. Find paintable area.",
+      "solution": "Rectangle area is 40 m². Triangle area is 15 m². Door area is 2 m². Paintable area is 53 m².",
+      "rubric": [
+        "Rectangle area is 40 m²",
+        "Triangle area is 15 m²",
+        "Door area is 2 m²",
+        "Paintable area is 53 m²"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A trapezium has bases 10 and 18 cm and height 5 cm. Derive its area by splitting it along a diagonal.",
+      "solution": "The diagonal forms two triangles with bases 10 and 18. Each has perpendicular height 5 cm. The areas are 25 and 45 cm². The total is 70 cm².",
+      "rubric": [
+        "The diagonal forms two triangles with bases 10 and 18",
+        "Each has perpendicular height 5 cm",
+        "The areas are 25 and 45 cm²",
+        "The total is 70 cm²"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "An 8 m by 5 m rectangle and a parallelogram with base 10 m have equal areas. Find the parallelogram height. Can its sloping side be 3 m? Explain.",
+      "solution": "Rectangle area is 40 m². Height is 40 ÷ 10 = 4 m. A side joining parallel lines cannot be shorter than their perpendicular distance. A 3 m side is impossible.",
+      "rubric": [
+        "Rectangle area is 40 m²",
+        "Height is 40 ÷ 10 = 4 m",
+        "A side joining parallel lines cannot be shorter than their perpendicular distance",
+        "A 3 m side is impossible"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A field measures 0.03 km². A rectangular pond is 80 m by 50 m. Find the remaining area in m² and km².",
+      "solution": "Field area is 30,000 m². Pond area is 4,000 m². Remaining area is 26,000 m². This is 0.026 km².",
+      "rubric": [
+        "Field area is 30,000 m²",
+        "Pond area is 4,000 m²",
+        "Remaining area is 26,000 m²",
+        "This is 0.026 km²"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A rectangle has perimeter 24 cm and positive whole-centimetre sides. Find the largest possible area and justify by comparing all cases.",
+      "solution": "Adjacent sides sum to 12. Pairs up to reversal are 1 and 11, 2 and 10, 3 and 9, 4 and 8, 5 and 7, 6 and 6. Areas are 11, 20, 27, 32, 35 and 36 cm². The maximum is 36 cm² for a square.",
+      "rubric": [
+        "Adjacent sides sum to 12",
+        "Pairs up to reversal are 1 and 11, 2 and 10, 3 and 9, 4 and 8, 5 and 7, 6 and 6",
+        "Areas are 11, 20, 27, 32, 35 and 36 cm²",
+        "The maximum is 36 cm² for a square"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 8",
+    "part": 2,
+    "edition": "December 2025 first edition",
+    "chapter": 7,
+    "title": "Area",
+    "pages": "148–171",
+    "url": "https://ncert.nic.in/textbook/pdf/hegp207.pdf"
+  }
+}

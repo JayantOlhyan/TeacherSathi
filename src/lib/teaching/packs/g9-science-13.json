@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Exploration",
+    "edition": "NCERT First Edition, April 2026",
+    "title": "Earth as a System: Energy, Matter, and Life",
+    "url": "https://ncert.nic.in/textbook/pdf/iesc113.pdf",
+    "pages": "252–270"
+  },
+  "lesson": {
+    "objective": "Trace energy transfers and matter cycles across Earth’s spheres and predict effects of changing a single process.",
+    "revision": [
+      "Sunlight is distributed unevenly because of Earth’s curvature and axial tilt.",
+      "Unequal heating helps drive atmospheric and ocean circulation.",
+      "Carbon, oxygen, nitrogen and water move among living organisms, air, water and land.",
+      "Energy passes through Earth’s systems and is ultimately radiated away, while matter is recycled."
+    ],
+    "misconception": "A cycle diagram does not imply equal flow rates at every moment. A reservoir grows when inflows exceed outflows.",
+    "activity": "Build a carbon budget from cards showing 12 units taken up by plants, 8 returned by respiration and 6 released from fuel. Draw arrows between reservoirs and identify any net change.",
+    "example": "If photosynthesis removes 12 units of atmospheric carbon and respiration plus combustion return 14, what happens?",
+    "steps": [
+      "Treat atmospheric carbon as the quantity being tracked.",
+      "Inputs total 14 and outputs total 12.",
+      "The atmospheric store gains 2 units if other exchanges balance."
+    ],
+    "exit": "How could carbon keep cycling while its amount in air rises?",
+    "answer": "Carbon moves continuously, but releases into the air can exceed removals over the same period."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Name two components of the geosphere.",
+      "solution": "Rocks are included. Soil is included.",
+      "rubric": [
+        "Rocks are included.",
+        "Soil is included."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "What is the cryosphere? Give an example.",
+      "solution": "It includes frozen water on Earth. Glaciers are an example.",
+      "rubric": [
+        "It includes frozen water on Earth.",
+        "Glaciers are an example."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "What supplies most energy driving weather and how does it reach Earth?",
+      "solution": "The Sun supplies it. It travels as electromagnetic radiation.",
+      "rubric": [
+        "The Sun supplies it.",
+        "It travels as electromagnetic radiation."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Why do oblique rays heat a surface less per unit area?",
+      "solution": "The same beam covers more surface. Energy per unit area decreases.",
+      "rubric": [
+        "The same beam covers more surface.",
+        "Energy per unit area decreases."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Name two processes returning carbon dioxide to air.",
+      "solution": "Respiration returns it. Combustion returns it.",
+      "rubric": [
+        "Respiration returns it.",
+        "Combustion returns it."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Which process takes up carbon dioxide and what does it form?",
+      "solution": "Photosynthesis takes it up. Carbon enters organic matter.",
+      "rubric": [
+        "Photosynthesis takes it up.",
+        "Carbon enters organic matter."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Define transpiration in the water cycle.",
+      "solution": "Plants lose water vapour. Much leaves through stomata.",
+      "rubric": [
+        "Plants lose water vapour.",
+        "Much leaves through stomata."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Why are nitrogen compounds essential to organisms?",
+      "solution": "They supply nitrogen for proteins. Nitrogen is also needed in nucleic acids.",
+      "rubric": [
+        "They supply nitrogen for proteins.",
+        "Nitrogen is also needed in nucleic acids."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Give two processes using atmospheric oxygen.",
+      "solution": "Aerobic respiration uses oxygen. Combustion can use oxygen.",
+      "rubric": [
+        "Aerobic respiration uses oxygen.",
+        "Combustion can use oxygen."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Name two ways ocean water transports energy.",
+      "solution": "Warm currents carry heat towards cooler regions. Cold currents redistribute cooler water towards warmer regions.",
+      "rubric": [
+        "Warm currents carry heat towards cooler regions.",
+        "Cold currents redistribute cooler water towards warmer regions."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Explain why the Equator generally receives more energy per surface area than polar regions.",
+      "solution": "Earth’s surface is curved. Sunlight typically strikes low latitudes more directly. At high latitudes it spreads over larger areas.",
+      "rubric": [
+        "Earth’s surface is curved.",
+        "Sunlight typically strikes low latitudes more directly.",
+        "At high latitudes it spreads over larger areas."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "How can uneven heating generate wind?",
+      "solution": "Warmer air expands and rises. This contributes to horizontal pressure differences. Air accelerates in response to those differences.",
+      "rubric": [
+        "Warmer air expands and rises.",
+        "This contributes to horizontal pressure differences.",
+        "Air accelerates in response to those differences."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Trace carbon from air to an animal.",
+      "solution": "Plants absorb carbon dioxide. Photosynthesis incorporates carbon into food. An animal obtains that carbon by feeding.",
+      "rubric": [
+        "Plants absorb carbon dioxide.",
+        "Photosynthesis incorporates carbon into food.",
+        "An animal obtains that carbon by feeding."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "How does nitrogen fixation connect the atmosphere and biosphere?",
+      "solution": "Air contains abundant nitrogen gas. Most plants cannot directly use that gas. Fixation converts it into compounds that enter food webs.",
+      "rubric": [
+        "Air contains abundant nitrogen gas.",
+        "Most plants cannot directly use that gas.",
+        "Fixation converts it into compounds that enter food webs."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Explain the role of decomposers in matter cycles.",
+      "solution": "They process dead organic material. Nutrients return to soil or water. Respiration also returns carbon dioxide.",
+      "rubric": [
+        "They process dead organic material.",
+        "Nutrients return to soil or water.",
+        "Respiration also returns carbon dioxide."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "How can vegetation affect rainfall pathways?",
+      "solution": "Roots and litter can encourage infiltration. Plants absorb soil water. Transpiration returns water to air.",
+      "rubric": [
+        "Roots and litter can encourage infiltration.",
+        "Plants absorb soil water.",
+        "Transpiration returns water to air."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Why can coastal areas experience milder temperature changes?",
+      "solution": "Water heats and cools more slowly than land under comparable conditions. It absorbs energy during warmer periods. It can release stored heat during cooler periods.",
+      "rubric": [
+        "Water heats and cools more slowly than land under comparable conditions.",
+        "It absorbs energy during warmer periods.",
+        "It can release stored heat during cooler periods."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Connect melting land ice with three Earth spheres.",
+      "solution": "Ice belongs to the cryosphere. Meltwater enters the hydrosphere. Changing water availability affects the biosphere.",
+      "rubric": [
+        "Ice belongs to the cryosphere.",
+        "Meltwater enters the hydrosphere.",
+        "Changing water availability affects the biosphere."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "How does axial tilt influence seasons?",
+      "solution": "The axis stays nearly parallel to itself through an orbit. Solar angle changes by season. Daylight duration changes as well.",
+      "rubric": [
+        "The axis stays nearly parallel to itself through an orbit.",
+        "Solar angle changes by season.",
+        "Daylight duration changes as well."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Why does burning fossil fuel change the active carbon cycle?",
+      "solution": "Fossil fuels store carbon over geological time. Combustion transfers that carbon to air rapidly. Natural uptake may not match the added input.",
+      "rubric": [
+        "Fossil fuels store carbon over geological time.",
+        "Combustion transfers that carbon to air rapidly.",
+        "Natural uptake may not match the added input."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Trace a water molecule through atmosphere, geosphere, biosphere and atmosphere again.",
+      "solution": "It falls as precipitation. It infiltrates soil. A plant root absorbs it. Transpiration returns it as vapour.",
+      "rubric": [
+        "It falls as precipitation.",
+        "It infiltrates soil.",
+        "A plant root absorbs it.",
+        "Transpiration returns it as vapour."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A forest absorbs 90 units of carbon and releases 70 through respiration and 30 through fire. Find the net change ignoring other exchanges.",
+      "solution": "Inputs are 90 units. Outputs total 100. The forest loses 10 units. The atmosphere gains those 10 units in this model.",
+      "rubric": [
+        "Inputs are 90 units.",
+        "Outputs total 100.",
+        "The forest loses 10 units.",
+        "The atmosphere gains those 10 units in this model."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Compare energy flow and carbon cycling within a food web.",
+      "solution": "Light energy enters through producers. Energy spreads as heat during life processes. Carbon atoms pass through feeding. Respiration and decomposition allow carbon to re-enter other reservoirs.",
+      "rubric": [
+        "Light energy enters through producers.",
+        "Energy spreads as heat during life processes.",
+        "Carbon atoms pass through feeding.",
+        "Respiration and decomposition allow carbon to re-enter other reservoirs."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "How can forest clearance affect both water and carbon cycles?",
+      "solution": "Less canopy can reduce transpiration. More exposed soil can increase runoff. Lost vegetation reduces carbon uptake. Decay or burning of removed biomass can release carbon.",
+      "rubric": [
+        "Less canopy can reduce transpiration.",
+        "More exposed soil can increase runoff.",
+        "Lost vegetation reduces carbon uptake.",
+        "Decay or burning of removed biomass can release carbon."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Explain the ice–albedo feedback in a warming polar region.",
+      "solution": "Warming melts reflective ice. Darker surfaces become exposed. More incoming sunlight is absorbed. Additional warming can promote further melting.",
+      "rubric": [
+        "Warming melts reflective ice.",
+        "Darker surfaces become exposed.",
+        "More incoming sunlight is absorbed.",
+        "Additional warming can promote further melting."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Why can adding too much nitrogen fertiliser affect a lake far from a farm?",
+      "solution": "Runoff can carry nitrogen compounds. Extra nutrients can stimulate algal growth. Dead organic matter decomposes. Decomposition may lower dissolved oxygen.",
+      "rubric": [
+        "Runoff can carry nitrogen compounds.",
+        "Extra nutrients can stimulate algal growth.",
+        "Dead organic matter decomposes.",
+        "Decomposition may lower dissolved oxygen."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Trace nitrogen from air to plant protein and back towards atmospheric nitrogen.",
+      "solution": "Fixation converts nitrogen gas into usable compounds. Plants take up nitrogen compounds and build proteins. Decomposition returns nitrogen compounds to soil. Denitrification can return nitrogen gas to air.",
+      "rubric": [
+        "Fixation converts nitrogen gas into usable compounds.",
+        "Plants take up nitrogen compounds and build proteins.",
+        "Decomposition returns nitrogen compounds to soil.",
+        "Denitrification can return nitrogen gas to air."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A beam delivers 600 J over 2 m² at one angle and 6 m² at another. Compare energy received per unit area.",
+      "solution": "The first exposure provides 300 J/m². The second gives 100 J/m². The first is three times as concentrated. Sun angle can therefore affect heating even with equal total energy.",
+      "rubric": [
+        "The first exposure provides 300 J/m².",
+        "The second gives 100 J/m².",
+        "The first is three times as concentrated.",
+        "Sun angle can therefore affect heating even with equal total energy."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A lake receives 80 units of rain and 30 of inflow, losing 60 by evaporation and 40 by outflow. Interpret the budget.",
+      "solution": "Inputs total 110 units. Outputs total 100 units. Storage rises by 10 units. This assumes all other gains and losses balance.",
+      "rubric": [
+        "Inputs total 110 units.",
+        "Outputs total 100 units.",
+        "Storage rises by 10 units.",
+        "This assumes all other gains and losses balance."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Why might two places at the same latitude have different climates? Give two processes and mechanisms.",
+      "solution": "Ocean currents transport heat. A warm current can moderate nearby winter temperatures. Land and water store heat differently. An inland site may experience larger temperature swings.",
+      "rubric": [
+        "Ocean currents transport heat.",
+        "A warm current can moderate nearby winter temperatures.",
+        "Land and water store heat differently.",
+        "An inland site may experience larger temperature swings."
+      ]
+    }
+  ]
+}

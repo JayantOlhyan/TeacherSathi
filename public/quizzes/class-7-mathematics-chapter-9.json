@@ -1,8 +1,17 @@
 {
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 2,
+    "edition": "October 2025 first edition",
+    "chapter": 1,
+    "title": "Geometric Twins",
+    "pages": "1–23",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp201.pdf"
+  },
   "questions": [
     {
       "id": "241",
-      "question": "Two figures with exactly the same shape and size are:",
+      "question": "Which term specifically means equal in both shape and size?",
       "options": [
         {
           "id": "A",
@@ -23,7 +32,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Congruence means one figure can fit exactly over another after a slide, turn or flip."
     },
     {
       "id": "242",
@@ -48,7 +57,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The symbol ≅ between two triangle names says their matching sides and angles are equal."
     },
     {
       "id": "243",
@@ -73,7 +82,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Equal-length segments can be moved and turned so both pairs of endpoints coincide."
     },
     {
       "id": "244",
@@ -98,7 +107,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Align the centres of circles with equal radii and their boundaries coincide."
     },
     {
       "id": "245",
@@ -123,7 +132,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The order pairs A with X and B with Y. Joining those matching endpoints gives XY."
     },
     {
       "id": "246",
@@ -148,7 +157,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "All three pairs of corresponding sides must have equal lengths for this rule."
     },
     {
       "id": "247",
@@ -173,7 +182,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The angle between the two known sides fixes how far apart their free ends are."
     },
     {
       "id": "248",
@@ -198,11 +207,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "RHS uses a right angle, the hypotenuse and one other side in each triangle."
     },
     {
       "id": "249",
-      "question": "If two squares share the same side length, they are:",
+      "question": "What does equal side length guarantee about the size and shape of two squares?",
       "options": [
         {
           "id": "A",
@@ -210,20 +219,20 @@
         },
         {
           "id": "B",
-          "text": "Just similar"
+          "text": "Same shape but different sizes"
         },
         {
           "id": "C",
-          "text": "Unequal"
+          "text": "Different shapes"
         },
         {
           "id": "D",
-          "text": "Rectangles"
+          "text": "Different areas"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Every angle of a square is 90°. Equal side lengths therefore give matching shapes and sizes."
     },
     {
       "id": "250",
@@ -248,7 +257,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Once triangles are proved congruent, pairs of matching sides and angles are equal."
     },
     {
       "id": "251",
@@ -273,7 +282,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The two S letters stand for the two sides and A stands for the angle between them."
     },
     {
       "id": "252",
@@ -298,7 +307,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "R and N are both third in the ordered triangle names, so their angles match."
     },
     {
       "id": "253",
@@ -323,7 +332,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "DE and EF meet at E, so the angle between them is ∠DEF."
     },
     {
       "id": "254",
@@ -348,7 +357,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "D",
-      "explanation": "The correct answer is D."
+      "explanation": "A triangle and a larger copy have the same angles. AAA therefore cannot guarantee equal size."
     },
     {
       "id": "255",
@@ -373,7 +382,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The hypotenuse is the side opposite the right angle and is the longest side."
     },
     {
       "id": "256",
@@ -398,7 +407,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The side between B and C is BC. The side between their partners E and F is EF."
     },
     {
       "id": "257",
@@ -423,7 +432,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Each side is one third of the common perimeter. All three sides therefore match by SSS."
     },
     {
       "id": "258",
@@ -448,11 +457,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A 2 × 6 rectangle and a 3 × 4 rectangle both have area 12 square units but different side lengths."
     },
     {
       "id": "259",
-      "question": "Is SSA a valid congruence rule?",
+      "question": "Does SSA always guarantee congruence for arbitrary triangles?",
       "options": [
         {
           "id": "A",
@@ -473,7 +482,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "When the angle is outside the two given sides, more than one triangle can sometimes fit the data."
     },
     {
       "id": "260",
@@ -498,7 +507,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A matches P and B matches Q, so the corresponding side PQ has length 5 cm."
     },
     {
       "id": "261",
@@ -523,7 +532,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The sides around A are AB and AC. Around D they are DF and DE. The missing pair is AC and DE."
     },
     {
       "id": "262",
@@ -548,7 +557,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Each triangle has two radii of the same circle. The equal chords give the third matching pair."
     },
     {
       "id": "263",
@@ -573,7 +582,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Equilateral triangles of side 2 cm and 5 cm both have three 60° angles but different sizes."
     },
     {
       "id": "264",
@@ -598,11 +607,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The right angles, equal hypotenuses and one matching pair of legs supply all three RHS conditions."
     },
     {
       "id": "265",
-      "question": "Isosceles ∆ABC (AB=AC). Altitude AD. ∆ABD ≅ ∆ACD by:",
+      "question": "In triangle ABC, AB = AC and AD is both an altitude and a median to BC. Which rules prove triangle ABD congruent to triangle ACD?",
       "options": [
         {
           "id": "A",
@@ -623,7 +632,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "D",
-      "explanation": "The correct answer is D."
+      "explanation": "AD is shared and AB = AC. If D is also the midpoint, BD = CD and both angles at D are right angles. RHS, SSS and SAS all apply."
     },
     {
       "id": "266",
@@ -648,11 +657,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Overlap describes position. Two identical triangles can overlap after one is rotated about its centre."
     },
     {
       "id": "267",
-      "question": "If ∆ABC ≅ ∆BCA, the triangle is:",
+      "question": "If ∆ABC ≅ ∆BCA, which most specific name describes its sides?",
       "options": [
         {
           "id": "A",
@@ -673,7 +682,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "D",
-      "explanation": "The correct answer is D."
+      "explanation": "The stated order gives AB = BC, BC = CA and CA = AB, making all three sides equal."
     },
     {
       "id": "268",
@@ -698,7 +707,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "D",
-      "explanation": "The correct answer is D."
+      "explanation": "Opposite sides match, AC is common and angles B and D are right angles. These facts allow SSS, SAS or RHS."
     },
     {
       "id": "269",
@@ -723,11 +732,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "AB and BC share B. Their partners QR and PR share R, so B matches R. Then A matches Q and C matches P."
     },
     {
       "id": "270",
-      "question": "Longer diagonal splits a kite into two triangles. Congruence rule if only sides known:",
+      "question": "A kite is divided along its line of symmetry. Which rule proves the halves congruent using side lengths alone?",
       "options": [
         {
           "id": "A",
@@ -748,7 +757,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The symmetry diagonal is shared and the two pairs of adjacent equal sides supply two more matching pairs."
     }
   ]
 }

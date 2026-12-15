@@ -1,4 +1,13 @@
 {
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 2,
+    "edition": "October 2025 first edition",
+    "chapter": 6,
+    "title": "Constructions and Tilings",
+    "pages": "136–163",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp206.pdf"
+  },
   "questions": [
     {
       "id": "391",
@@ -23,7 +32,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "One compass leg stays at the centre and the other traces points at a fixed distance."
     },
     {
       "id": "392",
@@ -48,7 +57,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A protractor has a scale in degrees. Align its centre with the vertex and zero line with one arm."
     },
     {
       "id": "393",
@@ -73,11 +82,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Each tile fits beside others so their interiors never overlap and the whole region is covered."
     },
     {
       "id": "394",
-      "question": "Which regular polygon can form a pure tiling (tessellation) on its own?",
+      "question": "Which of these regular polygons can tile the plane using only identical copies?",
       "options": [
         {
           "id": "A",
@@ -98,7 +107,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Three regular hexagons meet with angles of 120° each, making one full turn."
     },
     {
       "id": "395",
@@ -123,7 +132,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The bisecting ray starts at the vertex and makes equal angles with the two arms."
     },
     {
       "id": "396",
@@ -148,7 +157,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "This line both halves the segment and crosses it at 90°. Both conditions matter."
     },
     {
       "id": "397",
@@ -173,7 +182,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A full turn around an interior point is 360°. A smaller total leaves a gap."
     },
     {
       "id": "398",
@@ -198,7 +207,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Each angle is 60°, so six corners fill 360°. Rows of upright and inverted triangles fit together."
     },
     {
       "id": "399",
@@ -223,11 +232,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "With the base drawn, a compass transfers the two remaining side lengths as arcs whose intersection locates the third vertex."
     },
     {
       "id": "400",
-      "question": "Any 4-sided polygon that tiles a plane without gaps:",
+      "question": "Which quadrilaterals can tile a plane using identical copies?",
       "options": [
         {
           "id": "A",
@@ -248,7 +257,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Four angles of a quadrilateral add to 360°. Rotated copies can fit together with these four angles meeting."
     },
     {
       "id": "401",
@@ -273,7 +282,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Bisection gives two equal parts, each 60° ÷ 2 = 30°."
     },
     {
       "id": "402",
@@ -298,7 +307,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A right angle measures 90°. Dividing it into two equal angles gives 45° each."
     },
     {
       "id": "403",
@@ -323,7 +332,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Three 108° angles leave a 36° gap, while four exceed one full turn."
     },
     {
       "id": "404",
@@ -348,7 +357,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The corner of each equilateral triangle measures 60°. A full turn needs 360 ÷ 60 = 6 triangles."
     },
     {
       "id": "405",
@@ -373,7 +382,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Each regular hexagon contributes 120°. Three such angles make exactly 360°."
     },
     {
       "id": "406",
@@ -398,7 +407,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Each chord equal to the radius forms an equilateral triangle with two radii and gives 60° at the centre. Two steps give 120°."
     },
     {
       "id": "407",
@@ -423,7 +432,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The separation is 120° − 60° = 60°. Halfway is 30° beyond 60°, giving 90°."
     },
     {
       "id": "408",
@@ -448,7 +457,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The included angle fixes how the two sides open out. Joining their free ends completes the triangle."
     },
     {
       "id": "409",
@@ -473,7 +482,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Two 135° corners total 270°. A square supplies exactly the 90° remaining around the point."
     },
     {
       "id": "410",
@@ -498,82 +507,82 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The midpoint of the 30° gap is 15° above 60°, so the resulting ray makes 75°."
     },
     {
       "id": "411",
-      "question": "Constructing right triangle with hypotenuse 10cm and one leg 6cm. Other leg is:",
+      "question": "To construct the perpendicular bisector of a 10 cm segment, which equal compass radius gives two intersections?",
       "options": [
         {
           "id": "A",
-          "text": "8 cm"
+          "text": "6 cm"
         },
         {
           "id": "B",
-          "text": "7 cm"
-        },
-        {
-          "id": "C",
           "text": "5 cm"
         },
         {
+          "id": "C",
+          "text": "4 cm"
+        },
+        {
           "id": "D",
-          "text": "9 cm"
+          "text": "3 cm"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The midpoint is 5 cm from either end. A radius longer than 5 cm lets the two arcs intersect on both sides."
     },
     {
       "id": "412",
-      "question": "If perpendicular bisectors of all three sides of triangle intersect, point is:",
+      "question": "P lies on the perpendicular bisector of AB. If PA = 7 cm, what is PB?",
       "options": [
         {
           "id": "A",
-          "text": "Circumcentre"
+          "text": "7 cm"
         },
         {
           "id": "B",
-          "text": "Incentre"
+          "text": "3.5 cm"
         },
         {
           "id": "C",
-          "text": "Centroid"
+          "text": "14 cm"
         },
         {
           "id": "D",
-          "text": "Orthocentre"
+          "text": "It must be zero."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Every point on the perpendicular bisector is equally far from both endpoints, so PA equals PB."
     },
     {
       "id": "413",
-      "question": "Point where angle bisectors of all three angles intersect:",
+      "question": "Distinct points P and Q are each equally distant from A and B. What is line PQ?",
       "options": [
         {
           "id": "A",
-          "text": "Incentre"
+          "text": "The perpendicular bisector of AB"
         },
         {
           "id": "B",
-          "text": "Circumcentre"
+          "text": "A line parallel to AB"
         },
         {
           "id": "C",
-          "text": "Centroid"
+          "text": "The same line as AB"
         },
         {
           "id": "D",
-          "text": "Vertex"
+          "text": "A line through A only"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Equal distances from A and B place both points on the perpendicular bisector. Two distinct points determine that line."
     },
     {
       "id": "414",
@@ -598,32 +607,32 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A half of 45° is 22.5°. Starting at 90°, two successive bisections produce this angle."
     },
     {
       "id": "415",
-      "question": "Penrose tilings are famous because they:",
+      "question": "Two regular hexagons meet at a vertex. How many 60° triangle corners fill the remaining gap?",
       "options": [
         {
           "id": "A",
-          "text": "Cover plane without repeating periodically"
+          "text": "2"
         },
         {
           "id": "B",
-          "text": "Use only squares"
+          "text": "1"
         },
         {
           "id": "C",
-          "text": "Have gaps"
+          "text": "3"
         },
         {
           "id": "D",
-          "text": "Are 3D"
+          "text": "4"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Two corners use 240° of a full turn. The remaining 120° can be filled by two 60° corners."
     },
     {
       "id": "416",
@@ -648,7 +657,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A half-turn of a triangle about the midpoint of one side completes a parallelogram. Translated copies fill the plane."
     },
     {
       "id": "417",
@@ -673,11 +682,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A transversal cutting two lines at equal alternate interior angles establishes that those lines are parallel."
     },
     {
       "id": "418",
-      "question": "Minimal regular polygons that can tile a plane purely on their own:",
+      "question": "Which regular polygons can each tile the plane alone using identical copies?",
       "options": [
         {
           "id": "A",
@@ -698,11 +707,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Angles of 60°, 90° and 120° divide 360° exactly. A regular pentagon leaves gaps, and larger regular polygons beyond six exceed 120°."
     },
     {
       "id": "419",
-      "question": "Constructing 135° angle using compass requires:",
+      "question": "Which construction gives a 135° angle?",
       "options": [
         {
           "id": "A",
@@ -723,11 +732,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The gap between 90° and 180° is 90°. Adding half that gap to 90° gives 135°."
     },
     {
       "id": "420",
-      "question": "In semi-regular tiling with regular hexagons and equilateral triangles, angle sum at vertex is:",
+      "question": "In a tiling where regular hexagons and equilateral triangles alternate at every vertex, which angles meet there?",
       "options": [
         {
           "id": "A",
@@ -748,7 +757,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Alternating two hexagons and two triangles gives 120° + 60° + 120° + 60° = 360°."
     }
   ]
 }

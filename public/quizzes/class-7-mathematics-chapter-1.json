@@ -23,7 +23,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "One lakh is 1,00,000, a one followed by five zeros."
     },
     {
       "id": "2",
@@ -48,7 +48,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Choosing 9 at each of the five places gives 99,999."
     },
     {
       "id": "3",
@@ -73,7 +73,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Adding 1 to 99,999 carries through every place to make 1,00,000."
     },
     {
       "id": "4",
@@ -98,7 +98,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "1,00,00,000 ÷ 1,00,000 = 100."
     },
     {
       "id": "5",
@@ -123,11 +123,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "D",
-      "explanation": "The correct answer is D."
+      "explanation": "Three lakh gives 3,00,000 and six hundred adds 600."
     },
     {
       "id": "6",
-      "question": "The place value of 5 in 15,75,000 is:",
+      "question": "What is the place value of the leftmost 5 in 15,75,000?",
       "options": [
         {
           "id": "A",
@@ -148,7 +148,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The leftmost 5 occupies the lakh place, so it is worth 5 × 1,00,000."
     },
     {
       "id": "7",
@@ -173,7 +173,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The lakh digits match but 0 ten-thousands is less than 4 ten-thousands."
     },
     {
       "id": "8",
@@ -198,7 +198,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "One million is 10,00,000, which is ten groups of one lakh."
     },
     {
       "id": "9",
@@ -223,7 +223,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Group three digits from the right and then pairs to get 15,75,000."
     },
     {
       "id": "10",
@@ -248,7 +248,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Ten lakh is a 1 followed by six zeros, making seven digits."
     },
     {
       "id": "11",
@@ -273,7 +273,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "At one new variety per day, 1,00,000 varieties take as many days."
     },
     {
       "id": "12",
@@ -298,7 +298,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "5,000 + 70 + 2 = 5,072."
     },
     {
       "id": "13",
@@ -323,7 +323,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Putting larger digits in higher places gives 8, 7, 5, 3, 1, 0."
     },
     {
       "id": "14",
@@ -348,7 +348,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "1,00,000 ÷ 1,000 = 100 groups."
     },
     {
       "id": "15",
@@ -373,7 +373,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Subtract occupied seats from capacity to get 1,00,000 − 85,000 = 15,000."
     },
     {
       "id": "16",
@@ -398,11 +398,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "1,00,000 ÷ 365 is about 273.97, which rounds to 274."
     },
     {
       "id": "17",
-      "question": "The number name for 70,53,138 is:",
+      "question": "How is 70,53,138 read in the Indian system?",
       "options": [
         {
           "id": "A",
@@ -410,20 +410,20 @@
         },
         {
           "id": "B",
-          "text": "Seven crore..."
+          "text": "Seven crore fifty-three thousand one hundred thirty-eight"
         },
         {
           "id": "C",
-          "text": "Seventy lakh fifty..."
+          "text": "Seventy lakh five thousand three hundred eighteen"
         },
         {
           "id": "D",
-          "text": "Seven lakh..."
+          "text": "Seven lakh fifty-three thousand one hundred thirty-eight"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Read the groups as 70 lakh, 53 thousand and 138."
     },
     {
       "id": "18",
@@ -448,7 +448,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The two numbers are consecutive, so 1,00,000 − 99,999 = 1."
     },
     {
       "id": "19",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "830 is more than half a thousand, so round up from 45 to 46 thousand."
     },
     {
       "id": "20",
@@ -498,11 +498,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Subtract the existing seeds to get 1,000 − 100 = 900."
     },
     {
       "id": "21",
-      "question": "Eating 3 rice varieties daily, how many are eaten in 100 years (365 days/year)?",
+      "question": "If three new rice varieties are tasted each day, how many different varieties are tasted in 100 years of 365 days each?",
       "options": [
         {
           "id": "A",
@@ -523,7 +523,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "3 × 365 × 100 = 1,09,500 tastings."
     },
     {
       "id": "22",
@@ -548,11 +548,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Regroup digits in threes from the right to get 2,730,000."
     },
     {
       "id": "23",
-      "question": "A town has 12,78,830 people. If 5,00,000 are children and 4,50,000 are women, men count is:",
+      "question": "A town has 12,78,830 people in three groups. There are 5,00,000 children and 4,50,000 adult women. How many adult men are there?",
       "options": [
         {
           "id": "A",
@@ -573,7 +573,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "12,78,830 − 5,00,000 − 4,50,000 = 3,28,830."
     },
     {
       "id": "24",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The place value is 70,00,000 and the face value is 7. Their product is 4,90,00,000."
     },
     {
       "id": "25",
@@ -623,11 +623,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "2 × 100 + 12 × 10 + 1 = 321."
     },
     {
       "id": "26",
-      "question": "In 5,04,085, how many times greater is the first 5 compared to the last 5?",
+      "question": "In 5,04,085, how many times the value of the final 5 is the value of the first 5?",
       "options": [
         {
           "id": "A",
@@ -648,7 +648,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The ratio of the two place values is 5,00,000 ÷ 5 = 1,00,000."
     },
     {
       "id": "27",
@@ -673,7 +673,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "₹50,000 − ₹45,830 = ₹4,170."
     },
     {
       "id": "28",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The exact sum is 28,53,830. The remainder above 28 lakh exceeds 50,000 so round up."
     },
     {
       "id": "29",
@@ -723,7 +723,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "19 km is half of 38 km, so equal spacing gives half of 1,00,000."
     },
     {
       "id": "30",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "One million equals 10 lakh, and 10 lakh minus 1 lakh is 9 lakh."
     }
   ]
 }

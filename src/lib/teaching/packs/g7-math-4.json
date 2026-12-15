@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Use a letter for a changing count and write equivalent rules for a growing pattern.",
+    "revision": [
+      "A letter may stand for different numbers on different trials.",
+      "3n means three times n.",
+      "Like terms count the same quantity.",
+      "A common factor distributes across a sum."
+    ],
+    "misconception": "The expression 3n + 1 adds one after tripling. Only brackets would make the extra one part of each group.",
+    "activity": "Build a row of touching squares using sticks. Record totals for one to five squares. Compare a count by shared sides with a count by top, bottom and vertical edges.",
+    "example": "How many sticks make a row of n squares sharing whole sides?",
+    "steps": [
+      "The first square uses four sticks.",
+      "Each next square adds three sticks.",
+      "The total is 4 + 3(n − 1) = 3n + 1 for n ≥ 1."
+    ],
+    "exit": "How many sticks does a row of 12 squares need?",
+    "answer": "3 × 12 + 1 = 37 sticks."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Write an expression that multiplies x by 3 and then adds two. Evaluate at x = 4.",
+      "solution": "3x + 2. 14.",
+      "rubric": [
+        "3x + 2",
+        "14"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Simplify 3p + 6p. Explain.",
+      "solution": "Both terms count copies of p. The sum is 9p.",
+      "rubric": [
+        "Both terms count copies of p",
+        "The sum is 9p"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Write the cost of n pencils at ₹3 each and one ₹8 eraser. Name the fixed cost.",
+      "solution": "₹(3n + 8). The fixed cost is ₹8.",
+      "rubric": [
+        "₹(3n + 8)",
+        "The fixed cost is ₹8"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Expand 3(m + 4) and check at m = 2.",
+      "solution": "Distribute to obtain 3m + 12. Original gives 3 × 6 = 18. Expanded form gives 6 + 12 = 18.",
+      "rubric": [
+        "Distribute to obtain 3m + 12",
+        "Original gives 3 × 6 = 18",
+        "Expanded form gives 6 + 12 = 18"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A rectangle measures x cm by 3 cm. Write its perimeter in two forms and find it for x = 9.",
+      "solution": "2(x + 3) cm. 2x + 6 cm. 24 cm.",
+      "rubric": [
+        "2(x + 3) cm",
+        "2x + 6 cm",
+        "24 cm"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "For the rule 3n − 1, find outputs at n = 1 and n = 2. Explain the change.",
+      "solution": "First output 2. Second output 5. The output rises by 3 for each unit increase of n.",
+      "rubric": [
+        "First output 2",
+        "Second output 5",
+        "The output rises by 3 for each unit increase of n"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A pattern starts with 4 beads at stage 1 and gains 3 each stage. Derive the stage n count and find stage 10.",
+      "solution": "There are n − 1 increases. Start with 4 + 3(n − 1). Simplify to 3n + 1. Stage 10 has 31 beads.",
+      "rubric": [
+        "There are n − 1 increases",
+        "Start with 4 + 3(n − 1)",
+        "Simplify to 3n + 1",
+        "Stage 10 has 31 beads"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Compare 3x + 3 and 3(x + 3) at x = 2. Which is larger for any x, and by how much?",
+      "solution": "First gives 9. Second gives 15. Expanding gives 3x + 9. The second always exceeds the first by 6.",
+      "rubric": [
+        "First gives 9",
+        "Second gives 15",
+        "Expanding gives 3x + 9",
+        "The second always exceeds the first by 6"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Mira has 3 bags of n seeds and 8 loose seeds. She gives away one bag and 3 loose seeds. Model the remainder, simplify and check at n = 10.",
+      "solution": "Start with 3n + 8. Subtract (n + 3). The remainder is 2n + 5. For n = 10, 38 − 13 = 25 seeds.",
+      "rubric": [
+        "Start with 3n + 8",
+        "Subtract (n + 3)",
+        "The remainder is 2n + 5",
+        "For n = 10, 38 − 13 = 25 seeds"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Write an expression that multiplies x by 5 and then adds two. Evaluate at x = 4.",
+      "solution": "5x + 2. 22.",
+      "rubric": [
+        "5x + 2",
+        "22"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Simplify 5p + 6p. Explain.",
+      "solution": "Both terms count copies of p. The sum is 11p.",
+      "rubric": [
+        "Both terms count copies of p",
+        "The sum is 11p"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Write the cost of n pencils at ₹5 each and one ₹8 eraser. Name the fixed cost.",
+      "solution": "₹(5n + 8). The fixed cost is ₹8.",
+      "rubric": [
+        "₹(5n + 8)",
+        "The fixed cost is ₹8"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Expand 5(m + 4) and check at m = 2.",
+      "solution": "Distribute to obtain 5m + 20. Original gives 5 × 6 = 30. Expanded form gives 10 + 20 = 30.",
+      "rubric": [
+        "Distribute to obtain 5m + 20",
+        "Original gives 5 × 6 = 30",
+        "Expanded form gives 10 + 20 = 30"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A rectangle measures x cm by 5 cm. Write its perimeter in two forms and find it for x = 9.",
+      "solution": "2(x + 5) cm. 2x + 10 cm. 28 cm.",
+      "rubric": [
+        "2(x + 5) cm",
+        "2x + 10 cm",
+        "28 cm"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "For the rule 5n − 1, find outputs at n = 1 and n = 2. Explain the change.",
+      "solution": "First output 4. Second output 9. The output rises by 5 for each unit increase of n.",
+      "rubric": [
+        "First output 4",
+        "Second output 9",
+        "The output rises by 5 for each unit increase of n"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A pattern starts with 6 beads at stage 1 and gains 5 each stage. Derive the stage n count and find stage 10.",
+      "solution": "There are n − 1 increases. Start with 6 + 5(n − 1). Simplify to 5n + 1. Stage 10 has 51 beads.",
+      "rubric": [
+        "There are n − 1 increases",
+        "Start with 6 + 5(n − 1)",
+        "Simplify to 5n + 1",
+        "Stage 10 has 51 beads"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Compare 5x + 3 and 5(x + 3) at x = 2. Which is larger for any x, and by how much?",
+      "solution": "First gives 13. Second gives 25. Expanding gives 5x + 15. The second always exceeds the first by 12.",
+      "rubric": [
+        "First gives 13",
+        "Second gives 25",
+        "Expanding gives 5x + 15",
+        "The second always exceeds the first by 12"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Mira has 5 bags of n seeds and 8 loose seeds. She gives away one bag and 3 loose seeds. Model the remainder, simplify and check at n = 10.",
+      "solution": "Start with 5n + 8. Subtract (n + 3). The remainder is 4n + 5. For n = 10, 58 − 13 = 45 seeds.",
+      "rubric": [
+        "Start with 5n + 8",
+        "Subtract (n + 3)",
+        "The remainder is 4n + 5",
+        "For n = 10, 58 − 13 = 45 seeds"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Write an expression that multiplies x by 7 and then adds two. Evaluate at x = 4.",
+      "solution": "7x + 2. 30.",
+      "rubric": [
+        "7x + 2",
+        "30"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Simplify 7p + 6p. Explain.",
+      "solution": "Both terms count copies of p. The sum is 13p.",
+      "rubric": [
+        "Both terms count copies of p",
+        "The sum is 13p"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Write the cost of n pencils at ₹7 each and one ₹8 eraser. Name the fixed cost.",
+      "solution": "₹(7n + 8). The fixed cost is ₹8.",
+      "rubric": [
+        "₹(7n + 8)",
+        "The fixed cost is ₹8"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Expand 7(m + 4) and check at m = 2.",
+      "solution": "Distribute to obtain 7m + 28. Original gives 7 × 6 = 42. Expanded form gives 14 + 28 = 42.",
+      "rubric": [
+        "Distribute to obtain 7m + 28",
+        "Original gives 7 × 6 = 42",
+        "Expanded form gives 14 + 28 = 42"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A rectangle measures x cm by 7 cm. Write its perimeter in two forms and find it for x = 9.",
+      "solution": "2(x + 7) cm. 2x + 14 cm. 32 cm.",
+      "rubric": [
+        "2(x + 7) cm",
+        "2x + 14 cm",
+        "32 cm"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "For the rule 7n − 1, find outputs at n = 1 and n = 2. Explain the change.",
+      "solution": "First output 6. Second output 13. The output rises by 7 for each unit increase of n.",
+      "rubric": [
+        "First output 6",
+        "Second output 13",
+        "The output rises by 7 for each unit increase of n"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A pattern starts with 8 beads at stage 1 and gains 7 each stage. Derive the stage n count and find stage 10.",
+      "solution": "There are n − 1 increases. Start with 8 + 7(n − 1). Simplify to 7n + 1. Stage 10 has 71 beads.",
+      "rubric": [
+        "There are n − 1 increases",
+        "Start with 8 + 7(n − 1)",
+        "Simplify to 7n + 1",
+        "Stage 10 has 71 beads"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Compare 7x + 3 and 7(x + 3) at x = 2. Which is larger for any x, and by how much?",
+      "solution": "First gives 17. Second gives 35. Expanding gives 7x + 21. The second always exceeds the first by 18.",
+      "rubric": [
+        "First gives 17",
+        "Second gives 35",
+        "Expanding gives 7x + 21",
+        "The second always exceeds the first by 18"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Mira has 7 bags of n seeds and 8 loose seeds. She gives away one bag and 3 loose seeds. Model the remainder, simplify and check at n = 10.",
+      "solution": "Start with 7n + 8. Subtract (n + 3). The remainder is 6n + 5. For n = 10, 78 − 13 = 65 seeds.",
+      "rubric": [
+        "Start with 7n + 8",
+        "Subtract (n + 3)",
+        "The remainder is 6n + 5",
+        "For n = 10, 78 − 13 = 65 seeds"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Explain 2y using addition and find it for y = 11.",
+      "solution": "y + y. 22.",
+      "rubric": [
+        "y + y",
+        "22"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Write the next three consecutive whole numbers after n.",
+      "solution": "n + 1. n + 2. n + 3.",
+      "rubric": [
+        "n + 1",
+        "n + 2",
+        "n + 3"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A line of n adjoining triangles starts with one triangle and each new triangle shares exactly one side with the previous figure. Derive the stick count, simplify and test on four triangles.",
+      "solution": "The first takes three sticks. Each later one adds two. 3 + 2(n − 1) = 2n + 1. Four triangles take 9 sticks.",
+      "rubric": [
+        "The first takes three sticks",
+        "Each later one adds two",
+        "3 + 2(n − 1) = 2n + 1",
+        "Four triangles take 9 sticks"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 1,
+    "edition": "January 2026 reprint",
+    "chapter": 4,
+    "title": "Expressions using Letter-Numbers",
+    "pages": "81–105",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp104.pdf"
+  }
+}

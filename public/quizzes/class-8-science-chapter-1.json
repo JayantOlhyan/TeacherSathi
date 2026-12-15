@@ -1,8 +1,15 @@
 {
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Exploring the Investigative World of Science",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu101.pdf",
+    "pages": "1–7"
+  },
   "questions": [
     {
       "id": "1",
-      "question": "What is the fundamental first step in conducting a scientific investigation?",
+      "question": "What helps turn a curious observation into a planned investigation?",
       "options": [
         {
           "id": "A",
@@ -23,7 +30,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A focused question tells us what to compare and what evidence to collect."
     },
     {
       "id": "2",
@@ -48,7 +55,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A puffing puri and a changing Moon both raise questions we can investigate."
     },
     {
       "id": "3",
@@ -73,11 +80,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A variable is a factor such as thickness or temperature that can take different values."
     },
     {
       "id": "4",
-      "question": "Which human sense is most commonly relied upon for basic scientific observation?",
+      "question": "Which sense helps compare the colours of two leaves?",
       "options": [
         {
           "id": "A",
@@ -98,7 +105,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Comparing the colours of two objects uses information received by the eyes."
     },
     {
       "id": "5",
@@ -123,7 +130,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A cook can roll the same dough into thinner or thicker discs and compare the results."
     },
     {
       "id": "6",
@@ -148,7 +155,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "An experiment tests a prediction by comparing what happens under chosen conditions."
     },
     {
       "id": "7",
@@ -173,7 +180,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A testable question identifies something that evidence can help us answer."
     },
     {
       "id": "8",
@@ -198,7 +205,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Careful observation and curiosity are habits anyone can practise, including a scientist."
     },
     {
       "id": "9",
@@ -223,7 +230,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Looking for patterns in the results helps answer the original question."
     },
     {
       "id": "10",
@@ -248,11 +255,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "One answer can suggest a new question and lead to another investigation."
     },
     {
       "id": "11",
-      "question": "Why is it critical to change only one variable at a time during an experiment?",
+      "question": "Why change just one factor at a time in a simple comparison?",
       "options": [
         {
           "id": "A",
@@ -273,7 +280,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "If two factors change together, it is hard to tell which one caused the difference."
     },
     {
       "id": "12",
@@ -298,7 +305,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Hot and cold describe the water temperature. The time taken to dissolve is the outcome measured."
     },
     {
       "id": "13",
@@ -323,7 +330,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "D",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Students can also test ideas by recording and comparing everyday observations."
     },
     {
       "id": "14",
@@ -348,7 +355,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "An answer about dough thickness might lead to a new question about oil temperature."
     },
     {
       "id": "15",
@@ -373,7 +380,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A time measured with a clock is evidence from observation, rather than a guess."
     },
     {
       "id": "16",
@@ -398,7 +405,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A telescope extends our sight and a thermometer measures temperature. Both support observation."
     },
     {
       "id": "17",
@@ -423,7 +430,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Written records preserve details such as times and units that memory may lose."
     },
     {
       "id": "18",
@@ -435,7 +442,7 @@
         },
         {
           "id": "B",
-          "text": "Bubbles are forming at the bottom and steam is rising"
+          "text": "Bubbles rise through the water and a mist appears above it."
         },
         {
           "id": "C",
@@ -448,7 +455,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Bubbles and visible mist can be described directly without guessing what caused them."
     },
     {
       "id": "19",
@@ -473,7 +480,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A conclusion connects the pattern in the data to the question being investigated."
     },
     {
       "id": "20",
@@ -498,7 +505,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A familiar practice such as preparing food lets students connect a scientific idea to local experience."
     },
     {
       "id": "21",
@@ -510,7 +517,7 @@
         },
         {
           "id": "B",
-          "text": "Two variables were changed at once, making the results invalid"
+          "text": "Both light and water changed, so the effect of light alone is unclear."
         },
         {
           "id": "C",
@@ -523,7 +530,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A difference in growth might be due to water, light or both. The comparison cannot isolate light."
     },
     {
       "id": "22",
@@ -548,7 +555,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "After checking the method and results, a scientist changes an explanation that fails to fit reliable evidence."
     },
     {
       "id": "23",
@@ -573,7 +580,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Hotter oil might alter puffing time even for equally thick discs, confusing the comparison."
     },
     {
       "id": "24",
@@ -598,7 +605,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Records over many nights reveal a repeating pattern that can be used to mark months."
     },
     {
       "id": "25",
@@ -623,7 +630,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Changing one component while keeping the others fixed helps identify what caused the fault."
     },
     {
       "id": "26",
@@ -635,7 +642,7 @@
         },
         {
           "id": "B",
-          "text": "Evidence must be physically tested and rigorously observed to confirm objective validity"
+          "text": "An initial impression needs to be checked against evidence."
         },
         {
           "id": "C",
@@ -648,32 +655,32 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A first impression may fit several explanations. Further observations can help distinguish them."
     },
     {
       "id": "27",
-      "question": "A student notices that bread gets moldy faster in a warm kitchen than in a refrigerator. What is the most rigorous scientific question to ask next?",
+      "question": "Two towels dry at different speeds. Which question could help explain this?",
       "options": [
         {
           "id": "A",
-          "text": "Who left the bread on the counter?"
+          "text": "Do towels enjoy sunshine?"
         },
         {
           "id": "B",
-          "text": "How exactly does ambient temperature affect the growth rate of mold on bread?"
+          "text": "How does air movement affect the drying time of equally wet towels?"
         },
         {
           "id": "C",
-          "text": "Is bread mold always green?"
+          "text": "Why is water nice?"
         },
         {
           "id": "D",
-          "text": "Why is fresh bread soft?"
+          "text": "Is blue a better colour?"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A measurable time and a named factor make it possible to compare outcomes."
     },
     {
       "id": "28",
@@ -698,7 +705,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The proposed answer guides an investigation. The conclusion reports what the evidence supports."
     },
     {
       "id": "29",
@@ -723,7 +730,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Examining a single factor first reduces the number of possible explanations for a difference."
     },
     {
       "id": "30",
@@ -748,7 +755,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The value of an investigation depends on the comparison and records, not the cost of the equipment."
     }
   ]
 }

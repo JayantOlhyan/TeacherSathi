@@ -1,4 +1,13 @@
 {
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 2,
+    "edition": "October 2025 first edition",
+    "chapter": 2,
+    "title": "Operations with Integers",
+    "pages": "24–46",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp202.pdf"
+  },
   "questions": [
     {
       "id": "271",
@@ -23,7 +32,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Multiplying numbers of opposite signs gives a negative result."
     },
     {
       "id": "272",
@@ -48,7 +57,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Four groups of −5 give −5 − 5 − 5 − 5 = −20."
     },
     {
       "id": "273",
@@ -73,7 +82,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Multiplication by a negative reverses the sign of the other negative number, giving a positive product."
     },
     {
       "id": "274",
@@ -98,7 +107,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Check by multiplying back. The value 5 × (−2) equals −10."
     },
     {
       "id": "275",
@@ -123,7 +132,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Zero groups of any quantity give zero. The order of multiplication makes no difference."
     },
     {
       "id": "276",
@@ -148,7 +157,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Additive inverses sum to zero, and −7 + 7 = 0."
     },
     {
       "id": "277",
@@ -173,7 +182,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The signs differ, so the quotient is negative. Since 15 ÷ 3 = 5, the result is −5."
     },
     {
       "id": "278",
@@ -198,7 +207,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Multiplying by the identity 1 leaves the integer unchanged, including its sign."
     },
     {
       "id": "279",
@@ -223,7 +232,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Two negative factors give a positive product. Multiplying by the third makes it negative."
     },
     {
       "id": "280",
@@ -248,7 +257,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Each pair of −1 factors gives 1, and the two pairs give 1 × 1 = 1."
     },
     {
       "id": "281",
@@ -273,7 +282,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "First (−3) × (−4) = 12. Then 12 × (−2) = −24."
     },
     {
       "id": "282",
@@ -298,7 +307,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A negative divided by a positive gives a negative result. Here the quotient is −4."
     },
     {
       "id": "283",
@@ -323,7 +332,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Distribute −5 across the sum to get (−5 × 10) + (−5 × 2) = −50 − 10 = −60."
     },
     {
       "id": "284",
@@ -348,11 +357,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The brackets give −36 ÷ 12 = −3. Dividing −3 by 3 gives −1."
     },
     {
       "id": "285",
-      "question": "Submarine dives 5m/min. Position after 10 mins?",
+      "question": "A submarine starts at sea level and dives 5 m per minute. Taking upward as positive, what is its position after 10 minutes?",
       "options": [
         {
           "id": "A",
@@ -373,7 +382,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Each minute changes the position by −5 m, so 10 × (−5) = −50 m relative to the surface."
     },
     {
       "id": "286",
@@ -398,7 +407,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The factor 0 makes the whole product zero regardless of the two negative signs."
     },
     {
       "id": "287",
@@ -423,7 +432,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The product is 20 while the sum is −9. On a number line 20 is farther right."
     },
     {
       "id": "288",
@@ -448,7 +457,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "For example, 8 ÷ 2 = 4 but 2 ÷ 8 = 1/4. Reversing the operands changes the value."
     },
     {
       "id": "289",
@@ -473,7 +482,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Divide before adding. The expression becomes −4 + 5 = 1."
     },
     {
       "id": "290",
@@ -498,7 +507,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Ten correct answers earn 30 marks. Five wrong answers cost 5 marks, leaving 25."
     },
     {
       "id": "291",
@@ -523,7 +532,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The first product is 40 and the second is −30, giving 40 − 30 = 10."
     },
     {
       "id": "292",
@@ -548,7 +557,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Multiplying by −1 reverses the sign. The opposite of −45 is 45."
     },
     {
       "id": "293",
@@ -573,7 +582,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The descent is 6 × 20 = 120 m from a starting height of 10 m. Thus 10 − 120 = −110 m."
     },
     {
       "id": "294",
@@ -598,7 +607,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Take out the common factor −48. The result is (−48) × (26 − 36) = (−48) × (−10) = 480."
     },
     {
       "id": "295",
@@ -623,7 +632,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Multiplying by b gives 12 = −3b. Dividing by −3 gives b = −4."
     },
     {
       "id": "296",
@@ -648,7 +657,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The total fall is 5 × 10 = 50°C. Subtracting from 40°C leaves −10°C."
     },
     {
       "id": "297",
@@ -673,7 +682,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The first bracket gives −4 and the second gives 1, so the quotient is −4 ÷ 1 = −4."
     },
     {
       "id": "298",
@@ -698,7 +707,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Divide both sides by −3 to obtain x = 27 ÷ (−3) = −9."
     },
     {
       "id": "299",
@@ -723,7 +732,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Deposits total ₹3,500 and withdrawals total ₹1,700. The increase is ₹3,500 − ₹1,700 = ₹1,800."
     },
     {
       "id": "300",
@@ -748,7 +757,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Write b − c as b + (−c). Distributing a gives ab + a(−c), which equals ab − ac."
     }
   ]
 }

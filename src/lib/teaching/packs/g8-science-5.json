@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Exploring Forces",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu105.pdf",
+    "pages": "62–79"
+  },
+  "lesson": {
+    "objective": "Use force direction and magnitude to predict changes in motion, shape and floating.",
+    "revision": [
+      "A force is a push or pull arising from interaction.",
+      "Forces can act by contact or across a distance.",
+      "Weight is gravitational force measured in newtons. Mass is measured in kilograms.",
+      "A fluid exerts an upward buoyant force on immersed objects."
+    ],
+    "misconception": "An object can experience several forces and still remain at rest when they balance.",
+    "activity": "Draw force arrows on pictures of a resting book, a stretched band and a floating toy. Compare the directions, label the interacting bodies and decide whether motion must change.",
+    "example": "A toy weighs 3 N and floats at rest. What upward force acts?",
+    "steps": [
+      "Weight acts downwards.",
+      "Vertical forces balance while the toy floats steadily.",
+      "The buoyant force is 3 N upwards."
+    ],
+    "exit": "Two children push a box in opposite directions with 9 N and 6 N. Ignoring friction, what is the result?",
+    "answer": "The net force is 3 N towards the stronger push."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Define force and state its SI unit.",
+      "solution": "A force is a push or pull. Its unit is the newton.",
+      "rubric": [
+        "A force is a push or pull.",
+        "Its unit is the newton."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Name two effects of force on a moving ball.",
+      "solution": "Its speed may change. Its direction may change.",
+      "rubric": [
+        "Its speed may change.",
+        "Its direction may change."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Why is gravity called a non-contact force?",
+      "solution": "Objects can attract across a gap. Direct touching is unnecessary.",
+      "rubric": [
+        "Objects can attract across a gap.",
+        "Direct touching is unnecessary."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Give two contact forces.",
+      "solution": "Friction is a contact force. A hand’s push is another.",
+      "rubric": [
+        "Friction is a contact force.",
+        "A hand’s push is another."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "What is weight and how is it measured?",
+      "solution": "It is gravitational force. A spring balance measures it in newtons.",
+      "rubric": [
+        "It is gravitational force.",
+        "A spring balance measures it in newtons."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Give two examples of forces changing shape.",
+      "solution": "Squeezing deforms foam. Stretching lengthens a rubber band.",
+      "rubric": [
+        "Squeezing deforms foam.",
+        "Stretching lengthens a rubber band."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "What direction does buoyancy act in water and on what?",
+      "solution": "It acts upwards. It acts on partly or fully immersed objects.",
+      "rubric": [
+        "It acts upwards.",
+        "It acts on partly or fully immersed objects."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "How does friction affect a sliding book?",
+      "solution": "It acts against sliding. It slows the book unless balanced.",
+      "rubric": [
+        "It acts against sliding.",
+        "It slows the book unless balanced."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Why does a released ball fall?",
+      "solution": "Earth attracts it. Gravity changes its downward speed.",
+      "rubric": [
+        "Earth attracts it.",
+        "Gravity changes its downward speed."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Name a non-contact force besides gravity and an example.",
+      "solution": "Magnetic force acts at a distance. A magnet attracts an iron clip.",
+      "rubric": [
+        "Magnetic force acts at a distance.",
+        "A magnet attracts an iron clip."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A cart is pushed forwards by 8 N and resisted by 3 N. Analyse.",
+      "solution": "The forces oppose. Subtract their magnitudes. The net force is 5 N forwards.",
+      "rubric": [
+        "The forces oppose.",
+        "Subtract their magnitudes.",
+        "The net force is 5 N forwards."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Explain why a book rests on a table.",
+      "solution": "Gravity pulls downwards. The table pushes upwards. The forces balance.",
+      "rubric": [
+        "Gravity pulls downwards.",
+        "The table pushes upwards.",
+        "The forces balance."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Compare mass and weight.",
+      "solution": "Mass is measured in kilograms. Weight is measured in newtons. Weight depends on local gravity.",
+      "rubric": [
+        "Mass is measured in kilograms.",
+        "Weight is measured in newtons.",
+        "Weight depends on local gravity."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Why does a compressed sponge recover after release?",
+      "solution": "A force deforms it. The material has elasticity. It returns towards its original shape when released.",
+      "rubric": [
+        "A force deforms it.",
+        "The material has elasticity.",
+        "It returns towards its original shape when released."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "How does a spring balance indicate force?",
+      "solution": "A load stretches its spring. Extension moves a pointer. A calibrated scale gives force.",
+      "rubric": [
+        "A load stretches its spring.",
+        "Extension moves a pointer.",
+        "A calibrated scale gives force."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Explain why friction can help walking.",
+      "solution": "The foot pushes backwards on the ground. Friction from the ground acts forwards. This helps prevent slipping and moves the walker.",
+      "rubric": [
+        "The foot pushes backwards on the ground.",
+        "Friction from the ground acts forwards.",
+        "This helps prevent slipping and moves the walker."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A ball moving east turns north without changing speed. Is a force needed?",
+      "solution": "Direction changed. Motion changed even with equal speed. A net force is needed.",
+      "rubric": [
+        "Direction changed.",
+        "Motion changed even with equal speed.",
+        "A net force is needed."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Why can a steel ship float while a small steel piece sinks?",
+      "solution": "The hollow hull displaces much water. The water provides an upward force. This force can balance the ship’s weight.",
+      "rubric": [
+        "The hollow hull displaces much water.",
+        "The water provides an upward force.",
+        "This force can balance the ship’s weight."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Classify gravity, muscular pushing and electric attraction by contact.",
+      "solution": "Gravity acts without contact. A hand pushing a cart requires contact. Electrostatic attraction can act across a gap.",
+      "rubric": [
+        "Gravity acts without contact.",
+        "A hand pushing a cart requires contact.",
+        "Electrostatic attraction can act across a gap."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "What happens when equal forces act in the same direction instead of opposite directions along a line?",
+      "solution": "Opposite forces cancel. Same-direction forces add. The result becomes twice either magnitude.",
+      "rubric": [
+        "Opposite forces cancel.",
+        "Same-direction forces add.",
+        "The result becomes twice either magnitude."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A spring balance reads 10 N in air and 7 N when the object hangs still in water. Find the buoyant force ignoring air buoyancy.",
+      "solution": "Weight is 10 N. Spring force in water is 7 N upwards. Water supplies the remaining support. Buoyant force is 3 N.",
+      "rubric": [
+        "Weight is 10 N.",
+        "Spring force in water is 7 N upwards.",
+        "Water supplies the remaining support.",
+        "Buoyant force is 3 N."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Analyse a tug with pulls of 40 and 35 N along the same line and a further 5 N on the weaker side.",
+      "solution": "Initial difference is 5 N. The stronger side initially has the advantage. The extra pull makes both totals 40 N. The final net force is zero.",
+      "rubric": [
+        "Initial difference is 5 N.",
+        "The stronger side initially has the advantage.",
+        "The extra pull makes both totals 40 N.",
+        "The final net force is zero."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Why can a resting and a steadily moving object both have balanced forces?",
+      "solution": "Balanced forces give zero net force. There is no change in velocity. A resting object can remain still. A moving object can continue straight at constant speed.",
+      "rubric": [
+        "Balanced forces give zero net force.",
+        "There is no change in velocity.",
+        "A resting object can remain still.",
+        "A moving object can continue straight at constant speed."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Plan a comparison of sliding friction using a spring balance.",
+      "solution": "Use one block on two surfaces. Keep the load unchanged. Pull horizontally at steady speed. Compare readings over repeated trials.",
+      "rubric": [
+        "Use one block on two surfaces.",
+        "Keep the load unchanged.",
+        "Pull horizontally at steady speed.",
+        "Compare readings over repeated trials."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Compare a sinking stone with a floating block in water at release or rest.",
+      "solution": "Both experience weight. Both experience buoyancy. A released sinking stone initially has weight greater than buoyancy. A floating block at rest has equal opposing forces.",
+      "rubric": [
+        "Both experience weight.",
+        "Both experience buoyancy.",
+        "A released sinking stone initially has weight greater than buoyancy.",
+        "A floating block at rest has equal opposing forces."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Explain how a football can start, turn and stop.",
+      "solution": "A kick starts motion. A sideward push deflects it. Friction slows it. An opposing contact force can bring it to rest.",
+      "rubric": [
+        "A kick starts motion.",
+        "A sideward push deflects it.",
+        "Friction slows it.",
+        "An opposing contact force can bring it to rest."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A pupil claims every force requires touching. Give two counterexamples with evidence.",
+      "solution": "Earth’s gravity acts on a falling fruit. The fruit need not touch the ground first. A magnet attracts an iron clip. The attraction can begin across a small air gap.",
+      "rubric": [
+        "Earth’s gravity acts on a falling fruit.",
+        "The fruit need not touch the ground first.",
+        "A magnet attracts an iron clip.",
+        "The attraction can begin across a small air gap."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A 12 N force acts east and two forces of 5 N and 4 N act west. Find the result and the balancing force.",
+      "solution": "Westward forces total 9 N. Subtract 9 from 12. The net force is 3 N east. Another 3 N west would balance it.",
+      "rubric": [
+        "Westward forces total 9 N.",
+        "Subtract 9 from 12.",
+        "The net force is 3 N east.",
+        "Another 3 N west would balance it."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Why does reshaping a compact ball of modelling clay into a bowl sometimes allow floating?",
+      "solution": "The mass stays roughly constant. The hollow shape displaces more water before submerging. Buoyancy can increase to balance weight. Flooding the bowl can remove this advantage.",
+      "rubric": [
+        "The mass stays roughly constant.",
+        "The hollow shape displaces more water before submerging.",
+        "Buoyancy can increase to balance weight.",
+        "Flooding the bowl can remove this advantage."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A student says an object with greater mass always sinks. Evaluate.",
+      "solution": "Floating depends on buoyancy relative to weight. A massive ship displaces much water. A small compact steel piece may displace too little. Mass alone is insufficient.",
+      "rubric": [
+        "Floating depends on buoyancy relative to weight.",
+        "A massive ship displaces much water.",
+        "A small compact steel piece may displace too little.",
+        "Mass alone is insufficient."
+      ]
+    }
+  ]
+}

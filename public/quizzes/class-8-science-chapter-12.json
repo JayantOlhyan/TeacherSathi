@@ -1,4 +1,11 @@
 {
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "How Nature Works in Harmony",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu112.pdf",
+    "pages": "190–209"
+  },
   "questions": [
     {
       "id": "1",
@@ -23,7 +30,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A pond supplies a frog with shelter, food and other conditions needed for life."
     },
     {
       "id": "2",
@@ -48,7 +55,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Biotic components include small living organisms such as bacteria as well as large trees."
     },
     {
       "id": "3",
@@ -73,7 +80,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Non-living conditions such as water availability and light influence which organisms can live in a place."
     },
     {
       "id": "4",
@@ -98,7 +105,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Green plants use light energy to make food from water and carbon dioxide."
     },
     {
       "id": "5",
@@ -123,11 +130,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Consumers obtain energy by feeding on plants, animals or other organisms."
     },
     {
       "id": "6",
-      "question": "A specific group of the exact same type of organisms (e.g., all the frogs) living together in a pond is a:",
+      "question": "What do all the frogs of one species living in a pond at the same time form?",
       "options": [
         {
           "id": "A",
@@ -148,7 +155,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A population consists of members of one species sharing an area at a given time."
     },
     {
       "id": "7",
@@ -173,7 +180,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Grass → deer → tiger shows a single route along which food energy passes."
     },
     {
       "id": "8",
@@ -198,7 +205,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Pollen reaches the stigma from an anther. Insects can carry it while visiting flowers."
     },
     {
       "id": "9",
@@ -223,7 +230,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Decomposers obtain food from dead material and release nutrients that plants can use again."
     },
     {
       "id": "10",
@@ -248,7 +255,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Converting forest to farmland or buildings removes tree cover and changes habitats."
     },
     {
       "id": "11",
@@ -273,7 +280,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A bird may eat several insects and also be prey for different predators. These links connect food chains."
     },
     {
       "id": "12",
@@ -298,7 +305,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A community includes all the living populations. Adding their non-living surroundings gives an ecosystem."
     },
     {
       "id": "13",
@@ -323,11 +330,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The bee obtains food and the plant gains help moving pollen, so both benefit."
     },
     {
       "id": "14",
-      "question": "How do a diurnal (day-active) rodent and a nocturnal (night-active) snake share the exact same forest habitat peacefully?",
+      "question": "How might a day-active animal and a night-active animal use the same area with fewer encounters?",
       "options": [
         {
           "id": "A",
@@ -335,7 +342,7 @@
         },
         {
           "id": "B",
-          "text": "They successfully avoid direct conflict by utilizing the same space and resources at completely different times of the day"
+          "text": "They are active at different times."
         },
         {
           "id": "C",
@@ -348,11 +355,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Using a place at different times can reduce direct encounters, though the species may still interact."
     },
     {
       "id": "15",
-      "question": "Ecologically, why might wild elephants suddenly begin entering human farms and destroying villages?",
+      "question": "Why might elephants move into farmland near a shrinking forest?",
       "options": [
         {
           "id": "A",
@@ -360,7 +367,7 @@
         },
         {
           "id": "B",
-          "text": "Severe loss of forest cover (deforestation) and drying waterholes force them out of their habitat to seek desperately needed food and water"
+          "text": "Loss of habitat may lead them to seek food or water elsewhere."
         },
         {
           "id": "C",
@@ -373,7 +380,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Habitat loss can interrupt familiar routes to food and water, increasing encounters near farms."
     },
     {
       "id": "16",
@@ -398,11 +405,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Connecting separated habitats helps animals reach food, water and mates without remaining isolated."
     },
     {
       "id": "17",
-      "question": "In a pond ecosystem, if fish eat dragonfly larvae, what happens to the local bee population if all the fish are removed?",
+      "question": "Fish eat dragonfly larvae and adult dragonflies eat bees. If other factors stay similar, how might removing fish affect bees?",
       "options": [
         {
           "id": "A",
@@ -410,7 +417,7 @@
         },
         {
           "id": "B",
-          "text": "Without fish, dragonflies multiply rapidly and eat all the bees, causing the bee population to drop and hurting pollination"
+          "text": "Bee numbers may fall if more dragonflies survive."
         },
         {
           "id": "C",
@@ -423,7 +430,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Fewer fish can allow more dragonflies to develop. More adult dragonflies may then catch more bees."
     },
     {
       "id": "18",
@@ -448,7 +455,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Predator and prey numbers can rise and fall while the wider system continues to function."
     },
     {
       "id": "19",
@@ -473,11 +480,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The orchid gains a place to grow. If the tree is neither helped nor harmed, only one species benefits."
     },
     {
       "id": "20",
-      "question": "Why do biotic plants desperately need abiotic factors like sunlight and atmospheric carbon dioxide?",
+      "question": "How do green plants use sunlight and carbon dioxide?",
       "options": [
         {
           "id": "A",
@@ -498,11 +505,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Plants use light energy to turn carbon dioxide and water into food, supplying many food chains."
     },
     {
       "id": "21",
-      "question": "What does the 10% Law of energy transfer (proposed by Raymond Lindeman) state regarding food chains?",
+      "question": "Why does less energy generally reach each successive level of a food chain?",
       "options": [
         {
           "id": "A",
@@ -510,7 +517,7 @@
         },
         {
           "id": "B",
-          "text": "Only about 10% of the energy is successfully transferred from one trophic level to the next, while 90% is lost primarily as metabolic heat"
+          "text": "Organisms use energy for life processes and only some of their material is eaten and digested."
         },
         {
           "id": "C",
@@ -523,7 +530,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Organisms use energy for life processes. Some material is also left uneaten or undigested, so only part reaches the next level."
     },
     {
       "id": "22",
@@ -548,11 +555,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Counting individuals gives one tree but many insects. Body size explains why the number of consumers can exceed the number of producers."
     },
     {
       "id": "23",
-      "question": "How did the excessive use of harsh chemical fertilizers during the Green Revolution heavily disrupt the natural nitrogen cycle?",
+      "question": "How can excessive fertiliser use disturb a nearby pond?",
       "options": [
         {
           "id": "A",
@@ -560,7 +567,7 @@
         },
         {
           "id": "B",
-          "text": "It damaged soil health and reduced the populations of natural nitrogen-fixing bacteria, throwing the delicate nutrient cycle entirely out of balance"
+          "text": "Nutrients washed into the pond can lead to excessive algal growth."
         },
         {
           "id": "C",
@@ -573,7 +580,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Rain can carry unused nutrients into ponds. Excessive algal growth and later decomposition can reduce dissolved oxygen."
     },
     {
       "id": "24",
@@ -598,7 +605,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Some bacteria return nitrogen to the atmosphere from nitrates. This reverses part of the movement of nitrogen into soil."
     },
     {
       "id": "25",
@@ -623,11 +630,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Nutrients in dead tissues become available again when microbes break the tissues down and release minerals."
     },
     {
       "id": "26",
-      "question": "If a seemingly small abiotic change (like significantly reduced rainfall) occurs, how does it cause a massive ripple effect in the entire ecosystem?",
+      "question": "How could lower rainfall affect animals across a food web?",
       "options": [
         {
           "id": "A",
@@ -635,7 +642,7 @@
         },
         {
           "id": "B",
-          "text": "Less rain leads to fewer plants, causing herbivores to starve, which starves carnivores, forcing desperate wild animals to enter human farms"
+          "text": "Less plant growth may reduce food for herbivores and then for their predators."
         },
         {
           "id": "C",
@@ -648,11 +655,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Plants support herbivores, which in turn support predators. Reduced plant growth can therefore affect several populations."
     },
     {
       "id": "27",
-      "question": "Why are highly specialized ecosystems in regions like the Sundarbans (mangrove forests) considered globally significant?",
+      "question": "Why are mangrove ecosystems such as the Sundarbans important?",
       "options": [
         {
           "id": "A",
@@ -660,7 +667,7 @@
         },
         {
           "id": "B",
-          "text": "They balance the carbon-nitrogen ratio, fiercely protect coastal areas from erosion and storm surges, and host incredibly unique, endangered biodiversity"
+          "text": "They reduce coastal erosion and support many species."
         },
         {
           "id": "C",
@@ -673,11 +680,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Mangrove roots hold sediment and shelter young animals. The trees can also reduce the force of waves."
     },
     {
       "id": "28",
-      "question": "What inevitably happens when multiple organisms of the exact same kind have exactly the same needs in an isolated ecosystem?",
+      "question": "What interaction occurs when members of the same species need more food than is available?",
       "options": [
         {
           "id": "A",
@@ -689,7 +696,7 @@
         },
         {
           "id": "C",
-          "text": "Fierce Competition, which naturally controls population size but can lead to severe scarcity and death if resources are highly limited"
+          "text": "Competition for limited resources"
         },
         {
           "id": "D",
@@ -698,7 +705,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Individuals that need the same limited food or space compete for access to it."
     },
     {
       "id": "29",
@@ -723,7 +730,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The fish and algae are living components. Water, rocks and sunlight are the non-living parts with which they interact."
     },
     {
       "id": "30",
@@ -735,7 +742,7 @@
         },
         {
           "id": "B",
-          "text": "A highly diverse range of species significantly enhances ecosystem resilience, ensuring it can withstand severe environmental changes and recover from disasters"
+          "text": "A variety of species can help an ecosystem withstand and recover from change."
         },
         {
           "id": "C",
@@ -748,7 +755,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "When several species perform similar roles, some may keep functioning if others decline. Recovery is possible, not guaranteed."
     }
   ]
 }

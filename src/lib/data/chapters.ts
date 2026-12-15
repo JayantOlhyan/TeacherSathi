@@ -27,10 +27,9 @@ export function getChapterDetails(grade: string, subject: string, chapter: strin
 
     if (matchedSubjectKey) {
       const subjectSyllabus = classSyllabus[matchedSubjectKey];
-      // Array is 0-indexed, chapterNum is 1-indexed
-      const chapterIndex = parseInt(cleanChapterNum, 10) - 1;
-      const chapterData = !isNaN(chapterIndex) ? subjectSyllabus[chapterIndex] : undefined;
-      
+      // Retired texts leave gaps in the public URL sequence.
+      const chapterData = subjectSyllabus.find(item => String(item.id) === cleanChapterNum);
+
       if (chapterData) {
         return {
           title: chapterData.en,

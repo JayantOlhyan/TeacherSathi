@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Exploration",
+    "edition": "NCERT First Edition, April 2026",
+    "title": "Describing Motion Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/iesc104.pdf",
+    "pages": "48–71"
+  },
+  "lesson": {
+    "objective": "Use displacement, velocity and acceleration to interpret motion graphs and solve constant-acceleration problems.",
+    "revision": [
+      "Distance follows the path. Displacement is the directed change in position.",
+      "Average velocity equals displacement divided by elapsed time.",
+      "The slope of a position–time graph gives velocity. Signed area beneath velocity–time gives displacement.",
+      "For constant acceleration in one dimension, v = u + at and s = ut + ½at²."
+    ],
+    "misconception": "Zero displacement at the end of a trip does not imply zero distance or zero average speed.",
+    "activity": "Plot a walker at positions 0, 4, 4 and 0 m at 0, 2, 4 and 6 s. Draw straight segments, calculate each slope and match them to forward motion, rest and return.",
+    "example": "A bicycle accelerates uniformly from 2 to 10 m/s in 4 s. How far does it go?",
+    "steps": [
+      "Acceleration is (10 − 2) ÷ 4 = 2 m/s².",
+      "Average velocity is (2 + 10) ÷ 2 = 6 m/s.",
+      "Displacement is 6 × 4 = 24 m."
+    ],
+    "exit": "Can an object accelerate while moving at constant speed?",
+    "answer": "Yes. Changing direction in uniform circular motion changes velocity."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Distinguish distance from displacement.",
+      "solution": "Distance is total path length. Displacement is directed change in position.",
+      "rubric": [
+        "Distance is total path length.",
+        "Displacement is directed change in position."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "What are the SI units of velocity and acceleration?",
+      "solution": "Velocity uses m/s. Acceleration uses m/s².",
+      "rubric": [
+        "Velocity uses m/s.",
+        "Acceleration uses m/s²."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "A walker goes 7 m east then 2 m west. Find distance and displacement.",
+      "solution": "Distance is 9 m. Displacement is 5 m east.",
+      "rubric": [
+        "Distance is 9 m.",
+        "Displacement is 5 m east."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "What is the slope of a straight position–time graph?",
+      "solution": "It is position change divided by time change. It gives constant velocity.",
+      "rubric": [
+        "It is position change divided by time change.",
+        "It gives constant velocity."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A runner covers 400 m in 80 s. Find average speed.",
+      "solution": "Divide distance by time. 400 ÷ 80 = 5 m/s.",
+      "rubric": [
+        "Divide distance by time.",
+        "400 ÷ 80 = 5 m/s."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "What does a horizontal velocity–time line at 6 m/s show?",
+      "solution": "Velocity is constant at 6 m/s. Acceleration is zero.",
+      "rubric": [
+        "Velocity is constant at 6 m/s.",
+        "Acceleration is zero."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "An object starts from rest at 3 m/s² for 4 s. Find final speed.",
+      "solution": "Use v = 0 + at. Speed reaches 12 m/s.",
+      "rubric": [
+        "Use v = 0 + at.",
+        "Speed reaches 12 m/s."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "What does negative velocity indicate?",
+      "solution": "Motion is towards decreasing position. It does not by itself imply slowing.",
+      "rubric": [
+        "Motion is towards decreasing position.",
+        "It does not by itself imply slowing."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "How does a reference point help describe motion?",
+      "solution": "It defines where positions are measured from. Changes in those positions indicate motion.",
+      "rubric": [
+        "It defines where positions are measured from.",
+        "Changes in those positions indicate motion."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "What is uniform circular motion?",
+      "solution": "The path is circular. Speed is constant.",
+      "rubric": [
+        "The path is circular.",
+        "Speed is constant."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A bicycle slows from 12 to 4 m/s in 4 s. Calculate acceleration.",
+      "solution": "Velocity change is −8 m/s. Divide by 4 s. Acceleration is −2 m/s².",
+      "rubric": [
+        "Velocity change is −8 m/s.",
+        "Divide by 4 s.",
+        "Acceleration is −2 m/s²."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A car travels at 8 m/s for 5 s then rests for 5 s. Find average speed.",
+      "solution": "Distance is 40 m. Elapsed time is 10 s. Average speed is 4 m/s.",
+      "rubric": [
+        "Distance is 40 m.",
+        "Elapsed time is 10 s.",
+        "Average speed is 4 m/s."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Explain why a complete circular lap gives zero average velocity.",
+      "solution": "Final position equals initial position. Displacement is zero. Dividing by positive time gives zero.",
+      "rubric": [
+        "Final position equals initial position.",
+        "Displacement is zero.",
+        "Dividing by positive time gives zero."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Find displacement from rest after 6 s at uniform acceleration 2 m/s².",
+      "solution": "Use s = ut + ½at². The first term is zero. ½ × 2 × 36 = 36 m.",
+      "rubric": [
+        "Use s = ut + ½at².",
+        "The first term is zero.",
+        "½ × 2 × 36 = 36 m."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A particle moves from x = −3 m to x = 9 m in 4 s. Find average velocity.",
+      "solution": "Subtract initial position. Displacement is +12 m. Average velocity is +3 m/s.",
+      "rubric": [
+        "Subtract initial position.",
+        "Displacement is +12 m.",
+        "Average velocity is +3 m/s."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Relate the area under a constant positive velocity graph to displacement.",
+      "solution": "The area is rectangular. Height is velocity and width is time. Their product gives displacement.",
+      "rubric": [
+        "The area is rectangular.",
+        "Height is velocity and width is time.",
+        "Their product gives displacement."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A stone starts falling from rest. Ignore drag and use g = 9.8 m/s². Find velocity after 2 s.",
+      "solution": "Choose downward positive. Use v = gt. Velocity is 19.6 m/s downwards.",
+      "rubric": [
+        "Choose downward positive.",
+        "Use v = gt.",
+        "Velocity is 19.6 m/s downwards."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "How can an object move at negative velocity and speed up?",
+      "solution": "Take initial velocity −2 m/s. A later value of −5 m/s has greater magnitude. The motion speeds up in the negative direction.",
+      "rubric": [
+        "Take initial velocity −2 m/s.",
+        "A later value of −5 m/s has greater magnitude.",
+        "The motion speeds up in the negative direction."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A car uniformly accelerates from 5 to 15 m/s over 50 m. Find acceleration.",
+      "solution": "Use v² − u² = 2as. 225 − 25 = 100a. Acceleration is 2 m/s².",
+      "rubric": [
+        "Use v² − u² = 2as.",
+        "225 − 25 = 100a.",
+        "Acceleration is 2 m/s²."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A point moves 3 m east then 4 m north. Compare path and displacement magnitude.",
+      "solution": "Path length is 7 m. Displacement forms the hypotenuse. Its magnitude is √(9 + 16) = 5 m.",
+      "rubric": [
+        "Path length is 7 m.",
+        "Displacement forms the hypotenuse.",
+        "Its magnitude is √(9 + 16) = 5 m."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A train accelerates uniformly from 10 m/s at 2 m/s² for 5 s. Find final velocity and displacement.",
+      "solution": "Velocity change is 10 m/s. Final velocity is 20 m/s. Mean velocity is 15 m/s. Displacement is 75 m.",
+      "rubric": [
+        "Velocity change is 10 m/s.",
+        "Final velocity is 20 m/s.",
+        "Mean velocity is 15 m/s.",
+        "Displacement is 75 m."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A runner goes 60 m east in 10 s and 40 m west in 10 s. Compare average speed and velocity.",
+      "solution": "Distance is 100 m. Displacement is 20 m east. Average speed is 5 m/s. Average velocity is 1 m/s east.",
+      "rubric": [
+        "Distance is 100 m.",
+        "Displacement is 20 m east.",
+        "Average speed is 5 m/s.",
+        "Average velocity is 1 m/s east."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A velocity graph rises linearly from 0 to 8 m/s over 4 s, then stays at 8 for 6 s. Find acceleration first and total distance.",
+      "solution": "Initial acceleration is 2 m/s². Triangle area gives 16 m. Rectangle area gives 48 m. Total distance is 64 m.",
+      "rubric": [
+        "Initial acceleration is 2 m/s².",
+        "Triangle area gives 16 m.",
+        "Rectangle area gives 48 m.",
+        "Total distance is 64 m."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A vehicle brakes uniformly from 20 m/s to rest in 5 s. Find stopping distance and acceleration.",
+      "solution": "Final velocity is zero. Acceleration is −4 m/s². Average velocity is 10 m/s. Stopping distance is 50 m.",
+      "rubric": [
+        "Final velocity is zero.",
+        "Acceleration is −4 m/s².",
+        "Average velocity is 10 m/s.",
+        "Stopping distance is 50 m."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Why does a straight line on a velocity graph have a different meaning from one on a position graph?",
+      "solution": "Position slope gives velocity. A straight position line means constant velocity. Velocity slope gives acceleration. A sloping straight velocity line indicates constant nonzero acceleration.",
+      "rubric": [
+        "Position slope gives velocity.",
+        "A straight position line means constant velocity.",
+        "Velocity slope gives acceleration.",
+        "A sloping straight velocity line indicates constant nonzero acceleration."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A ball moves upwards at 20 m/s under downward acceleration 10 m/s². Find time and height to the top.",
+      "solution": "Take upward as positive. At the top v = 0. 0 = 20 − 10t gives 2 s. Mean upward velocity 10 m/s gives height 20 m.",
+      "rubric": [
+        "Take upward as positive.",
+        "At the top v = 0.",
+        "0 = 20 − 10t gives 2 s.",
+        "Mean upward velocity 10 m/s gives height 20 m."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A graph shows +4 m/s for 3 s and −2 m/s for 5 s. Find distance and displacement.",
+      "solution": "First segment contributes +12 m. Second contributes −10 m. Net displacement is +2 m. Total distance is 22 m.",
+      "rubric": [
+        "First segment contributes +12 m.",
+        "Second contributes −10 m.",
+        "Net displacement is +2 m.",
+        "Total distance is 22 m."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A pupil uses v = u + at with the initial acceleration for a whole journey. When is this justified?",
+      "solution": "The equation applies directly for constant acceleration. The initial value must remain applicable. Stops or changes in acceleration invalidate that assumption. Analyse constant-acceleration intervals separately.",
+      "rubric": [
+        "The equation applies directly for constant acceleration.",
+        "The initial value must remain applicable.",
+        "Stops or changes in acceleration invalidate that assumption.",
+        "Analyse constant-acceleration intervals separately."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Car A travels at 12 m/s. Car B starts 30 m behind at 15 m/s on the same straight road. When and where does B catch A relative to A’s start?",
+      "solution": "The closing speed is 3 m/s. The initial gap is 30 m. Catch-up time is 10 s. A travels 120 m before they meet.",
+      "rubric": [
+        "The closing speed is 3 m/s.",
+        "The initial gap is 30 m.",
+        "Catch-up time is 10 s.",
+        "A travels 120 m before they meet."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A cyclist moves uniformly around a circular track of radius 7 m in 22 s. Use π = 22/7. Find distance, average speed and average velocity over one lap.",
+      "solution": "Circumference is 2πr. Distance is 44 m. Average speed is 2 m/s. Average velocity is zero because displacement is zero.",
+      "rubric": [
+        "Circumference is 2πr.",
+        "Distance is 44 m.",
+        "Average speed is 2 m/s.",
+        "Average velocity is zero because displacement is zero."
+      ]
+    }
+  ]
+}

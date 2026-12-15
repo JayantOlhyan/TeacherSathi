@@ -81,8 +81,10 @@ describe.each(chapters)("Class 10 $subject $chapter", ({ subject, chapter }) => 
   })
 })
 
-it("rejects a different grade", () => {
-  expect(getPack("class-9", "science", "chapter-1")).toBeUndefined()
+it("keeps the current Grade 9 book separate from Grade 10", () => {
+  expect(getPack("class-9", "science", "chapter-1")?.lesson.objective).toBeTruthy()
+  expect(getPack("class-9", "science", "chapter-1")).not.toBe(getPack("class-10", "science", "chapter-1"))
+  expect(getPack("class-11", "science", "chapter-1")).toBeUndefined()
 })
 
 it.each([

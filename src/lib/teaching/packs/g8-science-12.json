@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "How Nature Works in Harmony",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu112.pdf",
+    "pages": "190–209"
+  },
+  "lesson": {
+    "objective": "Interpret a food web and explain how a change in one population can affect others.",
+    "revision": [
+      "An ecosystem includes interacting organisms and non-living surroundings.",
+      "Producers make food. Consumers obtain energy by feeding. Decomposers recycle nutrients.",
+      "Food web arrows point from food to the organism receiving energy.",
+      "Interactions include competition, predation, mutualism and parasitism."
+    ],
+    "misconception": "A food web is not a fixed prediction. Alternative foods and other environmental changes can modify outcomes.",
+    "activity": "Build a web from grass, seeds, grasshoppers, mice, frogs, snakes and hawks using plausible feeding links. Trace two routes to a predator and predict how fewer insects could affect each.",
+    "example": "A pond has fewer insects one season. Must every fish decline?",
+    "steps": [
+      "Some fish depend strongly on insects.",
+      "Others can use algae or different prey.",
+      "The outcome depends on the feeding links and other conditions."
+    ],
+    "exit": "What role do decomposers play when a leaf falls?",
+    "answer": "They break down organic material, returning nutrients that producers can use."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Define a habitat and give an example.",
+      "solution": "It is a place providing suitable living conditions. A pond can be a frog’s habitat.",
+      "rubric": [
+        "It is a place providing suitable living conditions.",
+        "A pond can be a frog’s habitat."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Give one biotic and one abiotic pond component.",
+      "solution": "Algae are living components. Water is a non-living component.",
+      "rubric": [
+        "Algae are living components.",
+        "Water is a non-living component."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "What is a producer? Give an example.",
+      "solution": "It makes its own food. Grass is one example.",
+      "rubric": [
+        "It makes its own food.",
+        "Grass is one example."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "What is a consumer? Give an example.",
+      "solution": "It obtains food from other organisms. A grazing deer is a consumer.",
+      "rubric": [
+        "It obtains food from other organisms.",
+        "A grazing deer is a consumer."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "How do decomposers help an ecosystem?",
+      "solution": "They break down dead organic matter. They return nutrients to circulation.",
+      "rubric": [
+        "They break down dead organic matter.",
+        "They return nutrients to circulation."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Distinguish a predator from prey.",
+      "solution": "A predator hunts another animal. Prey is the animal hunted.",
+      "rubric": [
+        "A predator hunts another animal.",
+        "Prey is the animal hunted."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Give an example of competition and the shared resource.",
+      "solution": "Neighbouring plants may compete. They may need the same limited light.",
+      "rubric": [
+        "Neighbouring plants may compete.",
+        "They may need the same limited light."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "What is mutualism? Give an example.",
+      "solution": "Both partners benefit. A pollinating bee and a flowering plant can benefit each other.",
+      "rubric": [
+        "Both partners benefit.",
+        "A pollinating bee and a flowering plant can benefit each other."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "What is parasitism? Give an example.",
+      "solution": "One organism benefits while its host is harmed. A tick feeding on a dog illustrates it.",
+      "rubric": [
+        "One organism benefits while its host is harmed.",
+        "A tick feeding on a dog illustrates it."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Name two ecosystem benefits for people.",
+      "solution": "Plants provide food. Vegetation can protect soil.",
+      "rubric": [
+        "Plants provide food.",
+        "Vegetation can protect soil."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Explain grass → grasshopper → frog.",
+      "solution": "Grass produces food. A grasshopper eats grass. A frog receives energy by eating the grasshopper.",
+      "rubric": [
+        "Grass produces food.",
+        "A grasshopper eats grass.",
+        "A frog receives energy by eating the grasshopper."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Compare food chains and webs.",
+      "solution": "A chain traces one feeding pathway. A web connects multiple pathways. A web can represent alternative foods.",
+      "rubric": [
+        "A chain traces one feeding pathway.",
+        "A web connects multiple pathways.",
+        "A web can represent alternative foods."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "How do pollinating insects and flowers benefit each other?",
+      "solution": "Flowers supply nectar or pollen. Insects transfer pollen. Pollination supports seed production.",
+      "rubric": [
+        "Flowers supply nectar or pollen.",
+        "Insects transfer pollen.",
+        "Pollination supports seed production."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Why might plants grow poorly after a long drought?",
+      "solution": "Soil moisture falls. Water uptake becomes limited. Photosynthesis and growth can decline.",
+      "rubric": [
+        "Soil moisture falls.",
+        "Water uptake becomes limited.",
+        "Photosynthesis and growth can decline."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Differentiate a population, a community and an ecosystem.",
+      "solution": "A population contains one species in an area. A community includes different populations. An ecosystem also includes their physical environment and interactions.",
+      "rubric": [
+        "A population contains one species in an area.",
+        "A community includes different populations.",
+        "An ecosystem also includes their physical environment and interactions."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "How does shade from a tree affect other organisms?",
+      "solution": "It reduces incoming light. It may keep the ground cooler. Shade-tolerant species may benefit.",
+      "rubric": [
+        "It reduces incoming light.",
+        "It may keep the ground cooler.",
+        "Shade-tolerant species may benefit."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Why do food webs often start with green plants?",
+      "solution": "Plants absorb light energy. They make carbohydrates. Consumers obtain stored energy through feeding.",
+      "rubric": [
+        "Plants absorb light energy.",
+        "They make carbohydrates.",
+        "Consumers obtain stored energy through feeding."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Give three possible effects of removing pond plants.",
+      "solution": "Shelter may decline. Plant-eating animals may lose food. Photosynthetic oxygen production may fall.",
+      "rubric": [
+        "Shelter may decline.",
+        "Plant-eating animals may lose food.",
+        "Photosynthetic oxygen production may fall."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Explain how dead leaves can support new plant growth.",
+      "solution": "Decomposers break leaves down. Mineral nutrients return to soil. Roots absorb available nutrients.",
+      "rubric": [
+        "Decomposers break leaves down.",
+        "Mineral nutrients return to soil.",
+        "Roots absorb available nutrients."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Compare a forest and a pond as ecosystems.",
+      "solution": "A forest is terrestrial. A pond is aquatic. Both contain living communities interacting with non-living conditions.",
+      "rubric": [
+        "A forest is terrestrial.",
+        "A pond is aquatic.",
+        "Both contain living communities interacting with non-living conditions."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Trace a possible consequence of fewer frogs in a simple grass–insect–frog chain.",
+      "solution": "Fewer frogs may eat fewer insects. Insect numbers may rise. Grass may experience more feeding. Other insect predators could alter this outcome.",
+      "rubric": [
+        "Fewer frogs may eat fewer insects.",
+        "Insect numbers may rise.",
+        "Grass may experience more feeding.",
+        "Other insect predators could alter this outcome."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Construct a food web with one producer, two herbivores and a shared predator.",
+      "solution": "Grass is the producer. Rabbits feed on grass. Grass-eating mice also consume it. A hawk may prey on both.",
+      "rubric": [
+        "Grass is the producer.",
+        "Rabbits feed on grass.",
+        "Grass-eating mice also consume it.",
+        "A hawk may prey on both."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Compare predation and parasitism using two examples.",
+      "solution": "A hawk eating a mouse benefits. The mouse is killed. A tick obtains food from a dog. The dog is harmed but usually survives the feeding event.",
+      "rubric": [
+        "A hawk eating a mouse benefits.",
+        "The mouse is killed.",
+        "A tick obtains food from a dog.",
+        "The dog is harmed but usually survives the feeding event."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Why might a food web resist a change better than a single chain suggests?",
+      "solution": "Consumers may have several foods. One prey type may decline. An alternative prey may partly replace it. Other populations may then experience extra pressure.",
+      "rubric": [
+        "Consumers may have several foods.",
+        "One prey type may decline.",
+        "An alternative prey may partly replace it.",
+        "Other populations may then experience extra pressure."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Explain two ecosystem services with mechanisms.",
+      "solution": "Plant roots hold soil. This reduces erosion. Pollinators carry pollen. This supports production of many fruits and seeds.",
+      "rubric": [
+        "Plant roots hold soil.",
+        "This reduces erosion.",
+        "Pollinators carry pollen.",
+        "This supports production of many fruits and seeds."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "How could a school investigate links between shade and ground plants without disturbing them?",
+      "solution": "Select equally sized shaded and sunny plots. Record kinds and counts of plants. Repeat across several pairs of plots. Consider differences in soil moisture before attributing effects to light.",
+      "rubric": [
+        "Select equally sized shaded and sunny plots.",
+        "Record kinds and counts of plants.",
+        "Repeat across several pairs of plots.",
+        "Consider differences in soil moisture before attributing effects to light."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "How might a decline in decomposers affect a woodland?",
+      "solution": "Dead material could accumulate. Nutrient recycling could slow. Fewer minerals might become available to roots. Plant growth could eventually decline.",
+      "rubric": [
+        "Dead material could accumulate.",
+        "Nutrient recycling could slow.",
+        "Fewer minerals might become available to roots.",
+        "Plant growth could eventually decline."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Trace energy and matter through a simple ecosystem and distinguish their paths.",
+      "solution": "Light supplies energy to producers. Consumers receive energy in food. Energy is eventually dispersed as heat. Decomposers return matter for reuse.",
+      "rubric": [
+        "Light supplies energy to producers.",
+        "Consumers receive energy in food.",
+        "Energy is eventually dispersed as heat.",
+        "Decomposers return matter for reuse."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A stream receives waste from nearby buildings. Describe a possible chain of effects and a response.",
+      "solution": "Water quality can decline. Sensitive organisms may disappear. Predators may lose food. Prevent untreated waste from entering the stream.",
+      "rubric": [
+        "Water quality can decline.",
+        "Sensitive organisms may disappear.",
+        "Predators may lose food.",
+        "Prevent untreated waste from entering the stream."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A pupil labels a bird as only a herbivore after seeing it eat seeds. Assess the claim.",
+      "solution": "The observation confirms seed eating. It does not rule out other foods. Observe feeding across times and seasons. Include insect links in the web if supported by evidence.",
+      "rubric": [
+        "The observation confirms seed eating.",
+        "It does not rule out other foods.",
+        "Observe feeding across times and seasons.",
+        "Include insect links in the web if supported by evidence."
+      ]
+    }
+  ]
+}

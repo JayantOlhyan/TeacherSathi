@@ -2,7 +2,7 @@
   "questions": [
     {
       "id": "181",
-      "question": "A closed figure bounded by three intersecting lines is a:",
+      "question": "What is the specific name for a polygon with exactly three sides?",
       "options": [
         {
           "id": "A",
@@ -18,12 +18,12 @@
         },
         {
           "id": "D",
-          "text": "Polygon"
+          "text": "Pentagon"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Three straight sides that enclose a region form a triangle."
     },
     {
       "id": "182",
@@ -48,11 +48,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Draw a parallel to one side through the opposite vertex. The three angles fit along a straight line."
     },
     {
       "id": "183",
-      "question": "A triangle with all three sides equal is:",
+      "question": "Which name specifically means that all three sides of a triangle are equal?",
       "options": [
         {
           "id": "A",
@@ -73,7 +73,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Equilateral means all three sides have equal length."
     },
     {
       "id": "184",
@@ -98,11 +98,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The three equal angles share 180°, giving 60° each."
     },
     {
       "id": "185",
-      "question": "A triangle with exactly two equal sides is:",
+      "question": "How is a triangle with exactly two equal sides classified by side lengths?",
       "options": [
         {
           "id": "A",
@@ -118,12 +118,12 @@
         },
         {
           "id": "D",
-          "text": "Obtuse"
+          "text": "No such triangle exists"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Two equal sides give an isosceles triangle with equal base angles."
     },
     {
       "id": "186",
@@ -148,7 +148,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Subtract the given angles from 180° to get 180° − 50° − 60° = 70°."
     },
     {
       "id": "187",
@@ -173,7 +173,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The exterior angle and adjacent interior angle sum to 180°, leaving the two remote interior angles."
     },
     {
       "id": "188",
@@ -198,7 +198,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A right angle measures exactly 90°."
     },
     {
       "id": "189",
@@ -223,7 +223,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Two angles greater than 90° would already exceed 180°."
     },
     {
       "id": "190",
@@ -248,7 +248,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A scalene triangle has three different side lengths."
     },
     {
       "id": "191",
@@ -273,7 +273,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The remote angles add to 110°, so the missing angle is 110° − 40°."
     },
     {
       "id": "192",
@@ -298,7 +298,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "3 + 4 = 7 cm falls short of the 8 cm third side."
     },
     {
       "id": "193",
@@ -323,7 +323,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The equal angles share 180° − 90° = 90°, giving 45° each."
     },
     {
       "id": "194",
@@ -348,7 +348,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The ratio has six parts of 30° each, giving 30°, 60° and 90°."
     },
     {
       "id": "195",
@@ -373,7 +373,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "An exterior angle supplements the 60° interior angle, so it is 120°."
     },
     {
       "id": "196",
@@ -398,7 +398,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Equality would place the vertices on a straight line rather than enclose an area."
     },
     {
       "id": "197",
@@ -423,7 +423,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Subtracting 100° leaves 80° for two equal angles, so each is 40°."
     },
     {
       "id": "198",
@@ -448,7 +448,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The base angles total 130°, leaving 50° at the vertex."
     },
     {
       "id": "199",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "One right angle gives the first classification. Equal angles imply equal opposite sides."
     },
     {
       "id": "200",
@@ -498,11 +498,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The proposed angles total 190°, exceeding the required 180°."
     },
     {
       "id": "201",
-      "question": "The exterior angles of a triangle add up to:",
+      "question": "Taking one non-reflex exterior angle at each vertex of a triangle, what is their sum?",
       "options": [
         {
           "id": "A",
@@ -523,11 +523,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Taking one exterior angle at each vertex gives 3 × 180° − 180° = 360°."
     },
     {
       "id": "202",
-      "question": "A broken pole touches ground 5m from base. Broken part is 13m. Unbroken height?",
+      "question": "A pole breaks and the top touches level ground 5 m from the base. The broken part is 13 m long. If the lower part is vertical, how tall is it?",
       "options": [
         {
           "id": "A",
@@ -548,11 +548,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The upright part and the ground form a right angle, so the height squared is 13² − 5² = 144."
     },
     {
       "id": "203",
-      "question": "In ∆ABC, if ∠A = ∠B + ∠C, then ∆ABC is:",
+      "question": "In triangle ABC, ∠A = ∠B + ∠C. Which classification is guaranteed?",
       "options": [
         {
           "id": "A",
@@ -560,7 +560,7 @@
         },
         {
           "id": "B",
-          "text": "Isosceles"
+          "text": "Acute-angled"
         },
         {
           "id": "C",
@@ -568,12 +568,12 @@
         },
         {
           "id": "D",
-          "text": "Obtuse"
+          "text": "Obtuse-angled"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Substituting ∠A for ∠B + ∠C gives 2∠A = 180°, so ∠A is 90°."
     },
     {
       "id": "204",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "5² + 12² = 25 + 144 = 169 = 13², so the converse of Pythagoras applies."
     },
     {
       "id": "205",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "If the angle is x then x exceeds 180° − x, so x exceeds 90°."
     },
     {
       "id": "206",
@@ -648,7 +648,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The two shorter sides require x + x + 1 > x + 2. Thus x > 1 and the smallest integer is 2."
     },
     {
       "id": "207",
@@ -673,7 +673,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The equal remote angles share 105°, giving 52.5° each."
     },
     {
       "id": "208",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The side opposite the largest angle is longest, and the right angle is largest."
     },
     {
       "id": "209",
@@ -723,7 +723,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Equal sides imply equal angles at Q and R. Each is (180° − 40°) ÷ 2."
     },
     {
       "id": "210",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A perpendicular is the shortest distance to a line. Thus the heights from A, B and C are at most AB, BC and CA respectively, and at least one is strictly shorter."
     }
   ]
 }

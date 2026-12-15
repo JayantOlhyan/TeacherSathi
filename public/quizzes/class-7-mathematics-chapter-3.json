@@ -23,7 +23,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The first place after the decimal point counts tenths, so 9 tenths is 0.9."
     },
     {
       "id": "62",
@@ -48,7 +48,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A thousandth is 1 divided by 1,000, so 1,000 such pieces make a whole."
     },
     {
       "id": "63",
@@ -56,24 +56,24 @@
       "options": [
         {
           "id": "A",
-          "text": "Thirteen and one-hundredths"
+          "text": "Thirteen and one hundredth"
         },
         {
           "id": "B",
-          "text": "Thirteen and one-tenths"
+          "text": "Thirteen and one tenth"
         },
         {
           "id": "C",
-          "text": "One thirty-one"
+          "text": "One and thirty-one hundredths"
         },
         {
           "id": "D",
-          "text": "Thirteen point zero one"
+          "text": "Thirteen and eleven tenths"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The 1 after the decimal point represents one tenth."
     },
     {
       "id": "64",
@@ -98,7 +98,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The units match and 3 tenths exceeds 2 tenths."
     },
     {
       "id": "65",
@@ -123,7 +123,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Add whole parts and tenths separately to get 7 units and 9 tenths."
     },
     {
       "id": "66",
@@ -148,7 +148,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "One of ten equal parts of a unit is 0.1."
     },
     {
       "id": "67",
@@ -173,7 +173,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "76 tenths equals 7 units and 6 tenths."
     },
     {
       "id": "68",
@@ -198,7 +198,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "56 tenths minus 23 tenths leaves 33 tenths."
     },
     {
       "id": "69",
@@ -223,7 +223,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "45 hundredths is 0.45, which added to 4 gives 4.45."
     },
     {
       "id": "70",
@@ -248,11 +248,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Writing the numbers as 0.90, 1.01 and 1.10 shows the increase."
     },
     {
       "id": "71",
-      "question": "Hand is 12.4 units, palm is 6.7 units. Longest finger length is:",
+      "question": "A hand measures 12.4 units from wrist to fingertip. Along that line the palm accounts for 6.7 units. How long is the finger?",
       "options": [
         {
           "id": "A",
@@ -273,7 +273,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Subtract the palm length from the total to get 12.4 − 6.7 = 5.7."
     },
     {
       "id": "72",
@@ -298,7 +298,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "24 tenths minus 9 tenths leaves 15 tenths of a centimetre."
     },
     {
       "id": "73",
@@ -323,7 +323,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Compare the whole parts first. 13 exceeds 3 regardless of trailing zeros."
     },
     {
       "id": "74",
@@ -348,7 +348,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Align 18.0 with 8.8 to obtain 26.8."
     },
     {
       "id": "75",
@@ -373,7 +373,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Each step adds 0.05, so 4.50 becomes 4.55."
     },
     {
       "id": "76",
@@ -398,7 +398,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Subtract 3.5 each time, giving 29.5 − 3.5 = 26."
     },
     {
       "id": "77",
@@ -423,7 +423,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "0.10 is ten hundredths and also one tenth."
     },
     {
       "id": "78",
@@ -448,7 +448,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Adding 0.2 and 0.5 gives 0.7, then another 0.7 gives 1.4 cm."
     },
     {
       "id": "79",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Regroup 10.4 as 9 units and 14 tenths to subtract 4.5."
     },
     {
       "id": "80",
@@ -498,7 +498,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "124 tenths makes 12 whole units and 4 tenths."
     },
     {
       "id": "81",
@@ -523,7 +523,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The fractional parts are 9 thousandths and 90 thousandths."
     },
     {
       "id": "82",
@@ -548,7 +548,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Write 17 as 17.000, then subtract 16.198 to get 0.802."
     },
     {
       "id": "83",
@@ -573,7 +573,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "1.01 is only 0.01 away, while the other distances are at least 0.10."
     },
     {
       "id": "84",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Align the places and calculate 34.505 − 18.100 = 16.405."
     },
     {
       "id": "85",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "236 thousandths plus 487 thousandths equals 723 thousandths."
     },
     {
       "id": "86",
@@ -648,7 +648,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Each step adds 0.11, so 10.78 becomes 10.89."
     },
     {
       "id": "87",
@@ -673,11 +673,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Ten hundredths is one tenth, written 0.1."
     },
     {
       "id": "88",
-      "question": "To locate 4.185 on a number line, magnify the gap between:",
+      "question": "Which two consecutive hundredths enclose 4.185 on the number line?",
       "options": [
         {
           "id": "A",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "4.185 lies halfway between 4.180 and 4.190."
     },
     {
       "id": "89",
@@ -723,7 +723,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Subtract 2.4 from 2.7 to get 0.3 cm."
     },
     {
       "id": "90",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Write 0.6 as 0.600 and add 934 + 600 thousandths to obtain 1.534."
     }
   ]
 }

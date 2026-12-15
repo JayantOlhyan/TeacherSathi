@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What does a household budget compare?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only bank opening hours"
+        },
+        {
+          "id": "B",
+          "text": "Only prices of luxury goods"
+        },
+        {
+          "id": "C",
+          "text": "Expected income and planned expenses"
+        },
+        {
+          "id": "D",
+          "text": "Only the family’s ages"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "A budget allocates available income across needs, wants and savings."
+    },
+    {
+      "id": "2",
+      "question": "Which is household income?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rent paid"
+        },
+        {
+          "id": "B",
+          "text": "Wages received"
+        },
+        {
+          "id": "C",
+          "text": "A school fee"
+        },
+        {
+          "id": "D",
+          "text": "A grocery bill"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Wages bring money into the household."
+    },
+    {
+      "id": "3",
+      "question": "What is saving over a period?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Income left after spending"
+        },
+        {
+          "id": "B",
+          "text": "Total spending"
+        },
+        {
+          "id": "C",
+          "text": "Every loan taken"
+        },
+        {
+          "id": "D",
+          "text": "The largest purchase"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Unspent income can be set aside for future needs."
+    },
+    {
+      "id": "4",
+      "question": "A learner receives ₹600 and spends ₹450. How much remains?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹250"
+        },
+        {
+          "id": "B",
+          "text": "₹1,050"
+        },
+        {
+          "id": "C",
+          "text": "₹150"
+        },
+        {
+          "id": "D",
+          "text": "₹450"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Subtract 450 from 600."
+    },
+    {
+      "id": "5",
+      "question": "A household budgets ₹800 each for four equal purchases. What is the total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹804"
+        },
+        {
+          "id": "B",
+          "text": "₹2,400"
+        },
+        {
+          "id": "C",
+          "text": "₹200"
+        },
+        {
+          "id": "D",
+          "text": "₹3,200"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Four lots of ₹800 cost ₹3,200."
+    },
+    {
+      "id": "6",
+      "question": "What does an insurance premium represent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The full amount of any claim"
+        },
+        {
+          "id": "B",
+          "text": "Payment for agreed insurance cover"
+        },
+        {
+          "id": "C",
+          "text": "A company share"
+        },
+        {
+          "id": "D",
+          "text": "A household wage"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "A premium pays for cover under specified conditions."
+    },
+    {
+      "id": "7",
+      "question": "What distinguishes compound interest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It always gives the same annual amount."
+        },
+        {
+          "id": "B",
+          "text": "It applies only to cash kept at home."
+        },
+        {
+          "id": "C",
+          "text": "Interest can earn further interest."
+        },
+        {
+          "id": "D",
+          "text": "It excludes the principal."
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Accumulated interest joins the amount used for later calculations."
+    },
+    {
+      "id": "8",
+      "question": "What is income tax based on?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only cash withdrawals"
+        },
+        {
+          "id": "B",
+          "text": "The number of rooms at home"
+        },
+        {
+          "id": "C",
+          "text": "Every item someone owns"
+        },
+        {
+          "id": "D",
+          "text": "Taxable income"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "This tax relates to income measured under the applicable tax rules."
+    },
+    {
+      "id": "9",
+      "question": "A hypothetical account earns 10% annually, compounded once a year. What does ₹1,000 become after two years with no transactions or fees?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹1,210"
+        },
+        {
+          "id": "B",
+          "text": "₹1,200"
+        },
+        {
+          "id": "C",
+          "text": "₹1,100"
+        },
+        {
+          "id": "D",
+          "text": "₹1,020"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "The first year ends at ₹1,100 and the second adds ₹110."
+    },
+    {
+      "id": "10",
+      "question": "Two students each save ₹100. One receives ₹500 and the other ₹800. Who saves the larger share?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neither has savings"
+        },
+        {
+          "id": "B",
+          "text": "The student receiving ₹800"
+        },
+        {
+          "id": "C",
+          "text": "Both save the same percentage"
+        },
+        {
+          "id": "D",
+          "text": "The student receiving ₹500"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "₹100 is 20% of ₹500 but 12.5% of ₹800."
+    }
+  ]
+}

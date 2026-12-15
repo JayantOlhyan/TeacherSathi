@@ -1,4 +1,10 @@
 {
+  "source": {
+    "book": "Exploring Society: India and Beyond, Grade 7, Part 2",
+    "title": "India and Her Neighbours",
+    "url": "https://ncert.nic.in/textbook/pdf/gees202.pdf",
+    "chapter": 2
+  },
   "questions": [
     {
       "id": "1",
@@ -6,11 +12,11 @@
       "options": [
         {
           "id": "A",
-          "text": "7"
+          "text": "5"
         },
         {
           "id": "B",
-          "text": "5"
+          "text": "7"
         },
         {
           "id": "C",
@@ -22,8 +28,8 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "The chapter lists Pakistan, Afghanistan, China, Nepal, Bhutan, Bangladesh and Myanmar as land neighbours. (p. 30)"
     },
     {
       "id": "2",
@@ -31,7 +37,7 @@
       "options": [
         {
           "id": "A",
-          "text": "China"
+          "text": "Maldives"
         },
         {
           "id": "B",
@@ -39,7 +45,7 @@
         },
         {
           "id": "C",
-          "text": "Maldives"
+          "text": "China"
         },
         {
           "id": "D",
@@ -47,16 +53,16 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "C",
+      "explanation": "The chapter places China’s Tibet region along India’s northern boundary. (p. 30)"
     },
     {
       "id": "3",
-      "question": "Which country shares the longest border with India?",
+      "question": "Which neighbour shares a land border with West Bengal, Assam, Meghalaya, Tripura and Mizoram?",
       "options": [
         {
           "id": "A",
-          "text": "Bangladesh"
+          "text": "Bhutan"
         },
         {
           "id": "B",
@@ -64,7 +70,7 @@
         },
         {
           "id": "C",
-          "text": "Bhutan"
+          "text": "Bangladesh"
         },
         {
           "id": "D",
@@ -72,8 +78,8 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "C",
+      "explanation": "All five named states meet Bangladesh along India’s eastern border. (p. 36)"
     },
     {
       "id": "4",
@@ -81,7 +87,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Sri Lanka"
+          "text": "Afghanistan"
         },
         {
           "id": "B",
@@ -93,12 +99,12 @@
         },
         {
           "id": "D",
-          "text": "Afghanistan"
+          "text": "Sri Lanka"
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "Sri Lanka is an island south of mainland India, unlike the other listed countries. (pp. 30, 45–46)"
     },
     {
       "id": "5",
@@ -106,11 +112,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Bhutan"
+          "text": "Nepal"
         },
         {
           "id": "B",
-          "text": "Nepal"
+          "text": "Bhutan"
         },
         {
           "id": "C",
@@ -122,8 +128,8 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "Drukyul is the local name explained in the section on Bhutan. (p. 40)"
     },
     {
       "id": "6",
@@ -131,11 +137,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Himalayas"
+          "text": "Aravallis"
         },
         {
           "id": "B",
-          "text": "Aravallis"
+          "text": "Himalayas"
         },
         {
           "id": "C",
@@ -147,33 +153,33 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "The Himalayan region includes the borders with Nepal and Bhutan. (pp. 38–40)"
     },
     {
       "id": "7",
-      "question": "Which sea lies between India and Sri Lanka?",
+      "question": "Which pair consists of India’s immediate maritime neighbours to the south?",
       "options": [
         {
           "id": "A",
-          "text": "Palk Strait"
+          "text": "Sri Lanka and the Maldives"
         },
         {
           "id": "B",
-          "text": "Arabian Sea"
+          "text": "Nepal and Bhutan"
         },
         {
           "id": "C",
-          "text": "Red Sea"
+          "text": "China and Nepal"
         },
         {
           "id": "D",
-          "text": "Mediterranean Sea"
+          "text": "Myanmar and Bhutan"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Both island countries lie across water from India. Nepal and Bhutan are landlocked. (pp. 30, 45–48)"
     },
     {
       "id": "8",
@@ -181,7 +187,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Trade, religion and history"
+          "text": "Population only"
         },
         {
           "id": "B",
@@ -189,7 +195,7 @@
         },
         {
           "id": "C",
-          "text": "Population only"
+          "text": "Trade, religion and history"
         },
         {
           "id": "D",
@@ -197,8 +203,8 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "C",
+      "explanation": "Merchants exchanged goods and travellers carried traditions across the region. (pp. 31–33, 45–46)"
     },
     {
       "id": "9",
@@ -206,11 +212,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Myanmar"
+          "text": "Pakistan"
         },
         {
           "id": "B",
-          "text": "Pakistan"
+          "text": "Myanmar"
         },
         {
           "id": "C",
@@ -222,8 +228,8 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "Myanmar shares a land boundary with India on the eastern side. (pp. 30, 42–43)"
     },
     {
       "id": "10",
@@ -248,7 +254,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The chapter connects geography with cultural exchange and cooperation across borders. (pp. 29–31)"
     },
     {
       "id": "11",
@@ -273,7 +279,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Countries can coordinate work on shared concerns, such as managing the Sundarbans. (p. 37)"
     },
     {
       "id": "12",
@@ -298,11 +304,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Old sea and overland routes carried both goods and ideas. (pp. 31–33)"
     },
     {
       "id": "13",
-      "question": "Why is the Himalayas important in India's relations with its neighbours?",
+      "question": "Why are the Himalayas important in India’s relations with its neighbours?",
       "options": [
         {
           "id": "A",
@@ -323,15 +329,15 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Mountain terrain influences routes between communities, while rivers originating in the mountains link them. (pp. 38–40)"
     },
     {
       "id": "14",
-      "question": "Which neighbouring country is completely surrounded by India on three sides?",
+      "question": "Which country shares the Sundarbans mangrove region with India?",
       "options": [
         {
           "id": "A",
-          "text": "Bangladesh"
+          "text": "Afghanistan"
         },
         {
           "id": "B",
@@ -343,12 +349,12 @@
         },
         {
           "id": "D",
-          "text": "Afghanistan"
+          "text": "Bangladesh"
         }
       ],
       "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "The mangrove forest extends into both Bangladesh and India, making shared conservation important. (pp. 37–38)"
     },
     {
       "id": "15",
@@ -356,11 +362,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Countries working together on trade and development"
+          "text": "Avoiding communication"
         },
         {
           "id": "B",
-          "text": "Avoiding communication"
+          "text": "Countries working together on trade and development"
         },
         {
           "id": "C",
@@ -372,8 +378,8 @@
         }
       ],
       "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "Hydroelectric cooperation between Bhutan and India shows how neighbours can work on a common resource. (p. 40)"
     },
     {
       "id": "16",
@@ -381,7 +387,7 @@
       "options": [
         {
           "id": "A",
-          "text": "People have interacted through trade, migration and religion over centuries."
+          "text": "Geography has no influence on culture."
         },
         {
           "id": "B",
@@ -393,12 +399,12 @@
         },
         {
           "id": "D",
-          "text": "Geography has no influence on culture."
+          "text": "People have interacted through trade, migration and religion over centuries."
         }
       ],
       "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "Long contact helps explain ties such as the shared use of Bangla across a modern border. (p. 36)"
     },
     {
       "id": "17",
@@ -406,7 +412,7 @@
       "options": [
         {
           "id": "A",
-          "text": "They share geographical, historical and cultural connections with India."
+          "text": "They are located on different continents."
         },
         {
           "id": "B",
@@ -414,7 +420,7 @@
         },
         {
           "id": "C",
-          "text": "They are located on different continents."
+          "text": "They share geographical, historical and cultural connections with India."
         },
         {
           "id": "D",
@@ -422,8 +428,8 @@
         }
       ],
       "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "C",
+      "explanation": "Geographical proximity and centuries of exchange both help explain the relationship. (pp. 30–33)"
     },
     {
       "id": "18",
@@ -431,7 +437,7 @@
       "options": [
         {
           "id": "A",
-          "text": "It strengthens economies and improves cooperation."
+          "text": "It has no economic value."
         },
         {
           "id": "B",
@@ -443,12 +449,12 @@
         },
         {
           "id": "D",
-          "text": "It has no economic value."
+          "text": "It strengthens economies and improves cooperation."
         }
       ],
       "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "A trading route allows producers and buyers in different countries to exchange goods. (pp. 31–34)"
     },
     {
       "id": "19",
@@ -456,11 +462,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Mutual respect and cooperation"
+          "text": "Conflict"
         },
         {
           "id": "B",
-          "text": "Conflict"
+          "text": "Mutual respect and cooperation"
         },
         {
           "id": "C",
@@ -472,8 +478,8 @@
         }
       ],
       "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "Mutual respect makes continuing exchanges in education, health and transport possible. (p. 45)"
     },
     {
       "id": "20",
@@ -498,7 +504,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Land and sea routes link India with several societies with long histories of contact. (pp. 30–33)"
     },
     {
       "id": "21",
@@ -506,11 +512,11 @@
       "options": [
         {
           "id": "A",
-          "text": "It connects several neighbouring countries through land and sea routes."
+          "text": "It is completely isolated from other countries."
         },
         {
           "id": "B",
-          "text": "It is completely isolated from other countries."
+          "text": "It connects several neighbouring countries through land and sea routes."
         },
         {
           "id": "C",
@@ -522,33 +528,33 @@
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "India has neighbours across both its land boundaries and the surrounding seas. (pp. 30–32)"
     },
     {
       "id": "22",
-      "question": "If India did not share borders with neighbouring countries, which would most likely be affected?",
+      "question": "Which activities would a closure of land crossings most directly disrupt?",
       "options": [
         {
           "id": "A",
-          "text": "Regional trade, cultural exchange and international cooperation."
+          "text": "Fishing on an inland lake"
         },
         {
           "id": "B",
-          "text": "The formation of rivers."
+          "text": "Cross-border road trade and visits"
         },
         {
           "id": "C",
-          "text": "The Earth's rotation."
+          "text": "Local bus services within a village"
         },
         {
           "id": "D",
-          "text": "Climate patterns worldwide."
+          "text": "Domestic air travel between two state capitals"
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "Vehicles and visitors using the closed crossings would have to change plans or routes. (p. 43)"
     },
     {
       "id": "23",
@@ -573,7 +579,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Religious traditions and stories have travelled beyond the places where they began. (pp. 46, 50–51)"
     },
     {
       "id": "24",
@@ -581,7 +587,7 @@
       "options": [
         {
           "id": "A",
-          "text": "It promotes economic growth, security and regional stability."
+          "text": "It reduces communication."
         },
         {
           "id": "B",
@@ -589,7 +595,7 @@
         },
         {
           "id": "C",
-          "text": "It reduces communication."
+          "text": "It promotes economic growth, security and regional stability."
         },
         {
           "id": "D",
@@ -597,8 +603,8 @@
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "C",
+      "explanation": "Shared rivers and ecosystems cross political boundaries, so countries benefit from working together. (pp. 36–40)"
     },
     {
       "id": "25",
@@ -606,7 +612,7 @@
       "options": [
         {
           "id": "A",
-          "text": "They define territories while allowing peaceful cooperation and regulated movement."
+          "text": "They have no political importance."
         },
         {
           "id": "B",
@@ -618,12 +624,12 @@
         },
         {
           "id": "D",
-          "text": "They have no political importance."
+          "text": "They define territories while allowing peaceful cooperation and regulated movement."
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "The land crossing agreement described for Myanmar illustrates how governments can arrange movement across boundaries. (p. 43)"
     },
     {
       "id": "26",
@@ -648,7 +654,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A transport agreement can connect communities and markets on both sides. (pp. 42–43)"
     },
     {
       "id": "27",
@@ -656,7 +662,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Good relations with neighbouring countries contribute to peace and development."
+          "text": "Trade weakens international relations."
         },
         {
           "id": "B",
@@ -664,7 +670,7 @@
         },
         {
           "id": "C",
-          "text": "Trade weakens international relations."
+          "text": "Good relations with neighbouring countries contribute to peace and development."
         },
         {
           "id": "D",
@@ -672,33 +678,33 @@
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "C",
+      "explanation": "Projects involving shared water and energy show how cooperation can benefit both neighbours. (p. 40)"
     },
     {
       "id": "28",
-      "question": "Why do historians and geographers study India's neighbouring countries together?",
+      "question": "What can a map of rivers and a history of trade reveal together about India and its neighbours?",
       "options": [
         {
           "id": "A",
-          "text": "Because geography, history and culture are closely interconnected across the region."
+          "text": "The language of every traveller"
         },
         {
           "id": "B",
-          "text": "Because they have no relationship with India."
+          "text": "The exact population of every town today"
         },
         {
           "id": "C",
-          "text": "Because only climate connects them."
+          "text": "How natural features can connect communities over time"
         },
         {
           "id": "D",
-          "text": "Because borders never changed in history."
+          "text": "The future prices of all goods"
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "C",
+      "explanation": "A river map shows possible links while historical evidence indicates how people used such routes. (pp. 30–32, 36)"
     },
     {
       "id": "29",
@@ -706,7 +712,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Encouraging trade, cultural exchange and peaceful dialogue."
+          "text": "Preventing all travel."
         },
         {
           "id": "B",
@@ -718,12 +724,12 @@
         },
         {
           "id": "D",
-          "text": "Preventing all travel."
+          "text": "Encouraging trade, cultural exchange and peaceful dialogue."
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "Dialogue and exchange make it easier to act on shared interests such as conservation. (p. 37)"
     },
     {
       "id": "30",
@@ -731,7 +737,7 @@
       "options": [
         {
           "id": "A",
-          "text": "India's geographical position and shared history with neighbouring countries make regional cooperation, trade and cultural exchange essential for peace and development."
+          "text": "Borders prevent all cooperation."
         },
         {
           "id": "B",
@@ -743,12 +749,12 @@
         },
         {
           "id": "D",
-          "text": "Borders prevent all cooperation."
+          "text": "India's geographical position and shared history with neighbouring countries make regional cooperation, trade and cultural exchange essential for peace and development."
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "The chapter’s examples range from historical journeys to shared rivers and modern trade. (pp. 31–40)"
     }
   ]
 }

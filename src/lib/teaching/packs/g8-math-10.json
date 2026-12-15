@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Choose direct or inverse proportion by testing what stays constant.",
+    "revision": [
+      "Direct proportion keeps the ratio fixed. Inverse proportion keeps the product fixed.",
+      "On a map, compare distances using the same units before reducing the scale.",
+      "To share a total, divide by the sum of the ratio terms.",
+      "Each pie-chart sector measures its fraction of the total times 360°."
+    ],
+    "misconception": "One quantity falling as another rises is insufficient evidence for inverse proportion. Test the product.",
+    "activity": "Give groups 24 tiles. Make rectangles with whole-number side lengths. List the pairs and compare their products. Contrast this with buying tiles at ₹2 each.",
+    "example": "Four equally productive people complete a job in 9 days. How long would six take at the same rate?",
+    "steps": [
+      "The fixed work is 4 × 9 = 36 person-days.",
+      "Six people divide the same 36 person-days.",
+      "36 ÷ 6 = 6 days if work can be shared evenly."
+    ],
+    "exit": "Do the pairs (2, 18), (3, 12), (6, 6) fit inverse proportion?",
+    "answer": "Yes. In each pair the product is 36."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "A map uses 1 cm for 5 km. What does 7 cm represent?",
+      "solution": "7 × 5 km. 35 km.",
+      "rubric": [
+        "7 × 5 km",
+        "35 km"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Find the sector angle for a quarter of a pie chart.",
+      "solution": "360° ÷ 4. 90°.",
+      "rubric": [
+        "360° ÷ 4",
+        "90°"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Simplify the three-term ratio 18 to 27 to 45.",
+      "solution": "Divide by 9. 2 to 3 to 5.",
+      "rubric": [
+        "Divide by 9",
+        "2 to 3 to 5"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "For x and y inversely proportional, x = 4 and y = 15. Find their fixed product.",
+      "solution": "4 × 15. 60.",
+      "rubric": [
+        "4 × 15",
+        "60"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Six identical taps fill a tank in 8 minutes. How long do three take at equal steady rates?",
+      "solution": "Halving the tap count doubles the time. 16 minutes.",
+      "rubric": [
+        "Halving the tap count doubles the time",
+        "16 minutes"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "A 72° sector represents what fraction of a whole?",
+      "solution": "72/360. 1/5.",
+      "rubric": [
+        "72/360",
+        "1/5"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Find the real distance for 3 cm at scale 1 to 10,000 in metres.",
+      "solution": "30,000 cm. 300 m.",
+      "rubric": [
+        "30,000 cm",
+        "300 m"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "If a fixed journey takes 5 hours, how long at double the speed?",
+      "solution": "Time halves. 2.5 hours.",
+      "rubric": [
+        "Time halves",
+        "2.5 hours"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "What is the smallest share of 48 split in the ratio 1 to 2 to 3?",
+      "solution": "Six parts make 48. One part is 8.",
+      "rubric": [
+        "Six parts make 48",
+        "One part is 8"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Does (2, 4), (3, 6) follow direct or inverse proportion?",
+      "solution": "Both ratios y/x equal 2. The pairs fit direct proportion.",
+      "rubric": [
+        "Both ratios y/x equal 2",
+        "The pairs fit direct proportion"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A map shows 8 cm for 24 km. Express the scale with equal units.",
+      "solution": "24 km = 2,400,000 cm. Compare 8 with 2,400,000. Scale is 1 to 300,000.",
+      "rubric": [
+        "24 km = 2,400,000 cm",
+        "Compare 8 with 2,400,000",
+        "Scale is 1 to 300,000"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Find pie angles for shares of 20%, 30% and 50%.",
+      "solution": "20% gives 72°. 30% gives 108°. 50% gives 180°.",
+      "rubric": [
+        "20% gives 72°",
+        "30% gives 108°",
+        "50% gives 180°"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A 180 km trip takes 3 hours. How long would it take at 45 km/h? Compare speeds.",
+      "solution": "First speed is 60 km/h. 180 ÷ 45 = 4 hours. The slower speed needs one extra hour.",
+      "rubric": [
+        "First speed is 60 km/h",
+        "180 ÷ 45 = 4 hours",
+        "The slower speed needs one extra hour"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Divide 72 kg of grain in the ratio 2 to 3 to 4.",
+      "solution": "Nine parts make 72 kg. Each part is 8 kg. Shares are 16, 24 and 32 kg.",
+      "rubric": [
+        "Nine parts make 72 kg",
+        "Each part is 8 kg",
+        "Shares are 16, 24 and 32 kg"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A rectangle of area 48 cm² has length 8 cm. Change the length to 12 cm keeping area fixed. Compare widths.",
+      "solution": "Initial width is 6 cm. New width is 4 cm. Length scales by 3/2 while width scales by 2/3.",
+      "rubric": [
+        "Initial width is 6 cm",
+        "New width is 4 cm",
+        "Length scales by 3/2 while width scales by 2/3"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "How many pupils are represented by a 135° sector in a class of 40?",
+      "solution": "The fraction is 135/360. This simplifies to 3/8. 3/8 × 40 = 15 pupils.",
+      "rubric": [
+        "The fraction is 135/360",
+        "This simplifies to 3/8",
+        "3/8 × 40 = 15 pupils"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Do (3, 20), (5, 12) and (6, 9) fit inverse proportion? Correct the last y if needed.",
+      "solution": "First two products are 60. Last product is 54, so no. Use y = 60 ÷ 6 = 10.",
+      "rubric": [
+        "First two products are 60",
+        "Last product is 54, so no",
+        "Use y = 60 ÷ 6 = 10"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A school has food for 50 pupils for 12 days. How long for 75 pupils with the same daily portions?",
+      "solution": "Supply is 600 pupil-days. Divide by 75. The food lasts 8 days.",
+      "rubric": [
+        "Supply is 600 pupil-days",
+        "Divide by 75",
+        "The food lasts 8 days"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A 60° sector represents 14 learners. Find total learners and the number represented by 90°.",
+      "solution": "60° represents one sixth. Total is 84. 90° represents 21 learners.",
+      "rubric": [
+        "60° represents one sixth",
+        "Total is 84",
+        "90° represents 21 learners"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A 15 cm model represents a 6 m wall. How high is a 10 m wall on this scale?",
+      "solution": "6 m = 600 cm. Scale is 15 to 600 or 1 to 40. 1,000 ÷ 40 = 25 cm.",
+      "rubric": [
+        "6 m = 600 cm",
+        "Scale is 15 to 600 or 1 to 40",
+        "1,000 ÷ 40 = 25 cm"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Eight equal workers finish a task in 15 days. After five days four more join. Assume constant rates. Find total days and time saved.",
+      "solution": "Total work is 120 worker-days. 40 are done and 80 remain. 12 workers need 80/12 = 6⅔ more days. Total is 11⅔ days, saving 3⅓ days.",
+      "rubric": [
+        "Total work is 120 worker-days",
+        "40 are done and 80 remain",
+        "12 workers need 80/12 = 6⅔ more days",
+        "Total is 11⅔ days, saving 3⅓ days"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A poll has 12 walkers, 18 cyclists and 30 bus riders. Find all sector angles and verify the total.",
+      "solution": "Total is 60, so each response represents 6°. Walkers have 72°. Cyclists have 108° and bus riders 180°. 72° + 108° + 180° = 360°.",
+      "rubric": [
+        "Total is 60, so each response represents 6°",
+        "Walkers have 72°",
+        "Cyclists have 108° and bus riders 180°",
+        "72° + 108° + 180° = 360°"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A map scale is 1 to 50,000. A route has sections of 4 cm and 7 cm. Find real distance and time at 5.5 km/h.",
+      "solution": "Combined map length is 11 cm. Real length is 550,000 cm. That is 5.5 km. Time is 1 hour.",
+      "rubric": [
+        "Combined map length is 11 cm",
+        "Real length is 550,000 cm",
+        "That is 5.5 km",
+        "Time is 1 hour"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Split ₹1,260 in the ratio 2 to 3 to 4. Find each share and the difference between the extremes.",
+      "solution": "Each of nine parts is ₹140. The first two shares are ₹280 and ₹420. The last share is ₹560. The difference is ₹280.",
+      "rubric": [
+        "Each of nine parts is ₹140",
+        "The first two shares are ₹280 and ₹420",
+        "The last share is ₹560",
+        "The difference is ₹280"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Two quantities sum to 30. Test the claim that they are inversely proportional with x = 5 and x = 10.",
+      "solution": "Paired values are 25 and 20. 5 × 25 = 125. 10 × 20 = 200. The products differ, so the claim fails.",
+      "rubric": [
+        "Paired values are 25 and 20",
+        "5 × 25 = 125",
+        "10 × 20 = 200",
+        "The products differ, so the claim fails"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Three printers make 540 leaflets in 6 minutes. How long will five identical printers take for 900 leaflets? Check.",
+      "solution": "Three printers make 90 per minute. One makes 30 per minute. Five make 150 per minute, so require 6 minutes. 5 × 30 × 6 = 900.",
+      "rubric": [
+        "Three printers make 90 per minute",
+        "One makes 30 per minute",
+        "Five make 150 per minute, so require 6 minutes",
+        "5 × 30 × 6 = 900"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A pie chart has angles 100°, 80°, 60° and one unknown angle. Find the missing angle, its fraction and its count out of 90.",
+      "solution": "Known total is 240°. Missing angle is 120°. This is one third. It represents 30.",
+      "rubric": [
+        "Known total is 240°",
+        "Missing angle is 120°",
+        "This is one third",
+        "It represents 30"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Workers A and B share in the ratio 2 to 3. B and C share in the ratio 4 to 5. Find the combined ratio and shares out of 350.",
+      "solution": "Match B at 12 parts. A has 8 parts and C has 15, giving 8 to 12 to 15. 35 parts give 10 each. Shares are 80, 120 and 150.",
+      "rubric": [
+        "Match B at 12 parts",
+        "A has 8 parts and C has 15, giving 8 to 12 to 15",
+        "35 parts give 10 each",
+        "Shares are 80, 120 and 150"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A journey takes 4 hours at 60 km/h. Find the speed needed to save 1 hour. Explain why increasing speed by 25% does not work.",
+      "solution": "Distance is 240 km. New time must be 3 hours. Required speed is 80 km/h. A 25% rise gives 75 km/h, taking 3.2 hours.",
+      "rubric": [
+        "Distance is 240 km",
+        "New time must be 3 hours",
+        "Required speed is 80 km/h",
+        "A 25% rise gives 75 km/h, taking 3.2 hours"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A rectangular field measures 6 cm by 4 cm on a map at 1 to 2,000. Find both real dimensions and actual area in square metres.",
+      "solution": "1 cm represents 20 m. Real length is 120 m. Real width is 80 m. Area is 9,600 m².",
+      "rubric": [
+        "1 cm represents 20 m",
+        "Real length is 120 m",
+        "Real width is 80 m",
+        "Area is 9,600 m²"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 8",
+    "part": 2,
+    "edition": "December 2025 first edition",
+    "chapter": 3,
+    "title": "Proportional Reasoning-2",
+    "pages": "55–69",
+    "url": "https://ncert.nic.in/textbook/pdf/hegp203.pdf"
+  }
+}

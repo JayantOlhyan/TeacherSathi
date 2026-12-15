@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which SI unit measures force?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Joule"
+        },
+        {
+          "id": "B",
+          "text": "Newton"
+        },
+        {
+          "id": "C",
+          "text": "Watt"
+        },
+        {
+          "id": "D",
+          "text": "Kilogram"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "A newton accelerates one kilogram by one metre per second squared."
+    },
+    {
+      "id": "2",
+      "question": "What describes resistance to a change in velocity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Power"
+        },
+        {
+          "id": "B",
+          "text": "Pressure"
+        },
+        {
+          "id": "C",
+          "text": "Inertia"
+        },
+        {
+          "id": "D",
+          "text": "Distance"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Inertia is the tendency to retain rest or uniform straight-line motion."
+    },
+    {
+      "id": "3",
+      "question": "Which has greater inertia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A 2 kg box"
+        },
+        {
+          "id": "B",
+          "text": "A 5 kg box"
+        },
+        {
+          "id": "C",
+          "text": "A 10 kg box"
+        },
+        {
+          "id": "D",
+          "text": "A 1 kg box"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "More mass corresponds to greater inertia."
+    },
+    {
+      "id": "4",
+      "question": "Forces of 12 N east and 7 N west act together. Find the net force.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 N west"
+        },
+        {
+          "id": "B",
+          "text": "5 N east"
+        },
+        {
+          "id": "C",
+          "text": "19 N east"
+        },
+        {
+          "id": "D",
+          "text": "19 N west"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Opposite forces subtract, leaving the direction of the larger force."
+    },
+    {
+      "id": "5",
+      "question": "A 4 kg cart accelerates at 3 metres per second squared. Find the net force.",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 N"
+        },
+        {
+          "id": "B",
+          "text": "7 N"
+        },
+        {
+          "id": "C",
+          "text": "1 N"
+        },
+        {
+          "id": "D",
+          "text": "12 N"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Newton’s second law gives 4 × 3 = 12 N."
+    },
+    {
+      "id": "6",
+      "question": "A moving puck has zero net force. What happens in an inertial frame?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Its velocity stays constant."
+        },
+        {
+          "id": "B",
+          "text": "It immediately stops."
+        },
+        {
+          "id": "C",
+          "text": "Its speed increases."
+        },
+        {
+          "id": "D",
+          "text": "It begins turning."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Zero net force means zero acceleration."
+    },
+    {
+      "id": "7",
+      "question": "A swimmer pushes water backwards. What moves the swimmer forward?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The water pushes the swimmer forward."
+        },
+        {
+          "id": "B",
+          "text": "The water pulls itself backwards."
+        },
+        {
+          "id": "C",
+          "text": "Gravity disappears."
+        },
+        {
+          "id": "D",
+          "text": "The swimmer loses mass."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The forces of the interaction act in opposite directions on different bodies."
+    },
+    {
+      "id": "8",
+      "question": "A 2 kg ball moves east at 5 m per second. Find its momentum.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 kg m per second west"
+        },
+        {
+          "id": "B",
+          "text": "7 kg m per second east"
+        },
+        {
+          "id": "C",
+          "text": "10 kg m per second east"
+        },
+        {
+          "id": "D",
+          "text": "2.5 kg m per second east"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Momentum equals mass times velocity and has its direction."
+    },
+    {
+      "id": "9",
+      "question": "A trolley’s mass doubles while the same net force acts. What happens to acceleration?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It stays unchanged."
+        },
+        {
+          "id": "B",
+          "text": "It doubles."
+        },
+        {
+          "id": "C",
+          "text": "It quadruples."
+        },
+        {
+          "id": "D",
+          "text": "It halves."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "For fixed force, acceleration is inversely proportional to mass."
+    },
+    {
+      "id": "10",
+      "question": "A passenger leans forward when a bus brakes. Which explanation fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The bus speeds up."
+        },
+        {
+          "id": "B",
+          "text": "Braking removes gravity."
+        },
+        {
+          "id": "C",
+          "text": "The passenger’s mass suddenly increases."
+        },
+        {
+          "id": "D",
+          "text": "The body tends to keep its previous velocity as the bus slows."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Inertia keeps the upper body moving until a force slows it."
+    }
+  ]
+}

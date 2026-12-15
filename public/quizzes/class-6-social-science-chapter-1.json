@@ -23,7 +23,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A globe preserves Earth's curved surface in a small model."
     },
     {
       "id": "2",
@@ -48,7 +48,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Parallels circle the globe at fixed angular distances north or south of the Equator."
     },
     {
       "id": "3",
@@ -73,7 +73,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The Equator lies halfway between the poles at zero latitude."
     },
     {
       "id": "4",
@@ -98,7 +98,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Longitude is measured east or west from this reference line."
     },
     {
       "id": "5",
@@ -123,7 +123,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A parallel and a meridian meet at a position specified by two coordinates."
     },
     {
       "id": "6",
@@ -148,7 +148,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "D",
-      "explanation": "The correct answer is D."
+      "explanation": "On a north-up map east is on the right. Check the direction arrow for exceptions."
     },
     {
       "id": "7",
@@ -173,7 +173,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A small sign can represent a feature too small to draw at map scale."
     },
     {
       "id": "8",
@@ -198,7 +198,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Rotation produces a slight bulge at the Equator and flattening at the poles."
     },
     {
       "id": "9",
@@ -223,7 +223,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Scale compares a length on the map with the distance it represents on the ground."
     },
     {
       "id": "10",
@@ -248,7 +248,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The Survey of India standardises signs so readers can interpret different Indian maps consistently."
     },
     {
       "id": "11",
@@ -273,7 +273,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Places farther east face the Sun earlier in Earth's daily rotation."
     },
     {
       "id": "12",
@@ -298,7 +298,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "At 82.5° east the offset is 82.5 × 4 minutes, or 330 minutes."
     },
     {
       "id": "13",
@@ -323,7 +323,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Dividing 1,440 minutes by 360 degrees gives four minutes per degree."
     },
     {
       "id": "14",
@@ -348,11 +348,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Astronomers used Ujjayini as a reference for calculating positions before Greenwich became the international standard."
     },
     {
       "id": "15",
-      "question": "If it is exactly 12:00 noon in London (at 0° longitude), what time is it in India?",
+      "question": "When it is noon Greenwich Mean Time (GMT), what is the time in India?",
       "options": [
         {
           "id": "A",
@@ -364,7 +364,7 @@
         },
         {
           "id": "C",
-          "text": "5:30 pm"
+          "text": "5:30 pm IST"
         },
         {
           "id": "D",
@@ -373,7 +373,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "IST is 5 hours 30 minutes ahead of GMT. London's summer clock can differ from GMT."
     },
     {
       "id": "16",
@@ -398,7 +398,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Each meridian joins the two poles."
     },
     {
       "id": "17",
@@ -423,7 +423,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Flattening a curved surface requires some stretching or compression."
     },
     {
       "id": "18",
@@ -448,7 +448,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Physical maps show relief and water features, while political maps emphasise boundaries."
     },
     {
       "id": "19",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The Tropic of Cancer lies about 23.5° north of the Equator."
     },
     {
       "id": "20",
@@ -498,7 +498,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "One national clock lets people in different cities use the same railway timetable."
     },
     {
       "id": "21",
@@ -523,7 +523,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A span of 45° gives three hours of solar time difference, which can justify multiple zones."
     },
     {
       "id": "22",
@@ -548,7 +548,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Earth turns eastward, bringing eastern places into sunlight earlier at a given latitude."
     },
     {
       "id": "23",
@@ -573,7 +573,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A row and a column locate a square just as two coordinates identify a point."
     },
     {
       "id": "24",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "One degree west is four minutes before noon at Greenwich, so the time is 11:56 am."
     },
     {
       "id": "25",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Shared signs reduce dependence on written labels, though readers should still check the legend."
     },
     {
       "id": "26",
@@ -648,7 +648,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The Equator separates north from south. Meridians are used for east and west."
     },
     {
       "id": "27",
@@ -673,15 +673,15 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Dividing 360° by 24 hours gives 15° per hour."
     },
     {
       "id": "28",
-      "question": "What would be the primary navigational consequence if a map lacked a scale?",
+      "question": "Without a scale or another distance reference, what cannot be calculated from a map measurement alone?",
       "options": [
         {
           "id": "A",
-          "text": "It would be mathematically impossible to determine the true distance between two locations on the ground"
+          "text": "The corresponding ground distance"
         },
         {
           "id": "B",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A ruler gives the length on paper. A conversion factor is needed to find the actual distance."
     },
     {
       "id": "29",
@@ -723,7 +723,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A thematic map highlights the distribution of one topic, such as rainfall."
     },
     {
       "id": "30",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "These opposite meridians together form the boundary of the two longitude hemispheres."
     }
   ]
 }

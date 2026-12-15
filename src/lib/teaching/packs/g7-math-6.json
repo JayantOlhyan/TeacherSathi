@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Explain the repeating parity pattern in a sequence built by adding the previous two terms.",
+    "revision": [
+      "Even numbers form complete pairs. Odd numbers leave one unpaired.",
+      "Two odd addends give an even sum. One odd and one even give an odd sum.",
+      "The Virahanka sequence here starts 1, 2. Add the previous two terms for each new term.",
+      "In a digit puzzle identical letters stand for the same digit."
+    ],
+    "misconception": "The terms keep growing even though their odd and even labels repeat.",
+    "activity": "Make the first eight terms with counters. Group the counters in pairs and label each term odd or even. Ask pairs to predict term 11 without calculating its value.",
+    "example": "Which terms among the first six are even if the sequence starts 1, 2?",
+    "steps": [
+      "Generate 1, 2, 3, 5, 8, 13.",
+      "Label them odd, even, odd, odd, even, odd.",
+      "Terms 2 and 5 are even."
+    ],
+    "exit": "Why is term 8 even?",
+    "answer": "Terms 6 and 7 are odd, so their sum at term 8 is even."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Predict the parity of 3 × 5 without multiplying. Explain.",
+      "solution": "Both factors are odd. An odd number of odd addends gives an odd product.",
+      "rubric": [
+        "Both factors are odd",
+        "An odd number of odd addends gives an odd product"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Add the last two terms to continue 3, 5, 8 by two terms.",
+      "solution": "5 + 8 = 13. 8 + 13 = 21.",
+      "rubric": [
+        "5 + 8 = 13",
+        "8 + 13 = 21"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Find digit D if D + D = 6. Show a check.",
+      "solution": "D = 3. 3 + 3 = 6.",
+      "rubric": [
+        "D = 3",
+        "3 + 3 = 6"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Can 3 odd integers add to 50? Justify by pairing the addends.",
+      "solution": "Pair 2 odd integers to make even sums. One unpaired odd integer makes the total odd. 50 is even, so this is impossible.",
+      "rubric": [
+        "Pair 2 odd integers to make even sums",
+        "One unpaired odd integer makes the total odd",
+        "50 is even, so this is impossible"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A sequence starts with an unknown term and 5. Each term from the third is the sum of its two predecessors. The fourth is 13. Recover terms 3 and 1 and check.",
+      "solution": "Term 3 is 13 − 5 = 8. Term 1 is 8 − 5 = 3. 3, 5, 8, 13 follows the rule.",
+      "rubric": [
+        "Term 3 is 13 − 5 = 8",
+        "Term 1 is 8 − 5 = 3",
+        "3, 5, 8, 13 follows the rule"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A two-digit number AA equals 33. Explain how place value gives A.",
+      "solution": "AA = 10A + A. 11A = 33. A = 3.",
+      "rubric": [
+        "AA = 10A + A",
+        "11A = 33",
+        "A = 3"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A row contains 3 odd cards and 5 even cards. Find the sum’s parity. Then replace one odd card by an even one. Explain the new parity.",
+      "solution": "Even cards leave parity unchanged. The 3 odd cards give an odd total. There are now 2 odd cards. All pair off, giving an even total.",
+      "rubric": [
+        "Even cards leave parity unchanged",
+        "The 3 odd cards give an odd total",
+        "There are now 2 odd cards",
+        "All pair off, giving an even total"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Use parity to predict term 11 of the sequence starting 1, 2 and adding the previous two. Show why the pattern repeats.",
+      "solution": "First labels are odd, even, odd. The next pair is odd, even again. The pair determines all later labels, so the period is three. Term 11 matches term 2 and is even.",
+      "rubric": [
+        "First labels are odd, even, odd",
+        "The next pair is odd, even again",
+        "The pair determines all later labels, so the period is three",
+        "Term 11 matches term 2 and is even"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Different letters are different digits. Solve A + A = 1B where 1B is a two-digit number and B = 2. Explain the carry and check.",
+      "solution": "1B means 12. The doubled digit carries one ten. A = 6, distinct from 2. 6 + 6 = 12.",
+      "rubric": [
+        "1B means 12",
+        "The doubled digit carries one ten",
+        "A = 6, distinct from 2",
+        "6 + 6 = 12"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Without multiplying, decide whether 5 × 7 + 1 can be split into pairs with nothing left.",
+      "solution": "An odd number times an odd number is odd. Adding one makes the total even, so it can be paired.",
+      "rubric": [
+        "An odd number times an odd number is odd",
+        "Adding one makes the total even, so it can be paired"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Add the last two terms to continue 5, 7, 12 by two terms.",
+      "solution": "7 + 12 = 19. 12 + 19 = 31.",
+      "rubric": [
+        "7 + 12 = 19",
+        "12 + 19 = 31"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Find digit D if D + D = 10. Show a check.",
+      "solution": "D = 5. 5 + 5 = 10.",
+      "rubric": [
+        "D = 5",
+        "5 + 5 = 10"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Can 5 odd integers add to 70? Justify by pairing the addends.",
+      "solution": "Pair 4 odd integers to make even sums. One unpaired odd integer makes the total odd. 70 is even, so this is impossible.",
+      "rubric": [
+        "Pair 4 odd integers to make even sums",
+        "One unpaired odd integer makes the total odd",
+        "70 is even, so this is impossible"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A sequence starts with an unknown term and 7. Each term from the third is the sum of its two predecessors. The fourth is 19. Recover terms 3 and 1 and check.",
+      "solution": "Term 3 is 19 − 7 = 12. Term 1 is 12 − 7 = 5. 5, 7, 12, 19 follows the rule.",
+      "rubric": [
+        "Term 3 is 19 − 7 = 12",
+        "Term 1 is 12 − 7 = 5",
+        "5, 7, 12, 19 follows the rule"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A two-digit number AA equals 55. Explain how place value gives A.",
+      "solution": "AA = 10A + A. 11A = 55. A = 5.",
+      "rubric": [
+        "AA = 10A + A",
+        "11A = 55",
+        "A = 5"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A row contains 5 odd cards and 7 even cards. Find the sum’s parity. Then replace one odd card by an even one. Explain the new parity.",
+      "solution": "Even cards leave parity unchanged. The 5 odd cards give an odd total. There are now 4 odd cards. All pair off, giving an even total.",
+      "rubric": [
+        "Even cards leave parity unchanged",
+        "The 5 odd cards give an odd total",
+        "There are now 4 odd cards",
+        "All pair off, giving an even total"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Use parity to predict term 12 of the sequence starting 1, 2 and adding the previous two. Show why the pattern repeats.",
+      "solution": "First labels are odd, even, odd. The next pair is odd, even again. The pair determines all later labels, so the period is three. Term 12 matches term 3 and is odd.",
+      "rubric": [
+        "First labels are odd, even, odd",
+        "The next pair is odd, even again",
+        "The pair determines all later labels, so the period is three",
+        "Term 12 matches term 3 and is odd"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Different letters are different digits. Solve A + A = 1B where 1B is a two-digit number and B = 4. Explain the carry and check.",
+      "solution": "1B means 14. The doubled digit carries one ten. A = 7, distinct from 4. 7 + 7 = 14.",
+      "rubric": [
+        "1B means 14",
+        "The doubled digit carries one ten",
+        "A = 7, distinct from 4",
+        "7 + 7 = 14"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "One factor of an even product is 7. What can you say about the other whole-number factor? Explain.",
+      "solution": "The other factor must be even. If it were odd, multiplying by the odd number 7 would give an odd product.",
+      "rubric": [
+        "The other factor must be even",
+        "If it were odd, multiplying by the odd number 7 would give an odd product"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Add the last two terms to continue 7, 9, 16 by two terms.",
+      "solution": "9 + 16 = 25. 16 + 25 = 41.",
+      "rubric": [
+        "9 + 16 = 25",
+        "16 + 25 = 41"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Find digit D if D + D = 14. Show a check.",
+      "solution": "D = 7. 7 + 7 = 14.",
+      "rubric": [
+        "D = 7",
+        "7 + 7 = 14"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Can 7 odd integers add to 90? Justify by pairing the addends.",
+      "solution": "Pair 6 odd integers to make even sums. One unpaired odd integer makes the total odd. 90 is even, so this is impossible.",
+      "rubric": [
+        "Pair 6 odd integers to make even sums",
+        "One unpaired odd integer makes the total odd",
+        "90 is even, so this is impossible"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A sequence starts with an unknown term and 9. Each term from the third is the sum of its two predecessors. The fourth is 25. Recover terms 3 and 1 and check.",
+      "solution": "Term 3 is 25 − 9 = 16. Term 1 is 16 − 9 = 7. 7, 9, 16, 25 follows the rule.",
+      "rubric": [
+        "Term 3 is 25 − 9 = 16",
+        "Term 1 is 16 − 9 = 7",
+        "7, 9, 16, 25 follows the rule"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A two-digit number AA equals 77. Explain how place value gives A.",
+      "solution": "AA = 10A + A. 11A = 77. A = 7.",
+      "rubric": [
+        "AA = 10A + A",
+        "11A = 77",
+        "A = 7"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A row contains 7 odd cards and 9 even cards. Find the sum’s parity. Then replace one odd card by an even one. Explain the new parity.",
+      "solution": "Even cards leave parity unchanged. The 7 odd cards give an odd total. There are now 6 odd cards. All pair off, giving an even total.",
+      "rubric": [
+        "Even cards leave parity unchanged",
+        "The 7 odd cards give an odd total",
+        "There are now 6 odd cards",
+        "All pair off, giving an even total"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Use parity to predict term 13 of the sequence starting 1, 2 and adding the previous two. Show why the pattern repeats.",
+      "solution": "First labels are odd, even, odd. The next pair is odd, even again. The pair determines all later labels, so the period is three. Term 13 matches term 1 and is odd.",
+      "rubric": [
+        "First labels are odd, even, odd",
+        "The next pair is odd, even again",
+        "The pair determines all later labels, so the period is three",
+        "Term 13 matches term 1 and is odd"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Different letters are different digits. Solve A + A = 1B where 1B is a two-digit number and B = 6. Explain the carry and check.",
+      "solution": "1B means 16. The doubled digit carries one ten. A = 8, distinct from 6. 8 + 8 = 16.",
+      "rubric": [
+        "1B means 16",
+        "The doubled digit carries one ten",
+        "A = 8, distinct from 6",
+        "8 + 8 = 16"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "If n is odd, classify n + 1 and n + 2.",
+      "solution": "n + 1 is even. n + 2 is odd.",
+      "rubric": [
+        "n + 1 is even",
+        "n + 2 is odd"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A three-digit palindrome has 6 in the hundreds place and digit sum 17. Find it.",
+      "solution": "The units digit is 6. The middle digit is 17 − 12 = 5. The number is 656.",
+      "rubric": [
+        "The units digit is 6",
+        "The middle digit is 17 − 12 = 5",
+        "The number is 656"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Three consecutive whole numbers total 42. Find them and explain their parity pattern.",
+      "solution": "The middle number is 42 ÷ 3 = 14. The neighbours are 13 and 15. Their sum with 14 is 42. The pattern is odd, even, odd because parity alternates.",
+      "rubric": [
+        "The middle number is 42 ÷ 3 = 14",
+        "The neighbours are 13 and 15",
+        "Their sum with 14 is 42",
+        "The pattern is odd, even, odd because parity alternates"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 1,
+    "edition": "January 2026 reprint",
+    "chapter": 6,
+    "title": "Number Play",
+    "pages": "127–145",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp106.pdf"
+  }
+}

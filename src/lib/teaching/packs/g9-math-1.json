@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Locate ordered pairs and use the coordinate differences to calculate a straight-line distance.",
+    "revision": [
+      "The first coordinate gives horizontal displacement. The second gives vertical displacement.",
+      "Points on either axis are outside the four open quadrants.",
+      "Horizontal and vertical distances are absolute coordinate differences.",
+      "For any two points, square each coordinate difference, add, then take the positive square root for distinct points."
+    ],
+    "misconception": "The sum of the absolute coordinate differences measures an axis-aligned route. The direct distance may be shorter.",
+    "activity": "Draw a grid with equal horizontal and vertical units. Mark A and B in different quadrants. Use a third point directly below B and level with A to complete a right triangle.",
+    "example": "How far apart are A(−2, −1) and B(2, 2)?",
+    "steps": [
+      "Horizontal change is 2 − (−2) = 4.",
+      "Vertical change is 2 − (−1) = 3.",
+      "The direct distance is √(4² + 3²) = 5 units."
+    ],
+    "exit": "What is the distance from (−3, 4) to the origin?",
+    "answer": "√(9 + 16) = 5 units."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Describe the moves from the origin to (−4, 3).",
+      "solution": "Move 4 units left. Move 3 units up.",
+      "rubric": [
+        "Move 4 units left",
+        "Move 3 units up"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Name the quadrant of (7, −2) and state its sign pattern.",
+      "solution": "Quadrant IV. Positive x and negative y.",
+      "rubric": [
+        "Quadrant IV",
+        "Positive x and negative y"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Which axis contains (0, −6)? Explain.",
+      "solution": "The y-axis. Its x-coordinate is zero.",
+      "rubric": [
+        "The y-axis",
+        "Its x-coordinate is zero"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Find the horizontal distance between (−8, 2) and (3, 2).",
+      "solution": "The y-coordinates agree. The distance is 3 − (−8) = 11 units.",
+      "rubric": [
+        "The y-coordinates agree",
+        "The distance is 3 − (−8) = 11 units"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A point is 5 units right of the y-axis and 2 below the x-axis. Give its coordinates and quadrant.",
+      "solution": "(5, −2). Quadrant IV.",
+      "rubric": [
+        "(5, −2)",
+        "Quadrant IV"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "When do (a, b) and (b, a) name the same point?",
+      "solution": "Their first coordinates must match. This holds exactly when a = b.",
+      "rubric": [
+        "Their first coordinates must match",
+        "This holds exactly when a = b"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Reflect (−3, 5) in the x-axis. Identify the new quadrant.",
+      "solution": "(−3, −5). Quadrant III.",
+      "rubric": [
+        "(−3, −5)",
+        "Quadrant III"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Give both points on the y-axis at distance 9 from the origin.",
+      "solution": "(0, 9). (0, −9).",
+      "rubric": [
+        "(0, 9)",
+        "(0, −9)"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "A point starts at (1, −3) and moves 2 left and 6 up. Where does it finish?",
+      "solution": "New x = −1. New y = 3, giving (−1, 3).",
+      "rubric": [
+        "New x = −1",
+        "New y = 3, giving (−1, 3)"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "How far is (−7, −4) from each coordinate axis?",
+      "solution": "4 units from the x-axis. 7 units from the y-axis.",
+      "rubric": [
+        "4 units from the x-axis",
+        "7 units from the y-axis"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Calculate the distance from (1, 2) to (7, 10).",
+      "solution": "Differences are 6 and 8. Squared distance is 36 + 64 = 100. Distance is 10 units.",
+      "rubric": [
+        "Differences are 6 and 8",
+        "Squared distance is 36 + 64 = 100",
+        "Distance is 10 units"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Give all points whose absolute coordinates are 2 and 3 respectively. Count their quadrants.",
+      "solution": "x can be 2 or −2 and y can be 3 or −3. Points are (2,3), (−2,3), (−2,−3), (2,−3). All four quadrants occur.",
+      "rubric": [
+        "x can be 2 or −2 and y can be 3 or −3",
+        "Points are (2,3), (−2,3), (−2,−3), (2,−3)",
+        "All four quadrants occur"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Find x if (x, 4) is 6 units from (−1, 4). Give both values.",
+      "solution": "Vertical difference is zero. Horizontal change may be +6 or −6. x is 5 or −7.",
+      "rubric": [
+        "Vertical difference is zero",
+        "Horizontal change may be +6 or −6",
+        "x is 5 or −7"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Which is nearer the origin, A(4, 4) or B(1, 6)? Explain without taking roots.",
+      "solution": "OA² = 32. OB² = 37. A is nearer since 32 < 37.",
+      "rubric": [
+        "OA² = 32",
+        "OB² = 37",
+        "A is nearer since 32 < 37"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Reflect (3, −5) first in the y-axis then in the x-axis. Compare with the original.",
+      "solution": "First image is (−3, −5). Second is (−3, 5). Both original signs have reversed.",
+      "rubric": [
+        "First image is (−3, −5)",
+        "Second is (−3, 5)",
+        "Both original signs have reversed"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "An axis-aligned rectangle has opposite vertices (−1, 2) and (5, 6). Find the two other vertices and area.",
+      "solution": "Other corners are (−1, 6) and (5, 2). Side lengths are 6 and 4. Area is 24 square units.",
+      "rubric": [
+        "Other corners are (−1, 6) and (5, 2)",
+        "Side lengths are 6 and 4",
+        "Area is 24 square units"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Find the perimeter of the triangle with vertices (0, 0), (3, 0) and (0, 4).",
+      "solution": "The two legs measure 3 and 4. The third side is √25 = 5. Perimeter is 12 units.",
+      "rubric": [
+        "The two legs measure 3 and 4",
+        "The third side is √25 = 5",
+        "Perimeter is 12 units"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A point has equal coordinates and lies 5 units from the x-axis. Find all possibilities.",
+      "solution": "Its y-coordinate is 5 or −5. Its x-coordinate must match. The points are (5, 5) and (−5, −5).",
+      "rubric": [
+        "Its y-coordinate is 5 or −5",
+        "Its x-coordinate must match",
+        "The points are (5, 5) and (−5, −5)"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Show that (2, 1) is equally far from (−1, 5) and (5, 5).",
+      "solution": "First squared distance is 3² + 4² = 25. Second squared distance is (−3)² + 4² = 25. Both distances are 5.",
+      "rubric": [
+        "First squared distance is 3² + 4² = 25",
+        "Second squared distance is (−3)² + 4² = 25",
+        "Both distances are 5"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Why do different horizontal and vertical drawing scales distort a distance measurement? Use (0, 0) and (1, 1).",
+      "solution": "True coordinate differences are 1 and 1. The distance is √2 units. Unequal drawn unit lengths make the two equal legs look unequal.",
+      "rubric": [
+        "True coordinate differences are 1 and 1",
+        "The distance is √2 units",
+        "Unequal drawn unit lengths make the two equal legs look unequal"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Find both points (x, 2) at distance 5 from (1, −1). Verify.",
+      "solution": "Vertical difference is 3. Horizontal difference squared is 25 − 9 = 16. x = 1 ± 4 gives 5 or −3. Both give √(16 + 9) = 5.",
+      "rubric": [
+        "Vertical difference is 3",
+        "Horizontal difference squared is 25 − 9 = 16",
+        "x = 1 ± 4 gives 5 or −3",
+        "Both give √(16 + 9) = 5"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Show that (−2, 1), (2, 1) and (2, 4) form a right triangle. Give its area and perimeter.",
+      "solution": "The first segment is horizontal of length 4. The second is vertical of length 3, so the angle is right. Area is 4 × 3 ÷ 2 = 6 square units. Third side is 5, giving perimeter 12 units.",
+      "rubric": [
+        "The first segment is horizontal of length 4",
+        "The second is vertical of length 3, so the angle is right",
+        "Area is 4 × 3 ÷ 2 = 6 square units",
+        "Third side is 5, giving perimeter 12 units"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A delivery map uses 100 m per unit. Compare the direct route and a shortest grid route from (−2, 3) to (3, −9).",
+      "solution": "Coordinate changes have lengths 5 and 12. Direct route is 13 units or 1,300 m. Grid route is 17 units or 1,700 m. The direct route saves 400 m.",
+      "rubric": [
+        "Coordinate changes have lengths 5 and 12",
+        "Direct route is 13 units or 1,300 m",
+        "Grid route is 17 units or 1,700 m",
+        "The direct route saves 400 m"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A point on the x-axis is equidistant from (2, 3) and (8, 3). Find the point using squared distances.",
+      "solution": "Write the point (x, 0). Equate (x − 2)² + 9 and (x − 8)² + 9. Simplify to 12x = 60. The point is (5, 0).",
+      "rubric": [
+        "Write the point (x, 0)",
+        "Equate (x − 2)² + 9 and (x − 8)² + 9",
+        "Simplify to 12x = 60",
+        "The point is (5, 0)"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Find the fourth vertex of axis-aligned rectangle ABCD with A(1, 2), B(8, 2), C(8, 7). Compare both diagonals.",
+      "solution": "D = (1, 7). AC² = 7² + 5² = 74. BD² = (−7)² + 5² = 74. Both diagonals measure √74 units.",
+      "rubric": [
+        "D = (1, 7)",
+        "AC² = 7² + 5² = 74",
+        "BD² = (−7)² + 5² = 74",
+        "Both diagonals measure √74 units"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Test whether (0, 0), (2, 2), (5, 5) lie in that order on a straight line using distances.",
+      "solution": "First distance is √8 = 2√2. Second is √18 = 3√2. End-to-end distance is √50 = 5√2. The first two add to the third, so the middle point lies between the others.",
+      "rubric": [
+        "First distance is √8 = 2√2",
+        "Second is √18 = 3√2",
+        "End-to-end distance is √50 = 5√2",
+        "The first two add to the third, so the middle point lies between the others"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "For A(−4, 3), compare its distances from the origin and from its reflection in each axis.",
+      "solution": "OA = √(16 + 9) = 5. Reflection in x gives (−4, −3), distance 6 from A. Reflection in y gives (4, 3), distance 8 from A. The origin is nearest of the three.",
+      "rubric": [
+        "OA = √(16 + 9) = 5",
+        "Reflection in x gives (−4, −3), distance 6 from A",
+        "Reflection in y gives (4, 3), distance 8 from A",
+        "The origin is nearest of the three"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A square has opposite vertices (−2, −2) and (2, 2) and sides parallel to the axes. Find the other vertices, side and diagonal.",
+      "solution": "Vertices are (−2, 2) and (2, −2). Each side is 4 units. Diagonal squared is 16 + 16 = 32. Diagonal is 4√2 units.",
+      "rubric": [
+        "Vertices are (−2, 2) and (2, −2)",
+        "Each side is 4 units",
+        "Diagonal squared is 16 + 16 = 32",
+        "Diagonal is 4√2 units"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Prove that translating two points by the same horizontal and vertical amounts preserves their distance.",
+      "solution": "Let points be (a,b) and (c,d). Adding h to each x leaves difference c − a. Adding k to each y leaves difference d − b. The sum of squared differences and hence its square root stay fixed.",
+      "rubric": [
+        "Let points be (a,b) and (c,d)",
+        "Adding h to each x leaves difference c − a",
+        "Adding k to each y leaves difference d − b",
+        "The sum of squared differences and hence its square root stay fixed"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A point lies in quadrant II and is 13 units from the origin and 5 units from the y-axis. Find and verify its coordinates.",
+      "solution": "x must be −5. y² = 169 − 25 = 144. Positive y gives (−5, 12). Its signs fit quadrant II and √(25 + 144) = 13.",
+      "rubric": [
+        "x must be −5",
+        "y² = 169 − 25 = 144",
+        "Positive y gives (−5, 12)",
+        "Its signs fit quadrant II and √(25 + 144) = 13"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Manjari, Grade 9",
+    "part": 1,
+    "edition": "April 2026 first edition",
+    "chapter": 1,
+    "title": "Orienting Yourself: The Use of Coordinates",
+    "pages": "1–15",
+    "url": "https://ncert.nic.in/textbook/pdf/iemh101.pdf"
+  }
+}

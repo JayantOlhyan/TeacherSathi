@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Temperature and its Measurement",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu107.pdf",
+    "pages": "123–142"
+  },
+  "lesson": {
+    "objective": "Read thermometer scales and select an instrument suited to the temperature being measured.",
+    "revision": [
+      "Temperature tells us how hot or cold something is. Touch can mislead.",
+      "A clinical thermometer measures body temperature. A laboratory thermometer serves a wider range of experiments.",
+      "Find the value of a small interval by dividing the difference between labels by the number of gaps.",
+      "Read a liquid column at eye level while its bulb remains in the sample."
+    ],
+    "misconception": "A scale with ten gaps does not always mean one degree per gap. Check the labelled difference first.",
+    "activity": "Draw a scale from 20 °C to 30 °C with five equal gaps. Partners add different column heights, exchange diagrams and justify their readings.",
+    "example": "A column stands three gaps above 20 °C. Five gaps separate 20 °C and 30 °C. What is the reading?",
+    "steps": [
+      "The labelled difference is 10 °C.",
+      "Each gap represents 10 ÷ 5 = 2 °C.",
+      "Three gaps add 6 °C, giving 26 °C."
+    ],
+    "exit": "Why should the bulb stay away from the bottom of a container?",
+    "answer": "The container may have a different temperature from the liquid being measured."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "What does temperature describe? Name an instrument for it.",
+      "solution": "It indicates hotness or coldness. A thermometer measures it.",
+      "rubric": [
+        "It indicates hotness or coldness.",
+        "A thermometer measures it."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Give the symbol for degree Celsius and the SI unit of temperature.",
+      "solution": "Degree Celsius is written °C. The SI unit is the kelvin.",
+      "rubric": [
+        "Degree Celsius is written °C.",
+        "The SI unit is the kelvin."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Name an instrument for body temperature and one for a water experiment.",
+      "solution": "Use a clinical thermometer for the body. Use a laboratory thermometer for the water.",
+      "rubric": [
+        "Use a clinical thermometer for the body.",
+        "Use a laboratory thermometer for the water."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Why can touch mislead after holding a cool object?",
+      "solution": "The hand was cooled. The next object may feel warmer than it would otherwise.",
+      "rubric": [
+        "The hand was cooled.",
+        "The next object may feel warmer than it would otherwise."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Five gaps separate 10 °C and 15 °C. Find one gap’s value.",
+      "solution": "The difference is 5 °C. 5 ÷ 5 = 1 °C.",
+      "rubric": [
+        "The difference is 5 °C.",
+        "5 ÷ 5 = 1 °C."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Why read a liquid column at eye level?",
+      "solution": "A slanting view shifts the apparent endpoint. Eye-level viewing reduces this error.",
+      "rubric": [
+        "A slanting view shifts the apparent endpoint.",
+        "Eye-level viewing reduces this error."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Give two units often displayed by digital clinical thermometers.",
+      "solution": "Degrees Celsius are common. Degrees Fahrenheit are also used.",
+      "rubric": [
+        "Degrees Celsius are common.",
+        "Degrees Fahrenheit are also used."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "What does a daily maximum and minimum describe?",
+      "solution": "The maximum is the highest temperature recorded that day. The minimum is the lowest.",
+      "rubric": [
+        "The maximum is the highest temperature recorded that day.",
+        "The minimum is the lowest."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Why avoid using a clinical thermometer for hot tea?",
+      "solution": "Its range is intended for body temperatures. Hot tea may exceed that range.",
+      "rubric": [
+        "Its range is intended for body temperatures.",
+        "Hot tea may exceed that range."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Which is colder, −3 °C or 2 °C, and by how much?",
+      "solution": "−3 °C is colder. The difference is 5 °C.",
+      "rubric": [
+        "−3 °C is colder.",
+        "The difference is 5 °C."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A column reaches four gaps above 30 °C with ten gaps between 30 and 35 °C. Find the reading.",
+      "solution": "Each gap represents 0.5 °C. Four gaps give 2 °C. The reading is 32 °C.",
+      "rubric": [
+        "Each gap represents 0.5 °C.",
+        "Four gaps give 2 °C.",
+        "The reading is 32 °C."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Why keep a laboratory thermometer in water while reading it?",
+      "solution": "Its column changes with temperature. Removal exposes the bulb to air. The reading may change before it is recorded.",
+      "rubric": [
+        "Its column changes with temperature.",
+        "Removal exposes the bulb to air.",
+        "The reading may change before it is recorded."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Describe three placement rules for a liquid-in-glass laboratory thermometer in water.",
+      "solution": "Hold it upright. Immerse the bulb. Keep the bulb clear of the base and sides.",
+      "rubric": [
+        "Hold it upright.",
+        "Immerse the bulb.",
+        "Keep the bulb clear of the base and sides."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Why may two hands judge the same water differently?",
+      "solution": "One may have been warmer initially. The other may have been cooler. The sensation depends on prior conditions.",
+      "rubric": [
+        "One may have been warmer initially.",
+        "The other may have been cooler.",
+        "The sensation depends on prior conditions."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A day’s highest temperature is 34 °C and lowest is 19 °C. Find and interpret the range.",
+      "solution": "Subtract the lowest from the highest. 34 − 19 = 15 °C. This is the difference between the day’s extremes.",
+      "rubric": [
+        "Subtract the lowest from the highest.",
+        "34 − 19 = 15 °C.",
+        "This is the difference between the day’s extremes."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Explain why 37 °C is an approximate body temperature reference.",
+      "solution": "It is a commonly cited average. Values differ between people. A person’s reading can vary over the day.",
+      "rubric": [
+        "It is a commonly cited average.",
+        "Values differ between people.",
+        "A person’s reading can vary over the day."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "How can you determine whether an instrument can measure −5 °C?",
+      "solution": "Read the lowest scale label. Check the upper limit. Use an instrument whose range includes −5 °C.",
+      "rubric": [
+        "Read the lowest scale label.",
+        "Check the upper limit.",
+        "Use an instrument whose range includes −5 °C."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A thermometer reads 24 °C, then 29 °C, then 26 °C. Describe both changes and the net change.",
+      "solution": "It rises by 5 °C. It falls by 3 °C. It ends 2 °C higher.",
+      "rubric": [
+        "It rises by 5 °C.",
+        "It falls by 3 °C.",
+        "It ends 2 °C higher."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Compare a digital display and a liquid column as ways to read temperature.",
+      "solution": "A digital display shows numbers. A column is read against a scale. Both require checking the unit.",
+      "rubric": [
+        "A digital display shows numbers.",
+        "A column is read against a scale.",
+        "Both require checking the unit."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Why use a thermometer instead of dipping a finger into an unfamiliar liquid?",
+      "solution": "Touch gives an uncertain estimate. Contact may be unsafe. A suitable instrument gives a numerical reading.",
+      "rubric": [
+        "Touch gives an uncertain estimate.",
+        "Contact may be unsafe.",
+        "A suitable instrument gives a numerical reading."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Draw a scale from 0 to 4 °C in half-degree steps and locate 2.5 °C. Describe your construction.",
+      "solution": "Draw a line with eight equal gaps. Label the ends 0 and 4 °C. Each gap is 0.5 °C. Mark the fifth gap above zero.",
+      "rubric": [
+        "Draw a line with eight equal gaps.",
+        "Label the ends 0 and 4 °C.",
+        "Each gap is 0.5 °C.",
+        "Mark the fifth gap above zero."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A thermometer covers −10 to 110 °C. Decide whether it covers −15, 0, 45 and 120 °C.",
+      "solution": "−15 °C is below range. 0 °C is within range. 45 °C is within range. 120 °C is above range.",
+      "rubric": [
+        "−15 °C is below range.",
+        "0 °C is within range.",
+        "45 °C is within range.",
+        "120 °C is above range."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A pupil touches the vessel with the bulb and removes the thermometer to read it. Explain both errors and corrections.",
+      "solution": "The vessel may differ in temperature. Keep the bulb away from the walls. The exposed bulb changes temperature in air. Read while the bulb remains immersed.",
+      "rubric": [
+        "The vessel may differ in temperature.",
+        "Keep the bulb away from the walls.",
+        "The exposed bulb changes temperature in air.",
+        "Read while the bulb remains immersed."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Plan a fair comparison of water temperatures in two classroom locations.",
+      "solution": "Use equal water samples in identical cups. Start at the same temperature. Leave them for the same duration in different places. Compare stable readings with the same instrument.",
+      "rubric": [
+        "Use equal water samples in identical cups.",
+        "Start at the same temperature.",
+        "Leave them for the same duration in different places.",
+        "Compare stable readings with the same instrument."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A scale has six marks including 40 and 50 °C with equal spacing. Find the value at the fourth mark counting 40 as first.",
+      "solution": "Six marks form five gaps. Each gap is 2 °C. The fourth mark is three gaps above 40. It represents 46 °C.",
+      "rubric": [
+        "Six marks form five gaps.",
+        "Each gap is 2 °C.",
+        "The fourth mark is three gaps above 40.",
+        "It represents 46 °C."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Explain how to record daily temperature readings for a week so they are comparable.",
+      "solution": "Use the same thermometer. Use the same shaded location. Observe at the same time daily. Record date, value and unit in a table.",
+      "rubric": [
+        "Use the same thermometer.",
+        "Use the same shaded location.",
+        "Observe at the same time daily.",
+        "Record date, value and unit in a table."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Morning, noon and evening temperatures are 12, 27 and 18 °C. Compare changes and state a limit.",
+      "solution": "Morning to noon rises by 15 °C. Noon to evening falls by 9 °C. Evening is 6 °C warmer than morning. Three readings may miss the day’s true extremes.",
+      "rubric": [
+        "Morning to noon rises by 15 °C.",
+        "Noon to evening falls by 9 °C.",
+        "Evening is 6 °C warmer than morning.",
+        "Three readings may miss the day’s true extremes."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A student writes 25 after a measurement. What details should a useful record include beyond this number?",
+      "solution": "State the temperature unit. Identify the sample. Record the time. Name the instrument or its scale interval.",
+      "rubric": [
+        "State the temperature unit.",
+        "Identify the sample.",
+        "Record the time.",
+        "Name the instrument or its scale interval."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Explain how two thermometers can show different numbers for the same temperature using a familiar example.",
+      "solution": "Thermometers can use different scales. Celsius and Fahrenheit use different unit sizes. 37 °C corresponds to 98.6 °F. Check units before comparing numbers.",
+      "rubric": [
+        "Thermometers can use different scales.",
+        "Celsius and Fahrenheit use different unit sizes.",
+        "37 °C corresponds to 98.6 °F.",
+        "Check units before comparing numbers."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A column moves from two gaps below 0 °C to three gaps above it. Each gap is 2 °C. Find the readings and change.",
+      "solution": "The start is −4 °C. The end is 6 °C. The column moves up five gaps. The increase is 10 °C.",
+      "rubric": [
+        "The start is −4 °C.",
+        "The end is 6 °C.",
+        "The column moves up five gaps.",
+        "The increase is 10 °C."
+      ]
+    }
+  ]
+}

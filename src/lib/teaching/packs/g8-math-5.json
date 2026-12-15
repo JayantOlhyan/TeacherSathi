@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Justify divisibility tests using place value and solve a missing-digit puzzle.",
+    "revision": [
+      "A sum or difference of multiples of d is a multiple of d.",
+      "For 3 or 9, test the digit sum because powers of ten leave remainder 1.",
+      "For 11, use the alternating digit sum. Zero is a multiple of 11.",
+      "Divisibility by two numbers guarantees divisibility by their LCM."
+    ],
+    "misconception": "A number divisible by both 4 and 6 need only be a multiple of 12. The product 24 double-counts a shared factor.",
+    "activity": "Arrange four digit cards into 3,861. Swap the first two cards. Ask which of the tests for 3, 9 and 11 can change. Test both arrangements and explain.",
+    "example": "Find digit d if 4d2 is divisible by 11.",
+    "steps": [
+      "The alternating sum is 4 − d + 2 = 6 − d.",
+      "For digits 0 to 9 the only possible multiple of 11 here is zero.",
+      "So d = 6 and 462 = 11 × 42."
+    ],
+    "exit": "Can rearranging the digits of 2,736 make it fail the test for 9?",
+    "answer": "No. Its digit sum stays 18, which is divisible by 9."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Test 5,274 for divisibility by 9.",
+      "solution": "Digit sum is 18. It is divisible by 9.",
+      "rubric": [
+        "Digit sum is 18",
+        "It is divisible by 9"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Is 2,347 divisible by 3?",
+      "solution": "Digit sum is 16. No, 16 is not divisible by 3.",
+      "rubric": [
+        "Digit sum is 16",
+        "No, 16 is not divisible by 3"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Test 1,221 for divisibility by 11.",
+      "solution": "1 − 2 + 2 − 1 = 0. Yes, zero is a multiple of 11.",
+      "rubric": [
+        "1 − 2 + 2 − 1 = 0",
+        "Yes, zero is a multiple of 11"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Give a multiple of 6 that is not a multiple of 9. Justify.",
+      "solution": "12 = 6 × 2. 12 lies between 9 and 18.",
+      "rubric": [
+        "12 = 6 × 2",
+        "12 lies between 9 and 18"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Find the least digit d making 13d divisible by 3.",
+      "solution": "The digit sum is 4 + d. The first multiple is 6 so d = 2.",
+      "rubric": [
+        "The digit sum is 4 + d",
+        "The first multiple is 6 so d = 2"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Does 8 divide 3,016? Use the last digits.",
+      "solution": "The final three digits give 16. 16 is divisible by 8, so yes.",
+      "rubric": [
+        "The final three digits give 16",
+        "16 is divisible by 8, so yes"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "A number is a multiple of 15. Must it be a multiple of 5? Explain.",
+      "solution": "15k = 5 × 3k. Yes, for every integer k.",
+      "rubric": [
+        "15k = 5 × 3k",
+        "Yes, for every integer k"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Give the smallest positive common multiple of 4 and 10. Show a check.",
+      "solution": "20. 20 = 4 × 5 = 10 × 2 and 10 fails the test for 4.",
+      "rubric": [
+        "20",
+        "20 = 4 × 5 = 10 × 2 and 10 fails the test for 4"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Find the remainder when 723 is divided by 9.",
+      "solution": "Digit sum is 12. Remainder is 3.",
+      "rubric": [
+        "Digit sum is 12",
+        "Remainder is 3"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Does 3 divide 10² + 2? Show why.",
+      "solution": "100 + 2 = 102. Digit sum 3 confirms divisibility.",
+      "rubric": [
+        "100 + 2 = 102",
+        "Digit sum 3 confirms divisibility"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Find all digits d making 6d3 divisible by 9.",
+      "solution": "The sum is 9 + d. Possible multiples are 9 and 18. d = 0 or 9.",
+      "rubric": [
+        "The sum is 9 + d",
+        "Possible multiples are 9 and 18",
+        "d = 0 or 9"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Test 7,425 for divisibility by 3 and 11. What follows about 33?",
+      "solution": "Digit sum 18 is divisible by 3. 7 − 4 + 2 − 5 = 0, passing 11. As 3 and 11 are coprime, 33 divides it.",
+      "rubric": [
+        "Digit sum 18 is divisible by 3",
+        "7 − 4 + 2 − 5 = 0, passing 11",
+        "As 3 and 11 are coprime, 33 divides it"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Why does the final two-digit test for 4 work?",
+      "solution": "Write the number as 100q + r. 100q is divisible by 4. Only the last two digits forming r affect divisibility.",
+      "rubric": [
+        "Write the number as 100q + r",
+        "100q is divisible by 4",
+        "Only the last two digits forming r affect divisibility"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Find the smallest addition to 5,002 making it divisible by 9.",
+      "solution": "Digit sum is 7. The remainder is 7. Add 2 to reach 5,004.",
+      "rubric": [
+        "Digit sum is 7",
+        "The remainder is 7",
+        "Add 2 to reach 5,004"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Show that the difference of any two multiples of 7 is a multiple of 7.",
+      "solution": "Write the numbers 7a and 7b. Subtract to get 7(a − b). The bracket is an integer.",
+      "rubric": [
+        "Write the numbers 7a and 7b",
+        "Subtract to get 7(a − b)",
+        "The bracket is an integer"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "If 3A5 is divisible by both 3 and 5, find all digits A.",
+      "solution": "Ending 5 guarantees divisibility by 5. Digit sum 8 + A must be 9, 12 or 15. A is 1, 4 or 7.",
+      "rubric": [
+        "Ending 5 guarantees divisibility by 5",
+        "Digit sum 8 + A must be 9, 12 or 15",
+        "A is 1, 4 or 7"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Can 42 be written as a sum of two multiples of 4? Explain.",
+      "solution": "Such a sum would be 4(a + b). 42 leaves remainder 2 on division by 4. No such pair exists.",
+      "rubric": [
+        "Such a sum would be 4(a + b)",
+        "42 leaves remainder 2 on division by 4",
+        "No such pair exists"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Test the claim that a multiple of 6 is always a multiple of 12. Explain the reverse statement.",
+      "solution": "6 is a counterexample. The original claim fails. Every 12k is 6 × 2k, so the reverse holds.",
+      "rubric": [
+        "6 is a counterexample",
+        "The original claim fails",
+        "Every 12k is 6 × 2k, so the reverse holds"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Find digit B if 7B4 is divisible by 11. Include the nonzero multiple possibility.",
+      "solution": "The alternating sum is 11 − B. This lies from 2 to 11, so it must equal 11. B = 0 and 704 = 11 × 64.",
+      "rubric": [
+        "The alternating sum is 11 − B",
+        "This lies from 2 to 11, so it must equal 11",
+        "B = 0 and 704 = 11 × 64"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Why does replacing 28 by 82 preserve the result for 3 but change it for 4? Test both.",
+      "solution": "Both digit sums equal 10, so neither is divisible by 3. 28 = 4 × 7. 82 leaves remainder 2 on division by 4.",
+      "rubric": [
+        "Both digit sums equal 10, so neither is divisible by 3",
+        "28 = 4 × 7",
+        "82 leaves remainder 2 on division by 4"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Prove the digit sum test for 9 for any three-digit number abc.",
+      "solution": "Write 100a + 10b + c. Separate 99a + 9b + a + b + c. 99a + 9b is a multiple of 9. The number and digit sum have the same remainder.",
+      "rubric": [
+        "Write 100a + 10b + c",
+        "Separate 99a + 9b + a + b + c",
+        "99a + 9b is a multiple of 9",
+        "The number and digit sum have the same remainder"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Find all possible final digits of 23d if it is divisible by 6. Verify the results.",
+      "solution": "A multiple of 6 must be even. 5 + d must be divisible by 3. Only 4 among 0, 2, 4, 6, 8 works. 234 = 6 × 39.",
+      "rubric": [
+        "A multiple of 6 must be even",
+        "5 + d must be divisible by 3",
+        "Only 4 among 0, 2, 4, 6, 8 works",
+        "234 = 6 × 39"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Is every number divisible by both 6 and 8 divisible by 48? Give the strongest guaranteed common divisor of all such numbers.",
+      "solution": "6 = 2 × 3 and 8 = 2³. LCM is 2³ × 3 = 24. 24 itself is divisible by both but not by 48. All are multiples of 24 and no larger divisor divides 24 itself.",
+      "rubric": [
+        "6 = 2 × 3 and 8 = 2³",
+        "LCM is 2³ × 3 = 24",
+        "24 itself is divisible by both but not by 48",
+        "All are multiples of 24 and no larger divisor divides 24 itself"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Find a digit d so that 5d72 is divisible by both 9 and 11, or show none works.",
+      "solution": "Digit sum is 14 + d. Only d = 4 makes that a multiple of 9. 5 − 4 + 7 − 2 = 6. The test for 11 fails, so there is no solution.",
+      "rubric": [
+        "Digit sum is 14 + d",
+        "Only d = 4 makes that a multiple of 9",
+        "5 − 4 + 7 − 2 = 6",
+        "The test for 11 fails, so there is no solution"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Prove that any two-digit number minus its reversal is divisible by 9. Check one example.",
+      "solution": "Write the number as 10a + b. Its reversal is 10b + a. The difference is 9(a − b). 73 − 37 = 36 = 9 × 4.",
+      "rubric": [
+        "Write the number as 10a + b",
+        "Its reversal is 10b + a",
+        "The difference is 9(a − b)",
+        "73 − 37 = 36 = 9 × 4"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Show that a three-digit palindrome ABA is divisible by 11 when B is twice A. Give all possible A.",
+      "solution": "The alternating sum is 2A − B. Setting B = 2A makes it zero. A is nonzero and 2A cannot exceed 9. A can be 1, 2, 3 or 4.",
+      "rubric": [
+        "The alternating sum is 2A − B",
+        "Setting B = 2A makes it zero",
+        "A is nonzero and 2A cannot exceed 9",
+        "A can be 1, 2, 3 or 4"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Two numbers give remainders 2 and 5 on division by 7. What are the remainders of their sum and product? Justify.",
+      "solution": "Write 7a + 2 and 7b + 5. The sum is 7(a + b + 1), remainder 0. The product is 49ab + 35a + 14b + 10. Only 10 contributes, giving remainder 3.",
+      "rubric": [
+        "Write 7a + 2 and 7b + 5",
+        "The sum is 7(a + b + 1), remainder 0",
+        "The product is 49ab + 35a + 14b + 10",
+        "Only 10 contributes, giving remainder 3"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Find the smallest three-digit number divisible by both 9 and 11. Justify minimality.",
+      "solution": "The numbers are coprime. Their LCM is 99. 99 has only two digits. The next multiple is 198, so it is the smallest.",
+      "rubric": [
+        "The numbers are coprime",
+        "Their LCM is 99",
+        "99 has only two digits",
+        "The next multiple is 198, so it is the smallest"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Use digits 1, 2, 3 and 4 once each to form a multiple of 11. Explain how the positions help.",
+      "solution": "Digit sum is 10. Equal alternating groups must each sum to 5. Pair 1 with 4 and 2 with 3. 1,243 works since 1 − 2 + 4 − 3 = 0.",
+      "rubric": [
+        "Digit sum is 10",
+        "Equal alternating groups must each sum to 5",
+        "Pair 1 with 4 and 2 with 3",
+        "1,243 works since 1 − 2 + 4 − 3 = 0"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "For a two-digit number with tens digit A and units digit B, prove that 11 divides it exactly when A = B.",
+      "solution": "Write 10A + B as 11A + (B − A). 11 divides the number exactly when it divides B − A. The difference is between −9 and 8, so only zero works. Hence A = B, and every repeated pair is 11A.",
+      "rubric": [
+        "Write 10A + B as 11A + (B − A)",
+        "11 divides the number exactly when it divides B − A",
+        "The difference is between −9 and 8, so only zero works",
+        "Hence A = B, and every repeated pair is 11A"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 8",
+    "part": 1,
+    "edition": "January 2026 reprint",
+    "chapter": 5,
+    "title": "Number Play",
+    "pages": "112–135",
+    "url": "https://ncert.nic.in/textbook/pdf/hegp105.pdf"
+  }
+}

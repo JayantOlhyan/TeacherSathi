@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is the abscissa of (−4, 7)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "−4"
+        },
+        {
+          "id": "D",
+          "text": "−7"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "The abscissa is the first coordinate, including its sign."
+    },
+    {
+      "id": "2",
+      "question": "Which point is the origin?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1, 1)"
+        },
+        {
+          "id": "B",
+          "text": "(0, 0)"
+        },
+        {
+          "id": "C",
+          "text": "(1, 0)"
+        },
+        {
+          "id": "D",
+          "text": "(0, 1)"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "At the intersection of the coordinate axes both coordinates are zero."
+    },
+    {
+      "id": "3",
+      "question": "Where does (0, −8) lie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quadrant III"
+        },
+        {
+          "id": "B",
+          "text": "Negative x-axis"
+        },
+        {
+          "id": "C",
+          "text": "Positive y-axis"
+        },
+        {
+          "id": "D",
+          "text": "Negative y-axis"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Zero x places it on the vertical axis, below the origin because y is negative."
+    },
+    {
+      "id": "4",
+      "question": "In which quadrant is (−2, 9)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "II"
+        },
+        {
+          "id": "B",
+          "text": "I"
+        },
+        {
+          "id": "C",
+          "text": "III"
+        },
+        {
+          "id": "D",
+          "text": "IV"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Negative x and positive y place a point above and left of the origin."
+    },
+    {
+      "id": "5",
+      "question": "Starting at (−3, 2), move five units right. Where do you arrive?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(−3, 7)"
+        },
+        {
+          "id": "B",
+          "text": "(−8, 2)"
+        },
+        {
+          "id": "C",
+          "text": "(2, 2)"
+        },
+        {
+          "id": "D",
+          "text": "(5, 2)"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Rightward movement adds five to x without changing y."
+    },
+    {
+      "id": "6",
+      "question": "Reflect (6, −1) across the x-axis.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(6, 1)"
+        },
+        {
+          "id": "B",
+          "text": "(−6, −1)"
+        },
+        {
+          "id": "C",
+          "text": "(−6, 1)"
+        },
+        {
+          "id": "D",
+          "text": "(1, 6)"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The distance from the horizontal axis stays the same and y changes sign."
+    },
+    {
+      "id": "7",
+      "question": "How far apart are (−5, 3) and (4, 3)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 units"
+        },
+        {
+          "id": "B",
+          "text": "1 unit"
+        },
+        {
+          "id": "C",
+          "text": "7 units"
+        },
+        {
+          "id": "D",
+          "text": "9 units"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "They share a horizontal line. The separation is 4 − (−5) = 9."
+    },
+    {
+      "id": "8",
+      "question": "Which point is directly below (2, 5) by seven units?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(−5, 5)"
+        },
+        {
+          "id": "B",
+          "text": "(2, −2)"
+        },
+        {
+          "id": "C",
+          "text": "(2, 12)"
+        },
+        {
+          "id": "D",
+          "text": "(−2, 2)"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Subtract 7 from the ordinate and keep x unchanged."
+    },
+    {
+      "id": "9",
+      "question": "Three corners of an axis-parallel rectangle are (−2, 1), (4, 1) and (4, −3). Find the fourth.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(2, −3)"
+        },
+        {
+          "id": "B",
+          "text": "(−3, −2)"
+        },
+        {
+          "id": "C",
+          "text": "(−2, −3)"
+        },
+        {
+          "id": "D",
+          "text": "(−2, 3)"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "The missing vertex lies on the left side x = −2 and the lower side y = −3."
+    },
+    {
+      "id": "10",
+      "question": "A point in quadrant IV is 6 units from the y-axis and 4 from the x-axis. Which is it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(4, −6)"
+        },
+        {
+          "id": "B",
+          "text": "(6, −4)"
+        },
+        {
+          "id": "C",
+          "text": "(−6, 4)"
+        },
+        {
+          "id": "D",
+          "text": "(−4, 6)"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Distances give the magnitudes of x and y respectively. Quadrant IV requires positive x and negative y."
+    }
+  ]
+}

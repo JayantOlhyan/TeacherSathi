@@ -1,4 +1,11 @@
 {
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "The Amazing World of Solutes, Solvents, and Solutions",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu109.pdf",
+    "pages": "134–151"
+  },
   "questions": [
     {
       "id": "1",
@@ -23,7 +30,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Salt is the substance dispersed through the water, so it is the solute."
     },
     {
       "id": "2",
@@ -48,7 +55,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A solvent is the medium that dissolves the solute. In sugar water it is water."
     },
     {
       "id": "3",
@@ -73,7 +80,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Every small sample of a well-mixed sugar solution has the same composition."
     },
     {
       "id": "4",
@@ -98,7 +105,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Volume measures space. One millilitre occupies one cubic centimetre."
     },
     {
       "id": "5",
@@ -123,7 +130,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The less dense liquid rises above the denser one when the two liquids do not mix."
     },
     {
       "id": "6",
@@ -148,7 +155,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "An unsaturated solution contains less solute than the maximum it can hold at that temperature."
     },
     {
       "id": "7",
@@ -173,7 +180,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Sand remains in separate particles that can settle, so the mixture is not uniform."
     },
     {
       "id": "8",
@@ -198,11 +205,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Water earns this nickname because it dissolves many substances. Oil is an important exception."
     },
     {
       "id": "9",
-      "question": "Generally speaking, what happens to the solubility of most solid solutes (like sugar) in a liquid when the liquid's temperature increases?",
+      "question": "How does the solubility of sugar in water change as temperature rises?",
       "options": [
         {
           "id": "A",
@@ -223,7 +230,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Hot water can dissolve more sugar than the same mass of cold water."
     },
     {
       "id": "10",
@@ -248,11 +255,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A solubility value needs a stated quantity of solvent and a temperature."
     },
     {
       "id": "11",
-      "question": "Why does an unpeeled orange float in a bucket of water, but a peeled orange immediately sinks?",
+      "question": "Why might an orange float with its peel but sink after peeling?",
       "options": [
         {
           "id": "A",
@@ -260,7 +267,7 @@
         },
         {
           "id": "B",
-          "text": "The peel contains tiny trapped air pockets that drastically lower its overall density; without it, the dense, watery fruit sinks"
+          "text": "Removing the air-filled peel can raise the fruit’s average density above that of water."
         },
         {
           "id": "C",
@@ -273,7 +280,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Air spaces in the peel can lower the average density of the whole fruit below that of water."
     },
     {
       "id": "12",
@@ -298,7 +305,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Nitrogen makes up about 78% of dry air by volume, making it the largest component."
     },
     {
       "id": "13",
@@ -323,7 +330,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "At the same pressure, cold water can hold more dissolved oxygen than warm water."
     },
     {
       "id": "14",
@@ -335,7 +342,7 @@
         },
         {
           "id": "B",
-          "text": "A solution where no more solute can possibly dissolve at that specific temperature without settling at the bottom"
+          "text": "A solution holding the maximum amount of dissolved solute at that temperature"
         },
         {
           "id": "C",
@@ -348,11 +355,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "At saturation any extra solid added remains undissolved once equilibrium is reached."
     },
     {
       "id": "15",
-      "question": "As a general rule in physics, what happens to the density of a standard liquid when its temperature increases?",
+      "question": "What happens to density when a fixed mass of liquid expands on warming?",
       "options": [
         {
           "id": "A",
@@ -373,7 +380,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "If the mass stays fixed and the volume increases, mass divided by volume decreases."
     },
     {
       "id": "16",
@@ -398,7 +405,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Subtract the original water reading from the reading with the rock fully immersed to find its volume."
     },
     {
       "id": "17",
@@ -423,15 +430,15 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Dilute describes a low concentration of solute. It tells us about the proportion, not the total volume."
     },
     {
       "id": "18",
-      "question": "Why is pure water completely unable to dissolve cooking oil?",
+      "question": "Why do cooking oil and water separate into layers?",
       "options": [
         {
           "id": "A",
-          "text": "Because water is a polar solvent and oil is a non-polar substance, and \"like dissolves like\""
+          "text": "Oil dissolves very poorly in water."
         },
         {
           "id": "B",
@@ -448,7 +455,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Water molecules attract each other strongly and oil mixes poorly with them. The liquids form separate layers."
     },
     {
       "id": "19",
@@ -473,82 +480,82 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Water escapes as vapour while salt remains. Crystals appear once the remaining solution is sufficiently concentrated."
     },
     {
       "id": "20",
-      "question": "Why are commercial plastic water bottles generally designed with a tall, cylindrical shape instead of a spherical one?",
+      "question": "A stone has mass 180 g and volume 60 mL. What is its density?",
       "options": [
         {
           "id": "A",
-          "text": "Because spherical bottles look very ugly"
+          "text": "120 g/mL"
         },
         {
           "id": "B",
-          "text": "The cylinder offers highly efficient storage, stacking stability, better grip, and requires far less plastic material (making it cost-effective)"
+          "text": "3 g/mL"
         },
         {
           "id": "C",
-          "text": "Water only remains liquid inside cylinders"
+          "text": "240 g/mL"
         },
         {
           "id": "D",
-          "text": "The shape artificially increases the water's density"
+          "text": "0.33 g/mL"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Density is mass divided by volume. Here 180 g divided by 60 mL gives 3 g/mL."
     },
     {
       "id": "21",
-      "question": "If you intensely heat a rigid, fully closed container filled with gas, what happens to the internal pressure and why?",
+      "question": "A gas in a closed rigid tank warms up. Its mass and volume stay fixed. What happens to its density?",
       "options": [
         {
           "id": "A",
-          "text": "The pressure drops rapidly because the gas physically shrinks"
+          "text": "It doubles."
         },
         {
           "id": "B",
-          "text": "The pressure increases dangerously because the heated molecules move faster and impact the container walls much harder (thermal expansion)"
+          "text": "It remains constant."
         },
         {
           "id": "C",
-          "text": "The pressure stays exactly the same"
+          "text": "It halves."
         },
         {
           "id": "D",
-          "text": "The gas instantly turns into a dense liquid"
+          "text": "It becomes zero."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The mass and volume are unchanged, so their ratio stays the same even if the temperature rises."
     },
     {
       "id": "22",
-      "question": "Why is a hyper-saline body of water like the Dead Sea entirely incapable of supporting traditional aquatic fish life?",
+      "question": "Why is it easier to float in the Dead Sea than in fresh water?",
       "options": [
         {
           "id": "A",
-          "text": "It has no liquid water left"
+          "text": "Salt lowers the weight of a swimmer."
         },
         {
           "id": "B",
-          "text": "Its extreme hyper-salinity causes aggressive, osmosis-driven dehydration in living organisms, quickly killing them"
+          "text": "The salty water is denser."
         },
         {
           "id": "C",
-          "text": "The water is far too freezing cold"
+          "text": "Fresh water has no upthrust."
         },
         {
           "id": "D",
-          "text": "It lacks any dissolved oxygen completely"
+          "text": "Salt cancels gravity."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Adding dissolved salt raises the mass per unit volume, so the same volume displaced gives more upthrust."
     },
     {
       "id": "23",
@@ -573,7 +580,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The displaced water occupies 65 − 50 = 15 mL, equal to 15 cm³ of stone."
     },
     {
       "id": "24",
@@ -598,11 +605,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A sealed fizzy drink holds more carbon dioxide under pressure. Opening it lowers pressure and bubbles escape."
     },
     {
       "id": "25",
-      "question": "If a boiling hot, perfectly saturated solution of sugar water is allowed to cool down very slowly, what will inevitably happen?",
+      "question": "What may happen as a hot saturated sugar solution cools?",
       "options": [
         {
           "id": "A",
@@ -610,7 +617,7 @@
         },
         {
           "id": "B",
-          "text": "The excess sugar will crystallize and precipitate out of the solution because solubility drops as temperature drops"
+          "text": "Some dissolved sugar may form crystals."
         },
         {
           "id": "C",
@@ -623,7 +630,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Cooling lowers sugar solubility. Sugar in excess of the new limit can form solid crystals."
     },
     {
       "id": "26",
@@ -635,7 +642,7 @@
         },
         {
           "id": "B",
-          "text": "Table salt easily dissolving in water, but completely failing to dissolve in olive oil"
+          "text": "At the same temperature salt dissolves readily in water but poorly in oil."
         },
         {
           "id": "C",
@@ -648,11 +655,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Using the same solute in two solvents shows how the choice of solvent affects dissolving."
     },
     {
       "id": "27",
-      "question": "When mixing two distinct liquids together to form a uniform solution, how do chemists officially define which one is the solvent?",
+      "question": "In a mixture of two liquids in very different amounts, which is usually called the solvent?",
       "options": [
         {
           "id": "A",
@@ -673,11 +680,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "For two liquids that mix in all proportions, the larger component is usually treated as the solvent."
     },
     {
       "id": "28",
-      "question": "Assertion",
+      "question": "Assertion (A) Hot water holds more dissolved oxygen than cold water at the same pressure. Reason (R) Heating increases the solubility of every substance.",
       "options": [
         {
           "id": "A",
@@ -698,7 +705,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Warm water holds less dissolved oxygen at fixed pressure. Heating therefore does not increase every solubility."
     },
     {
       "id": "29",
@@ -723,11 +730,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Dissolved sugar stays distributed in still water, whereas suspended sand can settle to the bottom."
     },
     {
       "id": "30",
-      "question": "If a solid object's overall density is exactly, perfectly equal to the density of the liquid it is placed within, how will the object behave?",
+      "question": "A fully submerged object at rest has the same density as the uniform liquid around it. What happens?",
       "options": [
         {
           "id": "A",
@@ -739,7 +746,7 @@
         },
         {
           "id": "C",
-          "text": "It will remain neutrally suspended right in the middle of the liquid column"
+          "text": "It stays suspended at its initial depth."
         },
         {
           "id": "D",
@@ -748,7 +755,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Equal densities mean the displaced liquid weighs as much as the object. With balanced forces there is no preferred depth."
     }
   ]
 }

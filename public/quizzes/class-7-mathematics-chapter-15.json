@@ -1,4 +1,13 @@
 {
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 2,
+    "edition": "October 2025 first edition",
+    "chapter": 7,
+    "title": "Finding the Unknown",
+    "pages": "164–190",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp207.pdf"
+  },
   "questions": [
     {
       "id": "421",
@@ -23,7 +32,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The equals sign states that the expression on the left has the same value as the one on the right."
     },
     {
       "id": "422",
@@ -48,7 +57,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Substituting a solution for the variable makes both sides equal."
     },
     {
       "id": "423",
@@ -73,7 +82,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Subtract 5 from both sides. This gives x = 12 − 5 = 7."
     },
     {
       "id": "424",
@@ -98,7 +107,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Add 3 to both sides to undo the subtraction. Then y = 10 + 3 = 13."
     },
     {
       "id": "425",
@@ -123,7 +132,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Four equal groups total 24, so each group is 24 ÷ 4 = 6."
     },
     {
       "id": "426",
@@ -148,7 +157,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Multiply both sides by 3 to undo the division, giving p = 5 × 3 = 15."
     },
     {
       "id": "427",
@@ -173,11 +182,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A balanced scale stays level if the same weight is added to or removed from both sides."
     },
     {
       "id": "428",
-      "question": "What is the opposite (inverse) operation of multiplication?",
+      "question": "Which operation undoes multiplication by a non-zero number?",
       "options": [
         {
           "id": "A",
@@ -198,7 +207,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Dividing by the same non-zero number undoes multiplication by it."
     },
     {
       "id": "429",
@@ -223,7 +232,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "If 3 was subtracted, adding 3 restores the original value. This works for any number."
     },
     {
       "id": "430",
@@ -248,7 +257,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Subtract 1 from each side to obtain 2x = 8. The question asks for 2x, so stop here."
     },
     {
       "id": "431",
@@ -273,7 +282,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Add 5 to get 3n = 21, then divide by 3 to find n = 7."
     },
     {
       "id": "432",
@@ -298,7 +307,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Subtract 4 to get x/2 = 6, then multiply by 2 to find x = 12."
     },
     {
       "id": "433",
@@ -323,7 +332,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Divide both sides by 5 to get y − 2 = 5. Add 2 to obtain y = 7."
     },
     {
       "id": "434",
@@ -348,7 +357,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Work backwards from 20. Subtract 6 to get 14 and halve 14 to get 7."
     },
     {
       "id": "435",
@@ -373,7 +382,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Let the smaller integer be n. Then n + (n + 1) = 35, so 2n = 34 and n = 17."
     },
     {
       "id": "436",
@@ -398,11 +407,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Subtract 2a and then 8 from both sides. This leaves 2a = 8, giving a = 4."
     },
     {
       "id": "437",
-      "question": "Father is 3 times older than son. Sum of ages is 48. Son's age?",
+      "question": "A father is three times as old as his son. Their ages add to 48 years. How old is the son?",
       "options": [
         {
           "id": "A",
@@ -423,7 +432,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "If the son is s years old, the father is 3s. Their sum is 4s = 48, so s = 12."
     },
     {
       "id": "438",
@@ -448,7 +457,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Subtract 10 to get −2t = −6. Dividing both sides by −2 gives t = 3."
     },
     {
       "id": "439",
@@ -473,7 +482,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The equation is 2x + 3 = 19. Subtracting 3 and dividing by 2 gives x = 8."
     },
     {
       "id": "440",
@@ -498,7 +507,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Multiply by 4 to get x + 3 = 20, then subtract 3 to obtain x = 17."
     },
     {
       "id": "441",
@@ -523,7 +532,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Expand carefully to get 3x + 6 − 2x + 2 = 13. Then x + 8 = 13, giving x = 5."
     },
     {
       "id": "442",
@@ -548,7 +557,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Half the perimeter is 25 cm. With breadth b, the equation b + (b + 5) = 25 gives 2b = 20 and b = 10 cm."
     },
     {
       "id": "443",
@@ -573,7 +582,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "If all 45 coins were worth ₹2, they would total ₹90. Each switch to ₹5 adds ₹3. The extra ₹60 therefore requires 20 switches."
     },
     {
       "id": "444",
@@ -598,7 +607,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Multiply both sides by 12 to clear fractions. Then 4x + 3x = 168, giving x = 24."
     },
     {
       "id": "445",
@@ -623,7 +632,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Subtract 4 from 43 to get 39, three times the daughter’s age. Dividing by 3 gives 13 years."
     },
     {
       "id": "446",
@@ -648,7 +657,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The angles are x, x and 2x. Since 4x = 180°, each base angle is 45° and the vertex angle is 90°."
     },
     {
       "id": "447",
@@ -673,7 +682,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Adding 3 gives 2x/5 = 10. Multiply by 5 to get 2x = 50 and divide by 2 to get x = 25."
     },
     {
       "id": "448",
@@ -698,7 +707,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "If Sachin has s rupees then s + 2s − 100 = 1,400. Thus 3s = 1,500, giving s = 500."
     },
     {
       "id": "449",
@@ -723,11 +732,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Expand to obtain 8y − 12 = 3y + 18. Subtract 3y and add 12 to get 5y = 30, so y = 6."
     },
     {
       "id": "450",
-      "question": "Half deer graze, 3/4 remaining play, rest 9 drink. Total? (x/2 + (3/4)(x/2) + 9 = x)",
+      "question": "Half a herd of deer are grazing. Three quarters of the remaining deer are playing. The last 9 are drinking water. How many deer are in the herd?",
       "options": [
         {
           "id": "A",
@@ -748,7 +757,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A quarter of the remaining half drink water. That is one eighth of the herd. If one eighth is 9, the total is 8 × 9 = 72."
     }
   ]
 }

@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Distinguish constant differences from constant ratios and convert a recurrence into an explicit rule.",
+    "revision": [
+      "An explicit rule uses the position directly. A recurrence also needs starting terms.",
+      "In an arithmetic progression, term n is a + (n − 1)d.",
+      "In a geometric progression, term n is a times r raised to n − 1.",
+      "The first n positive integers sum to n(n + 1)/2."
+    ],
+    "misconception": "The first term is already present. Reaching term n takes n − 1 changes.",
+    "activity": "Build two paper chains starting with two links. In one add three links each round and in the other double the count. Compare their fifth terms and identify the different rules.",
+    "example": "Compare term 5 of 2, 5, 8, … and 2, 4, 8, … under constant difference and constant ratio respectively.",
+    "steps": [
+      "The first progression adds 3. The second multiplies by 2.",
+      "Four additions give 2 + 4 × 3 = 14.",
+      "Four doublings give 2 × 2⁴ = 32."
+    ],
+    "exit": "Which term of the progression 7, 11, 15, … is 51?",
+    "answer": "7 + 4(n − 1) = 51 gives n − 1 = 11 and n = 12."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Find the common difference of 12, 8, 4, 0 and give the next term.",
+      "solution": "Difference is −4. Next term is −4.",
+      "rubric": [
+        "Difference is −4",
+        "Next term is −4"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Find the ratio of 3, 12, 48 and predict the next term under geometric growth.",
+      "solution": "Ratio is 4. Next term is 192.",
+      "rubric": [
+        "Ratio is 4",
+        "Next term is 192"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Find term 7 for tₙ = 2n + 3.",
+      "solution": "2 × 7 + 3. 17.",
+      "rubric": [
+        "2 × 7 + 3",
+        "17"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "A recurrence starts at 5 and adds 6 each step. Write the next two terms.",
+      "solution": "11. 17.",
+      "rubric": [
+        "11",
+        "17"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Find the tenth triangular number.",
+      "solution": "10 × 11 ÷ 2. 55.",
+      "rubric": [
+        "10 × 11 ÷ 2",
+        "55"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Is 2, 4, 8, 16 arithmetic? Explain.",
+      "solution": "The gaps are 2, 4 and 8. No constant difference exists.",
+      "rubric": [
+        "The gaps are 2, 4 and 8",
+        "No constant difference exists"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "For tₙ = 20 − 3n, find the first term and common difference starting with n = 1.",
+      "solution": "First term 17. Difference −3.",
+      "rubric": [
+        "First term 17",
+        "Difference −3"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Write the first three terms of a geometric progression with first term 16 and ratio 1/2.",
+      "solution": "Start with 16. Then 8 and 4.",
+      "rubric": [
+        "Start with 16",
+        "Then 8 and 4"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "How many changes connect the first and twentieth terms of a sequence? Explain.",
+      "solution": "Subtract indices 20 − 1. There are 19 changes.",
+      "rubric": [
+        "Subtract indices 20 − 1",
+        "There are 19 changes"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Find the next two terms of 1, 4, 9, 16 using consecutive positive squares.",
+      "solution": "5² = 25. 6² = 36.",
+      "rubric": [
+        "5² = 25",
+        "6² = 36"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Find term 25 of the arithmetic progression 9, 14, 19, … .",
+      "solution": "Difference is 5. Use 9 + 24 × 5. Term 25 is 129.",
+      "rubric": [
+        "Difference is 5",
+        "Use 9 + 24 × 5",
+        "Term 25 is 129"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Derive an explicit rule for the arithmetic progression 4, 10, 16, … .",
+      "solution": "First term is 4 and difference is 6. tₙ = 4 + 6(n − 1). Simplify to 6n − 2.",
+      "rubric": [
+        "First term is 4 and difference is 6",
+        "tₙ = 4 + 6(n − 1)",
+        "Simplify to 6n − 2"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Is 75 a term of the progression 3, 8, 13, … with difference 5?",
+      "solution": "Set 3 + 5(n − 1) = 75. n − 1 = 72/5. This is not integral, so no.",
+      "rubric": [
+        "Set 3 + 5(n − 1) = 75",
+        "n − 1 = 72/5",
+        "This is not integral, so no"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Find the sixth term of the geometric progression 5, 15, 45, … .",
+      "solution": "Ratio is 3. Use 5 × 3⁵. The term is 1,215.",
+      "rubric": [
+        "Ratio is 3",
+        "Use 5 × 3⁵",
+        "The term is 1,215"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A sequence starts 2, 3 and each later term adds its two predecessors. Find terms 3 through 5.",
+      "solution": "Term 3 is 5. Term 4 is 8. Term 5 is 13.",
+      "rubric": [
+        "Term 3 is 5",
+        "Term 4 is 8",
+        "Term 5 is 13"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Find the first negative term of the arithmetic progression 14, 11, 8, … .",
+      "solution": "The difference is −3. Term 5 is 2. Term 6 is −1 and is the first negative.",
+      "rubric": [
+        "The difference is −3",
+        "Term 5 is 2",
+        "Term 6 is −1 and is the first negative"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Use pairing to add integers 1 through 50.",
+      "solution": "Pair 1 with 50, 2 with 49 and continue. There are 25 pairs of 51. Total is 1,275.",
+      "rubric": [
+        "Pair 1 with 50, 2 with 49 and continue",
+        "There are 25 pairs of 51",
+        "Total is 1,275"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Why is 6, 6, 6, … both arithmetic and geometric?",
+      "solution": "Every difference is 0. Every ratio is 1. Both defining rules hold.",
+      "rubric": [
+        "Every difference is 0",
+        "Every ratio is 1",
+        "Both defining rules hold"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A geometric progression has first term 7 and third term 63. Find both possible real ratios.",
+      "solution": "7r² = 63. r² = 9. r = 3 or −3.",
+      "rubric": [
+        "7r² = 63",
+        "r² = 9",
+        "r = 3 or −3"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Find the recurrence for tₙ = 4n − 1 starting at n = 1. Verify term 3.",
+      "solution": "First term is 3. Each step adds 4. The third term is 11 by both rules.",
+      "rubric": [
+        "First term is 3",
+        "Each step adds 4",
+        "The third term is 11 by both rules"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "An arithmetic progression has term 4 equal to 14 and term 10 equal to 38. Find its first term, difference and term 20.",
+      "solution": "Six steps add 24, so d = 4. a + 3 × 4 = 14 gives a = 2. Term 20 is 2 + 19 × 4. It equals 78.",
+      "rubric": [
+        "Six steps add 24, so d = 4",
+        "a + 3 × 4 = 14 gives a = 2",
+        "Term 20 is 2 + 19 × 4",
+        "It equals 78"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A hall has 12 seats in the first row, adding two per row for 15 rows. Find last-row and total seats.",
+      "solution": "Last row has 12 + 14 × 2 = 40 seats. Opposite rows sum to 52. Seven pairs give 364 and the middle row has 26. Total is 390.",
+      "rubric": [
+        "Last row has 12 + 14 × 2 = 40 seats",
+        "Opposite rows sum to 52",
+        "Seven pairs give 364 and the middle row has 26",
+        "Total is 390"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Find the number of rows in a triangular display of 120 dots and justify uniqueness.",
+      "solution": "Set n(n + 1)/2 = 120. n(n + 1) = 240. 15 × 16 = 240 gives 15 rows. Successive positive triangular numbers increase, so no other row count works.",
+      "rubric": [
+        "Set n(n + 1)/2 = 120",
+        "n(n + 1) = 240",
+        "15 × 16 = 240 gives 15 rows",
+        "Successive positive triangular numbers increase, so no other row count works"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Compare a daily saving of ₹5 more than yesterday starting at ₹10 with daily doubling starting at ₹10. Give both day-five values and difference.",
+      "solution": "Arithmetic saving is 10 + 4 × 5. It is ₹30 on day 5. Doubling gives 10 × 2⁴ = ₹160. Difference is ₹130.",
+      "rubric": [
+        "Arithmetic saving is 10 + 4 × 5",
+        "It is ₹30 on day 5",
+        "Doubling gives 10 × 2⁴ = ₹160",
+        "Difference is ₹130"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "An arithmetic progression starts at 3 and ends at 39 with difference 4. Count terms and find the sum by pairing.",
+      "solution": "There are (39 − 3)/4 = 9 changes. There are 10 terms. Each outer pair totals 42. Five pairs sum to 210.",
+      "rubric": [
+        "There are (39 − 3)/4 = 9 changes",
+        "There are 10 terms",
+        "Each outer pair totals 42",
+        "Five pairs sum to 210"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Explain why 1, 2, 4 alone cannot determine the next number uniquely. Give two rules with different fourth terms.",
+      "solution": "Doubling gives the three terms. It gives 8 next. Adding 1, then 2, then 3 also fits the first three. The second rule gives 7 next.",
+      "rubric": [
+        "Doubling gives the three terms",
+        "It gives 8 next",
+        "Adding 1, then 2, then 3 also fits the first three",
+        "The second rule gives 7 next"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Show that the sum of consecutive triangular numbers Tₙ and Tₙ₊₁ is a square. Test n = 4.",
+      "solution": "Add n(n + 1)/2 and (n + 1)(n + 2)/2. Factor (n + 1)(2n + 2)/2. The result is (n + 1)². At 4 the sum is 10 + 15 = 25.",
+      "rubric": [
+        "Add n(n + 1)/2 and (n + 1)(n + 2)/2",
+        "Factor (n + 1)(2n + 2)/2",
+        "The result is (n + 1)²",
+        "At 4 the sum is 10 + 15 = 25"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A sequence halves from 128 each step. Find its first term below 5 and give its position.",
+      "solution": "Term n is 128 × (1/2) raised to n − 1 with the power on the half only. Term 5 is 8. Term 6 is 4. It decreases throughout, so 4 is the first term below 5.",
+      "rubric": [
+        "Term n is 128 × (1/2) raised to n − 1 with the power on the half only",
+        "Term 5 is 8",
+        "Term 6 is 4",
+        "It decreases throughout, so 4 is the first term below 5"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Find three consecutive terms of an arithmetic progression with sum 48 and extreme terms differing by 10 in increasing order.",
+      "solution": "Write x − d, x, x + d. 3x = 48 gives x = 16. 2d = 10 gives d = 5. The terms are 11, 16, 21.",
+      "rubric": [
+        "Write x − d, x, x + d",
+        "3x = 48 gives x = 16",
+        "2d = 10 gives d = 5",
+        "The terms are 11, 16, 21"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A population is modelled as tripling from 20 every round. Derive the count after k rounds and distinguish this from term k if the start is term 1.",
+      "solution": "Round zero begins with 20. After k rounds the count is 20 × 3ᵏ. Term k has only k − 1 rounds, giving 20 × 3⁽ᵏ⁻¹⁾. For k = 2 the counts are 180 after two rounds and 60 at term two.",
+      "rubric": [
+        "Round zero begins with 20",
+        "After k rounds the count is 20 × 3ᵏ",
+        "Term k has only k − 1 rounds, giving 20 × 3⁽ᵏ⁻¹⁾",
+        "For k = 2 the counts are 180 after two rounds and 60 at term two"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Manjari, Grade 9",
+    "part": 1,
+    "edition": "April 2026 first edition",
+    "chapter": 8,
+    "title": "Predicting What Comes Next: Exploring Sequences and Progressions",
+    "pages": "174–196",
+    "url": "https://ncert.nic.in/textbook/pdf/iemh108.pdf"
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Identify the whole behind a percentage and explain why reversing a percentage change needs a new base.",
+    "revision": [
+      "Percent means per hundred. Divide a percentage by 100 to get its multiplier.",
+      "To find a part, multiply the whole by the fractional rate.",
+      "Percentage change compares the change with the original quantity.",
+      "In compound growth, apply the multiplier to the updated amount each time."
+    ],
+    "misconception": "Equal percentage increases and decreases use different bases, so they usually do not cancel.",
+    "activity": "Start pairs with 100 counters. Add 20 percent. Ask them to remove 20 percent of the new total. Have one partner explain why more counters were removed than added.",
+    "example": "A ₹500 bag rises in price by 20% and then falls by 20%. What is the final price?",
+    "steps": [
+      "The rise is ₹100, giving ₹600.",
+      "The fall is 20% of ₹600, or ₹120.",
+      "The final price is ₹480, which is 4% below the original."
+    ],
+    "exit": "A price drops from ₹80 to ₹60. What percentage of the original price was lost?",
+    "answer": "The decrease is ₹20. Divide by ₹80 to get 1/4, or 25%."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Write 3/8 as a percentage.",
+      "solution": "3 ÷ 8 = 0.375. 37.5%.",
+      "rubric": [
+        "3 ÷ 8 = 0.375",
+        "37.5%"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Express 45% as a fraction in lowest terms.",
+      "solution": "45/100. 9/20.",
+      "rubric": [
+        "45/100",
+        "9/20"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Find 15% of 260.",
+      "solution": "10% is 26 and 5% is 13. Total is 39.",
+      "rubric": [
+        "10% is 26 and 5% is 13",
+        "Total is 39"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Convert 0.035 to a percentage.",
+      "solution": "Multiply by 100. 3.5%.",
+      "rubric": [
+        "Multiply by 100",
+        "3.5%"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "What percentage of 40 is 18?",
+      "solution": "18/40 = 0.45. 45%.",
+      "rubric": [
+        "18/40 = 0.45",
+        "45%"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "A student answers 16 of 20 questions correctly. Find the percentage incorrect.",
+      "solution": "4 are incorrect. 4/20 = 20%.",
+      "rubric": [
+        "4 are incorrect",
+        "4/20 = 20%"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Find the multiplier for a 12% rise.",
+      "solution": "The new amount is 112%. The multiplier is 1.12.",
+      "rubric": [
+        "The new amount is 112%",
+        "The multiplier is 1.12"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "A ribbon shrinks by 10% from 2 m. Find its new length.",
+      "solution": "It loses 0.2 m. 1.8 m remains.",
+      "rubric": [
+        "It loses 0.2 m",
+        "1.8 m remains"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Is 125% of 32 possible? Compute it.",
+      "solution": "125% means 1.25 times the whole. Yes, 1.25 × 32 = 40.",
+      "rubric": [
+        "125% means 1.25 times the whole",
+        "Yes, 1.25 × 32 = 40"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Estimate 49% of 202 using nearby simple values.",
+      "solution": "Use 50% of 200. About 100.",
+      "rubric": [
+        "Use 50% of 200",
+        "About 100"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A book marked ₹450 has a 12% discount. Find the saving and price.",
+      "solution": "10% is ₹45 and 2% is ₹9. The discount is ₹54. The price is ₹396.",
+      "rubric": [
+        "10% is ₹45 and 2% is ₹9",
+        "The discount is ₹54",
+        "The price is ₹396"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "After a 25% discount a toy costs ₹300. Recover its marked price and check.",
+      "solution": "₹300 represents 75%. 300 ÷ 0.75 = ₹400. Removing ₹100 gives ₹300.",
+      "rubric": [
+        "₹300 represents 75%",
+        "300 ÷ 0.75 = ₹400",
+        "Removing ₹100 gives ₹300"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A class increases from 32 to 40 pupils. Find the percentage increase.",
+      "solution": "Increase is 8. Compare with the original 32. 8/32 × 100 = 25%.",
+      "rubric": [
+        "Increase is 8",
+        "Compare with the original 32",
+        "8/32 × 100 = 25%"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A player’s accuracy goes from 60% to 75%. Give the rise in percentage points and relative percent.",
+      "solution": "The difference is 15 percentage points. Divide 15 by the original 60. The relative rise is 25%.",
+      "rubric": [
+        "The difference is 15 percentage points",
+        "Divide 15 by the original 60",
+        "The relative rise is 25%"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "If 18% of a number is 72, find 1% and the number.",
+      "solution": "18 equal parts make 72. One part is 4. 100 parts give 400.",
+      "rubric": [
+        "18 equal parts make 72",
+        "One part is 4",
+        "100 parts give 400"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A shop buys an item for ₹800 and sells it for ₹920. Find profit as a percentage of cost.",
+      "solution": "Profit is ₹120. Divide by ₹800. The profit is 15%.",
+      "rubric": [
+        "Profit is ₹120",
+        "Divide by ₹800",
+        "The profit is 15%"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Find the simple interest and final amount on ₹2,000 at 6% yearly for three years.",
+      "solution": "Each year adds ₹120. Three years add ₹360. Final amount is ₹2,360.",
+      "rubric": [
+        "Each year adds ₹120",
+        "Three years add ₹360",
+        "Final amount is ₹2,360"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "In a poll 54 of 90 pupils choose music. Find the percentages choosing music and other options if each voted once.",
+      "solution": "54/90 = 3/5. Music has 60%. Other options have 40%.",
+      "rubric": [
+        "54/90 = 3/5",
+        "Music has 60%",
+        "Other options have 40%"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Which is greater, 30% of 70 or 70% of 30? Explain.",
+      "solution": "30% of 70 is 21. 70% of 30 is 21. They are equal because both use the product 70 × 30 divided by 100.",
+      "rubric": [
+        "30% of 70 is 21",
+        "70% of 30 is 21",
+        "They are equal because both use the product 70 × 30 divided by 100"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A total of 2.4 kg contains 600 g of nuts. Find the nut percentage.",
+      "solution": "Convert 2.4 kg to 2,400 g. 600/2,400 = 1/4. Nuts make up 25%.",
+      "rubric": [
+        "Convert 2.4 kg to 2,400 g",
+        "600/2,400 = 1/4",
+        "Nuts make up 25%"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Compare successive discounts of 10% and 20% on ₹1,000 with one discount of 30%. Which saves more?",
+      "solution": "After 10% the price is ₹900. After another 20% it is ₹720. A single 30% discount gives ₹700. The single discount saves ₹20 more.",
+      "rubric": [
+        "After 10% the price is ₹900",
+        "After another 20% it is ₹720",
+        "A single 30% discount gives ₹700",
+        "The single discount saves ₹20 more"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "An amount of ₹1,000 earns 10% compounded annually for two years. Compare the final value with simple interest at the same rate.",
+      "solution": "First year ends at ₹1,100. Second year adds ₹110, giving ₹1,210. Simple interest would give ₹1,200. Compounding adds ₹10 more.",
+      "rubric": [
+        "First year ends at ₹1,100",
+        "Second year adds ₹110, giving ₹1,210",
+        "Simple interest would give ₹1,200",
+        "Compounding adds ₹10 more"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A price rises by 25% from ₹400. What percentage fall returns it to ₹400? Show why 25% fails.",
+      "solution": "The new price is ₹500. ₹100 must be removed. 100/500 = 20%. A 25% fall would remove ₹125, giving ₹375.",
+      "rubric": [
+        "The new price is ₹500",
+        "₹100 must be removed",
+        "100/500 = 20%",
+        "A 25% fall would remove ₹125, giving ₹375"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A school has 400 pupils. 55% are girls. A quarter of the girls join a club along with 45 boys. Find the total membership and its percentage of the school.",
+      "solution": "There are 220 girls. 55 girls join. Membership is 55 + 45 = 100. 100/400 gives 25%.",
+      "rubric": [
+        "There are 220 girls",
+        "55 girls join",
+        "Membership is 55 + 45 = 100",
+        "100/400 gives 25%"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A shop increases its ₹600 cost by 50% to set a marked price and then offers 20% off. Find the selling price and profit percentage.",
+      "solution": "Marked price is ₹900. Discount is ₹180, giving ₹720. Profit is ₹120. 120/600 gives 20%.",
+      "rubric": [
+        "Marked price is ₹900",
+        "Discount is ₹180, giving ₹720",
+        "Profit is ₹120",
+        "120/600 gives 20%"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Two groups score 80% and 50% attendance. Their sizes are 30 and 70. Find overall attendance and explain why averaging the percentages fails.",
+      "solution": "First group has 24 present. Second has 35 present. 59 of 100 are present, or 59%. The simple average 65% gives unequal groups equal weight.",
+      "rubric": [
+        "First group has 24 present",
+        "Second has 35 present",
+        "59 of 100 are present, or 59%",
+        "The simple average 65% gives unequal groups equal weight"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A population of 2,000 grows 5% a year for two years. Find both year-end counts, total growth and total percentage rise.",
+      "solution": "Year one gives 2,100. Year two gives 2,205. Growth is 205. 205/2,000 × 100 = 10.25%.",
+      "rubric": [
+        "Year one gives 2,100",
+        "Year two gives 2,205",
+        "Growth is 205",
+        "205/2,000 × 100 = 10.25%"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A mixture has 20 g sugar in 100 g total. Add 25 g water without losing sugar. Find the new concentration and its change in percentage points.",
+      "solution": "Original concentration is 20%. New total is 125 g. 20/125 = 16%. Concentration drops by 4 percentage points.",
+      "rubric": [
+        "Original concentration is 20%",
+        "New total is 125 g",
+        "20/125 = 16%",
+        "Concentration drops by 4 percentage points"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A device loses 20% of its value annually from ₹5,000. Find the value after two years and compare the two annual losses.",
+      "solution": "First loss is ₹1,000. Remaining value is ₹4,000. Second loss is ₹800, leaving ₹3,200. Second loss is ₹200 smaller because the base fell.",
+      "rubric": [
+        "First loss is ₹1,000",
+        "Remaining value is ₹4,000",
+        "Second loss is ₹800, leaving ₹3,200",
+        "Second loss is ₹200 smaller because the base fell"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A town planted 240 trees. 15% died and 24 replacements survived. How many live trees remain and what percentage of the original count is this?",
+      "solution": "36 original trees died. 204 survived. The new live count is 228. 228/240 × 100 = 95%.",
+      "rubric": [
+        "36 original trees died",
+        "204 survived",
+        "The new live count is 228",
+        "228/240 × 100 = 95%"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 8",
+    "part": 2,
+    "edition": "December 2025 first edition",
+    "chapter": 1,
+    "title": "Fractions in Disguise",
+    "pages": "1–32",
+    "url": "https://ncert.nic.in/textbook/pdf/hegp201.pdf"
+  }
+}

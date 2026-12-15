@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is a tissue?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cells organised to perform a function"
+        },
+        {
+          "id": "B",
+          "text": "A collection of organs"
+        },
+        {
+          "id": "C",
+          "text": "A single molecule"
+        },
+        {
+          "id": "D",
+          "text": "A complete organism"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Cells working together form a functional group."
+    },
+    {
+      "id": "2",
+      "question": "Which tissue transports water from roots?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xylem"
+        },
+        {
+          "id": "B",
+          "text": "Phloem"
+        },
+        {
+          "id": "C",
+          "text": "Epidermis"
+        },
+        {
+          "id": "D",
+          "text": "Cork"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Water and dissolved minerals travel through xylem."
+    },
+    {
+      "id": "3",
+      "question": "Which tissue carries sugars from leaves to growing regions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phloem"
+        },
+        {
+          "id": "B",
+          "text": "Xylem"
+        },
+        {
+          "id": "C",
+          "text": "Cork"
+        },
+        {
+          "id": "D",
+          "text": "Bone"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Phloem transports sugars from source regions to sinks."
+    },
+    {
+      "id": "4",
+      "question": "Where does growth in root length mainly begin?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Leaf epidermis"
+        },
+        {
+          "id": "B",
+          "text": "Mature bark"
+        },
+        {
+          "id": "C",
+          "text": "Apical meristem"
+        },
+        {
+          "id": "D",
+          "text": "Heartwood"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Dividing cells near the root tip produce new cells that elongate."
+    },
+    {
+      "id": "5",
+      "question": "Which tissue provides flexible support to young stems?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sclerenchyma"
+        },
+        {
+          "id": "B",
+          "text": "Collenchyma"
+        },
+        {
+          "id": "C",
+          "text": "Blood"
+        },
+        {
+          "id": "D",
+          "text": "Adipose tissue"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Unevenly thickened cell walls provide strength while allowing bending."
+    },
+    {
+      "id": "6",
+      "question": "What connects a skeletal muscle to a bone?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neuron"
+        },
+        {
+          "id": "B",
+          "text": "Ligament"
+        },
+        {
+          "id": "C",
+          "text": "Cartilage"
+        },
+        {
+          "id": "D",
+          "text": "Tendon"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Tendons transmit muscle tension to bone. Ligaments connect bones."
+    },
+    {
+      "id": "7",
+      "question": "Which muscle tissue contracts rhythmically in the heart?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Connective"
+        },
+        {
+          "id": "B",
+          "text": "Skeletal"
+        },
+        {
+          "id": "C",
+          "text": "Smooth"
+        },
+        {
+          "id": "D",
+          "text": "Cardiac"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Cardiac muscle is specialised for repeated involuntary contraction."
+    },
+    {
+      "id": "8",
+      "question": "Why is blood classified as connective tissue?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It covers skin."
+        },
+        {
+          "id": "B",
+          "text": "Its cells lie in a fluid matrix and link body regions by transport."
+        },
+        {
+          "id": "C",
+          "text": "It contracts to move joints."
+        },
+        {
+          "id": "D",
+          "text": "It consists entirely of nerves."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Plasma carries cells and dissolved substances between tissues."
+    },
+    {
+      "id": "9",
+      "question": "Which pairing explains how an arm responds to a signal to bend?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cartilage sends signals and skin contracts."
+        },
+        {
+          "id": "B",
+          "text": "Bone sends signals and blood contracts."
+        },
+        {
+          "id": "C",
+          "text": "Tendons send signals and nerves contract."
+        },
+        {
+          "id": "D",
+          "text": "Nervous tissue carries signals and muscle contracts."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Motor nerve impulses activate skeletal muscle, producing a pull on bone."
+    },
+    {
+      "id": "10",
+      "question": "A plant tissue contains dead elongated cells with thick lignified walls and narrow cavities. Which supporting tissue fits best?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Parenchyma"
+        },
+        {
+          "id": "B",
+          "text": "Apical meristem"
+        },
+        {
+          "id": "C",
+          "text": "Sclerenchyma"
+        },
+        {
+          "id": "D",
+          "text": "Collenchyma"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Thick lignified walls give mature sclerenchyma fibres mechanical strength."
+    }
+  ]
+}

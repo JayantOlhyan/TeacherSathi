@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which unit measures volume?",
+      "options": [
+        {
+          "id": "A",
+          "text": "cm³"
+        },
+        {
+          "id": "B",
+          "text": "cm²"
+        },
+        {
+          "id": "C",
+          "text": "cm"
+        },
+        {
+          "id": "D",
+          "text": "Degrees"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Volume counts three-dimensional units."
+    },
+    {
+      "id": "2",
+      "question": "Find the volume of a cube of side 4 cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "64 cm³"
+        },
+        {
+          "id": "B",
+          "text": "16 cm³"
+        },
+        {
+          "id": "C",
+          "text": "96 cm³"
+        },
+        {
+          "id": "D",
+          "text": "12 cm³"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Multiply 4 × 4 × 4."
+    },
+    {
+      "id": "3",
+      "question": "How many square faces does a cube have?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "A cube has three opposite pairs of faces."
+    },
+    {
+      "id": "4",
+      "question": "Find the total surface area of a cuboid measuring 2 cm by 3 cm by 4 cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 cm²"
+        },
+        {
+          "id": "B",
+          "text": "52 cm²"
+        },
+        {
+          "id": "C",
+          "text": "26 cm²"
+        },
+        {
+          "id": "D",
+          "text": "48 cm²"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Double the sum 6 + 12 + 8 of three distinct face areas."
+    },
+    {
+      "id": "5",
+      "question": "A cylinder has radius 3 cm and height 5 cm. Find its volume.",
+      "options": [
+        {
+          "id": "A",
+          "text": "90π cm³"
+        },
+        {
+          "id": "B",
+          "text": "15π cm³"
+        },
+        {
+          "id": "C",
+          "text": "30π cm³"
+        },
+        {
+          "id": "D",
+          "text": "45π cm³"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Multiply the circular base area 9π by 5."
+    },
+    {
+      "id": "6",
+      "question": "Find the curved surface area of a cylinder of radius 4 m and height 3 m.",
+      "options": [
+        {
+          "id": "A",
+          "text": "16π m²"
+        },
+        {
+          "id": "B",
+          "text": "12π m²"
+        },
+        {
+          "id": "C",
+          "text": "48π m²"
+        },
+        {
+          "id": "D",
+          "text": "24π m²"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The unrolled surface is a rectangle of width 8π and height 3."
+    },
+    {
+      "id": "7",
+      "question": "A cone and cylinder have the same base and height. What fraction of the cylinder’s volume is the cone’s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two thirds"
+        },
+        {
+          "id": "B",
+          "text": "One half"
+        },
+        {
+          "id": "C",
+          "text": "One third"
+        },
+        {
+          "id": "D",
+          "text": "One quarter"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "The cone volume is base area times height divided by three."
+    },
+    {
+      "id": "8",
+      "question": "A right cone has radius 3 cm and height 4 cm. Find its slant height.",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 cm"
+        },
+        {
+          "id": "B",
+          "text": "7 cm"
+        },
+        {
+          "id": "C",
+          "text": "5 cm"
+        },
+        {
+          "id": "D",
+          "text": "1 cm"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Radius and height form perpendicular legs, giving √(9 + 16) cm."
+    },
+    {
+      "id": "9",
+      "question": "If a cylinder’s radius doubles and its height halves, what happens to its volume?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It quadruples."
+        },
+        {
+          "id": "B",
+          "text": "It halves."
+        },
+        {
+          "id": "C",
+          "text": "It stays unchanged."
+        },
+        {
+          "id": "D",
+          "text": "It doubles."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "The base area grows by a factor of four while height contributes a factor of one half."
+    },
+    {
+      "id": "10",
+      "question": "A closed cube of side 6 cm is cut into eight identical smaller cubes. What is their combined surface area?",
+      "options": [
+        {
+          "id": "A",
+          "text": "288 cm²"
+        },
+        {
+          "id": "B",
+          "text": "216 cm²"
+        },
+        {
+          "id": "C",
+          "text": "432 cm²"
+        },
+        {
+          "id": "D",
+          "text": "864 cm²"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Each smaller cube has side 3 cm and area 54 cm². Multiply by eight."
+    }
+  ]
+}

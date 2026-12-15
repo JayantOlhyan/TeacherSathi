@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "How many diagonals does a simple quadrilateral have?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Each of the two pairs of non-adjacent vertices defines a diagonal."
+    },
+    {
+      "id": "2",
+      "question": "What is the sum of interior angles of a convex quadrilateral?",
+      "options": [
+        {
+          "id": "A",
+          "text": "270°"
+        },
+        {
+          "id": "B",
+          "text": "180°"
+        },
+        {
+          "id": "C",
+          "text": "360°"
+        },
+        {
+          "id": "D",
+          "text": "540°"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "A diagonal splits it into two triangles."
+    },
+    {
+      "id": "3",
+      "question": "What distinguishes a parallelogram among quadrilaterals?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only one angle is acute."
+        },
+        {
+          "id": "B",
+          "text": "Both pairs of opposite sides are parallel."
+        },
+        {
+          "id": "C",
+          "text": "Three vertices are collinear."
+        },
+        {
+          "id": "D",
+          "text": "Exactly one pair of sides is parallel."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Parallelism of both opposite pairs defines a parallelogram."
+    },
+    {
+      "id": "4",
+      "question": "A parallelogram has one angle of 70°. Find an adjacent angle.",
+      "options": [
+        {
+          "id": "A",
+          "text": "70°"
+        },
+        {
+          "id": "B",
+          "text": "110°"
+        },
+        {
+          "id": "C",
+          "text": "20°"
+        },
+        {
+          "id": "D",
+          "text": "140°"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Adjacent interior angles on parallel lines sum to 180°."
+    },
+    {
+      "id": "5",
+      "question": "Three angles of a convex quadrilateral are 90°, 85° and 105°. Find the fourth.",
+      "options": [
+        {
+          "id": "A",
+          "text": "90°"
+        },
+        {
+          "id": "B",
+          "text": "80°"
+        },
+        {
+          "id": "C",
+          "text": "100°"
+        },
+        {
+          "id": "D",
+          "text": "75°"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Subtract the known sum 280° from 360°."
+    },
+    {
+      "id": "6",
+      "question": "A parallelogram has diagonal AC of length 18 cm. Where the diagonals meet at O, how long is AO?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9 cm"
+        },
+        {
+          "id": "B",
+          "text": "18 cm"
+        },
+        {
+          "id": "C",
+          "text": "6 cm"
+        },
+        {
+          "id": "D",
+          "text": "12 cm"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The diagonals bisect each other."
+    },
+    {
+      "id": "7",
+      "question": "Which property must every rhombus have?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Just one pair of parallel sides"
+        },
+        {
+          "id": "B",
+          "text": "Four right angles"
+        },
+        {
+          "id": "C",
+          "text": "Equal diagonals"
+        },
+        {
+          "id": "D",
+          "text": "Four equal sides"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "A rhombus has equal sides but its angles need not be right angles."
+    },
+    {
+      "id": "8",
+      "question": "A parallelogram has equal diagonals. Which shape must it be?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Triangle"
+        },
+        {
+          "id": "B",
+          "text": "Non-square rhombus"
+        },
+        {
+          "id": "C",
+          "text": "Rectangle"
+        },
+        {
+          "id": "D",
+          "text": "Concave quadrilateral"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Equal diagonals of a parallelogram imply right angles. Squares also meet the rectangle definition."
+    },
+    {
+      "id": "9",
+      "question": "A parallelogram has diagonals of lengths 6 and 8 cm crossing at right angles. Find a side.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 cm"
+        },
+        {
+          "id": "B",
+          "text": "7 cm"
+        },
+        {
+          "id": "C",
+          "text": "10 cm"
+        },
+        {
+          "id": "D",
+          "text": "14 cm"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "The half-diagonals 3 and 4 form the legs of a right triangle."
+    },
+    {
+      "id": "10",
+      "question": "One interior angle of a simple quadrilateral is 215°. Which conclusion follows?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It is concave."
+        },
+        {
+          "id": "B",
+          "text": "It is a rectangle."
+        },
+        {
+          "id": "C",
+          "text": "It is convex."
+        },
+        {
+          "id": "D",
+          "text": "It is a parallelogram."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "An interior angle exceeding 180° creates an inward corner."
+    }
+  ]
+}

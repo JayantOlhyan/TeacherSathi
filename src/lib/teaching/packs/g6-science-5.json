@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Measurement of Length and Motion",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu105.pdf",
+    "pages": "79–100"
+  },
+  "lesson": {
+    "objective": "Measure lengths from any clear scale mark and classify motion relative to a stated reference.",
+    "revision": [
+      "The metre is the SI unit of length. One metre equals 100 centimetres or 1000 millimetres.",
+      "Length equals the higher end reading minus the lower one.",
+      "Use thread along a curved path and straighten it without stretching.",
+      "Motion describes change of position over time relative to a reference point."
+    ],
+    "misconception": "An end reading is the length only when the starting reading is zero.",
+    "activity": "Give pairs a ruler with its first centimetre covered. Measure a pencil twice using different starting marks. Exchange records and compare differences.",
+    "example": "A strip begins at 2.3 cm and ends at 9.8 cm. What is its length?",
+    "steps": [
+      "Read both ends from directly above.",
+      "Subtract 2.3 cm from 9.8 cm.",
+      "The length is 7.5 cm, or 75 mm."
+    ],
+    "exit": "A passenger sits in a moving train. Is she moving?",
+    "answer": "She is at rest relative to her seat but moving relative to a platform."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Why do handspans give different lengths?",
+      "solution": "Hands differ in size. The number of spans therefore varies.",
+      "rubric": [
+        "Hands differ in size.",
+        "The number of spans therefore varies."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Convert 3 m to centimetres and millimetres.",
+      "solution": "3 m = 300 cm. 3 m = 3000 mm.",
+      "rubric": [
+        "3 m = 300 cm.",
+        "3 m = 3000 mm."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "A line spans marks 4 and 11 cm. Find its length.",
+      "solution": "Subtract the starting reading. 11 − 4 = 7 cm.",
+      "rubric": [
+        "Subtract the starting reading.",
+        "11 − 4 = 7 cm."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Choose units for the thickness of a coin and distance between cities.",
+      "solution": "Use millimetres for the coin. Use kilometres for the cities.",
+      "rubric": [
+        "Use millimetres for the coin.",
+        "Use kilometres for the cities."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "What is linear motion? Give an example.",
+      "solution": "It follows a straight line. A lift moving vertically is an example.",
+      "rubric": [
+        "It follows a straight line.",
+        "A lift moving vertically is an example."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "What is oscillatory motion? Give an example.",
+      "solution": "It moves to and fro about a central position. A swing is an example.",
+      "rubric": [
+        "It moves to and fro about a central position.",
+        "A swing is an example."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Why look directly over a ruler mark?",
+      "solution": "A slanting view can shift the apparent reading. Looking directly above reduces this error.",
+      "rubric": [
+        "A slanting view can shift the apparent reading.",
+        "Looking directly above reduces this error."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Convert 2.5 km into metres.",
+      "solution": "1 km = 1000 m. 2.5 km = 2500 m.",
+      "rubric": [
+        "1 km = 1000 m.",
+        "2.5 km = 2500 m."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "A runner circles a track and returns to the start. Did the runner move? Explain.",
+      "solution": "Yes. The position changed during the run.",
+      "rubric": [
+        "Yes.",
+        "The position changed during the run."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Name a tool for measuring a waist and explain the choice.",
+      "solution": "Use a flexible measuring tape. It follows the curved surface.",
+      "rubric": [
+        "Use a flexible measuring tape.",
+        "It follows the curved surface."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "How would you measure a curved line with thread?",
+      "solution": "Lay thread carefully along the curve. Mark both ends on the thread. Straighten without stretching and measure between marks.",
+      "rubric": [
+        "Lay thread carefully along the curve.",
+        "Mark both ends on the thread.",
+        "Straighten without stretching and measure between marks."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A pencil spans 1.2 cm to 13.7 cm. Find its length in cm and mm.",
+      "solution": "Subtract 1.2 from 13.7. The length is 12.5 cm. This equals 125 mm.",
+      "rubric": [
+        "Subtract 1.2 from 13.7.",
+        "The length is 12.5 cm.",
+        "This equals 125 mm."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Explain how a tree appears to move to a bus passenger.",
+      "solution": "The passenger uses the bus as reference. The tree changes position relative to the bus. It remains at rest relative to the road.",
+      "rubric": [
+        "The passenger uses the bus as reference.",
+        "The tree changes position relative to the bus.",
+        "It remains at rest relative to the road."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Give an example each of linear, circular and oscillatory motion.",
+      "solution": "A drawer sliding straight out shows linear motion. A fan blade tip traces a circle about its hub. A pendulum bob swings to and fro.",
+      "rubric": [
+        "A drawer sliding straight out shows linear motion.",
+        "A fan blade tip traces a circle about its hub.",
+        "A pendulum bob swings to and fro."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A route has sections of 800 m and 1.2 km. Find the total in both units.",
+      "solution": "1.2 km = 1200 m. 800 + 1200 = 2000 m. This is 2 km.",
+      "rubric": [
+        "1.2 km = 1200 m.",
+        "800 + 1200 = 2000 m.",
+        "This is 2 km."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Describe how to measure a notebook accurately.",
+      "solution": "Align the scale along its edge. Use the zero mark at one end. Read vertically above the other end and include the unit.",
+      "rubric": [
+        "Align the scale along its edge.",
+        "Use the zero mark at one end.",
+        "Read vertically above the other end and include the unit."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A child reports a table length of 90. What is missing and why does it matter?",
+      "solution": "The unit is missing. 90 cm and 90 mm are different lengths. Report the reading with the actual scale unit.",
+      "rubric": [
+        "The unit is missing.",
+        "90 cm and 90 mm are different lengths.",
+        "Report the reading with the actual scale unit."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A ribbon is 1 m long. Three 25 cm pieces are cut off. Find the remainder.",
+      "solution": "1 m = 100 cm. Three pieces use 75 cm. 25 cm remains.",
+      "rubric": [
+        "1 m = 100 cm.",
+        "Three pieces use 75 cm.",
+        "25 cm remains."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Describe the motion of a clock’s minute-hand tip in one hour.",
+      "solution": "It travels in a circle about the centre. It completes one turn. It returns to its starting position.",
+      "rubric": [
+        "It travels in a circle about the centre.",
+        "It completes one turn.",
+        "It returns to its starting position."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Why is a straight ruler reading across a bangle insufficient for its circumference?",
+      "solution": "It measures a straight distance. Circumference follows the entire rim. Wrap thread around the rim and measure the thread.",
+      "rubric": [
+        "It measures a straight distance.",
+        "Circumference follows the entire rim.",
+        "Wrap thread around the rim and measure the thread."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A broken ruler begins at 3 cm. Explain how to measure a strip ending at 15.6 cm when aligned there.",
+      "solution": "Place the strip along the ruler. Read both ends from directly above. Subtract 3 cm from 15.6 cm. The length is 12.6 cm.",
+      "rubric": [
+        "Place the strip along the ruler.",
+        "Read both ends from directly above.",
+        "Subtract 3 cm from 15.6 cm.",
+        "The length is 12.6 cm."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Compare a passenger’s motion relative to a seat and to a roadside sign during a bus ride.",
+      "solution": "The passenger stays seated. Distance from the seat stays fixed. Position relative to the sign changes. The passenger is moving relative to the sign.",
+      "rubric": [
+        "The passenger stays seated.",
+        "Distance from the seat stays fixed.",
+        "Position relative to the sign changes.",
+        "The passenger is moving relative to the sign."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A wheel rolls straight. Describe its centre and a marked rim point using appropriate references.",
+      "solution": "The centre advances along the road. Its path is linear on a straight level road. The rim point circles the centre relative to the axle. Relative to the road it also advances with the wheel.",
+      "rubric": [
+        "The centre advances along the road.",
+        "Its path is linear on a straight level road.",
+        "The rim point circles the centre relative to the axle.",
+        "Relative to the road it also advances with the wheel."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "How can you estimate the thickness of one sheet using 100 identical sheets?",
+      "solution": "Stack the sheets neatly. Measure the stack without covers or gaps. Divide the thickness by 100. For a 10 mm stack this gives 0.1 mm per sheet.",
+      "rubric": [
+        "Stack the sheets neatly.",
+        "Measure the stack without covers or gaps.",
+        "Divide the thickness by 100.",
+        "For a 10 mm stack this gives 0.1 mm per sheet."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A road is 3 km 250 m long. A walker covers 1750 m. Find the remaining length in metres and kilometres.",
+      "solution": "3 km = 3000 m. Total length is 3250 m. 3250 − 1750 = 1500 m. This equals 1.5 km.",
+      "rubric": [
+        "3 km = 3000 m.",
+        "Total length is 3250 m.",
+        "3250 − 1750 = 1500 m.",
+        "This equals 1.5 km."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Two children measure one desk as five and six handspans. Explain and resolve the disagreement.",
+      "solution": "The handspans may differ in size. A shorter span takes more repeats. Measure the same edge using a metre scale. Compare results in centimetres.",
+      "rubric": [
+        "The handspans may differ in size.",
+        "A shorter span takes more repeats.",
+        "Measure the same edge using a metre scale.",
+        "Compare results in centimetres."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Plan a comparison of two winding routes on a paper map without finding real distances.",
+      "solution": "Use the same non-stretch thread. Follow each route between the marked endpoints. Measure each marked length with a ruler. Compare the two lengths in the same unit.",
+      "rubric": [
+        "Use the same non-stretch thread.",
+        "Follow each route between the marked endpoints.",
+        "Measure each marked length with a ruler.",
+        "Compare the two lengths in the same unit."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "One strip runs from 2.5 to 10 cm and another from 0 to 8 cm. Which is longer and by how much?",
+      "solution": "The first measures 7.5 cm. The second measures 8 cm. The second is longer. The difference is 0.5 cm.",
+      "rubric": [
+        "The first measures 7.5 cm.",
+        "The second measures 8 cm.",
+        "The second is longer.",
+        "The difference is 0.5 cm."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Explain how to measure a wall longer than a metre using a metre scale.",
+      "solution": "Choose a straight horizontal line. Mark each full metre end. Start the next placement exactly at the last mark. Add full metres and the measured remainder.",
+      "rubric": [
+        "Choose a straight horizontal line.",
+        "Mark each full metre end.",
+        "Start the next placement exactly at the last mark.",
+        "Add full metres and the measured remainder."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A swing and a carousel return to their starting positions. Compare their paths and repeated motion.",
+      "solution": "The swing reverses along an arc. Its motion is oscillatory. A carousel seat travels around a central axis. Both can repeat their motion at regular intervals.",
+      "rubric": [
+        "The swing reverses along an arc.",
+        "Its motion is oscillatory.",
+        "A carousel seat travels around a central axis.",
+        "Both can repeat their motion at regular intervals."
+      ]
+    }
+  ]
+}

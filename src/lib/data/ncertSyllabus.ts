@@ -1,3 +1,5 @@
+import gradeNine from "../../../scripts/curriculum/grade9.json";
+
 interface ChapterInfo {
   id: number;
   en: string;
@@ -5,6 +7,7 @@ interface ChapterInfo {
   descEn: string;
   descHi: string;
   videoId?: string;
+  source?: string;
 }
 
 type SubjectSyllabus = Record<string, ChapterInfo[]>;
@@ -31,8 +34,8 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
         "id": 3,
         "en": "Number Play",
         "hi": "संख्याओं का खेल",
-        "descEn": "Study divisibility rules, factors, prime numbers, and number relationships.",
-        "descHi": "विभाज्यता के नियम, गुणनखंड, अभाज्य संख्याएँ और संख्या संबंधों का अध्ययन करें।"
+        "descEn": "Explore palindromes, digit sums, number reversals and estimation.",
+        "descHi": "पैलिंड्रोम संख्याओं, अंकों के योग, उलटी संख्याओं और अनुमान का अध्ययन करें।"
       },
       {
         "id": 4,
@@ -447,13 +450,13 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {"id": 4, "en": "Expressions using Letter-Numbers", "hi": "अक्षर-संख्याओं का उपयोग करने वाले व्यंजक", "descEn": "Introduction to algebraic expressions.", "descHi": "बीजीय व्यंजकों का परिचय।"},
       {"id": 5, "en": "Parallel and Intersecting Lines", "hi": "समांतर और प्रतिच्छेदी रेखाएँ", "descEn": "Properties of parallel and intersecting lines.", "descHi": "समांतर और प्रतिच्छेदी रेखाओं के गुण।"},
       {"id": 6, "en": "Number Play", "hi": "संख्याओं का खेल", "descEn": "Fun patterns and properties of numbers.", "descHi": "संख्याओं के मज़ेदार पैटर्न और गुण।"},
-      {"id": 7, "en": "A Tale of Three Intersecting Lines", "hi": "तीन प्रतिच्छेदी रेखाओं की कहानी", "descEn": "Understanding transversals and intersecting lines.", "descHi": "तिर्यक और प्रतिच्छेदी रेखाओं को समझना।"},
+      {"id": 7, "en": "A Tale of Three Intersecting Lines", "hi": "तीन प्रतिच्छेदी रेखाओं की कहानी", "descEn": "Test triangle inequalities and relate interior angles to exterior angles.", "descHi": "त्रिभुज की भुजाओं की असमिकाएँ जाँचें और अंतःकोणों व बाह्य कोणों का संबंध समझें।"},
       {"id": 8, "en": "Working with Fractions", "hi": "भिन्नों के साथ कार्य करना", "descEn": "Operations involving fractions.", "descHi": "भिन्नों से जुड़े संचालन।"},
       {"id": 9, "en": "Geometric Twins", "hi": "ज्यामितीय जुड़वां", "descEn": "Understanding symmetry and congruency.", "descHi": "समरूपता और सर्वांगसमता को समझना।"},
       {"id": 10, "en": "Operations with Integers", "hi": "पूर्णांकों के साथ संचालन", "descEn": "Adding, subtracting, multiplying, and dividing integers.", "descHi": "पूर्णांकों को जोड़ना, घटाना, गुणा करना और भाग देना।"},
       {"id": 11, "en": "Finding Common Ground", "hi": "समान आधार खोजना", "descEn": "Exploring HCF, LCM, and common multiples.", "descHi": "HCF, LCM और उभयनिष्ठ गुणजों की खोज।"},
       {"id": 12, "en": "Another Peek Beyond the Point", "hi": "बिंदु के पार एक और नज़र", "descEn": "Advanced concepts in decimals.", "descHi": "दशमलव में उन्नत अवधारणाएँ।"},
-      {"id": 13, "en": "Connecting the Dots…", "hi": "बिंदुओं को जोड़ना…", "descEn": "Understanding graphs and coordinates.", "descHi": "ग्राफ़ और निर्देशांक को समझना।"},
+      {"id": 13, "en": "Connecting the Dots…", "hi": "बिंदुओं को जोड़ना…", "descEn": "Read dot plots and double bar graphs. Compare data using the mean, median and range.", "descHi": "बिंदु आलेख और दोहरे दंड आलेख पढ़ें। माध्य, माध्यिका और परिसर से आँकड़ों की तुलना करें।"},
       {"id": 14, "en": "Constructions and Tilings", "hi": "रचनाएँ और टाइलिंग", "descEn": "Geometric constructions and patterns.", "descHi": "ज्यामितीय रचनाएँ और पैटर्न।"},
       {"id": 15, "en": "Finding the Unknown", "hi": "अज्ञात की खोज", "descEn": "Solving equations to find unknown values.", "descHi": "अज्ञात मान ज्ञात करने के लिए समीकरणों को हल करना।"}
     ],
@@ -477,7 +480,7 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {"id": 3, "en": "फूल और काँटा", "hi": "फूल और काँटा", "descEn": "A poem highlighting the contrasting nature of a flower and a thorn.", "descHi": "फूल और काँटे की विपरीत प्रकृति को उजागर करने वाली कविता।", "videoId": "pX24w8iE7Bc"},
       {"id": 4, "en": "पानी रे पानी", "hi": "पानी रे पानी", "descEn": "An essay on the importance and conservation of water.", "descHi": "जल के महत्व और संरक्षण पर एक निबंध।", "videoId": "l-LADcWKeAM"},
       {"id": 5, "en": "नहीं होना बीमार", "hi": "नहीं होना बीमार", "descEn": "A lesson on health and hygiene.", "descHi": "स्वास्थ्य और स्वच्छता पर एक पाठ।"},
-      {"id": 6, "en": "गिरिधर", "hi": "गिरिधर", "descEn": "Devotional verses dedicated to Lord Krishna.", "descHi": "भगवान कृष्ण को समर्पित भक्ति पद।"},
+      {"id": 6, "en": "गिरिधर", "hi": "गिरिधर", "descEn": "Giridhar Kaviray’s kundaliyas offer practical advice through everyday examples.", "descHi": "गिरिधर कविराय की कुंडलियों में जीवन के व्यावहारिक अनुभव और सीख।"},
       {"id": 7, "en": "वर्षा-बहार", "hi": "वर्षा-बहार", "descEn": "A poem describing the beauty of the rainy season.", "descHi": "वर्षा ऋतु के सौंदर्य का वर्णन करने वाली कविता।", "videoId": "9RhyTmlyehw"},
       {"id": 8, "en": "बिरजू महाराज से साक्षात्कार", "hi": "बिरजू महाराज से साक्षात्कार", "descEn": "An interview with the legendary Kathak dancer, Pandit Birju Maharaj.", "descHi": "महान कथक नर्तक पंडित बिरजू महाराज के साथ एक साक्षात्कार।", "videoId": "ZQzfSIgEp70"},
       {"id": 9, "en": "चिड़िया", "hi": "चिड़िया", "descEn": "A sweet poem about a little bird.", "descHi": "एक छोटी चिड़िया के बारे में एक प्यारी कविता।", "videoId": "pQoejdXSJXY"},
@@ -508,11 +511,19 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {"id": 5, "en": "The Rise of Empires", "hi": "साम्राज्यों का उदय", "descEn": "Part I: How vast empires like the Mauryan Dynasty under Ashoka were built and governed.", "descHi": "भाग I: अशोक के अधीन मौर्य वंश जैसे विशाल साम्राज्यों का निर्माण और शासन कैसे किया गया।"},
       {"id": 6, "en": "The Age of Reorganisation", "hi": "पुनर्गठन का युग", "descEn": "Part I: Post-Mauryan kingdoms, Satavahanas, Kushanas, and Indo-Roman trade networks.", "descHi": "भाग I: मौर्योत्तर राज्य, सातवाहन, कुषाण और भारत-रोमन व्यापार नेटवर्क।"},
       {"id": 7, "en": "The Gupta Era: An Age of Tireless Creativity", "hi": "गुप्त काल: अथक रचनात्मकता का युग", "descEn": "Part I: The golden age of Indian arts, literature, metallurgy, and scientific advancements.", "descHi": "भाग I: भारतीय कला, साहित्य, धातु कर्म और वैज्ञानिक उपलब्धियों का स्वर्ण युग।"},
-      {"id": 8, "en": "How Land Became Sacred", "hi": "भूमि कैसे पवित्र हो गई", "descEn": "Part I: Understanding sacred geography, Jyotirlingas, Shakti Pithas, Tirthas, and ecological reverence.", "descHi": "भाग I: पवित्र भूगोल, ज्योतिर्लिंग, शक्तिपीठ, तीर्थ और पारिस्थितिक श्रद्धा को समझना।"},
-      {"id": 9, "en": "From the Rulers to the Ruled: Types of Government", "hi": "शासकों से शासित तक: सरकार के प्रकार", "descEn": "Part I: Comparing democracy, monarchy, dictatorship, separation of powers, and universal adult franchise.", "descHi": "भाग I: लोकतंत्र, राजतंत्र, तानाशाही, शक्तियों के पृथक्करण और सार्वभौमिक वयस्क मताधिकार की तुलना।"},
-      {"id": 10, "en": "The Constitution of India", "hi": "भारत का संविधान", "descEn": "Part I: The Preamble, Fundamental Rights, Fundamental Duties, and the making of India's supreme law.", "descHi": "भाग I: प्रस्तावना, मौलिक अधिकार, मौलिक कर्तव्य और भारत के सर्वोच्च कानून का निर्माण।"},
+      {"id": 8, "en": "How the Land Becomes Sacred", "hi": "भूमि कैसे पवित्र हो गई", "descEn": "Part I: Understanding sacred geography, Jyotirlingas, Shakti Pithas, Tirthas, and ecological reverence.", "descHi": "भाग I: पवित्र भूगोल, ज्योतिर्लिंग, शक्तिपीठ, तीर्थ और पारिस्थितिक श्रद्धा को समझना।"},
+      {"id": 9, "en": "From the Rulers to the Ruled: Types of Governments", "hi": "शासकों से शासित तक: सरकार के प्रकार", "descEn": "Part I: Comparing democracy, monarchy, dictatorship, separation of powers, and universal adult franchise.", "descHi": "भाग I: लोकतंत्र, राजतंत्र, तानाशाही, शक्तियों के पृथक्करण और सार्वभौमिक वयस्क मताधिकार की तुलना।"},
+      {"id": 10, "en": "The Constitution of India — An Introduction", "hi": "भारत का संविधान", "descEn": "Part I: The Preamble, Fundamental Rights, Fundamental Duties, and the making of India's supreme law.", "descHi": "भाग I: प्रस्तावना, मौलिक अधिकार, मौलिक कर्तव्य और भारत के सर्वोच्च कानून का निर्माण।"},
       {"id": 11, "en": "From Barter to Money", "hi": "वस्तु विनिमय से मुद्रा तक", "descEn": "Part I: The evolution from barter systems to metallic Karshapanas, paper currency, RBI, and digital UPI.", "descHi": "भाग I: वस्तु विनिमय प्रणाली से धात्विक कार्षापण, कागजी मुद्रा, आरबीआई और डिजिटल यूपीआई तक का विकास।"},
-      {"id": 12, "en": "Understanding Markets", "hi": "बाज़ारों को समझना", "descEn": "Part I: How retail, wholesale, weekly haats, online e-commerce, and supply chains function.", "descHi": "भाग I: खुदरा, थोक, साप्ताहिक हाट, ऑनलाइन ई-कॉमर्स और आपूर्ति श्रृंखला कैसे काम करती है।"}
+      {"id": 12, "en": "Understanding Markets", "hi": "बाज़ारों को समझना", "descEn": "Part I: How retail, wholesale, weekly haats, online e-commerce, and supply chains function.", "descHi": "भाग I: खुदरा, थोक, साप्ताहिक हाट, ऑनलाइन ई-कॉमर्स और आपूर्ति श्रृंखला कैसे काम करती है।"},
+      {"id": 13, "en": "The Story of Indian Farming", "hi": "भारतीय कृषि की कहानी", "descEn": "Part II, Chapter 1. Explore the links between farming practices, water and local conditions.", "descHi": "भाग 2, अध्याय 1। खेती के तरीकों, पानी और स्थानीय परिस्थितियों का संबंध समझें।"},
+      {"id": 14, "en": "India and Her Neighbours", "hi": "भारत और उसके पड़ोसी", "descEn": "Part II, Chapter 2. Use a map to locate neighbours and explore connections across borders.", "descHi": "भाग 2, अध्याय 2। मानचित्र पर पड़ोसी देशों को पहचानें और सीमा पार के संबंध समझें।"},
+      {"id": 15, "en": "Empires and Kingdoms: 6th to 10th Centuries", "hi": "साम्राज्य और राज्य: छठी से दसवीं शताब्दी", "descEn": "Part II, Chapter 3. Trace regional powers on a timeline and map.", "descHi": "भाग 2, अध्याय 3। समयरेखा और मानचित्र पर क्षेत्रीय शक्तियों का विकास समझें।"},
+      {"id": 16, "en": "Turning Tides: 11th and 12th Centuries", "hi": "बदलती परिस्थितियाँ: ग्यारहवीं और बारहवीं शताब्दी", "descEn": "Part II, Chapter 4. Examine changes in political power and regional interactions.", "descHi": "भाग 2, अध्याय 4। राजनीतिक शक्ति और क्षेत्रों के आपसी संबंधों में बदलाव समझें।"},
+      {"id": 17, "en": "India, a Home to Many", "hi": "भारत, अनेक समुदायों का घर", "descEn": "Part II, Chapter 5. Explore how communities have made India their home.", "descHi": "भाग 2, अध्याय 5। अलग-अलग समुदायों के भारत में बसने की कहानियाँ जानें।"},
+      {"id": 18, "en": "The State, the Government, and You", "hi": "राज्य, सरकार और आप", "descEn": "Part II, Chapter 6. Distinguish the state from the government using everyday examples.", "descHi": "भाग 2, अध्याय 6। रोज़मर्रा के उदाहरणों से राज्य और सरकार में अंतर समझें।"},
+      {"id": 19, "en": "Infrastructure: Engine of India’s Development", "hi": "बुनियादी ढाँचा: भारत के विकास का आधार", "descEn": "Part II, Chapter 7. Connect transport, energy and other services with daily life and production.", "descHi": "भाग 2, अध्याय 7। परिवहन, ऊर्जा और अन्य सेवाओं का जीवन और उत्पादन में योगदान समझें।"},
+      {"id": 20, "en": "Banks and the Magic of Finance", "hi": "बैंक और वित्त का जादू", "descEn": "Part II, Chapter 8. Trace how banks connect deposits, loans and payments.", "descHi": "भाग 2, अध्याय 8। बैंकों में जमा राशि, ऋण और भुगतान के बीच संबंध समझें।"}
     ]
   },
   "Class 10": {
@@ -561,15 +572,16 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {"id": 11, "en": "पर्वत प्रदेश में पावस", "hi": "पर्वत प्रदेश में पावस", "descEn": "A poem by Sumitranandan Pant.", "descHi": "सुमित्रानंदन पंत की एक कविता।"},
       {"id": 12, "en": "तोप", "hi": "तोप", "descEn": "A poem by Viren Dangwal.", "descHi": "वीरेन डंगवाल की एक कविता।"},
       {"id": 13, "en": "कर चले हम फ़िदा", "hi": "कर चले हम फ़िदा", "descEn": "A patriotic poem by Kaifi Azmi.", "descHi": "कैफ़ी आज़मी की एक देशभक्ति कविता।"},
-      {"id": 14, "en": "आत्मत्राण", "hi": "आत्मत्राण", "descEn": "A poem by Rabindranath Tagore.", "descHi": "रवींद्रनाथ टैगोर की एक कविता।"}
+      {"id": 14, "en": "आत्मत्राण", "hi": "आत्मत्राण", "descEn": "A poem by Rabindranath Tagore.", "descHi": "रवींद्रनाथ टैगोर की एक कविता।"},
+      {"id": 15, "en": "हरिहर काका", "hi": "हरिहर काका", "descEn": "Sanchayan II. Mithileshwar on land, family pressure and the right to choose.", "descHi": "संचयन भाग 2। मिथिलेश्वर की कहानी में ज़मीन, पारिवारिक दबाव और निर्णय का अधिकार।", "source": "https://ncert.nic.in/textbook/pdf/jhsy101.pdf"},
+      {"id": 16, "en": "सपनों के-से दिन", "hi": "सपनों के-से दिन", "descEn": "Sanchayan II. Gurdial Singh recalls childhood, school and the meaning of discipline.", "descHi": "संचयन भाग 2। गुरदयाल सिंह की बचपन, विद्यालय और अनुशासन से जुड़ी स्मृतियाँ।", "source": "https://ncert.nic.in/textbook/pdf/jhsy102.pdf"},
+      {"id": 17, "en": "टोपी शुक्ला", "hi": "टोपी शुक्ला", "descEn": "Sanchayan II. Rahi Masoom Raza explores friendship across religious identities.", "descHi": "संचयन भाग 2। राही मासूम रज़ा की रचना में धार्मिक भेदों के पार मित्रता।", "source": "https://ncert.nic.in/textbook/pdf/jhsy103.pdf"}
     ],
     "English": [
       {"id": 1, "en": "A Letter to God", "hi": "भगवान को एक पत्र", "descEn": "First Flight: A story of extreme faith.", "descHi": "अत्यधिक विश्वास की एक कहानी।"},
       {"id": 2, "en": "Nelson Mandela: Long Walk to Freedom", "hi": "नेल्सन मंडेला: आज़ादी की लंबी यात्रा", "descEn": "First Flight: An autobiography excerpt.", "descHi": "एक आत्मकथा का अंश।"},
       {"id": 3, "en": "Two Stories about Flying", "hi": "उड़ान के बारे में दो कहानियाँ", "descEn": "First Flight: Overcoming fear and taking risks.", "descHi": "डर पर काबू पाना और जोखिम उठाना।"},
       {"id": 4, "en": "From the Diary of Anne Frank", "hi": "ऐनी फ्रैंक की डायरी से", "descEn": "First Flight: Insights into Anne Frank's life.", "descHi": "ऐनी फ्रैंक के जीवन की अंतर्दृष्टि।"},
-      {"id": 5, "en": "The Hundred Dresses – I", "hi": "सौ पोशाकें - 1", "descEn": "First Flight: A story about a Polish girl.", "descHi": "एक पोलिश लड़की के बारे में कहानी।"},
-      {"id": 6, "en": "The Hundred Dresses – II", "hi": "सौ पोशाकें - 2", "descEn": "First Flight: Conclusion of Wanda's story.", "descHi": "वांडा की कहानी का निष्कर्ष।"},
       {"id": 7, "en": "Glimpses of India", "hi": "भारत की झलकियाँ", "descEn": "First Flight: Three travelogues.", "descHi": "तीन यात्रा वृत्तांत।"},
       {"id": 8, "en": "Mijbil the Otter", "hi": "मिजबिल ऊदबिलाव", "descEn": "First Flight: Keeping an otter as a pet.", "descHi": "ऊदबिलाव को पालतू जानवर के रूप में रखना।"},
       {"id": 9, "en": "Madam Rides the Bus", "hi": "मैडम बस की सवारी करती हैं", "descEn": "First Flight: A young girl's first bus ride.", "descHi": "एक युवा लड़की की पहली बस सवारी।"},
@@ -583,7 +595,17 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {"id": 17, "en": "The Making of a Scientist", "hi": "वैज्ञानिक का निर्माण", "descEn": "Footprints Without Feet: Richard Ebright's journey.", "descHi": "रिचर्ड एब्राइट की यात्रा।"},
       {"id": 18, "en": "The Necklace", "hi": "हार", "descEn": "Footprints Without Feet: A story about greed.", "descHi": "लालच के बारे में एक कहानी।"},
       {"id": 19, "en": "Bholi", "hi": "भोली", "descEn": "Footprints Without Feet: A story about a neglected girl.", "descHi": "उपेक्षित लड़की की कहानी।"},
-      {"id": 20, "en": "The Book That Saved the Earth", "hi": "वह किताब जिसने पृथ्वी को बचाया", "descEn": "Footprints Without Feet: A science fiction play.", "descHi": "एक विज्ञान कथा नाटक।"}
+      {"id": 20, "en": "The Book That Saved the Earth", "hi": "वह किताब जिसने पृथ्वी को बचाया", "descEn": "Footprints Without Feet: A science fiction play.", "descHi": "एक विज्ञान कथा नाटक।"},
+      {"id": 21, "en": "Dust of Snow", "hi": "बर्फ़ के कण", "descEn": "First Flight · Poem 1. Trace a change in mood after a small incident under a tree.", "descHi": "फ़र्स्ट फ़्लाइट · कविता 1। पेड़ के नीचे हुई छोटी-सी घटना से मनोदशा में आए बदलाव को समझें।"},
+      {"id": 22, "en": "Fire and Ice", "hi": "आग और बर्फ़", "descEn": "First Flight · Poem 2. Compare desire and hatred through two contrasting images.", "descHi": "फ़र्स्ट फ़्लाइट · कविता 2। दो विपरीत बिंबों के माध्यम से इच्छा और घृणा की तुलना करें।"},
+      {"id": 23, "en": "A Tiger in the Zoo", "hi": "चिड़ियाघर में बाघ", "descEn": "First Flight · Poem 3. Compare movement in captivity with the tiger’s imagined life in the wild.", "descHi": "फ़र्स्ट फ़्लाइट · कविता 3। पिंजरे में बाघ की गतिविधियों की तुलना जंगल के कल्पित जीवन से करें।"},
+      {"id": 24, "en": "How to Tell Wild Animals", "hi": "जंगली जानवरों को कैसे पहचानें", "descEn": "First Flight · Poem 4. Explore humour in the speaker’s improbable advice.", "descHi": "फ़र्स्ट फ़्लाइट · कविता 4। वक्ता की अव्यावहारिक सलाह में छिपे हास्य को समझें।"},
+      {"id": 25, "en": "The Ball Poem", "hi": "गेंद की कविता", "descEn": "First Flight · Poem 5. Consider what the boy learns about losing a treasured possession.", "descHi": "फ़र्स्ट फ़्लाइट · कविता 5। प्रिय वस्तु खोने पर बालक क्या सीखता है, इस पर विचार करें।"},
+      {"id": 26, "en": "Amanda!", "hi": "अमांडा!", "descEn": "First Flight · Poem 6. Distinguish spoken commands from a child’s private thoughts.", "descHi": "फ़र्स्ट फ़्लाइट · कविता 6। बच्ची को दिए गए निर्देशों और उसकी कल्पनाओं में अंतर समझें।"},
+      {"id": 27, "en": "The Trees", "hi": "पेड़", "descEn": "First Flight · Poem 7. Follow the movement from confinement to an open forest.", "descHi": "फ़र्स्ट फ़्लाइट · कविता 7। बंद जगह से खुले जंगल तक पेड़ों की यात्रा को समझें।"},
+      {"id": 28, "en": "Fog", "hi": "कोहरा", "descEn": "First Flight · Poem 8. Explore how a cat’s movements help us picture fog.", "descHi": "फ़र्स्ट फ़्लाइट · कविता 8। बिल्ली की चाल से कोहरे की गति की कल्पना करें।"},
+      {"id": 29, "en": "The Tale of Custard the Dragon", "hi": "कस्टर्ड ड्रैगन की कहानी", "descEn": "First Flight · Poem 9. Contrast boasts with acts of courage in a humorous ballad.", "descHi": "फ़र्स्ट फ़्लाइट · कविता 9। इस हास्यपूर्ण कथागीत में शेखी और वास्तविक साहस का अंतर समझें।"},
+      {"id": 30, "en": "For Anne Gregory", "hi": "ऐन ग्रेगरी के लिए", "descEn": "First Flight · Poem 10. Compare two views on appearance and personal identity.", "descHi": "फ़र्स्ट फ़्लाइट · कविता 10। रूप और व्यक्तित्व के बारे में दो दृष्टिकोणों की तुलना करें।"}
     ],
     "Social Science": [
       {"id": 1, "en": "The Rise of Nationalism in Europe", "hi": "यूरोप में राष्ट्रवाद का उदय", "descEn": "History: The emergence of modern nation-states in Europe.", "descHi": "इतिहास: यूरोप में आधुनिक राष्ट्र-राज्यों का उदय।"},
@@ -620,10 +642,10 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {"id": 4, "en": "Quadrilaterals", "hi": "चतुर्भुज", "descEn": "Properties of different types of quadrilaterals.", "descHi": "विभिन्न प्रकार के चतुर्भुजों के गुण।"},
       {"id": 5, "en": "Number Play", "hi": "संख्याओं का खेल", "descEn": "Fun properties and patterns of numbers.", "descHi": "संख्याओं के मज़ेदार गुण और पैटर्न।"},
       {"id": 6, "en": "We Distribute, Yet Things Multiply", "hi": "हम बाँटते हैं, फिर भी चीज़ें गुणा होती हैं", "descEn": "Understanding algebraic expressions and distribution.", "descHi": "बीजीय व्यंजकों और वितरण को समझना।"},
-      {"id": 7, "en": "Proportional Reasoning", "hi": "आनुपातिक तर्क", "descEn": "Direct and inverse proportions.", "descHi": "प्रत्यक्ष और व्युत्क्रमानुपाती।"},
-      {"id": 8, "en": "Fractions in Disguise", "hi": "भेष में भिन्न", "descEn": "Advanced concepts in fractions and decimals.", "descHi": "भिन्न और दशमलव में उन्नत अवधारणाएँ।"},
+      {"id": 7, "en": "Proportional Reasoning-1", "hi": "आनुपातिक तर्क - 1", "descEn": "Direct and inverse proportions.", "descHi": "प्रत्यक्ष और व्युत्क्रमानुपाती।"},
+      {"id": 8, "en": "Fractions in Disguise", "hi": "भेष में भिन्न", "descEn": "Express fractions as percentages and calculate changes using the correct base.", "descHi": "भिन्नों को प्रतिशत में बदलें और सही आधार लेकर प्रतिशत परिवर्तन की गणना करें।"},
       {"id": 9, "en": "The Baudhayana–Pythagoras Theorem", "hi": "बौधायन-पाइथागोरस प्रमेय", "descEn": "Understanding right-angled triangles and the theorem.", "descHi": "समकोण त्रिभुज और प्रमेय को समझना।"},
-      {"id": 10, "en": "Proportional Reasoning - 2", "hi": "आनुपातिक तर्क - 2", "descEn": "Advanced concepts in direct and inverse proportions.", "descHi": "प्रत्यक्ष और व्युत्क्रमानुपाती में उन्नत अवधारणाएँ।"},
+      {"id": 10, "en": "Proportional Reasoning-2", "hi": "आनुपातिक तर्क - 2", "descEn": "Advanced concepts in direct and inverse proportions.", "descHi": "प्रत्यक्ष और व्युत्क्रमानुपाती में उन्नत अवधारणाएँ।"},
       {"id": 11, "en": "Exploring Some Geometric Themes", "hi": "कुछ ज्यामितीय विषयों की खोज", "descEn": "Exploring geometric concepts like tessellations and fractals.", "descHi": "टैसिलेशन और फ्रैक्टल जैसी ज्यामितीय अवधारणाओं की खोज।"},
       {"id": 12, "en": "Tales by Dots and Lines", "hi": "बिंदुओं और रेखाओं की कहानियाँ", "descEn": "Data handling, representation, and interpretation using graphs.", "descHi": "ग्राफ का उपयोग करके आँकड़ों का प्रबंधन, प्रतिनिधित्व और व्याख्या।"},
       {"id": 13, "en": "Algebra Play", "hi": "बीजगणित का खेल", "descEn": "Introduction to algebraic expressions and equations.", "descHi": "बीजीय व्यंजकों और समीकरणों का परिचय।"},
@@ -648,19 +670,19 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {"id": 1, "en": "स्वदेश", "hi": "स्वदेश", "descEn": "A poem on love for the motherland.", "descHi": "मातृभूमि प्रेम पर एक कविता।", "videoId": "YroXHlMZzm8"},
       {"id": 2, "en": "दो गौरैया", "hi": "दो गौरैया", "descEn": "A story of two sparrows.", "descHi": "दो गौरैयों की कहानी।", "videoId": "mn8xvs1Z2hc"},
       {"id": 3, "en": "एक आशीर्वाद", "hi": "एक आशीर्वाद", "descEn": "A blessing in life.", "descHi": "जीवन में एक आशीर्वाद।", "videoId": "rhbNpL0h7js"},
-      {"id": 4, "en": "तरुण के स्वप्न", "hi": "तरुण के स्वप्न", "descEn": "The dreams of the youth.", "descHi": "युवाओं के सपने।", "videoId": "d1YwCovhwqI"},
+      {"id": 4, "en": "हरिद्वार", "hi": "हरिद्वार", "descEn": "A journey to Haridwar.", "descHi": "हरिद्वार की यात्रा।", "videoId": "reSMOzN2K3Q"},
       {"id": 5, "en": "कबीर के दोहे", "hi": "कबीर के दोहे", "descEn": "The profound couplets of Kabir.", "descHi": "कबीर के गूढ़ दोहे।", "videoId": "KmQGjjWHmJw"},
       {"id": 6, "en": "एक टोकरी भर मिट्टी", "hi": "एक टोकरी भर मिट्टी", "descEn": "A story about humility and land.", "descHi": "विनम्रता और भूमि के बारे में एक कहानी।", "videoId": "A_kNi-YGpis"},
       {"id": 7, "en": "मत बाँधो", "hi": "मत बाँधो", "descEn": "A poem about freedom.", "descHi": "स्वतंत्रता के बारे में एक कविता।", "videoId": "DvOzCn-UIpA"},
       {"id": 8, "en": "नए मेहमान", "hi": "नए मेहमान", "descEn": "The arrival of new guests.", "descHi": "नए मेहमानों का आगमन।", "videoId": "WK23IxCas4k"},
       {"id": 9, "en": "आदमी का अनुपात", "hi": "आदमी का अनुपात", "descEn": "A poem on human perspective.", "descHi": "मानवीय दृष्टिकोण पर एक कविता।", "videoId": "zr6DYfRdtZE"},
-      {"id": 10, "en": "हरिद्वार", "hi": "हरिद्वार", "descEn": "A journey to Haridwar.", "descHi": "हरिद्वार की यात्रा।", "videoId": "reSMOzN2K3Q"}
+      {"id": 10, "en": "तरुण के स्वप्न", "hi": "तरुण के स्वप्न", "descEn": "The dreams of the youth.", "descHi": "युवाओं के सपने।", "videoId": "d1YwCovhwqI"}
     ],
     "English": [
       {"id": 1, "en": "The Wit That Won Hearts", "hi": "वह बुद्धि जिसने दिल जीत लिया", "descEn": "Unit 1: Wit and Wisdom - A tale of cleverness.", "descHi": "इकाई 1: चतुराई की एक कहानी।"},
       {"id": 2, "en": "A Concrete Example", "hi": "एक ठोस उदाहरण", "descEn": "Unit 1: Wit and Wisdom - A story demonstrating practical intelligence.", "descHi": "इकाई 1: व्यावहारिक बुद्धिमत्ता प्रदर्शित करने वाली कहानी।"},
       {"id": 3, "en": "Wisdom Paves the Way", "hi": "बुद्धिमत्ता मार्ग प्रशस्त करती है", "descEn": "Unit 1: Wit and Wisdom - How wisdom helps overcome challenges.", "descHi": "इकाई 1: बुद्धिमत्ता चुनौतियों को दूर करने में कैसे मदद करती है।"},
-      {"id": 4, "en": "A Tale of Valour: Major Somnath Sharma", "hi": "वीरता की एक कहानी: मेजर सोमनाथ शर्मा", "descEn": "Unit 2: Values and Dispositions - A story of a braveheart.", "descHi": "इकाई 2: एक वीर की कहानी।"},
+      {"id": 4, "en": "A Tale of Valour: Major Somnath Sharma and the Battle of Badgam", "hi": "वीरता की एक कहानी: मेजर सोमनाथ शर्मा", "descEn": "Unit 2: Values and Dispositions - A story of a braveheart.", "descHi": "इकाई 2: एक वीर की कहानी।"},
       {"id": 5, "en": "Somebody's Mother", "hi": "किसी की माँ", "descEn": "Unit 2: Values and Dispositions - A poem about empathy.", "descHi": "इकाई 2: सहानुभूति के बारे में एक कविता।"},
       {"id": 6, "en": "Verghese Kurien – I Too Had a Dream", "hi": "वर्गीज कुरियन - मेरा भी एक सपना था", "descEn": "Unit 2: Values and Dispositions - Biography of the Milkman of India.", "descHi": "इकाई 2: भारत के मिल्कमैन की जीवनी।"},
       {"id": 7, "en": "The Case of the Fifth Word", "hi": "पांचवें शब्द का मामला", "descEn": "Unit 3: Mystery and Magic - A mysterious detective story.", "descHi": "इकाई 3: एक रहस्यमय जासूसी कहानी।"},
@@ -671,7 +693,7 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {"id": 12, "en": "Waiting For The Rain", "hi": "बारिश का इंतजार", "descEn": "Unit 4: Environment - A story about patience and nature's rhythms.", "descHi": "इकाई 4: धैर्य और प्रकृति की लय के बारे में एक कहानी।"},
       {"id": 13, "en": "Feathered Friend", "hi": "पंखों वाला दोस्त", "descEn": "Unit 5: Science and Curiosity - A science fiction story.", "descHi": "इकाई 5: एक विज्ञान कथा।"},
       {"id": 14, "en": "Magnifying Glass", "hi": "आवर्धक कांच", "descEn": "Unit 5: Science and Curiosity - A poem about observation and wonder.", "descHi": "इकाई 5: अवलोकन और आश्चर्य के बारे में एक कविता।"},
-      {"id": 15, "en": "Bibha Chowdhuri: The Beam of Light", "hi": "बिभा चौधरी: प्रकाश की किरण", "descEn": "Unit 5: Science and Curiosity - Biography of India's first woman physicist.", "descHi": "इकाई 5: भारत की पहली महिला भौतिक विज्ञानी की जीवनी।"}
+      {"id": 15, "en": "Bibha Chowdhuri: The Beam of Light that Lit the Path for Women in Indian Science", "hi": "बिभा चौधरी: प्रकाश की किरण", "descEn": "Unit 5: Science and Curiosity - Bibha Chowdhuri’s research in particle physics.", "descHi": "इकाई 5: कण भौतिकी में बिभा चौधरी का शोध।"}
     ],
     "Social Science": [
       {"id": 1, "en": "Natural Resources and Their Use", "hi": "प्राकृतिक संसाधन और उनका उपयोग", "descEn": "Understanding types and conservation of natural resources.", "descHi": "प्राकृतिक संसाधनों के प्रकार और संरक्षण को समझना।"},
@@ -680,93 +702,105 @@ export const NCERT_SYLLABUS: ClassSyllabus = {
       {"id": 4, "en": "The Colonial Era in India", "hi": "भारत में औपनिवेशिक युग", "descEn": "Impact and history of British rule in India.", "descHi": "भारत में ब्रिटिश शासन का प्रभाव और इतिहास।"},
       {"id": 5, "en": "Universal Franchise and India's Electoral System", "hi": "सार्वभौमिक मताधिकार और भारत की चुनाव प्रणाली", "descEn": "Understanding elections and voting rights.", "descHi": "चुनाव और मतदान के अधिकार को समझना।"},
       {"id": 6, "en": "The Parliamentary System: Legislature and Executive", "hi": "संसदीय प्रणाली: विधायिका और कार्यपालिका", "descEn": "Functions of the Parliament and the Executive.", "descHi": "संसद और कार्यपालिका के कार्य।"},
-      {"id": 7, "en": "Factors of Production", "hi": "उत्पादन के कारक", "descEn": "Understanding land, labor, capital, and enterprise.", "descHi": "भूमि, श्रम, पूंजी और उद्यम को समझना।"}
+      {"id": 7, "en": "Factors of Production", "hi": "उत्पादन के कारक", "descEn": "Understanding land, labor, capital, and enterprise.", "descHi": "भूमि, श्रम, पूंजी और उद्यम को समझना।"},
+      {"id": 8, "en": "World Geography: Some Glimpses", "hi": "विश्व भूगोल की कुछ झलकियाँ", "descEn": "Part II, Chapter 1. Compare landscapes and geographical features across continents.", "descHi": "भाग 2, अध्याय 1। महाद्वीपों के भूदृश्यों और भौगोलिक विशेषताओं की तुलना करें।"},
+      {"id": 9, "en": "India’s Long Road to Independence", "hi": "भारत की स्वतंत्रता की लंबी यात्रा", "descEn": "Part II, Chapter 2. Connect movements, people and events in the freedom struggle.", "descHi": "भाग 2, अध्याय 2। स्वतंत्रता संघर्ष के आंदोलनों, व्यक्तियों और घटनाओं को जोड़कर समझें।"},
+      {"id": 10, "en": "A Journey Through Indian Architecture", "hi": "भारतीय वास्तुकला की यात्रा", "descEn": "Part II, Chapter 3. Study how buildings reflect their time, place and purpose.", "descHi": "भाग 2, अध्याय 3। इमारतों में उनके समय, स्थान और उपयोग की झलक पहचानें।"},
+      {"id": 11, "en": "The Role of the Judiciary in Our Society", "hi": "हमारे समाज में न्यायपालिका की भूमिका", "descEn": "Part II, Chapter 4. Examine how courts resolve disputes and uphold justice.", "descHi": "भाग 2, अध्याय 4। विवाद सुलझाने और न्याय सुनिश्चित करने में अदालतों की भूमिका समझें।"},
+      {"id": 12, "en": "Citizenship: Rights and Duties", "hi": "नागरिकता: अधिकार और कर्तव्य", "descEn": "Part II, Chapter 5. Relate rights and duties to examples of citizenship.", "descHi": "भाग 2, अध्याय 5। नागरिकता के उदाहरणों से अधिकारों और कर्तव्यों को समझें।"},
+      {"id": 13, "en": "Dynamics of Population", "hi": "जनसंख्या की गतिशीलता", "descEn": "Part II, Chapter 6. Interpret patterns of population distribution and change.", "descHi": "भाग 2, अध्याय 6। जनसंख्या के वितरण और बदलाव के प्रतिरूप समझें।"},
+      {"id": 14, "en": "India’s Urban Landscape", "hi": "भारत का शहरी परिदृश्य", "descEn": "Part II, Chapter 7. Examine how towns and cities grow and meet residents’ needs.", "descHi": "भाग 2, अध्याय 7। कस्बों और शहरों के विकास तथा निवासियों की ज़रूरतों पर विचार करें।"},
+      {"id": 15, "en": "Cultural Currents: 13th to 17th Centuries", "hi": "सांस्कृतिक धाराएँ: तेरहवीं से सत्रहवीं शताब्दी", "descEn": "Part II, Chapter 8. Explore cultural exchange through literature, belief and the arts.", "descHi": "भाग 2, अध्याय 8। साहित्य, आस्था और कलाओं के माध्यम से सांस्कृतिक आदान-प्रदान समझें।"}
     ]
   },
   "Class 9": {
-    "Mathematics": [
-      {"id": 1, "en": "Number Systems", "hi": "संख्या पद्धति", "descEn": "Understanding rational and irrational numbers.", "descHi": "परिमेय और अपरिमेय संख्याओं को समझना।"},
-      {"id": 2, "en": "Polynomials", "hi": "बहुपद", "descEn": "Variables, degrees, and factorization of polynomials.", "descHi": "बहुपदों के चर, घात और गुणनखंड।"},
-      {"id": 3, "en": "Coordinate Geometry", "hi": "निर्देशांक ज्यामिति", "descEn": "Cartesian system and plotting points.", "descHi": "कार्तीय प्रणाली और बिंदुओं का आलेखन।"},
-      {"id": 4, "en": "Linear Equations in Two Variables", "hi": "दो चरों वाले रैखिक समीकरण", "descEn": "Equations and their graphical representations.", "descHi": "समीकरण और उनके चित्रमय निरूपण।"},
-      {"id": 5, "en": "Euclid's Geometry", "hi": "यूक्लिड की ज्यामिति", "descEn": "Introduction to axiomatic geometry.", "descHi": "स्वयंसिद्ध ज्यामिति का परिचय।"},
-      {"id": 6, "en": "Lines and Angles", "hi": "रेखाएँ और कोण", "descEn": "Properties of lines and angles.", "descHi": "रेखाओं और कोणों के गुण।"},
-      {"id": 7, "en": "Triangles", "hi": "त्रिभुज", "descEn": "Congruence and properties of triangles.", "descHi": "त्रिभुजों की सर्वांगसमता और गुण।"},
-      {"id": 8, "en": "Quadrilaterals", "hi": "चतुर्भुज", "descEn": "Types and properties of quadrilaterals.", "descHi": "चतुर्भुजों के प्रकार और गुण।"},
-      {"id": 9, "en": "Areas of Parallelograms and Triangles", "hi": "समानांतर चतुर्भुज और त्रिभुजों के क्षेत्रफल", "descEn": "Calculating areas of geometric shapes.", "descHi": "ज्यामितीय आकृतियों के क्षेत्रफल की गणना।"},
-      {"id": 10, "en": "Circles", "hi": "वृत्त", "descEn": "Properties of circles and cyclic quadrilaterals.", "descHi": "वृत्तों और चक्रीय चतुर्भुजों के गुण।"},
-      {"id": 11, "en": "Constructions", "hi": "रचनाएँ", "descEn": "Basic geometrical constructions.", "descHi": "बुनियादी ज्यामितीय रचनाएँ।"},
-      {"id": 12, "en": "Heron's Formula", "hi": "हीरोन का सूत्र", "descEn": "Area of a triangle using Heron's formula.", "descHi": "हीरोन के सूत्र का उपयोग करके त्रिभुज का क्षेत्रफल।"},
-      {"id": 13, "en": "Surface Areas and Volumes", "hi": "पृष्ठीय क्षेत्रफल और आयतन", "descEn": "Calculating surface area and volume of 3D shapes.", "descHi": "3D आकारों के पृष्ठीय क्षेत्रफल और आयतन की गणना।"},
-      {"id": 14, "en": "Statistics", "hi": "सांख्यिकी", "descEn": "Data collection, presentation, and central tendency.", "descHi": "डेटा संग्रह, प्रस्तुति, और केंद्रीय प्रवृत्ति।"},
-      {"id": 15, "en": "Probability", "hi": "प्रायिकता", "descEn": "Experimental approach to probability.", "descHi": "प्रायिकता के लिए प्रायोगिक दृष्टिकोण।"}
-    ],
-    "Science": [
-      {"id": 1, "en": "Matter in Our Surroundings", "hi": "हमारे आस-पास के पदार्थ", "descEn": "Physical nature of matter and its states.", "descHi": "पदार्थ की भौतिक प्रकृति और उसकी अवस्थाएँ।"},
-      {"id": 2, "en": "Is Matter Around Us Pure?", "hi": "क्या हमारे आस-पास के पदार्थ शुद्ध हैं?", "descEn": "Mixtures, solutions, and separation techniques.", "descHi": "मिश्रण, विलयन और पृथक्करण तकनीकें।"},
-      {"id": 3, "en": "Atoms and Molecules", "hi": "परमाणु एवं अणु", "descEn": "Laws of chemical combination, atoms, and molecules.", "descHi": "रासायनिक संयोजन, परमाणु और अणु के नियम।"},
-      {"id": 4, "en": "Structure of the Atom", "hi": "परमाणु की संरचना", "descEn": "Atomic models and subatomic particles.", "descHi": "परमाणु मॉडल और उपपरमाण्विक कण।"},
-      {"id": 5, "en": "The Fundamental Unit of Life", "hi": "जीवन की मौलिक इकाई", "descEn": "Cells, cell structure, and functions.", "descHi": "कोशिकाएँ, कोशिका संरचना और कार्य।"},
-      {"id": 6, "en": "Tissues", "hi": "ऊतक", "descEn": "Plant and animal tissues.", "descHi": "पादप और जंतु ऊतक।"},
-      {"id": 7, "en": "Motion", "hi": "गति", "descEn": "Describing motion, speed, velocity, and acceleration.", "descHi": "गति, चाल, वेग और त्वरण का वर्णन।"},
-      {"id": 8, "en": "Force and Laws of Motion", "hi": "बल तथा गति के नियम", "descEn": "Newton's laws of motion and momentum.", "descHi": "न्यूटन के गति के नियम और संवेग।"},
-      {"id": 9, "en": "Gravitation", "hi": "गुरुत्वाकर्षण", "descEn": "Universal law of gravitation and free fall.", "descHi": "गुरुत्वाकर्षण का सार्वत्रिक नियम और मुक्त पतन।"},
-      {"id": 10, "en": "Work and Energy", "hi": "कार्य तथा ऊर्जा", "descEn": "Concept of work, forms of energy, and power.", "descHi": "कार्य की अवधारणा, ऊर्जा के रूप और शक्ति।"},
-      {"id": 11, "en": "Sound", "hi": "ध्वनि", "descEn": "Production, propagation, and reflection of sound.", "descHi": "ध्वनि का उत्पादन, प्रसार और परावर्तन।"},
-      {"id": 12, "en": "Improvement in Food Resources", "hi": "खाद्य संसाधनों में सुधार", "descEn": "Crop yields, animal husbandry, and agriculture.", "descHi": "फसल की पैदावार, पशुपालन और कृषि।"}
-    ],
     "Hindi": [
-      {"id": 1, "en": "Do Bailon Ki Katha", "hi": "दो बैलों की कथा", "descEn": "Gadhya Khand: Story by Premchand.", "descHi": "गद्य खंड: प्रेमचंद की कहानी।"},
-      {"id": 2, "en": "Kya Likhoon?", "hi": "क्या लिखूँ?", "descEn": "Gadhya Khand: Essay by Padumlal Punnalal Bakshi.", "descHi": "गद्य खंड: पदुमलाल पुन्नालाल बख्शी का निबंध।"},
-      {"id": 3, "en": "Samvadheen", "hi": "संवादहीन", "descEn": "Gadhya Khand: Story by Shekhar Joshi.", "descHi": "गद्य खंड: शेखर जोशी की कहानी।"},
-      {"id": 4, "en": "Aisi Bhi Baatein Hoti Hain", "hi": "ऐसी भी बातें होती हैं", "descEn": "Gadhya Khand: Interview with Lata Mangeshkar by Yatindra Mishra.", "descHi": "गद्य खंड: लता मंगेशकर से साक्षात्कार - यतींद्र मिश्र।"},
-      {"id": 5, "en": "Aakhiri Chattan Tak", "hi": "आखिरी चट्टान तक", "descEn": "Gadhya Khand: Travelogue by Mohan Rakesh.", "descHi": "गद्य खंड: मोहन राकेश का यात्रा वृत्तांत।"},
-      {"id": 6, "en": "Reedh Ki Haddi", "hi": "रीढ़ की हड्डी", "descEn": "Gadhya Khand: Play by Jagdishchandra Mathur.", "descHi": "गद्य खंड: जगदीशचंद्र माथुर का नाटक।"},
-      {"id": 7, "en": "Main Aur Mera Desh", "hi": "मैं और मेरा देश", "descEn": "Gadhya Khand: Essay by Kanhaiyalal Mishra 'Prabhakar'.", "descHi": "गद्य खंड: कन्हैयालाल मिश्र 'प्रभाकर' का निबंध।"},
-      {"id": 8, "en": "Pad (Raidas)", "hi": "पद (रैदास)", "descEn": "Kavya Khand: Verses by Raidas.", "descHi": "काव्य खंड: रैदास के पद।"},
-      {"id": 9, "en": "Ram-Lakshman-Parashuram Samvad", "hi": "राम-लक्ष्मण-परशुराम संवाद", "descEn": "Kavya Khand: Poem by Tulsidas.", "descHi": "काव्य खंड: तुलसीदास की कविता।"},
-      {"id": 10, "en": "Bharati, Jai, Vijaykare!", "hi": "भारति, जय, विजयकरे!", "descEn": "Kavya Khand: Poem by Suryakant Tripathi 'Nirala'.", "descHi": "काव्य खंड: सूर्यकांत त्रिपाठी 'निराला' की कविता।"},
-      {"id": 11, "en": "Jhansi Ki Rani", "hi": "झाँसी की रानी", "descEn": "Kavya Khand: Poem by Subhadra Kumari Chauhan.", "descHi": "काव्य खंड: सुभद्रा कुमारी चौहान की कविता।"},
-      {"id": 12, "en": "Ghar Ki Yaad", "hi": "घर की याद", "descEn": "Kavya Khand: Poem by Bhawaniprasad Mishra.", "descHi": "काव्य खंड: भवानीप्रसाद मिश्र की कविता।"}
-    ],
-    "English": [
-      {"id": 1, "en": "The Fun They Had", "hi": "वे मज़े जो उन्होंने किए", "descEn": "Beehive: A story about future schools.", "descHi": "भविष्य के स्कूलों के बारे में एक कहानी।"},
-      {"id": 2, "en": "The Sound of Music", "hi": "संगीत की ध्वनि", "descEn": "Beehive: Inspiring stories of musicians.", "descHi": "संगीतकारों की प्रेरक कहानियाँ।"},
-      {"id": 3, "en": "The Little Girl", "hi": "छोटी लड़की", "descEn": "Beehive: A story about a father and daughter.", "descHi": "एक पिता और बेटी के बारे में एक कहानी।"},
-      {"id": 4, "en": "A Truly Beautiful Mind", "hi": "एक वास्तव में सुंदर मन", "descEn": "Beehive: Insights into Albert Einstein's life.", "descHi": "अल्बर्ट आइंस्टीन के जीवन में अंतर्दृष्टि।"},
-      {"id": 5, "en": "The Snake and the Mirror", "hi": "सांप और आईना", "descEn": "Beehive: A humorous tale by Vaikom Muhammad Basheer.", "descHi": "वाइकोम मुहम्मद बशीर की एक हास्य कथा।"},
-      {"id": 6, "en": "My Childhood", "hi": "मेरा बचपन", "descEn": "Beehive: An excerpt from APJ Abdul Kalam's autobiography.", "descHi": "एपीजे अब्दुल कलाम की आत्मकथा का एक अंश।"},
-      {"id": 7, "en": "Reach for the Top", "hi": "शिखर पर पहुँचें", "descEn": "Beehive: Stories of Maria Sharapova and Santosh Yadav.", "descHi": "मारिया शारापोवा और संतोष यादव की कहानियाँ।"},
-      {"id": 8, "en": "Kathmandu", "hi": "काठमांडू", "descEn": "Beehive: Travelogue by Vikram Seth.", "descHi": "विक्रम सेठ का यात्रा वृत्तांत।"},
-      {"id": 9, "en": "If I Were You", "hi": "अगर मैं तुम होता", "descEn": "Beehive: A play by Douglas James.", "descHi": "डगलस जेम्स का एक नाटक।"},
-      {"id": 10, "en": "The Lost Child", "hi": "खोया हुआ बच्चा", "descEn": "Moments: A poignant story about a lost child.", "descHi": "खोए हुए बच्चे के बारे में एक मार्मिक कहानी।"},
-      {"id": 11, "en": "The Adventures of Toto", "hi": "टोटो के कारनामे", "descEn": "Moments: A story about a mischievous monkey.", "descHi": "एक शरारती बंदर के बारे में एक कहानी।"},
-      {"id": 12, "en": "Iswaran the Storyteller", "hi": "ईश्वरन कहानीकार", "descEn": "Moments: A story within a story.", "descHi": "कहानी के भीतर एक कहानी।"},
-      {"id": 13, "en": "In the Kingdom of Fools", "hi": "मूर्खों के राज्य में", "descEn": "Moments: A folktale about a foolish kingdom.", "descHi": "एक मूर्ख राज्य के बारे में एक लोककथा।"},
-      {"id": 14, "en": "The Happy Prince", "hi": "हैप्पी प्रिंस", "descEn": "Moments: A story by Oscar Wilde.", "descHi": "ऑस्कर वाइल्ड की एक कहानी।"},
-      {"id": 15, "en": "Weathering the Storm in Ersama", "hi": "इरसामा में तूफान का सामना", "descEn": "Moments: A story of survival during a cyclone.", "descHi": "चक्रवात के दौरान जीवित रहने की कहानी।"},
-      {"id": 16, "en": "The Last Leaf", "hi": "आखिरी पत्ता", "descEn": "Moments: A story about hope and sacrifice.", "descHi": "आशा और बलिदान के बारे में एक कहानी।"},
-      {"id": 17, "en": "A House Is Not a Home", "hi": "एक मकान घर नहीं होता", "descEn": "Moments: Adjusting to a new life after a tragedy.", "descHi": "त्रासदी के बाद नए जीवन में समायोजन।"},
-      {"id": 18, "en": "The Accidental Tourist", "hi": "आकस्मिक पर्यटक", "descEn": "Moments: A humorous travel essay.", "descHi": "एक हास्य यात्रा निबंध।"},
-      {"id": 19, "en": "The Beggar", "hi": "भिखारी", "descEn": "Moments: A story about transformation.", "descHi": "परिवर्तन के बारे में एक कहानी।"}
-    ],
-    "Social Science": [
-      {"id": 1, "en": "India and the World", "hi": "भारत और विश्व", "descEn": "Part A: Understanding India's place globally.", "descHi": "भाग अ: वैश्विक स्तर पर भारत के स्थान को समझना।"},
-      {"id": 2, "en": "Tapestry of the Past", "hi": "अतीत की टेपेस्ट्री", "descEn": "Part A: Exploring historical narratives.", "descHi": "भाग अ: ऐतिहासिक आख्यानों की खोज।"},
-      {"id": 3, "en": "Our Cultural Heritage and Knowledge Traditions", "hi": "हमारी सांस्कृतिक विरासत और ज्ञान परंपराएं", "descEn": "Part A: Richness of Indian culture and knowledge.", "descHi": "भाग अ: भारतीय संस्कृति और ज्ञान की समृद्धि।"},
-      {"id": 4, "en": "Governance and Democracy", "hi": "शासन और लोकतंत्र", "descEn": "Part A: Understanding democratic systems.", "descHi": "भाग अ: लोकतांत्रिक प्रणालियों को समझना।"},
-      {"id": 5, "en": "Economic Life Around Us", "hi": "हमारे आसपास का आर्थिक जीवन", "descEn": "Part A: Basic economic activities.", "descHi": "भाग अ: बुनियादी आर्थिक गतिविधियाँ।"},
-      {"id": 6, "en": "Understanding Society", "hi": "समाज को समझना", "descEn": "Part A: Societal structures and dynamics.", "descHi": "भाग अ: सामाजिक संरचनाएँ और गतिशीलता।"},
-      {"id": 7, "en": "Resources and Sustainable Development", "hi": "संसाधन और सतत विकास", "descEn": "Part A: Managing resources sustainably.", "descHi": "भाग अ: संसाधनों का स्थायी प्रबंधन।"},
-      {"id": 8, "en": "India's Diversity", "hi": "भारत की विविधता", "descEn": "Part A: Exploring the diverse nature of India.", "descHi": "भाग अ: भारत की विविध प्रकृति की खोज।"},
-      {"id": 9, "en": "Our Environment", "hi": "हमारा पर्यावरण", "descEn": "Part A: Understanding environmental systems.", "descHi": "भाग अ: पर्यावरण प्रणालियों को समझना।"},
-      {"id": 10, "en": "Constitutional Values and Citizenship", "hi": "संवैधानिक मूल्य और नागरिकता", "descEn": "Part B: The Constitution and citizens' roles.", "descHi": "भाग ब: संविधान और नागरिकों की भूमिका।"},
-      {"id": 11, "en": "Rural and Urban India", "hi": "ग्रामीण और शहरी भारत", "descEn": "Part B: Contrasts and connections.", "descHi": "भाग ब: विरोधाभास और संबंध।"},
-      {"id": 12, "en": "Agriculture and Food Security", "hi": "कृषि और खाद्य सुरक्षा", "descEn": "Part B: Ensuring food for all.", "descHi": "भाग ब: सभी के लिए भोजन सुनिश्चित करना।"},
-      {"id": 13, "en": "Industry and Services", "hi": "उद्योग और सेवाएँ", "descEn": "Part B: Key sectors of the economy.", "descHi": "भाग ब: अर्थव्यवस्था के प्रमुख क्षेत्र।"},
-      {"id": 14, "en": "India in the Contemporary World", "hi": "समकालीन विश्व में भारत", "descEn": "Part B: Modern global relations.", "descHi": "भाग ब: आधुनिक वैश्विक संबंध।"},
-      {"id": 15, "en": "Disaster Management and Resilience", "hi": "आपदा प्रबंधन और लचीलापन", "descEn": "Part B: Preparing for and mitigating disasters.", "descHi": "भाग ब: आपदाओं के लिए तैयारी और शमन।"},
-      {"id": 16, "en": "Understanding the Economy", "hi": "अर्थव्यवस्था को समझना", "descEn": "Part B: Macroeconomic concepts.", "descHi": "भाग ब: व्यापक आर्थिक अवधारणाएँ।"}
+      {
+        "id": 1,
+        "en": "Do Bailon Ki Katha",
+        "hi": "दो बैलों की कथा",
+        "descEn": "Gadhya Khand: Story by Premchand.",
+        "descHi": "गद्य खंड: प्रेमचंद की कहानी।"
+      },
+      {
+        "id": 2,
+        "en": "Kya Likhoon?",
+        "hi": "क्या लिखूँ?",
+        "descEn": "Gadhya Khand: Essay by Padumlal Punnalal Bakshi.",
+        "descHi": "गद्य खंड: पदुमलाल पुन्नालाल बख्शी का निबंध।"
+      },
+      {
+        "id": 3,
+        "en": "Samvadheen",
+        "hi": "संवादहीन",
+        "descEn": "Gadhya Khand: Story by Shekhar Joshi.",
+        "descHi": "गद्य खंड: शेखर जोशी की कहानी।"
+      },
+      {
+        "id": 4,
+        "en": "Aisi Bhi Baatein Hoti Hain",
+        "hi": "ऐसी भी बातें होती हैं",
+        "descEn": "Gadhya Khand: Interview with Lata Mangeshkar by Yatindra Mishra.",
+        "descHi": "गद्य खंड: लता मंगेशकर से साक्षात्कार - यतींद्र मिश्र।"
+      },
+      {
+        "id": 5,
+        "en": "Aakhiri Chattan Tak",
+        "hi": "आखिरी चट्टान तक",
+        "descEn": "Gadhya Khand: Travelogue by Mohan Rakesh.",
+        "descHi": "गद्य खंड: मोहन राकेश का यात्रा वृत्तांत।"
+      },
+      {
+        "id": 6,
+        "en": "Reedh Ki Haddi",
+        "hi": "रीढ़ की हड्डी",
+        "descEn": "Gadhya Khand: Play by Jagdishchandra Mathur.",
+        "descHi": "गद्य खंड: जगदीशचंद्र माथुर का नाटक।"
+      },
+      {
+        "id": 7,
+        "en": "Main Aur Mera Desh",
+        "hi": "मैं और मेरा देश",
+        "descEn": "Gadhya Khand: Essay by Kanhaiyalal Mishra 'Prabhakar'.",
+        "descHi": "गद्य खंड: कन्हैयालाल मिश्र 'प्रभाकर' का निबंध।"
+      },
+      {
+        "id": 8,
+        "en": "Pad (Raidas)",
+        "hi": "पद (रैदास)",
+        "descEn": "Kavya Khand: Verses by Raidas.",
+        "descHi": "काव्य खंड: रैदास के पद।"
+      },
+      {
+        "id": 9,
+        "en": "Ram-Lakshman-Parashuram Samvad",
+        "hi": "राम-लक्ष्मण-परशुराम संवाद",
+        "descEn": "Kavya Khand: Poem by Tulsidas.",
+        "descHi": "काव्य खंड: तुलसीदास की कविता।"
+      },
+      {
+        "id": 10,
+        "en": "Bharati, Jai, Vijaykare!",
+        "hi": "भारति, जय, विजयकरे!",
+        "descEn": "Kavya Khand: Poem by Suryakant Tripathi 'Nirala'.",
+        "descHi": "काव्य खंड: सूर्यकांत त्रिपाठी 'निराला' की कविता।"
+      },
+      {
+        "id": 11,
+        "en": "Jhansi Ki Rani",
+        "hi": "झाँसी की रानी",
+        "descEn": "Kavya Khand: Poem by Subhadra Kumari Chauhan.",
+        "descHi": "काव्य खंड: सुभद्रा कुमारी चौहान की कविता।"
+      },
+      {
+        "id": 12,
+        "en": "Ghar Ki Yaad",
+        "hi": "घर की याद",
+        "descEn": "Kavya Khand: Poem by Bhawaniprasad Mishra.",
+        "descHi": "काव्य खंड: भवानीप्रसाद मिश्र की कविता।"
+      }
     ]
   }
 };
+
+Object.assign(NCERT_SYLLABUS["Class 9"], gradeNine);

@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Exploration",
+    "edition": "NCERT First Edition, April 2026",
+    "title": "Atomic Foundations of Matter",
+    "url": "https://ncert.nic.in/textbook/pdf/iesc109.pdf",
+    "pages": "162–183"
+  },
+  "lesson": {
+    "objective": "Use mass conservation, fixed composition and charge balance to derive chemical formulae and masses.",
+    "revision": [
+      "Atoms are rearranged in ordinary chemical reactions and total mass is conserved in a closed system.",
+      "A pure compound contains its elements in a fixed mass ratio for a given isotopic composition.",
+      "Ions attract electrostatically. Covalent bonds involve shared electrons.",
+      "Molecular mass adds the atomic masses in a molecule. Formula unit mass uses the simplest ionic formula."
+    ],
+    "misconception": "Charge balance determines the whole-number ratio of ions. A subscript is a count and does not state an ion’s charge.",
+    "activity": "Use paper cards marked Na⁺, Ca²⁺, Al³⁺, Cl⁻ and O²⁻. Build electrically neutral groups using the smallest possible numbers. Check each formula by summing charges.",
+    "example": "Write the formula for aluminium oxide and calculate formula unit mass using Al = 27 u and O = 16 u.",
+    "steps": [
+      "Two Al³⁺ ions supply +6 and three O²⁻ ions supply −6.",
+      "The simplest ratio gives Al₂O₃.",
+      "Its formula unit mass is 2 × 27 + 3 × 16 = 102 u."
+    ],
+    "exit": "Why is calcium chloride CaCl₂ rather than CaCl?",
+    "answer": "Two chloride ions of charge −1 balance one calcium ion of charge +2."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "State mass conservation for a chemical reaction.",
+      "solution": "Mass is neither created nor destroyed. Total reactant and product masses match in a closed system.",
+      "rubric": [
+        "Mass is neither created nor destroyed.",
+        "Total reactant and product masses match in a closed system."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "What is the law of constant proportions?",
+      "solution": "A pure compound contains the same constituent elements. They occur in a fixed proportion by mass.",
+      "rubric": [
+        "A pure compound contains the same constituent elements.",
+        "They occur in a fixed proportion by mass."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Define a covalent bond and give one example.",
+      "solution": "Atoms share electrons. The bond in H₂ is covalent.",
+      "rubric": [
+        "Atoms share electrons.",
+        "The bond in H₂ is covalent."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "What holds an ionic compound together?",
+      "solution": "It contains oppositely charged ions. Electrostatic attractions bind them.",
+      "rubric": [
+        "It contains oppositely charged ions.",
+        "Electrostatic attractions bind them."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "How many atoms are present in one CO₂ molecule?",
+      "solution": "One carbon and two oxygen atoms occur. The total is three.",
+      "rubric": [
+        "One carbon and two oxygen atoms occur.",
+        "The total is three."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Find the molecular mass of H₂ using H = 1 u.",
+      "solution": "Two hydrogen atoms contribute. The mass is 2 u.",
+      "rubric": [
+        "Two hydrogen atoms contribute.",
+        "The mass is 2 u."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "How are a cation and an anion distinguished?",
+      "solution": "A cation is positively charged. An anion is negatively charged.",
+      "rubric": [
+        "A cation is positively charged.",
+        "An anion is negatively charged."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Write the formula of magnesium oxide from Mg²⁺ and O²⁻.",
+      "solution": "Equal and opposite charges balance one to one. The formula is MgO.",
+      "rubric": [
+        "Equal and opposite charges balance one to one.",
+        "The formula is MgO."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "What does the subscript 3 mean in NH₃?",
+      "solution": "It applies to hydrogen. Each molecule contains three hydrogen atoms.",
+      "rubric": [
+        "It applies to hydrogen.",
+        "Each molecule contains three hydrogen atoms."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Why is O₂ not a compound?",
+      "solution": "It has two atoms. Both belong to the same element.",
+      "rubric": [
+        "It has two atoms.",
+        "Both belong to the same element."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Calculate molecular mass of CO₂ using C = 12 u and O = 16 u.",
+      "solution": "Carbon contributes 12 u. Oxygen contributes 32 u. Total is 44 u.",
+      "rubric": [
+        "Carbon contributes 12 u.",
+        "Oxygen contributes 32 u.",
+        "Total is 44 u."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Give the mass ratio of hydrogen to oxygen in H₂O with H = 1 u and O = 16 u.",
+      "solution": "Hydrogen contributes 2 u. Oxygen contributes 16 u. The ratio reduces to 1 to 8.",
+      "rubric": [
+        "Hydrogen contributes 2 u.",
+        "Oxygen contributes 16 u.",
+        "The ratio reduces to 1 to 8."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Calculate the mass of a NaCl formula unit given Na = 23 u and Cl = 35.5 u.",
+      "solution": "There is one sodium ion per chloride ion. Add 23 and 35.5. The result is 58.5 u.",
+      "rubric": [
+        "There is one sodium ion per chloride ion.",
+        "Add 23 and 35.5.",
+        "The result is 58.5 u."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Explain why sodium chloride is neutral despite containing ions.",
+      "solution": "Sodium ions each carry +1. Chloride ions each carry −1. Equal numbers balance the charges.",
+      "rubric": [
+        "Sodium ions each carry +1.",
+        "Chloride ions each carry −1.",
+        "Equal numbers balance the charges."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Write the formula for calcium fluoride from Ca²⁺ and F⁻.",
+      "solution": "Each calcium ion needs two negative charges. Two fluoride ions supply them. The formula is CaF₂.",
+      "rubric": [
+        "Each calcium ion needs two negative charges.",
+        "Two fluoride ions supply them.",
+        "The formula is CaF₂."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "How did Dalton’s atomic theory explain conservation of mass?",
+      "solution": "Reactions rearrange atoms. Atoms are conserved in ordinary chemical changes. The sum of their masses therefore remains unchanged.",
+      "rubric": [
+        "Reactions rearrange atoms.",
+        "Atoms are conserved in ordinary chemical changes.",
+        "The sum of their masses therefore remains unchanged."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Why can molten ionic substances conduct while their solid forms generally cannot?",
+      "solution": "Solid ions occupy fixed lattice positions. Melting allows mobile ions. Moving charged particles carry current.",
+      "rubric": [
+        "Solid ions occupy fixed lattice positions.",
+        "Melting allows mobile ions.",
+        "Moving charged particles carry current."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A closed reaction consumes 12 g of X and 8 g of Y and forms one product. Find its mass and state the condition.",
+      "solution": "Reactants total 20 g. No matter enters or leaves. Product mass is 20 g.",
+      "rubric": [
+        "Reactants total 20 g.",
+        "No matter enters or leaves.",
+        "Product mass is 20 g."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Distinguish CO and CO₂ by name and composition.",
+      "solution": "CO is carbon monoxide. CO₂ is carbon dioxide. They have one and two oxygen atoms per carbon respectively.",
+      "rubric": [
+        "CO is carbon monoxide.",
+        "CO₂ is carbon dioxide.",
+        "They have one and two oxygen atoms per carbon respectively."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Why use formula unit mass for sodium chloride?",
+      "solution": "Solid sodium chloride is an ionic lattice. It has no discrete NaCl molecules. The simplest ratio defines a formula unit.",
+      "rubric": [
+        "Solid sodium chloride is an ionic lattice.",
+        "It has no discrete NaCl molecules.",
+        "The simplest ratio defines a formula unit."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Calculate the formula unit mass of CaCl₂ with Ca = 40 u and Cl = 35.5 u. Explain its ratio.",
+      "solution": "One Ca²⁺ balances two Cl⁻. Calcium contributes 40 u. Two chlorine atoms contribute 71 u in the mass calculation. Total is 111 u.",
+      "rubric": [
+        "One Ca²⁺ balances two Cl⁻.",
+        "Calcium contributes 40 u.",
+        "Two chlorine atoms contribute 71 u in the mass calculation.",
+        "Total is 111 u."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A sealed vessel contains 30 g of reactants. Products include 18 g of liquid and a gas only. Find the gas mass and explain a possible open-vessel error.",
+      "solution": "Total mass must remain 30 g. Subtract 18 g of liquid. Gas mass is 12 g. An open vessel could lose gas and give an apparent mass decrease.",
+      "rubric": [
+        "Total mass must remain 30 g.",
+        "Subtract 18 g of liquid.",
+        "Gas mass is 12 g.",
+        "An open vessel could lose gas and give an apparent mass decrease."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A compound contains A and B in a 3 to 5 mass ratio. Find each mass in a 64 g sample.",
+      "solution": "There are eight ratio parts. Each part is 8 g. A contributes 24 g. B contributes 40 g.",
+      "rubric": [
+        "There are eight ratio parts.",
+        "Each part is 8 g.",
+        "A contributes 24 g.",
+        "B contributes 40 g."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Write the formula of magnesium nitride from Mg²⁺ and N³⁻ using charge balance.",
+      "solution": "The smallest common charge magnitude is six. Three magnesium ions provide +6. Two nitride ions provide −6. The formula is Mg₃N₂.",
+      "rubric": [
+        "The smallest common charge magnitude is six.",
+        "Three magnesium ions provide +6.",
+        "Two nitride ions provide −6.",
+        "The formula is Mg₃N₂."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Why did discovery of isotopes modify rather than discard every part of Dalton’s theory?",
+      "solution": "Dalton regarded atoms of one element as identical in mass. Isotopes have different neutron counts. They belong to the same element despite different masses. The idea of atoms rearranging in chemical reactions remains useful.",
+      "rubric": [
+        "Dalton regarded atoms of one element as identical in mass.",
+        "Isotopes have different neutron counts.",
+        "They belong to the same element despite different masses.",
+        "The idea of atoms rearranging in chemical reactions remains useful."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Compare an ionic solid and a simple molecular covalent substance.",
+      "solution": "An ionic solid contains ions. A molecular substance contains discrete molecules. Ionic lattices often have high melting points. Simple molecular substances often melt lower because intermolecular forces are weaker.",
+      "rubric": [
+        "An ionic solid contains ions.",
+        "A molecular substance contains discrete molecules.",
+        "Ionic lattices often have high melting points.",
+        "Simple molecular substances often melt lower because intermolecular forces are weaker."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A learner writes AlO for aluminium oxide. Diagnose and correct.",
+      "solution": "Al³⁺ contributes +3. O²⁻ contributes −2. A one-to-one pair leaves charge +1. Two aluminium ions and three oxide ions give Al₂O₃.",
+      "rubric": [
+        "Al³⁺ contributes +3.",
+        "O²⁻ contributes −2.",
+        "A one-to-one pair leaves charge +1.",
+        "Two aluminium ions and three oxide ions give Al₂O₃."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Find the molecular mass and hydrogen mass fraction of CH₄ given C = 12 u and H = 1 u.",
+      "solution": "Carbon contributes 12 u. Hydrogen contributes 4 u. Molecular mass is 16 u. Hydrogen accounts for 4/16 or 25 percent by mass.",
+      "rubric": [
+        "Carbon contributes 12 u.",
+        "Hydrogen contributes 4 u.",
+        "Molecular mass is 16 u.",
+        "Hydrogen accounts for 4/16 or 25 percent by mass."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Two samples contain X and Y in masses 8 g and 12 g, then 10 g and 15 g. Can both represent the same pure compound?",
+      "solution": "The first ratio simplifies to 2 to 3. The second ratio also simplifies to 2 to 3. They satisfy the same constant-proportions test. Matching ratios alone do not independently prove purity.",
+      "rubric": [
+        "The first ratio simplifies to 2 to 3.",
+        "The second ratio also simplifies to 2 to 3.",
+        "They satisfy the same constant-proportions test.",
+        "Matching ratios alone do not independently prove purity."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Distinguish 2H₂O from H₂O₂ using particle and atom counts.",
+      "solution": "The coefficient 2 indicates two water molecules. They contain four H and two O atoms in total. H₂O₂ represents one hydrogen peroxide molecule. It contains two H and two O atoms.",
+      "rubric": [
+        "The coefficient 2 indicates two water molecules.",
+        "They contain four H and two O atoms in total.",
+        "H₂O₂ represents one hydrogen peroxide molecule.",
+        "It contains two H and two O atoms."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Electricity: Circuits and Their Components",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu103.pdf",
+    "pages": "23–40"
+  },
+  "lesson": {
+    "objective": "Trace a working circuit and identify why a lamp may fail to glow.",
+    "revision": [
+      "A cell supplies electrical energy through two terminals.",
+      "A closed conducting path permits continuous current.",
+      "An incandescent lamp has a filament. An LED requires the correct polarity.",
+      "A conductor allows current through readily. An insulator strongly restricts it."
+    ],
+    "misconception": "A closed switch alone does not guarantee light. Every connection and component in the loop matters.",
+    "activity": "Use paper symbols for a cell, lamp, switch and wires. Exchange circuit drawings. Trace from one cell terminal through the lamp to the other and mark any gaps. Use no mains electricity.",
+    "example": "An LED module stays dark even though the loop is complete. What could explain this?",
+    "steps": [
+      "Check the cell and contacts.",
+      "Trace the marked polarity of the module.",
+      "Reversed polarity could prevent current through a working LED."
+    ],
+    "exit": "Why is plastic placed around copper wire?",
+    "answer": "Copper conducts current while the plastic coating limits unwanted contact."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Name the terminals of a cell.",
+      "solution": "One is positive. One is negative.",
+      "rubric": [
+        "One is positive.",
+        "One is negative."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "What is a battery in the chapter’s circuit examples?",
+      "solution": "It is a group of cells. They are connected to supply energy.",
+      "rubric": [
+        "It is a group of cells.",
+        "They are connected to supply energy."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "What is a filament?",
+      "solution": "It is a thin wire inside an incandescent lamp. It glows when sufficiently heated by current.",
+      "rubric": [
+        "It is a thin wire inside an incandescent lamp.",
+        "It glows when sufficiently heated by current."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "How does a switch control a circuit?",
+      "solution": "Closing completes a path. Opening breaks it.",
+      "rubric": [
+        "Closing completes a path.",
+        "Opening breaks it."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Expand LED and state its purpose.",
+      "solution": "LED means light-emitting diode. It produces light when suitable current flows.",
+      "rubric": [
+        "LED means light-emitting diode.",
+        "It produces light when suitable current flows."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Give one conductor and one insulator.",
+      "solution": "Copper conducts electricity. Dry plastic insulates.",
+      "rubric": [
+        "Copper conducts electricity.",
+        "Dry plastic insulates."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "How is a cell represented in a circuit diagram?",
+      "solution": "A longer line indicates positive. A shorter parallel line indicates negative.",
+      "rubric": [
+        "A longer line indicates positive.",
+        "A shorter parallel line indicates negative."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Why does a fused filament lamp stay dark?",
+      "solution": "Its filament is broken. The current path is incomplete.",
+      "rubric": [
+        "Its filament is broken.",
+        "The current path is incomplete."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "What distinguishes an open circuit from a closed circuit?",
+      "solution": "An open circuit contains a break. A closed circuit has a continuous path.",
+      "rubric": [
+        "An open circuit contains a break.",
+        "A closed circuit has a continuous path."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Why use standard circuit symbols?",
+      "solution": "They simplify drawings. Others can interpret connections consistently.",
+      "rubric": [
+        "They simplify drawings.",
+        "Others can interpret connections consistently."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Describe a working one-cell lamp loop.",
+      "solution": "Connect one cell terminal to a lamp contact. Connect the other contact through a closed switch. Return to the opposite cell terminal.",
+      "rubric": [
+        "Connect one cell terminal to a lamp contact.",
+        "Connect the other contact through a closed switch.",
+        "Return to the opposite cell terminal."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Why might a working LED fail when a filament lamp works?",
+      "solution": "LEDs conduct mainly one way. The polarity may be reversed. A filament lamp can operate in either orientation.",
+      "rubric": [
+        "LEDs conduct mainly one way.",
+        "The polarity may be reversed.",
+        "A filament lamp can operate in either orientation."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Explain why wire ends in a circuit need exposed metal contacts.",
+      "solution": "The outer coating insulates. Metal contact allows current. The rest stays covered to prevent unwanted connections.",
+      "rubric": [
+        "The outer coating insulates.",
+        "Metal contact allows current.",
+        "The rest stays covered to prevent unwanted connections."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A torch stops working. Suggest three independent causes.",
+      "solution": "The cells may be exhausted. A connection may be loose. The lamp may have failed.",
+      "rubric": [
+        "The cells may be exhausted.",
+        "A connection may be loose.",
+        "The lamp may have failed."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Compare a cell and a lamp by energy changes.",
+      "solution": "The cell stores chemical energy. It supplies electrical energy. The lamp produces light and heat.",
+      "rubric": [
+        "The cell stores chemical energy.",
+        "It supplies electrical energy.",
+        "The lamp produces light and heat."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Why do both wires touching the same lamp contact fail to light the filament?",
+      "solution": "Both touch one end. The other end is unconnected. Current cannot pass through the filament.",
+      "rubric": [
+        "Both touch one end.",
+        "The other end is unconnected.",
+        "Current cannot pass through the filament."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Explain why bare cell terminals should never be joined directly.",
+      "solution": "The path has little resistance. A large current may flow. The cell and wire may overheat.",
+      "rubric": [
+        "The path has little resistance.",
+        "A large current may flow.",
+        "The cell and wire may overheat."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "How can a circuit drawing indicate an open switch?",
+      "solution": "Draw two contact points. Draw the switch arm away from one point. Leave a visible gap.",
+      "rubric": [
+        "Draw two contact points.",
+        "Draw the switch arm away from one point.",
+        "Leave a visible gap."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Predict what happens when a dry wooden strip replaces a metal link.",
+      "solution": "Dry wood is a poor conductor. Very little current passes. The lamp stays dark.",
+      "rubric": [
+        "Dry wood is a poor conductor.",
+        "Very little current passes.",
+        "The lamp stays dark."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Describe how two cells are arranged to assist each other in series.",
+      "solution": "Join positive of one to negative of the other. Two outer terminals remain. These supply the circuit.",
+      "rubric": [
+        "Join positive of one to negative of the other.",
+        "Two outer terminals remain.",
+        "These supply the circuit."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Plan a conductor test with a teacher-approved low-voltage lamp kit.",
+      "solution": "Confirm the lamp works in a closed circuit. Leave a test gap in the lamp loop. Bridge it with each sample separately. Record whether the lamp lights.",
+      "rubric": [
+        "Confirm the lamp works in a closed circuit.",
+        "Leave a test gap in the lamp loop.",
+        "Bridge it with each sample separately.",
+        "Record whether the lamp lights."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A dark lamp is taken as proof a sample insulates. Evaluate.",
+      "solution": "The cell might be exhausted. The lamp might be faulty. Check with a known conductor. A negative result only shows insufficient current for this lamp.",
+      "rubric": [
+        "The cell might be exhausted.",
+        "The lamp might be faulty.",
+        "Check with a known conductor.",
+        "A negative result only shows insufficient current for this lamp."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Compare a labelled LED module and an incandescent lamp.",
+      "solution": "The LED requires suitable polarity. A filament works with either polarity. A filament glows from heating. An LED emits light through a diode.",
+      "rubric": [
+        "The LED requires suitable polarity.",
+        "A filament works with either polarity.",
+        "A filament glows from heating.",
+        "An LED emits light through a diode."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Trace current conventionally through a simple working torch.",
+      "solution": "Start at battery positive. Follow the closed switch. Pass through the lamp. Return to battery negative.",
+      "rubric": [
+        "Start at battery positive.",
+        "Follow the closed switch.",
+        "Pass through the lamp.",
+        "Return to battery negative."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Explain why a torch can have a closed switch yet an incomplete path.",
+      "solution": "The switch closes only one gap. Another contact may be loose. A filament may be broken. Either break interrupts the whole loop.",
+      "rubric": [
+        "The switch closes only one gap.",
+        "Another contact may be loose.",
+        "A filament may be broken.",
+        "Either break interrupts the whole loop."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "How can a diagram help repair a paper model with a missing wire?",
+      "solution": "Identify both cell terminals. Follow the lamp connections. Locate the unfinished path. Draw the missing link through the lamp circuit.",
+      "rubric": [
+        "Identify both cell terminals.",
+        "Follow the lamp connections.",
+        "Locate the unfinished path.",
+        "Draw the missing link through the lamp circuit."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A teacher compares copper, aluminium, rubber and dry glass in a working tester. Predict each result.",
+      "solution": "Copper lights the lamp. Aluminium lights the lamp. Rubber leaves it dark. Dry glass leaves it dark.",
+      "rubric": [
+        "Copper lights the lamp.",
+        "Aluminium lights the lamp.",
+        "Rubber leaves it dark.",
+        "Dry glass leaves it dark."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Explain the roles of four parts of a torch.",
+      "solution": "Cells supply energy. Wires provide a path. The switch controls continuity. The lamp converts electrical energy to light and heat.",
+      "rubric": [
+        "Cells supply energy.",
+        "Wires provide a path.",
+        "The switch controls continuity.",
+        "The lamp converts electrical energy to light and heat."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "How would you distinguish a faulty filament lamp from an exhausted cell in a classroom kit?",
+      "solution": "Use a verified working reference circuit. Test the suspect lamp in that circuit. Restore the good lamp and substitute the suspect cell. Compare results while changing one item at a time.",
+      "rubric": [
+        "Use a verified working reference circuit.",
+        "Test the suspect lamp in that circuit.",
+        "Restore the good lamp and substitute the suspect cell.",
+        "Compare results while changing one item at a time."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Why can two differently shaped circuit drawings show identical behaviour?",
+      "solution": "Wire layout can vary. Connections may still match. Compare the sequence of components around each loop. Equivalent closed paths give the same result under equal conditions.",
+      "rubric": [
+        "Wire layout can vary.",
+        "Connections may still match.",
+        "Compare the sequence of components around each loop.",
+        "Equivalent closed paths give the same result under equal conditions."
+      ]
+    }
+  ]
+}

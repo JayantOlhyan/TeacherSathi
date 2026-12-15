@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is the probability of a certain event?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.5"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "A certain event covers every possible outcome."
+    },
+    {
+      "id": "2",
+      "question": "Which cannot be a probability?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "0.02"
+        },
+        {
+          "id": "C",
+          "text": "0.9"
+        },
+        {
+          "id": "D",
+          "text": "1.2"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "A probability lies between zero and one inclusive."
+    },
+    {
+      "id": "3",
+      "question": "What is the chance of tails on one fair coin toss?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.25"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "0.5"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "One of two equally likely outcomes is tails."
+    },
+    {
+      "id": "4",
+      "question": "A fair six-sided die is numbered 1 to 6. Find the chance of a multiple of 3.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two thirds"
+        },
+        {
+          "id": "B",
+          "text": "One half"
+        },
+        {
+          "id": "C",
+          "text": "One sixth"
+        },
+        {
+          "id": "D",
+          "text": "One third"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The favourable faces are 3 and 6, two of six."
+    },
+    {
+      "id": "5",
+      "question": "A bag contains three red and seven blue identical beads. One is drawn at random. What is the chance of red?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.03"
+        },
+        {
+          "id": "B",
+          "text": "0.7"
+        },
+        {
+          "id": "C",
+          "text": "0.3"
+        },
+        {
+          "id": "D",
+          "text": "0.5"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Three out of ten equally likely selections are red."
+    },
+    {
+      "id": "6",
+      "question": "If rain has probability 0.35 today, what is the probability of no rain today?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.65"
+        },
+        {
+          "id": "B",
+          "text": "0.35"
+        },
+        {
+          "id": "C",
+          "text": "0.75"
+        },
+        {
+          "id": "D",
+          "text": "1.35"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Complementary event probabilities add to one."
+    },
+    {
+      "id": "7",
+      "question": "A spinner lands on yellow 18 times in 60 trials. Find the experimental probability.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.18"
+        },
+        {
+          "id": "B",
+          "text": "0.30"
+        },
+        {
+          "id": "C",
+          "text": "0.60"
+        },
+        {
+          "id": "D",
+          "text": "0.42"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Divide the observed frequency 18 by 60."
+    },
+    {
+      "id": "8",
+      "question": "Two fair coins are tossed independently. What is the chance of exactly one head?",
+      "options": [
+        {
+          "id": "A",
+          "text": "One half"
+        },
+        {
+          "id": "B",
+          "text": "One quarter"
+        },
+        {
+          "id": "C",
+          "text": "Three quarters"
+        },
+        {
+          "id": "D",
+          "text": "One"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "HT and TH are two of four equally likely outcomes."
+    },
+    {
+      "id": "9",
+      "question": "Two independent fair dice are rolled. How likely is a total of 7?",
+      "options": [
+        {
+          "id": "A",
+          "text": "One sixth"
+        },
+        {
+          "id": "B",
+          "text": "One seventh"
+        },
+        {
+          "id": "C",
+          "text": "One twelfth"
+        },
+        {
+          "id": "D",
+          "text": "One third"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Six of the 36 ordered pairs sum to 7."
+    },
+    {
+      "id": "10",
+      "question": "A point is chosen uniformly in a square of side 4 cm. A circle of radius 2 cm fits inside. What is the probability the point lies inside the circle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "π over 2"
+        },
+        {
+          "id": "B",
+          "text": "π over 4"
+        },
+        {
+          "id": "C",
+          "text": "π over 8"
+        },
+        {
+          "id": "D",
+          "text": "One half"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "The circle has area 4π and the square has area 16. Divide the first by the second."
+    }
+  ]
+}

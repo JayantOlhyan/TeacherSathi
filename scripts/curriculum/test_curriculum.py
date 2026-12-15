@@ -18,10 +18,18 @@ class CurriculumTest(unittest.TestCase):
     def test_read_only_audit(self):
         with patch.object(c.sqlite3, "connect", side_effect=AssertionError):
             report = c.audit(self.rows)
-        self.assertEqual(len(report["rows"]), 345)
-        self.assertEqual(report["summary"]["initial_holds"], {"edition": 62, "legacy": 2})
-        self.assertEqual(sum(report["summary"]["quiz"].values()), 345)
+        self.assertEqual(len(report["rows"]), 368)
+        self.assertEqual(report["summary"]["initial_holds"], {})
+        self.assertEqual(sum(report["summary"]["quiz"].values()), 368)
         self.assertTrue(all("state" not in r for r in report["rows"]))
+
+    def test_additions_preserve_original_ids_and_textbook_order(self):
+        by_id = {r["id"]:r for r in self.rows}
+        self.assertEqual(by_id[345]["title"], "Consumer Rights")
+        self.assertEqual([by_id[i]["title"] for i in (346, 355)], ["Dust of Snow", "For Anne Gregory"])
+        self.assertEqual([r["grade"] for r in self.rows if 356 <= r["id"] <= 371], ["Class 7"] * 8 + ["Class 8"] * 8)
+        hindi = {r["chapter"]:r["title"] for r in self.rows if r["grade"]=="Class 8" and r["subject"]=="Hindi"}
+        self.assertEqual([hindi["4"], hindi["10"]], ["हरिद्वार", "तरुण के स्वप्न"])
 
     def test_inventory_handles_old_and_broken_files(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -41,10 +49,11 @@ class CurriculumTest(unittest.TestCase):
     def test_snapshot_and_initial_holds(self):
         c.initialise(self.db, self.rows)
         counts = dict(self.db.execute("SELECT state,count(*) FROM jobs GROUP BY state"))
-        self.assertEqual(counts, {"hold": 64, "ready": 281, "waiting": 345 * 11})
+        self.assertEqual(counts, {"ready": 368, "waiting": 368 * 11})
         with self.assertRaises(ValueError):
             c.initialise(self.db, self.rows[::-1])
-        held = next(r["id"] for r in self.rows if r["initial_hold"])
+        held = 375
+        c.transition(self.db, "hold", f"{held}/edition", "alex", "Pending review")
         with self.assertRaises(ValueError):
             c.transition(self.db, "claim", f"{held}/edition", "alex")
 

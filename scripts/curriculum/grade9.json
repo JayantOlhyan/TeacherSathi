@@ -1,0 +1,474 @@
+{
+  "Mathematics": [
+    {
+      "id": 1,
+      "en": "Orienting Yourself: The Use of Coordinates",
+      "hi": "दिशा और स्थिति का ज्ञान — निर्देशांकों का उपयोग",
+      "descEn": "Locate points using ordered pairs, axes and quadrants.",
+      "descHi": "क्रमित युग्मों, अक्षों और चतुर्थांशों से बिंदुओं का स्थान ज्ञात करें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iemh101.pdf"
+    },
+    {
+      "id": 2,
+      "en": "Introduction to Linear Polynomials",
+      "hi": "रैखिक बहुपदों का परिचय",
+      "descEn": "Connect linear expressions, their values and their zeros.",
+      "descHi": "रैखिक व्यंजकों, उनके मानों और शून्यकों का संबंध समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iemh102.pdf"
+    },
+    {
+      "id": 3,
+      "en": "The World of Numbers",
+      "hi": "संख्याओं की दुनिया",
+      "descEn": "Compare rational and irrational numbers and locate them on a number line.",
+      "descHi": "परिमेय और अपरिमेय संख्याओं की तुलना करके उन्हें संख्या रेखा पर दर्शाएँ।",
+      "source": "https://ncert.nic.in/textbook/pdf/iemh103.pdf"
+    },
+    {
+      "id": 4,
+      "en": "Exploring Algebraic Identities",
+      "hi": "बीजीय सर्वसमिकाओं की खोज",
+      "descEn": "Use patterns and area models to explain algebraic identities.",
+      "descHi": "पैटर्न और क्षेत्रफल के चित्रों से बीजीय सर्वसमिकाएँ समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iemh104.pdf"
+    },
+    {
+      "id": 5,
+      "en": "I’m Up and Down, and Round and Round",
+      "hi": "ऊपर-नीचे और गोल-गोल",
+      "descEn": "Investigate relationships among chords, angles and circles.",
+      "descHi": "जीवाओं, कोणों और वृत्तों के संबंधों की जाँच करें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iemh105.pdf"
+    },
+    {
+      "id": 6,
+      "en": "Measuring Space: Perimeter and Area",
+      "hi": "स्थान का मापन — परिमाप और क्षेत्रफल",
+      "descEn": "Calculate boundary lengths and areas by decomposing plane figures.",
+      "descHi": "समतल आकृतियों को भागों में बाँटकर परिमाप और क्षेत्रफल निकालें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iemh106.pdf"
+    },
+    {
+      "id": 7,
+      "en": "The Mathematics of Maybe: Introduction to Probability",
+      "hi": "संभावना का गणित — प्रायिकता का परिचय",
+      "descEn": "List outcomes and compare the chances of events.",
+      "descHi": "परिणामों की सूची बनाकर घटनाओं की प्रायिकता की तुलना करें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iemh107.pdf"
+    },
+    {
+      "id": 8,
+      "en": "Predicting What Comes Next: Exploring Sequences and Progressions",
+      "hi": "अगला पद जानें — अनुक्रम और श्रेढ़ियाँ",
+      "descEn": "Use a sequence rule to predict and justify later terms.",
+      "descHi": "अनुक्रम के नियम से अगले पद ज्ञात करें और कारण बताएँ।",
+      "source": "https://ncert.nic.in/textbook/pdf/iemh108.pdf"
+    },
+    {
+      "id": 9,
+      "en": "Propositions and their Converses",
+      "hi": "कथन और उनके विलोम",
+      "descEn": "Test a statement and its converse using examples and counterexamples.",
+      "descHi": "उदाहरण और प्रतिउदाहरण से कथन और उसके विलोम को परखें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iemh201.pdf"
+    },
+    {
+      "id": 10,
+      "en": "How Quantities Combine: Understanding Data",
+      "hi": "राशियों का मेल — आँकड़ों की समझ",
+      "descEn": "Summarise and interpret data, checking what averages reveal or hide.",
+      "descHi": "आँकड़ों का सार निकालें और जाँचें कि औसत से क्या पता चलता है।",
+      "source": "https://ncert.nic.in/textbook/pdf/iemh202.pdf"
+    },
+    {
+      "id": 11,
+      "en": "The World of Algorithms",
+      "hi": "कलनविधियों की दुनिया",
+      "descEn": "Trace step-by-step procedures and check their outputs.",
+      "descHi": "क्रमबद्ध प्रक्रियाओं का अनुसरण करके उनके परिणाम जाँचें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iemh203.pdf"
+    },
+    {
+      "id": 12,
+      "en": "Quadrilaterals",
+      "hi": "चतुर्भुज",
+      "descEn": "Reason about sides, angles and diagonals of special quadrilaterals.",
+      "descHi": "विशेष चतुर्भुजों की भुजाओं, कोणों और विकर्णों के गुण समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iemh204.pdf"
+    },
+    {
+      "id": 13,
+      "en": "Two Variables, One Line",
+      "hi": "दो चर, एक रेखा",
+      "descEn": "Connect the solutions of a linear equation in two variables to its graph.",
+      "descHi": "दो चरों वाले रैखिक समीकरण के हलों को उसके आलेख से जोड़ें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iemh205.pdf"
+    },
+    {
+      "id": 14,
+      "en": "Math of Space: Surface Area and Volume",
+      "hi": "त्रिविमीय आकृतियों का गणित — पृष्ठीय क्षेत्रफल और आयतन",
+      "descEn": "Distinguish the area of a solid’s surface from the space it occupies.",
+      "descHi": "ठोस के पृष्ठीय क्षेत्रफल और उसके घेरे हुए स्थान में अंतर समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iemh206.pdf"
+    }
+  ],
+  "Science": [
+    {
+      "id": 1,
+      "en": "Exploration: Entering the World of Secondary Science",
+      "hi": "अन्वेषण — माध्यमिक विज्ञान की दुनिया में प्रवेश",
+      "descEn": "Turn observations into questions and test explanations with evidence.",
+      "descHi": "अवलोकन से प्रश्न बनाएँ और प्रमाणों से व्याख्याएँ जाँचें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iesc101.pdf"
+    },
+    {
+      "id": 2,
+      "en": "Cell: The Building Block of Life",
+      "hi": "कोशिका — जीवन की मूल इकाई",
+      "descEn": "Relate cell structures to the functions they perform.",
+      "descHi": "कोशिका की संरचनाओं को उनके कार्यों से जोड़ें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iesc102.pdf"
+    },
+    {
+      "id": 3,
+      "en": "Tissues in Action",
+      "hi": "ऊतकों की भूमिका",
+      "descEn": "Compare the structure and functions of plant and animal tissues.",
+      "descHi": "पादप और जंतु ऊतकों की संरचना तथा कार्यों की तुलना करें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iesc103.pdf"
+    },
+    {
+      "id": 4,
+      "en": "Describing Motion Around Us",
+      "hi": "हमारे आसपास की गति का वर्णन",
+      "descEn": "Distinguish distance, displacement, speed and velocity using graphs.",
+      "descHi": "आलेखों से दूरी, विस्थापन, चाल और वेग का अंतर समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iesc104.pdf"
+    },
+    {
+      "id": 5,
+      "en": "Exploring Mixtures and their Separation",
+      "hi": "मिश्रण और उनका पृथक्करण",
+      "descEn": "Choose separation methods based on the properties of substances.",
+      "descHi": "पदार्थों के गुणों के आधार पर पृथक्करण की विधियाँ चुनें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iesc105.pdf"
+    },
+    {
+      "id": 6,
+      "en": "How Forces Affect Motion",
+      "hi": "बल गति को कैसे प्रभावित करते हैं",
+      "descEn": "Use inertia and net force to explain changes in motion.",
+      "descHi": "जड़त्व और परिणामी बल से गति में परिवर्तन समझाएँ।",
+      "source": "https://ncert.nic.in/textbook/pdf/iesc106.pdf"
+    },
+    {
+      "id": 7,
+      "en": "Work, Energy, and Simple Machines",
+      "hi": "कार्य, ऊर्जा और सरल मशीनें",
+      "descEn": "Relate force, displacement and energy transfer in everyday machines.",
+      "descHi": "दैनिक जीवन की मशीनों में बल, विस्थापन और ऊर्जा हस्तांतरण का संबंध समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iesc107.pdf"
+    },
+    {
+      "id": 8,
+      "en": "Journey Inside the Atom",
+      "hi": "परमाणु के भीतर की यात्रा",
+      "descEn": "Use subatomic particles to explain atomic number, mass number and charge.",
+      "descHi": "उपपरमाण्विक कणों से परमाणु क्रमांक, द्रव्यमान संख्या और आवेश समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iesc108.pdf"
+    },
+    {
+      "id": 9,
+      "en": "Atomic Foundations of Matter",
+      "hi": "पदार्थ का परमाण्विक आधार",
+      "descEn": "Interpret molecules, chemical formulae and the proportions in compounds.",
+      "descHi": "अणुओं, रासायनिक सूत्रों और यौगिकों में तत्वों के अनुपात को समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iesc109.pdf"
+    },
+    {
+      "id": 10,
+      "en": "Sound Waves: Characteristics and Applications",
+      "hi": "ध्वनि तरंगें — गुण और अनुप्रयोग",
+      "descEn": "Explain propagation, pitch, loudness and reflection of sound.",
+      "descHi": "ध्वनि का संचरण, तारत्व, प्रबलता और परावर्तन समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iesc110.pdf"
+    },
+    {
+      "id": 11,
+      "en": "Reproduction: How Life Continues",
+      "hi": "जनन — जीवन की निरंतरता",
+      "descEn": "Compare ways organisms reproduce and pass traits to offspring.",
+      "descHi": "जीवों की जनन विधियों और संतानों तक लक्षण पहुँचने की तुलना करें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iesc111.pdf"
+    },
+    {
+      "id": 12,
+      "en": "Patterns in Life: Diversity and Classification",
+      "hi": "जीवन में प्रतिरूप — विविधता और वर्गीकरण",
+      "descEn": "Use shared features to classify living things and distinguish groups.",
+      "descHi": "साझा लक्षणों के आधार पर जीवों का वर्गीकरण करें और समूहों में अंतर पहचानें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iesc112.pdf"
+    },
+    {
+      "id": 13,
+      "en": "Earth as a System: Energy, Matter, and Life",
+      "hi": "पृथ्वी एक तंत्र — ऊर्जा, पदार्थ और जीवन",
+      "descEn": "Trace exchanges of energy and matter between living things and their surroundings.",
+      "descHi": "जीवों और उनके परिवेश के बीच ऊर्जा व पदार्थ के आदान-प्रदान को समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iesc113.pdf"
+    }
+  ],
+  "Social Science": [
+    {
+      "id": 1,
+      "en": "Understanding Social Science",
+      "hi": "सामाजिक विज्ञान की समझ",
+      "descEn": "Study the same social question through different disciplines and sources.",
+      "descHi": "एक सामाजिक प्रश्न को अलग-अलग विषयों और स्रोतों से समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest101.pdf"
+    },
+    {
+      "id": 2,
+      "en": "Shaping of the Earth’s Surface",
+      "hi": "पृथ्वी की सतह का निर्माण",
+      "descEn": "Explain how internal and external processes shape landforms.",
+      "descHi": "समझें कि आंतरिक और बाहरी प्रक्रियाएँ स्थलरूप कैसे बनाती हैं।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest102.pdf"
+    },
+    {
+      "id": 3,
+      "en": "Atmosphere and Climate",
+      "hi": "वायुमंडल और जलवायु",
+      "descEn": "Connect atmospheric processes with weather and long-term climate patterns.",
+      "descHi": "वायुमंडलीय प्रक्रियाओं को मौसम और जलवायु के दीर्घकालिक प्रतिरूपों से जोड़ें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest103.pdf"
+    },
+    {
+      "id": 4,
+      "en": "Early Humans and Beginning of Civilisation",
+      "hi": "आरंभिक मानव और सभ्यता की शुरुआत",
+      "descEn": "Use archaeological evidence to trace changes in settlement and livelihoods.",
+      "descHi": "पुरातात्त्विक प्रमाणों से बस्तियों और आजीविका में परिवर्तन समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest104.pdf"
+    },
+    {
+      "id": 5,
+      "en": "State and Society up to 1000 CE",
+      "hi": "1000 ईस्वी तक राज्य और समाज",
+      "descEn": "Compare early political institutions, trade and social life across civilisations.",
+      "descHi": "विभिन्न सभ्यताओं की आरंभिक राजनीतिक संस्थाओं, व्यापार और सामाजिक जीवन की तुलना करें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest105.pdf"
+    },
+    {
+      "id": 6,
+      "en": "Democracy",
+      "hi": "लोकतंत्र",
+      "descEn": "Examine participation, representation and accountability in a democracy.",
+      "descHi": "लोकतंत्र में सहभागिता, प्रतिनिधित्व और जवाबदेही की जाँच करें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest106.pdf"
+    },
+    {
+      "id": 7,
+      "en": "Elections",
+      "hi": "चुनाव",
+      "descEn": "Follow the electoral process and evaluate conditions for fair participation.",
+      "descHi": "चुनावी प्रक्रिया और निष्पक्ष भागीदारी के लिए आवश्यक परिस्थितियाँ समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest107.pdf"
+    },
+    {
+      "id": 8,
+      "en": "Building Blocks in Economics: The Problem of Choice",
+      "hi": "अर्थशास्त्र के आधार — चुनाव की समस्या",
+      "descEn": "Analyse how scarce resources create trade-offs and opportunity costs.",
+      "descHi": "सीमित संसाधनों के कारण होने वाले चुनाव और अवसर लागत का विश्लेषण करें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest108.pdf"
+    },
+    {
+      "id": 9,
+      "en": "The Price Puzzle: What Drives the Market",
+      "hi": "कीमत की पहेली — बाज़ार को क्या चलाता है",
+      "descEn": "Investigate how demand and supply interact to influence prices.",
+      "descHi": "माँग और आपूर्ति के मेल से कीमतों में आने वाले बदलावों की जाँच करें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest109.pdf"
+    },
+    {
+      "id": 10,
+      "en": "Oceans and Life",
+      "hi": "महासागर और जीवन",
+      "descEn": "Connect ocean processes with ecosystems, climate and livelihoods.",
+      "descHi": "महासागरीय प्रक्रियाओं को पारितंत्र, जलवायु और आजीविका से जोड़ें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest201.pdf"
+    },
+    {
+      "id": 11,
+      "en": "Life on Earth",
+      "hi": "पृथ्वी पर जीवन",
+      "descEn": "Explore how environments support different forms of life.",
+      "descHi": "अलग-अलग पर्यावरणों में जीवन के विविध रूपों को समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest202.pdf"
+    },
+    {
+      "id": 12,
+      "en": "Resistance and Resilience (1000–1700 CE)",
+      "hi": "प्रतिरोध और संघर्ष की क्षमता (1000–1700 ईस्वी)",
+      "descEn": "Compare political change, resistance and continuity through historical evidence.",
+      "descHi": "ऐतिहासिक प्रमाणों से राजनीतिक परिवर्तन, प्रतिरोध और निरंतरता की तुलना करें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest203.pdf"
+    },
+    {
+      "id": 13,
+      "en": "Governance and Public Policy",
+      "hi": "शासन और सार्वजनिक नीति",
+      "descEn": "Examine how public problems are identified and policies are implemented.",
+      "descHi": "देखें कि सार्वजनिक समस्याएँ कैसे पहचानी जाती हैं और नीतियाँ कैसे लागू होती हैं।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest204.pdf"
+    },
+    {
+      "id": 14,
+      "en": "Managing Your Personal Finances",
+      "hi": "व्यक्तिगत वित्त का प्रबंधन",
+      "descEn": "Apply budgeting, saving and borrowing concepts to everyday choices.",
+      "descHi": "दैनिक निर्णयों में बजट, बचत और उधार की अवधारणाओं का उपयोग करें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest205.pdf"
+    },
+    {
+      "id": 15,
+      "en": "From Ideas to Startups",
+      "hi": "विचार से स्टार्टअप तक",
+      "descEn": "Trace how entrepreneurs identify needs, test ideas and organise resources.",
+      "descHi": "उद्यमी आवश्यकताएँ कैसे पहचानते हैं, विचार कैसे परखते हैं और संसाधन कैसे जुटाते हैं, यह समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iest206.pdf"
+    }
+  ],
+  "English": [
+    {
+      "id": 1,
+      "en": "How I Taught My Grandmother to Read",
+      "hi": "मैंने अपनी दादी को पढ़ना कैसे सिखाया",
+      "descEn": "Examine how a granddaughter helps an older learner gain independence through Kannada literacy.",
+      "descHi": "कन्नड़ पढ़ना सीखकर अव्वा अपनी छोटी शिक्षिका की मदद से कैसे आत्मनिर्भर बनती हैं, यह समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe101.pdf"
+    },
+    {
+      "id": 2,
+      "en": "Bharat Our Land",
+      "hi": "भारत हमारी धरती",
+      "descEn": "Trace how images of landscape and heritage express love for India.",
+      "descHi": "प्रकृति और विरासत के बिंबों में भारत के प्रति प्रेम को पहचानें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe101.pdf"
+    },
+    {
+      "id": 3,
+      "en": "The Pot Maker",
+      "hi": "कुम्हार",
+      "descEn": "Trace Sentila’s apprenticeship and interpret what the two rows of pots reveal.",
+      "descHi": "सेंतिला की सीखने की यात्रा को समझें और बर्तनों की दो कतारों का अर्थ पहचानें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe102.pdf"
+    },
+    {
+      "id": 4,
+      "en": "Gifts of Grace: Honouring Our Vocations",
+      "hi": "अनुग्रह के उपहार — अपने काम का सम्मान",
+      "descEn": "Connect the poet’s images of work with dignity and purpose.",
+      "descHi": "काम के काव्य-बिंबों को गरिमा और उद्देश्य से जोड़ें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe102.pdf"
+    },
+    {
+      "id": 5,
+      "en": "Winds of Change",
+      "hi": "बदलाव की बयार",
+      "descEn": "Compare regional hand fans and consider how craftspeople adapt to changing technology.",
+      "descHi": "अलग-अलग क्षेत्रों के हाथ के पंखों की तुलना करें और बदलती तकनीक के साथ शिल्पकारों का अनुकूलन समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe103.pdf"
+    },
+    {
+      "id": 6,
+      "en": "Canvas of Soil",
+      "hi": "मिट्टी का कैनवस",
+      "descEn": "Interpret the imagery of earth, colour and creativity.",
+      "descHi": "मिट्टी, रंग और सृजन के बिंबों की व्याख्या करें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe103.pdf"
+    },
+    {
+      "id": 7,
+      "en": "Vitamin-M",
+      "hi": "विटामिन-एम",
+      "descEn": "Use the yellow cap and the birthday gifts to interpret Ravi’s detective adventure.",
+      "descHi": "पीली टोपी और जन्मदिन के उपहारों के सहारे रवि के जासूसी अनुभव को समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe104.pdf"
+    },
+    {
+      "id": 8,
+      "en": "I Cannot Remember My Mother",
+      "hi": "मुझे अपनी माँ याद नहीं आतीं",
+      "descEn": "Examine how sounds, scents and sights evoke the mother’s presence.",
+      "descHi": "ध्वनियों, सुगंध और दृश्यों से माँ की उपस्थिति का अनुभव समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe104.pdf"
+    },
+    {
+      "id": 9,
+      "en": "The World of Limitless Possibilities",
+      "hi": "असीम संभावनाओं की दुनिया",
+      "descEn": "Discuss how Dr Deepa Malik’s interview challenges assumptions about disability and sport.",
+      "descHi": "डॉ. दीपा मलिक के साक्षात्कार से खेल और दिव्यांगता से जुड़ी धारणाओं पर चर्चा करें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe105.pdf"
+    },
+    {
+      "id": 10,
+      "en": "Nine Gold Medals",
+      "hi": "नौ स्वर्ण पदक",
+      "descEn": "Explain how a race changes the meaning of victory for the athletes.",
+      "descHi": "समझें कि एक दौड़ खिलाड़ियों के लिए जीत का अर्थ कैसे बदल देती है।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe105.pdf"
+    },
+    {
+      "id": 11,
+      "en": "Twin Melodies",
+      "hi": "जुड़वाँ धुनें",
+      "descEn": "Compare Shruti’s wish to play fusion music with her father’s earlier choice of violin.",
+      "descHi": "श्रुति की फ़्यूज़न संगीत की इच्छा की तुलना उसके पिता के वायलिन चुनने के अनुभव से करें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe106.pdf"
+    },
+    {
+      "id": 12,
+      "en": "A Friend Found in Music",
+      "hi": "संगीत में मिला मित्र",
+      "descEn": "Interpret the speaker’s relationship with music through poetic language.",
+      "descHi": "काव्यभाषा के माध्यम से वक्ता और संगीत का संबंध समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe106.pdf"
+    },
+    {
+      "id": 13,
+      "en": "Carrier of Words",
+      "hi": "शब्दों का वाहक",
+      "descEn": "Trace Khetaram’s route through the Thar and explain his role in remote communities.",
+      "descHi": "थार में खेताराम की डाक-यात्रा और दूरस्थ बस्तियों में उनकी भूमिका समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe107.pdf"
+    },
+    {
+      "id": 14,
+      "en": "Words",
+      "hi": "शब्द",
+      "descEn": "Explore the power of language through the poem’s images and contrasts.",
+      "descHi": "कविता के बिंबों और विरोधों से भाषा की शक्ति समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe107.pdf"
+    },
+    {
+      "id": 15,
+      "en": "Follow That Dream",
+      "hi": "उस सपने की राह पर चलो",
+      "descEn": "Examine how Ming’s mother balances encouragement, practical effort and changing circumstances.",
+      "descHi": "मिंग की माँ की चिट्ठी में प्रेरणा, प्रयास और बदलती परिस्थितियों का संबंध समझें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe108.pdf"
+    },
+    {
+      "id": 16,
+      "en": "Believe in Yourself",
+      "hi": "खुद पर विश्वास रखो",
+      "descEn": "Identify how the poet encourages confidence and perseverance.",
+      "descHi": "कवि आत्मविश्वास और निरंतर प्रयास की प्रेरणा कैसे देते हैं, यह पहचानें।",
+      "source": "https://ncert.nic.in/textbook/pdf/iebe108.pdf"
+    }
+  ]
+}

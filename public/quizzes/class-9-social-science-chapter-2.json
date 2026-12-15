@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which process is driven mainly by energy inside Earth?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rainwater runoff"
+        },
+        {
+          "id": "B",
+          "text": "River erosion"
+        },
+        {
+          "id": "C",
+          "text": "Sand deposition"
+        },
+        {
+          "id": "D",
+          "text": "Plate movement"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Internal energy drives tectonic processes."
+    },
+    {
+      "id": "2",
+      "question": "What is weathering?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Formation of clouds"
+        },
+        {
+          "id": "B",
+          "text": "Transport of sediment only"
+        },
+        {
+          "id": "C",
+          "text": "Breakdown of rock in place"
+        },
+        {
+          "id": "D",
+          "text": "Ocean tides"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Weathering changes rock at its original location."
+    },
+    {
+      "id": "3",
+      "question": "What is a meander?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A glacier crack"
+        },
+        {
+          "id": "B",
+          "text": "A volcanic opening"
+        },
+        {
+          "id": "C",
+          "text": "A bend in a river"
+        },
+        {
+          "id": "D",
+          "text": "A sea cliff"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "A meander is a winding curve in a river channel."
+    },
+    {
+      "id": "4",
+      "question": "What occurs at a divergent boundary?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plates move apart."
+        },
+        {
+          "id": "B",
+          "text": "Plates move directly together."
+        },
+        {
+          "id": "C",
+          "text": "Plates stop moving."
+        },
+        {
+          "id": "D",
+          "text": "All crust disappears."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Separation allows new crust to form at many ocean ridges."
+    },
+    {
+      "id": "5",
+      "question": "Which process contributes to Himalayan uplift?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wind deposition alone"
+        },
+        {
+          "id": "B",
+          "text": "Collision of continental plates"
+        },
+        {
+          "id": "C",
+          "text": "Tidal erosion"
+        },
+        {
+          "id": "D",
+          "text": "Coral growth"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Continental convergence compresses and thickens crust."
+    },
+    {
+      "id": "6",
+      "question": "Why does a river often deposit sediment near its mouth?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Flow slows and carrying capacity falls."
+        },
+        {
+          "id": "B",
+          "text": "Water becomes solid."
+        },
+        {
+          "id": "C",
+          "text": "Gravity stops acting."
+        },
+        {
+          "id": "D",
+          "text": "The river gains unlimited speed."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "A slower current can carry less sediment and may build a delta."
+    },
+    {
+      "id": "7",
+      "question": "On which bank of a typical meander is erosion stronger?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Equally on both banks at all times"
+        },
+        {
+          "id": "B",
+          "text": "Inner bank"
+        },
+        {
+          "id": "C",
+          "text": "Outer bank"
+        },
+        {
+          "id": "D",
+          "text": "Neither bank"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Faster flow commonly wears away the outside of the bend."
+    },
+    {
+      "id": "8",
+      "question": "Which pair shows external agents shaping relief?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Crustal uplift and folding"
+        },
+        {
+          "id": "B",
+          "text": "Deep mantle heat and magma"
+        },
+        {
+          "id": "C",
+          "text": "Plate collision and faulting"
+        },
+        {
+          "id": "D",
+          "text": "Wind and running water"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Moving air and water transport and deposit surface material."
+    },
+    {
+      "id": "9",
+      "question": "Why are many earthquake zones arranged in narrow belts?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Earthquakes require a river."
+        },
+        {
+          "id": "B",
+          "text": "All faults follow national borders."
+        },
+        {
+          "id": "C",
+          "text": "Only densely populated places shake."
+        },
+        {
+          "id": "D",
+          "text": "Stress concentrates along plate boundaries."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Relative plate motion builds stress that can be released along faults."
+    },
+    {
+      "id": "10",
+      "question": "An uplifted plateau contains a deep valley carved by a river. What sequence best explains both features?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deposition alone followed by freezing"
+        },
+        {
+          "id": "B",
+          "text": "Internal uplift followed by external erosion"
+        },
+        {
+          "id": "C",
+          "text": "Water evaporation followed by tides"
+        },
+        {
+          "id": "D",
+          "text": "Wind abrasion without any uplift"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Tectonic processes raise the region while a river cuts into its surface."
+    }
+  ]
+}

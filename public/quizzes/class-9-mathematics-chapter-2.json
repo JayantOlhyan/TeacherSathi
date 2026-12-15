@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which expression is linear in x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3x − 2"
+        },
+        {
+          "id": "B",
+          "text": "x² + 1"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "x³ − 2"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Its highest power of x is exactly one."
+    },
+    {
+      "id": "2",
+      "question": "What is the coefficient of x in 5 − 7x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "−7"
+        },
+        {
+          "id": "D",
+          "text": "−5"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Write the expression as −7x + 5 to identify the signed coefficient."
+    },
+    {
+      "id": "3",
+      "question": "Find p(3) for p(x) = 2x + 4.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Substitution gives 2 × 3 + 4 = 10."
+    },
+    {
+      "id": "4",
+      "question": "Which number is a zero of 3x − 12?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "−4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "At x = 4 the product 3x equals 12, leaving zero."
+    },
+    {
+      "id": "5",
+      "question": "Simplify (4x − 3) + (2 − x).",
+      "options": [
+        {
+          "id": "A",
+          "text": "5x − 1"
+        },
+        {
+          "id": "B",
+          "text": "3x − 1"
+        },
+        {
+          "id": "C",
+          "text": "3x − 5"
+        },
+        {
+          "id": "D",
+          "text": "5x + 5"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Group 4x − x and −3 + 2."
+    },
+    {
+      "id": "6",
+      "question": "What is (5x − 2) − (3x + 4)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8x − 6"
+        },
+        {
+          "id": "B",
+          "text": "2x + 2"
+        },
+        {
+          "id": "C",
+          "text": "8x + 2"
+        },
+        {
+          "id": "D",
+          "text": "2x − 6"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The minus sign reverses both terms in the second bracket."
+    },
+    {
+      "id": "7",
+      "question": "A hire fee is ₹40 plus ₹8 per hour. What polynomial represents the fee for h hours?",
+      "options": [
+        {
+          "id": "A",
+          "text": "48h"
+        },
+        {
+          "id": "B",
+          "text": "40h + 8"
+        },
+        {
+          "id": "C",
+          "text": "8h + 40"
+        },
+        {
+          "id": "D",
+          "text": "40 − 8h"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "The fixed charge is constant and the hourly charge grows by ₹8 each hour."
+    },
+    {
+      "id": "8",
+      "question": "If p(x) = ax + 5 and p(2) = 11, find a.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "From 2a + 5 = 11, subtract 5 and divide by 2."
+    },
+    {
+      "id": "9",
+      "question": "Which polynomial has zero −2 and takes value 6 at x = 0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6x + 3"
+        },
+        {
+          "id": "B",
+          "text": "−3x + 6"
+        },
+        {
+          "id": "C",
+          "text": "3x + 6"
+        },
+        {
+          "id": "D",
+          "text": "3x − 6"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "The constant must be 6. Setting −2a + 6 equal to zero gives a = 3."
+    },
+    {
+      "id": "10",
+      "question": "For what k is (k − 4)x + 7 a constant polynomial?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "−4"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Only k = 4 cancels the x term, leaving 7."
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Use place value to explain how a small set of symbols can record large numbers.",
+    "revision": [
+      "An additive system combines the values of its symbols.",
+      "In a positional system a digit’s value depends on its place.",
+      "Base b groups b units of one place into one unit of the next.",
+      "A zero can hold an empty place. It also represents a number in its own right."
+    ],
+    "misconception": "The written string 100 represents one hundred only when the base is ten. In base five it represents twenty-five.",
+    "activity": "Hand out 32 counters. Group in fives, then group five bundles into one larger bundle. Label the columns 25, 5 and 1. Compare the digit string with the decimal count.",
+    "example": "Why does 112 in base five represent 32 in decimal?",
+    "steps": [
+      "The places from right to left are 1, 5 and 25.",
+      "One large bundle and one small bundle make 30.",
+      "Add the two single counters to get 32."
+    ],
+    "exit": "Write 26 in base five and explain the middle digit.",
+    "answer": "101 in base five. There is one group of 25, no loose group of five and one single."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "What are the values of the two 5s in 5,052?",
+      "solution": "The first is 5,000. The second is 50.",
+      "rubric": [
+        "The first is 5,000",
+        "The second is 50"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Read XXVII as a decimal number. Show the grouping.",
+      "solution": "XX + V + II. 20 + 5 + 2 = 27.",
+      "rubric": [
+        "XX + V + II",
+        "20 + 5 + 2 = 27"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Write 38 in Roman numerals. Explain the parts.",
+      "solution": "30 is XXX and 8 is VIII. XXXVIII.",
+      "rubric": [
+        "30 is XXX and 8 is VIII",
+        "XXXVIII"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "How many symbols are available as digits in base five? List them.",
+      "solution": "Five. 0, 1, 2, 3, 4.",
+      "rubric": [
+        "Five",
+        "0, 1, 2, 3, 4"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Explain the two zeros in 7,002.",
+      "solution": "No hundreds. No tens.",
+      "rubric": [
+        "No hundreds",
+        "No tens"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Evaluate 101 in base two as a decimal number.",
+      "solution": "1 × 4 + 0 × 2 + 1. 5.",
+      "rubric": [
+        "1 × 4 + 0 × 2 + 1",
+        "5"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "In an additive system a star means 10 and a dot means 1. Value three stars and seven dots.",
+      "solution": "Three stars contribute 30. Seven more make 37.",
+      "rubric": [
+        "Three stars contribute 30",
+        "Seven more make 37"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Is 203 valid in base three? Give a reason.",
+      "solution": "No. The digit 3 is outside 0, 1, 2.",
+      "rubric": [
+        "No",
+        "The digit 3 is outside 0, 1, 2"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "What comes immediately after 111 in base two? Explain.",
+      "solution": "All three ones carry to the next place. 1000 in base two.",
+      "rubric": [
+        "All three ones carry to the next place",
+        "1000 in base two"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Why does a clock use 2 hours for 120 minutes?",
+      "solution": "Each group of 60 minutes makes an hour. 120 ÷ 60 = 2.",
+      "rubric": [
+        "Each group of 60 minutes makes an hour",
+        "120 ÷ 60 = 2"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Write 43 in base five. Show the grouping.",
+      "solution": "One group of 25 leaves 18. Three groups of 5 leave 3. 133 in base five.",
+      "rubric": [
+        "One group of 25 leaves 18",
+        "Three groups of 5 leave 3",
+        "133 in base five"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Compare 21 in base five with 1010 in base two.",
+      "solution": "2 × 5 + 1 = 11. 8 + 2 = 10. The base-five numeral is larger by one.",
+      "rubric": [
+        "2 × 5 + 1 = 11",
+        "8 + 2 = 10",
+        "The base-five numeral is larger by one"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Use Egyptian-style additive symbols for 100, 10 and 1 to describe 243. Count the symbols.",
+      "solution": "Use two hundreds. Use four tens and three ones. Nine symbols in total.",
+      "rubric": [
+        "Use two hundreds",
+        "Use four tens and three ones",
+        "Nine symbols in total"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Why does changing 604 to 64 change the value despite removing only a zero?",
+      "solution": "604 has six hundreds. 64 has six tens. The 6 loses 540 in value.",
+      "rubric": [
+        "604 has six hundreds",
+        "64 has six tens",
+        "The 6 loses 540 in value"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Add 11 and 1 in base two. Verify in decimal.",
+      "solution": "One plus one carries into the twos place. The next carry gives 100 in base two. 3 + 1 = 4 in decimal.",
+      "rubric": [
+        "One plus one carries into the twos place",
+        "The next carry gives 100 in base two",
+        "3 + 1 = 4 in decimal"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A base-60 place system has digits 2, 3, 4 from left to right. Find the decimal value.",
+      "solution": "Two groups of 3,600 give 7,200. Three groups of 60 give 180. Add 4 to get 7,384.",
+      "rubric": [
+        "Two groups of 3,600 give 7,200",
+        "Three groups of 60 give 180",
+        "Add 4 to get 7,384"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "What is the smallest base in which 407 is valid? Find its decimal value in that base.",
+      "solution": "Largest digit is 7. Minimum base is 8. 4 × 64 + 7 = 263.",
+      "rubric": [
+        "Largest digit is 7",
+        "Minimum base is 8",
+        "4 × 64 + 7 = 263"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Use Roman numerals to compare XIV and XVI. Explain the effect of order.",
+      "solution": "IV means 4, so XIV is 14. VI means 6, so XVI is 16. Changing the order changes the value by 2.",
+      "rubric": [
+        "IV means 4, so XIV is 14",
+        "VI means 6, so XVI is 16",
+        "Changing the order changes the value by 2"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A tally keeper records six groups of five and four loose marks. Find the count and describe the next mark’s effect.",
+      "solution": "Six groups count 30. Four loose marks make 34. One more completes a seventh group of five.",
+      "rubric": [
+        "Six groups count 30",
+        "Four loose marks make 34",
+        "One more completes a seventh group of five"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Write the four place values of 1000 in base three from right to left. Explain their pattern.",
+      "solution": "Start with 1 and 3. Continue with 9 and 27. Each place is three times its right neighbour.",
+      "rubric": [
+        "Start with 1 and 3",
+        "Continue with 9 and 27",
+        "Each place is three times its right neighbour"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Represent decimal 29 in base two. Show place choices and verify.",
+      "solution": "Choose 16 and 8, leaving 5. Use 4 and 1 with zero twos. The representation is 11101. 16 + 8 + 4 + 1 = 29.",
+      "rubric": [
+        "Choose 16 and 8, leaving 5",
+        "Use 4 and 1 with zero twos",
+        "The representation is 11101",
+        "16 + 8 + 4 + 1 = 29"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Compare the string 120 in bases three, five and ten. Explain why its value increases.",
+      "solution": "In base three it is 9 + 6 = 15. In base five it is 25 + 10 = 35. In decimal it is 120. The occupied places have larger values as the base increases.",
+      "rubric": [
+        "In base three it is 9 + 6 = 15",
+        "In base five it is 25 + 10 = 35",
+        "In decimal it is 120",
+        "The occupied places have larger values as the base increases"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A scribal system uses a line for ten and a dot for one. Add seven lines and eight dots to two lines and five dots. Regroup and verify.",
+      "solution": "Together there are nine lines. There are thirteen dots. Exchange ten dots to get ten lines and three dots. 78 + 25 = 103.",
+      "rubric": [
+        "Together there are nine lines",
+        "There are thirteen dots",
+        "Exchange ten dots to get ten lines and three dots",
+        "78 + 25 = 103"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Why can a positional system with just two symbols represent numbers beyond 100? Use decimal 128 as an example.",
+      "solution": "Places have values 1, 2, 4 and successive powers of 2. Adding places permits larger powers. 128 = 2⁷. Write one followed by seven zeros in base two.",
+      "rubric": [
+        "Places have values 1, 2, 4 and successive powers of 2",
+        "Adding places permits larger powers",
+        "128 = 2⁷",
+        "Write one followed by seven zeros in base two"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A numeral 23 in an unknown base is decimal 17. Find the base and verify all digits are allowed.",
+      "solution": "Let the base be b. 2b + 3 = 17. 2b = 14 gives b = 7. Both digits are below 7 and 2 × 7 + 3 = 17.",
+      "rubric": [
+        "Let the base be b",
+        "2b + 3 = 17",
+        "2b = 14 gives b = 7",
+        "Both digits are below 7 and 2 × 7 + 3 = 17"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A group of 67 counters is bundled in fours and sixteens. Write the base-four representation, showing any larger bundle needed.",
+      "solution": "Four bundles of sixteen make one 64. Three single counters remain. No loose sixteens or fours remain. 1003 in base four.",
+      "rubric": [
+        "Four bundles of sixteen make one 64",
+        "Three single counters remain",
+        "No loose sixteens or fours remain",
+        "1003 in base four"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A student says 100 in base five is five times 10 in base five. Evaluate the claim and generalise to base b.",
+      "solution": "100 in base five is 25. 10 in base five is 5. The claim holds because 25 ÷ 5 = 5. In base b the ratio is b² ÷ b = b.",
+      "rubric": [
+        "100 in base five is 25",
+        "10 in base five is 5",
+        "The claim holds because 25 ÷ 5 = 5",
+        "In base b the ratio is b² ÷ b = b"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Show two ways to represent 86 using the groups 60 and 10 separately. Compare the remainders and state the place-value rule.",
+      "solution": "One sixty and 26 ones make 86. Eight tens and six ones make 86. The remainders are 26 and 6. Each remainder is smaller than its grouping base.",
+      "rubric": [
+        "One sixty and 26 ones make 86",
+        "Eight tens and six ones make 86",
+        "The remainders are 26 and 6",
+        "Each remainder is smaller than its grouping base"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Using only 0, 1 and 2 once each, form the largest and smallest three-digit base-three numerals. Compare their decimal values.",
+      "solution": "Largest is 210 and smallest is 102 since the leading digit cannot be zero. 210 gives 2 × 9 + 3 = 21. 102 gives 9 + 2 = 11. The difference is 10 in decimal.",
+      "rubric": [
+        "Largest is 210 and smallest is 102 since the leading digit cannot be zero",
+        "210 gives 2 × 9 + 3 = 21",
+        "102 gives 9 + 2 = 11",
+        "The difference is 10 in decimal"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Compare how the Hindu-Arabic and Roman systems record 202. Explain why shifting the digit 2 matters in one system.",
+      "solution": "Hindu-Arabic notation is 202. The digits 2 mean two hundreds and two ones, with zero tens. Roman notation is CCII. Here the two C symbols each mean 100 and the I symbols each mean 1.",
+      "rubric": [
+        "Hindu-Arabic notation is 202",
+        "The digits 2 mean two hundreds and two ones, with zero tens",
+        "Roman notation is CCII",
+        "Here the two C symbols each mean 100 and the I symbols each mean 1"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 8",
+    "part": 1,
+    "edition": "January 2026 reprint",
+    "chapter": 3,
+    "title": "A Story of Numbers",
+    "pages": "48–81",
+    "url": "https://ncert.nic.in/textbook/pdf/hegp103.pdf"
+  }
+}

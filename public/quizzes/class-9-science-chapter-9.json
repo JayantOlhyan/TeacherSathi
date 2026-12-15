@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What does the subscript 2 in O₂ indicate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two oxygen ions"
+        },
+        {
+          "id": "B",
+          "text": "Two neutrons"
+        },
+        {
+          "id": "C",
+          "text": "Two oxygen atoms in a molecule"
+        },
+        {
+          "id": "D",
+          "text": "Two different elements"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "A subscript gives the number of atoms of that element in the formula."
+    },
+    {
+      "id": "2",
+      "question": "Which formula represents a compound?",
+      "options": [
+        {
+          "id": "A",
+          "text": "O₂"
+        },
+        {
+          "id": "B",
+          "text": "CO₂"
+        },
+        {
+          "id": "C",
+          "text": "N₂"
+        },
+        {
+          "id": "D",
+          "text": "H₂"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Carbon dioxide contains two chemically combined elements."
+    },
+    {
+      "id": "3",
+      "question": "What is the usual valency of hydrogen in water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Each hydrogen forms one bond with oxygen."
+    },
+    {
+      "id": "4",
+      "question": "How many atoms are represented by one molecule of NH₃?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "One nitrogen and three hydrogen atoms give four."
+    },
+    {
+      "id": "5",
+      "question": "Which formula balances Mg²⁺ and Cl⁻ ions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mg₂Cl₃"
+        },
+        {
+          "id": "B",
+          "text": "Mg₂Cl"
+        },
+        {
+          "id": "C",
+          "text": "MgCl"
+        },
+        {
+          "id": "D",
+          "text": "MgCl₂"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Two chloride ions balance one magnesium ion."
+    },
+    {
+      "id": "6",
+      "question": "Which formula represents aluminium oxide formed from Al³⁺ and O²⁻?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AlO"
+        },
+        {
+          "id": "B",
+          "text": "Al₃O₂"
+        },
+        {
+          "id": "C",
+          "text": "Al₂O₃"
+        },
+        {
+          "id": "D",
+          "text": "AlO₃"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Two aluminium ions provide +6 and three oxide ions provide −6."
+    },
+    {
+      "id": "7",
+      "question": "Using H = 1 u and O = 16 u, find the molecular mass of water.",
+      "options": [
+        {
+          "id": "A",
+          "text": "17 u"
+        },
+        {
+          "id": "B",
+          "text": "18 u"
+        },
+        {
+          "id": "C",
+          "text": "34 u"
+        },
+        {
+          "id": "D",
+          "text": "16 u"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Two hydrogens contribute 2 u and oxygen contributes 16 u."
+    },
+    {
+      "id": "8",
+      "question": "In a sealed container 6 g of A reacts completely with 4 g of B to form only C. Find the mass of C.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 g"
+        },
+        {
+          "id": "B",
+          "text": "2 g"
+        },
+        {
+          "id": "C",
+          "text": "24 g"
+        },
+        {
+          "id": "D",
+          "text": "6 g"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Conservation of mass requires the product to equal the combined reactant mass."
+    },
+    {
+      "id": "9",
+      "question": "How many oxygen atoms are represented by 3Ca(NO₃)₂?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Each formula unit has two nitrate groups with three oxygens each. Multiply six by three."
+    },
+    {
+      "id": "10",
+      "question": "Pure water has hydrogen and oxygen in a mass ratio of 1 to 8. How much oxygen is in 45 g of water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "40 g"
+        },
+        {
+          "id": "B",
+          "text": "5 g"
+        },
+        {
+          "id": "C",
+          "text": "36 g"
+        },
+        {
+          "id": "D",
+          "text": "8 g"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Oxygen accounts for eight of nine equal mass parts, each weighing 5 g."
+    }
+  ]
+}

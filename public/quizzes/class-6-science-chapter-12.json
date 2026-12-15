@@ -1,8 +1,15 @@
 {
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Beyond Earth",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu112.pdf",
+    "pages": "231–254"
+  },
   "questions": [
     {
       "id": "1",
-      "question": "What is the massive, glowing ball of hot gas located at the exact center of our solar system?",
+      "question": "Which star lies at the centre of our solar system?",
       "options": [
         {
           "id": "A",
@@ -23,7 +30,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The Sun is the star around which Earth and the other planets orbit."
     },
     {
       "id": "2",
@@ -48,7 +55,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Four rocky inner planets and four outer giant planets make eight. Pluto is classified as a dwarf planet."
     },
     {
       "id": "3",
@@ -73,7 +80,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Starting from the Sun, Mercury comes first, Venus second and Earth third."
     },
     {
       "id": "4",
@@ -98,7 +105,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The Moon formed naturally and travels around Earth. Weather satellites are built by people."
     },
     {
       "id": "5",
@@ -123,11 +130,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "D",
-      "explanation": "The correct answer is D."
+      "explanation": "The Sun is our nearest example of a star. Planets shine mainly by reflecting light."
     },
     {
       "id": "6",
-      "question": "Distinct, recognizable geometric patterns of stars visible in the night sky are scientifically known as:",
+      "question": "What are the named regions of the sky associated with patterns such as Orion called?",
       "options": [
         {
           "id": "A",
@@ -148,7 +155,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Astronomers divide the sky into named regions associated with familiar star patterns."
     },
     {
       "id": "7",
@@ -173,7 +180,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Iron-rich dust on Mars contains rust-like material that gives the planet a reddish appearance."
     },
     {
       "id": "8",
@@ -198,7 +205,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Other giant planets have rings too, but the broad bright rings of Saturn are especially striking."
     },
     {
       "id": "9",
@@ -223,7 +230,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The Sun is one of the many stars in the Milky Way. Our planets travel with it through the galaxy."
     },
     {
       "id": "10",
@@ -248,11 +255,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Venus reflects sunlight well and can be seen as a bright point around sunrise or sunset."
     },
     {
       "id": "11",
-      "question": "Why is it impossible to see the billions of distant stars during the daytime?",
+      "question": "Why are most stars other than the Sun hard to see during the day?",
       "options": [
         {
           "id": "A",
@@ -273,11 +280,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Air scatters sunlight across the sky. Most other stars are too faint to stand out against this bright background."
     },
     {
       "id": "12",
-      "question": "The North Star (Polaris) is historically incredibly important for human navigation because:",
+      "question": "Why is Polaris useful for finding directions in the Northern Hemisphere?",
       "options": [
         {
           "id": "A",
@@ -289,7 +296,7 @@
         },
         {
           "id": "C",
-          "text": "It remains almost perfectly stationary in the night sky, always pointing directly towards true North."
+          "text": "It appears nearly fixed above the northern horizon."
         },
         {
           "id": "D",
@@ -298,7 +305,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Polaris lies close to the direction of the northern end of Earth’s axis. Other stars appear to turn around it."
     },
     {
       "id": "13",
@@ -323,7 +330,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The Big Dipper is a group of seven bright stars within the larger constellation Ursa Major."
     },
     {
       "id": "14",
@@ -348,7 +355,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "People put these objects into orbit to relay signals, observe Earth or study space."
     },
     {
       "id": "15",
@@ -373,11 +380,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The main asteroid belt contains many rocky objects orbiting the Sun beyond Mars."
     },
     {
       "id": "16",
-      "question": "Why is the Hanle observatory in Ladakh considered one of the absolute best places in India for deep-space astronomical observation?",
+      "question": "Why is Hanle in Ladakh well suited to astronomy?",
       "options": [
         {
           "id": "A",
@@ -385,7 +392,7 @@
         },
         {
           "id": "B",
-          "text": "Due to its extreme high altitude, incredibly clear skies, dry climate, and almost zero artificial light pollution."
+          "text": "It is high, dry and far from bright city lights."
         },
         {
           "id": "C",
@@ -398,7 +405,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Dry air, high altitude and little artificial light help astronomers detect faint objects."
     },
     {
       "id": "17",
@@ -423,7 +430,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Sunlight normally illuminates half the Moon. As it orbits Earth, we see different fractions of that bright half."
     },
     {
       "id": "18",
@@ -448,7 +455,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Jupiter is wider than any other planet in our solar system. Its Great Red Spot is a huge storm."
     },
     {
       "id": "19",
@@ -473,7 +480,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Near the Sun, frozen material turns to gas and carries dust away from the nucleus, sometimes forming a visible tail."
     },
     {
       "id": "20",
@@ -498,7 +505,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Light spilling upwards scatters through the atmosphere and hides faint stars behind a bright glow."
     },
     {
       "id": "21",
@@ -523,11 +530,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "As Earth turns eastward, our view shifts, making many stars appear to cross the sky westward."
     },
     {
       "id": "22",
-      "question": "If you are hopelessly lost at night in the Northern Hemisphere, how exactly can the Ursa Major constellation save you?",
+      "question": "How can the Big Dipper help locate north?",
       "options": [
         {
           "id": "A",
@@ -535,7 +542,7 @@
         },
         {
           "id": "B",
-          "text": "An imaginary straight line drawn upwards through the two outer \"pointer stars\" of the Big Dipper's bowl points directly to Polaris (the North Star), indicating true North."
+          "text": "Extend a line through the two outer stars of its bowl from the base past the rim towards Polaris."
         },
         {
           "id": "C",
@@ -548,11 +555,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The line from the outer bottom star of the bowl through the outer rim star leads towards the Pole Star."
     },
     {
       "id": "23",
-      "question": "What is the fundamental, physical difference in composition between the inner (terrestrial) planets and the outer (giant) planets in our solar system?",
+      "question": "How do the four inner planets differ from the four outer planets?",
       "options": [
         {
           "id": "A",
@@ -560,7 +567,7 @@
         },
         {
           "id": "B",
-          "text": "Inner planets (Mercury, Venus, Earth, Mars) are relatively small, rocky, and solid; outer planets (Jupiter, Saturn, Uranus, Neptune) are massive gas or ice giants with no solid surface."
+          "text": "The inner planets are smaller and rocky. The outer ones are gas or ice giants."
         },
         {
           "id": "C",
@@ -573,11 +580,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The first four planets have rocky surfaces. Jupiter and Saturn are gas giants, while Uranus and Neptune are ice giants."
     },
     {
       "id": "24",
-      "question": "Regardless of the direction a comet is traveling through space, why does the glowing tail of a comet ALWAYS point directly away from the Sun?",
+      "question": "Why does a comet’s tail generally extend away from the Sun?",
       "options": [
         {
           "id": "A",
@@ -585,7 +592,7 @@
         },
         {
           "id": "B",
-          "text": "Because the intense solar wind and radiation pressure emitted by the Sun physically blow the evaporating gas and dust away from it."
+          "text": "Sunlight pushes dust and the solar wind sweeps charged particles away."
         },
         {
           "id": "C",
@@ -598,11 +605,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A comet moving away from the Sun can have a tail ahead of it. Its dust tail can also curve."
     },
     {
       "id": "25",
-      "question": "Meteors are commonly and romantically called \"shooting stars.\" Scientifically, what exactly is a meteor?",
+      "question": "What is the streak called a shooting star?",
       "options": [
         {
           "id": "A",
@@ -610,7 +617,7 @@
         },
         {
           "id": "B",
-          "text": "A small piece of space rock or debris that burns up brightly due to intense atmospheric friction as it enters Earth's atmosphere at high speed."
+          "text": "A flash of light from a small object entering the atmosphere at high speed."
         },
         {
           "id": "C",
@@ -623,11 +630,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The incoming object is a meteoroid. The visible streak it produces as it heats the air and sheds material is a meteor."
     },
     {
       "id": "26",
-      "question": "Why is the number of visible meteor impact craters on the Moon's surface vastly larger than the number found on Earth's surface, despite being in the same region of space?",
+      "question": "Why are so many impact craters visible on the Moon compared with Earth?",
       "options": [
         {
           "id": "A",
@@ -635,7 +642,7 @@
         },
         {
           "id": "B",
-          "text": "The Earth possesses a thick atmosphere that burns up most small meteors before they hit the ground, whereas the Moon has virtually no atmosphere to protect it."
+          "text": "The Moon has almost no atmosphere and very little erosion by wind or water."
         },
         {
           "id": "C",
@@ -648,7 +655,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Earth’s atmosphere intercepts many small objects. Wind and water also wear away old craters here."
     },
     {
       "id": "27",
@@ -673,15 +680,15 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The Moon pulls more strongly on the nearer side of Earth than on the farther side. This difference helps produce tides."
     },
     {
       "id": "28",
-      "question": "How does finding the famous Orion constellation in the winter sky help a stargazer easily locate the star Sirius?",
+      "question": "How can Orion help an observer find Sirius?",
       "options": [
         {
           "id": "A",
-          "text": "Orion's belt is made of three distinct stars; following an imaginary straight line drawn downwards through this belt points directly to Sirius, the brightest star in the night sky."
+          "text": "Extend the line of the three belt stars towards the brightest star in the night sky."
         },
         {
           "id": "B",
@@ -698,11 +705,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "An imaginary line along Orion’s three belt stars leads towards bright Sirius in one direction."
     },
     {
       "id": "29",
-      "question": "Venus is often colloquially called the \"morning star\" or \"evening star,\" even though it is a planet. Since it doesn't produce its own light, what makes it shine so intensely brightly?",
+      "question": "Why is Venus bright although it is a planet?",
       "options": [
         {
           "id": "A",
@@ -710,7 +717,7 @@
         },
         {
           "id": "B",
-          "text": "It is completely covered in a highly dense layer of thick clouds (containing sulfuric acid) that act like a mirror, highly reflecting the Sun's light back into space."
+          "text": "Its thick clouds reflect a large fraction of the sunlight that reaches them."
         },
         {
           "id": "C",
@@ -723,11 +730,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Venus appears bright because its clouds reflect much sunlight and the planet can come relatively close to Earth."
     },
     {
       "id": "30",
-      "question": "Which comprehensive statement accurately and fully describes Earth's physical place in the universe?",
+      "question": "Which statement correctly places Earth in the universe?",
       "options": [
         {
           "id": "A",
@@ -739,7 +746,7 @@
         },
         {
           "id": "C",
-          "text": "Earth is the third planet from the Sun, located in the Orion Arm of the Milky Way galaxy, which is just one of billions of galaxies comprising the vast universe."
+          "text": "Earth is the third planet from the Sun in the Milky Way galaxy."
         },
         {
           "id": "D",
@@ -748,7 +755,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Earth orbits the Sun. The Sun belongs to the Milky Way, one of many galaxies in the universe."
     }
   ]
 }

@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Exploration",
+    "edition": "NCERT First Edition, April 2026",
+    "title": "Exploration: Entering the World of Secondary Science",
+    "url": "https://ncert.nic.in/textbook/pdf/iesc101.pdf",
+    "pages": "1–7"
+  },
+  "lesson": {
+    "objective": "Choose and critique a scientific model by matching its assumptions and predictions to evidence.",
+    "revision": [
+      "Models simplify a system to address a particular question.",
+      "Measurements connect observations to mathematics and require meaningful units.",
+      "Predictions must be compared with evidence within stated conditions.",
+      "When results disagree, question measurements, assumptions and explanations."
+    ],
+    "misconception": "An accurate prediction for one situation does not validate every use of a model.",
+    "activity": "Represent a bus as a point moving along a number line. Use this to estimate travel time and then ask whether the bus fits a parking space. Redraw the model with the missing dimension.",
+    "example": "A point model predicts a bus reaches a bridge at noon. Can it tell when the whole bus clears the bridge?",
+    "steps": [
+      "A point has no length.",
+      "The rear must travel after the front leaves.",
+      "Include bus length and speed to calculate the extra time."
+    ],
+    "exit": "Why could a model of falling objects ignore air resistance for one object but fail for a feather?",
+    "answer": "For a feather, air resistance can be large compared with its weight, making the simplification unsuitable."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "What is a scientific model?",
+      "solution": "It is a simplified representation. It focuses on features relevant to a question.",
+      "rubric": [
+        "It is a simplified representation.",
+        "It focuses on features relevant to a question."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Why include a measurement unit?",
+      "solution": "It identifies the scale used. It allows numerical comparisons.",
+      "rubric": [
+        "It identifies the scale used.",
+        "It allows numerical comparisons."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Give a model and a feature it omits.",
+      "solution": "A globe represents Earth. It may omit small local landforms.",
+      "rubric": [
+        "A globe represents Earth.",
+        "It may omit small local landforms."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "What distinguishes observation from prediction?",
+      "solution": "Observation records evidence. Prediction anticipates a result.",
+      "rubric": [
+        "Observation records evidence.",
+        "Prediction anticipates a result."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Why can a point represent a train on a long route?",
+      "solution": "Only its position may matter. Train length may be negligible relative to journey length.",
+      "rubric": [
+        "Only its position may matter.",
+        "Train length may be negligible relative to journey length."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Give two forms of scientific models.",
+      "solution": "A labelled diagram is one form. A mathematical equation is another.",
+      "rubric": [
+        "A labelled diagram is one form.",
+        "A mathematical equation is another."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "What does a graph show beyond individual readings?",
+      "solution": "It reveals trends. It can reveal unusual values.",
+      "rubric": [
+        "It reveals trends.",
+        "It can reveal unusual values."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Name two reasons a prediction may fail.",
+      "solution": "A key assumption may be false. A measurement may be inaccurate.",
+      "rubric": [
+        "A key assumption may be false.",
+        "A measurement may be inaccurate."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "What is a model assumption? Give an example.",
+      "solution": "It is a condition taken as true for analysis. A journey may be modelled at constant speed.",
+      "rubric": [
+        "It is a condition taken as true for analysis.",
+        "A journey may be modelled at constant speed."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Why are diagrams of cells often enlarged?",
+      "solution": "Cells are tiny. Enlargement makes structures distinguishable.",
+      "rubric": [
+        "Cells are tiny.",
+        "Enlargement makes structures distinguishable."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "How would you check a prediction of 10 m in 5 seconds?",
+      "solution": "Mark a starting position. Measure displacement after five seconds. Compare it with 10 m.",
+      "rubric": [
+        "Mark a starting position.",
+        "Measure displacement after five seconds.",
+        "Compare it with 10 m."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Why use two models for the same object?",
+      "solution": "Different questions need different features. A point can represent location. A scale outline can represent dimensions.",
+      "rubric": [
+        "Different questions need different features.",
+        "A point can represent location.",
+        "A scale outline can represent dimensions."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A graph rises by 6 m every 2 s. Find its constant slope and interpret.",
+      "solution": "Divide position change by elapsed time. The slope is 3 m/s. Position increases by 3 m each second.",
+      "rubric": [
+        "Divide position change by elapsed time.",
+        "The slope is 3 m/s.",
+        "Position increases by 3 m each second."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "How can a particle drawing help explain compression?",
+      "solution": "Dots represent particles. Gaps represent separation. Reducing gaps models compression.",
+      "rubric": [
+        "Dots represent particles.",
+        "Gaps represent separation.",
+        "Reducing gaps models compression."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A model heart acts as a pump. State one use and two limits.",
+      "solution": "It illustrates circulation. It may omit cellular structure. It may omit regulation of heartbeat.",
+      "rubric": [
+        "It illustrates circulation.",
+        "It may omit cellular structure.",
+        "It may omit regulation of heartbeat."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Why repeat an observation with another instrument?",
+      "solution": "A single instrument may be biased. Independent readings allow comparison. Disagreement suggests calibration checks.",
+      "rubric": [
+        "A single instrument may be biased.",
+        "Independent readings allow comparison.",
+        "Disagreement suggests calibration checks."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Distinguish evidence, inference and prediction in shadow tracking.",
+      "solution": "A recorded length is evidence. The Sun’s changing apparent height explains variation. A later length can be predicted.",
+      "rubric": [
+        "A recorded length is evidence.",
+        "The Sun’s changing apparent height explains variation.",
+        "A later length can be predicted."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A predicted time is 15 s and the observation is 18 s. Interpret.",
+      "solution": "The observation exceeds prediction by 3 s. The difference is 20 percent of the predicted time. Other trials are needed to assess consistency.",
+      "rubric": [
+        "The observation exceeds prediction by 3 s.",
+        "The difference is 20 percent of the predicted time.",
+        "Other trials are needed to assess consistency."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "How can an ideal sphere model of Earth help and mislead?",
+      "solution": "It helps represent rotation. It simplifies calculations. It omits local relief and slight flattening.",
+      "rubric": [
+        "It helps represent rotation.",
+        "It simplifies calculations.",
+        "It omits local relief and slight flattening."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Why should another team know the method used?",
+      "solution": "They can repeat it. They can identify assumptions. They can compare results under similar conditions.",
+      "rubric": [
+        "They can repeat it.",
+        "They can identify assumptions.",
+        "They can compare results under similar conditions."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A 10 m bus moving at 5 m/s crosses a 40 m bridge. Compare point and full-length models from first entry until complete exit.",
+      "solution": "A point travels 40 m in 8 s. The front must advance an extra 10 m for full clearance. The actual distance needed is 50 m. The full-length model gives 10 s.",
+      "rubric": [
+        "A point travels 40 m in 8 s.",
+        "The front must advance an extra 10 m for full clearance.",
+        "The actual distance needed is 50 m.",
+        "The full-length model gives 10 s."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A linear model predicts distances of 2, 4, 6 and 8 m. Actual readings are 2, 4, 6 and 5 m. Evaluate.",
+      "solution": "The first three predictions match. The fourth differs by 3 m. Check for a recording error or changed motion. Repeat before extending the model further.",
+      "rubric": [
+        "The first three predictions match.",
+        "The fourth differs by 3 m.",
+        "Check for a recording error or changed motion.",
+        "Repeat before extending the model further."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Design a test of a claim that distance scales with time for a cart.",
+      "solution": "Mark positions at equal time intervals. Use one straight path. Compare successive displacements. Equal displacements support constant velocity within measurement limits.",
+      "rubric": [
+        "Mark positions at equal time intervals.",
+        "Use one straight path.",
+        "Compare successive displacements.",
+        "Equal displacements support constant velocity within measurement limits."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Why might a no-air-resistance model suit a compact ball better than a flat sheet?",
+      "solution": "Both experience gravity. The sheet presents a large area relative to weight. Air resistance affects its motion more strongly. The omitted force makes the model less reliable for the sheet.",
+      "rubric": [
+        "Both experience gravity.",
+        "The sheet presents a large area relative to weight.",
+        "Air resistance affects its motion more strongly.",
+        "The omitted force makes the model less reliable for the sheet."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A map uses 1 cm for 2 km. A school route measures 6.5 cm. Estimate travel time at 13 km/h and identify a limit.",
+      "solution": "Multiply 6.5 by 2. The route represents 13 km. Predicted time is one hour. Stops or changes in speed can alter it.",
+      "rubric": [
+        "Multiply 6.5 by 2.",
+        "The route represents 13 km.",
+        "Predicted time is one hour.",
+        "Stops or changes in speed can alter it."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "How would you evaluate a claim that one leaf drawing represents all leaves?",
+      "solution": "Identify features shared by many leaves. Compare samples with varied shapes. Record exceptions such as different vein patterns. Limit the model to the features actually shared.",
+      "rubric": [
+        "Identify features shared by many leaves.",
+        "Compare samples with varied shapes.",
+        "Record exceptions such as different vein patterns.",
+        "Limit the model to the features actually shared."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Two groups measure 2.5 m and 250 cm. Do they disagree? Discuss precision.",
+      "solution": "One metre equals 100 cm. 2.5 m equals 250 cm. The reported lengths agree numerically. Instrument resolution is needed to compare precision.",
+      "rubric": [
+        "One metre equals 100 cm.",
+        "2.5 m equals 250 cm.",
+        "The reported lengths agree numerically.",
+        "Instrument resolution is needed to compare precision."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "How can evidence from a graph suggest a model revision?",
+      "solution": "Plot observations with units. Add predicted values. Look for systematic differences rather than isolated noise. Revise assumptions and test with new readings.",
+      "rubric": [
+        "Plot observations with units.",
+        "Add predicted values.",
+        "Look for systematic differences rather than isolated noise.",
+        "Revise assumptions and test with new readings."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A model represents all gases by identical dots. Assess its value for air.",
+      "solution": "It can show particle spacing. It can show motion. It hides different molecular identities. Use different symbols when composition matters.",
+      "rubric": [
+        "It can show particle spacing.",
+        "It can show motion.",
+        "It hides different molecular identities.",
+        "Use different symbols when composition matters."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Plan a report distinguishing measurements from interpretation.",
+      "solution": "State the question and conditions. List measured values with units. Show calculations and assumptions separately. Explain which conclusions the data support and where uncertainty remains.",
+      "rubric": [
+        "State the question and conditions.",
+        "List measured values with units.",
+        "Show calculations and assumptions separately.",
+        "Explain which conclusions the data support and where uncertainty remains."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which equation is linear in x and y?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2x + y = 7"
+        },
+        {
+          "id": "B",
+          "text": "xy = 7"
+        },
+        {
+          "id": "C",
+          "text": "x² + y = 7"
+        },
+        {
+          "id": "D",
+          "text": "x + y² = 7"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Both variables appear only to the first power without a product of variables."
+    },
+    {
+      "id": "2",
+      "question": "Which pair satisfies x + y = 9?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(4, 6)"
+        },
+        {
+          "id": "B",
+          "text": "(4, 5)"
+        },
+        {
+          "id": "C",
+          "text": "(9, 1)"
+        },
+        {
+          "id": "D",
+          "text": "(2, 6)"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "The two coordinates must add to 9."
+    },
+    {
+      "id": "3",
+      "question": "What is the slope of y = 3x − 2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "−2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "−3"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "The coefficient of x in slope-intercept form gives the slope."
+    },
+    {
+      "id": "4",
+      "question": "Find the y-intercept of 2x + 3y = 12.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Set x to zero and divide 12 by 3."
+    },
+    {
+      "id": "5",
+      "question": "What is the graph of x = −3?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A circle"
+        },
+        {
+          "id": "B",
+          "text": "A horizontal line"
+        },
+        {
+          "id": "C",
+          "text": "A single point"
+        },
+        {
+          "id": "D",
+          "text": "A vertical line"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Every point has the same x-coordinate and y can vary freely."
+    },
+    {
+      "id": "6",
+      "question": "A line passes through (1, 3) and (4, 9). Find its slope.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The rise is 6 and the run is 3."
+    },
+    {
+      "id": "7",
+      "question": "Which line is parallel to y = 5x + 2 and distinct from it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "y = −5x + 2"
+        },
+        {
+          "id": "B",
+          "text": "y = 2x + 5"
+        },
+        {
+          "id": "C",
+          "text": "y = 5x − 4"
+        },
+        {
+          "id": "D",
+          "text": "y = x + 2"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "The slope must stay 5 while the intercept changes."
+    },
+    {
+      "id": "8",
+      "question": "How many real ordered pairs satisfy 3x − y = 5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Infinitely many"
+        },
+        {
+          "id": "B",
+          "text": "One"
+        },
+        {
+          "id": "C",
+          "text": "Two"
+        },
+        {
+          "id": "D",
+          "text": "None"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "For any real x, taking y = 3x − 5 gives a solution."
+    },
+    {
+      "id": "9",
+      "question": "A line crosses the axes at (6, 0) and (0, 3). Which equation describes it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2x + y = 6"
+        },
+        {
+          "id": "B",
+          "text": "x + 2y = 6"
+        },
+        {
+          "id": "C",
+          "text": "x + y = 6"
+        },
+        {
+          "id": "D",
+          "text": "x − 2y = 6"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Both intercepts satisfy x + 2y = 6, determining the line."
+    },
+    {
+      "id": "10",
+      "question": "A line of slope −2 passes through (3, −1). Find its equation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "y = 2x − 7"
+        },
+        {
+          "id": "B",
+          "text": "y = −2x − 7"
+        },
+        {
+          "id": "C",
+          "text": "y = −2x + 5"
+        },
+        {
+          "id": "D",
+          "text": "y = −2x + 3"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Substitution in y = −2x + b gives −1 = −6 + b, so b = 5."
+    }
+  ]
+}

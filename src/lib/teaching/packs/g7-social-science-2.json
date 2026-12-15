@@ -1,0 +1,359 @@
+{
+  "source": {
+    "title": "Understanding the Weather",
+    "book": "gees1",
+    "chapter": 2,
+    "url": "https://ncert.nic.in/textbook/pdf/gees102.pdf"
+  },
+  "lesson": {
+    "objective": "Use examples to distinguish “air temperature” from “rainfall” and explain “atmospheric pressure”.",
+    "revision": [
+      "Air temperature. A measure of how hot or cold the air is.",
+      "Rainfall. Depth of rain collected over a period.",
+      "Humidity. Water vapour present in air.",
+      "Wind direction. The direction from which wind blows."
+    ],
+    "misconception": "Do not label this case “rainfall”. A thermometer rises from 18°C to 26°C. The stronger match is “air temperature”. The measured increase is 8°C.",
+    "activity": "Give partners two cases without labels. Wet cloth dries slowly in humid air under otherwise similar conditions. A vane indicates a northerly wind. One pupil chooses between “humidity” and “wind direction” for each. The other explains the decisive clue. Now swap cases and invent a new example.",
+    "example": "A thermometer rises from 18°C to 26°C. Which idea does this illustrate, and what can we learn from it?",
+    "steps": [
+      "air temperature.",
+      "A measure of how hot or cold the air is.",
+      "The measured increase is 8°C."
+    ],
+    "exit": "A weather station records falling barometer readings. Name the idea and explain its significance.",
+    "answer": "atmospheric pressure. Pressure is declining, but a single reading cannot establish a forecast."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "What does “air temperature” mean in this chapter? Give an example.",
+      "solution": "A measure of how hot or cold the air is. A thermometer rises from 18°C to 26°C.",
+      "rubric": [
+        "A measure of how hot or cold the air is.",
+        "A thermometer rises from 18°C to 26°C."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Wet cloth dries slowly in humid air under otherwise similar conditions. Identify the relevant idea and explain what follows from this example.",
+      "solution": "humidity. The air can accept less additional vapour before saturation.",
+      "rubric": [
+        "humidity.",
+        "The air can accept less additional vapour before saturation."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "What does “atmospheric pressure” mean in this chapter? Give an example.",
+      "solution": "Force exerted by air per unit area. A weather station records falling barometer readings.",
+      "rubric": [
+        "Force exerted by air per unit area.",
+        "A weather station records falling barometer readings."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "What does “rainfall” mean in this chapter? Give an example.",
+      "solution": "Depth of rain collected over a period. A gauge records 8 mm on Monday and 12 mm on Tuesday.",
+      "rubric": [
+        "Depth of rain collected over a period.",
+        "A gauge records 8 mm on Monday and 12 mm on Tuesday."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "A vane indicates a northerly wind. Identify the relevant idea and explain what follows from this example.",
+      "solution": "wind direction. Air is moving from north towards south.",
+      "rubric": [
+        "wind direction.",
+        "Air is moving from north towards south."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "A thermometer rises from 18°C to 26°C. Identify the relevant idea and explain what follows from this example.",
+      "solution": "air temperature. The measured increase is 8°C.",
+      "rubric": [
+        "air temperature.",
+        "The measured increase is 8°C."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "What does “humidity” mean in this chapter? Give an example.",
+      "solution": "Water vapour present in air. Wet cloth dries slowly in humid air under otherwise similar conditions.",
+      "rubric": [
+        "Water vapour present in air.",
+        "Wet cloth dries slowly in humid air under otherwise similar conditions."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "A weather station records falling barometer readings. Identify the relevant idea and explain what follows from this example.",
+      "solution": "atmospheric pressure. Pressure is declining, but a single reading cannot establish a forecast.",
+      "rubric": [
+        "atmospheric pressure.",
+        "Pressure is declining, but a single reading cannot establish a forecast."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "A gauge records 8 mm on Monday and 12 mm on Tuesday. Identify the relevant idea and explain what follows from this example.",
+      "solution": "rainfall. The two-day total is 20 mm.",
+      "rubric": [
+        "rainfall.",
+        "The two-day total is 20 mm."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "What does “wind direction” mean in this chapter? Give an example.",
+      "solution": "The direction from which wind blows. A vane indicates a northerly wind.",
+      "rubric": [
+        "The direction from which wind blows.",
+        "A vane indicates a northerly wind."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Use an example to explain “rainfall”. Give its meaning, your example and one implication.",
+      "solution": "Depth of rain collected over a period. A gauge records 8 mm on Monday and 12 mm on Tuesday. The two-day total is 20 mm.",
+      "rubric": [
+        "Depth of rain collected over a period.",
+        "A gauge records 8 mm on Monday and 12 mm on Tuesday.",
+        "The two-day total is 20 mm."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Use an example to explain “wind direction”. Give its meaning, your example and one implication.",
+      "solution": "The direction from which wind blows. A vane indicates a northerly wind. Air is moving from north towards south.",
+      "rubric": [
+        "The direction from which wind blows.",
+        "A vane indicates a northerly wind.",
+        "Air is moving from north towards south."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A student writes “Pressure is declining, but a single reading cannot establish a forecast.” Give the concept, explain it and supply a concrete case supporting this conclusion.",
+      "solution": "atmospheric pressure. Force exerted by air per unit area. A weather station records falling barometer readings.",
+      "rubric": [
+        "atmospheric pressure.",
+        "Force exerted by air per unit area.",
+        "A weather station records falling barometer readings."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Use an example to explain “humidity”. Give its meaning, your example and one implication.",
+      "solution": "Water vapour present in air. Wet cloth dries slowly in humid air under otherwise similar conditions. The air can accept less additional vapour before saturation.",
+      "rubric": [
+        "Water vapour present in air.",
+        "Wet cloth dries slowly in humid air under otherwise similar conditions.",
+        "The air can accept less additional vapour before saturation."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Use an example to explain “atmospheric pressure”. Give its meaning, your example and one implication.",
+      "solution": "Force exerted by air per unit area. A weather station records falling barometer readings. Pressure is declining, but a single reading cannot establish a forecast.",
+      "rubric": [
+        "Force exerted by air per unit area.",
+        "A weather station records falling barometer readings.",
+        "Pressure is declining, but a single reading cannot establish a forecast."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A student writes “The measured increase is 8°C.” Give the concept, explain it and supply a concrete case supporting this conclusion.",
+      "solution": "air temperature. A measure of how hot or cold the air is. A thermometer rises from 18°C to 26°C.",
+      "rubric": [
+        "air temperature.",
+        "A measure of how hot or cold the air is.",
+        "A thermometer rises from 18°C to 26°C."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Use an example to explain “air temperature”. Give its meaning, your example and one implication.",
+      "solution": "A measure of how hot or cold the air is. A thermometer rises from 18°C to 26°C. The measured increase is 8°C.",
+      "rubric": [
+        "A measure of how hot or cold the air is.",
+        "A thermometer rises from 18°C to 26°C.",
+        "The measured increase is 8°C."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A student has mixed up two captions. (i) “wind direction” — A gauge records 8 mm on Monday and 12 mm on Tuesday. (ii) “rainfall” — A vane indicates a northerly wind. Correct the labels and explain the second choice.",
+      "solution": "rainfall. wind direction. The direction from which wind blows.",
+      "rubric": [
+        "rainfall.",
+        "wind direction.",
+        "The direction from which wind blows."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A student has mixed up two captions. (i) “air temperature” — A vane indicates a northerly wind. (ii) “wind direction” — A thermometer rises from 18°C to 26°C. Correct the labels and explain the second choice.",
+      "solution": "wind direction. air temperature. A measure of how hot or cold the air is.",
+      "rubric": [
+        "wind direction.",
+        "air temperature.",
+        "A measure of how hot or cold the air is."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A student writes “The air can accept less additional vapour before saturation.” Give the concept, explain it and supply a concrete case supporting this conclusion.",
+      "solution": "humidity. Water vapour present in air. Wet cloth dries slowly in humid air under otherwise similar conditions.",
+      "rubric": [
+        "humidity.",
+        "Water vapour present in air.",
+        "Wet cloth dries slowly in humid air under otherwise similar conditions."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A gauge records 8 mm on Monday and 12 mm on Tuesday. A vane indicates a northerly wind. Identify the main idea in each situation and explain one conclusion supported by each.",
+      "solution": "rainfall. The two-day total is 20 mm. wind direction. Air is moving from north towards south.",
+      "rubric": [
+        "rainfall.",
+        "The two-day total is 20 mm.",
+        "wind direction.",
+        "Air is moving from north towards south."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Distinguish “wind direction” from “atmospheric pressure”. Explain each through a concrete example.",
+      "solution": "The direction from which wind blows. A vane indicates a northerly wind. Force exerted by air per unit area. A weather station records falling barometer readings.",
+      "rubric": [
+        "The direction from which wind blows.",
+        "A vane indicates a northerly wind.",
+        "Force exerted by air per unit area.",
+        "A weather station records falling barometer readings."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Distinguish “atmospheric pressure” from “air temperature”. Explain each through a concrete example.",
+      "solution": "Force exerted by air per unit area. A weather station records falling barometer readings. A measure of how hot or cold the air is. A thermometer rises from 18°C to 26°C.",
+      "rubric": [
+        "Force exerted by air per unit area.",
+        "A weather station records falling barometer readings.",
+        "A measure of how hot or cold the air is.",
+        "A thermometer rises from 18°C to 26°C."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) The air can accept less additional vapour before saturation. (ii) Pressure is declining, but a single reading cannot establish a forecast.",
+      "solution": "Wet cloth dries slowly in humid air under otherwise similar conditions. humidity. A weather station records falling barometer readings. atmospheric pressure.",
+      "rubric": [
+        "Wet cloth dries slowly in humid air under otherwise similar conditions.",
+        "humidity.",
+        "A weather station records falling barometer readings.",
+        "atmospheric pressure."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Distinguish “air temperature” from “rainfall”. Explain each through a concrete example.",
+      "solution": "A measure of how hot or cold the air is. A thermometer rises from 18°C to 26°C. Depth of rain collected over a period. A gauge records 8 mm on Monday and 12 mm on Tuesday.",
+      "rubric": [
+        "A measure of how hot or cold the air is.",
+        "A thermometer rises from 18°C to 26°C.",
+        "Depth of rain collected over a period.",
+        "A gauge records 8 mm on Monday and 12 mm on Tuesday."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) Pressure is declining, but a single reading cannot establish a forecast. (ii) The two-day total is 20 mm.",
+      "solution": "A weather station records falling barometer readings. atmospheric pressure. A gauge records 8 mm on Monday and 12 mm on Tuesday. rainfall.",
+      "rubric": [
+        "A weather station records falling barometer readings.",
+        "atmospheric pressure.",
+        "A gauge records 8 mm on Monday and 12 mm on Tuesday.",
+        "rainfall."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A vane indicates a northerly wind. A thermometer rises from 18°C to 26°C. Identify the main idea in each situation and explain one conclusion supported by each.",
+      "solution": "wind direction. Air is moving from north towards south. air temperature. The measured increase is 8°C.",
+      "rubric": [
+        "wind direction.",
+        "Air is moving from north towards south.",
+        "air temperature.",
+        "The measured increase is 8°C."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Distinguish “rainfall” from “humidity”. Explain each through a concrete example.",
+      "solution": "Depth of rain collected over a period. A gauge records 8 mm on Monday and 12 mm on Tuesday. Water vapour present in air. Wet cloth dries slowly in humid air under otherwise similar conditions.",
+      "rubric": [
+        "Depth of rain collected over a period.",
+        "A gauge records 8 mm on Monday and 12 mm on Tuesday.",
+        "Water vapour present in air.",
+        "Wet cloth dries slowly in humid air under otherwise similar conditions."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Distinguish “humidity” from “wind direction”. Explain each through a concrete example.",
+      "solution": "Water vapour present in air. Wet cloth dries slowly in humid air under otherwise similar conditions. The direction from which wind blows. A vane indicates a northerly wind.",
+      "rubric": [
+        "Water vapour present in air.",
+        "Wet cloth dries slowly in humid air under otherwise similar conditions.",
+        "The direction from which wind blows.",
+        "A vane indicates a northerly wind."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Give one case supporting each conclusion. Explain which concept each case illustrates. (i) The measured increase is 8°C. (ii) The air can accept less additional vapour before saturation.",
+      "solution": "A thermometer rises from 18°C to 26°C. air temperature. Wet cloth dries slowly in humid air under otherwise similar conditions. humidity.",
+      "rubric": [
+        "A thermometer rises from 18°C to 26°C.",
+        "air temperature.",
+        "Wet cloth dries slowly in humid air under otherwise similar conditions.",
+        "humidity."
+      ]
+    }
+  ]
+}

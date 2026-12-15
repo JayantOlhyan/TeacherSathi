@@ -23,7 +23,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "With positive numerator smaller than denominator, the fraction is below one whole."
     },
     {
       "id": "212",
@@ -48,7 +48,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "One whole contains two halves. One extra half makes three halves."
     },
     {
       "id": "213",
@@ -73,7 +73,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "All pieces are quarters, so add the counts 1 + 2 = 3."
     },
     {
       "id": "214",
@@ -98,7 +98,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Multiplying 5/7 by 7/5 gives 1, the defining property of reciprocals."
     },
     {
       "id": "215",
@@ -123,7 +123,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Divide 10 into two equal groups of 5."
     },
     {
       "id": "216",
@@ -148,7 +148,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A common denominator means the pieces are of the same size."
     },
     {
       "id": "217",
@@ -164,7 +164,7 @@
         },
         {
           "id": "C",
-          "text": "2/0"
+          "text": "2/10"
         },
         {
           "id": "D",
@@ -173,7 +173,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Removing one fifth from three fifths leaves two fifths."
     },
     {
       "id": "218",
@@ -198,7 +198,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Four quarters together make one whole."
     },
     {
       "id": "219",
@@ -223,7 +223,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The mixed form shows a whole number followed by a proper fraction."
     },
     {
       "id": "220",
@@ -248,7 +248,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Multiply both numerator and denominator by 4 to get 4/8."
     },
     {
       "id": "221",
@@ -273,7 +273,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Use sixths to obtain 2/6 + 3/6 = 5/6."
     },
     {
       "id": "222",
@@ -298,7 +298,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Multiply numerators and denominators to get (2 × 4)/(3 × 5) = 8/15."
     },
     {
       "id": "223",
@@ -323,7 +323,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Dividing by one half doubles the number, so 3/4 × 2 = 3/2."
     },
     {
       "id": "224",
@@ -348,7 +348,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Two portions require 6/4 cups, equal to one and a half cups."
     },
     {
       "id": "225",
@@ -356,7 +356,7 @@
       "options": [
         {
           "id": "A",
-          "text": "2 7/5"
+          "text": "2 3/5"
         },
         {
           "id": "B",
@@ -373,7 +373,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "17 divided by 5 gives quotient 3 and remainder 2, so the mixed form is 3 2/5."
     },
     {
       "id": "226",
@@ -398,7 +398,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Rewrite 1 as 7/7, then subtract 3/7."
     },
     {
       "id": "227",
@@ -423,7 +423,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "One fifth of 25 is 5, so two fifths give 10."
     },
     {
       "id": "228",
@@ -448,11 +448,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "In twelfths, 2/3 is 8/12 while 3/4 is 9/12."
     },
     {
       "id": "229",
-      "question": "Simplify: 5/12 + 1/4",
+      "question": "Find 5/12 + 1/4 in simplest form.",
       "options": [
         {
           "id": "A",
@@ -464,7 +464,7 @@
         },
         {
           "id": "C",
-          "text": "8/12"
+          "text": "7/12"
         },
         {
           "id": "D",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "5/12 + 3/12 = 8/12, which reduces to 2/3 by dividing both parts by 4."
     },
     {
       "id": "230",
@@ -498,7 +498,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Five whole metres supply ten half-metre pieces and the last half gives one more."
     },
     {
       "id": "231",
@@ -523,7 +523,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Add the whole parts to make 5 and the fractions to make 4/12 + 3/12 = 7/12."
     },
     {
       "id": "232",
@@ -548,7 +548,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "After the first reading 2/3 remains. Three quarters of that remains unread, giving 3/4 × 2/3 = 1/2."
     },
     {
       "id": "233",
@@ -573,7 +573,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "One half contains two quarters. Multiplying 2 by 1/3 gives 2/3."
     },
     {
       "id": "234",
@@ -598,11 +598,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "One quarter is 18 ÷ 3 = 6, so the whole is 4 × 6 = 24."
     },
     {
       "id": "235",
-      "question": "Man gives 1/2 money to wife, 1/4 to son, keeps ₹500. Total was?",
+      "question": "A person gives half the original sum to one relative and a quarter of the original sum to another. The remaining ₹500 is kept. What was the original sum?",
       "options": [
         {
           "id": "A",
@@ -623,11 +623,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The remaining quarter is ₹500, so four quarters total ₹2,000."
     },
     {
       "id": "236",
-      "question": "Multiply 4 2/5 by 1 1/11",
+      "question": "Multiply 4 2/5 by 1 1/11.",
       "options": [
         {
           "id": "A",
@@ -635,20 +635,20 @@
         },
         {
           "id": "B",
-          "text": "5"
+          "text": "24/5"
         },
         {
           "id": "C",
-          "text": "4.8"
+          "text": "5"
         },
         {
           "id": "D",
-          "text": "24/5"
+          "text": "22/5"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Convert to 22/5 × 12/11. Cancelling 11 gives 2 × 12/5 = 24/5."
     },
     {
       "id": "237",
@@ -673,7 +673,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Twice the sum of 2 1/2 and 1 3/4 is twice 4 1/4, giving 8 1/2 cm."
     },
     {
       "id": "238",
@@ -698,11 +698,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "One whole is 5/5, and 5/5 − 3/5 leaves 2/5."
     },
     {
       "id": "239",
-      "question": "Car goes 15 1/3 km on 1L. Distance on 2 1/4 L?",
+      "question": "A car travels 15 1/3 km per litre at a constant rate. What distance can it cover on 2 1/4 litres?",
       "options": [
         {
           "id": "A",
@@ -723,7 +723,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "At a constant rate the distance is 46/3 × 9/4 = 138/4 = 34.5 km."
     },
     {
       "id": "240",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Rewrite 5 as 15/3 and subtract 8/3 to get 7/3."
     }
   ]
 }

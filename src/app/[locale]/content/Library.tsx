@@ -15,13 +15,12 @@ export function subjectLabel(name: string, hi: boolean) {
 }
 
 export function availability(grade:string, subject:string, chapter:string) {
+  const packed = Boolean(getPack(grade, subject, chapter));
   return {
     quiz: hasQuiz(grade, subject, chapter),
     video: Boolean(getVideoId(grade, subject, chapter)),
-    pack: Boolean(getPack(grade, subject, chapter)),
-    // public/qa contains these four books. Do not link the generic fallback.
-    qa: (grade === "class-6" && ["hindi","science","mathematics"].includes(subject)) ||
-      (grade === "class-10" && (subject === "hindi" || (subject === "mathematics" && chapter !== "chapter-5"))),
+    pack: packed,
+    qa: packed,
   };
 }
 

@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is the SI unit of work?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Joule"
+        },
+        {
+          "id": "B",
+          "text": "Watt"
+        },
+        {
+          "id": "C",
+          "text": "Newton"
+        },
+        {
+          "id": "D",
+          "text": "Metre"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "One joule is one newton acting through one metre along the force."
+    },
+    {
+      "id": "2",
+      "question": "What energy does motion give an object?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elastic potential"
+        },
+        {
+          "id": "B",
+          "text": "Chemical"
+        },
+        {
+          "id": "C",
+          "text": "Kinetic"
+        },
+        {
+          "id": "D",
+          "text": "Gravitational potential"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Kinetic energy depends on mass and speed."
+    },
+    {
+      "id": "3",
+      "question": "Which quantity measures the rate of doing work?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Momentum"
+        },
+        {
+          "id": "B",
+          "text": "Displacement"
+        },
+        {
+          "id": "C",
+          "text": "Mass"
+        },
+        {
+          "id": "D",
+          "text": "Power"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Power is work divided by elapsed time."
+    },
+    {
+      "id": "4",
+      "question": "A 6 N force acts along a 4 m displacement. Find its work.",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 J"
+        },
+        {
+          "id": "B",
+          "text": "10 J"
+        },
+        {
+          "id": "C",
+          "text": "2 J"
+        },
+        {
+          "id": "D",
+          "text": "1.5 J"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Multiply force by displacement in its direction."
+    },
+    {
+      "id": "5",
+      "question": "A box remains stationary under a push. How much mechanical work does that push do on the box?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 J"
+        },
+        {
+          "id": "B",
+          "text": "0 J"
+        },
+        {
+          "id": "C",
+          "text": "10 J"
+        },
+        {
+          "id": "D",
+          "text": "Depends only on its mass"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Zero displacement means zero mechanical work."
+    },
+    {
+      "id": "6",
+      "question": "What is the kinetic energy of a 2 kg toy moving at 3 m per second?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 J"
+        },
+        {
+          "id": "B",
+          "text": "9 J"
+        },
+        {
+          "id": "C",
+          "text": "18 J"
+        },
+        {
+          "id": "D",
+          "text": "3 J"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Half the mass times speed squared gives 1 × 9 joules."
+    },
+    {
+      "id": "7",
+      "question": "An ideal fixed pulley helps mainly by changing what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Value of gravity"
+        },
+        {
+          "id": "B",
+          "text": "Total energy"
+        },
+        {
+          "id": "C",
+          "text": "Mass of the load"
+        },
+        {
+          "id": "D",
+          "text": "Direction of effort"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "It redirects the effort while maintaining equal rope tension."
+    },
+    {
+      "id": "8",
+      "question": "A motor performs 600 J of work in 20 s. Find its average power.",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 W"
+        },
+        {
+          "id": "B",
+          "text": "120 W"
+        },
+        {
+          "id": "C",
+          "text": "580 W"
+        },
+        {
+          "id": "D",
+          "text": "12000 W"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Divide 600 joules by 20 seconds."
+    },
+    {
+      "id": "9",
+      "question": "A frictionless ramp raises a load by 1 m over a 4 m path at steady speed. What effort parallel to the ramp lifts a 200 N load?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100 N"
+        },
+        {
+          "id": "B",
+          "text": "200 N"
+        },
+        {
+          "id": "C",
+          "text": "800 N"
+        },
+        {
+          "id": "D",
+          "text": "50 N"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Input work equals the gain 200 J. Divide by the 4 m effort distance."
+    },
+    {
+      "id": "10",
+      "question": "A body of unchanged mass triples its speed. What happens to kinetic energy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It doubles."
+        },
+        {
+          "id": "B",
+          "text": "It triples."
+        },
+        {
+          "id": "C",
+          "text": "It increases ninefold."
+        },
+        {
+          "id": "D",
+          "text": "It increases sixfold."
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Speed is squared in the formula, so the factor is 3²."
+    }
+  ]
+}

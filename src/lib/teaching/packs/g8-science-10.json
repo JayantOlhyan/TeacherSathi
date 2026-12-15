@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Light: Mirrors and Lenses",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu110.pdf",
+    "pages": "152–169"
+  },
+  "lesson": {
+    "objective": "Predict how curved mirrors and lenses redirect light and apply the laws of reflection.",
+    "revision": [
+      "Angles of incidence and reflection are measured from the normal and are equal.",
+      "The incident ray, normal and reflected ray lie in one plane.",
+      "Concave mirrors and convex lenses can converge parallel light.",
+      "Convex mirrors and concave lenses diverge incident parallel beams under ordinary conditions in air."
+    ],
+    "misconception": "The same word for curvature does not imply the same effect. A convex mirror diverges a parallel beam while a convex lens converges it.",
+    "activity": "On paper draw a mirror, a perpendicular normal and several incident rays. Use a protractor to construct reflected rays. Match prepared image examples to mirrors and lenses without using sunlight.",
+    "example": "A ray makes 25° with a flat mirror. Find its angle of reflection.",
+    "steps": [
+      "The normal makes 90° with the mirror.",
+      "The incidence angle is 90° − 25° = 65°.",
+      "The reflection angle is 65° from the normal."
+    ],
+    "exit": "Which mirror gives a wide view of traffic behind a vehicle?",
+    "answer": "A convex mirror gives a wide view with upright, diminished images."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "What is a normal to a mirror surface?",
+      "solution": "It passes through the point of incidence. It is perpendicular to the local surface.",
+      "rubric": [
+        "It passes through the point of incidence.",
+        "It is perpendicular to the local surface."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "State the angle law of reflection.",
+      "solution": "Incidence and reflection angles are equal. Both are measured from the normal.",
+      "rubric": [
+        "Incidence and reflection angles are equal.",
+        "Both are measured from the normal."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Describe a concave mirror.",
+      "solution": "Its reflecting surface curves inward. It resembles the inside of a polished spoon.",
+      "rubric": [
+        "Its reflecting surface curves inward.",
+        "It resembles the inside of a polished spoon."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "What does a convex mirror do to parallel rays?",
+      "solution": "It reflects them. The reflected rays spread out.",
+      "rubric": [
+        "It reflects them.",
+        "The reflected rays spread out."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "How can a convex lens be identified by thickness?",
+      "solution": "It is thicker near the centre. It is thinner towards the edges.",
+      "rubric": [
+        "It is thicker near the centre.",
+        "It is thinner towards the edges."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "What kind of lens is thinner at the centre and how does it affect parallel light in air?",
+      "solution": "It is concave. It spreads parallel rays.",
+      "rubric": [
+        "It is concave.",
+        "It spreads parallel rays."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Give two properties of the usual image in a convex mirror.",
+      "solution": "It is upright. It is smaller than the object.",
+      "rubric": [
+        "It is upright.",
+        "It is smaller than the object."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "An incidence angle is 38°. Find the reflection angle.",
+      "solution": "The angles are equal. The reflected angle is 38°.",
+      "rubric": [
+        "The angles are equal.",
+        "The reflected angle is 38°."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "What happens to a ray along the normal?",
+      "solution": "Its incidence angle is zero. It returns along its incoming path.",
+      "rubric": [
+        "Its incidence angle is zero.",
+        "It returns along its incoming path."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Name one device using a convex lens and explain its purpose.",
+      "solution": "A magnifying glass uses one. It enlarges nearby details.",
+      "rubric": [
+        "A magnifying glass uses one.",
+        "It enlarges nearby details."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Explain why convex mirrors are used at blind road bends.",
+      "solution": "They spread reflected rays. They show a wider area. Drivers can see approaching traffic around obstructions.",
+      "rubric": [
+        "They spread reflected rays.",
+        "They show a wider area.",
+        "Drivers can see approaching traffic around obstructions."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Compare reflection and transmission through a lens.",
+      "solution": "A mirror returns light. A transparent lens allows light through. Refraction at its surfaces changes ray directions.",
+      "rubric": [
+        "A mirror returns light.",
+        "A transparent lens allows light through.",
+        "Refraction at its surfaces changes ray directions."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A ray makes 40° with a mirror. Find incidence and reflection angles.",
+      "solution": "The normal is perpendicular. Incidence is 90° − 40° = 50°. Reflection is 50°.",
+      "rubric": [
+        "The normal is perpendicular.",
+        "Incidence is 90° − 40° = 50°.",
+        "Reflection is 50°."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Why can a concave mirror enlarge a face at close range?",
+      "solution": "The face lies inside the focal distance. The reflected rays appear to come from behind the mirror. The virtual image is upright and enlarged.",
+      "rubric": [
+        "The face lies inside the focal distance.",
+        "The reflected rays appear to come from behind the mirror.",
+        "The virtual image is upright and enlarged."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "How does a convex lens form a real image of a distant object?",
+      "solution": "Rays from each distant point reach the lens nearly parallel. The lens converges them. An inverted image can form on a screen.",
+      "rubric": [
+        "Rays from each distant point reach the lens nearly parallel.",
+        "The lens converges them.",
+        "An inverted image can form on a screen."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "What is the second law about the plane of reflection?",
+      "solution": "The incident ray lies in a plane with the normal. The reflected ray lies in that same plane. All three meet at the point of incidence.",
+      "rubric": [
+        "The incident ray lies in a plane with the normal.",
+        "The reflected ray lies in that same plane.",
+        "All three meet at the point of incidence."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A reflected ray makes 55° with the normal. Find its angle with the mirror and the incidence angle.",
+      "solution": "The surface is 90° from the normal. The surface angle is 35°. The incidence angle is 55°.",
+      "rubric": [
+        "The surface is 90° from the normal.",
+        "The surface angle is 35°.",
+        "The incidence angle is 55°."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "How can a spoon demonstrate two mirrors?",
+      "solution": "Its polished hollow side is concave. Its polished outer side is convex. Compare images at several object distances.",
+      "rubric": [
+        "Its polished hollow side is concave.",
+        "Its polished outer side is convex.",
+        "Compare images at several object distances."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Why does a concave lens usually form a smaller upright image of a real object?",
+      "solution": "Emerging rays diverge. Their backward extensions appear to meet on the object side. The virtual image is upright and diminished.",
+      "rubric": [
+        "Emerging rays diverge.",
+        "Their backward extensions appear to meet on the object side.",
+        "The virtual image is upright and diminished."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "How can one identify a real image experimentally?",
+      "solution": "Place a screen in the outgoing light. Move it to look for sharp detail. A focused image on the screen is real.",
+      "rubric": [
+        "Place a screen in the outgoing light.",
+        "Move it to look for sharp detail.",
+        "A focused image on the screen is real."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Construct the reflected path for a ray striking a plane mirror at 30° to the normal.",
+      "solution": "Mark the point of incidence. Draw the perpendicular normal. Measure 30° on the opposite side of the normal. Draw the ray pointing away from the mirror.",
+      "rubric": [
+        "Mark the point of incidence.",
+        "Draw the perpendicular normal.",
+        "Measure 30° on the opposite side of the normal.",
+        "Draw the ray pointing away from the mirror."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Compare the four curved optical devices for parallel light close to the axis.",
+      "solution": "A concave mirror converges. A convex mirror diverges. A convex glass lens in air converges. A concave glass lens in air diverges.",
+      "rubric": [
+        "A concave mirror converges.",
+        "A convex mirror diverges.",
+        "A convex glass lens in air converges.",
+        "A concave glass lens in air diverges."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "An incident and reflected ray form a 100° angle containing the normal. Find the relevant angles.",
+      "solution": "The normal bisects that angle. Incidence is 50°. Reflection is 50°. Each ray makes 40° with the mirror.",
+      "rubric": [
+        "The normal bisects that angle.",
+        "Incidence is 50°.",
+        "Reflection is 50°.",
+        "Each ray makes 40° with the mirror."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Why may one convex lens serve as a magnifier and also form a screen image?",
+      "solution": "Image nature depends on distance. An object inside the focal length gives an upright virtual image. A sufficiently distant object gives an inverted real image. Only the real image can be caught directly on a screen.",
+      "rubric": [
+        "Image nature depends on distance.",
+        "An object inside the focal length gives an upright virtual image.",
+        "A sufficiently distant object gives an inverted real image.",
+        "Only the real image can be caught directly on a screen."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A mirror always gives an upright smaller image of a real object. Identify it and rule out two alternatives.",
+      "solution": "This matches a convex mirror. A plane mirror gives equal size. A concave mirror can invert distant images. The convex mirror also gives a wide field of view.",
+      "rubric": [
+        "This matches a convex mirror.",
+        "A plane mirror gives equal size.",
+        "A concave mirror can invert distant images.",
+        "The convex mirror also gives a wide field of view."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Compare a nearby object viewed in a concave mirror inside the focus with one viewed in a convex mirror.",
+      "solution": "The concave mirror gives an upright image. That image is magnified. The convex mirror also gives an upright image. Its image is diminished.",
+      "rubric": [
+        "The concave mirror gives an upright image.",
+        "That image is magnified.",
+        "The convex mirror also gives an upright image.",
+        "Its image is diminished."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "How can a student check the equality of reflection angles using a supplied ray drawing?",
+      "solution": "Find the incidence point. Draw a perpendicular normal. Measure each ray’s angle from it. Compare values allowing for drawing precision.",
+      "rubric": [
+        "Find the incidence point.",
+        "Draw a perpendicular normal.",
+        "Measure each ray’s angle from it.",
+        "Compare values allowing for drawing precision."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A ray changes from 20° to 60° incidence at a fixed plane mirror. Compare reflected angles and included angles.",
+      "solution": "The original reflection angle is 20°. The new reflection angle is 60°. The angle containing the normal changes from 40°. It becomes 120°.",
+      "rubric": [
+        "The original reflection angle is 20°.",
+        "The new reflection angle is 60°.",
+        "The angle containing the normal changes from 40°.",
+        "It becomes 120°."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Explain why a curved mirror follows the reflection law even though a parallel beam changes shape.",
+      "solution": "Each point has a local normal. Those normals have different directions. Each ray still obeys equal angles locally. The reflected rays can therefore converge or spread.",
+      "rubric": [
+        "Each point has a local normal.",
+        "Those normals have different directions.",
+        "Each ray still obeys equal angles locally.",
+        "The reflected rays can therefore converge or spread."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A lens produces an inverted image on a wall. Infer its type and a restriction on object position for a single ordinary glass lens in air.",
+      "solution": "The screen image is real. The lens must converge the light. This indicates a convex lens. The real object must lie beyond its focal length.",
+      "rubric": [
+        "The screen image is real.",
+        "The lens must converge the light.",
+        "This indicates a convex lens.",
+        "The real object must lie beyond its focal length."
+      ]
+    }
+  ]
+}

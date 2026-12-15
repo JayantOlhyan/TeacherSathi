@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Heat Transfer in Nature",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu107.pdf",
+    "pages": "89–104"
+  },
+  "lesson": {
+    "objective": "Identify how heat travels and explain coastal winds from unequal heating and cooling.",
+    "revision": [
+      "Conduction transfers heat without bulk movement of the material.",
+      "Convection transfers energy through moving liquids or gases.",
+      "Radiation can transfer energy through empty space.",
+      "Solar heating drives evaporation and helps circulate water."
+    ],
+    "misconception": "Insulation slows heat transfer in both directions. A blanket can delay melting without making ice colder.",
+    "activity": "Sketch a coastline at noon and after sunset. Mark the warmer surface, the rising air, the surface wind and the return flow with different arrows.",
+    "example": "Why does a sea breeze often develop on a sunny afternoon?",
+    "steps": [
+      "Land warms faster than nearby water.",
+      "Air over land warms and rises.",
+      "Cooler air from the sea moves towards land."
+    ],
+    "exit": "Which process carries solar energy across space?",
+    "answer": "Radiation crosses the near-vacuum between the Sun and Earth."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Which way does heat flow naturally between touching objects?",
+      "solution": "It flows from hotter to cooler. Net flow stops at equal temperature.",
+      "rubric": [
+        "It flows from hotter to cooler.",
+        "Net flow stops at equal temperature."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Name a good thermal conductor and a poor one.",
+      "solution": "Copper is a good conductor. Dry wood is a poor conductor.",
+      "rubric": [
+        "Copper is a good conductor.",
+        "Dry wood is a poor conductor."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Why does a metal spoon warm in soup?",
+      "solution": "Heat enters the immersed end. Conduction carries it along the spoon.",
+      "rubric": [
+        "Heat enters the immersed end.",
+        "Conduction carries it along the spoon."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Which states of matter commonly show convection?",
+      "solution": "Liquids can flow. Gases can also flow.",
+      "rubric": [
+        "Liquids can flow.",
+        "Gases can also flow."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "How does radiation differ from conduction in space?",
+      "solution": "Radiation can cross a vacuum. Conduction needs matter.",
+      "rubric": [
+        "Radiation can cross a vacuum.",
+        "Conduction needs matter."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "State the usual directions of sea and land breezes.",
+      "solution": "A sea breeze goes towards land. A land breeze goes towards the sea.",
+      "rubric": [
+        "A sea breeze goes towards land.",
+        "A land breeze goes towards the sea."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "What is infiltration?",
+      "solution": "Water enters the soil. Some can move down to recharge groundwater.",
+      "rubric": [
+        "Water enters the soil.",
+        "Some can move down to recharge groundwater."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Why does wool reduce heat loss?",
+      "solution": "Its fibres trap air. Still air conducts heat poorly.",
+      "rubric": [
+        "Its fibres trap air.",
+        "Still air conducts heat poorly."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "How do clouds form from moist air?",
+      "solution": "Air cools. Vapour condenses into small droplets or forms ice crystals.",
+      "rubric": [
+        "Air cools.",
+        "Vapour condenses into small droplets or forms ice crystals."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "What is the main energy source driving the water cycle and what does it cause?",
+      "solution": "The Sun supplies energy. It promotes evaporation.",
+      "rubric": [
+        "The Sun supplies energy.",
+        "It promotes evaporation."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Explain convection in water warmed from below.",
+      "solution": "Lower water warms and expands. Less dense warm water rises. Cooler water descends to replace it.",
+      "rubric": [
+        "Lower water warms and expands.",
+        "Less dense warm water rises.",
+        "Cooler water descends to replace it."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Why can a metal bench feel colder than wood at the same temperature?",
+      "solution": "Skin is warmer than the benches. Metal conducts heat away faster. Faster heat loss feels colder.",
+      "rubric": [
+        "Skin is warmer than the benches.",
+        "Metal conducts heat away faster.",
+        "Faster heat loss feels colder."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Describe a typical land breeze at night.",
+      "solution": "Land cools faster than sea. Warmer air over sea rises. Surface air flows from land to sea.",
+      "rubric": [
+        "Land cools faster than sea.",
+        "Warmer air over sea rises.",
+        "Surface air flows from land to sea."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Why does a woollen cover slow ice melting?",
+      "solution": "The surroundings are warmer. Trapped air resists heat flow. Less energy reaches the ice each minute.",
+      "rubric": [
+        "The surroundings are warmer.",
+        "Trapped air resists heat flow.",
+        "Less energy reaches the ice each minute."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "How does groundwater connect with the water cycle?",
+      "solution": "Rain reaches the ground. Some infiltrates soil and rock. Underground water can feed springs and streams.",
+      "rubric": [
+        "Rain reaches the ground.",
+        "Some infiltrates soil and rock.",
+        "Underground water can feed springs and streams."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Explain heat transfer from sunlight to a seat and then to a hand.",
+      "solution": "Sunlight transfers energy by radiation. The seat warms. Contact transfers heat to a cooler hand by conduction.",
+      "rubric": [
+        "Sunlight transfers energy by radiation.",
+        "The seat warms.",
+        "Contact transfers heat to a cooler hand by conduction."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Why does warm air tend to rise in a room?",
+      "solution": "Heating makes air expand. Its density decreases. Denser surrounding air displaces it upwards.",
+      "rubric": [
+        "Heating makes air expand.",
+        "Its density decreases.",
+        "Denser surrounding air displaces it upwards."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "How can a flask reduce different forms of heat transfer?",
+      "solution": "A vacuum reduces conduction. It also prevents convection across the gap. Reflective walls reduce radiative exchange.",
+      "rubric": [
+        "A vacuum reduces conduction.",
+        "It also prevents convection across the gap.",
+        "Reflective walls reduce radiative exchange."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Trace water from a field to rainfall.",
+      "solution": "Water evaporates. Cooling moist air forms clouds. Growing drops fall as rain.",
+      "rubric": [
+        "Water evaporates.",
+        "Cooling moist air forms clouds.",
+        "Growing drops fall as rain."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Why does moving air cool warm skin more effectively than still air?",
+      "solution": "Air near skin warms. Wind carries that air away. Cooler replacement air can take more heat.",
+      "rubric": [
+        "Air near skin warms.",
+        "Wind carries that air away.",
+        "Cooler replacement air can take more heat."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Compare coastal breezes during daylight and at night.",
+      "solution": "Land usually warms faster by day. Air moves inland from the sea. Land usually cools faster at night. Air then moves offshore.",
+      "rubric": [
+        "Land usually warms faster by day.",
+        "Air moves inland from the sea.",
+        "Land usually cools faster at night.",
+        "Air then moves offshore."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Design a safe insulation comparison with lukewarm water.",
+      "solution": "Fill identical cups equally at one temperature. Wrap one cup in cloth. Keep both in the same surroundings. Compare temperature drops after equal times.",
+      "rubric": [
+        "Fill identical cups equally at one temperature.",
+        "Wrap one cup in cloth.",
+        "Keep both in the same surroundings.",
+        "Compare temperature drops after equal times."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A pupil says heat can travel only upwards. Evaluate with examples.",
+      "solution": "Warm fluids often rise. Heat conducts sideways along metal. Radiation travels in different directions. Heat can flow downwards from a warmer upper object.",
+      "rubric": [
+        "Warm fluids often rise.",
+        "Heat conducts sideways along metal.",
+        "Radiation travels in different directions.",
+        "Heat can flow downwards from a warmer upper object."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Explain how heat transfer and gravity move water through the water cycle.",
+      "solution": "Solar heating promotes evaporation. Moist air can rise and cool. Water condenses into drops. Gravity returns precipitation and drives runoff.",
+      "rubric": [
+        "Solar heating promotes evaporation.",
+        "Moist air can rise and cool.",
+        "Water condenses into drops.",
+        "Gravity returns precipitation and drives runoff."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Compare a metal cooking vessel and its insulating handle.",
+      "solution": "Metal transfers heat to food. Its high conductivity is useful. A handle should slow heat flow. A suitable insulating material reduces heating of the grip.",
+      "rubric": [
+        "Metal transfers heat to food.",
+        "Its high conductivity is useful.",
+        "A handle should slow heat flow.",
+        "A suitable insulating material reduces heating of the grip."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Explain why branches above a warm surface can experience rising air even without horizontal wind.",
+      "solution": "The surface warms adjacent air. The warmed air expands. It becomes less dense than surrounding air. It rises in a convection current.",
+      "rubric": [
+        "The surface warms adjacent air.",
+        "The warmed air expands.",
+        "It becomes less dense than surrounding air.",
+        "It rises in a convection current."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Predict the effect of paving open soil on local rainwater movement.",
+      "solution": "Less water enters soil. More water flows over the surface. Groundwater recharge may decline. Heavy rain can produce more local flooding.",
+      "rubric": [
+        "Less water enters soil.",
+        "More water flows over the surface.",
+        "Groundwater recharge may decline.",
+        "Heavy rain can produce more local flooding."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Trace a complete air circulation loop near a sun-warmed coast.",
+      "solution": "Air rises over warmer land. It moves seaward at height. Cooler air descends over water. Surface flow carries air inland.",
+      "rubric": [
+        "Air rises over warmer land.",
+        "It moves seaward at height.",
+        "Cooler air descends over water.",
+        "Surface flow carries air inland."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Why can radiation reach Earth when conduction and convection cannot bridge most of space?",
+      "solution": "Conduction depends on interactions in matter. Convection needs moving fluid. Space contains too little matter for either to bridge the gap effectively. Radiation needs no material medium.",
+      "rubric": [
+        "Conduction depends on interactions in matter.",
+        "Convection needs moving fluid.",
+        "Space contains too little matter for either to bridge the gap effectively.",
+        "Radiation needs no material medium."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A metal rod lies partly in sunlight. Explain how its shaded end warms and how to test this.",
+      "solution": "The lit end absorbs radiation. Energy spreads along the metal by conduction. Measure both ends over time. Compare with a matching rod kept entirely shaded.",
+      "rubric": [
+        "The lit end absorbs radiation.",
+        "Energy spreads along the metal by conduction.",
+        "Measure both ends over time.",
+        "Compare with a matching rod kept entirely shaded."
+      ]
+    }
+  ]
+}

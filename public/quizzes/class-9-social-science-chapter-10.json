@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is a continental shelf?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A floating iceberg"
+        },
+        {
+          "id": "B",
+          "text": "A deep narrow ocean depression"
+        },
+        {
+          "id": "C",
+          "text": "A gently sloping submerged continental margin"
+        },
+        {
+          "id": "D",
+          "text": "A coastal wind"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "The shelf is the relatively shallow underwater edge of a continent."
+    },
+    {
+      "id": "2",
+      "question": "What is an ocean trench?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A sandy island"
+        },
+        {
+          "id": "B",
+          "text": "A long deep depression"
+        },
+        {
+          "id": "C",
+          "text": "A surface current"
+        },
+        {
+          "id": "D",
+          "text": "A shallow coral reef"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Trenches form some of the deepest parts of ocean relief."
+    },
+    {
+      "id": "3",
+      "question": "What mainly causes ocean tides?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gravitational effects of the Moon and Sun"
+        },
+        {
+          "id": "B",
+          "text": "Coastal road traffic"
+        },
+        {
+          "id": "C",
+          "text": "Changes in river names"
+        },
+        {
+          "id": "D",
+          "text": "Rainfall alone"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "The Moon and Sun influence regular rises and falls of sea level."
+    },
+    {
+      "id": "4",
+      "question": "How does an ocean current differ from typical surface waves?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It transports water persistently in a direction."
+        },
+        {
+          "id": "B",
+          "text": "It exists only on beaches."
+        },
+        {
+          "id": "C",
+          "text": "It requires an earthquake."
+        },
+        {
+          "id": "D",
+          "text": "It is always frozen."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Currents move water over distances while ordinary waves mainly transfer energy."
+    },
+    {
+      "id": "5",
+      "question": "How can a warm current affect nearby coastal air?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It permanently stops rain."
+        },
+        {
+          "id": "B",
+          "text": "It removes all humidity."
+        },
+        {
+          "id": "C",
+          "text": "It can transfer heat to the air."
+        },
+        {
+          "id": "D",
+          "text": "It prevents sunlight."
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Heat exchange between water and air influences coastal temperatures."
+    },
+    {
+      "id": "6",
+      "question": "Why can shallow coastal waters support productive fisheries?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only salt concentration matters."
+        },
+        {
+          "id": "B",
+          "text": "All fish require darkness."
+        },
+        {
+          "id": "C",
+          "text": "The seabed blocks sunlight completely."
+        },
+        {
+          "id": "D",
+          "text": "Light and nutrients can support abundant food webs."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Photosynthetic organisms need light and nutrients and support other marine life."
+    },
+    {
+      "id": "7",
+      "question": "Which zone is particularly associated with a coastal country’s economic rights over offshore resources?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continental divide"
+        },
+        {
+          "id": "B",
+          "text": "Stratosphere"
+        },
+        {
+          "id": "C",
+          "text": "Exclusive economic zone"
+        },
+        {
+          "id": "D",
+          "text": "Equator"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "An exclusive economic zone concerns specified rights over marine resources."
+    },
+    {
+      "id": "8",
+      "question": "Why can unrestricted fishing threaten future catches?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ocean currents cease immediately."
+        },
+        {
+          "id": "B",
+          "text": "Fish reproduce faster without limit."
+        },
+        {
+          "id": "C",
+          "text": "Fishing increases every population."
+        },
+        {
+          "id": "D",
+          "text": "Harvests may exceed natural replacement."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Removing fish faster than populations recover reduces breeding stocks."
+    },
+    {
+      "id": "9",
+      "question": "How can a distant undersea earthquake produce large waves at a coast?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It changes the Moon’s orbit."
+        },
+        {
+          "id": "B",
+          "text": "Sudden seafloor displacement can disturb a large water column."
+        },
+        {
+          "id": "C",
+          "text": "It removes ocean salt."
+        },
+        {
+          "id": "D",
+          "text": "It creates a daily tide."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Vertical displacement can generate tsunami waves that travel across ocean basins."
+    },
+    {
+      "id": "10",
+      "question": "Why do migrating fish call for cooperation across maritime boundaries?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Migrating fish require no conservation."
+        },
+        {
+          "id": "B",
+          "text": "All fish remain near a single port."
+        },
+        {
+          "id": "C",
+          "text": "National borders stop currents."
+        },
+        {
+          "id": "D",
+          "text": "One population can pass through several managed areas."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Protection in one area may be undermined by excessive harvest elsewhere."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What creates scarcity in economics?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Everyone wants the same thing."
+        },
+        {
+          "id": "B",
+          "text": "Every resource is unlimited."
+        },
+        {
+          "id": "C",
+          "text": "Resources are limited relative to wants."
+        },
+        {
+          "id": "D",
+          "text": "Goods have no uses."
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Limited resources cannot satisfy every competing use."
+    },
+    {
+      "id": "2",
+      "question": "Which is a scarce resource even when no money changes hands?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A personal preference"
+        },
+        {
+          "id": "B",
+          "text": "An unlimited supply by definition"
+        },
+        {
+          "id": "C",
+          "text": "A wish for a product"
+        },
+        {
+          "id": "D",
+          "text": "Time"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "An hour spent on one activity cannot simultaneously serve every alternative."
+    },
+    {
+      "id": "3",
+      "question": "What is opportunity cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Value of the next best alternative forgone"
+        },
+        {
+          "id": "B",
+          "text": "The sum of every possible choice"
+        },
+        {
+          "id": "C",
+          "text": "Only the purchase price"
+        },
+        {
+          "id": "D",
+          "text": "A guaranteed reward"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Choosing one option means giving up the best available alternative."
+    },
+    {
+      "id": "4",
+      "question": "Which question concerns what to produce?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Who receives the harvest?"
+        },
+        {
+          "id": "B",
+          "text": "Should workers use tractors?"
+        },
+        {
+          "id": "C",
+          "text": "Should a field grow wheat or pulses?"
+        },
+        {
+          "id": "D",
+          "text": "How is output transported?"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "The crop decision determines the output itself."
+    },
+    {
+      "id": "5",
+      "question": "Which question concerns how to produce?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Which households need cloth?"
+        },
+        {
+          "id": "B",
+          "text": "Who will receive the cloth?"
+        },
+        {
+          "id": "C",
+          "text": "Should the product be cloth or pottery?"
+        },
+        {
+          "id": "D",
+          "text": "Should cloth be woven by hand or machine?"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The decision compares production methods."
+    },
+    {
+      "id": "6",
+      "question": "Who coordinates most major production choices in a centrally planned model?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only individual shoppers"
+        },
+        {
+          "id": "B",
+          "text": "A central planning authority"
+        },
+        {
+          "id": "C",
+          "text": "Only foreign tourists"
+        },
+        {
+          "id": "D",
+          "text": "No institution"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "A planning authority directs resource allocation in this model."
+    },
+    {
+      "id": "7",
+      "question": "What characterises a mixed economy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both markets and government guide decisions."
+        },
+        {
+          "id": "B",
+          "text": "All choices are made by one buyer."
+        },
+        {
+          "id": "C",
+          "text": "Only a central plan exists."
+        },
+        {
+          "id": "D",
+          "text": "Private exchange is absent."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Public decisions and market exchange coexist."
+    },
+    {
+      "id": "8",
+      "question": "A student chooses music practice instead of a preferred alternative of reading. What is the opportunity cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The enjoyment forgone from reading"
+        },
+        {
+          "id": "B",
+          "text": "The time spent sleeping yesterday"
+        },
+        {
+          "id": "C",
+          "text": "The value of music practice itself"
+        },
+        {
+          "id": "D",
+          "text": "Every book ever published"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Reading was the next best feasible use of the chosen time."
+    },
+    {
+      "id": "9",
+      "question": "A village uses its only vacant site for a park instead of a clinic. Why can a donated park still have a cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Donations always require repayment."
+        },
+        {
+          "id": "B",
+          "text": "The alternative use of the land is lost."
+        },
+        {
+          "id": "C",
+          "text": "A park cannot benefit anyone."
+        },
+        {
+          "id": "D",
+          "text": "Donated goods always have a high price."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "The land remains scarce even without a payment for construction."
+    },
+    {
+      "id": "10",
+      "question": "How can repairing appliances reduce resource pressure?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It creates unlimited minerals."
+        },
+        {
+          "id": "B",
+          "text": "It extends useful life and can reduce new material demand."
+        },
+        {
+          "id": "C",
+          "text": "It eliminates all needs."
+        },
+        {
+          "id": "D",
+          "text": "It increases disposal automatically."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Keeping products usable longer can delay replacement and extraction."
+    }
+  ]
+}

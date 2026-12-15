@@ -12,6 +12,9 @@ HERE = Path(__file__).resolve().parent
 APP = HERE.parent.parent
 CATALOGUE = HERE / "catalogue.csv"
 DATABASE = HERE / "jobs.sqlite"
+EXPECTED_ROWS = 368
+SNAPSHOT_ROWS = 374
+EDITION = HERE / "grade9.json"
 DEPS = {
     "edition": (), "topics": ("edition",), "lesson": ("topics",),
     "quiz": ("topics",), "written": ("topics",), "diagram": ("lesson",),
@@ -24,9 +27,21 @@ DEPS = {
 def catalogue():
     with CATALOGUE.open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f))
-    if len(rows) != 345 or len({(r["grade"], r["subject"], r["chapter"]) for r in rows}) != 345:
-        raise ValueError("Expected 345 unique catalogue routes")
-    return [dict(id=i, **row) for i, row in enumerate(rows, 1)]
+    if len(rows) != SNAPSHOT_ROWS:
+        raise ValueError("Unexpected baseline catalogue size")
+    # Preserve queue IDs. Superseded texts keep their history in the snapshot.
+    active = [dict(id=i, **r) for i, r in enumerate(rows, 1)
+              if r["initial_hold"] not in ("edition", "legacy")]
+    next_id = SNAPSHOT_ROWS + 1
+    for subject, texts in json.loads(EDITION.read_text()).items():
+        for item in texts:
+            active.append(dict(id=next_id,
+                               grade="Class 9", subject=subject, chapter=str(item["id"]),
+                               title=item["en"], initial_hold=""))
+            next_id += 1
+    if len(active) != EXPECTED_ROWS or len({(r["grade"], r["subject"], r["chapter"]) for r in active}) != len(active):
+        raise ValueError(f"Expected {EXPECTED_ROWS} unique active routes")
+    return active
 
 
 def inspect_json(path):
@@ -43,17 +58,22 @@ def inspect_json(path):
     return "present", data
 
 
+def pack_name(row):
+    grade = row["grade"].split()[-1]
+    subject = row["subject"].lower().replace(" ", "-")
+    if subject == "mathematics":
+        subject = "math"
+    prefix = "" if grade == "10" and subject in ("math", "science") else f"g{grade}-"
+    return f"{prefix}{subject}-{row['chapter']}"
+
+
 def observe(row, root=APP):
     grade, subject, number = row["grade"], row["subject"], row["chapter"]
     slug = f"{grade}-{subject}-chapter-{number}".lower().replace(" ", "-")
     quiz, q = inspect_json(root / "public/quizzes" / (slug + ".json"))
-    # Unqualified short filenames belong exclusively to the Class 10 registry.
-    prefix = {"Mathematics": "math", "Science": "science"}.get(subject)
-    pack, content, diagram = "missing", {}, False
-    if (grade == "Class 10" and prefix) or (grade == "Class 6" and prefix == "math"):
-        name = ("g6-" if grade == "Class 6" else "") + f"{prefix}-{number}"
-        pack, content = inspect_json(root / "src/lib/teaching/packs" / (name + ".json"))
-        diagram = (root / "public/teaching" / (name + ".svg")).is_file()
+    name = pack_name(row)
+    pack, content = inspect_json(root / "src/lib/teaching/packs" / (name + ".json"))
+    diagram = (root / "public/teaching" / (name + ".svg")).is_file()
     return dict(row, quiz=quiz, mcqs=len(q.get("questions", [])), pack=pack,
                 written=len(content.get("questions", [])),
                 lesson=isinstance(content.get("lesson"), dict), diagram=diagram)
@@ -144,7 +164,7 @@ def main():
     commands.add_parser("deps")
     status = commands.add_parser("status")
     status.add_argument("--state", choices=["ready", "busy", "done", "hold", "waiting"])
-    status.add_argument("--row", type=int, choices=range(1, 346), metavar="1-345")
+    status.add_argument("--row", type=int, choices=[r["id"] for r in catalogue()], metavar="ROW")
     for name in ["claim", "pass", "fail", "hold", "release"]:
         sub = commands.add_parser(name)
         sub.add_argument("job", help="row/role, e.g. 1/edition")
@@ -171,7 +191,7 @@ def main():
                 for i, role, state, worker, failures in db.execute(
                     "SELECT chapter_id, role, state, worker, failures FROM jobs ORDER BY rowid"):
                     if (not args.row or args.row == i) and (not args.state or args.state == state):
-                        r = rows[i-1]
+                        r = next(row for row in rows if row["id"] == i)
                         print(f"{i}/{role}", state, worker or "-", failures, r["grade"], r["subject"], r["title"])
     except (ValueError, sqlite3.Error, OSError) as err:
         cli.error(str(err))

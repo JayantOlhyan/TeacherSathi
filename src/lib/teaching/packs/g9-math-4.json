@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Factor expressions by recognising identities and preserve excluded values when simplifying a quotient.",
+    "revision": [
+      "An identity holds for every allowed value of its variables.",
+      "(x + a)(x + b) = x² + (a + b)x + ab.",
+      "A difference of squares factors as (x − y)(x + y).",
+      "A difference of cubes factors as (x − y)(x² + xy + y²)."
+    ],
+    "misconception": "Only common factors can cancel in a quotient. Record every value that made the original denominator zero.",
+    "activity": "Use algebra tiles to form a rectangle with one x² tile, five x tiles and six unit tiles. Find the two edge lengths and relate their extra units to 5 and 6.",
+    "example": "How can (x² + 5x + 6)/(x + 2) be simplified?",
+    "steps": [
+      "The denominator excludes x = −2.",
+      "Numbers 2 and 3 have sum 5 and product 6, giving (x + 2)(x + 3).",
+      "Cancel the nonzero factor to obtain x + 3 with x ≠ −2."
+    ],
+    "exit": "Factor x³ − 27.",
+    "answer": "Use 27 = 3³, giving (x − 3)(x² + 3x + 9)."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Expand (x + 4)².",
+      "solution": "The cross term is 8x. x² + 8x + 16.",
+      "rubric": [
+        "The cross term is 8x",
+        "x² + 8x + 16"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Factor 25a² − 9.",
+      "solution": "Recognise squares of 5a and 3. (5a − 3)(5a + 3).",
+      "rubric": [
+        "Recognise squares of 5a and 3",
+        "(5a − 3)(5a + 3)"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Find the coefficient of x in (x + 7)(x − 2).",
+      "solution": "The cross terms are 7x and −2x. The coefficient is 5.",
+      "rubric": [
+        "The cross terms are 7x and −2x",
+        "The coefficient is 5"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Write x³ + 8 as a product.",
+      "solution": "8 = 2³. (x + 2)(x² − 2x + 4).",
+      "rubric": [
+        "8 = 2³",
+        "(x + 2)(x² − 2x + 4)"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Use an identity to compute 102 × 98.",
+      "solution": "100² − 2². 9,996.",
+      "rubric": [
+        "100² − 2²",
+        "9,996"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Factor y² − 10y + 25.",
+      "solution": "The middle term is −2 × 5 × y. (y − 5)².",
+      "rubric": [
+        "The middle term is −2 × 5 × y",
+        "(y − 5)²"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Find the coefficient of x² in (x − 3)³.",
+      "solution": "The term is 3x²(−3). The coefficient is −9.",
+      "rubric": [
+        "The term is 3x²(−3)",
+        "The coefficient is −9"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Which value is excluded from (x + 1)/(2x − 6)? Explain.",
+      "solution": "Set 2x − 6 = 0. Exclude x = 3.",
+      "rubric": [
+        "Set 2x − 6 = 0",
+        "Exclude x = 3"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Simplify (a + b)² − 2ab.",
+      "solution": "Expand to a² + 2ab + b² − 2ab. a² + b².",
+      "rubric": [
+        "Expand to a² + 2ab + b² − 2ab",
+        "a² + b²"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Factor 6x² + 9x completely over integers.",
+      "solution": "Common factor is 3x. 3x(2x + 3).",
+      "rubric": [
+        "Common factor is 3x",
+        "3x(2x + 3)"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Expand (2x − 3)(3x + 4).",
+      "solution": "Products give 6x² + 8x − 9x − 12. Combine 8x − 9x = −x. 6x² − x − 12.",
+      "rubric": [
+        "Products give 6x² + 8x − 9x − 12",
+        "Combine 8x − 9x = −x",
+        "6x² − x − 12"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Factor x² − x − 20.",
+      "solution": "Need a product of −20. −5 and 4 sum to −1. (x − 5)(x + 4).",
+      "rubric": [
+        "Need a product of −20",
+        "−5 and 4 sum to −1",
+        "(x − 5)(x + 4)"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Simplify (x² − 16)/(x − 4) with restrictions.",
+      "solution": "Exclude 4. Factor numerator as (x − 4)(x + 4). The quotient is x + 4 for x ≠ 4.",
+      "rubric": [
+        "Exclude 4",
+        "Factor numerator as (x − 4)(x + 4)",
+        "The quotient is x + 4 for x ≠ 4"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Expand (a + b + c)² by grouping.",
+      "solution": "Write (a + b)² + 2c(a + b) + c². Expand the first square and product. a² + b² + c² + 2ab + 2bc + 2ca.",
+      "rubric": [
+        "Write (a + b)² + 2c(a + b) + c²",
+        "Expand the first square and product",
+        "a² + b² + c² + 2ab + 2bc + 2ca"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Use a cube identity to calculate 21³.",
+      "solution": "Use (20 + 1)³. 8,000 + 1,200 + 60 + 1. 9,261.",
+      "rubric": [
+        "Use (20 + 1)³",
+        "8,000 + 1,200 + 60 + 1",
+        "9,261"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Find k for which x² + kx + 49 is a perfect square of a linear polynomial. Give both possibilities.",
+      "solution": "The constant in the binomial can be 7 or −7 with leading coefficient 1. The cross term is ±14x. k = 14 or −14.",
+      "rubric": [
+        "The constant in the binomial can be 7 or −7 with leading coefficient 1",
+        "The cross term is ±14x",
+        "k = 14 or −14"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Simplify (x + y)³ + (x − y)³.",
+      "solution": "Cubic y terms and x²y terms cancel. The two x³ terms add and the two 3xy² terms add. 2x³ + 6xy².",
+      "rubric": [
+        "Cubic y terms and x²y terms cancel",
+        "The two x³ terms add and the two 3xy² terms add",
+        "2x³ + 6xy²"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Factor 8a³ − b³ and check its first and last terms.",
+      "solution": "Take cubes of 2a and b. (2a − b)(4a² + 2ab + b²). The end products are 8a³ and −b³.",
+      "rubric": [
+        "Take cubes of 2a and b",
+        "(2a − b)(4a² + 2ab + b²)",
+        "The end products are 8a³ and −b³"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "If x + y = 9 and xy = 14, find x² + y².",
+      "solution": "Use (x + y)² = x² + 2xy + y². Subtract 2 × 14 from 81. 53.",
+      "rubric": [
+        "Use (x + y)² = x² + 2xy + y²",
+        "Subtract 2 × 14 from 81",
+        "53"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Is x² + x = 6 an identity? Give one input where it holds and one where it fails.",
+      "solution": "At x = 2 the left side is 6. At x = 0 the left side is 0. It is not an identity.",
+      "rubric": [
+        "At x = 2 the left side is 6",
+        "At x = 0 the left side is 0",
+        "It is not an identity"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Factor 6x² + 11x + 3 by splitting the middle term. Verify.",
+      "solution": "Split 11x into 9x + 2x. Group as 3x(2x + 3) + (2x + 3). Factor to (3x + 1)(2x + 3). Expanding gives 6x² + 9x + 2x + 3.",
+      "rubric": [
+        "Split 11x into 9x + 2x",
+        "Group as 3x(2x + 3) + (2x + 3)",
+        "Factor to (3x + 1)(2x + 3)",
+        "Expanding gives 6x² + 9x + 2x + 3"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Simplify (x² − 9)/(x² + x − 6), including all excluded values.",
+      "solution": "Numerator is (x − 3)(x + 3). Denominator is (x + 3)(x − 2). Exclude −3 and 2. After cancellation the result is (x − 3)/(x − 2) on the original domain.",
+      "rubric": [
+        "Numerator is (x − 3)(x + 3)",
+        "Denominator is (x + 3)(x − 2)",
+        "Exclude −3 and 2",
+        "After cancellation the result is (x − 3)/(x − 2) on the original domain"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Use x + y = 7 and xy = 10 to find x³ + y³ without solving for x and y.",
+      "solution": "Expand (x + y)³. Subtract 3xy(x + y). Evaluate 7³ − 3 × 10 × 7. 343 − 210 = 133.",
+      "rubric": [
+        "Expand (x + y)³",
+        "Subtract 3xy(x + y)",
+        "Evaluate 7³ − 3 × 10 × 7",
+        "343 − 210 = 133"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Use the three-cube identity to show that a + b + c = 0 implies a³ + b³ + c³ = 3abc. Test 1, 2, −3.",
+      "solution": "Factor a³ + b³ + c³ − 3abc as (a + b + c)(a² + b² + c² − ab − bc − ca). The first factor is zero. Rearranging gives the required equality. 1 + 8 − 27 = −18 = 3 × 1 × 2 × (−3).",
+      "rubric": [
+        "Factor a³ + b³ + c³ − 3abc as (a + b + c)(a² + b² + c² − ab − bc − ca)",
+        "The first factor is zero",
+        "Rearranging gives the required equality",
+        "1 + 8 − 27 = −18 = 3 × 1 × 2 × (−3)"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Show that (a + b)² + (a − b)² equals twice the sum of the squares. Apply it to 51² + 49².",
+      "solution": "Expand each square. The cross terms cancel. Two copies of a² + b² remain. Use a = 50, b = 1 to get 2 × 2,501 = 5,002.",
+      "rubric": [
+        "Expand each square",
+        "The cross terms cancel",
+        "Two copies of a² + b² remain",
+        "Use a = 50, b = 1 to get 2 × 2,501 = 5,002"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A learner cancels x in (x + 4)/x to give 4. Correct the algebra, state the restriction and test x = 2.",
+      "solution": "Exclude zero. The numerator is a sum, not a product with common factor x. Divide each term to obtain 1 + 4/x. At x = 2 this gives 3, whereas 4 fails.",
+      "rubric": [
+        "Exclude zero",
+        "The numerator is a sum, not a product with common factor x",
+        "Divide each term to obtain 1 + 4/x",
+        "At x = 2 this gives 3, whereas 4 fails"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Factor x⁴ − 16 as far as possible over integers. Verify by regrouping.",
+      "solution": "Split as (x² − 4)(x² + 4). The first factor splits again into (x − 2)(x + 2). x² + 4 has no real linear factors. Multiplying the two quadratic factors gives x⁴ − 16.",
+      "rubric": [
+        "Split as (x² − 4)(x² + 4)",
+        "The first factor splits again into (x − 2)(x + 2)",
+        "x² + 4 has no real linear factors",
+        "Multiplying the two quadratic factors gives x⁴ − 16"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "For nonzero x with x + 1/x = 5, find x² + 1/x² and x³ + 1/x³.",
+      "solution": "Squaring gives x² + 2 + 1/x² = 25. The first answer is 23. Cubing gives x³ + 1/x³ + 3(x + 1/x) = 125. The second answer is 110.",
+      "rubric": [
+        "Squaring gives x² + 2 + 1/x² = 25",
+        "The first answer is 23",
+        "Cubing gives x³ + 1/x³ + 3(x + 1/x) = 125",
+        "The second answer is 110"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "An open square frame has outer side 2x + 3 and inner side 2x − 3, with x > 1.5. Find the frame area by factoring and check x = 4.",
+      "solution": "Subtract the two squared sides. The difference of lengths is 6 and the sum is 4x. Area is 24x square units. At 4, 11² − 5² = 96 = 24 × 4.",
+      "rubric": [
+        "Subtract the two squared sides",
+        "The difference of lengths is 6 and the sum is 4x",
+        "Area is 24x square units",
+        "At 4, 11² − 5² = 96 = 24 × 4"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Prove that the product of four consecutive integers plus one is a square.",
+      "solution": "Write n(n + 1)(n + 2)(n + 3) + 1. Pair outer and inner factors to get (n² + 3n)(n² + 3n + 2) + 1. Let t = n² + 3n, giving t² + 2t + 1. This is (n² + 3n + 1)².",
+      "rubric": [
+        "Write n(n + 1)(n + 2)(n + 3) + 1",
+        "Pair outer and inner factors to get (n² + 3n)(n² + 3n + 2) + 1",
+        "Let t = n² + 3n, giving t² + 2t + 1",
+        "This is (n² + 3n + 1)²"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Manjari, Grade 9",
+    "part": 1,
+    "edition": "April 2026 first edition",
+    "chapter": 4,
+    "title": "Exploring Algebraic Identities",
+    "pages": "68–91",
+    "url": "https://ncert.nic.in/textbook/pdf/iemh104.pdf"
+  }
+}

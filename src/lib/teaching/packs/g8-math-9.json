@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Locate the hypotenuse and use the sum of squared lengths to solve right-triangle problems.",
+    "revision": [
+      "The hypotenuse lies opposite the right angle.",
+      "For perpendicular legs a and b and hypotenuse c, a² + b² = c².",
+      "To find a leg, subtract the square of the known leg from c².",
+      "A square’s diagonal has length its side times √2."
+    ],
+    "misconception": "The longest side must be identified before substitution. When finding a leg the two known squares are subtracted.",
+    "activity": "Draw a 3 by 4 right triangle on grid paper. Build a square on each side, then compare the unit areas. Ask why a single example tests the rule without proving it for all triangles.",
+    "example": "How long is the diagonal of a 6 cm by 8 cm rectangle?",
+    "steps": [
+      "The adjacent sides form a right angle.",
+      "The diagonal squared is 6² + 8² = 100.",
+      "Take the positive square root to get 10 cm."
+    ],
+    "exit": "A right triangle has hypotenuse 13 cm and leg 5 cm. Find the other leg.",
+    "answer": "Its square is 169 − 25 = 144, so the leg measures 12 cm."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "In triangle ABC, B is a right angle. Identify the hypotenuse and explain.",
+      "solution": "AC. It is opposite B.",
+      "rubric": [
+        "AC",
+        "It is opposite B"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Find the hypotenuse of a right triangle with legs 9 cm and 12 cm.",
+      "solution": "9² + 12² = 225. √225 = 15 cm.",
+      "rubric": [
+        "9² + 12² = 225",
+        "√225 = 15 cm"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "What is the square of the hypotenuse if the legs are 2 and 7 units?",
+      "solution": "2² + 7². 53 square units.",
+      "rubric": [
+        "2² + 7²",
+        "53 square units"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Find the missing leg of a right triangle with hypotenuse 10 and other leg 8.",
+      "solution": "10² − 8² = 36. The leg is 6.",
+      "rubric": [
+        "10² − 8² = 36",
+        "The leg is 6"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Write the exact diagonal of a square of side 5 cm.",
+      "solution": "d² = 25 + 25 = 50. d = 5√2 cm.",
+      "rubric": [
+        "d² = 25 + 25 = 50",
+        "d = 5√2 cm"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Is 6, 8, 11 a Pythagorean triple?",
+      "solution": "36 + 64 = 100. 11² = 121, so no.",
+      "rubric": [
+        "36 + 64 = 100",
+        "11² = 121, so no"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Give a triple obtained by scaling 3, 4, 5 by 4. Check it.",
+      "solution": "12, 16, 20. 144 + 256 = 400.",
+      "rubric": [
+        "12, 16, 20",
+        "144 + 256 = 400"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "A unit square is cut along a diagonal. Give the area and hypotenuse of either triangle.",
+      "solution": "Area is 1/2 square unit. Hypotenuse is √2 units.",
+      "rubric": [
+        "Area is 1/2 square unit",
+        "Hypotenuse is √2 units"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Can the hypotenuse of a right triangle be shorter than one leg? Explain.",
+      "solution": "Its square is the sum of two positive squares. It must be longer than either leg.",
+      "rubric": [
+        "Its square is the sum of two positive squares",
+        "It must be longer than either leg"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Find the side of a square whose diagonal is 8√2 cm.",
+      "solution": "Side equals diagonal divided by √2. 8 cm.",
+      "rubric": [
+        "Side equals diagonal divided by √2",
+        "8 cm"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A rectangular field measures 20 m by 21 m. Find the diagonal and compare with a two-edge walk.",
+      "solution": "Diagonal squared is 400 + 441 = 841. Diagonal is 29 m. The two edges total 41 m, so the diagonal saves 12 m.",
+      "rubric": [
+        "Diagonal squared is 400 + 441 = 841",
+        "Diagonal is 29 m",
+        "The two edges total 41 m, so the diagonal saves 12 m"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A 13 m ladder reaches 12 m up a vertical wall from level ground. Find the horizontal gap.",
+      "solution": "Wall and ground form a right angle. Gap squared is 169 − 144 = 25. Gap is 5 m.",
+      "rubric": [
+        "Wall and ground form a right angle",
+        "Gap squared is 169 − 144 = 25",
+        "Gap is 5 m"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Check whether 7, 24 and 25 satisfy the theorem. Identify the hypotenuse if so.",
+      "solution": "7² + 24² = 49 + 576. 625 = 25². The triple works with hypotenuse 25.",
+      "rubric": [
+        "7² + 24² = 49 + 576",
+        "625 = 25²",
+        "The triple works with hypotenuse 25"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "The legs of a right triangle are both 7 cm. Find the hypotenuse exactly and approximately using √2 ≈ 1.414.",
+      "solution": "c² = 98. c = 7√2 cm. Approximately 9.898 cm.",
+      "rubric": [
+        "c² = 98",
+        "c = 7√2 cm",
+        "Approximately 9.898 cm"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A square has diagonal 10 cm. Find its area without finding a decimal side.",
+      "solution": "Let its side be s. 2s² = 100. The area s² is 50 cm².",
+      "rubric": [
+        "Let its side be s",
+        "2s² = 100",
+        "The area s² is 50 cm²"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Use squares to show that √2 lies between 1.4 and 1.5.",
+      "solution": "1.4² = 1.96. 1.5² = 2.25. Since 1.96 < 2 < 2.25, the bound follows.",
+      "rubric": [
+        "1.4² = 1.96",
+        "1.5² = 2.25",
+        "Since 1.96 < 2 < 2.25, the bound follows"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A right triangle has legs 8 cm and 15 cm. Find its perimeter.",
+      "solution": "Hypotenuse squared is 64 + 225 = 289. Hypotenuse is 17 cm. Perimeter is 40 cm.",
+      "rubric": [
+        "Hypotenuse squared is 64 + 225 = 289",
+        "Hypotenuse is 17 cm",
+        "Perimeter is 40 cm"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A wire joins points 12 m apart horizontally and 5 m apart vertically. Give the shortest straight length.",
+      "solution": "The perpendicular differences are the legs. Length squared is 144 + 25 = 169. Length is 13 m.",
+      "rubric": [
+        "The perpendicular differences are the legs",
+        "Length squared is 144 + 25 = 169",
+        "Length is 13 m"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A square has area 18 cm². Find the area of the square built on its diagonal and the diagonal length.",
+      "solution": "Each leg square has area 18 cm². The diagonal square has area 36 cm². The diagonal measures 6 cm.",
+      "rubric": [
+        "Each leg square has area 18 cm²",
+        "The diagonal square has area 36 cm²",
+        "The diagonal measures 6 cm"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Is 1.414 exactly √2? Verify by squaring.",
+      "solution": "1.414² = 1.999396. This is less than 2. 1.414 is a lower approximation.",
+      "rubric": [
+        "1.414² = 1.999396",
+        "This is less than 2",
+        "1.414 is a lower approximation"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A rectangle has diagonal 25 cm and width 7 cm. Find length, area and perimeter.",
+      "solution": "Length squared is 625 − 49 = 576. Length is 24 cm. Area is 168 cm². Perimeter is 62 cm.",
+      "rubric": [
+        "Length squared is 625 − 49 = 576",
+        "Length is 24 cm",
+        "Area is 168 cm²",
+        "Perimeter is 62 cm"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "An isosceles triangle has sides 13, 13 and 10 cm. Find its height to the 10 cm side and area.",
+      "solution": "The altitude bisects the base into 5 cm halves. Height squared is 169 − 25 = 144. Height is 12 cm. Area is 10 × 12 ÷ 2 = 60 cm².",
+      "rubric": [
+        "The altitude bisects the base into 5 cm halves",
+        "Height squared is 169 − 25 = 144",
+        "Height is 12 cm",
+        "Area is 10 × 12 ÷ 2 = 60 cm²"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "An equilateral triangle has side 8 cm. Find exact height and area.",
+      "solution": "The altitude bisects the base into 4 cm halves. Height squared is 64 − 16 = 48. Height is 4√3 cm. Area is 16√3 cm².",
+      "rubric": [
+        "The altitude bisects the base into 4 cm halves",
+        "Height squared is 64 − 16 = 48",
+        "Height is 4√3 cm",
+        "Area is 16√3 cm²"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A person walks 5 km east and 12 km north. Compare the direct distance with the distance walked. State the assumption.",
+      "solution": "East and north are perpendicular on a flat map. Direct distance is √(25 + 144) = 13 km. Walked distance is 17 km. The direct route would save 4 km.",
+      "rubric": [
+        "East and north are perpendicular on a flat map",
+        "Direct distance is √(25 + 144) = 13 km",
+        "Walked distance is 17 km",
+        "The direct route would save 4 km"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Explain why scaling every side of a 3, 4, 5 triangle by a positive number k preserves the squared relation. Test k = 5.",
+      "solution": "New sides are 3k, 4k, 5k. Leg squares add to 9k² + 16k². 25k² equals (5k)². At k = 5, 225 + 400 = 625.",
+      "rubric": [
+        "New sides are 3k, 4k, 5k",
+        "Leg squares add to 9k² + 16k²",
+        "25k² equals (5k)²",
+        "At k = 5, 225 + 400 = 625"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A vertical pole breaks 5 m above the ground. Its tip reaches level ground 12 m from the foot. Find original height assuming the broken part remains attached.",
+      "solution": "The remaining pole and ground are perpendicular. Broken part squared is 5² + 12² = 169. The broken part is 13 m. The original height was 18 m.",
+      "rubric": [
+        "The remaining pole and ground are perpendicular",
+        "Broken part squared is 5² + 12² = 169",
+        "The broken part is 13 m",
+        "The original height was 18 m"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A square of side 6 cm has its edge midpoints joined in order. Find the inner square’s side and compare areas.",
+      "solution": "Adjacent midpoints differ by 3 cm in two perpendicular directions. The new side is √18 = 3√2 cm. Inner area is 18 cm². The original area is 36 cm², so the inner area is half.",
+      "rubric": [
+        "Adjacent midpoints differ by 3 cm in two perpendicular directions",
+        "The new side is √18 = 3√2 cm",
+        "Inner area is 18 cm²",
+        "The original area is 36 cm², so the inner area is half"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A pupil claims the unknown leg of a right triangle is 17 when its hypotenuse is 13 and one leg is 4. Correct this and give a bound.",
+      "solution": "17 exceeds the hypotenuse, so cannot be a leg. The leg squared is 169 − 16 = 153. The leg is √153. Since 144 < 153 < 169, it is between 12 and 13.",
+      "rubric": [
+        "17 exceeds the hypotenuse, so cannot be a leg",
+        "The leg squared is 169 − 16 = 153",
+        "The leg is √153",
+        "Since 144 < 153 < 169, it is between 12 and 13"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Two perpendicular legs are 0.9 m and 120 cm. Find the hypotenuse in centimetres and metres and verify.",
+      "solution": "0.9 m = 90 cm. 90² + 120² = 22,500. Hypotenuse is 150 cm or 1.5 m. 0.9² + 1.2² = 2.25 = 1.5².",
+      "rubric": [
+        "0.9 m = 90 cm",
+        "90² + 120² = 22,500",
+        "Hypotenuse is 150 cm or 1.5 m",
+        "0.9² + 1.2² = 2.25 = 1.5²"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A square has side s. Explain how to construct a square of twice its area using one of its diagonals. Verify for side 4 cm.",
+      "solution": "Draw the original diagonal. Its square is s² + s² = 2s². Construct a new square using this diagonal as one side. For s = 4 cm the area grows from 16 to 32 cm².",
+      "rubric": [
+        "Draw the original diagonal",
+        "Its square is s² + s² = 2s²",
+        "Construct a new square using this diagonal as one side",
+        "For s = 4 cm the area grows from 16 to 32 cm²"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 8",
+    "part": 2,
+    "edition": "December 2025 first edition",
+    "chapter": 2,
+    "title": "The Baudhayana–Pythagoras Theorem",
+    "pages": "33–54",
+    "url": "https://ncert.nic.in/textbook/pdf/hegp202.pdf"
+  }
+}

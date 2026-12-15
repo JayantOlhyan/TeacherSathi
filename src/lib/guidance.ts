@@ -1,15 +1,9 @@
+import routes from "./teaching/routes.json";
 import { hasQuiz } from "./data/availableQuizzes";
 import { NCERT_SYLLABUS } from "./data/ncertSyllabus";
 
 type Request = { grade: string; subject: string; chapter: string; prompt: string };
 type Guidance = { message: string; links: { href: string; label: string }[] };
-
-// Contiguous chapter ranges in teaching/index.ts. Do not ship the question banks to the browser.
-const lastPackedChapter: Record<string, number> = {
-  "class-6/mathematics": 10,
-  "class-10/mathematics": 14,
-  "class-10/science": 13,
-};
 
 const tasks = [
   [/\b(?:quiz(?:zes)?|mcqs?)\b|क्विज़?|बहुविकल्पी|प्रश्नोत्तरी|एमसीक्यू/i, "quiz", "Quiz", "प्रश्नोत्तरी"],
@@ -36,7 +30,7 @@ export function getGuidance({ grade, subject, chapter, prompt }: Request): Guida
 
   const base = `/content/${grade}/${subject}/${chapter}`;
   const title = hi ? info.hi : info.en;
-  const pack = info.id <= (lastPackedChapter[`${grade}/${subject}`] ?? 0);
+  const pack = Object.hasOwn(routes, `${grade}/${subject}/${chapter}`);
   const links: Guidance["links"] = [];
   const missing: string[] = [];
   for (const [pattern, view, en, hindi] of tasks) {

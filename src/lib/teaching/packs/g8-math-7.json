@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Compare ratios, recognise direct proportion and divide a total into unequal shares.",
+    "revision": [
+      "Compare lengths or masses in the same unit.",
+      "Equivalent ratios multiply both quantities by the same positive factor.",
+      "In direct proportion the amount per unit stays fixed.",
+      "When dividing a total, add the ratio terms to count all equal parts."
+    ],
+    "misconception": "Adding the same amount to both terms generally changes a ratio. Doubling both leaves it unchanged.",
+    "activity": "Build two patterns with 2 green and 3 white counters in each group. Combine them. Have learners compare the ratios before and after adding one counter of each colour.",
+    "example": "How do we share 45 counters in the ratio 2 to 3?",
+    "steps": [
+      "There are 2 + 3 = 5 equal parts.",
+      "One part contains 45 ÷ 5 = 9 counters.",
+      "The shares are 18 and 27. They add to 45."
+    ],
+    "exit": "Are 6 to 9 and 14 to 21 equivalent? Justify.",
+    "answer": "Yes. Divide the first pair by 3 and the second by 7 to get 2 to 3."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Reduce 42 to 56 to simplest form.",
+      "solution": "Divide both terms by 14. 3 to 4.",
+      "rubric": [
+        "Divide both terms by 14",
+        "3 to 4"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Compare 80 cm to 2 m as a simplified ratio.",
+      "solution": "2 m = 200 cm. 80 to 200 reduces to 2 to 5.",
+      "rubric": [
+        "2 m = 200 cm",
+        "80 to 200 reduces to 2 to 5"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Complete the proportion 3 to 5 equals 21 to x.",
+      "solution": "Multiply both terms by 7. x = 35.",
+      "rubric": [
+        "Multiply both terms by 7",
+        "x = 35"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Six notebooks cost ₹90 at the same rate. Find one notebook’s price.",
+      "solution": "90 ÷ 6. ₹15.",
+      "rubric": [
+        "90 ÷ 6",
+        "₹15"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Write a ratio equivalent to 4 to 9 with second term 36.",
+      "solution": "Scale by 4. 16 to 36.",
+      "rubric": [
+        "Scale by 4",
+        "16 to 36"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Three red and eight blue tokens are in a bag. Give the red to blue and red to total ratios.",
+      "solution": "3 to 8. 3 to 11.",
+      "rubric": [
+        "3 to 8",
+        "3 to 11"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "A ribbon is 1.25 m long. Convert it to centimetres.",
+      "solution": "1 m = 100 cm. 1.25 × 100 = 125 cm.",
+      "rubric": [
+        "1 m = 100 cm",
+        "1.25 × 100 = 125 cm"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Are 12 to 18 and 8 to 10 equivalent?",
+      "solution": "The first reduces to 2 to 3. The second gives 4 to 5, so no.",
+      "rubric": [
+        "The first reduces to 2 to 3",
+        "The second gives 4 to 5, so no"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "At constant speed 140 km takes two hours. How far in 30 minutes?",
+      "solution": "One hour covers 70 km. Half an hour covers 35 km.",
+      "rubric": [
+        "One hour covers 70 km",
+        "Half an hour covers 35 km"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "What fraction of the total is the smaller share in the ratio 5 to 7?",
+      "solution": "There are 12 equal parts. The smaller share is 5/12.",
+      "rubric": [
+        "There are 12 equal parts",
+        "The smaller share is 5/12"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Divide ₹540 between two pupils in the ratio 4 to 5.",
+      "solution": "There are 9 parts. Each part is ₹60. Shares are ₹240 and ₹300.",
+      "rubric": [
+        "There are 9 parts",
+        "Each part is ₹60",
+        "Shares are ₹240 and ₹300"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A drink uses 3 cups of pulp for 8 cups of water. How much pulp goes with 20 cups of water?",
+      "solution": "The water factor is 20 ÷ 8 = 2.5. Apply the same factor to the pulp. 3 × 2.5 = 7.5 cups.",
+      "rubric": [
+        "The water factor is 20 ÷ 8 = 2.5",
+        "Apply the same factor to the pulp",
+        "3 × 2.5 = 7.5 cups"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Compare ₹72 for 6 pens with ₹95 for 8 identical pens. Which costs less per pen?",
+      "solution": "First rate is ₹12. Second rate is ₹11.875. The second pack has the lower unit cost.",
+      "rubric": [
+        "First rate is ₹12",
+        "Second rate is ₹11.875",
+        "The second pack has the lower unit cost"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A print shop charges ₹20 plus ₹2 per page. Is cost directly proportional to pages? Test 10 and 20 pages.",
+      "solution": "10 pages cost ₹40. 20 pages cost ₹60. Doubling the page count does not double the cost.",
+      "rubric": [
+        "10 pages cost ₹40",
+        "20 pages cost ₹60",
+        "Doubling the page count does not double the cost"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Express 90 minutes to 2 hours in simplest form and explain the conversion.",
+      "solution": "2 hours = 120 minutes. 90 to 120 uses the same units. Divide by 30 to get 3 to 4.",
+      "rubric": [
+        "2 hours = 120 minutes",
+        "90 to 120 uses the same units",
+        "Divide by 30 to get 3 to 4"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A recipe for 4 uses 250 g flour. How much is needed for 10 equal servings?",
+      "solution": "Scale by 10/4. 250 × 2.5 = 625. Use 625 g flour.",
+      "rubric": [
+        "Scale by 10/4",
+        "250 × 2.5 = 625",
+        "Use 625 g flour"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Test 15 to 25 and 21 to 35 by cross products.",
+      "solution": "15 × 35 = 525. 25 × 21 = 525. The ratios are equal.",
+      "rubric": [
+        "15 × 35 = 525",
+        "25 × 21 = 525",
+        "The ratios are equal"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A rectangle has dimensions 8 cm and 12 cm. Enlarge both by factor 1.5 and check the ratio.",
+      "solution": "The new lengths are 12 cm and 18 cm. 8 to 12 simplifies to 2 to 3. 12 to 18 also gives 2 to 3.",
+      "rubric": [
+        "The new lengths are 12 cm and 18 cm",
+        "8 to 12 simplifies to 2 to 3",
+        "12 to 18 also gives 2 to 3"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A class has girls and boys in the ratio 7 to 5. There are 20 boys. Find the girls and the total.",
+      "solution": "One part is 4 pupils. There are 28 girls. Total is 48 pupils.",
+      "rubric": [
+        "One part is 4 pupils",
+        "There are 28 girls",
+        "Total is 48 pupils"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Why does adding 2 to each term of 2 to 3 fail to preserve the ratio? Give a correct equivalent.",
+      "solution": "The new ratio is 4 to 5. Cross products 10 and 12 differ. Doubling instead gives 4 to 6.",
+      "rubric": [
+        "The new ratio is 4 to 5",
+        "Cross products 10 and 12 differ",
+        "Doubling instead gives 4 to 6"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Blue to yellow paint is mixed in the ratio 2 to 5. Find both quantities in 3.5 L, then scale the batch to 7 L.",
+      "solution": "Seven parts give 0.5 L per part. Use 1 L blue and 2.5 L yellow. The larger batch doubles both quantities. Use 2 L blue and 5 L yellow.",
+      "rubric": [
+        "Seven parts give 0.5 L per part",
+        "Use 1 L blue and 2.5 L yellow",
+        "The larger batch doubles both quantities",
+        "Use 2 L blue and 5 L yellow"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Three equal packets of rice weigh 2.4 kg. Find the weight of eight packets in grams and verify the unit rate.",
+      "solution": "One packet is 0.8 kg. Eight weigh 6.4 kg. This equals 6,400 g. 6,400 ÷ 8 = 800 g per packet.",
+      "rubric": [
+        "One packet is 0.8 kg",
+        "Eight weigh 6.4 kg",
+        "This equals 6,400 g",
+        "6,400 ÷ 8 = 800 g per packet"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "If 5 m of cloth costs ₹450, how much cloth can be bought for ₹1,080? Show two proportional methods.",
+      "solution": "One metre costs ₹90. 1,080 ÷ 90 = 12 m. Alternatively scale by 1,080 ÷ 450 = 2.4. 5 × 2.4 = 12 m.",
+      "rubric": [
+        "One metre costs ₹90",
+        "1,080 ÷ 90 = 12 m",
+        "Alternatively scale by 1,080 ÷ 450 = 2.4",
+        "5 × 2.4 = 12 m"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A box contains red and blue marbles in the ratio 3 to 4. There are 8 more blue than red. Find both counts and check.",
+      "solution": "The difference represents one part. Each part has 8 marbles. Red count is 24 and blue count is 32. 32 − 24 = 8 and 24 to 32 reduces to 3 to 4.",
+      "rubric": [
+        "The difference represents one part",
+        "Each part has 8 marbles",
+        "Red count is 24 and blue count is 32",
+        "32 − 24 = 8 and 24 to 32 reduces to 3 to 4"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "For pairs (2, 7), (4, 14), (8, 27), test direct proportion and correct the last second value.",
+      "solution": "7 ÷ 2 = 3.5. 14 ÷ 4 = 3.5. 27 ÷ 8 differs, so direct proportion fails. Replace 27 with 8 × 3.5 = 28.",
+      "rubric": [
+        "7 ÷ 2 = 3.5",
+        "14 ÷ 4 = 3.5",
+        "27 ÷ 8 differs, so direct proportion fails",
+        "Replace 27 with 8 × 3.5 = 28"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A syrup uses 2 cups of concentrate to 7 of water. Another uses 3 to 10. Compare the concentrate fractions and decide which tastes stronger with the same concentrate.",
+      "solution": "First fraction is 2/9. Second is 3/13. 2 × 13 = 26 and 3 × 9 = 27. The second contains the larger share of concentrate.",
+      "rubric": [
+        "First fraction is 2/9",
+        "Second is 3/13",
+        "2 × 13 = 26 and 3 × 9 = 27",
+        "The second contains the larger share of concentrate"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A car travels 18 km per litre at a steady rate. Starting with 12 L, how much fuel remains after 135 km? Verify using distance.",
+      "solution": "Required fuel is 135 ÷ 18 = 7.5 L. Remaining fuel is 4.5 L. The remaining range is 81 km. 135 + 81 = 216 km, equal to 12 × 18.",
+      "rubric": [
+        "Required fuel is 135 ÷ 18 = 7.5 L",
+        "Remaining fuel is 4.5 L",
+        "The remaining range is 81 km",
+        "135 + 81 = 216 km, equal to 12 × 18"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Can 50 whole books be divided exactly in the ratio 3 to 4? Find the nearest workable total and shares.",
+      "solution": "The total must be divisible by 7. 50 leaves remainder 1. 49 is closer than 56. Seven per part gives 21 and 28 books.",
+      "rubric": [
+        "The total must be divisible by 7",
+        "50 leaves remainder 1",
+        "49 is closer than 56",
+        "Seven per part gives 21 and 28 books"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A 2 m stick is cut in the ratio 3 to 5. Express each piece in centimetres and check the ratio.",
+      "solution": "Total is 200 cm. Eight parts give 25 cm per part. Lengths are 75 cm and 125 cm. Dividing both by 25 recovers 3 to 5.",
+      "rubric": [
+        "Total is 200 cm",
+        "Eight parts give 25 cm per part",
+        "Lengths are 75 cm and 125 cm",
+        "Dividing both by 25 recovers 3 to 5"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A price table shows 2 kg for ₹84 and 5 kg for ₹210. Assuming direct proportion, find the price of 3.5 kg and explain what the given data establish.",
+      "solution": "84 ÷ 2 = ₹42 per kg. 210 ÷ 5 = ₹42 per kg. At that rate 3.5 kg costs ₹147. The two observations agree with direct proportion but cannot rule out other prices elsewhere.",
+      "rubric": [
+        "84 ÷ 2 = ₹42 per kg",
+        "210 ÷ 5 = ₹42 per kg",
+        "At that rate 3.5 kg costs ₹147",
+        "The two observations agree with direct proportion but cannot rule out other prices elsewhere"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 8",
+    "part": 1,
+    "edition": "January 2026 reprint",
+    "chapter": 7,
+    "title": "Proportional Reasoning-1",
+    "pages": "159–177",
+    "url": "https://ncert.nic.in/textbook/pdf/hegp107.pdf"
+  }
+}

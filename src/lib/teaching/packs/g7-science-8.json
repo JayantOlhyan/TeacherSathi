@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Measurement of Time and Motion",
+    "url": "https://ncert.nic.in/textbook/pdf/gecu108.pdf",
+    "pages": "105–120"
+  },
+  "lesson": {
+    "objective": "Calculate speed and use equal time intervals to judge whether straight-line motion is uniform.",
+    "revision": [
+      "A repeating event can be used to measure time.",
+      "The time period is the time for one complete oscillation.",
+      "Average speed is total distance divided by total elapsed time.",
+      "Uniform linear motion covers equal distances in any equal time intervals along a straight line."
+    ],
+    "misconception": "A journey’s average speed does not reveal every change in speed or each stop.",
+    "activity": "Use a teacher’s pendulum demonstration. Choose one extreme as the start, time ten complete returns and divide by ten. Compare group readings and discuss timing errors.",
+    "example": "A bus travels 36 km in 45 minutes. Find its average speed in km/h.",
+    "steps": [
+      "Convert 45 minutes to 0.75 hours.",
+      "Divide 36 km by 0.75 h.",
+      "Average speed is 48 km/h."
+    ],
+    "exit": "A pendulum completes 20 oscillations in 30 seconds. What is its period?",
+    "answer": "30 ÷ 20 gives 1.5 seconds per oscillation."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Name the SI units of time and speed.",
+      "solution": "Time uses seconds. Speed uses metres per second.",
+      "rubric": [
+        "Time uses seconds.",
+        "Speed uses metres per second."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Define one complete pendulum oscillation.",
+      "solution": "The bob travels from one extreme to the other. It returns to the starting extreme.",
+      "rubric": [
+        "The bob travels from one extreme to the other.",
+        "It returns to the starting extreme."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Convert 4 minutes into seconds.",
+      "solution": "A minute has 60 seconds. 4 × 60 = 240 seconds.",
+      "rubric": [
+        "A minute has 60 seconds.",
+        "4 × 60 = 240 seconds."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Find the speed for 80 m in 20 s.",
+      "solution": "Divide 80 by 20. The speed is 4 m/s.",
+      "rubric": [
+        "Divide 80 by 20.",
+        "The speed is 4 m/s."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A cyclist rides at 12 km/h for 2 hours. Find the distance.",
+      "solution": "Multiply speed by time. 12 × 2 = 24 km.",
+      "rubric": [
+        "Multiply speed by time.",
+        "12 × 2 = 24 km."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "What is the period of 10 swings in 18 s?",
+      "solution": "Divide total time by 10. The period is 1.8 s.",
+      "rubric": [
+        "Divide total time by 10.",
+        "The period is 1.8 s."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Why can a sundial fail indoors?",
+      "solution": "It needs direct sunlight. Without light there is no usable shadow.",
+      "rubric": [
+        "It needs direct sunlight.",
+        "Without light there is no usable shadow."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Give two examples of periodic motion.",
+      "solution": "A pendulum swinging regularly is one. A clock hand rotating regularly is another.",
+      "rubric": [
+        "A pendulum swinging regularly is one.",
+        "A clock hand rotating regularly is another."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "A runner covers 150 m at 5 m/s. Find the time.",
+      "solution": "Divide distance by speed. 150 ÷ 5 = 30 s.",
+      "rubric": [
+        "Divide distance by speed.",
+        "150 ÷ 5 = 30 s."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Why include units in a speed?",
+      "solution": "Speed compares distance with time. The same number means different speeds in different units.",
+      "rubric": [
+        "Speed compares distance with time.",
+        "The same number means different speeds in different units."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Convert 72 km/h to m/s.",
+      "solution": "72 km equals 72000 m. An hour equals 3600 s. 72000 ÷ 3600 = 20 m/s.",
+      "rubric": [
+        "72 km equals 72000 m.",
+        "An hour equals 3600 s.",
+        "72000 ÷ 3600 = 20 m/s."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A cart moves 2, 4 and 6 m in successive seconds. Is its motion uniform?",
+      "solution": "The intervals are equal. The distances differ. The motion is non-uniform.",
+      "rubric": [
+        "The intervals are equal.",
+        "The distances differ.",
+        "The motion is non-uniform."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Compare 100 m in 20 s with 120 m in 30 s.",
+      "solution": "The first speed is 5 m/s. The second is 4 m/s. The first is faster by 1 m/s.",
+      "rubric": [
+        "The first speed is 5 m/s.",
+        "The second is 4 m/s.",
+        "The first is faster by 1 m/s."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Why time many oscillations instead of one?",
+      "solution": "Starting and stopping introduce reaction delays. A longer interval reduces their relative effect. Divide by the count to estimate one period.",
+      "rubric": [
+        "Starting and stopping introduce reaction delays.",
+        "A longer interval reduces their relative effect.",
+        "Divide by the count to estimate one period."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A bus travels 30 km, rests and travels 60 km in a total of 3 h. Find average speed.",
+      "solution": "Total distance is 90 km. Elapsed time includes rest. 90 ÷ 3 = 30 km/h.",
+      "rubric": [
+        "Total distance is 90 km.",
+        "Elapsed time includes rest.",
+        "90 ÷ 3 = 30 km/h."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Describe a simple pendulum.",
+      "solution": "A small bob hangs from a thread. The upper end is fixed. The displaced bob swings about its resting position.",
+      "rubric": [
+        "A small bob hangs from a thread.",
+        "The upper end is fixed.",
+        "The displaced bob swings about its resting position."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A train at 60 km/h travels for 25 min. Find distance.",
+      "solution": "25 min equals 25/60 h. Multiply 60 by 25/60. Distance is 25 km.",
+      "rubric": [
+        "25 min equals 25/60 h.",
+        "Multiply 60 by 25/60.",
+        "Distance is 25 km."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "How would you measure walking speed along a corridor?",
+      "solution": "Measure a fixed straight distance. Time the walk. Divide the distance by elapsed time.",
+      "rubric": [
+        "Measure a fixed straight distance.",
+        "Time the walk.",
+        "Divide the distance by elapsed time."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A clock loses 2 s every hour. Find the loss after half a day.",
+      "solution": "Half a day is 12 hours. Multiply 2 seconds by 12. It loses 24 seconds.",
+      "rubric": [
+        "Half a day is 12 hours.",
+        "Multiply 2 seconds by 12.",
+        "It loses 24 seconds."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Why might a straight-moving bus have non-uniform motion?",
+      "solution": "It may accelerate from stops. It may slow near crossings. Equal times then cover unequal distances.",
+      "rubric": [
+        "It may accelerate from stops.",
+        "It may slow near crossings.",
+        "Equal times then cover unequal distances."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A car drives 60 km in 1 h and 60 km in 2 h. Find average speed and explain why averaging 60 and 30 fails.",
+      "solution": "Total distance is 120 km. Total time is 3 h. Average speed is 40 km/h. The two speeds lasted different times.",
+      "rubric": [
+        "Total distance is 120 km.",
+        "Total time is 3 h.",
+        "Average speed is 40 km/h.",
+        "The two speeds lasted different times."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A toy’s positions at 0, 2, 4 and 6 seconds are 0, 6, 12 and 20 m along a line. Analyse.",
+      "solution": "First interval covers 6 m. Second covers 6 m. Third covers 8 m. Distances differ so speed was not uniform.",
+      "rubric": [
+        "First interval covers 6 m.",
+        "Second covers 6 m.",
+        "Third covers 8 m.",
+        "Distances differ so speed was not uniform."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Two pendulums take 24 and 30 s for 15 full oscillations. Compare periods.",
+      "solution": "The first period is 1.6 s. The second is 2 s. The second takes 0.4 s longer per swing. The first completes more swings in a fixed duration.",
+      "rubric": [
+        "The first period is 1.6 s.",
+        "The second is 2 s.",
+        "The second takes 0.4 s longer per swing.",
+        "The first completes more swings in a fixed duration."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Convert 10 m/s to km/h and find distance in 15 min at that speed.",
+      "solution": "An hour has 3600 seconds. 10 m/s gives 36000 m per hour. This is 36 km/h. A quarter hour gives 9 km.",
+      "rubric": [
+        "An hour has 3600 seconds.",
+        "10 m/s gives 36000 m per hour.",
+        "This is 36 km/h.",
+        "A quarter hour gives 9 km."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Plan a test of how pendulum length affects period.",
+      "solution": "Keep the bob unchanged. Use different measured thread lengths. Use a similar small release angle. Time equal counts and compare periods.",
+      "rubric": [
+        "Keep the bob unchanged.",
+        "Use different measured thread lengths.",
+        "Use a similar small release angle.",
+        "Time equal counts and compare periods."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A cyclist covers 6 km in 20 min and waits 10 min. Compare average speeds before and after waiting.",
+      "solution": "Riding time is one third hour. Riding speed averages 18 km/h. Total elapsed time becomes half an hour. Overall speed averages 12 km/h.",
+      "rubric": [
+        "Riding time is one third hour.",
+        "Riding speed averages 18 km/h.",
+        "Total elapsed time becomes half an hour.",
+        "Overall speed averages 12 km/h."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Two runners finish 200 m in 40 s and 50 s. Compare times and speeds.",
+      "solution": "The first is 10 s quicker. First average speed is 5 m/s. Second average speed is 4 m/s. The difference is 1 m/s.",
+      "rubric": [
+        "The first is 10 s quicker.",
+        "First average speed is 5 m/s.",
+        "Second average speed is 4 m/s.",
+        "The difference is 1 m/s."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A train must cover 180 km in 3 hours. It covers 50 km in the first hour. What average speed is needed next?",
+      "solution": "Remaining distance is 130 km. Time left is 2 h. Divide 130 by 2. Required average speed is 65 km/h.",
+      "rubric": [
+        "Remaining distance is 130 km.",
+        "Time left is 2 h.",
+        "Divide 130 by 2.",
+        "Required average speed is 65 km/h."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A pendulum moves from left to right in 0.8 s. Find the time for five complete oscillations assuming regular motion.",
+      "solution": "The one-way trip is half a cycle. A full period is 1.6 s. Five periods take 5 × 1.6 s. Total time is 8 s.",
+      "rubric": [
+        "The one-way trip is half a cycle.",
+        "A full period is 1.6 s.",
+        "Five periods take 5 × 1.6 s.",
+        "Total time is 8 s."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A pupil records 15 m every 3 s for four intervals. Interpret and state a limit.",
+      "solution": "Distance totals 60 m. Time totals 12 s. Average speed is 5 m/s. Equal readings support uniform motion but may hide changes within intervals.",
+      "rubric": [
+        "Distance totals 60 m.",
+        "Time totals 12 s.",
+        "Average speed is 5 m/s.",
+        "Equal readings support uniform motion but may hide changes within intervals."
+      ]
+    }
+  ]
+}

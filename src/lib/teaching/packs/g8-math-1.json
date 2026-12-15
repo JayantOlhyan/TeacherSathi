@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Use equal rows and layers to explain squares, cubes and their roots.",
+    "revision": [
+      "A square array of side n contains n² objects.",
+      "A cube of edge n units contains n layers of n² unit cubes.",
+      "Pair prime factors for a square and group them in threes for a cube.",
+      "The next square adds a row and a column with one shared corner."
+    ],
+    "misconception": "The exponent counts equal factors. Cubing 4 gives 4 × 4 × 4, whereas tripling gives 3 × 4.",
+    "activity": "Give each group 27 small cubes. Build one 3 by 3 layer, then a solid cube. Ask what must change to make a 4 by 4 by 4 cube. Count the extra cubes by subtraction.",
+    "example": "How can 64 be both a square and a cube?",
+    "steps": [
+      "Arrange 64 counters as eight rows of eight.",
+      "Rearrange 64 unit cubes as four layers of sixteen.",
+      "The square root is 8 and the cube root is 4."
+    ],
+    "exit": "What is the smallest positive integer that multiplies 18 into a square?",
+    "answer": "18 = 2 × 3². Another factor of 2 gives 36 = 6²."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Square 17 and check its units digit.",
+      "solution": "17 × 17 = 289. 7 × 7 ends in 9.",
+      "rubric": [
+        "17 × 17 = 289",
+        "7 × 7 ends in 9"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "How many cubes are in five layers of a 5 by 5 array?",
+      "solution": "Each layer holds 25. Five layers hold 125.",
+      "rubric": [
+        "Each layer holds 25",
+        "Five layers hold 125"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Is 182 a perfect square? Use the units digit.",
+      "solution": "Squares can end in 0, 1, 4, 5, 6 or 9. An ending of 2 rules it out.",
+      "rubric": [
+        "Squares can end in 0, 1, 4, 5, 6 or 9",
+        "An ending of 2 rules it out"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Give the square root of 324 and verify it.",
+      "solution": "18. 18 × 18 = 324.",
+      "rubric": [
+        "18",
+        "18 × 18 = 324"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "How many integers lie strictly between 7² and 8²?",
+      "solution": "64 − 49 = 15. Exclude endpoints to get 14.",
+      "rubric": [
+        "64 − 49 = 15",
+        "Exclude endpoints to get 14"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Find the cube root of 343 and check.",
+      "solution": "7. 7 × 7 × 7 = 343.",
+      "rubric": [
+        "7",
+        "7 × 7 × 7 = 343"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Write 81 as a sum of consecutive odd numbers beginning at 1. State the count.",
+      "solution": "1 + 3 + 5 + 7 + 9 + 11 + 13 + 15 + 17. Nine terms give 9².",
+      "rubric": [
+        "1 + 3 + 5 + 7 + 9 + 11 + 13 + 15 + 17",
+        "Nine terms give 9²"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Which consecutive integers bound √70?",
+      "solution": "8² = 64 and 9² = 81. 8 < √70 < 9.",
+      "rubric": [
+        "8² = 64 and 9² = 81",
+        "8 < √70 < 9"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Find a two-digit whole number that is both square and cube. Show both forms.",
+      "solution": "64 = 8². 64 = 4³.",
+      "rubric": [
+        "64 = 8²",
+        "64 = 4³"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "A square tile has area 121 cm². Find its side length.",
+      "solution": "Side is √121 cm. 11 cm.",
+      "rubric": [
+        "Side is √121 cm",
+        "11 cm"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Find the least positive multiplier making 75 a square.",
+      "solution": "75 = 3 × 5². Pair the single 3 by multiplying by 3. 225 = 15².",
+      "rubric": [
+        "75 = 3 × 5²",
+        "Pair the single 3 by multiplying by 3",
+        "225 = 15²"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "How many counters complete a 15 by 15 square from 210? Show the largest full square already possible.",
+      "solution": "14² = 196. 15² = 225, so 14 is the largest side now. 15 more counters are needed.",
+      "rubric": [
+        "14² = 196",
+        "15² = 225, so 14 is the largest side now",
+        "15 more counters are needed"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A cube of volume 216 cm³ is built from unit cubes. Find its edge and the count per layer.",
+      "solution": "6³ = 216. The edge measures 6 cm. Each layer contains 36 cubes.",
+      "rubric": [
+        "6³ = 216",
+        "The edge measures 6 cm",
+        "Each layer contains 36 cubes"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Use the next odd number to find 26² from 25².",
+      "solution": "25² = 625. The next odd number is 2 × 25 + 1 = 51. 625 + 51 = 676.",
+      "rubric": [
+        "25² = 625",
+        "The next odd number is 2 × 25 + 1 = 51",
+        "625 + 51 = 676"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Can a perfect square end in exactly three zeros? Give a reason.",
+      "solution": "Each trailing zero needs a pair of factors 2 and 5. In a square both prime counts are even. The smaller count is even, so exactly three zeros are impossible.",
+      "rubric": [
+        "Each trailing zero needs a pair of factors 2 and 5",
+        "In a square both prime counts are even",
+        "The smaller count is even, so exactly three zeros are impossible"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Find the least positive divisor by which to divide 128 to get a perfect cube.",
+      "solution": "128 = 2⁷. Remove one factor 2 to leave six copies. 128 ÷ 2 = 64 = 4³.",
+      "rubric": [
+        "128 = 2⁷",
+        "Remove one factor 2 to leave six copies",
+        "128 ÷ 2 = 64 = 4³"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Which is greater, 11² or 5³? Find the difference.",
+      "solution": "11² = 121. 5³ = 125. The cube is greater by 4.",
+      "rubric": [
+        "11² = 121",
+        "5³ = 125",
+        "The cube is greater by 4"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A square garden has perimeter 52 m. Determine its area.",
+      "solution": "Divide the perimeter by 4. Side is 13 m. Area is 169 m².",
+      "rubric": [
+        "Divide the perimeter by 4",
+        "Side is 13 m",
+        "Area is 169 m²"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Find the smallest cube above 150 and its distance from 150.",
+      "solution": "5³ = 125. 6³ = 216 is next. 216 − 150 = 66.",
+      "rubric": [
+        "5³ = 125",
+        "6³ = 216 is next",
+        "216 − 150 = 66"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A student says any number ending in 6 is a square. Refute this with a two-digit example.",
+      "solution": "Take 26. 25 < 26 < 36. No whole square lies between 5² and 6².",
+      "rubric": [
+        "Take 26",
+        "25 < 26 < 36",
+        "No whole square lies between 5² and 6²"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Find the least positive multiplier making 72 a cube. Verify with a root.",
+      "solution": "72 = 2³ × 3². Only the group of threes is incomplete. Multiply by 3 to obtain 216. 6³ = 216.",
+      "rubric": [
+        "72 = 2³ × 3²",
+        "Only the group of threes is incomplete",
+        "Multiply by 3 to obtain 216",
+        "6³ = 216"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "How many extra cubes expand a solid 4 by 4 by 4 cube to side 5? Explain by layers.",
+      "solution": "Four existing layers increase from 16 to 25 each. They require 4 × 9 = 36 more. One new layer takes 25. Total increase is 61 cubes.",
+      "rubric": [
+        "Four existing layers increase from 16 to 25 each",
+        "They require 4 × 9 = 36 more",
+        "One new layer takes 25",
+        "Total increase is 61 cubes"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Use prime factors to find both positive roots of 729, one square root and one cube root.",
+      "solution": "729 = 3⁶. Three pairs give square root 27. Two triples give cube root 9. 27² and 9³ both equal 729.",
+      "rubric": [
+        "729 = 3⁶",
+        "Three pairs give square root 27",
+        "Two triples give cube root 9",
+        "27² and 9³ both equal 729"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A hall has 397 seats. Arrange as many as possible in a square, then compare removing seats with adding seats to make a full square.",
+      "solution": "19² = 361. 20² = 400. Remove 36 or add 3. Adding 3 changes fewer seats.",
+      "rubric": [
+        "19² = 361",
+        "20² = 400",
+        "Remove 36 or add 3",
+        "Adding 3 changes fewer seats"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Prove that the square of an odd whole number is odd by writing the number as 2n + 1.",
+      "solution": "Square (2n + 1). Expand to 4n² + 4n + 1. Rewrite as 2(2n² + 2n) + 1. The doubled integer plus one is odd.",
+      "rubric": [
+        "Square (2n + 1)",
+        "Expand to 4n² + 4n + 1",
+        "Rewrite as 2(2n² + 2n) + 1",
+        "The doubled integer plus one is odd"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Does doubling a cube’s edge double its volume? Use a 3 cm cube and explain the general factor.",
+      "solution": "Initial volume is 27 cm³. New edge is 6 cm. Volume is 216 cm³. The ratio is 8 because all three factors double.",
+      "rubric": [
+        "Initial volume is 27 cm³",
+        "New edge is 6 cm",
+        "Volume is 216 cm³",
+        "The ratio is 8 because all three factors double"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Use square arrays to explain why 12² − 11² is odd. Generalise.",
+      "solution": "Remove an 11 by 11 corner from a 12 by 12 square. A row of 12 and 11 more remain. The difference is 23. In general n + (n − 1) = 2n − 1 is odd.",
+      "rubric": [
+        "Remove an 11 by 11 corner from a 12 by 12 square",
+        "A row of 12 and 11 more remain",
+        "The difference is 23",
+        "In general n + (n − 1) = 2n − 1 is odd"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Two square plots have sides 6 m and 8 m. Find the side of a square of the same combined area and compare its perimeter with the sum of theirs.",
+      "solution": "Areas are 36 and 64 m². Total 100 m² gives side 10 m. New perimeter is 40 m. Original perimeters total 56 m, so it is 16 m shorter.",
+      "rubric": [
+        "Areas are 36 and 64 m²",
+        "Total 100 m² gives side 10 m",
+        "New perimeter is 40 m",
+        "Original perimeters total 56 m, so it is 16 m shorter"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Arrange 1, 3, 6 and 10 once each so neighbouring sums are squares. Verify all three sums.",
+      "solution": "Use 1, 3, 6, 10. 1 + 3 = 4. 3 + 6 = 9. 6 + 10 = 16.",
+      "rubric": [
+        "Use 1, 3, 6, 10",
+        "1 + 3 = 4",
+        "3 + 6 = 9",
+        "6 + 10 = 16"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Find the smallest whole number above 1 that is both square and cube. Explain minimality using prime counts.",
+      "solution": "Each prime count must be even. It must also be divisible by 3. The least positive count meeting both rules is 6. The smallest prime is 2, so 2⁶ = 64 is least.",
+      "rubric": [
+        "Each prime count must be even",
+        "It must also be divisible by 3",
+        "The least positive count meeting both rules is 6",
+        "The smallest prime is 2, so 2⁶ = 64 is least"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 8",
+    "part": 1,
+    "edition": "January 2026 reprint",
+    "chapter": 1,
+    "title": "A Square and A Cube",
+    "pages": "1–18",
+    "url": "https://ncert.nic.in/textbook/pdf/hegp101.pdf"
+  }
+}

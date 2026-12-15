@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Use balance to explain the mean and distinguish an observed value from a line-graph estimate.",
+    "revision": [
+      "Mean equals total divided by count.",
+      "At the mean, total shortfalls equal total excesses.",
+      "A line graph places the independent variable, often time, on the horizontal axis.",
+      "Joining observations suggests a trend. Values between observations may be estimates."
+    ],
+    "misconception": "A rising segment reports a net rise between recorded points. It cannot establish that every instant between them showed an increase.",
+    "activity": "Place counters at 2, 4, 4 and 10 on a number line. Try 5 as a balance point. Add the left distances and compare with the right distance. Move the last counter to 14 and repeat.",
+    "example": "Four daily readings are 2, 4, 4 and 10. How does their mean balance the data?",
+    "steps": [
+      "Total 20 divided by 4 gives a mean of 5.",
+      "The three readings below 5 have shortfalls of 3, 1 and 1.",
+      "The excess of 10 over 5 is also 5."
+    ],
+    "exit": "A fifth reading of 5 is added. What happens to the mean?",
+    "answer": "The total rises to 25 for five readings. The mean stays 5."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Find the mean of 4, 8 and 12.",
+      "solution": "Their sum is 24. 24 ÷ 3 = 8.",
+      "rubric": [
+        "Their sum is 24",
+        "24 ÷ 3 = 8"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Five daily counts have mean 13. Find their total.",
+      "solution": "Multiply the mean by the count. 5 × 13 = 65.",
+      "rubric": [
+        "Multiply the mean by the count",
+        "5 × 13 = 65"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "How far below a mean of 16 is a reading of 9?",
+      "solution": "Subtract 9 from 16. Shortfall is 7.",
+      "rubric": [
+        "Subtract 9 from 16",
+        "Shortfall is 7"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Name suitable axes for a line graph of daily rainfall.",
+      "solution": "Horizontal axis shows days. Vertical axis shows rainfall in millimetres.",
+      "rubric": [
+        "Horizontal axis shows days",
+        "Vertical axis shows rainfall in millimetres"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A graph rises from 14°C to 20°C over two hours. Find the net change.",
+      "solution": "20 − 14. A rise of 6°C.",
+      "rubric": [
+        "20 − 14",
+        "A rise of 6°C"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "What does a horizontal segment between two monthly observations indicate?",
+      "solution": "Both readings are equal. There is zero net change between them.",
+      "rubric": [
+        "Both readings are equal",
+        "There is zero net change between them"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "The mean of two numbers is 7. One is 4. Find the other.",
+      "solution": "Total is 14. The other is 10.",
+      "rubric": [
+        "Total is 14",
+        "The other is 10"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Will adding 20 to data with mean 17 raise or lower the mean? Why?",
+      "solution": "It raises the mean. The new reading exceeds the old mean.",
+      "rubric": [
+        "It raises the mean",
+        "The new reading exceeds the old mean"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Find the median of 12, 7, 8.",
+      "solution": "Order is 7, 8, 12. The middle is 8.",
+      "rubric": [
+        "Order is 7, 8, 12",
+        "The middle is 8"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "A vertical scale uses 5 units per division. What value is four divisions above 10?",
+      "solution": "Four divisions add 20. The value is 30.",
+      "rubric": [
+        "Four divisions add 20",
+        "The value is 30"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Find a missing score if the mean of 8, 13, x and 15 is 12.",
+      "solution": "Required total is 48. Known total is 36. x = 12.",
+      "rubric": [
+        "Required total is 48",
+        "Known total is 36",
+        "x = 12"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Verify that 6 balances 1, 5, 8 and 10.",
+      "solution": "Shortfalls are 5 and 1. Excesses are 2 and 4. Both total 6, confirming balance.",
+      "rubric": [
+        "Shortfalls are 5 and 1",
+        "Excesses are 2 and 4",
+        "Both total 6, confirming balance"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Four daily temperatures are 18, 21, 20 and 25°C. Find the largest daily rise.",
+      "solution": "Changes are +3, −1 and +5°C. Largest rise is 5°C. It occurs from day 3 to day 4.",
+      "rubric": [
+        "Changes are +3, −1 and +5°C",
+        "Largest rise is 5°C",
+        "It occurs from day 3 to day 4"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A reading is 12 at noon and 24 at 4 pm. Estimate the 2 pm value using a straight segment. State the assumption.",
+      "solution": "2 pm is halfway through the interval. Midpoint value is 18. This assumes uniform change between readings.",
+      "rubric": [
+        "2 pm is halfway through the interval",
+        "Midpoint value is 18",
+        "This assumes uniform change between readings"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A group of six has mean 9. A seventh value of 16 is added. Find the new mean.",
+      "solution": "Original total is 54. New total is 70. 70 ÷ 7 = 10.",
+      "rubric": [
+        "Original total is 54",
+        "New total is 70",
+        "70 ÷ 7 = 10"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A monthly count drops from 40 to 30 then rises to 38. Give both changes and the overall change.",
+      "solution": "First change is −10. Second is +8. Overall change is −2.",
+      "rubric": [
+        "First change is −10",
+        "Second is +8",
+        "Overall change is −2"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Compare the means of 5, 5, 5 and 1, 5, 9. What difference is hidden?",
+      "solution": "First mean is 5. Second mean is 15 ÷ 3 = 5. The second group varies while the first is constant.",
+      "rubric": [
+        "First mean is 5",
+        "Second mean is 15 ÷ 3 = 5",
+        "The second group varies while the first is constant"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Find the mean of 98, 101 and 104 by using distances from 100.",
+      "solution": "Offsets are −2, 1 and 4. Average offset is 3 ÷ 3 = 1. Mean is 101.",
+      "rubric": [
+        "Offsets are −2, 1 and 4",
+        "Average offset is 3 ÷ 3 = 1",
+        "Mean is 101"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A graph starts its vertical scale at 95 rather than 0. A count moves from 96 to 99. What is the real change and why might the graph mislead?",
+      "solution": "The actual increase is 3. The starting point is close to both values. The rise may occupy much of the plot and appear disproportionately large.",
+      "rubric": [
+        "The actual increase is 3",
+        "The starting point is close to both values",
+        "The rise may occupy much of the plot and appear disproportionately large"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A student joins observations from Monday and Wednesday and reports Tuesday as measured. Explain the error and a correction.",
+      "solution": "No Tuesday observation is given. The line only suggests an intermediate value. Label it an estimate or measure it directly.",
+      "rubric": [
+        "No Tuesday observation is given",
+        "The line only suggests an intermediate value",
+        "Label it an estimate or measure it directly"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Three groups have 2, 3 and 5 pupils with means 8, 10 and 14 respectively. Find the overall mean.",
+      "solution": "The first group contributes 16. The next groups contribute 30 and 70. Total is 116 across 10 pupils. Overall mean is 11.6.",
+      "rubric": [
+        "The first group contributes 16",
+        "The next groups contribute 30 and 70",
+        "Total is 116 across 10 pupils",
+        "Overall mean is 11.6"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Plot weekly counts 4, 8, 6 and 10 on a line graph. Specify axes, points and trend.",
+      "solution": "Use week horizontally and count vertically. Choose equal steps covering all values. Plot (1,4), (2,8), (3,6), (4,10) and join in order. The counts rise, dip and rise to the maximum.",
+      "rubric": [
+        "Use week horizontally and count vertically",
+        "Choose equal steps covering all values",
+        "Plot (1,4), (2,8), (3,6), (4,10) and join in order",
+        "The counts rise, dip and rise to the maximum"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A mean of 15 was computed for eight readings. A recorded 26 should have been 10. Correct the mean and explain the change.",
+      "solution": "Original total is 120. Correct it to 120 − 26 + 10 = 104. New mean is 13. Removing 16 from the total reduces the mean by 2.",
+      "rubric": [
+        "Original total is 120",
+        "Correct it to 120 − 26 + 10 = 104",
+        "New mean is 13",
+        "Removing 16 from the total reduces the mean by 2"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Find the mean and median of 2, 3, 3, 4 and 28. Which better describes a typical value? Explain.",
+      "solution": "Mean is 40 ÷ 5 = 8. Median is 3. Four values lie between 2 and 4. The median represents that group better because 28 raises the mean.",
+      "rubric": [
+        "Mean is 40 ÷ 5 = 8",
+        "Median is 3",
+        "Four values lie between 2 and 4",
+        "The median represents that group better because 28 raises the mean"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Create four different whole numbers with mean 10 and equal total distances on either side of it. Verify.",
+      "solution": "Use 6, 9, 12 and 13. Mean is 40 ÷ 4 = 10. Left distances total 4 + 1 = 5. Right distances total 2 + 3 = 5.",
+      "rubric": [
+        "Use 6, 9, 12 and 13",
+        "Mean is 40 ÷ 4 = 10",
+        "Left distances total 4 + 1 = 5",
+        "Right distances total 2 + 3 = 5"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Two cities have readings A = 10, 18, 26 and B = 20, 19, 18 over three months. Compare their means, trends and ranges.",
+      "solution": "Mean A is 18. Mean B is 19. A rises while B falls. Ranges are 16 and 2, so A varies more.",
+      "rubric": [
+        "Mean A is 18",
+        "Mean B is 19",
+        "A rises while B falls",
+        "Ranges are 16 and 2, so A varies more"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A series shows cumulative distances of 0, 6, 6 and 15 km at hours 0, 1, 2 and 3. Find hourly distances, the stationary interval and average speed.",
+      "solution": "Hourly additions are 6, 0 and 9 km. No distance was covered in hour 2. Overall distance is 15 km. Average speed is 15 ÷ 3 = 5 km/h.",
+      "rubric": [
+        "Hourly additions are 6, 0 and 9 km",
+        "No distance was covered in hour 2",
+        "Overall distance is 15 km",
+        "Average speed is 15 ÷ 3 = 5 km/h"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Five readings average 24. Removing one makes the remaining mean 22. Find the removed reading and verify.",
+      "solution": "Original total is 120. Remaining total is 88. Removed value is 32. Adding 32 to 88 and dividing by 5 gives 24.",
+      "rubric": [
+        "Original total is 120",
+        "Remaining total is 88",
+        "Removed value is 32",
+        "Adding 32 to 88 and dividing by 5 gives 24"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A class mean is 14 for 20 pupils. Two scores, 10 and 18, are added. Predict and verify the new mean using balance and totals.",
+      "solution": "10 falls short by 4. 18 exceeds 14 by 4, so the mean stays 14. New total is 280 + 28 = 308. 308 ÷ 22 = 14.",
+      "rubric": [
+        "10 falls short by 4",
+        "18 exceeds 14 by 4, so the mean stays 14",
+        "New total is 280 + 28 = 308",
+        "308 ÷ 22 = 14"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "At hours 0, 2 and 5 a tank contains 30, 50 and 65 L. Which interval has the greater average filling rate? Explain why equal horizontal gaps would distort the graph.",
+      "solution": "First interval adds 20 L in 2 hours, or 10 L/h. Second adds 15 L in 3 hours, or 5 L/h. The first is faster. Equal plot gaps would make 2 hours look as long as 3 hours.",
+      "rubric": [
+        "First interval adds 20 L in 2 hours, or 10 L/h",
+        "Second adds 15 L in 3 hours, or 5 L/h",
+        "The first is faster",
+        "Equal plot gaps would make 2 hours look as long as 3 hours"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 8",
+    "part": 2,
+    "edition": "December 2025 first edition",
+    "chapter": 5,
+    "title": "Tales by Dots and Lines",
+    "pages": "103–134",
+    "url": "https://ncert.nic.in/textbook/pdf/hegp205.pdf"
+  }
+}

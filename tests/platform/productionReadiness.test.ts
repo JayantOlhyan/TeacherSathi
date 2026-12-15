@@ -27,5 +27,6 @@ it("matches Hindi and rejects unsupported requests",()=>{
   expect(ruleResponse({...selection,prompt:"प्रश्नोत्तरी"}).links[0].href).toMatch(/chapter-1\/quiz$/)
   expect(ruleResponse({...selection,prompt:"weather"}).links).toEqual([])
   expect(ruleResponse({...selection,chapter:"../../",prompt:"quiz"}).links).toEqual([])
-  expect(ruleResponse({...selection,subject:"Hindi",chapter:"1",prompt:"worksheet"}).links).toEqual([])
+  expect(ruleResponse({...selection,subject:"Hindi",chapter:"1",prompt:"worksheet"}).links[0].href).toBe("/content/class-6/hindi/chapter-1/practice?view=worksheet")
+  expect(ruleResponse({...selection,subject:"Hindi",chapter:"999",prompt:"worksheet"}).links).toEqual([])
 })

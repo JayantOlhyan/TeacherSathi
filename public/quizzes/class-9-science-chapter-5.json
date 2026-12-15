@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which is a homogeneous mixture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chalk in water"
+        },
+        {
+          "id": "B",
+          "text": "Oil and water"
+        },
+        {
+          "id": "C",
+          "text": "Sand and gravel"
+        },
+        {
+          "id": "D",
+          "text": "Salt dissolved in water"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "A true solution has uniform composition throughout."
+    },
+    {
+      "id": "2",
+      "question": "In dilute sugar water, what is the solvent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sugar"
+        },
+        {
+          "id": "B",
+          "text": "Water"
+        },
+        {
+          "id": "C",
+          "text": "The whole solution"
+        },
+        {
+          "id": "D",
+          "text": "The container"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Water is the medium in which sugar dissolves."
+    },
+    {
+      "id": "3",
+      "question": "Which method removes insoluble sand from water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Crystallisation"
+        },
+        {
+          "id": "B",
+          "text": "Filtration"
+        },
+        {
+          "id": "C",
+          "text": "Magnetic separation"
+        },
+        {
+          "id": "D",
+          "text": "Sublimation"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Filter pores retain sand while water passes through."
+    },
+    {
+      "id": "4",
+      "question": "Why can a magnet separate iron filings from dry sand?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sand boils first."
+        },
+        {
+          "id": "B",
+          "text": "Iron dissolves faster."
+        },
+        {
+          "id": "C",
+          "text": "Iron is attracted much more strongly."
+        },
+        {
+          "id": "D",
+          "text": "Sand is soluble in iron."
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "The separation exploits different magnetic properties."
+    },
+    {
+      "id": "5",
+      "question": "Which mixture can be separated using a separating funnel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salt solution"
+        },
+        {
+          "id": "B",
+          "text": "Sugar solution"
+        },
+        {
+          "id": "C",
+          "text": "Oil and water"
+        },
+        {
+          "id": "D",
+          "text": "Water and vinegar"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Immiscible liquids form layers that can be drained separately."
+    },
+    {
+      "id": "6",
+      "question": "Why does ordinary filter paper fail to remove dissolved salt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salt becomes a gas."
+        },
+        {
+          "id": "B",
+          "text": "Dissolved ions pass through the pores."
+        },
+        {
+          "id": "C",
+          "text": "All salt sticks to glass."
+        },
+        {
+          "id": "D",
+          "text": "Water becomes a solid."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Dissolved particles are much smaller than the filter openings."
+    },
+    {
+      "id": "7",
+      "question": "A solution contains 15 g sugar and 85 g water. Find its mass percentage of sugar.",
+      "options": [
+        {
+          "id": "A",
+          "text": "15%"
+        },
+        {
+          "id": "B",
+          "text": "85%"
+        },
+        {
+          "id": "C",
+          "text": "17.65%"
+        },
+        {
+          "id": "D",
+          "text": "10%"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Divide 15 g by the total 100 g and multiply by 100."
+    },
+    {
+      "id": "8",
+      "question": "Which method recovers liquid water from salt water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Magnetic separation"
+        },
+        {
+          "id": "B",
+          "text": "Sieving"
+        },
+        {
+          "id": "C",
+          "text": "Simple distillation"
+        },
+        {
+          "id": "D",
+          "text": "Settling"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Water vaporises and is condensed separately while nonvolatile salt remains."
+    },
+    {
+      "id": "9",
+      "question": "At a given temperature, at most 36 g of salt dissolves in 100 g water. How much remains undissolved if 25 g is added to 50 g water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0 g"
+        },
+        {
+          "id": "B",
+          "text": "18 g"
+        },
+        {
+          "id": "C",
+          "text": "11 g"
+        },
+        {
+          "id": "D",
+          "text": "7 g"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Half the water dissolves up to 18 g, leaving 25 − 18 = 7 g."
+    },
+    {
+      "id": "10",
+      "question": "A mixture contains only salt and sand. Which sequence recovers both solids?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Add water, filter, evaporate filtrate"
+        },
+        {
+          "id": "B",
+          "text": "Filter dry solids, then add oil"
+        },
+        {
+          "id": "C",
+          "text": "Evaporate dry solids, then sieve"
+        },
+        {
+          "id": "D",
+          "text": "Add water and evaporate immediately"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Water dissolves the salt, the filter retains sand, and removing water recovers the salt."
+    }
+  ]
+}

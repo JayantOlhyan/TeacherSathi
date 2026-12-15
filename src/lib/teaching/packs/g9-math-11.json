@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Trace an algorithm, explain why its steps preserve the answer and compare step counts.",
+    "revision": [
+      "An algorithm specifies inputs, precise steps, a stopping rule and an output.",
+      "A list stores several values in order. A condition decides whether to include a value.",
+      "Common divisors of a and b are also common divisors of a − b and b, and conversely.",
+      "For positive inputs the Euclidean remainder algorithm stops as the nonnegative remainders strictly decrease."
+    ],
+    "misconception": "In Euclid’s remainder method, a zero remainder signals the end. The last nonzero divisor gives the GCD.",
+    "activity": "In pairs, run subtraction and remainder methods on 48 and 18. One pupil records the changing pair and the other checks that 6 divides both entries each time. Compare operation counts.",
+    "example": "Find the GCD of 48 and 18 by successive division.",
+    "steps": [
+      "48 = 2 × 18 + 12, so continue with 18 and 12.",
+      "18 = 1 × 12 + 6, so continue with 12 and 6.",
+      "12 = 2 × 6 + 0. Stop and return 6."
+    ],
+    "exit": "Why is (21, 0) a stopping pair for the GCD routine?",
+    "answer": "Every positive divisor of 21 divides zero. The greatest common divisor is 21."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Name the input and output of a routine that lists positive divisors of n.",
+      "solution": "Input is a positive integer n. Output is the list of all its positive divisors.",
+      "rubric": [
+        "Input is a positive integer n",
+        "Output is the list of all its positive divisors"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "List all positive divisors of 10 in increasing order. Count them.",
+      "solution": "1, 2, 5, 10. Four divisors.",
+      "rubric": [
+        "1, 2, 5, 10",
+        "Four divisors"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "What is the first new pair when subtracting the smaller from the larger in (17, 6)?",
+      "solution": "17 − 6 = 11. The pair becomes (11, 6).",
+      "rubric": [
+        "17 − 6 = 11",
+        "The pair becomes (11, 6)"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Find the remainder of 35 divided by 8 and state the next Euclidean pair.",
+      "solution": "Remainder is 3. Next pair is (8, 3).",
+      "rubric": [
+        "Remainder is 3",
+        "Next pair is (8, 3)"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A sum starts at zero and adds 2, 5, then 1. Give the successive totals and output.",
+      "solution": "Totals are 2, 7 and 8. Output is 8.",
+      "rubric": [
+        "Totals are 2, 7 and 8",
+        "Output is 8"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Why must zero be excluded as a trial divisor?",
+      "solution": "Testing it would require division by zero. That operation is undefined.",
+      "rubric": [
+        "Testing it would require division by zero",
+        "That operation is undefined"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "A loop visits 1 through 12 inclusive. How many times is the condition tested if tested once per visit?",
+      "solution": "There are 12 visits. 12 tests.",
+      "rubric": [
+        "There are 12 visits",
+        "12 tests"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "What is gcd(9, 9)? Explain the subtraction stopping rule.",
+      "solution": "The GCD is 9. Equal entries end the routine and either entry is returned.",
+      "rubric": [
+        "The GCD is 9",
+        "Equal entries end the routine and either entry is returned"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Filter the list 1, 2, 3, 4, 6, 12 for prime entries. Explain why 1 is omitted.",
+      "solution": "The result is 2, 3. One has only one positive divisor.",
+      "rubric": [
+        "The result is 2, 3",
+        "One has only one positive divisor"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Adding 58 and 67 by columns, find the units digit and carry.",
+      "solution": "8 + 7 = 15 gives units digit 5. Carry 1 ten.",
+      "rubric": [
+        "8 + 7 = 15 gives units digit 5",
+        "Carry 1 ten"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Use Euclid’s remainder method on 84 and 30.",
+      "solution": "84 = 2 × 30 + 24. 30 = 24 + 6. 24 = 4 × 6, so the GCD is 6.",
+      "rubric": [
+        "84 = 2 × 30 + 24",
+        "30 = 24 + 6",
+        "24 = 4 × 6, so the GCD is 6"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Write steps to list every even integer from 1 to a positive integer n.",
+      "solution": "Begin with an empty list. Visit each integer from 1 through n and append it if divisible by 2. Return the list.",
+      "rubric": [
+        "Begin with an empty list",
+        "Visit each integer from 1 through n and append it if divisible by 2",
+        "Return the list"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Trace the subtraction method on 15 and 9 until the entries match.",
+      "solution": "(15, 9) becomes (6, 9). (6, 9) becomes (6, 3). Then (3, 3) gives GCD 3.",
+      "rubric": [
+        "(15, 9) becomes (6, 9)",
+        "(6, 9) becomes (6, 3)",
+        "Then (3, 3) gives GCD 3"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "How can a divisor list be used to find gcd(12, 18)?",
+      "solution": "Divisors of 12 are 1, 2, 3, 4, 6, 12. Divisors of 18 are 1, 2, 3, 6, 9, 18. Largest common entry is 6.",
+      "rubric": [
+        "Divisors of 12 are 1, 2, 3, 4, 6, 12",
+        "Divisors of 18 are 1, 2, 3, 6, 9, 18",
+        "Largest common entry is 6"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Describe an algorithm to find the greatest value of a nonempty list.",
+      "solution": "Start with the first entry as the current greatest. Compare each later entry and replace the current value when larger. Return the final current value.",
+      "rubric": [
+        "Start with the first entry as the current greatest",
+        "Compare each later entry and replace the current value when larger",
+        "Return the final current value"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A pupil starts a running maximum at zero. Give a list where it fails and repair the rule.",
+      "solution": "Use −4, −7 and −2. It returns 0 although the maximum is −2. Initialise from the first list value.",
+      "rubric": [
+        "Use −4, −7 and −2",
+        "It returns 0 although the maximum is −2",
+        "Initialise from the first list value"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Explain why testing integers 1 through n finds every positive divisor of a positive integer n.",
+      "solution": "Any positive divisor lies from 1 to n. Each candidate is examined. Append exactly those leaving zero remainder.",
+      "rubric": [
+        "Any positive divisor lies from 1 to n",
+        "Each candidate is examined",
+        "Append exactly those leaving zero remainder"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Count how many divisibility checks are used when a routine tests every integer from 1 through n for n = 20 and n = 40. Compare.",
+      "solution": "20 tests at n = 20. 40 tests at n = 40. Doubling n doubles the count.",
+      "rubric": [
+        "20 tests at n = 20",
+        "40 tests at n = 40",
+        "Doubling n doubles the count"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Trace column addition for 486 + 257, including carries.",
+      "solution": "6 + 7 gives 3 and carry 1. 8 + 5 + 1 gives 4 and carry 1. 4 + 2 + 1 gives 7, so total is 743.",
+      "rubric": [
+        "6 + 7 gives 3 and carry 1",
+        "8 + 5 + 1 gives 4 and carry 1",
+        "4 + 2 + 1 gives 7, so total is 743"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Find gcd(91, 65) and verify by checking divisibility.",
+      "solution": "91 = 65 + 26. 65 = 2 × 26 + 13 and 26 = 2 × 13. The GCD is 13, with 91 = 7 × 13 and 65 = 5 × 13.",
+      "rubric": [
+        "91 = 65 + 26",
+        "65 = 2 × 26 + 13 and 26 = 2 × 13",
+        "The GCD is 13, with 91 = 7 × 13 and 65 = 5 × 13"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Prove the subtraction rule gcd(a, b) = gcd(a − b, b) for a > b > 0.",
+      "solution": "A common divisor of a and b divides their difference. It still divides b. A divisor of a − b and b divides their sum a. Both pairs have identical common divisors and thus the same greatest one.",
+      "rubric": [
+        "A common divisor of a and b divides their difference",
+        "It still divides b",
+        "A divisor of a − b and b divides their sum a",
+        "Both pairs have identical common divisors and thus the same greatest one"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Use division to find gcd(252, 105) and explain why the remainder preserves the answer.",
+      "solution": "252 = 2 × 105 + 42. 105 = 2 × 42 + 21. 42 = 2 × 21, so the GCD is 21. Subtracting multiples preserves common divisors in both directions.",
+      "rubric": [
+        "252 = 2 × 105 + 42",
+        "105 = 2 × 42 + 21",
+        "42 = 2 × 21, so the GCD is 21",
+        "Subtracting multiples preserves common divisors in both directions"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Compare subtraction and remainder methods for 100 and 5. Count only subtractions or remainder computations.",
+      "solution": "Each subtraction reduces the larger entry by 5 until it is 5. This needs 19 subtractions. 100 divided by 5 leaves zero in one computation. Both return 5 and division uses fewer counted steps.",
+      "rubric": [
+        "Each subtraction reduces the larger entry by 5 until it is 5",
+        "This needs 19 subtractions",
+        "100 divided by 5 leaves zero in one computation",
+        "Both return 5 and division uses fewer counted steps"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Design a routine for counting how many times a target occurs in a list. Trace it on 3, 1, 3, 3 for target 3.",
+      "solution": "Start count at zero. Visit each entry once. Increase only for an exact match and return the final count. Trace gives 1, 1, 2, 3, so the output is 3.",
+      "rubric": [
+        "Start count at zero",
+        "Visit each entry once",
+        "Increase only for an exact match and return the final count",
+        "Trace gives 1, 1, 2, 3, so the output is 3"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A divisor routine checks 1 through n − 1. Identify the omission, show its effect at n = 1, repair and justify.",
+      "solution": "It misses n, which divides itself. For 1 it returns an empty list. Include n as the final trial. Every positive divisor now lies in the checked range.",
+      "rubric": [
+        "It misses n, which divides itself",
+        "For 1 it returns an empty list",
+        "Include n as the final trial",
+        "Every positive divisor now lies in the checked range"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Explain termination of the remainder algorithm on positive integers and illustrate with 26 and 10.",
+      "solution": "Each new remainder is nonnegative and strictly less than the divisor. A descending sequence of nonnegative integers must stop. The remainders are 6, 4, 2, 0. The last nonzero divisor is 2.",
+      "rubric": [
+        "Each new remainder is nonnegative and strictly less than the divisor",
+        "A descending sequence of nonnegative integers must stop",
+        "The remainders are 6, 4, 2, 0",
+        "The last nonzero divisor is 2"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Design a routine to decide whether a whole number n is prime. Handle 0, 1 and 2.",
+      "solution": "Return false for n below 2. Test all integers from 2 through n − 1. Return false on any exact divisor, otherwise true. For 2 the test range is empty and the answer is true.",
+      "rubric": [
+        "Return false for n below 2",
+        "Test all integers from 2 through n − 1",
+        "Return false on any exact divisor, otherwise true",
+        "For 2 the test range is empty and the answer is true"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Improve trial division for 36 by using divisor pairs. List the divisors and explain how to avoid a duplicate.",
+      "solution": "Test 1 through 6 since larger divisors pair with smaller ones. The pairs are 1 and 36, 2 and 18, 3 and 12, 4 and 9, 6 and 6. Count the equal pair 6 only once. The list is 1, 2, 3, 4, 6, 9, 12, 18, 36.",
+      "rubric": [
+        "Test 1 through 6 since larger divisors pair with smaller ones",
+        "The pairs are 1 and 36, 2 and 18, 3 and 12, 4 and 9, 6 and 6",
+        "Count the equal pair 6 only once",
+        "The list is 1, 2, 3, 4, 6, 9, 12, 18, 36"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A subtraction routine always subtracts the second entry from the first until equal. Demonstrate a failure on (5, 8) and state a corrected rule with termination.",
+      "solution": "It produces −3 and 8. Continuing to subtract 8 moves farther away. Instead subtract the smaller from the larger and stop at equality. Positive entries remain positive while their sum decreases at each change.",
+      "rubric": [
+        "It produces −3 and 8",
+        "Continuing to subtract 8 moves farther away",
+        "Instead subtract the smaller from the larger and stop at equality",
+        "Positive entries remain positive while their sum decreases at each change"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Find the largest square tile with a whole-centimetre side that can cover a 126 cm by 84 cm rectangle in aligned rows. Find the tile count.",
+      "solution": "The side must divide both lengths. 126 = 84 + 42 and 84 = 2 × 42. The largest side is 42 cm. Three tiles by two tiles make six.",
+      "rubric": [
+        "The side must divide both lengths",
+        "126 = 84 + 42 and 84 = 2 × 42",
+        "The largest side is 42 cm",
+        "Three tiles by two tiles make six"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Manjari, Grade 9",
+    "part": 2,
+    "edition": "August 2026 first edition",
+    "chapter": 11,
+    "title": "The World of Algorithms",
+    "pages": "37–50",
+    "url": "https://ncert.nic.in/textbook/pdf/iemh203.pdf"
+  }
+}

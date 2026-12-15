@@ -1,712 +1,21 @@
 {
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 2,
+    "edition": "October 2025 first edition",
+    "chapter": 5,
+    "title": "Connecting the Dots…",
+    "pages": "97–135",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp205.pdf"
+  },
   "questions": [
     {
       "id": "361",
-      "question": "The vertical axis on a graph is called the:",
+      "question": "On a dot plot with one dot per pupil, three dots sit above 6. How many pupils scored 6?",
       "options": [
         {
           "id": "A",
-          "text": "X-axis"
-        },
-        {
-          "id": "B",
-          "text": "Y-axis"
-        },
-        {
-          "id": "C",
-          "text": "Origin"
-        },
-        {
-          "id": "D",
-          "text": "Quadrant"
-        }
-      ],
-      "difficulty": "Easy",
-      "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
-    },
-    {
-      "id": "362",
-      "question": "The intersection point of the X and Y axes is:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Vertex"
-        },
-        {
-          "id": "B",
-          "text": "Origin (0,0)"
-        },
-        {
-          "id": "C",
-          "text": "Coordinate"
-        },
-        {
-          "id": "D",
-          "text": "Intercept"
-        }
-      ],
-      "difficulty": "Easy",
-      "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
-    },
-    {
-      "id": "363",
-      "question": "In coordinate pair (4, 7), 4 represents:",
-      "options": [
-        {
-          "id": "A",
-          "text": "X-coordinate"
-        },
-        {
-          "id": "B",
-          "text": "Y-coordinate"
-        },
-        {
-          "id": "C",
-          "text": "Origin"
-        },
-        {
-          "id": "D",
-          "text": "Slope"
-        }
-      ],
-      "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "364",
-      "question": "The Y-coordinate is also traditionally known as the:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Abscissa"
-        },
-        {
-          "id": "B",
-          "text": "Ordinate"
-        },
-        {
-          "id": "C",
-          "text": "Origin"
-        },
-        {
-          "id": "D",
-          "text": "Axis"
-        }
-      ],
-      "difficulty": "Easy",
-      "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
-    },
-    {
-      "id": "365",
-      "question": "Point (0, 5) lies on the:",
-      "options": [
-        {
-          "id": "A",
-          "text": "X-axis"
-        },
-        {
-          "id": "B",
-          "text": "Y-axis"
-        },
-        {
-          "id": "C",
-          "text": "Origin"
-        },
-        {
-          "id": "D",
-          "text": "1st Quadrant"
-        }
-      ],
-      "difficulty": "Easy",
-      "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
-    },
-    {
-      "id": "366",
-      "question": "Graph showing data changes continuously over time:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Bar graph"
-        },
-        {
-          "id": "B",
-          "text": "Line graph"
-        },
-        {
-          "id": "C",
-          "text": "Pie chart"
-        },
-        {
-          "id": "D",
-          "text": "Histogram"
-        }
-      ],
-      "difficulty": "Easy",
-      "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
-    },
-    {
-      "id": "367",
-      "question": "Point (6, 0) lies on the:",
-      "options": [
-        {
-          "id": "A",
-          "text": "X-axis"
-        },
-        {
-          "id": "B",
-          "text": "Y-axis"
-        },
-        {
-          "id": "C",
-          "text": "Origin"
-        },
-        {
-          "id": "D",
-          "text": "2nd Quadrant"
-        }
-      ],
-      "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "368",
-      "question": "The X-coordinate is also called the:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Abscissa"
-        },
-        {
-          "id": "B",
-          "text": "Ordinate"
-        },
-        {
-          "id": "C",
-          "text": "Origin"
-        },
-        {
-          "id": "D",
-          "text": "Vertex"
-        }
-      ],
-      "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "369",
-      "question": "How many quadrants are formed by X and Y axes?",
-      "options": [
-        {
-          "id": "A",
-          "text": "2"
-        },
-        {
-          "id": "B",
-          "text": "4"
-        },
-        {
-          "id": "C",
-          "text": "6"
-        },
-        {
-          "id": "D",
-          "text": "8"
-        }
-      ],
-      "difficulty": "Easy",
-      "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
-    },
-    {
-      "id": "370",
-      "question": "If both coordinates are positive (+, +), point lies in:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Quadrant I"
-        },
-        {
-          "id": "B",
-          "text": "Quadrant II"
-        },
-        {
-          "id": "C",
-          "text": "Quadrant III"
-        },
-        {
-          "id": "D",
-          "text": "Quadrant IV"
-        }
-      ],
-      "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "371",
-      "question": "Plotting (2,3), (4,3), (6,3) connects to form a line that is:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Parallel to X-axis"
-        },
-        {
-          "id": "B",
-          "text": "Parallel to Y-axis"
-        },
-        {
-          "id": "C",
-          "text": "Diagonal"
-        },
-        {
-          "id": "D",
-          "text": "Curved"
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "372",
-      "question": "If car speed is constant, distance vs time graph is:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Curved line"
-        },
-        {
-          "id": "B",
-          "text": "Straight line"
-        },
-        {
-          "id": "C",
-          "text": "Zig-zag"
-        },
-        {
-          "id": "D",
-          "text": "Circle"
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
-    },
-    {
-      "id": "373",
-      "question": "Coordinate of origin is:",
-      "options": [
-        {
-          "id": "A",
-          "text": "(1,1)"
-        },
-        {
-          "id": "B",
-          "text": "(0,0)"
-        },
-        {
-          "id": "C",
-          "text": "(0,1)"
-        },
-        {
-          "id": "D",
-          "text": "(1,0)"
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
-    },
-    {
-      "id": "374",
-      "question": "If X-coordinate equals Y-coordinate, point lies on diagonal passing through:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Origin"
-        },
-        {
-          "id": "B",
-          "text": "Only X-axis"
-        },
-        {
-          "id": "C",
-          "text": "Only Y-axis"
-        },
-        {
-          "id": "D",
-          "text": "Neither"
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "375",
-      "question": "Which point is 5 units right of Y-axis and 2 units above X-axis?",
-      "options": [
-        {
-          "id": "A",
-          "text": "(2, 5)"
-        },
-        {
-          "id": "B",
-          "text": "(5, 2)"
-        },
-        {
-          "id": "C",
-          "text": "(0, 5)"
-        },
-        {
-          "id": "D",
-          "text": "(5, 0)"
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
-    },
-    {
-      "id": "376",
-      "question": "In graph of plant growth vs days, what is the independent variable on X-axis?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Height"
-        },
-        {
-          "id": "B",
-          "text": "Days"
-        },
-        {
-          "id": "C",
-          "text": "Sunlight"
-        },
-        {
-          "id": "D",
-          "text": "Water"
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
-    },
-    {
-      "id": "377",
-      "question": "Find midpoint between (0,0) and (4,6):",
-      "options": [
-        {
-          "id": "A",
-          "text": "(2, 3)"
-        },
-        {
-          "id": "B",
-          "text": "(4, 3)"
-        },
-        {
-          "id": "C",
-          "text": "(2, 6)"
-        },
-        {
-          "id": "D",
-          "text": "(1, 2)"
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "378",
-      "question": "If vertices of square are (0,0), (0,4), (4,4), what is the 4th vertex?",
-      "options": [
-        {
-          "id": "A",
-          "text": "(4, 0)"
-        },
-        {
-          "id": "B",
-          "text": "(0, 4)"
-        },
-        {
-          "id": "C",
-          "text": "(2, 2)"
-        },
-        {
-          "id": "D",
-          "text": "(4, 2)"
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "379",
-      "question": "Point (3, 4) is how far from X-axis?",
-      "options": [
-        {
-          "id": "A",
-          "text": "3 units"
-        },
-        {
-          "id": "B",
-          "text": "4 units"
-        },
-        {
-          "id": "C",
-          "text": "5 units"
-        },
-        {
-          "id": "D",
-          "text": "7 units"
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
-    },
-    {
-      "id": "380",
-      "question": "Distance between (2, 0) and (7, 0) is:",
-      "options": [
-        {
-          "id": "A",
-          "text": "5 units"
-        },
-        {
-          "id": "B",
-          "text": "9 units"
-        },
-        {
-          "id": "C",
-          "text": "2 units"
-        },
-        {
-          "id": "D",
-          "text": "7 units"
-        }
-      ],
-      "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "381",
-      "question": "Perimeter of rectangle with vertices (1,1), (6,1), (6,4), (1,4):",
-      "options": [
-        {
-          "id": "A",
-          "text": "16 units"
-        },
-        {
-          "id": "B",
-          "text": "15 units"
-        },
-        {
-          "id": "C",
-          "text": "20 units"
-        },
-        {
-          "id": "D",
-          "text": "12 units"
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "382",
-      "question": "Area of triangle with vertices (0,0), (6,0), (0,8):",
-      "options": [
-        {
-          "id": "A",
-          "text": "24 sq units"
-        },
-        {
-          "id": "B",
-          "text": "48 sq units"
-        },
-        {
-          "id": "C",
-          "text": "14 sq units"
-        },
-        {
-          "id": "D",
-          "text": "30 sq units"
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "383",
-      "question": "Which point does NOT lie on line y = 2x + 1?",
-      "options": [
-        {
-          "id": "A",
-          "text": "(1, 3)"
-        },
-        {
-          "id": "B",
-          "text": "(2, 5)"
-        },
-        {
-          "id": "C",
-          "text": "(3, 6)"
-        },
-        {
-          "id": "D",
-          "text": "(0, 1)"
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
-    },
-    {
-      "id": "384",
-      "question": "A line passes through (1,2) and (2,4). Next integer point is:",
-      "options": [
-        {
-          "id": "A",
-          "text": "(3, 6)"
-        },
-        {
-          "id": "B",
-          "text": "(3, 5)"
-        },
-        {
-          "id": "C",
-          "text": "(4, 6)"
-        },
-        {
-          "id": "D",
-          "text": "(3, 4)"
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "385",
-      "question": "Temperature drops 2°C/hr from 10°C at 12 PM. At what time does graph hit 0°C on Y-axis?",
-      "options": [
-        {
-          "id": "A",
-          "text": "5 PM"
-        },
-        {
-          "id": "B",
-          "text": "4 PM"
-        },
-        {
-          "id": "C",
-          "text": "6 PM"
-        },
-        {
-          "id": "D",
-          "text": "3 PM"
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "386",
-      "question": "Reflection of point (3, 5) across the X-axis:",
-      "options": [
-        {
-          "id": "A",
-          "text": "(3, -5)"
-        },
-        {
-          "id": "B",
-          "text": "(-3, 5)"
-        },
-        {
-          "id": "C",
-          "text": "(-3, -5)"
-        },
-        {
-          "id": "D",
-          "text": "(5, 3)"
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "387",
-      "question": "Reflection of point (3, 5) across the Y-axis:",
-      "options": [
-        {
-          "id": "A",
-          "text": "(-3, 5)"
-        },
-        {
-          "id": "B",
-          "text": "(3, -5)"
-        },
-        {
-          "id": "C",
-          "text": "(-3, -5)"
-        },
-        {
-          "id": "D",
-          "text": "(5, 3)"
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "388",
-      "question": "Three vertices of parallelogram: (0,0), (5,0), (2,3). 4th vertex?",
-      "options": [
-        {
-          "id": "A",
-          "text": "(7, 3)"
-        },
-        {
-          "id": "B",
-          "text": "(3, 7)"
-        },
-        {
-          "id": "C",
-          "text": "(5, 3)"
-        },
-        {
-          "id": "D",
-          "text": "(6, 3)"
-        }
-      ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
-    },
-    {
-      "id": "389",
-      "question": "If point (k, 2k) lies on line x + y = 12, find k:",
-      "options": [
-        {
-          "id": "A",
-          "text": "4"
+          "text": "18"
         },
         {
           "id": "B",
@@ -718,37 +27,737 @@
         },
         {
           "id": "D",
-          "text": "2"
+          "text": "9"
         }
       ],
-      "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "difficulty": "Easy",
+      "correctAnswerId": "B",
+      "explanation": "Each observation is represented once. Three stacked dots mean three observations share the value."
     },
     {
-      "id": "390",
-      "question": "Graph of cost C = 50 + 10n intercepts Y-axis at:",
+      "id": "362",
+      "question": "What is the minimum of 8, 3, 9, 5 and 6?",
       "options": [
         {
           "id": "A",
-          "text": "(0, 50)"
+          "text": "9"
         },
         {
           "id": "B",
-          "text": "(50, 0)"
+          "text": "3"
         },
         {
           "id": "C",
-          "text": "(0, 10)"
+          "text": "5"
         },
         {
           "id": "D",
-          "text": "(10, 0)"
+          "text": "6"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "B",
+      "explanation": "The minimum is the smallest value, so scan for the leftmost occupied position on a number line."
+    },
+    {
+      "id": "363",
+      "question": "What is the maximum of 4, 6, 6, 10 and 8?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "A",
+      "explanation": "The maximum is the greatest observation, even if another observation occurs more often."
+    },
+    {
+      "id": "364",
+      "question": "How do you find the range of a set of measurements?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Middle value"
+        },
+        {
+          "id": "B",
+          "text": "Maximum minus minimum"
+        },
+        {
+          "id": "C",
+          "text": "Maximum plus minimum"
+        },
+        {
+          "id": "D",
+          "text": "Total divided by count"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "B",
+      "explanation": "Subtracting the smallest observation from the largest measures the full span of the data."
+    },
+    {
+      "id": "365",
+      "question": "What is the arithmetic mean of 4, 6 and 8?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "B",
+      "explanation": "Adding gives 4 + 6 + 8 = 18. Divide by the three values to get 6."
+    },
+    {
+      "id": "366",
+      "question": "What is the median of 9, 2 and 5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "B",
+      "explanation": "Sorting gives 2, 5, 9. The second value has one number on either side."
+    },
+    {
+      "id": "367",
+      "question": "Which display puts the attendance of two classes side by side for each weekday?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Clustered bar graph"
+        },
+        {
+          "id": "B",
+          "text": "A single total"
+        },
+        {
+          "id": "C",
+          "text": "A list of names"
+        },
+        {
+          "id": "D",
+          "text": "One mean"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "A",
+      "explanation": "A clustered bar graph puts related bars side by side within each category, making comparisons easier."
+    },
+    {
+      "id": "368",
+      "question": "Four pupils report reading 1, 2, 2 and 4 books. How many observations are there?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "A",
+      "explanation": "Each pupil has a separate observation, even if two pupils give the same answer."
+    },
+    {
+      "id": "369",
+      "question": "Four friends share their 2, 3, 5 and 6 marbles equally. How many does each receive?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "B",
+      "explanation": "The total is 2 + 3 + 5 + 6 = 16. Dividing by 4 shares the total equally."
+    },
+    {
+      "id": "370",
+      "question": "Temperatures are 8°C, 5°C, 13°C and 10°C. What is the range?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8°C"
+        },
+        {
+          "id": "B",
+          "text": "5°C"
+        },
+        {
+          "id": "C",
+          "text": "13°C"
+        },
+        {
+          "id": "D",
+          "text": "18°C"
+        }
+      ],
+      "difficulty": "Easy",
+      "correctAnswerId": "A",
+      "explanation": "The two extreme values are 13 and 5. The difference is 13 − 5 = 8."
+    },
+    {
+      "id": "371",
+      "question": "Find the median of 2, 6, 10 and 14.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "A",
+      "explanation": "The middle two values are 6 and 10. Their average is (6 + 10) ÷ 2 = 8."
+    },
+    {
+      "id": "372",
+      "question": "A dot plot has two dots at 1, one at 2 and one at 4. What is the mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "B",
+      "explanation": "The dots represent the values 1, 1, 2 and 4. Their sum is 8, so the mean is 8 ÷ 4 = 2."
+    },
+    {
+      "id": "373",
+      "question": "Five readings have a mean of 7. What is their total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "35"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "B",
+      "explanation": "Mean equals total divided by count. Multiply 7 by 5 to recover the total of 35."
+    },
+    {
+      "id": "374",
+      "question": "Add 1 as a new observation to 4, 6, 9, 12. What is the new range?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "A",
+      "explanation": "The minimum becomes 1 and the maximum stays 12. The new range is 12 − 1 = 11."
+    },
+    {
+      "id": "375",
+      "question": "A bar graph uses 5 books per division. Two bars differ by 3 divisions. How many more books does the taller bar represent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "B",
+      "explanation": "A difference of three marks on this scale represents 3 × 5 = 15 books."
+    },
+    {
+      "id": "376",
+      "question": "The mean of 6, 7, 9 and one missing score is 8. Find the missing score.",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "B",
+      "explanation": "The total required is 4 × 8 = 32. The three known values sum to 22, leaving 10."
+    },
+    {
+      "id": "377",
+      "question": "Tuesday’s bars show 18 adult visitors and 22 children. How many people visited on Tuesday?",
+      "options": [
+        {
+          "id": "A",
+          "text": "40"
+        },
+        {
+          "id": "B",
+          "text": "22"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "44"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "A",
+      "explanation": "The pair of bars for Tuesday has a combined height of 18 + 22 = 40 visitors."
+    },
+    {
+      "id": "378",
+      "question": "A runner records 7, 1, 25, 4 and 3 minutes on five tasks. What is the median time?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 minutes"
+        },
+        {
+          "id": "B",
+          "text": "7 minutes"
+        },
+        {
+          "id": "C",
+          "text": "8 minutes"
+        },
+        {
+          "id": "D",
+          "text": "25 minutes"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "A",
+      "explanation": "Put the values in order as 1, 3, 4, 7, 25. Only the third value determines the median."
+    },
+    {
+      "id": "379",
+      "question": "In the pair 5, 7, replace 7 with 9. By how much does the mean increase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "B",
+      "explanation": "The values 5 and 7 are each one step from 6. Increasing one by 2 raises the total by 2 and the mean by 1."
+    },
+    {
+      "id": "380",
+      "question": "Which data would best compare the daily reading habits of two classes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minutes each pupil reads on the same school day"
+        },
+        {
+          "id": "B",
+          "text": "Only the names of pupils"
+        },
+        {
+          "id": "C",
+          "text": "Number of windows"
+        },
+        {
+          "id": "D",
+          "text": "The tallest pupil in each class"
+        }
+      ],
+      "difficulty": "Medium",
+      "correctAnswerId": "A",
+      "explanation": "Comparing the same quantity over equal time intervals makes a difference meaningful."
+    },
+    {
+      "id": "381",
+      "question": "Three pupils read 4 books each and two read 9 each. What is the mean per pupil?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "6.5"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "30"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Three pupils contribute 3 × 4 = 12 books and two contribute 2 × 9 = 18. Their total of 30 divided by 5 gives 6."
+    },
+    {
+      "id": "382",
+      "question": "Replace 10 by 30 in 2, 4, 6, 8, 10. What changes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mean rises by 4 and median stays 6"
+        },
+        {
+          "id": "B",
+          "text": "Both rise by 4"
+        },
+        {
+          "id": "C",
+          "text": "Mean stays 6 and median rises by 4"
+        },
+        {
+          "id": "D",
+          "text": "Both stay 6"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "A",
+      "explanation": "The sorted middle value remains 6. The total rises by 20, so the mean rises by 20 ÷ 5 = 4."
+    },
+    {
+      "id": "383",
+      "question": "Four readings average 5 and six more average 10. What is the combined mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "7.5"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "C",
+      "explanation": "The combined total is 4 × 5 + 6 × 10 = 80. Divide by all ten readings to get 8."
+    },
+    {
+      "id": "384",
+      "question": "Two stalls sell 12 and 18 tickets on Monday, then 15 and 14 on Tuesday. Which day has the larger total and by how much?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Monday by 1"
+        },
+        {
+          "id": "B",
+          "text": "Tuesday by 1"
+        },
+        {
+          "id": "C",
+          "text": "Monday by 4"
+        },
+        {
+          "id": "D",
+          "text": "Tuesday by 3"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "A",
+      "explanation": "The totals are 12 + 18 = 30 and 15 + 14 = 29. The first day leads by one."
+    },
+    {
+      "id": "385",
+      "question": "Six numbers have mean 9. One number, 14, is removed. What is the new mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "A",
+      "explanation": "The old total is 6 × 9 = 54. Removing 14 leaves 40 for five observations, giving 8."
+    },
+    {
+      "id": "386",
+      "question": "Waiting times are 4, 5, 5, 6 and 80 minutes. Which value best represents the typical wait for most people?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Median of 5 minutes"
+        },
+        {
+          "id": "B",
+          "text": "Mean of 20 minutes"
+        },
+        {
+          "id": "C",
+          "text": "Range of 76 minutes"
+        },
+        {
+          "id": "D",
+          "text": "Maximum of 80 minutes"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "A",
+      "explanation": "An unusually large value pulls the mean upwards. The middle value still describes the closely grouped times."
+    },
+    {
+      "id": "387",
+      "question": "The ordered values 2, 3, 5, x, 12 average 6. What are x and the median?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 and 5"
+        },
+        {
+          "id": "B",
+          "text": "6 and 5"
+        },
+        {
+          "id": "C",
+          "text": "8 and 8"
+        },
+        {
+          "id": "D",
+          "text": "5 and 6"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "A",
+      "explanation": "A mean of 6 across five values needs a total of 30. The known values add to 22, so the missing value is 8. The middle value is then 5."
+    },
+    {
+      "id": "388",
+      "question": "Two bars for 100 and 102 start at 98. Why might the second seem twice as tall?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The baseline hides the first 98 units"
+        },
+        {
+          "id": "B",
+          "text": "102 is twice 100"
+        },
+        {
+          "id": "C",
+          "text": "Bar width doubles the data"
+        },
+        {
+          "id": "D",
+          "text": "The total is 98"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "A",
+      "explanation": "Starting the scale at 98 shows only the extra 2 and 4 units above 98. The actual totals differ by just 2."
+    },
+    {
+      "id": "389",
+      "question": "Set A is 4, 5, 6 and set B is 0, 5, 10. Both average 5. Which comparison is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B has a larger range"
+        },
+        {
+          "id": "B",
+          "text": "A has a larger range"
+        },
+        {
+          "id": "C",
+          "text": "Both ranges are 5"
+        },
+        {
+          "id": "D",
+          "text": "Both ranges are zero"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "A",
+      "explanation": "The first set spans 6 − 4 = 2 and the second spans 10 − 0 = 10. Equal means can hide differences in spread."
+    },
+    {
+      "id": "390",
+      "question": "A reader finishes 8, 15, 9 and 10 pages on four days. How many pages on day five give a daily mean of 12?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "difficulty": "Hard",
+      "correctAnswerId": "A",
+      "explanation": "An average of 12 over five days needs 60 pages. The first four days total 8 + 15 + 9 + 10 = 42, leaving 18."
     }
   ]
 }

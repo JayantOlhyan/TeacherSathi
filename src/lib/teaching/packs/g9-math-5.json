@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Explain why a perpendicular from a circle’s centre bisects a chord and use it to find lengths.",
+    "revision": [
+      "All radii of one circle are equal.",
+      "Equal chords in the same circle lie equally far from the centre.",
+      "The central angle for an arc is twice the angle at a point on the remaining arc.",
+      "Opposite angles of a cyclic quadrilateral are supplementary."
+    ],
+    "misconception": "The central and inscribed angles must refer to the same arc. Check which side of the chord contains the observer.",
+    "activity": "Draw a circle on tracing paper and a chord away from its centre. Fold so the chord endpoints meet. Trace the crease and explain why it passes through the centre.",
+    "example": "A chord is 16 cm long in a circle of radius 10 cm. How far is it from the centre?",
+    "steps": [
+      "Drop the perpendicular from the centre to bisect the chord.",
+      "Half the chord measures 8 cm and the radius is the hypotenuse.",
+      "The distance is √(100 − 64) = 6 cm."
+    ],
+    "exit": "If two chords have lengths 12 cm and 16 cm in the same circle, which is closer to the centre?",
+    "answer": "The 16 cm chord. A longer half-chord leaves a shorter perpendicular distance for a fixed radius."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "A circle has radius 9 cm. Name its longest chord and give its length.",
+      "solution": "The diameter. 18 cm.",
+      "rubric": [
+        "The diameter",
+        "18 cm"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "A perpendicular from the centre meets a chord of length 22 cm. Find the two parts.",
+      "solution": "It bisects the chord. Each part is 11 cm.",
+      "rubric": [
+        "It bisects the chord",
+        "Each part is 11 cm"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "An arc makes an angle of 86° at the centre. Find the angle at a point on the remaining arc.",
+      "solution": "Take half of 86°. 43°.",
+      "rubric": [
+        "Take half of 86°",
+        "43°"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "A cyclic quadrilateral has one angle of 72°. Find the opposite angle.",
+      "solution": "Their sum is 180°. The opposite angle is 108°.",
+      "rubric": [
+        "Their sum is 180°",
+        "The opposite angle is 108°"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "How many circles pass through three distinct noncollinear points? Give the centre construction.",
+      "solution": "Exactly one. Intersect the perpendicular bisectors of two connecting segments.",
+      "rubric": [
+        "Exactly one",
+        "Intersect the perpendicular bisectors of two connecting segments"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Equal chords in one circle are 4 cm and d cm from the centre. Find d and state the rule.",
+      "solution": "Equal chords are equidistant from the centre. d = 4.",
+      "rubric": [
+        "Equal chords are equidistant from the centre",
+        "d = 4"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "A triangle is inscribed with one side a diameter. Classify the opposite angle and give its measure.",
+      "solution": "It is a right angle. 90°.",
+      "rubric": [
+        "It is a right angle",
+        "90°"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Are two radii to different points on one circle necessarily equal? Explain.",
+      "solution": "Yes. The circle consists of points at the same distance from its centre.",
+      "rubric": [
+        "Yes",
+        "The circle consists of points at the same distance from its centre"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Can a chord be 17 cm long in a circle of radius 8 cm?",
+      "solution": "The maximum chord is 16 cm. 17 cm is impossible.",
+      "rubric": [
+        "The maximum chord is 16 cm",
+        "17 cm is impossible"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "An inscribed angle measures 58°. Find the central angle for its intercepted arc.",
+      "solution": "Double 58°. 116°.",
+      "rubric": [
+        "Double 58°",
+        "116°"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A circle has radius 13 cm. Find the length of a chord 5 cm from the centre.",
+      "solution": "The perpendicular bisects the chord. Half is √(169 − 25) = 12 cm. Length is 24 cm.",
+      "rubric": [
+        "The perpendicular bisects the chord",
+        "Half is √(169 − 25) = 12 cm",
+        "Length is 24 cm"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A chord of length 24 cm lies 9 cm from the centre. Find the radius.",
+      "solution": "Half the chord is 12 cm. Radius squared is 12² + 9² = 225. Radius is 15 cm.",
+      "rubric": [
+        "Half the chord is 12 cm",
+        "Radius squared is 12² + 9² = 225",
+        "Radius is 15 cm"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Three angles of cyclic ABCD are A = 80°, B = 95° and C = 100°. Verify the first opposite pair and find D.",
+      "solution": "A + C = 180°. B + D = 180°. D = 85°.",
+      "rubric": [
+        "A + C = 180°",
+        "B + D = 180°",
+        "D = 85°"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Explain why a rectangle can be inscribed in a circle using its angles.",
+      "solution": "Opposite angles each measure 90°. Their sum is 180°. By the converse cyclic-angle test the rectangle is cyclic.",
+      "rubric": [
+        "Opposite angles each measure 90°",
+        "Their sum is 180°",
+        "By the converse cyclic-angle test the rectangle is cyclic"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Arc AB makes 120° at the centre. Points P and Q are on the remaining arc. Find APB and AQB and compare.",
+      "solution": "Angle APB is 60°. Angle AQB is 60°. Angles in the same segment are equal.",
+      "rubric": [
+        "Angle APB is 60°",
+        "Angle AQB is 60°",
+        "Angles in the same segment are equal"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Why can no circle pass through three distinct collinear points? Use perpendicular bisectors.",
+      "solution": "Join the points in order. The two segment bisectors are distinct parallel lines. They have no common centre.",
+      "rubric": [
+        "Join the points in order",
+        "The two segment bisectors are distinct parallel lines",
+        "They have no common centre"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "In cyclic ABCD, opposite angles A and C are in the ratio 2 to 3. Find them.",
+      "solution": "The pair totals 180°. Each of five parts is 36°. A = 72° and C = 108°.",
+      "rubric": [
+        "The pair totals 180°",
+        "Each of five parts is 36°",
+        "A = 72° and C = 108°"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A diameter AB is 26 cm. Point P lies on the circle with AP = 10 cm. Find PB.",
+      "solution": "Angle APB is 90°. PB² = 26² − 10² = 576. PB = 24 cm.",
+      "rubric": [
+        "Angle APB is 90°",
+        "PB² = 26² − 10² = 576",
+        "PB = 24 cm"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A chord is 8 cm from a centre and another is 3 cm away in the same circle. Which is longer? Justify.",
+      "solution": "Squared half-chord equals radius squared minus distance squared. Subtracting 9 leaves more than subtracting 64. The chord 3 cm away is longer.",
+      "rubric": [
+        "Squared half-chord equals radius squared minus distance squared",
+        "Subtracting 9 leaves more than subtracting 64",
+        "The chord 3 cm away is longer"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "How many lines of symmetry does a circle have? Explain by reflection.",
+      "solution": "Every diameter divides it into mirror halves. Reflection in that diameter preserves distance from the centre. There are infinitely many diameters and symmetry lines.",
+      "rubric": [
+        "Every diameter divides it into mirror halves",
+        "Reflection in that diameter preserves distance from the centre",
+        "There are infinitely many diameters and symmetry lines"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Prove that a perpendicular OM from the centre O to a chord AB away from O bisects it.",
+      "solution": "OA = OB as radii. OM is common and both angles at M are right. Triangles OMA and OMB are congruent by RHS. AM = MB follows.",
+      "rubric": [
+        "OA = OB as radii",
+        "OM is common and both angles at M are right",
+        "Triangles OMA and OMB are congruent by RHS",
+        "AM = MB follows"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Prove that the line joining a circle’s centre to the midpoint of a non-diameter chord is perpendicular to it.",
+      "solution": "Let M be the midpoint of AB, so AM = BM. OA = OB and OM is common. Triangles OMA and OMB match by SSS. Equal adjacent angles at M sum to 180°, so each is 90°.",
+      "rubric": [
+        "Let M be the midpoint of AB, so AM = BM",
+        "OA = OB and OM is common",
+        "Triangles OMA and OMB match by SSS",
+        "Equal adjacent angles at M sum to 180°, so each is 90°"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A circle of radius 17 cm has parallel chords of lengths 16 and 30 cm. Find their separation for both possible sides of the centre.",
+      "solution": "Half-chords are 8 and 15 cm. Distances from centre are √225 = 15 cm and √64 = 8 cm. Same side gives 7 cm. Opposite sides give 23 cm.",
+      "rubric": [
+        "Half-chords are 8 and 15 cm",
+        "Distances from centre are √225 = 15 cm and √64 = 8 cm",
+        "Same side gives 7 cm",
+        "Opposite sides give 23 cm"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A cyclic quadrilateral has angles in order x, 2x, 3x, 2x. Find and verify all four.",
+      "solution": "Opposite angles give x + 3x = 180°. x = 45°. The angles are 45°, 90°, 135°, 90°. Each opposite pair totals 180°.",
+      "rubric": [
+        "Opposite angles give x + 3x = 180°",
+        "x = 45°",
+        "The angles are 45°, 90°, 135°, 90°",
+        "Each opposite pair totals 180°"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Prove that a parallelogram inscribed in a circle must be a rectangle.",
+      "solution": "Opposite angles are equal in a parallelogram. They are supplementary in a cyclic quadrilateral. Equal supplementary angles are both right angles. Both pairs give four right angles, defining a rectangle.",
+      "rubric": [
+        "Opposite angles are equal in a parallelogram",
+        "They are supplementary in a cyclic quadrilateral",
+        "Equal supplementary angles are both right angles",
+        "Both pairs give four right angles, defining a rectangle"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A minor arc has central measure 100°. Find the angles subtended by its endpoints at points on the major and minor arcs.",
+      "solution": "At a point on the major arc the intercepted arc measures 100°. The angle is 50°. At a point on the minor arc the intercepted arc measures 260°. The angle is 130°.",
+      "rubric": [
+        "At a point on the major arc the intercepted arc measures 100°",
+        "The angle is 50°",
+        "At a point on the minor arc the intercepted arc measures 260°",
+        "The angle is 130°"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Describe how to find the centre of a circular disc with a ruler and compass. Explain why the method works.",
+      "solution": "Draw two nonparallel chords. Construct the perpendicular bisector of each. The centre is equally distant from each chord’s endpoints. Both bisectors therefore meet at the centre.",
+      "rubric": [
+        "Draw two nonparallel chords",
+        "Construct the perpendicular bisector of each",
+        "The centre is equally distant from each chord’s endpoints",
+        "Both bisectors therefore meet at the centre"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A regular hexagon is inscribed in a circle of radius 6 cm. Find its central angle per side, side length and perimeter.",
+      "solution": "360° ÷ 6 = 60°. Joining adjacent vertices to the centre gives an isosceles triangle with equal 60° base angles. Each triangle is equilateral, so side is 6 cm. Perimeter is 36 cm.",
+      "rubric": [
+        "360° ÷ 6 = 60°",
+        "Joining adjacent vertices to the centre gives an isosceles triangle with equal 60° base angles",
+        "Each triangle is equilateral, so side is 6 cm",
+        "Perimeter is 36 cm"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A cyclic quadrilateral ABCD has AB extended beyond B to E. Prove angle CBE equals angle CDA.",
+      "solution": "Angle CBE and angle ABC form a linear pair. Their sum is 180°. Angle CDA and angle ABC also total 180° by cyclicity. Subtracting the common angle gives equality.",
+      "rubric": [
+        "Angle CBE and angle ABC form a linear pair",
+        "Their sum is 180°",
+        "Angle CDA and angle ABC also total 180° by cyclicity",
+        "Subtracting the common angle gives equality"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Two chords of length 10 cm belong to circles of radii 13 cm and 5 cm. Compare their distances from the centres and explain the difference.",
+      "solution": "Both half-chords measure 5 cm. The first distance is √(169 − 25) = 12 cm. The second is zero since that chord is a diameter. The equal-distance property requires the same or equal-radius circles.",
+      "rubric": [
+        "Both half-chords measure 5 cm",
+        "The first distance is √(169 − 25) = 12 cm",
+        "The second is zero since that chord is a diameter",
+        "The equal-distance property requires the same or equal-radius circles"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Manjari, Grade 9",
+    "part": 1,
+    "edition": "April 2026 first edition",
+    "chapter": 5,
+    "title": "I’m Up and Down, and Round and Round",
+    "pages": "92–117",
+    "url": "https://ncert.nic.in/textbook/pdf/iemh105.pdf"
+  }
+}

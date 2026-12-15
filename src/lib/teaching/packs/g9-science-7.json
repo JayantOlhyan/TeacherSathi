@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Exploration",
+    "edition": "NCERT First Edition, April 2026",
+    "title": "Work, Energy, and Simple Machines",
+    "url": "https://ncert.nic.in/textbook/pdf/iesc107.pdf",
+    "pages": "116–139"
+  },
+  "lesson": {
+    "objective": "Calculate work, energy and power and explain how simple machines trade force for distance.",
+    "revision": [
+      "A constant force parallel to displacement does work equal to force times displacement.",
+      "Net work equals change in kinetic energy, ½mv².",
+      "Gravitational potential energy near Earth changes by mg times the change in height.",
+      "Power is work per unit time. An ideal machine conserves work while changing force or direction."
+    ],
+    "misconception": "Holding a load still may tire muscles even though the mechanical work on the stationary load is zero.",
+    "activity": "Sketch two routes for lifting a box by 1 m, directly and along a 4 m frictionless incline. Compare effort, distance and work at steady speed.",
+    "example": "An ideal lever lifts a 300 N load 0.2 m using 100 N effort. How far does the effort move along its line of action?",
+    "steps": [
+      "Output work is 300 × 0.2 = 60 J.",
+      "Ideal input work is also 60 J.",
+      "Effort distance is 60 ÷ 100 = 0.6 m."
+    ],
+    "exit": "Why does doubling speed quadruple kinetic energy at fixed mass?",
+    "answer": "The speed is squared in ½mv², and two squared equals four."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Define one joule of work.",
+      "solution": "A force of one newton acts. Displacement is one metre along that force.",
+      "rubric": [
+        "A force of one newton acts.",
+        "Displacement is one metre along that force."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Find work done by a 15 N horizontal pull over 4 m along it.",
+      "solution": "Multiply 15 by 4. Work is 60 J.",
+      "rubric": [
+        "Multiply 15 by 4.",
+        "Work is 60 J."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Why is work by an upward supporting force zero during horizontal carrying?",
+      "solution": "The force is vertical. There is no displacement along that force.",
+      "rubric": [
+        "The force is vertical.",
+        "There is no displacement along that force."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Define kinetic energy and give its expression.",
+      "solution": "It is energy due to motion. Kinetic energy equals ½mv².",
+      "rubric": [
+        "It is energy due to motion.",
+        "Kinetic energy equals ½mv²."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "How much kinetic energy does a 2 kg ball have at 3 m/s?",
+      "solution": "Use ½ × 2 × 3². The energy is 9 J.",
+      "rubric": [
+        "Use ½ × 2 × 3².",
+        "The energy is 9 J."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Define power and its SI unit.",
+      "solution": "Power is the rate of doing work. One watt equals one joule per second.",
+      "rubric": [
+        "Power is the rate of doing work.",
+        "One watt equals one joule per second."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "How does friction do negative work on a sliding box on a stationary floor?",
+      "solution": "Friction opposes displacement. It reduces the box’s kinetic energy if acting alone horizontally.",
+      "rubric": [
+        "Friction opposes displacement.",
+        "It reduces the box’s kinetic energy if acting alone horizontally."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "What is the fulcrum of a lever?",
+      "solution": "It is a support or pivot. The lever turns about it.",
+      "rubric": [
+        "It is a support or pivot.",
+        "The lever turns about it."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "What is mechanical advantage? Find it for 80 N effort lifting 240 N.",
+      "solution": "It equals load divided by effort. 240 ÷ 80 = 3.",
+      "rubric": [
+        "It equals load divided by effort.",
+        "240 ÷ 80 = 3."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "What energy changes when an ideal spring is compressed slowly?",
+      "solution": "External work is done on it. Elastic potential energy increases.",
+      "rubric": [
+        "External work is done on it.",
+        "Elastic potential energy increases."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Find the potential energy gained by lifting 5 kg through 3 m using g = 10 m/s².",
+      "solution": "Weight is 50 N. Work against gravity is 50 × 3. Energy gain is 150 J.",
+      "rubric": [
+        "Weight is 50 N.",
+        "Work against gravity is 50 × 3.",
+        "Energy gain is 150 J."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A motor does 3600 J of work in 45 s. Find power.",
+      "solution": "Power equals work divided by time. 3600 ÷ 45 = 80. Power is 80 W.",
+      "rubric": [
+        "Power equals work divided by time.",
+        "3600 ÷ 45 = 80.",
+        "Power is 80 W."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A 3 kg object speeds up from 2 to 6 m/s. Find net work.",
+      "solution": "Initial kinetic energy is 6 J. Final kinetic energy is 54 J. Net work is 48 J.",
+      "rubric": [
+        "Initial kinetic energy is 6 J.",
+        "Final kinetic energy is 54 J.",
+        "Net work is 48 J."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Why can a single fixed pulley help without multiplying force?",
+      "solution": "It changes force direction. A person can pull down to lift a load. Ideal mechanical advantage is one.",
+      "rubric": [
+        "It changes force direction.",
+        "A person can pull down to lift a load.",
+        "Ideal mechanical advantage is one."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Classify a seesaw, wheelbarrow and tweezers by the component in the middle.",
+      "solution": "A seesaw has the fulcrum between. A wheelbarrow has the load between. Tweezers have effort applied between pivot and load.",
+      "rubric": [
+        "A seesaw has the fulcrum between.",
+        "A wheelbarrow has the load between.",
+        "Tweezers have effort applied between pivot and load."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "How does a longer ramp reduce effort at constant height?",
+      "solution": "Required ideal work stays the same. The effort acts through a longer distance. A smaller parallel force can supply that work.",
+      "rubric": [
+        "Required ideal work stays the same.",
+        "The effort acts through a longer distance.",
+        "A smaller parallel force can supply that work."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A 12 N resisting force acts over 5 m. Find its work and explain the sign.",
+      "solution": "Force opposes displacement. Work is −12 × 5. The negative result is −60 J.",
+      "rubric": [
+        "Force opposes displacement.",
+        "Work is −12 × 5.",
+        "The negative result is −60 J."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Why is work on a stationary suitcase zero although the holder tires?",
+      "solution": "The suitcase has no displacement. Mechanical work on it is zero. The person’s muscles still expend energy.",
+      "rubric": [
+        "The suitcase has no displacement.",
+        "Mechanical work on it is zero.",
+        "The person’s muscles still expend energy."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Compare kinetic energies of equal masses at 4 and 12 m/s.",
+      "solution": "Speed ratio is 1 to 3. Energy depends on speed squared. Energy ratio is 1 to 9.",
+      "rubric": [
+        "Speed ratio is 1 to 3.",
+        "Energy depends on speed squared.",
+        "Energy ratio is 1 to 9."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Find effort for a balanced ideal lever with load 200 N at 0.3 m and perpendicular effort at 1.2 m.",
+      "solution": "Load moment is 60 N m. Effort times 1.2 must equal 60. Effort is 50 N.",
+      "rubric": [
+        "Load moment is 60 N m.",
+        "Effort times 1.2 must equal 60.",
+        "Effort is 50 N."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A 4 kg object falls 5 m from rest. Ignore air resistance and use g = 10 m/s². Find energy loss and final speed.",
+      "solution": "Potential energy falls by 200 J. Kinetic energy rises by 200 J. ½ × 4 × v² = 200. Final speed is 10 m/s.",
+      "rubric": [
+        "Potential energy falls by 200 J.",
+        "Kinetic energy rises by 200 J.",
+        "½ × 4 × v² = 200.",
+        "Final speed is 10 m/s."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A 120 N load is moved up a frictionless 6 m ramp to height 2 m at steady speed. Find work, effort and advantage.",
+      "solution": "Gain in potential energy is 240 J. Ideal effort work is 240 J. Effort is 40 N along the ramp. Mechanical advantage is 3.",
+      "rubric": [
+        "Gain in potential energy is 240 J.",
+        "Ideal effort work is 240 J.",
+        "Effort is 40 N along the ramp.",
+        "Mechanical advantage is 3."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A real machine requires 50 N through 4 m to lift 150 N through 1 m. Account for energy.",
+      "solution": "Input work is 200 J. Output work is 150 J. The remaining 50 J goes to other forms such as heat. Useful output is 75 percent of input.",
+      "rubric": [
+        "Input work is 200 J.",
+        "Output work is 150 J.",
+        "The remaining 50 J goes to other forms such as heat.",
+        "Useful output is 75 percent of input."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Two students each lift 20 kg through 2 m in 4 and 8 seconds. Use g = 10 m/s². Compare work and power.",
+      "solution": "Each does 400 J of work against gravity. The first averages 100 W. The second averages 50 W. The first develops twice the power for equal work.",
+      "rubric": [
+        "Each does 400 J of work against gravity.",
+        "The first averages 100 W.",
+        "The second averages 50 W.",
+        "The first develops twice the power for equal work."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A crate moves 8 m under a 40 N forward force and 15 N friction. Find works and kinetic energy change.",
+      "solution": "Applied work is 320 J. Friction does −120 J. Net work is 200 J. Kinetic energy increases by 200 J.",
+      "rubric": [
+        "Applied work is 320 J.",
+        "Friction does −120 J.",
+        "Net work is 200 J.",
+        "Kinetic energy increases by 200 J."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A 2 kg ball is thrown upwards at 10 m/s. Ignore drag and use g = 10 m/s². Find maximum rise.",
+      "solution": "Initial kinetic energy is 100 J. Speed at maximum height is zero. Potential energy gain is 100 J. Height gained is 100 ÷ 20 = 5 m.",
+      "rubric": [
+        "Initial kinetic energy is 100 J.",
+        "Speed at maximum height is zero.",
+        "Potential energy gain is 100 J.",
+        "Height gained is 100 ÷ 20 = 5 m."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Compare an ideal lever with effort arm 80 cm and load arm 20 cm after moving the effort to 40 cm. Assume perpendicular forces.",
+      "solution": "Original advantage is 4. New advantage is 2. For a fixed load effort doubles. The shorter effort arm moves a smaller distance through the same angle.",
+      "rubric": [
+        "Original advantage is 4.",
+        "New advantage is 2.",
+        "For a fixed load effort doubles.",
+        "The shorter effort arm moves a smaller distance through the same angle."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A pendulum slows gradually. Explain energy changes over a swing and over time.",
+      "solution": "At an extreme gravitational potential energy is greatest. Near the bottom kinetic energy is greatest. Air resistance and friction transfer energy to surroundings. Mechanical energy falls while total energy is conserved.",
+      "rubric": [
+        "At an extreme gravitational potential energy is greatest.",
+        "Near the bottom kinetic energy is greatest.",
+        "Air resistance and friction transfer energy to surroundings.",
+        "Mechanical energy falls while total energy is conserved."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Why is lifting a box and lowering it gently not equivalent to doing no work at every instant?",
+      "solution": "Upward support does positive work while lifting. It does negative work while lowering. At steady speeds their magnitudes can match. Net support work can vanish despite nonzero work on each segment.",
+      "rubric": [
+        "Upward support does positive work while lifting.",
+        "It does negative work while lowering.",
+        "At steady speeds their magnitudes can match.",
+        "Net support work can vanish despite nonzero work on each segment."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A 500 W motor runs for 20 s and raises a 400 N load through 20 m. Compare energy supplied and useful output assuming 500 W input.",
+      "solution": "Input energy is 10000 J. Useful work is 8000 J. Other energy transfers total 2000 J. Useful output is 80 percent of input.",
+      "rubric": [
+        "Input energy is 10000 J.",
+        "Useful work is 8000 J.",
+        "Other energy transfers total 2000 J.",
+        "Useful output is 80 percent of input."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Decide whether three lengths make a triangle and relate exterior and interior angles.",
+    "revision": [
+      "Each pair of sides must have sum greater than the third side.",
+      "For positive lengths, compare the two shortest together with the longest.",
+      "The three interior angles add to 180°.",
+      "An exterior angle equals the sum of the two remote interior angles."
+    ],
+    "misconception": "When the two shorter lengths add exactly to the longest, the vertices lie on a line.",
+    "activity": "Draw an 8 cm base. Swing arcs from its ends with radii 3 cm and 5 cm, then 4 cm and 5 cm. Compare the intersections and whether a triangle closes.",
+    "example": "Can 3 cm, 4 cm and 5 cm form a triangle? What happens if the longest becomes 7 cm?",
+    "steps": [
+      "3 + 4 = 7.",
+      "Since 7 exceeds 5, the first triangle closes.",
+      "At length 7 the shorter sides just lie along the base."
+    ],
+    "exit": "Two interior angles measure 50° and 60°. Find the third and its adjacent exterior angle.",
+    "answer": "The third angle is 70°. Its exterior partner is 110°."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Can sides 4, 5, 9 cm form a triangle? Explain.",
+      "solution": "4 + 5 = 9. Equality gives a line, so no triangle forms.",
+      "rubric": [
+        "4 + 5 = 9",
+        "Equality gives a line, so no triangle forms"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Find the third angle given 40° and 50° in a triangle.",
+      "solution": "Subtract 90° from 180°. The angle is 90°.",
+      "rubric": [
+        "Subtract 90° from 180°",
+        "The angle is 90°"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Find an exterior angle with remote interior angles 40° and 75°.",
+      "solution": "Add the remote angles. 115°.",
+      "rubric": [
+        "Add the remote angles",
+        "115°"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "An isosceles triangle has vertex angle 40°. Find its two base angles.",
+      "solution": "Together they measure 140°. They are equal. Each is 70°.",
+      "rubric": [
+        "Together they measure 140°",
+        "They are equal",
+        "Each is 70°"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Find the smallest and largest possible whole-centimetre third sides with lengths 4 cm and 5 cm.",
+      "solution": "Third side exceeds 5 − 4 = 1 cm. It is less than 9 cm. The extremes are 2 cm and 8 cm.",
+      "rubric": [
+        "Third side exceeds 5 − 4 = 1 cm",
+        "It is less than 9 cm",
+        "The extremes are 2 cm and 8 cm"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "An exterior angle is 135° and one remote angle is 40°. Find the other remote angle and the adjacent interior angle. Check.",
+      "solution": "The remote angle is 95°. The adjacent interior is 45°. 40° + 95° + 45° = 180°.",
+      "rubric": [
+        "The remote angle is 95°",
+        "The adjacent interior is 45°",
+        "40° + 95° + 45° = 180°"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Describe a compass construction of a triangle of sides 4, 5 and 7 cm. Explain why the arcs cross.",
+      "solution": "Draw a 7 cm base. Use radius 4 cm at one end and 5 cm at the other. The base is between the difference 1 cm and sum 9 cm. Join either arc intersection to both ends.",
+      "rubric": [
+        "Draw a 7 cm base",
+        "Use radius 4 cm at one end and 5 cm at the other",
+        "The base is between the difference 1 cm and sum 9 cm",
+        "Join either arc intersection to both ends"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Two triangle angles are 40° and 90°. Find the third angle, classify by angles and find the exterior angle at the third vertex in two ways.",
+      "solution": "Third angle is 50°. It is a right triangle. The exterior is 180° − 50° = 130°. The remote sum is 90° + 40° = 130°.",
+      "rubric": [
+        "Third angle is 50°",
+        "It is a right triangle",
+        "The exterior is 180° − 50° = 130°",
+        "The remote sum is 90° + 40° = 130°"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A triangle has perimeter 16 cm and equal sides of 5 cm. Find its base, check feasibility and classify by sides.",
+      "solution": "Equal sides total 10 cm. Base is 6 cm. 10 exceeds 6, so it closes. Exactly two sides are equal, so it is isosceles.",
+      "rubric": [
+        "Equal sides total 10 cm",
+        "Base is 6 cm",
+        "10 exceeds 6, so it closes",
+        "Exactly two sides are equal, so it is isosceles"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Can sides 5, 6, 11 cm form a triangle? Explain.",
+      "solution": "5 + 6 = 11. Equality gives a line, so no triangle forms.",
+      "rubric": [
+        "5 + 6 = 11",
+        "Equality gives a line, so no triangle forms"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Find the third angle given 50° and 60° in a triangle.",
+      "solution": "Subtract 110° from 180°. The angle is 70°.",
+      "rubric": [
+        "Subtract 110° from 180°",
+        "The angle is 70°"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Find an exterior angle with remote interior angles 50° and 75°.",
+      "solution": "Add the remote angles. 125°.",
+      "rubric": [
+        "Add the remote angles",
+        "125°"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "An isosceles triangle has vertex angle 50°. Find its two base angles.",
+      "solution": "Together they measure 130°. They are equal. Each is 65°.",
+      "rubric": [
+        "Together they measure 130°",
+        "They are equal",
+        "Each is 65°"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Find the smallest and largest possible whole-centimetre third sides with lengths 5 cm and 6 cm.",
+      "solution": "Third side exceeds 6 − 5 = 1 cm. It is less than 11 cm. The extremes are 2 cm and 10 cm.",
+      "rubric": [
+        "Third side exceeds 6 − 5 = 1 cm",
+        "It is less than 11 cm",
+        "The extremes are 2 cm and 10 cm"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "An exterior angle is 135° and one remote angle is 50°. Find the other remote angle and the adjacent interior angle. Check.",
+      "solution": "The remote angle is 85°. The adjacent interior is 45°. 50° + 85° + 45° = 180°.",
+      "rubric": [
+        "The remote angle is 85°",
+        "The adjacent interior is 45°",
+        "50° + 85° + 45° = 180°"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Describe a compass construction of a triangle of sides 5, 6 and 9 cm. Explain why the arcs cross.",
+      "solution": "Draw a 9 cm base. Use radius 5 cm at one end and 6 cm at the other. The base is between the difference 1 cm and sum 11 cm. Join either arc intersection to both ends.",
+      "rubric": [
+        "Draw a 9 cm base",
+        "Use radius 5 cm at one end and 6 cm at the other",
+        "The base is between the difference 1 cm and sum 11 cm",
+        "Join either arc intersection to both ends"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Two triangle angles are 50° and 90°. Find the third angle, classify by angles and find the exterior angle at the third vertex in two ways.",
+      "solution": "Third angle is 40°. It is a right triangle. The exterior is 180° − 40° = 140°. The remote sum is 90° + 50° = 140°.",
+      "rubric": [
+        "Third angle is 40°",
+        "It is a right triangle",
+        "The exterior is 180° − 40° = 140°",
+        "The remote sum is 90° + 50° = 140°"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A triangle has perimeter 19 cm and equal sides of 6 cm. Find its base, check feasibility and classify by sides.",
+      "solution": "Equal sides total 12 cm. Base is 7 cm. 12 exceeds 7, so it closes. Exactly two sides are equal, so it is isosceles.",
+      "rubric": [
+        "Equal sides total 12 cm",
+        "Base is 7 cm",
+        "12 exceeds 7, so it closes",
+        "Exactly two sides are equal, so it is isosceles"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Can sides 6, 7, 13 cm form a triangle? Explain.",
+      "solution": "6 + 7 = 13. Equality gives a line, so no triangle forms.",
+      "rubric": [
+        "6 + 7 = 13",
+        "Equality gives a line, so no triangle forms"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Find the third angle given 60° and 70° in a triangle.",
+      "solution": "Subtract 130° from 180°. The angle is 50°.",
+      "rubric": [
+        "Subtract 130° from 180°",
+        "The angle is 50°"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Find an exterior angle with remote interior angles 60° and 75°.",
+      "solution": "Add the remote angles. 135°.",
+      "rubric": [
+        "Add the remote angles",
+        "135°"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "An isosceles triangle has vertex angle 60°. Find its two base angles.",
+      "solution": "Together they measure 120°. They are equal. Each is 60°.",
+      "rubric": [
+        "Together they measure 120°",
+        "They are equal",
+        "Each is 60°"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Find the smallest and largest possible whole-centimetre third sides with lengths 6 cm and 7 cm.",
+      "solution": "Third side exceeds 7 − 6 = 1 cm. It is less than 13 cm. The extremes are 2 cm and 12 cm.",
+      "rubric": [
+        "Third side exceeds 7 − 6 = 1 cm",
+        "It is less than 13 cm",
+        "The extremes are 2 cm and 12 cm"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "An exterior angle is 135° and one remote angle is 60°. Find the other remote angle and the adjacent interior angle. Check.",
+      "solution": "The remote angle is 75°. The adjacent interior is 45°. 60° + 75° + 45° = 180°.",
+      "rubric": [
+        "The remote angle is 75°",
+        "The adjacent interior is 45°",
+        "60° + 75° + 45° = 180°"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Describe a compass construction of a triangle of sides 6, 7 and 11 cm. Explain why the arcs cross.",
+      "solution": "Draw a 11 cm base. Use radius 6 cm at one end and 7 cm at the other. The base is between the difference 1 cm and sum 13 cm. Join either arc intersection to both ends.",
+      "rubric": [
+        "Draw a 11 cm base",
+        "Use radius 6 cm at one end and 7 cm at the other",
+        "The base is between the difference 1 cm and sum 13 cm",
+        "Join either arc intersection to both ends"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Two triangle angles are 60° and 90°. Find the third angle, classify by angles and find the exterior angle at the third vertex in two ways.",
+      "solution": "Third angle is 30°. It is a right triangle. The exterior is 180° − 30° = 150°. The remote sum is 90° + 60° = 150°.",
+      "rubric": [
+        "Third angle is 30°",
+        "It is a right triangle",
+        "The exterior is 180° − 30° = 150°",
+        "The remote sum is 90° + 60° = 150°"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A triangle has perimeter 22 cm and equal sides of 7 cm. Find its base, check feasibility and classify by sides.",
+      "solution": "Equal sides total 14 cm. Base is 8 cm. 14 exceeds 8, so it closes. Exactly two sides are equal, so it is isosceles.",
+      "rubric": [
+        "Equal sides total 14 cm",
+        "Base is 8 cm",
+        "14 exceeds 8, so it closes",
+        "Exactly two sides are equal, so it is isosceles"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Can two angles in a triangle both be right angles? Explain.",
+      "solution": "Their sum would already be 180°. No positive angle remains for the third vertex.",
+      "rubric": [
+        "Their sum would already be 180°",
+        "No positive angle remains for the third vertex"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A triangle has all angles equal. Find each and its exterior partner.",
+      "solution": "3 equal angles total 180°. Each is 60°. The exterior partner is 120°.",
+      "rubric": [
+        "3 equal angles total 180°",
+        "Each is 60°",
+        "The exterior partner is 120°"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "An 11 cm stick is cut into three positive whole-centimetre pieces. Find the largest possible longest side for a triangle. Give an example.",
+      "solution": "The longest must be less than the sum of the other two. It must be less than 5.5 cm. The largest whole value is 5 cm. 3, 3 and 5 cm work since 6 exceeds 5.",
+      "rubric": [
+        "The longest must be less than the sum of the other two",
+        "It must be less than 5.5 cm",
+        "The largest whole value is 5 cm",
+        "3, 3 and 5 cm work since 6 exceeds 5"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 1,
+    "edition": "January 2026 reprint",
+    "chapter": 7,
+    "title": "A Tale of Three Intersecting Lines",
+    "pages": "146–172",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp107.pdf"
+  }
+}

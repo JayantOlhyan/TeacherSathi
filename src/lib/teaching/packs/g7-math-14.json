@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Construct a regular arrangement of tiles and test how the angles meet at a vertex.",
+    "revision": [
+      "A tiling covers a surface without gaps or overlaps.",
+      "A full turn is 360°.",
+      "At an interior vertex of an edge-to-edge tiling the meeting angles must total 360°.",
+      "An equilateral triangle has 60° corners and a square has 90° corners."
+    ],
+    "misconception": "A set of angles adding to 360° passes a local test. You must also check that edges fit and the arrangement can continue.",
+    "activity": "Draw a 4 cm segment. With each endpoint as centre, draw an arc of radius 4 cm. Join an intersection to both ends. Trace six copies and fit them round a shared vertex.",
+    "example": "How can six equilateral triangles be joined around a point?",
+    "steps": [
+      "Each angle of an equilateral triangle measures 60°.",
+      "A full turn needs 360° ÷ 60° = 6 angles.",
+      "Join six congruent copies edge to edge to form a regular hexagon."
+    ],
+    "exit": "Can five equal squares meet corner to corner at a single point without overlap?",
+    "answer": "No. Five right angles total 450°, exceeding a full turn by 90°."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "How many square tiles form a rectangle of 3 rows with 5 in each row? State the counting rule.",
+      "solution": "Multiply rows by columns. 3 × 5 = 15 tiles.",
+      "rubric": [
+        "Multiply rows by columns",
+        "3 × 5 = 15 tiles"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "A square has side 3 cm. What compass opening copies a side? How many right angles does the square have?",
+      "solution": "Set the compass to 3 cm. Four right angles.",
+      "rubric": [
+        "Set the compass to 3 cm",
+        "Four right angles"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "At one point 3 equilateral triangle corners meet without overlap. Find the uncovered angle.",
+      "solution": "Covered angle is 180°. Remaining angle is 180°.",
+      "rubric": [
+        "Covered angle is 180°",
+        "Remaining angle is 180°"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Describe how to construct an equilateral triangle of side 3 cm with compass and ruler.",
+      "solution": "Draw a base of 3 cm. Draw arcs of radius 3 cm from both endpoints. Join one intersection to both endpoints.",
+      "rubric": [
+        "Draw a base of 3 cm",
+        "Draw arcs of radius 3 cm from both endpoints",
+        "Join one intersection to both endpoints"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Square tiles have side 3 cm. Find the dimensions and area of a block 5 tiles across and two tiles high.",
+      "solution": "Width is 15 cm. Height is 6 cm. Area is 90 cm².",
+      "rubric": [
+        "Width is 15 cm",
+        "Height is 6 cm",
+        "Area is 90 cm²"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "How many congruent equilateral triangles of side 3 cm fit edge to edge around an interior vertex? Explain why the side length does not change this count.",
+      "solution": "Each corner is 60°. 360° ÷ 60° = 6 copies. Changing the side length preserves the angles.",
+      "rubric": [
+        "Each corner is 60°",
+        "360° ÷ 60° = 6 copies",
+        "Changing the side length preserves the angles"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Construct a square of side 3 cm using a ruler and set square. State the steps and one check.",
+      "solution": "Draw a base of 3 cm. Draw perpendiculars at both endpoints on the same side. Mark 3 cm on each and join the marks. Check that the top side measures 3 cm and makes right angles.",
+      "rubric": [
+        "Draw a base of 3 cm",
+        "Draw perpendiculars at both endpoints on the same side",
+        "Mark 3 cm on each and join the marks",
+        "Check that the top side measures 3 cm and makes right angles"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A panel measures 9 cm by 12 cm. Tile it with squares of side 3 cm aligned with the edges. Find the row and column counts, total and area check.",
+      "solution": "The 9 cm edge holds 3 tiles. The 12 cm edge holds 4. There are 12 tiles. 12 × 9 = 108 cm² equals the panel area.",
+      "rubric": [
+        "The 9 cm edge holds 3 tiles",
+        "The 12 cm edge holds 4",
+        "There are 12 tiles",
+        "12 × 9 = 108 cm² equals the panel area"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Six equilateral triangles of side 3 cm form a regular hexagon around a common centre. Find its outer perimeter, count shared edges and find the total length of all distinct segments.",
+      "solution": "Six outer edges give 18 cm. There are six shared radial edges. These add 18 cm. Distinct segments total 36 cm.",
+      "rubric": [
+        "Six outer edges give 18 cm",
+        "There are six shared radial edges",
+        "These add 18 cm",
+        "Distinct segments total 36 cm"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "How many square tiles form a rectangle of 4 rows with 6 in each row? State the counting rule.",
+      "solution": "Multiply rows by columns. 4 × 6 = 24 tiles.",
+      "rubric": [
+        "Multiply rows by columns",
+        "4 × 6 = 24 tiles"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A square has side 4 cm. What compass opening copies a side? How many right angles does the square have?",
+      "solution": "Set the compass to 4 cm. Four right angles.",
+      "rubric": [
+        "Set the compass to 4 cm",
+        "Four right angles"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "At one point 4 equilateral triangle corners meet without overlap. Find the uncovered angle.",
+      "solution": "Covered angle is 240°. Remaining angle is 120°.",
+      "rubric": [
+        "Covered angle is 240°",
+        "Remaining angle is 120°"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Describe how to construct an equilateral triangle of side 4 cm with compass and ruler.",
+      "solution": "Draw a base of 4 cm. Draw arcs of radius 4 cm from both endpoints. Join one intersection to both endpoints.",
+      "rubric": [
+        "Draw a base of 4 cm",
+        "Draw arcs of radius 4 cm from both endpoints",
+        "Join one intersection to both endpoints"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Square tiles have side 4 cm. Find the dimensions and area of a block 6 tiles across and two tiles high.",
+      "solution": "Width is 24 cm. Height is 8 cm. Area is 192 cm².",
+      "rubric": [
+        "Width is 24 cm",
+        "Height is 8 cm",
+        "Area is 192 cm²"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Five equilateral triangles meet at a vertex without overlap. Find the gap angle and name a matching tile that would fill it.",
+      "solution": "Five 60° angles total 300°. The gap measures 360° − 300° = 60°. One more congruent equilateral triangle fits the gap.",
+      "rubric": [
+        "Five 60° angles total 300°",
+        "The gap measures 360° − 300° = 60°",
+        "One more congruent equilateral triangle fits the gap"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Construct a square of side 4 cm using a ruler and set square. State the steps and one check.",
+      "solution": "Draw a base of 4 cm. Draw perpendiculars at both endpoints on the same side. Mark 4 cm on each and join the marks. Check that the top side measures 4 cm and makes right angles.",
+      "rubric": [
+        "Draw a base of 4 cm",
+        "Draw perpendiculars at both endpoints on the same side",
+        "Mark 4 cm on each and join the marks",
+        "Check that the top side measures 4 cm and makes right angles"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A panel measures 12 cm by 16 cm. Tile it with squares of side 4 cm aligned with the edges. Find the row and column counts, total and area check.",
+      "solution": "The 12 cm edge holds 3 tiles. The 16 cm edge holds 4. There are 12 tiles. 12 × 16 = 192 cm² equals the panel area.",
+      "rubric": [
+        "The 12 cm edge holds 3 tiles",
+        "The 16 cm edge holds 4",
+        "There are 12 tiles",
+        "12 × 16 = 192 cm² equals the panel area"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Six equilateral triangles of side 4 cm form a regular hexagon around a common centre. Find its outer perimeter, count shared edges and find the total length of all distinct segments.",
+      "solution": "Six outer edges give 24 cm. There are six shared radial edges. These add 24 cm. Distinct segments total 48 cm.",
+      "rubric": [
+        "Six outer edges give 24 cm",
+        "There are six shared radial edges",
+        "These add 24 cm",
+        "Distinct segments total 48 cm"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "How many square tiles form a rectangle of 5 rows with 7 in each row? State the counting rule.",
+      "solution": "Multiply rows by columns. 5 × 7 = 35 tiles.",
+      "rubric": [
+        "Multiply rows by columns",
+        "5 × 7 = 35 tiles"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "A square has side 5 cm. What compass opening copies a side? How many right angles does the square have?",
+      "solution": "Set the compass to 5 cm. Four right angles.",
+      "rubric": [
+        "Set the compass to 5 cm",
+        "Four right angles"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "At one point 5 equilateral triangle corners meet without overlap. Find the uncovered angle.",
+      "solution": "Covered angle is 300°. Remaining angle is 60°.",
+      "rubric": [
+        "Covered angle is 300°",
+        "Remaining angle is 60°"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Describe how to construct an equilateral triangle of side 5 cm with compass and ruler.",
+      "solution": "Draw a base of 5 cm. Draw arcs of radius 5 cm from both endpoints. Join one intersection to both endpoints.",
+      "rubric": [
+        "Draw a base of 5 cm",
+        "Draw arcs of radius 5 cm from both endpoints",
+        "Join one intersection to both endpoints"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Square tiles have side 5 cm. Find the dimensions and area of a block 7 tiles across and two tiles high.",
+      "solution": "Width is 35 cm. Height is 10 cm. Area is 350 cm².",
+      "rubric": [
+        "Width is 35 cm",
+        "Height is 10 cm",
+        "Area is 350 cm²"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Can three squares and one equilateral triangle of the same side length meet edge to edge around a point with no gap? Justify.",
+      "solution": "Three right angles give 270°. The triangle adds 60°, giving 330°. No, a gap of 30° remains.",
+      "rubric": [
+        "Three right angles give 270°",
+        "The triangle adds 60°, giving 330°",
+        "No, a gap of 30° remains"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Construct a square of side 5 cm using a ruler and set square. State the steps and one check.",
+      "solution": "Draw a base of 5 cm. Draw perpendiculars at both endpoints on the same side. Mark 5 cm on each and join the marks. Check that the top side measures 5 cm and makes right angles.",
+      "rubric": [
+        "Draw a base of 5 cm",
+        "Draw perpendiculars at both endpoints on the same side",
+        "Mark 5 cm on each and join the marks",
+        "Check that the top side measures 5 cm and makes right angles"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A panel measures 15 cm by 20 cm. Tile it with squares of side 5 cm aligned with the edges. Find the row and column counts, total and area check.",
+      "solution": "The 15 cm edge holds 3 tiles. The 20 cm edge holds 4. There are 12 tiles. 12 × 25 = 300 cm² equals the panel area.",
+      "rubric": [
+        "The 15 cm edge holds 3 tiles",
+        "The 20 cm edge holds 4",
+        "There are 12 tiles",
+        "12 × 25 = 300 cm² equals the panel area"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Six equilateral triangles of side 5 cm form a regular hexagon around a common centre. Find its outer perimeter, count shared edges and find the total length of all distinct segments.",
+      "solution": "Six outer edges give 30 cm. There are six shared radial edges. These add 30 cm. Distinct segments total 60 cm.",
+      "rubric": [
+        "Six outer edges give 30 cm",
+        "There are six shared radial edges",
+        "These add 30 cm",
+        "Distinct segments total 60 cm"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "How many 120° angles fill a full turn? Show the calculation.",
+      "solution": "360° ÷ 120°. 3 angles.",
+      "rubric": [
+        "360° ÷ 120°",
+        "3 angles"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Can identical regular pentagons with 108° corners tile edge to edge on their own? Explain.",
+      "solution": "Three corners total 324°, leaving a gap. Four total 432°, causing overlap. No whole number fits exactly.",
+      "rubric": [
+        "Three corners total 324°, leaving a gap",
+        "Four total 432°, causing overlap",
+        "No whole number fits exactly"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Two square corners and three equilateral triangle corners meet at a point. Check the angle sum. Does this alone establish a full tiling? Explain.",
+      "solution": "Squares give 180°. Triangles give 180°. Together they give 360°, passing the vertex test. No, compatible edges and continuation across the plane must also be shown.",
+      "rubric": [
+        "Squares give 180°",
+        "Triangles give 180°",
+        "Together they give 360°, passing the vertex test",
+        "No, compatible edges and continuation across the plane must also be shown"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 2,
+    "edition": "October 2025 first edition",
+    "chapter": 6,
+    "title": "Constructions and Tilings",
+    "pages": "136–163",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp206.pdf"
+  }
+}

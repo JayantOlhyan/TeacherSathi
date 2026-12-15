@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is a public policy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A planned public response to a shared problem"
+        },
+        {
+          "id": "B",
+          "text": "A private shopping list"
+        },
+        {
+          "id": "C",
+          "text": "A family recipe"
+        },
+        {
+          "id": "D",
+          "text": "A personal diary"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Public policy guides action on issues affecting communities."
+    },
+    {
+      "id": "2",
+      "question": "Why identify the problem before designing a policy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To guarantee a chosen answer"
+        },
+        {
+          "id": "B",
+          "text": "To clarify what needs to change"
+        },
+        {
+          "id": "C",
+          "text": "To avoid collecting evidence"
+        },
+        {
+          "id": "D",
+          "text": "To exclude affected people"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "A clear problem definition helps set relevant goals."
+    },
+    {
+      "id": "3",
+      "question": "What is policy implementation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Discarding the plan"
+        },
+        {
+          "id": "B",
+          "text": "Only naming an issue"
+        },
+        {
+          "id": "C",
+          "text": "Putting a decision into practice"
+        },
+        {
+          "id": "D",
+          "text": "Ending all action"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Implementation turns policy decisions into services and activities."
+    },
+    {
+      "id": "4",
+      "question": "Which is an example of citizen participation beyond elections?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignoring a public notice"
+        },
+        {
+          "id": "B",
+          "text": "Keeping a private wish list"
+        },
+        {
+          "id": "C",
+          "text": "Taking a holiday"
+        },
+        {
+          "id": "D",
+          "text": "Giving feedback at a public consultation"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Consultations allow residents to contribute experience and suggestions."
+    },
+    {
+      "id": "5",
+      "question": "Which action supports transparency?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Removing public reports"
+        },
+        {
+          "id": "B",
+          "text": "Concealing all deadlines"
+        },
+        {
+          "id": "C",
+          "text": "Publishing project budgets"
+        },
+        {
+          "id": "D",
+          "text": "Hiding eligibility rules"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Public information allows people to examine decisions."
+    },
+    {
+      "id": "6",
+      "question": "How does monitoring help an ongoing project?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It automatically finishes the work."
+        },
+        {
+          "id": "B",
+          "text": "It tracks progress against expected milestones."
+        },
+        {
+          "id": "C",
+          "text": "It prevents all adjustments."
+        },
+        {
+          "id": "D",
+          "text": "It replaces the need for goals."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Tracking implementation can reveal delays and missing resources."
+    },
+    {
+      "id": "7",
+      "question": "Which group can connect a marginalised community’s concerns to public officials?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A road sign"
+        },
+        {
+          "id": "B",
+          "text": "A weather chart"
+        },
+        {
+          "id": "C",
+          "text": "A balance sheet"
+        },
+        {
+          "id": "D",
+          "text": "A civil society organisation"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Community organisations can gather experiences and communicate them to decision makers."
+    },
+    {
+      "id": "8",
+      "question": "A town wants cleaner streets. Which measure most directly reflects the desired outcome?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Number of speeches delivered"
+        },
+        {
+          "id": "B",
+          "text": "Amount of litter on comparable street surveys"
+        },
+        {
+          "id": "C",
+          "text": "Length of planning documents"
+        },
+        {
+          "id": "D",
+          "text": "Number of meeting chairs"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Observed cleanliness measures results more directly than administrative activity."
+    },
+    {
+      "id": "9",
+      "question": "A village has new taps but unreliable water flow. What does this reveal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Public feedback is unnecessary."
+        },
+        {
+          "id": "B",
+          "text": "Every household now has continuous water."
+        },
+        {
+          "id": "C",
+          "text": "Installed facilities alone do not prove reliable service."
+        },
+        {
+          "id": "D",
+          "text": "Infrastructure can never help."
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "The physical output must be distinguished from the intended service outcome."
+    },
+    {
+      "id": "10",
+      "question": "Surveys show a programme reaches urban households but misses distant villages. What should planners do next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Investigate access barriers and revise delivery."
+        },
+        {
+          "id": "B",
+          "text": "Declare universal success."
+        },
+        {
+          "id": "C",
+          "text": "Exclude rural data."
+        },
+        {
+          "id": "D",
+          "text": "Measure only urban enrolment."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Disaggregated results reveal uneven coverage and guide a better response."
+    }
+  ]
+}

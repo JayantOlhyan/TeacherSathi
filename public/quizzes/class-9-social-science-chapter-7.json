@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is an electoral constituency?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A political donation"
+        },
+        {
+          "id": "B",
+          "text": "A campaign slogan"
+        },
+        {
+          "id": "C",
+          "text": "A polling machine"
+        },
+        {
+          "id": "D",
+          "text": "An area whose voters choose a representative"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "A constituency links a geographical electorate to representation."
+    },
+    {
+      "id": "2",
+      "question": "Which institution supervises elections to India’s Lok Sabha?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Election Commission of India"
+        },
+        {
+          "id": "B",
+          "text": "Reserve Bank of India"
+        },
+        {
+          "id": "C",
+          "text": "Finance Commission"
+        },
+        {
+          "id": "D",
+          "text": "Planning Commission"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "The Election Commission administers parliamentary elections."
+    },
+    {
+      "id": "3",
+      "question": "What is an electoral roll?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A list of campaign songs"
+        },
+        {
+          "id": "B",
+          "text": "A list of registered voters"
+        },
+        {
+          "id": "C",
+          "text": "A map of rivers"
+        },
+        {
+          "id": "D",
+          "text": "A count of seats won"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "The roll identifies people registered to vote in a constituency."
+    },
+    {
+      "id": "4",
+      "question": "What is delimitation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selecting cabinet ministers"
+        },
+        {
+          "id": "B",
+          "text": "Counting votes after polling"
+        },
+        {
+          "id": "C",
+          "text": "Announcing a manifesto"
+        },
+        {
+          "id": "D",
+          "text": "Drawing electoral constituency boundaries"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Delimitation determines territorial boundaries for constituencies."
+    },
+    {
+      "id": "5",
+      "question": "How does first-past-the-post select a winner when there is no tie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oldest candidate"
+        },
+        {
+          "id": "B",
+          "text": "Most money spent"
+        },
+        {
+          "id": "C",
+          "text": "Longest campaign"
+        },
+        {
+          "id": "D",
+          "text": "Highest number of votes in the constituency"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "A plurality of valid votes is sufficient."
+    },
+    {
+      "id": "6",
+      "question": "What purpose does privacy while voting serve?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Voters can make a choice with less pressure."
+        },
+        {
+          "id": "B",
+          "text": "Officials can alter votes."
+        },
+        {
+          "id": "C",
+          "text": "Candidates can inspect individual choices."
+        },
+        {
+          "id": "D",
+          "text": "Everyone must reveal a preference."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Confidentiality helps protect independent choice."
+    },
+    {
+      "id": "7",
+      "question": "Which example illustrates electoral misinformation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A verified candidate list"
+        },
+        {
+          "id": "B",
+          "text": "A false message giving the wrong polling date"
+        },
+        {
+          "id": "C",
+          "text": "A published result from the election authority"
+        },
+        {
+          "id": "D",
+          "text": "A genuine debate"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "A false date can stop people from exercising their vote."
+    },
+    {
+      "id": "8",
+      "question": "Why hold elections at regular intervals?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Citizens can retain or replace representatives."
+        },
+        {
+          "id": "B",
+          "text": "The same person must always win."
+        },
+        {
+          "id": "C",
+          "text": "Representatives never answer questions."
+        },
+        {
+          "id": "D",
+          "text": "Every law must expire."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Periodic elections provide a means of political accountability."
+    },
+    {
+      "id": "9",
+      "question": "Votes for A, B and C are 420, 390 and 190. What follows under first-past-the-post?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B wins with 39%."
+        },
+        {
+          "id": "B",
+          "text": "No candidate can win below 50%."
+        },
+        {
+          "id": "C",
+          "text": "A wins with 42%."
+        },
+        {
+          "id": "D",
+          "text": "C chooses the winner."
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "A receives the highest individual tally out of 1,000 votes."
+    },
+    {
+      "id": "10",
+      "question": "A party wins many constituencies by small margins and loses others heavily. Why can its seat share exceed its vote share?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seats are always exactly proportional."
+        },
+        {
+          "id": "B",
+          "text": "All losing votes are added to the winner."
+        },
+        {
+          "id": "C",
+          "text": "Each constituency awards a seat independently."
+        },
+        {
+          "id": "D",
+          "text": "Every voter casts two votes."
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Seat totals depend on local victories and the distribution of votes across constituencies."
+    }
+  ]
+}

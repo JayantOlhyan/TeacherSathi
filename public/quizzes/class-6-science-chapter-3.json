@@ -1,8 +1,15 @@
 {
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Mindful Eating: A Path to a Healthy Body",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu103.pdf",
+    "pages": "35–60"
+  },
   "questions": [
     {
       "id": "1",
-      "question": "What is the primary biological purpose of consuming food?",
+      "question": "Why does our body need a varied diet?",
       "options": [
         {
           "id": "A",
@@ -10,7 +17,7 @@
         },
         {
           "id": "B",
-          "text": "To obtain energy, facilitate growth, and maintain health"
+          "text": "To obtain energy and nutrients for growth, repair and health"
         },
         {
           "id": "C",
@@ -23,11 +30,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Food supplies energy, materials for growth and repair, and substances needed for healthy body functions."
     },
     {
       "id": "2",
-      "question": "Which nutrient is recognized as the human body's primary energy provider?",
+      "question": "Which of these nutrients is an important source of energy in a typical meal?",
       "options": [
         {
           "id": "A",
@@ -48,11 +55,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Rice, wheat and other staples contain carbohydrates that the body can use as fuel."
     },
     {
       "id": "3",
-      "question": "What does the practice of \"mindful eating\" essentially involve?",
+      "question": "Which action is an example of mindful eating?",
       "options": [
         {
           "id": "A",
@@ -73,7 +80,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Noticing aromas, flavours and texture helps a person focus on the food instead of distractions."
     },
     {
       "id": "4",
@@ -98,11 +105,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Eggs supply considerable protein, whereas sugar mainly supplies carbohydrate and butter mainly supplies fat."
     },
     {
       "id": "5",
-      "question": "Which nutrient is fundamentally responsible for building and repairing body tissues?",
+      "question": "Which nutrient is especially important for tissue growth and repair?",
       "options": [
         {
           "id": "A",
@@ -123,11 +130,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Proteins provide building materials for growing tissues and repairing damaged ones."
     },
     {
       "id": "6",
-      "question": "Which of the following is commonly categorized as \"junk food\"?",
+      "question": "Which snack is most likely to contain high amounts of added salt and fat?",
       "options": [
         {
           "id": "A",
@@ -139,7 +146,7 @@
         },
         {
           "id": "C",
-          "text": "Potato chips"
+          "text": "Packaged fried potato chips"
         },
         {
           "id": "D",
@@ -148,11 +155,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Packaged fried chips often supply plenty of fat and salt with relatively little dietary fibre."
     },
     {
       "id": "7",
-      "question": "Fresh fruits and vegetables are primarily rich sources of which essential nutrients?",
+      "question": "Which pair of nutrients do many fresh fruits and vegetables provide?",
       "options": [
         {
           "id": "A",
@@ -173,11 +180,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Different fruits and vegetables supply a range of vitamins and minerals as well as fibre."
     },
     {
       "id": "8",
-      "question": "What liquid is biologically essential for transporting nutrients and oxygen throughout our body?",
+      "question": "Which listed liquid is a major component of blood plasma and helps transport dissolved nutrients?",
       "options": [
         {
           "id": "A",
@@ -198,7 +205,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Water is a major part of blood plasma, which carries dissolved nutrients. Red blood cells carry most of the oxygen."
     },
     {
       "id": "9",
@@ -223,11 +230,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Smaller first servings let people take more if needed without leaving large portions uneaten."
     },
     {
       "id": "10",
-      "question": "What are millets classified as?",
+      "question": "What kind of crops are millets?",
       "options": [
         {
           "id": "A",
@@ -235,7 +242,7 @@
         },
         {
           "id": "B",
-          "text": "Nutrition-rich, climate-resilient cereals"
+          "text": "Cereal crops, many suited to relatively dry conditions"
         },
         {
           "id": "C",
@@ -248,11 +255,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Bajra, ragi and jowar are cereal grains. Many millets can grow in relatively dry conditions."
     },
     {
       "id": "11",
-      "question": "How is a \"balanced diet\" scientifically defined?",
+      "question": "Which description best explains a balanced diet?",
       "options": [
         {
           "id": "A",
@@ -260,7 +267,7 @@
         },
         {
           "id": "B",
-          "text": "A diet containing all essential macronutrients and micronutrients in the correct proportions"
+          "text": "A variety of foods providing suitable amounts of nutrients, fibre and water"
         },
         {
           "id": "C",
@@ -273,11 +280,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A balanced diet meets individual needs for nutrients, fibre and water. Equal amounts of every food are unnecessary."
     },
     {
       "id": "12",
-      "question": "If a rubbed food item leaves a permanent translucent, oily patch on paper, it is rich in:",
+      "question": "Which food component is suggested by an oily patch that remains on paper after drying?",
       "options": [
         {
           "id": "A",
@@ -298,7 +305,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A water mark fades as the paper dries. A persistent translucent oily patch suggests fat but does not measure its quantity."
     },
     {
       "id": "13",
@@ -323,7 +330,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Vitamin C helps maintain healthy tissues. A long-lasting shortage can cause scurvy, which may affect the gums."
     },
     {
       "id": "14",
@@ -348,7 +355,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Iodine gives a blue-black colour in the presence of starch, making it useful for this food test."
     },
     {
       "id": "15",
@@ -373,11 +380,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Potato contains starch, so the area touched by iodine solution develops a blue-black colour."
     },
     {
       "id": "16",
-      "question": "What is the physiological role of dietary fiber (roughage) in the human digestive system?",
+      "question": "How does dietary fibre help digestion?",
       "options": [
         {
           "id": "A",
@@ -385,7 +392,7 @@
         },
         {
           "id": "B",
-          "text": "It assists the body in eliminating undigested food and prevents constipation"
+          "text": "It helps move undigested material through the digestive tract"
         },
         {
           "id": "C",
@@ -398,11 +405,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Fibre adds bulk to material moving through the digestive tract and supports regular bowel movements."
     },
     {
       "id": "17",
-      "question": "Which of the following are the primary symptoms of Iron deficiency in the human body?",
+      "question": "Which condition can follow a prolonged shortage of iron in the diet?",
       "options": [
         {
           "id": "A",
@@ -414,7 +421,7 @@
         },
         {
           "id": "C",
-          "text": "Anemia, fatigue, and weakness"
+          "text": "Iron-deficiency anaemia, which can cause tiredness"
         },
         {
           "id": "D",
@@ -423,11 +430,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Iron is needed for haemoglobin. Too little iron can cause anaemia, although tiredness alone cannot establish its cause."
     },
     {
       "id": "18",
-      "question": "What does the environmental term \"food miles\" refer to?",
+      "question": "What do food miles measure?",
       "options": [
         {
           "id": "A",
@@ -435,7 +442,7 @@
         },
         {
           "id": "B",
-          "text": "The geographical distance food travels from the farm to the consumer's plate"
+          "text": "The distance food travels from production to the consumer"
         },
         {
           "id": "C",
@@ -448,11 +455,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Food miles describe travel distance along the supply route, rather than the area of a farm or time spent eating."
     },
     {
       "id": "19",
-      "question": "Which two chemical solutions are required to accurately test for the presence of proteins in food?",
+      "question": "Which pair of solutions does the textbook describe in the teacher-supervised protein test?",
       "options": [
         {
           "id": "A",
@@ -473,11 +480,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "In the textbook’s protein test, copper sulphate and caustic soda together allow a violet colour to develop if protein is present."
     },
     {
       "id": "20",
-      "question": "What color change indicates a positive test for protein when using the appropriate chemical reagents?",
+      "question": "Which colour indicates a positive result in the textbook protein test?",
       "options": [
         {
           "id": "A",
@@ -498,11 +505,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Violet indicates protein in this test. A blue-black result belongs to the iodine test for starch."
     },
     {
       "id": "21",
-      "question": "Why is minimizing \"food miles\" considered highly beneficial for environmental sustainability?",
+      "question": "If transport method and load are the same, how might shorter food journeys help the environment?",
       "options": [
         {
           "id": "A",
@@ -510,7 +517,7 @@
         },
         {
           "id": "B",
-          "text": "It reduces transportation fuel costs, lowers greenhouse gas emissions, and supports local agricultural economies"
+          "text": "They can reduce fuel use and emissions from transport"
         },
         {
           "id": "C",
@@ -523,11 +530,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "With similar vehicles and loads, a shorter journey can require less fuel. Transport distance alone does not measure every environmental impact."
     },
     {
       "id": "22",
-      "question": "How do vitamins and minerals fundamentally differ from carbohydrates and fats regarding human metabolism?",
+      "question": "How do vitamins and minerals differ from carbohydrates and fats as energy sources?",
       "options": [
         {
           "id": "A",
@@ -539,7 +546,7 @@
         },
         {
           "id": "C",
-          "text": "Vitamins and minerals do not yield energy, but act as essential coenzymes and structural components to regulate bodily functions and prevent diseases"
+          "text": "They support body functions without supplying food energy"
         },
         {
           "id": "D",
@@ -548,11 +555,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Vitamins and minerals help the body function but supply no food energy. Carbohydrates and fats provide energy."
     },
     {
       "id": "23",
-      "question": "If a person consumes a high-calorie diet consisting exclusively of junk food, what paradoxical health issue are they most likely to face?",
+      "question": "Why might a diet of energy-rich packaged snacks still be inadequate?",
       "options": [
         {
           "id": "A",
@@ -560,7 +567,7 @@
         },
         {
           "id": "B",
-          "text": "They may suffer from obesity while simultaneously experiencing severe malnutrition and micronutrient deficiencies"
+          "text": "It may provide enough energy but too few essential nutrients"
         },
         {
           "id": "C",
@@ -573,11 +580,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A diet can supply plenty of calories while providing too little of some vitamins, minerals or other nutrients."
     },
     {
       "id": "24",
-      "question": "What does the term \"fortification\" signify in modern food processing and nutrition?",
+      "question": "What does fortifying a food mean?",
       "options": [
         {
           "id": "A",
@@ -589,7 +596,7 @@
         },
         {
           "id": "C",
-          "text": "The deliberate addition of essential micronutrients to food to enhance its nutritional quality and prevent public health deficiencies"
+          "text": "Adding selected vitamins or minerals to improve its nutritional value"
         },
         {
           "id": "D",
@@ -598,11 +605,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Iodised salt is one example of fortification because iodine is added to help meet nutritional needs."
     },
     {
       "id": "25",
-      "question": "Why is the prolonged overcooking of vegetables considered a detrimental culinary practice?",
+      "question": "Why can prolonged cooking reduce the nutritional value of some vegetables?",
       "options": [
         {
           "id": "A",
@@ -610,7 +617,7 @@
         },
         {
           "id": "B",
-          "text": "Heat easily destroys essential, heat-sensitive nutrients, particularly Vitamin C"
+          "text": "It can reduce the amount of heat-sensitive vitamins such as vitamin C"
         },
         {
           "id": "C",
@@ -623,11 +630,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Vitamin C is sensitive to heat and can also pass into cooking water. Long cooking may reduce the amount retained."
     },
     {
       "id": "26",
-      "question": "A clinical examination of a student reveals weak, brittle bones and rapid tooth decay. Which specific mineral is likely deficient in their daily diet?",
+      "question": "Which mineral is especially important for building strong bones and teeth?",
       "options": [
         {
           "id": "A",
@@ -648,11 +655,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Calcium helps build and maintain bones and teeth. Dental problems alone cannot establish a deficiency."
     },
     {
       "id": "27",
-      "question": "Why are millets highly advocated by nutritional experts for inclusion in a balanced diet?",
+      "question": "Why can millets be a useful addition to a varied diet?",
       "options": [
         {
           "id": "A",
@@ -660,7 +667,7 @@
         },
         {
           "id": "B",
-          "text": "They are nutrient-dense, naturally gluten-free, rich in dietary fiber, and assist in regulating blood sugar levels"
+          "text": "They can supply dietary fibre and minerals as well as energy"
         },
         {
           "id": "C",
@@ -673,11 +680,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Millets vary in composition. Including them alongside other foods can add fibre and a range of minerals."
     },
     {
       "id": "28",
-      "question": "How does the practice of mindful eating physiologically facilitate better digestion?",
+      "question": "How does chewing thoroughly help before swallowing?",
       "options": [
         {
           "id": "A",
@@ -685,7 +692,7 @@
         },
         {
           "id": "B",
-          "text": "Eating slowly and chewing thoroughly initiates mechanical breakdown and salivary enzyme action before the food reaches the stomach"
+          "text": "It breaks food into small pieces and mixes it with saliva"
         },
         {
           "id": "C",
@@ -698,11 +705,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Teeth break food into smaller pieces and saliva moistens it and begins breaking down starch."
     },
     {
       "id": "29",
-      "question": "Which of the following accurately distinguishes between malnutrition and starvation?",
+      "question": "Which statement correctly compares starvation and malnutrition?",
       "options": [
         {
           "id": "A",
@@ -710,7 +717,7 @@
         },
         {
           "id": "B",
-          "text": "Starvation is an absolute lack of caloric intake, while malnutrition is a physiological imbalance or deficiency of specific nutrients, which can occur even if caloric intake is high"
+          "text": "Starvation involves severe energy shortage, while malnutrition includes other nutrient imbalances too"
         },
         {
           "id": "C",
@@ -723,15 +730,15 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Starvation involves severe shortage of food energy. Malnutrition is broader and can arise from too little, too much or the wrong balance of nutrients."
     },
     {
       "id": "30",
-      "question": "Why is water universally considered an indispensable component of a balanced diet despite containing zero calories or nutrients?",
+      "question": "Why is water essential in a balanced diet even though it supplies no calories?",
       "options": [
         {
           "id": "A",
-          "text": "It acts as a solvent facilitating nutrient absorption, biochemical reactions, temperature regulation, and the excretion of metabolic wastes"
+          "text": "It helps transport substances, regulate temperature and remove wastes"
         },
         {
           "id": "B",
@@ -748,7 +755,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Water is itself an essential nutrient. It carries dissolved substances, helps regulate temperature and enables waste removal."
     }
   ]
 }

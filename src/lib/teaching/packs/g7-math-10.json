@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Use sign patterns to multiply integers and check an exact division by multiplication.",
+    "revision": [
+      "Multiply the magnitudes, then apply the sign.",
+      "Like signs give a positive product for nonzero factors. Unlike signs give a negative product.",
+      "The same sign rule applies to exact division by a nonzero integer.",
+      "Zero times any integer is zero. Division by zero is undefined."
+    ],
+    "misconception": "Two negative factors make a positive product. Adding two negative numbers still gives a negative sum.",
+    "activity": "List products of −3 with 3, 2, 1, 0. Predict the next two products by tracking each change. Explain the sign of (−3) × (−2).",
+    "example": "Why does (−3) × (−2) equal 6?",
+    "steps": [
+      "As the second factor falls by one the product increases by three.",
+      "At zero the product is zero.",
+      "The next products are 3 and 6."
+    ],
+    "exit": "Find (−42) ÷ (−7) and verify.",
+    "answer": "The answer is 6 because (−7) × 6 = −42."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Compute (−4) × 7. Explain the sign.",
+      "solution": "Unlike signs give a negative product. The answer is −28.",
+      "rubric": [
+        "Unlike signs give a negative product",
+        "The answer is −28"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Calculate (−32) ÷ (−8) and check.",
+      "solution": "Quotient 4. 4 × (−8) = −32.",
+      "rubric": [
+        "Quotient 4",
+        "4 × (−8) = −32"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Find the missing factor in (−4) × □ = 20.",
+      "solution": "The factor must be negative. It is −5.",
+      "rubric": [
+        "The factor must be negative",
+        "It is −5"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A game deducts 4 points for each wrong answer. Find the change for five wrong answers and the final score from 20.",
+      "solution": "Each change is −4. Total change is −20. Final score is 0.",
+      "rubric": [
+        "Each change is −4",
+        "Total change is −20",
+        "Final score is 0"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Compute (−4) × (−3) × (−2) and explain the sign.",
+      "solution": "The first two factors give 12. Multiplying by −2 gives −24. An odd number of negative factors gives a negative product.",
+      "rubric": [
+        "The first two factors give 12",
+        "Multiplying by −2 gives −24",
+        "An odd number of negative factors gives a negative product"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A temperature changes by −24°C in 4 equal hourly steps. Find the change per step and verify.",
+      "solution": "Divide −24 by 4. Change is −6°C per step. 4 × (−6) = −24.",
+      "rubric": [
+        "Divide −24 by 4",
+        "Change is −6°C per step",
+        "4 × (−6) = −24"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Use distribution to evaluate (−4) × (12 − 5) in two ways. Check agreement.",
+      "solution": "Bracket gives 7. Direct product is −28. Expansion gives −48 − (−20). Adding 20 gives −28 again.",
+      "rubric": [
+        "Bracket gives 7",
+        "Direct product is −28",
+        "Expansion gives −48 − (−20)",
+        "Adding 20 gives −28 again"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Compare (−48) ÷ 3 × (−2) with (−48) ÷ [3 × (−2)]. Give both answers and the difference.",
+      "solution": "Left to right starts with −16. First answer is 32. The second divisor is −6 giving 8. The first exceeds the second by 24.",
+      "rubric": [
+        "Left to right starts with −16",
+        "First answer is 32",
+        "The second divisor is −6 giving 8",
+        "The first exceeds the second by 24"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A lift starts on floor 2, descends 4 floors per trip for 3 trips, then rises 5 floors per trip for 2 trips. With ground floor 0, give both changes, final floor and net change.",
+      "solution": "Descent is −12 floors. Ascent is +10 floors. Final floor is 0. Net change is -2 floors.",
+      "rubric": [
+        "Descent is −12 floors",
+        "Ascent is +10 floors",
+        "Final floor is 0",
+        "Net change is -2 floors"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Compute (−6) × 7. Explain the sign.",
+      "solution": "Unlike signs give a negative product. The answer is −42.",
+      "rubric": [
+        "Unlike signs give a negative product",
+        "The answer is −42"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Calculate (−48) ÷ (−8) and check.",
+      "solution": "Quotient 6. 6 × (−8) = −48.",
+      "rubric": [
+        "Quotient 6",
+        "6 × (−8) = −48"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Find the integer n in (−6) × n = −42 and check it.",
+      "solution": "The negative product requires a positive factor. n = 7 since (−6) × 7 = −42.",
+      "rubric": [
+        "The negative product requires a positive factor",
+        "n = 7 since (−6) × 7 = −42"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A game deducts 6 points for each wrong answer. Find the change for five wrong answers and the final score from 20.",
+      "solution": "Each change is −6. Total change is −30. Final score is -10.",
+      "rubric": [
+        "Each change is −6",
+        "Total change is −30",
+        "Final score is -10"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Compute (−6) × (−3) × (−2) and explain the sign.",
+      "solution": "The first two factors give 18. Multiplying by −2 gives −36. An odd number of negative factors gives a negative product.",
+      "rubric": [
+        "The first two factors give 18",
+        "Multiplying by −2 gives −36",
+        "An odd number of negative factors gives a negative product"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A temperature changes by −36°C in 6 equal hourly steps. Find the change per step and verify.",
+      "solution": "Divide −36 by 6. Change is −6°C per step. 6 × (−6) = −36.",
+      "rubric": [
+        "Divide −36 by 6",
+        "Change is −6°C per step",
+        "6 × (−6) = −36"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Use distribution to evaluate (−6) × (12 − 5) in two ways. Check agreement.",
+      "solution": "Bracket gives 7. Direct product is −42. Expansion gives −72 − (−30). Adding 30 gives −42 again.",
+      "rubric": [
+        "Bracket gives 7",
+        "Direct product is −42",
+        "Expansion gives −72 − (−30)",
+        "Adding 30 gives −42 again"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Compare (−72) ÷ 3 × (−2) with (−72) ÷ [3 × (−2)]. Give both answers and the difference.",
+      "solution": "Left to right starts with −24. First answer is 48. The second divisor is −6 giving 12. The first exceeds the second by 36.",
+      "rubric": [
+        "Left to right starts with −24",
+        "First answer is 48",
+        "The second divisor is −6 giving 12",
+        "The first exceeds the second by 36"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A lift starts on floor 2, descends 6 floors per trip for 3 trips, then rises 5 floors per trip for 2 trips. With ground floor 0, give both changes, final floor and net change.",
+      "solution": "Descent is −18 floors. Ascent is +10 floors. Final floor is -6. Net change is -8 floors.",
+      "rubric": [
+        "Descent is −18 floors",
+        "Ascent is +10 floors",
+        "Final floor is -6",
+        "Net change is -8 floors"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Compute (−9) × 7. Explain the sign.",
+      "solution": "Unlike signs give a negative product. The answer is −63.",
+      "rubric": [
+        "Unlike signs give a negative product",
+        "The answer is −63"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Calculate (−72) ÷ (−8) and check.",
+      "solution": "Quotient 9. 9 × (−8) = −72.",
+      "rubric": [
+        "Quotient 9",
+        "9 × (−8) = −72"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "A lift moves down 9 floors in each of five trips with no upward movement. What is the signed change in floor number?",
+      "solution": "Each descent contributes −9 floors. 5 × (−9) = −45 floors.",
+      "rubric": [
+        "Each descent contributes −9 floors",
+        "5 × (−9) = −45 floors"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A game deducts 9 points for each wrong answer. Find the change for five wrong answers and the final score from 20.",
+      "solution": "Each change is −9. Total change is −45. Final score is -25.",
+      "rubric": [
+        "Each change is −9",
+        "Total change is −45",
+        "Final score is -25"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Compute (−9) × (−3) × (−2) and explain the sign.",
+      "solution": "The first two factors give 27. Multiplying by −2 gives −54. An odd number of negative factors gives a negative product.",
+      "rubric": [
+        "The first two factors give 27",
+        "Multiplying by −2 gives −54",
+        "An odd number of negative factors gives a negative product"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A temperature changes by −54°C in 9 equal hourly steps. Find the change per step and verify.",
+      "solution": "Divide −54 by 9. Change is −6°C per step. 9 × (−6) = −54.",
+      "rubric": [
+        "Divide −54 by 9",
+        "Change is −6°C per step",
+        "9 × (−6) = −54"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Use distribution to evaluate (−9) × (12 − 5) in two ways. Check agreement.",
+      "solution": "Bracket gives 7. Direct product is −63. Expansion gives −108 − (−45). Adding 45 gives −63 again.",
+      "rubric": [
+        "Bracket gives 7",
+        "Direct product is −63",
+        "Expansion gives −108 − (−45)",
+        "Adding 45 gives −63 again"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Compare (−108) ÷ 3 × (−2) with (−108) ÷ [3 × (−2)]. Give both answers and the difference.",
+      "solution": "Left to right starts with −36. First answer is 72. The second divisor is −6 giving 18. The first exceeds the second by 54.",
+      "rubric": [
+        "Left to right starts with −36",
+        "First answer is 72",
+        "The second divisor is −6 giving 18",
+        "The first exceeds the second by 54"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A lift starts on floor 2, descends 9 floors per trip for 3 trips, then rises 5 floors per trip for 2 trips. With ground floor 0, give both changes, final floor and net change.",
+      "solution": "Descent is −27 floors. Ascent is +10 floors. Final floor is -15. Net change is -17 floors.",
+      "rubric": [
+        "Descent is −27 floors",
+        "Ascent is +10 floors",
+        "Final floor is -15",
+        "Net change is -17 floors"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Compare 0 ÷ (−8) and (−8) ÷ 0.",
+      "solution": "The first is zero. The second is undefined.",
+      "rubric": [
+        "The first is zero",
+        "The second is undefined"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Can an integer times −3 equal 8? Explain.",
+      "solution": "The factor would be negative. Its magnitude would be 8/3. That is not an integer, so no.",
+      "rubric": [
+        "The factor would be negative",
+        "Its magnitude would be 8/3",
+        "That is not an integer, so no"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Use a pattern to find (−5) × (−1) starting at a second factor of 2.",
+      "solution": "(−5) × 2 = −10. The next product is −5. The next is zero. Adding 5 again gives 5.",
+      "rubric": [
+        "(−5) × 2 = −10",
+        "The next product is −5",
+        "The next is zero",
+        "Adding 5 again gives 5"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 2,
+    "edition": "October 2025 first edition",
+    "chapter": 2,
+    "title": "Operations with Integers",
+    "pages": "24–46",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp202.pdf"
+  }
+}

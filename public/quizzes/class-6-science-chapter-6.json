@@ -1,8 +1,15 @@
 {
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Materials Around Us",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu106.pdf",
+    "pages": "101–122"
+  },
   "questions": [
     {
       "id": "1",
-      "question": "Objects that naturally possess a shiny, reflective surface, such as gold and polished iron, are scientifically described as:",
+      "question": "Which word describes the shine of polished metal?",
       "options": [
         {
           "id": "A",
@@ -23,11 +30,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Lustre is the shine visible when a surface reflects light. Freshly polished metal often shows it clearly."
     },
     {
       "id": "2",
-      "question": "A material that can be easily compressed, bent, or scratched by hand is generally described as:",
+      "question": "Which word describes a material that is easily pressed or scratched?",
       "options": [
         {
           "id": "A",
@@ -48,11 +55,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A soft material offers little resistance to pressing or scratching. Flexibility alone does not establish softness."
     },
     {
       "id": "3",
-      "question": "Materials through which light passes completely, allowing us to see objects clearly (like clear window glass), are called:",
+      "question": "What do we call materials through which objects can be seen clearly?",
       "options": [
         {
           "id": "A",
@@ -73,7 +80,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A transparent sheet transmits enough light without scattering it much, so details remain visible."
     },
     {
       "id": "4",
@@ -98,11 +105,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A wooden board blocks visible light, so details of objects behind it cannot be seen."
     },
     {
       "id": "5",
-      "question": "What is the scientific process of arranging various objects into specific groups based on shared, common properties called?",
+      "question": "What do we call grouping objects by shared properties?",
       "options": [
         {
           "id": "A",
@@ -123,11 +130,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Grouping by shared properties such as hardness or transparency is called classification."
     },
     {
       "id": "6",
-      "question": "Which of these solid materials is completely soluble (dissolves entirely) when stirred into water?",
+      "question": "Which solid dissolves when a small amount is stirred into enough water?",
       "options": [
         {
           "id": "A",
@@ -148,11 +155,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Sugar dissolves and spreads through sufficient water. Sand, chalk and sawdust remain separate solids."
     },
     {
       "id": "7",
-      "question": "Materials that block light completely and cannot be seen through under any circumstance are called:",
+      "question": "Which term describes a sheet that blocks visible light from passing through?",
       "options": [
         {
           "id": "A",
@@ -173,7 +180,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "An opaque object blocks the direct passage of visible light, hiding objects behind it."
     },
     {
       "id": "8",
@@ -198,7 +205,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Iron is a metal. The other listed objects are made mainly of cotton, wood or plastic."
     },
     {
       "id": "9",
@@ -223,7 +230,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A solid iron coin has a greater density than water, so its weight exceeds the upward support from the water when submerged."
     },
     {
       "id": "10",
@@ -248,11 +255,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Clear glass transmits light while preserving a clear view of objects outside."
     },
     {
       "id": "11",
-      "question": "Butter paper allows some light to pass through, but you cannot see details clearly through it. What is this specific optical property called?",
+      "question": "How would you classify butter paper that lets light through but blurs details?",
       "options": [
         {
           "id": "A",
@@ -273,11 +280,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Butter paper scatters transmitted light, so it lets light through but blurs the image."
     },
     {
       "id": "12",
-      "question": "Why are cooking pots and pans usually manufactured from metals instead of plastics or wood?",
+      "question": "Why are cooking pan bodies commonly made of metal?",
       "options": [
         {
           "id": "A",
@@ -289,7 +296,7 @@
         },
         {
           "id": "C",
-          "text": "Because metals are good conductors of heat and do not melt or burn easily during cooking."
+          "text": "They conduct heat well and withstand cooking temperatures"
         },
         {
           "id": "D",
@@ -298,11 +305,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Suitable metals conduct heat from the heat source to the food and withstand normal cooking temperatures."
     },
     {
       "id": "13",
-      "question": "A student vigorously stirs sand into a beaker of water. After leaving it undisturbed for ten minutes, what will happen?",
+      "question": "Sand is stirred into a beaker of water and left still. What happens to the sand grains?",
       "options": [
         {
           "id": "A",
@@ -314,7 +321,7 @@
         },
         {
           "id": "C",
-          "text": "The sand, being insoluble and denser, will settle at the bottom."
+          "text": "They settle at the bottom"
         },
         {
           "id": "D",
@@ -323,11 +330,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Ordinary sand grains do not dissolve in water. Once stirring stops, the grains settle under gravity."
     },
     {
       "id": "14",
-      "question": "Which of the following statements about the physical property of \"mass\" is scientifically true?",
+      "question": "Which statement describes mass?",
       "options": [
         {
           "id": "A",
@@ -335,7 +342,7 @@
         },
         {
           "id": "B",
-          "text": "Mass is a fundamental measure of exactly how much matter is contained inside an object."
+          "text": "Mass measures how much matter an object contains"
         },
         {
           "id": "C",
@@ -348,11 +355,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Mass describes how much matter an object contains. A balance helps compare masses."
     },
     {
       "id": "15",
-      "question": "What scientific property fundamentally explains why an empty, sealed plastic bottle floats on water, but a solid stone sinks instantly?",
+      "question": "What helps explain why an air-filled sealed bottle floats while a solid pebble sinks?",
       "options": [
         {
           "id": "A",
@@ -373,11 +380,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "D",
-      "explanation": "The correct answer is D."
+      "explanation": "A sealed bottle contains air, so its overall mass per unit volume may be less than that of water. A dense pebble sinks."
     },
     {
       "id": "16",
-      "question": "Why is the classification of materials a critical practice in science and industry?",
+      "question": "Why classify materials according to their properties?",
       "options": [
         {
           "id": "A",
@@ -385,7 +392,7 @@
         },
         {
           "id": "B",
-          "text": "It helps identify patterns, simplifies study, and allows engineers to select the most appropriate material for a specific functional use."
+          "text": "It helps compare materials and select them for specific uses"
         },
         {
           "id": "C",
@@ -398,15 +405,15 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Grouping by properties makes comparisons easier. For example, only materials allowing a clear view suit a viewing window."
     },
     {
       "id": "17",
-      "question": "Some metals slowly lose their shiny luster and look dull or tarnished over time. What primarily causes this chemical change?",
+      "question": "Why can a polished metal object become dull over time?",
       "options": [
         {
           "id": "A",
-          "text": "Prolonged exposure to atmospheric air and moisture (oxidation)."
+          "text": "Reactions with substances in the air can form a surface coating"
         },
         {
           "id": "B",
@@ -423,11 +430,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Some metals react with substances in air and form a surface coating that hides their original shine."
     },
     {
       "id": "18",
-      "question": "Which of the following groups contains EXCLUSIVELY natural, non-synthetic materials?",
+      "question": "Which group contains only naturally occurring materials?",
       "options": [
         {
           "id": "A",
@@ -448,11 +455,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Wood comes from trees, cotton from plants and stone from rocks. None of these needs to be made as a synthetic material."
     },
     {
       "id": "19",
-      "question": "You are tasked with manufacturing a rigid container to hold liquid water. Which material should you absolutely NOT select?",
+      "question": "Which untreated material alone is unsuitable for making a rigid container that holds water?",
       "options": [
         {
           "id": "A",
@@ -473,11 +480,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "D",
-      "explanation": "The correct answer is D."
+      "explanation": "Ordinary woven cotton is flexible and lets water seep through gaps. It cannot form a rigid watertight container by itself."
     },
     {
       "id": "20",
-      "question": "How is the \"volume\" of an object defined in physical science?",
+      "question": "What is an object’s volume?",
       "options": [
         {
           "id": "A",
@@ -485,7 +492,7 @@
         },
         {
           "id": "B",
-          "text": "The total amount of three-dimensional space that the object occupies."
+          "text": "The amount of space it occupies"
         },
         {
           "id": "C",
@@ -498,11 +505,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Volume measures the space occupied by a solid, liquid or gas. It can be expressed in cubic centimetres."
     },
     {
       "id": "21",
-      "question": "A liquid mixture is experimentally created in a beaker using water, fresh lemon juice, and mustard oil. After settling, what will you observe?",
+      "question": "Water, filtered lemon juice and mustard oil are stirred and allowed to settle. What is observed?",
       "options": [
         {
           "id": "A",
@@ -510,7 +517,7 @@
         },
         {
           "id": "B",
-          "text": "The lemon juice will dissolve perfectly in the water, but the immiscible mustard oil will float on top as a distinct, separate layer."
+          "text": "Water and lemon juice mix while the oil forms a separate upper layer"
         },
         {
           "id": "C",
@@ -523,11 +530,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Filtered lemon juice mixes with water. Mustard oil does not mix completely and is usually less dense, so it forms an upper layer."
     },
     {
       "id": "22",
-      "question": "If you have two identical-looking solid blocks of the exact same physical size (identical volume), but Block A is made of solid iron and Block B is made of pine wood, how will their mass compare when weighed?",
+      "question": "Block A is solid iron and block B is dry pine wood. Both have the same volume. How do their masses compare?",
       "options": [
         {
           "id": "A",
@@ -535,7 +542,7 @@
         },
         {
           "id": "B",
-          "text": "Block A will have significantly more mass because iron is far denser (contains more matter per unit volume) than wood."
+          "text": "A has greater mass because iron is denser than pine"
         },
         {
           "id": "C",
@@ -548,11 +555,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Equal volumes can have different masses. Iron contains more mass per unit volume than pine wood."
     },
     {
       "id": "23",
-      "question": "Why is the famous proverb \"All that glitters is not gold\" highly relevant when scientifically studying the luster of materials?",
+      "question": "Why is a shiny appearance alone insufficient to identify a metal?",
       "options": [
         {
           "id": "A",
@@ -560,7 +567,7 @@
         },
         {
           "id": "B",
-          "text": "Applying artificial coatings, wax, or polishing can make non-metals appear highly lustrous, so visual appearance alone is insufficient to identify a metal."
+          "text": "Non-metals can also shine or have a shiny coating"
         },
         {
           "id": "C",
@@ -573,11 +580,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Polishing or coating a material can give it a shiny surface. Shine alone cannot establish what lies beneath."
     },
     {
       "id": "24",
-      "question": "In the life-saving creation of an Oral Rehydration Solution (ORS), salt and sugar are stirred into water until they disappear. Why is this possible?",
+      "question": "Why can small amounts of salt and sugar become invisible when stirred into enough water?",
       "options": [
         {
           "id": "A",
@@ -585,7 +592,7 @@
         },
         {
           "id": "B",
-          "text": "Because salt and sugar are highly soluble in water, forming a uniform, homogenous liquid solution."
+          "text": "Both dissolve and spread through the water"
         },
         {
           "id": "C",
@@ -598,11 +605,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Both salt and sugar dissolve in sufficient water. Their particles remain in the liquid even when the grains are no longer visible."
     },
     {
       "id": "25",
-      "question": "A shopkeeper purposefully stores expensive biscuits in a large glass jar rather than an opaque steel container. What is the scientific reasoning based on material properties?",
+      "question": "Why use a clear glass jar to display biscuits instead of an opaque steel tin?",
       "options": [
         {
           "id": "A",
@@ -610,7 +617,7 @@
         },
         {
           "id": "B",
-          "text": "Glass is transparent, allowing light to pass through so customers can clearly see the product inside, driving sales."
+          "text": "Customers can see the biscuits through the glass"
         },
         {
           "id": "C",
@@ -623,11 +630,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Clear glass is transparent, so people can see the contents without opening the jar."
     },
     {
       "id": "26",
-      "question": "Which precise set of physical properties best describes a standard, solid iron nail?",
+      "question": "Which properties describe a clean, solid iron nail?",
       "options": [
         {
           "id": "A",
@@ -639,7 +646,7 @@
         },
         {
           "id": "C",
-          "text": "Hard, lustrous (when freshly cut/clean), opaque, sinks rapidly in water."
+          "text": "Hard, shiny when polished, opaque and able to sink in water"
         },
         {
           "id": "D",
@@ -648,86 +655,86 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Clean iron is hard and opaque. A newly exposed surface can shine, and a solid iron nail is denser than water."
     },
     {
       "id": "27",
-      "question": "How does the rigorous classification of materials actively assist in daily life manufacturing and engineering?",
+      "question": "Why would a manufacturer choose flexible rubber instead of glass for a lid seal?",
       "options": [
         {
           "id": "A",
-          "text": "It prevents manufacturers from ever using any natural resources."
+          "text": "Rubber is harder than glass"
         },
         {
           "id": "B",
-          "text": "By deeply understanding properties (e.g., the elasticity of rubber vs. the brittleness of glass), engineers can select appropriate materials to build safe, functional, and durable products."
+          "text": "Rubber flexes and fits closely around the rim"
         },
         {
           "id": "C",
-          "text": "It mandates that manufacturers make everything out of cheap plastic."
+          "text": "Glass absorbs water readily"
         },
         {
           "id": "D",
-          "text": "It makes manufacturing processes intentionally slower and more difficult."
+          "text": "Only rubber has mass"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A seal must bend and fit closely against an uneven surface. Flexible rubber can do this while rigid glass cannot."
     },
     {
       "id": "28",
-      "question": "If oxygen gas suddenly lost its physical property of dissolving in water (became insoluble), what would be the most immediate, catastrophic environmental consequence?",
+      "question": "Why is dissolved oxygen important to most fish?",
       "options": [
         {
           "id": "A",
-          "text": "All global water bodies would instantly become transparent."
+          "text": "They use it to make water transparent"
         },
         {
           "id": "B",
-          "text": "Aquatic life (like fish) would rapidly suffocate and die, because they rely entirely on extracting dissolved oxygen from the water to breathe."
+          "text": "Their gills take it up for respiration"
         },
         {
           "id": "C",
-          "text": "The water would boil immediately due to gas pressure."
+          "text": "It makes water boil"
         },
         {
           "id": "D",
-          "text": "Aquatic plants would grow exponentially faster."
+          "text": "It turns their fins into scales"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Most fish take oxygen dissolved in water through their gills. A severe fall in dissolved oxygen can make this difficult."
     },
     {
       "id": "29",
-      "question": "Which of the following architectural objects demonstrates the deliberate use of a translucent material by design?",
+      "question": "Which example deliberately uses a translucent material?",
       "options": [
         {
           "id": "A",
-          "text": "A completely clear car windshield for driving."
+          "text": "A clear windscreen"
         },
         {
           "id": "B",
-          "text": "A solid, load-bearing brick wall."
+          "text": "A brick wall"
         },
         {
           "id": "C",
-          "text": "Frosted glass installed in a bathroom window to provide natural light while maintaining privacy."
+          "text": "A frosted bathroom window"
         },
         {
           "id": "D",
-          "text": "A highly polished magnifying glass."
+          "text": "A clear magnifying lens"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Frosted glass allows daylight in but scatters it, making it difficult to see a clear image through the pane."
     },
     {
       "id": "30",
-      "question": "Which of the following is the fundamental, defining physical property that identifies all \"matter\" in the universe?",
+      "question": "Which two properties are shared by all matter in the classroom examples?",
       "options": [
         {
           "id": "A",
@@ -739,7 +746,7 @@
         },
         {
           "id": "C",
-          "text": "It must physically occupy space (have volume) and possess mass."
+          "text": "It has mass and occupies space"
         },
         {
           "id": "D",
@@ -748,7 +755,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Solids, liquids and gases have mass and occupy space. Even invisible air has both properties."
     }
   ]
 }

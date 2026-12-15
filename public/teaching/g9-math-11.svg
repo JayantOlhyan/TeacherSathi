@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-labelledby="title desc">
+<title id="title">Euclid’s algorithm follows the remainder</title><desc id="desc">Replace the pair by the second number and the remainder at each step.</desc>
+<rect width="900" height="420" fill="white"/>
+<g stroke="#124c3c" stroke-width="3" fill="none" font-family="Arial, sans-serif" text-anchor="middle">
+<text x="450" y="44" font-size="29" stroke="none" fill="#124c3c">Euclid’s algorithm follows the remainder</text><path d="M32 62H868"/><rect x="28" y="144" width="254" height="110" fill="#ecf7ee"/><text x="155" y="208" font-size="24" stroke="none" fill="#124c3c">(48, 18)</text><rect x="318" y="144" width="254" height="110" fill="#ecf7ee"/><text x="445" y="208" font-size="24" stroke="none" fill="#124c3c">(18, 12)</text><rect x="608" y="144" width="254" height="110" fill="#ecf7ee"/><text x="735" y="208" font-size="24" stroke="none" fill="#124c3c">(12, 6)</text><path d="M282 199h36l-10 -10m10 10l-10 10M572 199h36l-10 -10m10 10l-10 10"/><text x="450" y="311" font-size="24" stroke="none" fill="#124c3c">12 ÷ 6 leaves zero. Return 6.</text><text x="450" y="385" font-size="22" stroke="none" fill="#124c3c">Replace the pair by the second number and the remainder at each step.</text>
+</g></svg>

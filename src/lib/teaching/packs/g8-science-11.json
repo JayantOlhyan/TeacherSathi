@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Keeping Time with the Skies",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu111.pdf",
+    "pages": "170–189"
+  },
+  "lesson": {
+    "objective": "Link lunar phases and the solar year to calendars and explain why festival dates can shift.",
+    "revision": [
+      "The Sun lights roughly half the Moon. We see different fractions of that lit half as the Moon orbits Earth.",
+      "A cycle from one new moon to the next takes about 29.5 days.",
+      "A solar year is about 365.24 days. Twelve lunar months total about 354 days.",
+      "Artificial satellites observe Earth, relay communications and support navigation."
+    ],
+    "misconception": "The ordinary phases of the Moon do not result from Earth’s shadow. A lunar eclipse is a special alignment.",
+    "activity": "Use a lamp and a white ball held slightly above eye level. Turn slowly while keeping the ball in front of you and note the illuminated fraction visible from your position. Avoid looking directly into the lamp.",
+    "example": "Why does a festival following a purely lunar calendar move about eleven days earlier in a solar calendar each year?",
+    "steps": [
+      "Twelve lunar months take about 12 × 29.5 = 354 days.",
+      "A solar year lasts about 365 days.",
+      "The difference is roughly 11 days without calendar adjustment."
+    ],
+    "exit": "When half the visible lunar disc appears bright, has the Sun stopped illuminating half the Moon?",
+    "answer": "No. We see only part of the hemisphere lit by the Sun."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "What produces moonlight?",
+      "solution": "The Sun illuminates the Moon. The surface reflects sunlight.",
+      "rubric": [
+        "The Sun illuminates the Moon.",
+        "The surface reflects sunlight."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "What is a lunar phase?",
+      "solution": "It is the apparent shape of the Moon’s lit portion. It changes as viewing geometry changes.",
+      "rubric": [
+        "It is the apparent shape of the Moon’s lit portion.",
+        "It changes as viewing geometry changes."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "What does waxing mean? Give an example.",
+      "solution": "The visible lit portion increases. A growing crescent is waxing.",
+      "rubric": [
+        "The visible lit portion increases.",
+        "A growing crescent is waxing."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "What does waning mean? Give an example.",
+      "solution": "The visible lit portion decreases. A shrinking crescent is waning.",
+      "rubric": [
+        "The visible lit portion decreases.",
+        "A shrinking crescent is waning."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "What are amavasya and purnima?",
+      "solution": "Amavasya is new moon. Purnima is full moon.",
+      "rubric": [
+        "Amavasya is new moon.",
+        "Purnima is full moon."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "How long is a lunar phase cycle and what marks its completion?",
+      "solution": "It lasts about 29.5 days. The same phase returns.",
+      "rubric": [
+        "It lasts about 29.5 days.",
+        "The same phase returns."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "What defines a solar year?",
+      "solution": "Earth completes one orbit around the Sun. It takes approximately 365.24 days.",
+      "rubric": [
+        "Earth completes one orbit around the Sun.",
+        "It takes approximately 365.24 days."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Compare a natural satellite with an artificial one.",
+      "solution": "The Moon formed naturally. Artificial satellites are human-made orbiting objects.",
+      "rubric": [
+        "The Moon formed naturally.",
+        "Artificial satellites are human-made orbiting objects."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Give two applications of artificial satellites.",
+      "solution": "They monitor weather. They support communications.",
+      "rubric": [
+        "They monitor weather.",
+        "They support communications."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Why is the first quarter Moon called a quarter although half its disc is bright?",
+      "solution": "About a quarter of the phase cycle has elapsed. Half the visible disc appears illuminated.",
+      "rubric": [
+        "About a quarter of the phase cycle has elapsed.",
+        "Half the visible disc appears illuminated."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Explain the new moon geometry.",
+      "solution": "The Moon is approximately towards the Sun from Earth. Its illuminated side faces mostly away. Little of its lit surface is visible.",
+      "rubric": [
+        "The Moon is approximately towards the Sun from Earth.",
+        "Its illuminated side faces mostly away.",
+        "Little of its lit surface is visible."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Explain the full moon geometry.",
+      "solution": "The Moon appears opposite the Sun. Its sunlit side faces Earth. We see almost the whole disc illuminated.",
+      "rubric": [
+        "The Moon appears opposite the Sun.",
+        "Its sunlit side faces Earth.",
+        "We see almost the whole disc illuminated."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Calculate the approximate length of twelve lunar months.",
+      "solution": "One month takes about 29.5 days. Multiply by 12. The result is about 354 days.",
+      "rubric": [
+        "One month takes about 29.5 days.",
+        "Multiply by 12.",
+        "The result is about 354 days."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Why can a lunar month contain either 29 or 30 calendar days?",
+      "solution": "The average phase interval is fractional. Calendars count whole days. Varying month lengths approximate the cycle.",
+      "rubric": [
+        "The average phase interval is fractional.",
+        "Calendars count whole days.",
+        "Varying month lengths approximate the cycle."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Compare lunar and solar calendars.",
+      "solution": "Lunar months follow phases. Solar years follow Earth’s revolution. Twelve lunar months fall short of a solar year.",
+      "rubric": [
+        "Lunar months follow phases.",
+        "Solar years follow Earth’s revolution.",
+        "Twelve lunar months fall short of a solar year."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "How does an artificial weather satellite assist communities?",
+      "solution": "It observes large regions. Repeated images show cloud movements. Forecasts can support early warnings.",
+      "rubric": [
+        "It observes large regions.",
+        "Repeated images show cloud movements.",
+        "Forecasts can support early warnings."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Why do lunar eclipses occur less often than full moons?",
+      "solution": "A lunar eclipse needs Earth’s shadow on the Moon. The lunar orbit is tilted. Most full moons miss the shadow.",
+      "rubric": [
+        "A lunar eclipse needs Earth’s shadow on the Moon.",
+        "The lunar orbit is tilted.",
+        "Most full moons miss the shadow."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "How can a calendar keep lunar months near the same seasons?",
+      "solution": "The lunar year is shorter. The difference accumulates. A lunisolar calendar can insert an extra month periodically.",
+      "rubric": [
+        "The lunar year is shorter.",
+        "The difference accumulates.",
+        "A lunisolar calendar can insert an extra month periodically."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A crescent grows into a half disc and then becomes fuller. Classify the sequence.",
+      "solution": "Illumination is increasing. The Moon is waxing. The sequence leads towards full moon.",
+      "rubric": [
+        "Illumination is increasing.",
+        "The Moon is waxing.",
+        "The sequence leads towards full moon."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "What observations could distinguish a waxing half Moon from a waning one?",
+      "solution": "Record the lit fraction. Repeat over the next few days. Growth indicates waxing and decline indicates waning.",
+      "rubric": [
+        "Record the lit fraction.",
+        "Repeat over the next few days.",
+        "Growth indicates waxing and decline indicates waning."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Why do we see phases even though sunlight usually illuminates half the Moon?",
+      "solution": "The Moon orbits Earth. Sunlight reaches the hemisphere facing the Sun. Our direction of view changes relative to it. The visible portion of the lit hemisphere varies.",
+      "rubric": [
+        "The Moon orbits Earth.",
+        "Sunlight reaches the hemisphere facing the Sun.",
+        "Our direction of view changes relative to it.",
+        "The visible portion of the lit hemisphere varies."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Compare a lunar year of 354 days with a solar year of 365 days over three years without correction.",
+      "solution": "The annual gap is 11 days. Three lunar years total 1062 days. Three solar years total 1095 days. The accumulated gap is 33 days.",
+      "rubric": [
+        "The annual gap is 11 days.",
+        "Three lunar years total 1062 days.",
+        "Three solar years total 1095 days.",
+        "The accumulated gap is 33 days."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Outline a month-long observation record of the Moon.",
+      "solution": "Record date and local time. Sketch the lit portion whenever visible. Mark cloudy or missed observations separately. Compare sketches for growth and decline.",
+      "rubric": [
+        "Record date and local time.",
+        "Sketch the lit portion whenever visible.",
+        "Mark cloudy or missed observations separately.",
+        "Compare sketches for growth and decline."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A student believes the Moon changes physical shape each week. Use a model to challenge this.",
+      "solution": "Use a spherical ball. Illuminate it from one side. View from several directions. The lit fraction changes while the ball stays spherical.",
+      "rubric": [
+        "Use a spherical ball.",
+        "Illuminate it from one side.",
+        "View from several directions.",
+        "The lit fraction changes while the ball stays spherical."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Compare the roles of Earth’s rotation, Earth’s orbit and lunar phases in calendars.",
+      "solution": "Rotation gives the day. Earth’s orbit sets the year. Lunar phases define a lunar month. These periods do not fit into exact whole-number multiples.",
+      "rubric": [
+        "Rotation gives the day.",
+        "Earth’s orbit sets the year.",
+        "Lunar phases define a lunar month.",
+        "These periods do not fit into exact whole-number multiples."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Estimate the time from new moon to first quarter, to full moon and to the next new moon.",
+      "solution": "A cycle takes about 29.5 days. A quarter takes roughly 7.4 days. Half takes roughly 14.8 days. The next new moon is about 29.5 days later.",
+      "rubric": [
+        "A cycle takes about 29.5 days.",
+        "A quarter takes roughly 7.4 days.",
+        "Half takes roughly 14.8 days.",
+        "The next new moon is about 29.5 days later."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "How can observation satellites support flood response before and after heavy rain?",
+      "solution": "They track storm clouds. Repeated observations support forecasts. Later images show inundated areas. Maps can guide relief planning.",
+      "rubric": [
+        "They track storm clouds.",
+        "Repeated observations support forecasts.",
+        "Later images show inundated areas.",
+        "Maps can guide relief planning."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Why can two festivals use the same lunar phase yet occur in different seasons?",
+      "solution": "The same phase recurs each lunar month. A phase alone does not specify the month. Festivals may belong to different months. Calendar rules determine their solar dates.",
+      "rubric": [
+        "The same phase recurs each lunar month.",
+        "A phase alone does not specify the month.",
+        "Festivals may belong to different months.",
+        "Calendar rules determine their solar dates."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Distinguish a lunar phase, a lunar eclipse and a cloud hiding the Moon.",
+      "solution": "A phase depends on viewing geometry. An eclipse involves Earth’s shadow. Clouds block the line of sight locally. Only the first follows the regular monthly phase sequence.",
+      "rubric": [
+        "A phase depends on viewing geometry.",
+        "An eclipse involves Earth’s shadow.",
+        "Clouds block the line of sight locally.",
+        "Only the first follows the regular monthly phase sequence."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Compare the Moon with an Earth-observing satellite in origin, motion and use.",
+      "solution": "The Moon is natural. The observing satellite is built and launched. Both orbit Earth. Only the artificial one carries designed observing instruments.",
+      "rubric": [
+        "The Moon is natural.",
+        "The observing satellite is built and launched.",
+        "Both orbit Earth.",
+        "Only the artificial one carries designed observing instruments."
+      ]
+    }
+  ]
+}

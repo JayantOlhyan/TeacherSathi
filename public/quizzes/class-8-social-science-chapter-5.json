@@ -6,11 +6,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Every adult citizen has the right to vote, regardless of caste, religion, gender or wealth."
+          "text": "Only government employees can vote."
         },
         {
           "id": "B",
-          "text": "Only government employees can vote."
+          "text": "Every adult citizen has the right to vote, regardless of caste, religion, gender or wealth."
         },
         {
           "id": "C",
@@ -22,8 +22,8 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "Adult citizens who meet the legal conditions can vote regardless of wealth, caste or gender."
     },
     {
       "id": "2",
@@ -31,7 +31,7 @@
       "options": [
         {
           "id": "A",
-          "text": "18 years"
+          "text": "21 years"
         },
         {
           "id": "B",
@@ -39,7 +39,7 @@
         },
         {
           "id": "C",
-          "text": "21 years"
+          "text": "18 years"
         },
         {
           "id": "D",
@@ -47,20 +47,20 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "C",
+      "explanation": "The voting age was reduced from 21 to 18 by the 61st Amendment."
     },
     {
       "id": "3",
-      "question": "Which body conducts elections in India?",
+      "question": "Which body supervises elections to the Lok Sabha and State Legislative Assemblies?",
       "options": [
         {
           "id": "A",
-          "text": "Election Commission of India"
+          "text": "Supreme Court of India"
         },
         {
           "id": "B",
-          "text": "Supreme Court of India"
+          "text": "Election Commission of India"
         },
         {
           "id": "C",
@@ -72,8 +72,8 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "The Election Commission of India oversees these polls. State Election Commissions supervise municipal and Panchayat elections."
     },
     {
       "id": "4",
@@ -81,7 +81,7 @@
       "options": [
         {
           "id": "A",
-          "text": "To choose representatives for the government"
+          "text": "To collect taxes"
         },
         {
           "id": "B",
@@ -93,12 +93,12 @@
         },
         {
           "id": "D",
-          "text": "To collect taxes"
+          "text": "To choose representatives for the government"
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "Citizens select people to speak and decide on their behalf in elected bodies."
     },
     {
       "id": "5",
@@ -106,7 +106,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Democracy"
+          "text": "Dictatorship"
         },
         {
           "id": "B",
@@ -114,7 +114,7 @@
         },
         {
           "id": "C",
-          "text": "Dictatorship"
+          "text": "Democracy"
         },
         {
           "id": "D",
@@ -122,8 +122,8 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "C",
+      "explanation": "People can choose and replace representatives through regular elections."
     },
     {
       "id": "6",
@@ -131,7 +131,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Voter ID Card (EPIC)"
+          "text": "School ID Card"
         },
         {
           "id": "B",
@@ -139,7 +139,7 @@
         },
         {
           "id": "C",
-          "text": "School ID Card"
+          "text": "Voter ID Card (EPIC)"
         },
         {
           "id": "D",
@@ -147,8 +147,8 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "C",
+      "explanation": "EPIC stands for Electors Photo Identity Card and helps verify the elector's identity."
     },
     {
       "id": "7",
@@ -156,11 +156,11 @@
       "options": [
         {
           "id": "A",
-          "text": "A system in which a person's vote remains private"
+          "text": "Voting in public"
         },
         {
           "id": "B",
-          "text": "Voting in public"
+          "text": "A system in which a person's vote remains private"
         },
         {
           "id": "C",
@@ -172,8 +172,8 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "A voter's choice is private even though the polling official checks identity."
     },
     {
       "id": "8",
@@ -181,11 +181,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Electronic Voting Machine (EVM)"
+          "text": "Calculator"
         },
         {
           "id": "B",
-          "text": "Calculator"
+          "text": "Electronic Voting Machine (EVM)"
         },
         {
           "id": "C",
@@ -197,8 +197,8 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "A voter presses the button beside the chosen candidate on the ballot unit."
     },
     {
       "id": "9",
@@ -206,11 +206,11 @@
       "options": [
         {
           "id": "A",
-          "text": "It allows citizens to participate in democracy"
+          "text": "It increases taxes"
         },
         {
           "id": "B",
-          "text": "It increases taxes"
+          "text": "It allows citizens to participate in democracy"
         },
         {
           "id": "C",
@@ -222,8 +222,8 @@
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "A vote helps determine who will represent the constituency."
     },
     {
       "id": "10",
@@ -231,7 +231,7 @@
       "options": [
         {
           "id": "A",
-          "text": "India's electoral system and the importance of voting"
+          "text": "Agriculture and trade"
         },
         {
           "id": "B",
@@ -243,12 +243,12 @@
         },
         {
           "id": "D",
-          "text": "Agriculture and trade"
+          "text": "India's electoral system and the importance of voting"
         }
       ],
       "difficulty": "Easy",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "The chapter follows the link between voting rights and the process of electing representatives."
     },
     {
       "id": "11",
@@ -256,7 +256,7 @@
       "options": [
         {
           "id": "A",
-          "text": "It gives every eligible citizen an equal opportunity to participate in governance."
+          "text": "It limits democracy."
         },
         {
           "id": "B",
@@ -268,12 +268,12 @@
         },
         {
           "id": "D",
-          "text": "It limits democracy."
+          "text": "It gives every eligible citizen an equal opportunity to participate in governance."
         }
       ],
       "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "Each eligible voter has an equal vote irrespective of income or occupation."
     },
     {
       "id": "12",
@@ -281,11 +281,11 @@
       "options": [
         {
           "id": "A",
-          "text": "To ensure free and fair elections without political interference."
+          "text": "To support only one political party."
         },
         {
           "id": "B",
-          "text": "To support only one political party."
+          "text": "To ensure free and fair elections without political interference."
         },
         {
           "id": "C",
@@ -297,8 +297,8 @@
         }
       ],
       "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "An independent authority can apply election procedures without favouring the ruling party."
     },
     {
       "id": "13",
@@ -306,7 +306,7 @@
       "options": [
         {
           "id": "A",
-          "text": "To ensure fair campaigning during elections."
+          "text": "To count votes."
         },
         {
           "id": "B",
@@ -314,7 +314,7 @@
         },
         {
           "id": "C",
-          "text": "To count votes."
+          "text": "To ensure fair campaigning during elections."
         },
         {
           "id": "D",
@@ -322,8 +322,8 @@
         }
       ],
       "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "C",
+      "explanation": "The code sets standards for parties and candidates during election campaigns."
     },
     {
       "id": "14",
@@ -348,7 +348,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Privacy makes it harder for someone to pressure a voter into proving a choice."
     },
     {
       "id": "15",
@@ -356,11 +356,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Elections allow citizens to hold governments accountable."
+          "text": "Elections are unnecessary in a democracy."
         },
         {
           "id": "B",
-          "text": "Elections are unnecessary in a democracy."
+          "text": "Elections allow citizens to hold governments accountable."
         },
         {
           "id": "C",
@@ -372,8 +372,8 @@
         }
       ],
       "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "At the next election voters can retain a representative or choose another."
     },
     {
       "id": "16",
@@ -398,7 +398,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Wider participation brings more citizens' preferences into the count."
     },
     {
       "id": "17",
@@ -423,7 +423,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A wealthy voter and a low-income voter each have one vote."
     },
     {
       "id": "18",
@@ -448,7 +448,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Genuine choice and impartial counting help results reflect the electorate's preferences."
     },
     {
       "id": "19",
@@ -456,11 +456,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Voters choose representatives and influence public policies."
+          "text": "Voters only pay taxes."
         },
         {
           "id": "B",
-          "text": "Voters only pay taxes."
+          "text": "Voters choose representatives and influence public policies."
         },
         {
           "id": "C",
@@ -472,8 +472,8 @@
         }
       ],
       "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "Voters compare candidates before deciding who should speak for their constituency."
     },
     {
       "id": "20",
@@ -481,11 +481,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Universal Adult Franchise and free elections are essential for a successful democracy."
+          "text": "Democracy functions without elections."
         },
         {
           "id": "B",
-          "text": "Democracy functions without elections."
+          "text": "Universal Adult Franchise and free elections are essential for a successful democracy."
         },
         {
           "id": "C",
@@ -497,8 +497,8 @@
         }
       ],
       "difficulty": "Medium",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "Voting rights matter in practice when citizens can exercise them fairly."
     },
     {
       "id": "21",
@@ -523,7 +523,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Political equality starts with a vote of equal weight for every eligible citizen."
     },
     {
       "id": "22",
@@ -531,7 +531,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Public trust in democracy would decline."
+          "text": "Elections would become unnecessary."
         },
         {
           "id": "B",
@@ -543,12 +543,12 @@
         },
         {
           "id": "D",
-          "text": "Elections would become unnecessary."
+          "text": "Public trust in democracy would decline."
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "If unfair practices determine results people have reason to doubt their representatives' mandate."
     },
     {
       "id": "23",
@@ -556,7 +556,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Ethical and independent voting"
+          "text": "Rule by force"
         },
         {
           "id": "B",
@@ -564,7 +564,7 @@
         },
         {
           "id": "C",
-          "text": "Rule by force"
+          "text": "Ethical and independent voting"
         },
         {
           "id": "D",
@@ -572,8 +572,8 @@
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "C",
+      "explanation": "Refusing an inducement protects the voter's freedom to decide on merit."
     },
     {
       "id": "24",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A constitutional mandate places supervision of elections with an independent institution."
     },
     {
       "id": "25",
@@ -606,7 +606,7 @@
       "options": [
         {
           "id": "A",
-          "text": "High voter participation strengthens democratic legitimacy and representation."
+          "text": "Only candidates influence democracy."
         },
         {
           "id": "B",
@@ -618,12 +618,12 @@
         },
         {
           "id": "D",
-          "text": "Only candidates influence democracy."
+          "text": "High voter participation strengthens democratic legitimacy and representation."
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "Participation broadens representation, though turnout alone cannot establish that a poll was fair."
     },
     {
       "id": "26",
@@ -648,7 +648,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Checking identity against the roll helps prevent impersonation."
     },
     {
       "id": "27",
@@ -656,11 +656,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Informed, ethical and active participation by citizens is essential for a healthy democracy."
+          "text": "Elections are the responsibility of political parties alone."
         },
         {
           "id": "B",
-          "text": "Elections are the responsibility of political parties alone."
+          "text": "Informed, ethical and active participation by citizens is essential for a healthy democracy."
         },
         {
           "id": "C",
@@ -672,8 +672,8 @@
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "B",
+      "explanation": "Judging candidates on their conduct and proposals allows citizens to use their vote responsibly."
     },
     {
       "id": "28",
@@ -681,7 +681,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Informed voters are more likely to make responsible democratic choices."
+          "text": "It eliminates competition among candidates."
         },
         {
           "id": "B",
@@ -693,12 +693,12 @@
         },
         {
           "id": "D",
-          "text": "It eliminates competition among candidates."
+          "text": "Informed voters are more likely to make responsible democratic choices."
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "Checking claims and comparing programmes helps voters recognise misleading appeals."
     },
     {
       "id": "29",
@@ -706,7 +706,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Voting responsibly, respecting election rules and rejecting corrupt practices."
+          "text": "Preventing eligible citizens from voting."
         },
         {
           "id": "B",
@@ -718,12 +718,12 @@
         },
         {
           "id": "D",
-          "text": "Preventing eligible citizens from voting."
+          "text": "Voting responsibly, respecting election rules and rejecting corrupt practices."
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "D",
+      "explanation": "Responsible voting combines independent judgment with respect for other voters' choices."
     },
     {
       "id": "30",
@@ -731,7 +731,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Universal Adult Franchise and an independent electoral system ensure that every eligible citizen can participate equally in choosing a representative government, making democracy stronger and more accountable."
+          "text": "Voting is important only for political leaders."
         },
         {
           "id": "B",
@@ -739,7 +739,7 @@
         },
         {
           "id": "C",
-          "text": "Voting is important only for political leaders."
+          "text": "Universal Adult Franchise and an independent electoral system ensure that every eligible citizen can participate equally in choosing a representative government, making democracy stronger and more accountable."
         },
         {
           "id": "D",
@@ -747,8 +747,8 @@
         }
       ],
       "difficulty": "Hard",
-      "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "correctAnswerId": "C",
+      "explanation": "Equal voting rights and credible election procedures work together to give people a voice."
     }
   ]
 }

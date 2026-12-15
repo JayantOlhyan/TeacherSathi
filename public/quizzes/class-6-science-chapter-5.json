@@ -1,8 +1,15 @@
 {
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Measurement of Length and Motion",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu105.pdf",
+    "pages": "79–100"
+  },
   "questions": [
     {
       "id": "1",
-      "question": "What is the universally accepted standard SI unit for measuring length?",
+      "question": "What is the SI base unit of length?",
       "options": [
         {
           "id": "A",
@@ -23,7 +30,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The metre is the SI base unit of length. Centimetres and kilometres are related to it by powers of ten."
     },
     {
       "id": "2",
@@ -48,7 +55,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "D",
-      "explanation": "The correct answer is D."
+      "explanation": "Ten millimetres make one centimetre, so a millimetre is the smallest unit listed."
     },
     {
       "id": "3",
@@ -73,11 +80,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A flexible tape follows curves around the body, giving a direct measurement of the distance around it."
     },
     {
       "id": "4",
-      "question": "A vehicle driving down a perfectly straight highway is exhibiting what specific type of motion?",
+      "question": "How does the centre of a car move on a straight stretch of road?",
       "options": [
         {
           "id": "A",
@@ -98,7 +105,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The vehicle changes position along a straight path, which is linear motion."
     },
     {
       "id": "5",
@@ -123,7 +130,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The prefix centi means one hundredth. One hundred centimetres therefore make one metre."
     },
     {
       "id": "6",
@@ -148,11 +155,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Rest depends on the chosen reference. A book stays at rest relative to the desk it lies on."
     },
     {
       "id": "7",
-      "question": "Which human body part was traditionally used as a non-standard unit of measurement representing the distance from the elbow to the fingertip?",
+      "question": "Which traditional unit used the distance from the elbow to the end of the middle finger?",
       "options": [
         {
           "id": "A",
@@ -173,15 +180,15 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A cubit was based on the forearm length from the elbow to the tip of the middle finger."
     },
     {
       "id": "8",
-      "question": "Motion of an object along a fixed circular path is scientifically defined as:",
+      "question": "Which term describes motion by the circular shape of its path?",
       "options": [
         {
           "id": "A",
-          "text": "Linear motion"
+          "text": "Straight-line motion"
         },
         {
           "id": "B",
@@ -189,20 +196,20 @@
         },
         {
           "id": "C",
-          "text": "Periodic motion"
+          "text": "Oscillatory motion"
         },
         {
           "id": "D",
-          "text": "Straight motion"
+          "text": "Random motion"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A circular path keeps a moving point at a constant distance from a fixed centre."
     },
     {
       "id": "9",
-      "question": "What is the scientific process of comparing an unknown physical quantity with a known, universally fixed quantity called?",
+      "question": "What do we call comparing a quantity with a standard unit?",
       "options": [
         {
           "id": "A",
@@ -223,7 +230,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "To measure length, for example, we compare it with a known unit and report how many such units fit."
     },
     {
       "id": "10",
@@ -248,11 +255,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The prefix kilo means a thousand, so one kilometre contains 1,000 metres."
     },
     {
       "id": "11",
-      "question": "Why are traditional body parts, like hand spans or paces, no longer used as standard units of measurement in science?",
+      "question": "Why are hand spans and paces unsuitable as standard units?",
       "options": [
         {
           "id": "A",
@@ -260,7 +267,7 @@
         },
         {
           "id": "B",
-          "text": "Their physical lengths vary significantly from person to person, rendering them wildly inaccurate and inconsistent."
+          "text": "Their lengths can differ from person to person"
         },
         {
           "id": "C",
@@ -273,7 +280,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A shorter hand span fits more times along the same desk. A standard unit avoids this difference."
     },
     {
       "id": "12",
@@ -298,11 +305,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A pendulum repeatedly moves to and fro about a central position. Each complete swing takes roughly the same time under steady conditions."
     },
     {
       "id": "13",
-      "question": "To avoid parallax error, what is the strictly correct way to position your eye when taking a reading from a measurement scale?",
+      "question": "Where should your eye be when reading a ruler lying flat on a desk?",
       "options": [
         {
           "id": "A",
@@ -314,7 +321,7 @@
         },
         {
           "id": "C",
-          "text": "Positioned exactly vertically above the specific point of measurement"
+          "text": "Directly above the mark being read"
         },
         {
           "id": "D",
@@ -323,11 +330,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Looking straight down at the mark helps prevent the apparent position shifting because of the viewing angle."
     },
     {
       "id": "14",
-      "question": "If the absolute zero mark of a plastic scale is broken or worn off, how should you accurately measure an object?",
+      "question": "A ruler’s zero mark is damaged but its 1 cm mark is clear. How can you use it?",
       "options": [
         {
           "id": "A",
@@ -335,7 +342,7 @@
         },
         {
           "id": "B",
-          "text": "Align the object with the 1 cm mark and subtract exactly 1 cm from the final reading."
+          "text": "Start at the 1 cm mark and subtract 1 cm from the end reading"
         },
         {
           "id": "C",
@@ -348,11 +355,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Length is the difference between end readings. Starting at 1 cm works if 1 cm is subtracted at the end."
     },
     {
       "id": "15",
-      "question": "Which of the following physical objects is best measured using a flexible measuring tape rather than a rigid ruler?",
+      "question": "Which measurement is especially suited to a flexible tape?",
       "options": [
         {
           "id": "A",
@@ -373,11 +380,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A tape can wrap around a curved waist while a rigid ruler measures straight lengths."
     },
     {
       "id": "16",
-      "question": "What is the most accurate, practical method to measure the length of a wildly curved line on a piece of paper?",
+      "question": "How can you measure a curved line on paper using a thread and ruler?",
       "options": [
         {
           "id": "A",
@@ -389,7 +396,7 @@
         },
         {
           "id": "C",
-          "text": "Placing a flexible thread carefully along the exact curve, then straightening the thread to measure it on a standard scale."
+          "text": "Lay thread along the curve, mark its ends, then straighten and measure it"
         },
         {
           "id": "D",
@@ -398,11 +405,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The thread follows each bend. Marking its ends and straightening it without stretching lets us measure the full curved length."
     },
     {
       "id": "17",
-      "question": "What specific physical quantity does the odometer located on a vehicle's dashboard measure?",
+      "question": "Which quantity does a vehicle’s odometer record?",
       "options": [
         {
           "id": "A",
@@ -423,36 +430,36 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "An odometer adds up the length of the route travelled by the vehicle, including bends and turns."
     },
     {
       "id": "18",
-      "question": "The complex motion of a child's spinning top is primarily classified as:",
+      "question": "A top spins steadily about a fixed axis. What path does a marked point on its rim follow?",
       "options": [
         {
           "id": "A",
-          "text": "Rectilinear motion"
+          "text": "A straight line"
         },
         {
           "id": "B",
-          "text": "Periodic motion"
+          "text": "An irregular zigzag"
         },
         {
           "id": "C",
-          "text": "Circular (Rotational) motion"
+          "text": "A circle"
         },
         {
           "id": "D",
-          "text": "Oscillatory motion"
+          "text": "A line back and forth"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A point on the edge goes around the top’s axis. The top as a whole rotates about that axis."
     },
     {
       "id": "19",
-      "question": "Which specific SI unit would be most appropriate and practical to measure the geographical distance between Delhi and Mumbai?",
+      "question": "Which unit is most convenient for reporting the road distance between Delhi and Mumbai?",
       "options": [
         {
           "id": "A",
@@ -473,11 +480,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "D",
-      "explanation": "The correct answer is D."
+      "explanation": "A kilometre equals a thousand metres and gives convenient numbers for distances between cities."
     },
     {
       "id": "20",
-      "question": "A child on a park swing goes back and forth repeatedly over the same path. What scientific classification of motion is this?",
+      "question": "Which term specifically describes a swing’s repeated to-and-fro movement?",
       "options": [
         {
           "id": "A",
@@ -489,7 +496,7 @@
         },
         {
           "id": "C",
-          "text": "Periodic (Oscillatory) motion"
+          "text": "Oscillatory motion"
         },
         {
           "id": "D",
@@ -498,11 +505,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A swing reverses direction repeatedly about its central position. This is oscillatory motion."
     },
     {
       "id": "21",
-      "question": "Why is \"parallax error\" a significant problem in scientific laboratories when measuring length?",
+      "question": "What error can occur when reading a ruler from the side?",
       "options": [
         {
           "id": "A",
@@ -510,7 +517,7 @@
         },
         {
           "id": "B",
-          "text": "Viewing the measurement marker from an oblique angle makes the reading appear larger or smaller than the true value, ruining data accuracy."
+          "text": "An object’s end can appear to line up with the wrong mark"
         },
         {
           "id": "C",
@@ -523,11 +530,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "From one side the end of an object can appear to line up with the wrong scale mark. This is parallax."
     },
     {
       "id": "22",
-      "question": "If a bicycle is moving at a constant speed in a perfectly straight line down a road, what type(s) of motion do its wheels exhibit simultaneously?",
+      "question": "Which two motions describe a bicycle wheel rolling along a straight, level road?",
       "options": [
         {
           "id": "A",
@@ -539,7 +546,7 @@
         },
         {
           "id": "C",
-          "text": "Both circular motion (rotating around the central axle) and linear motion (translating forward along the road)"
+          "text": "The wheel rotates about its axle while its centre moves along a line"
         },
         {
           "id": "D",
@@ -548,11 +555,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The axle advances along the road while each rim point circles the axle relative to the wheel’s centre."
     },
     {
       "id": "23",
-      "question": "A student measures a wooden pencil by aligning its flat end with the 2.5 cm mark on a ruler. The sharpened tip of the pencil ends precisely at the 14.5 cm mark. What is the actual, calculated length of the pencil?",
+      "question": "A pencil extends from 2.5 cm to 14.5 cm on a ruler. How long is it?",
       "options": [
         {
           "id": "A",
@@ -573,15 +580,15 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Subtract the starting mark from the end mark. The length is 14.5 cm − 2.5 cm = 12.0 cm."
     },
     {
       "id": "24",
-      "question": "While operating a sewing machine, the needle moves up and down continuously while the fabric is pulled straight forward. What types of motion are structurally involved in this system?",
+      "question": "A sewing machine needle moves up and down while the cloth moves straight ahead. Which description fits?",
       "options": [
         {
           "id": "A",
-          "text": "The needle exhibits periodic (oscillatory) motion; the fabric exhibits linear motion."
+          "text": "The needle oscillates and the fabric moves linearly"
         },
         {
           "id": "B",
@@ -598,11 +605,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "The needle repeatedly reverses along its path. The fabric progresses along a straight line in this example."
     },
     {
       "id": "25",
-      "question": "If three students independently measure the exact same school corridor and record slightly different results (e.g., 5.1m, 5.0m, 5.2m), what is the most likely scientific reason for the discrepancy?",
+      "question": "Three groups measure the same corridor as 5.1 m, 5.0 m and 5.2 m. What might explain this?",
       "options": [
         {
           "id": "A",
@@ -610,7 +617,7 @@
         },
         {
           "id": "B",
-          "text": "Inevitable variations in measurement methodology, differing starting points, or human error (like letting the tape sag) during data collection."
+          "text": "They may have used slightly different starting points or let the tape sag"
         },
         {
           "id": "C",
@@ -623,11 +630,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Different endpoints or a slack tape can change the measured length. Repeating with the same method helps locate the problem."
     },
     {
       "id": "26",
-      "question": "Perform the following metric conversion: Convert 3.5 kilometres precisely into metres.",
+      "question": "Convert 3.5 km into metres.",
       "options": [
         {
           "id": "A",
@@ -648,11 +655,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Each kilometre equals 1,000 metres. Multiplying 3.5 by 1,000 gives 3,500 metres."
     },
     {
       "id": "27",
-      "question": "An athlete runs along a perfectly circular track at a constant, unchanging speed, completing exactly one full lap every 45 seconds. How must this complex motion be scientifically classified?",
+      "question": "A runner completes a circular lap every 45 seconds at steady speed. Which description includes both path and repetition?",
       "options": [
         {
           "id": "A",
@@ -664,7 +671,7 @@
         },
         {
           "id": "C",
-          "text": "Simultaneously circular (due to the path) and periodic (due to the repeating time interval)"
+          "text": "Both circular and periodic"
         },
         {
           "id": "D",
@@ -673,36 +680,36 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The path is circular and the runner repeats the same motion every 45 seconds, making it periodic as well."
     },
     {
       "id": "28",
-      "question": "Which of the following scenarios is a perfect example of an object in continuous motion, yet maintaining a constant, unchanging distance from a fixed reference point?",
+      "question": "Which object changes position while staying the same distance from the stated reference point?",
       "options": [
         {
           "id": "A",
-          "text": "An apple falling from a tree"
+          "text": "An apple falling towards the ground"
         },
         {
           "id": "B",
-          "text": "A car driving on a straight highway"
+          "text": "A car driving directly away from a gate"
         },
         {
           "id": "C",
-          "text": "A heavy stone tied to a string and whirled in a continuous circle"
+          "text": "A clock hand’s tip moving around its fixed centre"
         },
         {
           "id": "D",
-          "text": "A rubber ball bouncing vertically"
+          "text": "A lift climbing above the ground floor"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The point changes its position around the centre even though the radius stays constant."
     },
     {
       "id": "29",
-      "question": "The SI system is globally known as the International System of Units. Why was establishing a global standard system deemed critical for the scientific community?",
+      "question": "Why are international standard units useful?",
       "options": [
         {
           "id": "A",
@@ -710,7 +717,7 @@
         },
         {
           "id": "B",
-          "text": "To ensure that scientific measurements are consistent, uniform, and seamlessly understood universally across borders and disciplines."
+          "text": "They make measurements comparable across places and groups"
         },
         {
           "id": "C",
@@ -723,11 +730,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Agreed units let people compare and reproduce measurements without knowing the size of another person’s hand or pace."
     },
     {
       "id": "30",
-      "question": "Paheli sprints from point A to point C on a straight dirt road, and then sprints backward from C to A. She repeats this exact cycle 5 times. How can her overall macroscopic motion be accurately described?",
+      "question": "Paheli runs from A to C and back on a straight line, repeating the same motion every 40 seconds. How can it be described?",
       "options": [
         {
           "id": "A",
@@ -735,7 +742,7 @@
         },
         {
           "id": "B",
-          "text": "Rectilinear (moving along a straight path) and periodic (repeating the cycle over time)"
+          "text": "Both straight-line and periodic motion"
         },
         {
           "id": "C",
@@ -748,7 +755,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The runner stays on a straight path, and equal times for identical round trips make the motion periodic too."
     }
   ]
 }

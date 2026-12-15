@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Pressure, Winds, Storms, and Cyclones",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu106.pdf",
+    "pages": "80–97"
+  },
+  "lesson": {
+    "objective": "Connect force per unit area to pressure and use pressure differences to explain winds and storms.",
+    "revision": [
+      "Pressure equals perpendicular force divided by area. One pascal is one newton per square metre.",
+      "Water pressure increases with depth. Air also exerts pressure.",
+      "Unequal heating creates pressure differences that drive winds.",
+      "Warm ocean water can supply moisture and energy for developing tropical cyclones."
+    ],
+    "misconception": "A larger total force need not produce greater pressure if it acts over a sufficiently large area.",
+    "activity": "Use cards showing boxes with equal weight but different base areas. Calculate pressure, rank the boxes and compare predicted marks on soft ground. Then interpret arrows on a weather map.",
+    "example": "A 60 N box rests on a base of 0.3 m². What if its base area doubles?",
+    "steps": [
+      "Initial pressure is 60 ÷ 0.3 = 200 Pa.",
+      "The new area is 0.6 m².",
+      "The new pressure is 100 Pa because force is unchanged."
+    ],
+    "exit": "Why do wider backpack straps feel more comfortable?",
+    "answer": "The same load spreads over more area, reducing pressure on shoulders."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Define pressure and give its SI unit.",
+      "solution": "Pressure is perpendicular force per unit area. Its unit is the pascal.",
+      "rubric": [
+        "Pressure is perpendicular force per unit area.",
+        "Its unit is the pascal."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Find pressure from 80 N over 4 m².",
+      "solution": "Divide 80 by 4. Pressure is 20 Pa.",
+      "rubric": [
+        "Divide 80 by 4.",
+        "Pressure is 20 Pa."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Why do broad tyres reduce sinking in soft soil?",
+      "solution": "They increase contact area. Pressure decreases for the same weight.",
+      "rubric": [
+        "They increase contact area.",
+        "Pressure decreases for the same weight."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "How does water pressure change as depth increases?",
+      "solution": "It increases. More water lies above a deeper point.",
+      "rubric": [
+        "It increases.",
+        "More water lies above a deeper point."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "What is atmospheric pressure?",
+      "solution": "Air exerts force on surfaces. That force per unit area is air pressure.",
+      "rubric": [
+        "Air exerts force on surfaces.",
+        "That force per unit area is air pressure."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "What drives wind between regions of different pressure?",
+      "solution": "A pressure difference exerts a force. Air tends to move from higher towards lower pressure.",
+      "rubric": [
+        "A pressure difference exerts a force.",
+        "Air tends to move from higher towards lower pressure."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Name two features of a thunderstorm.",
+      "solution": "Lightning occurs. Thunder accompanies it.",
+      "rubric": [
+        "Lightning occurs.",
+        "Thunder accompanies it."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Why is warm sea water important for tropical cyclones?",
+      "solution": "It supplies evaporated moisture. Condensation of that moisture releases energy.",
+      "rubric": [
+        "It supplies evaporated moisture.",
+        "Condensation of that moisture releases energy."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Name two possible impacts of a cyclone.",
+      "solution": "Strong winds can damage structures. Heavy rain can cause flooding.",
+      "rubric": [
+        "Strong winds can damage structures.",
+        "Heavy rain can cause flooding."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "What is lightning and what produces thunder?",
+      "solution": "Lightning is an electrical discharge. Rapid expansion of heated air generates thunder.",
+      "rubric": [
+        "Lightning is an electrical discharge.",
+        "Rapid expansion of heated air generates thunder."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Why are dam walls generally thicker near the bottom?",
+      "solution": "Depth increases downwards. Deeper water exerts greater pressure. A stronger base helps withstand it.",
+      "rubric": [
+        "Depth increases downwards.",
+        "Deeper water exerts greater pressure.",
+        "A stronger base helps withstand it."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A force of 200 N acts on 0.5 m². Calculate pressure and compare with 1 m².",
+      "solution": "200 ÷ 0.5 gives 400 Pa. The larger area gives 200 Pa. Doubling area halves pressure.",
+      "rubric": [
+        "200 ÷ 0.5 gives 400 Pa.",
+        "The larger area gives 200 Pa.",
+        "Doubling area halves pressure."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Explain why a broad foundation helps a building.",
+      "solution": "The building has considerable weight. The foundation spreads the load. Soil experiences less pressure per unit area.",
+      "rubric": [
+        "The building has considerable weight.",
+        "The foundation spreads the load.",
+        "Soil experiences less pressure per unit area."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "How can uneven land heating start a sea breeze?",
+      "solution": "Land warms faster. Air above it rises, lowering local surface pressure. Air from the sea flows inland.",
+      "rubric": [
+        "Land warms faster.",
+        "Air above it rises, lowering local surface pressure.",
+        "Air from the sea flows inland."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "How does a drinking straw work?",
+      "solution": "Drawing air out lowers pressure inside. Air pressure acts on the exposed liquid. The pressure difference pushes liquid up the straw.",
+      "rubric": [
+        "Drawing air out lowers pressure inside.",
+        "Air pressure acts on the exposed liquid.",
+        "The pressure difference pushes liquid up the straw."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Why is thunder generally heard after lightning is seen?",
+      "solution": "The events occur nearly together. Light travels faster than sound. Sound reaches the observer later.",
+      "rubric": [
+        "The events occur nearly together.",
+        "Light travels faster than sound.",
+        "Sound reaches the observer later."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Explain why a cyclone generally weakens over land.",
+      "solution": "The supply of warm ocean moisture declines. Less condensation energy is available. Surface friction also slows the winds.",
+      "rubric": [
+        "The supply of warm ocean moisture declines.",
+        "Less condensation energy is available.",
+        "Surface friction also slows the winds."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "How does condensation help a storm develop?",
+      "solution": "Moist air rises and cools. Water vapour condenses. Released heat can support stronger upward motion.",
+      "rubric": [
+        "Moist air rises and cools.",
+        "Water vapour condenses.",
+        "Released heat can support stronger upward motion."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A support carries 500 N at 250 Pa. Find its area.",
+      "solution": "Rearrange pressure equals force divided by area. Area equals 500 ÷ 250. The area is 2 m².",
+      "rubric": [
+        "Rearrange pressure equals force divided by area.",
+        "Area equals 500 ÷ 250.",
+        "The area is 2 m²."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Two equal holes are at the same depth on opposite sides of a water tank. Predict and explain.",
+      "solution": "Water pushes on both sides. Pressure depends on depth in the same liquid. Both openings experience equal pressure under matching conditions.",
+      "rubric": [
+        "Water pushes on both sides.",
+        "Pressure depends on depth in the same liquid.",
+        "Both openings experience equal pressure under matching conditions."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Compare boxes A and B. A weighs 120 N over 2 m² and B weighs 150 N over 3 m².",
+      "solution": "A produces 60 Pa. B produces 50 Pa. A produces 10 Pa more. The heavier box has lower pressure because its base is larger.",
+      "rubric": [
+        "A produces 60 Pa.",
+        "B produces 50 Pa.",
+        "A produces 10 Pa more.",
+        "The heavier box has lower pressure because its base is larger."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "How does a thunderstorm develop from warm moist air?",
+      "solution": "Warm moist air rises. It cools and condenses into clouds. Strong vertical movements help separate electrical charges. Discharge produces lightning and rapid air expansion produces thunder.",
+      "rubric": [
+        "Warm moist air rises.",
+        "It cools and condenses into clouds.",
+        "Strong vertical movements help separate electrical charges.",
+        "Discharge produces lightning and rapid air expansion produces thunder."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Why can rapidly moving air over a roof contribute to lifting it?",
+      "solution": "Fast flow can lower pressure above the roof. Inside pressure may remain higher. A pressure difference acts over the roof area. The net force can act upwards.",
+      "rubric": [
+        "Fast flow can lower pressure above the roof.",
+        "Inside pressure may remain higher.",
+        "A pressure difference acts over the roof area.",
+        "The net force can act upwards."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A 300 N load is spread over 1.5 m² and then 0.75 m². Compare.",
+      "solution": "Initial pressure is 200 Pa. New pressure is 400 Pa. The area is halved. Pressure doubles at unchanged force.",
+      "rubric": [
+        "Initial pressure is 200 Pa.",
+        "New pressure is 400 Pa.",
+        "The area is halved.",
+        "Pressure doubles at unchanged force."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Describe how a tropical cyclone can intensify over warm water.",
+      "solution": "Warm water supplies moisture. Rising air lowers surface pressure. Condensation releases energy supporting further uplift. More air moves inward and Earth’s rotation helps organise circulation.",
+      "rubric": [
+        "Warm water supplies moisture.",
+        "Rising air lowers surface pressure.",
+        "Condensation releases energy supporting further uplift.",
+        "More air moves inward and Earth’s rotation helps organise circulation."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A weather chart shows tightly spaced pressure lines around a low. What can be inferred and what cannot?",
+      "solution": "Pressure changes rapidly over distance. This can drive strong winds. Air tends to move towards lower pressure. The chart alone does not establish exact damage at a particular house.",
+      "rubric": [
+        "Pressure changes rapidly over distance.",
+        "This can drive strong winds.",
+        "Air tends to move towards lower pressure.",
+        "The chart alone does not establish exact damage at a particular house."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Explain how a rigid container of still water exerts pressure on its base and sides.",
+      "solution": "Water has weight. Pressure increases with depth. It pushes sideways on the walls. It also pushes down on the base.",
+      "rubric": [
+        "Water has weight.",
+        "Pressure increases with depth.",
+        "It pushes sideways on the walls.",
+        "It also pushes down on the base."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "How could records from identical containers test water pressure at depth?",
+      "solution": "Compare openings of equal size. Place them at different depths below equal surfaces. Measure initial outflow speeds. Faster flow at greater depth supports higher pressure there.",
+      "rubric": [
+        "Compare openings of equal size.",
+        "Place them at different depths below equal surfaces.",
+        "Measure initial outflow speeds.",
+        "Faster flow at greater depth supports higher pressure there."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A pupil argues that pressure always doubles when force doubles. Analyse two cases.",
+      "solution": "For constant area the claim holds. Pressure is proportional to force at fixed area. If area also doubles, the ratio remains unchanged. Both force and area must be specified.",
+      "rubric": [
+        "For constant area the claim holds.",
+        "Pressure is proportional to force at fixed area.",
+        "If area also doubles, the ratio remains unchanged.",
+        "Both force and area must be specified."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Relate the warming and cooling of air to a coastal wind reversal.",
+      "solution": "Daytime land warms more rapidly. Air flows inland from sea near the surface. Land cools faster at night. Air can then move from land towards the warmer sea.",
+      "rubric": [
+        "Daytime land warms more rapidly.",
+        "Air flows inland from sea near the surface.",
+        "Land cools faster at night.",
+        "Air can then move from land towards the warmer sea."
+      ]
+    }
+  ]
+}

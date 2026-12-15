@@ -2,7 +2,7 @@
   "questions": [
     {
       "id": "121",
-      "question": "Lines that never meet, no matter how far extended, are:",
+      "question": "Two distinct lines in the same plane never meet even when extended. How are they related?",
       "options": [
         {
           "id": "A",
@@ -23,7 +23,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Distinct parallel lines in the same plane stay the same distance apart."
     },
     {
       "id": "122",
@@ -48,7 +48,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A transversal meets the given lines at different points."
     },
     {
       "id": "123",
@@ -73,11 +73,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Perpendicular lines divide a full turn into four right angles."
     },
     {
       "id": "124",
-      "question": "Railway tracks are a real-life example of:",
+      "question": "Which mathematical model best represents the centre lines of two straight rails on the same track?",
       "options": [
         {
           "id": "A",
@@ -98,7 +98,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Straight rails maintain a constant gap along the track."
     },
     {
       "id": "125",
@@ -123,11 +123,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Both opposite angles are supplements of the same adjacent angle."
     },
     {
       "id": "126",
-      "question": "An angle less than 90° is called:",
+      "question": "An angle greater than 0° but less than 90° is called what?",
       "options": [
         {
           "id": "A",
@@ -148,7 +148,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "An acute angle lies strictly between zero and a right angle."
     },
     {
       "id": "127",
@@ -173,7 +173,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The two lines produce four rays enclosing four successive angles."
     },
     {
       "id": "128",
@@ -198,7 +198,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Co-interior angles lie inside the lines on one side of the crossing line."
     },
     {
       "id": "129",
@@ -223,7 +223,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The visible crease has two endpoints at the edges of the sheet."
     },
     {
       "id": "130",
@@ -248,7 +248,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The middle stroke of the Z is the transversal and the inner corners mark the angles."
     },
     {
       "id": "131",
@@ -273,7 +273,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "For parallel lines one alternate angle equals the corresponding angle vertically opposite the other."
     },
     {
       "id": "132",
@@ -298,7 +298,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "One co-interior angle forms a linear pair with an angle equal to the other."
     },
     {
       "id": "133",
@@ -323,7 +323,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Subtract 120° from the straight angle of 180°."
     },
     {
       "id": "134",
@@ -348,7 +348,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Corresponding angles occupy matching corners at the two crossings."
     },
     {
       "id": "135",
@@ -373,7 +373,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Vertically opposite angles have the same measure, so both are 50°."
     },
     {
       "id": "136",
@@ -398,36 +398,36 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "There are four positions at the first crossing and a match for each at the second."
     },
     {
       "id": "137",
-      "question": "Which real-life example shows a transversal intersecting parallel lines?",
+      "question": "Which example shows one transversal crossing two parallel lines?",
       "options": [
         {
           "id": "A",
-          "text": "Ladder on a wall"
+          "text": "Two concentric circles"
         },
         {
           "id": "B",
-          "text": "Grill gate"
+          "text": "A diagonal brace crossing two parallel bars of a gate"
         },
         {
           "id": "C",
-          "text": "Round wheel"
+          "text": "A round wheel alone"
         },
         {
           "id": "D",
-          "text": "Single road"
+          "text": "One straight road alone"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A diagonal brace across parallel bars intersects them at distinct points."
     },
     {
       "id": "138",
-      "question": "If co-interior angles are equal, each angle measures:",
+      "question": "A transversal cuts two parallel lines. If a pair of co-interior angles is equal, what is the measure of each?",
       "options": [
         {
           "id": "A",
@@ -448,7 +448,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Equal angles sharing 180° must each measure 180° ÷ 2 = 90°."
     },
     {
       "id": "139",
@@ -473,7 +473,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Their outside arms point in opposite directions and form a straight angle."
     },
     {
       "id": "140",
@@ -498,11 +498,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The converse of the corresponding angles property establishes parallelism."
     },
     {
       "id": "141",
-      "question": "If alternate interior angles are (2x + 10)° and 70°, find x.",
+      "question": "A transversal cuts two parallel lines. Alternate interior angles are (2x + 10)° and 70°. What is x?",
       "options": [
         {
           "id": "A",
@@ -523,11 +523,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Set 2x + 10 = 70. Subtract 10 and divide by 2 to get x = 30."
     },
     {
       "id": "142",
-      "question": "If co-interior angles are in a 2:3 ratio, the angles are:",
+      "question": "Co-interior angles formed by a transversal across parallel lines are in the ratio 2 to 3. What are their measures?",
       "options": [
         {
           "id": "A",
@@ -548,11 +548,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "Each of five parts is 180° ÷ 5 = 36°. Two and three parts give 72° and 108°."
     },
     {
       "id": "143",
-      "question": "The bisectors of a pair of alternate interior angles between parallel lines are:",
+      "question": "A transversal cuts two parallel lines. How are the lines bisecting a pair of alternate interior angles related?",
       "options": [
         {
           "id": "A",
@@ -573,11 +573,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Halving equal alternate interior angles gives equal alternate angles for the two bisectors, proving their lines parallel."
     },
     {
       "id": "144",
-      "question": "If l || m, and angle 1 = 65°, its alternate exterior angle is:",
+      "question": "A transversal cuts two parallel lines. An exterior angle is 65°. What is its alternate exterior angle?",
       "options": [
         {
           "id": "A",
@@ -598,7 +598,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Parallel lines give equal alternate exterior angles, so the second is also 65°."
     },
     {
       "id": "145",
@@ -623,7 +623,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Let the supplement be x. Then 6x = 180°, so the requested angle is 5 × 30°."
     },
     {
       "id": "146",
@@ -648,7 +648,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A transversal meets each of the three distinct parallel lines once."
     },
     {
       "id": "147",
@@ -673,11 +673,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Equate 3x − 10 and 2x + 20. Moving terms gives x = 30."
     },
     {
       "id": "148",
-      "question": "Co-interior angles are x and 2x - 30. Find x.",
+      "question": "A transversal cuts parallel lines. Two co-interior angles measure x and 2x − 30°, where x is an angle. Find x.",
       "options": [
         {
           "id": "A",
@@ -698,7 +698,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "x + 2x − 30 = 180 gives 3x = 210 and x = 70."
     },
     {
       "id": "149",
@@ -723,7 +723,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Each angle is less than 90°, so their sum is less than 180°."
     },
     {
       "id": "150",
@@ -748,7 +748,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The angles fill one complete turn around the point."
     }
   ]
 }

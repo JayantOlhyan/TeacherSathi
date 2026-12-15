@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is the mean of 4, 6 and 8?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Divide the total 18 by three."
+    },
+    {
+      "id": "2",
+      "question": "Six readings have a mean of 5. What is their sum?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Multiply the mean by the number of readings."
+    },
+    {
+      "id": "3",
+      "question": "Which quantity is needed along with each group mean to calculate a combined mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Group name"
+        },
+        {
+          "id": "B",
+          "text": "Group size"
+        },
+        {
+          "id": "C",
+          "text": "Highest score only"
+        },
+        {
+          "id": "D",
+          "text": "Lowest score only"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Group size converts a mean back to a total."
+    },
+    {
+      "id": "4",
+      "question": "Two groups of five have means 12 and 18. Find their combined mean.",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Equal sizes give both means equal weight."
+    },
+    {
+      "id": "5",
+      "question": "Two pupils average 80 and three average 70. Find the overall mean.",
+      "options": [
+        {
+          "id": "A",
+          "text": "72"
+        },
+        {
+          "id": "B",
+          "text": "75"
+        },
+        {
+          "id": "C",
+          "text": "76"
+        },
+        {
+          "id": "D",
+          "text": "74"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Divide 160 + 210 by five."
+    },
+    {
+      "id": "6",
+      "question": "The mean of 5, 9 and x is 8. Find x.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "The required total is 24, leaving 10 after subtracting 14."
+    },
+    {
+      "id": "7",
+      "question": "A class of 20 has mean 60. One score increases by 10. How much does the mean rise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "0.5"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Spread the extra 10 points across 20 pupils."
+    },
+    {
+      "id": "8",
+      "question": "Of 30 children, 12 cycle to school. What percentage cycle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60%"
+        },
+        {
+          "id": "B",
+          "text": "12%"
+        },
+        {
+          "id": "C",
+          "text": "30%"
+        },
+        {
+          "id": "D",
+          "text": "40%"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Twelve divided by thirty equals 0.4."
+    },
+    {
+      "id": "9",
+      "question": "A group of ten averaging 16 joins a group averaging 22. The combined mean is 20. How large is the second group?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "The first group falls 40 below the target total. Each member of the second adds two above target."
+    },
+    {
+      "id": "10",
+      "question": "A club grows from 20 to 30 members. Girls increase from 10 to 12. How does their share change?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Remains unchanged"
+        },
+        {
+          "id": "B",
+          "text": "Rises by 2 percentage points"
+        },
+        {
+          "id": "C",
+          "text": "Falls by 10 percentage points"
+        },
+        {
+          "id": "D",
+          "text": "Rises by 10 percentage points"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "The share falls from 50% to 40% even though the count rises."
+    }
+  ]
+}

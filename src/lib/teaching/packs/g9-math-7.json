@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "List outcomes systematically and distinguish equally likely elementary outcomes from grouped results.",
+    "revision": [
+      "The sample space contains all possible recorded outcomes.",
+      "An event is a set of outcomes.",
+      "For equally likely outcomes use favourable count divided by total count.",
+      "An event and its complement have probabilities adding to 1."
+    ],
+    "misconception": "For two fair independent tosses, the counts of heads 0, 1 and 2 are possible but not equally likely. Two sequences give one head.",
+    "activity": "Pairs flip two fair coins 20 times. Record the ordered result of each trial. Group results by number of heads and compare experimental frequencies with the theoretical values.",
+    "example": "What is the chance of one head in two independent fair tosses?",
+    "steps": [
+      "List HH, HT, TH and TT.",
+      "HT and TH have one head.",
+      "Two of four equally likely outcomes give probability 1/2."
+    ],
+    "exit": "Find the probability of at least one head in two independent fair tosses.",
+    "answer": "Only TT fails, so the chance is 1 − 1/4 = 3/4."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "List the outcomes of a single fair coin toss and give their probabilities.",
+      "solution": "Heads or tails. Each has probability 1/2.",
+      "rubric": [
+        "Heads or tails",
+        "Each has probability 1/2"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "A fair six-sided die is rolled. Find the probability of a multiple of 3.",
+      "solution": "Favourable faces are 3 and 6. 2/6 = 1/3.",
+      "rubric": [
+        "Favourable faces are 3 and 6",
+        "2/6 = 1/3"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "An event has probability 0.27. Find its complement.",
+      "solution": "Subtract from 1. 0.73.",
+      "rubric": [
+        "Subtract from 1",
+        "0.73"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Can a probability be 1.2? Explain.",
+      "solution": "Probabilities lie from 0 through 1. 1.2 exceeds the maximum.",
+      "rubric": [
+        "Probabilities lie from 0 through 1",
+        "1.2 exceeds the maximum"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A bag has 4 red and 6 blue beads. One is drawn uniformly. Find the chance of blue.",
+      "solution": "There are 10 beads. 6/10 = 3/5.",
+      "rubric": [
+        "There are 10 beads",
+        "6/10 = 3/5"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "A coin shows heads 17 times in 40 trials. Give the observed relative frequency.",
+      "solution": "17/40. 0.425.",
+      "rubric": [
+        "17/40",
+        "0.425"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "A random integer from 1 through 10 is chosen uniformly. Find the probability of a prime.",
+      "solution": "Primes are 2, 3, 5, 7. 4/10 = 2/5.",
+      "rubric": [
+        "Primes are 2, 3, 5, 7",
+        "4/10 = 2/5"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "What is the probability of rolling above 6 on an ordinary six-sided die? Explain.",
+      "solution": "No possible face exceeds 6. Probability 0.",
+      "rubric": [
+        "No possible face exceeds 6",
+        "Probability 0"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Give the sample space for the number of tails in two tosses. How many values occur in it?",
+      "solution": "0, 1, 2. Three values.",
+      "rubric": [
+        "0, 1, 2",
+        "Three values"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Two different fair dice are rolled independently. Count ordered outcomes.",
+      "solution": "Six choices for each die. 6 × 6 = 36.",
+      "rubric": [
+        "Six choices for each die",
+        "6 × 6 = 36"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A fair die is rolled. Find the probability of an odd number or a number greater than 4.",
+      "solution": "Odd outcomes are 1, 3, 5. Include 6 and count 5 once. Four out of six gives 2/3.",
+      "rubric": [
+        "Odd outcomes are 1, 3, 5",
+        "Include 6 and count 5 once",
+        "Four out of six gives 2/3"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Three fair coins are tossed independently. Find the chance of three tails.",
+      "solution": "Each toss has two possibilities. There are eight equally likely ordered sequences. Only TTT works, giving 1/8.",
+      "rubric": [
+        "Each toss has two possibilities",
+        "There are eight equally likely ordered sequences",
+        "Only TTT works, giving 1/8"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Two independent fair dice are rolled. Find the probability of sum 5.",
+      "solution": "Pairs are (1,4), (2,3), (3,2), (4,1). There are 36 equally likely pairs. 4/36 = 1/9.",
+      "rubric": [
+        "Pairs are (1,4), (2,3), (3,2), (4,1)",
+        "There are 36 equally likely pairs",
+        "4/36 = 1/9"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A spinner has sectors measuring 90°, 150° and 120°. Under a uniform spin, find all probabilities.",
+      "solution": "90/360 = 1/4. 150/360 = 5/12. 120/360 = 1/3.",
+      "rubric": [
+        "90/360 = 1/4",
+        "150/360 = 5/12",
+        "120/360 = 1/3"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A class has 12 walkers, 8 cyclists and 10 bus riders. Choose one uniformly. Find the chance of not travelling by bus.",
+      "solution": "Total is 30. 20 do not use a bus. 20/30 = 2/3.",
+      "rubric": [
+        "Total is 30",
+        "20 do not use a bus",
+        "20/30 = 2/3"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A fair coin and a fair die are used independently. Find the probability of tails and an even number.",
+      "solution": "There are 12 pairs. Three are favourable, with tails and 2, 4 or 6. 3/12 = 1/4.",
+      "rubric": [
+        "There are 12 pairs",
+        "Three are favourable, with tails and 2, 4 or 6",
+        "3/12 = 1/4"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A bag has 3 white and 2 black counters. Draw twice uniformly without replacement. Find the chance both are black.",
+      "solution": "First chance is 2/5. After black, the chance of another is 1/4. The product is 1/10.",
+      "rubric": [
+        "First chance is 2/5",
+        "After black, the chance of another is 1/4",
+        "The product is 1/10"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "The same fair coin has landed heads four times. What is the chance of tails on the next independent toss? Explain.",
+      "solution": "The next toss is independent. Earlier results do not change its chances. Probability remains 1/2.",
+      "rubric": [
+        "The next toss is independent",
+        "Earlier results do not change its chances",
+        "Probability remains 1/2"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A random draw from 20 equal slips numbered 1 to 20 is made. Find the probability of a square number.",
+      "solution": "Squares are 1, 4, 9, 16. Four slips qualify. 4/20 = 1/5.",
+      "rubric": [
+        "Squares are 1, 4, 9, 16",
+        "Four slips qualify",
+        "4/20 = 1/5"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A team wins 18 out of 30 matches. Give its observed win frequency and explain why this is not a guarantee for the next match.",
+      "solution": "18/30 = 0.6. The figure summarises past matches. The next match is uncertain and conditions can differ.",
+      "rubric": [
+        "18/30 = 0.6",
+        "The figure summarises past matches",
+        "The next match is uncertain and conditions can differ"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Compare sum 7 with sum 8 on two independent fair dice. Give counts, probabilities and the difference.",
+      "solution": "36 ordered pairs are equally likely. Sum 7 has six pairs, probability 6/36. Sum 8 has five pairs, probability 5/36. Sum 7 is more likely by 1/36.",
+      "rubric": [
+        "36 ordered pairs are equally likely",
+        "Sum 7 has six pairs, probability 6/36",
+        "Sum 8 has five pairs, probability 5/36",
+        "Sum 7 is more likely by 1/36"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Draw twice uniformly from slips A, B, C. Compare ordered sample-space sizes and repeat probabilities with and without replacement.",
+      "solution": "With replacement there are 3 × 3 = 9 pairs. AA, BB and CC give repeat probability 1/3. Without replacement there are 3 × 2 = 6 pairs. No repeat is possible, so probability is 0.",
+      "rubric": [
+        "With replacement there are 3 × 3 = 9 pairs",
+        "AA, BB and CC give repeat probability 1/3",
+        "Without replacement there are 3 × 2 = 6 pairs",
+        "No repeat is possible, so probability is 0"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Find the probability of exactly two heads and of at least two heads in three independent fair tosses.",
+      "solution": "There are eight equally likely sequences. HHT, HTH and THH give exactly two heads. Their probability is 3/8. Include HHH for at least two, giving 4/8 = 1/2.",
+      "rubric": [
+        "There are eight equally likely sequences",
+        "HHT, HTH and THH give exactly two heads",
+        "Their probability is 3/8",
+        "Include HHH for at least two, giving 4/8 = 1/2"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A box contains 5 green and 3 yellow balls. Draw two uniformly without replacement. Find the probability of one of each colour.",
+      "solution": "Green then yellow gives 5/8 × 3/7. Yellow then green gives 3/8 × 5/7. The two orders cannot occur together. Add to get 30/56 = 15/28.",
+      "rubric": [
+        "Green then yellow gives 5/8 × 3/7",
+        "Yellow then green gives 3/8 × 5/7",
+        "The two orders cannot occur together",
+        "Add to get 30/56 = 15/28"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A fair die is rolled twice independently. Find the chance of at least one 6 using a complement and verify by counting.",
+      "solution": "A non-six has probability 5/6. Neither roll shows 6 with probability 25/36. Subtract from 1 to obtain 11/36. Six pairs start with 6 and five others end with 6.",
+      "rubric": [
+        "A non-six has probability 5/6",
+        "Neither roll shows 6 with probability 25/36",
+        "Subtract from 1 to obtain 11/36",
+        "Six pairs start with 6 and five others end with 6"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A game pays a point for drawing a red bead. Bag A has 5 red and 3 blue. Bag B has 8 red and 6 blue. Choose a bag for one uniform draw and justify.",
+      "solution": "Bag A gives 5/8. Bag B gives 8/14 = 4/7. Cross products are 35 and 32. Choose A because its red proportion is larger.",
+      "rubric": [
+        "Bag A gives 5/8",
+        "Bag B gives 8/14 = 4/7",
+        "Cross products are 35 and 32",
+        "Choose A because its red proportion is larger"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A learner assumes the sums 2 through 12 of two independent fair dice have equal chances. Refute by comparing 2 and 3.",
+      "solution": "Sum 2 has only (1,1). Sum 3 has (1,2) and (2,1). The chances are 1/36 and 2/36. The ordered pairs are equally likely but the sums are not.",
+      "rubric": [
+        "Sum 2 has only (1,1)",
+        "Sum 3 has (1,2) and (2,1)",
+        "The chances are 1/36 and 2/36",
+        "The ordered pairs are equally likely but the sums are not"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "In 50 trials a spinner lands on blue 18 times. After another 30 trials it has landed on blue 32 times in total. Compute both separate frequencies and the combined one.",
+      "solution": "First frequency is 18/50 = 0.36. Second batch has 14 blue results. Second frequency is 14/30 = 7/15. Combined frequency is 32/80 = 0.4.",
+      "rubric": [
+        "First frequency is 18/50 = 0.36",
+        "Second batch has 14 blue results",
+        "Second frequency is 14/30 = 7/15",
+        "Combined frequency is 32/80 = 0.4"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A random point is chosen uniformly inside a 10 cm by 8 cm rectangle. A centred square of side 4 cm is marked. Find the chance of landing inside and outside the square.",
+      "solution": "Total area is 80 cm². Marked area is 16 cm². Inside probability is 16/80 = 1/5. Outside probability is 4/5.",
+      "rubric": [
+        "Total area is 80 cm²",
+        "Marked area is 16 cm²",
+        "Inside probability is 16/80 = 1/5",
+        "Outside probability is 4/5"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A multiple-choice test has three questions with two options each and exactly one correct option per question. For independent uniform guesses, find the chance of at least one wrong and exactly one wrong.",
+      "solution": "There are eight equally likely answer strings. Only one is fully correct. At least one wrong has probability 7/8. The wrong answer can be in any of three positions, so exactly one wrong has probability 3/8.",
+      "rubric": [
+        "There are eight equally likely answer strings",
+        "Only one is fully correct",
+        "At least one wrong has probability 7/8",
+        "The wrong answer can be in any of three positions, so exactly one wrong has probability 3/8"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Manjari, Grade 9",
+    "part": 1,
+    "edition": "April 2026 first edition",
+    "chapter": 7,
+    "title": "The Mathematics of Maybe: Introduction to Probability",
+    "pages": "155–173",
+    "url": "https://ncert.nic.in/textbook/pdf/iemh107.pdf"
+  }
+}

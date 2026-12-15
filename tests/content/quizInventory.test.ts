@@ -23,3 +23,10 @@ it("keeps sign-in return paths internal",()=>{
   }
   expect(teacherDestination("/dashboard/activity")).toBe("/dashboard/activity")
 })
+
+it("avoids a single answer key across an entire chapter", () => {
+  for (const file of readdirSync("public/quizzes").filter(name => /^class-.*\.json$/.test(name))) {
+    const {questions}: QuizData = JSON.parse(readFileSync("public/quizzes/"+file,"utf8"))
+    expect(new Set(questions.map(q => q.correctAnswerId)).size, file).toBeGreaterThan(1)
+  }
+})

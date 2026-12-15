@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Match corresponding vertices and decide when two triangles must be congruent.",
+    "revision": [
+      "Congruent figures coincide after sliding, turning or flipping.",
+      "The order in a congruence statement pairs corresponding vertices.",
+      "SSS compares three sides. SAS compares two sides and the angle between them.",
+      "Equal angles alone allow different sizes."
+    ],
+    "misconception": "Equal areas or equal perimeters alone cannot guarantee that two shapes fit exactly.",
+    "activity": "Cut out a scalene triangle and trace it twice, turning it once and flipping it once. Label corresponding vertices by matching the side lengths meeting there.",
+    "example": "If △ABC ≅ △PQR with AB = 5 cm, BC = 4 cm and AC = 3 cm, find the matching sides.",
+    "steps": [
+      "Pair A with P, B with Q and C with R.",
+      "AB matches PQ and BC matches QR.",
+      "PQ = 5 cm, QR = 4 cm and PR = 3 cm."
+    ],
+    "exit": "Can two equilateral triangles with sides 4 cm and 6 cm be congruent? Explain.",
+    "answer": "No. Their angles agree but a 4 cm side cannot cover a 6 cm side exactly."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Given △ABC ≅ △PQR, name the vertex matching B and the side matching AC.",
+      "solution": "B pairs with Q. AC pairs with PR.",
+      "rubric": [
+        "B pairs with Q",
+        "AC pairs with PR"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Two squares have side 3 cm. One is rotated through 45°. Are they congruent? Explain.",
+      "solution": "Yes. Undoing the rotation allows equal squares to coincide.",
+      "rubric": [
+        "Yes",
+        "Undoing the rotation allows equal squares to coincide"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Can segments measuring 3 cm and 30 mm be congruent? Show why.",
+      "solution": "3 cm equals 30 mm. Yes, equal lengths can be aligned exactly.",
+      "rubric": [
+        "3 cm equals 30 mm",
+        "Yes, equal lengths can be aligned exactly"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Triangles have sides 3, 4, 5 cm and 5, 3, 4 cm. Test congruence and give their common perimeter.",
+      "solution": "All three side lengths match. SSS establishes congruence. Each perimeter is 12 cm.",
+      "rubric": [
+        "All three side lengths match",
+        "SSS establishes congruence",
+        "Each perimeter is 12 cm"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Given △ABC ≅ △PQR, angle A is 30° and angle B is 60°. Find the angle at R and justify.",
+      "solution": "Angle C is 180° − 30° − 60° = 90°. C corresponds to R. The angle at R is 90°.",
+      "rubric": [
+        "Angle C is 180° − 30° − 60° = 90°",
+        "C corresponds to R",
+        "The angle at R is 90°"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Each of two triangles has sides 3 cm and 4 cm with included angle 40°. Name the test, state the conclusion and identify the key angle condition.",
+      "solution": "SAS applies. The triangles are congruent. The equal angle lies between the two given sides in both.",
+      "rubric": [
+        "SAS applies",
+        "The triangles are congruent",
+        "The equal angle lies between the two given sides in both"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Compare rectangles 3 × 5 cm and 4 × 4 cm. Find both perimeters, decide congruence and identify the false generalisation.",
+      "solution": "First perimeter is 16 cm. Second perimeter is 16 cm. The side lengths differ so they are not congruent. Equal perimeters alone do not imply congruence.",
+      "rubric": [
+        "First perimeter is 16 cm",
+        "Second perimeter is 16 cm",
+        "The side lengths differ so they are not congruent",
+        "Equal perimeters alone do not imply congruence"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Compare a 3 cm by 4 cm rectangle with a 6 cm by 2 cm rectangle. Find each area and decide whether one can be turned to cover the other exactly.",
+      "solution": "First area is 12 cm². Second area is 12 cm². A side of length 6 cm has no match in the first. No turn can make them coincide despite equal areas.",
+      "rubric": [
+        "First area is 12 cm²",
+        "Second area is 12 cm²",
+        "A side of length 6 cm has no match in the first",
+        "No turn can make them coincide despite equal areas"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Given △ABC ≅ △PQR, AB = 3 cm, BC = 4 cm and the second triangle has perimeter 12 cm. Find all sides of the second triangle and check.",
+      "solution": "PQ = 3 cm. QR = 4 cm. RP = 12 − 7 = 5 cm. 3 + 4 + 5 = 12 cm.",
+      "rubric": [
+        "PQ = 3 cm",
+        "QR = 4 cm",
+        "RP = 12 − 7 = 5 cm",
+        "3 + 4 + 5 = 12 cm"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Given △ABC ≅ △QRP, name the vertex matching B and the side matching AC.",
+      "solution": "B pairs with R. AC pairs with QP.",
+      "rubric": [
+        "B pairs with R",
+        "AC pairs with QP"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A square of side 4 cm and a 2 cm by 8 cm rectangle have equal areas. Can they coincide exactly? Explain.",
+      "solution": "No, equal areas alone do not imply congruence. The rectangle lacks the four equal 4 cm sides required to match the square.",
+      "rubric": [
+        "No, equal areas alone do not imply congruence",
+        "The rectangle lacks the four equal 4 cm sides required to match the square"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Can segments measuring 4 cm and 40 mm be congruent? Show why.",
+      "solution": "4 cm equals 40 mm. Yes, equal lengths can be aligned exactly.",
+      "rubric": [
+        "4 cm equals 40 mm",
+        "Yes, equal lengths can be aligned exactly"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Triangles have sides 4, 5, 6 cm and 6, 4, 5 cm. Test congruence and give their common perimeter.",
+      "solution": "All three side lengths match. SSS establishes congruence. Each perimeter is 15 cm.",
+      "rubric": [
+        "All three side lengths match",
+        "SSS establishes congruence",
+        "Each perimeter is 15 cm"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Given △ABC ≅ △QRP, angle A is 40° and angle B is 60°. Find the angle at P and justify.",
+      "solution": "Angle C is 180° − 40° − 60° = 80°. C corresponds to P. The angle at P is 80°.",
+      "rubric": [
+        "Angle C is 180° − 40° − 60° = 80°",
+        "C corresponds to P",
+        "The angle at P is 80°"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Two triangles each have sides 4 cm and 5 cm. Their included angles are 50° and 60°. Can SAS prove congruence? Explain.",
+      "solution": "The two pairs of given sides match. The included angles are unequal. SAS therefore cannot establish congruence.",
+      "rubric": [
+        "The two pairs of given sides match",
+        "The included angles are unequal",
+        "SAS therefore cannot establish congruence"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Compare rectangles 4 × 6 cm and 5 × 5 cm. Find both perimeters, decide congruence and identify the false generalisation.",
+      "solution": "First perimeter is 20 cm. Second perimeter is 20 cm. The side lengths differ so they are not congruent. Equal perimeters alone do not imply congruence.",
+      "rubric": [
+        "First perimeter is 20 cm",
+        "Second perimeter is 20 cm",
+        "The side lengths differ so they are not congruent",
+        "Equal perimeters alone do not imply congruence"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Compare a 4 cm by 4 cm rectangle with a 8 cm by 2 cm rectangle. Find each area and decide whether one can be turned to cover the other exactly.",
+      "solution": "First area is 16 cm². Second area is 16 cm². A side of length 8 cm has no match in the first. No turn can make them coincide despite equal areas.",
+      "rubric": [
+        "First area is 16 cm²",
+        "Second area is 16 cm²",
+        "A side of length 8 cm has no match in the first",
+        "No turn can make them coincide despite equal areas"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Given △ABC ≅ △QRP, AB = 4 cm, BC = 5 cm and the second triangle has perimeter 15 cm. Find all sides of the second triangle and check.",
+      "solution": "QR = 4 cm. RP = 5 cm. PQ = 15 − 9 = 6 cm. 4 + 5 + 6 = 15 cm.",
+      "rubric": [
+        "QR = 4 cm",
+        "RP = 5 cm",
+        "PQ = 15 − 9 = 6 cm",
+        "4 + 5 + 6 = 15 cm"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Given △ABC ≅ △RPQ, name the vertex matching B and the side matching AC.",
+      "solution": "B pairs with P. AC pairs with RQ.",
+      "rubric": [
+        "B pairs with P",
+        "AC pairs with RQ"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "A 5 cm square is reflected in a mirror line and then translated 8 cm. Find the image perimeter and justify.",
+      "solution": "Reflection and translation preserve all four side lengths. The perimeter remains 4 × 5 cm = 20 cm.",
+      "rubric": [
+        "Reflection and translation preserve all four side lengths",
+        "The perimeter remains 4 × 5 cm = 20 cm"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Can segments measuring 5 cm and 50 mm be congruent? Show why.",
+      "solution": "5 cm equals 50 mm. Yes, equal lengths can be aligned exactly.",
+      "rubric": [
+        "5 cm equals 50 mm",
+        "Yes, equal lengths can be aligned exactly"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Triangles have sides 5, 6, 7 cm and 7, 5, 6 cm. Test congruence and give their common perimeter.",
+      "solution": "All three side lengths match. SSS establishes congruence. Each perimeter is 18 cm.",
+      "rubric": [
+        "All three side lengths match",
+        "SSS establishes congruence",
+        "Each perimeter is 18 cm"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Given △ABC ≅ △RPQ, angle A is 50° and angle B is 60°. Find the angle at Q and justify.",
+      "solution": "Angle C is 180° − 50° − 60° = 70°. C corresponds to Q. The angle at Q is 70°.",
+      "rubric": [
+        "Angle C is 180° − 50° − 60° = 70°",
+        "C corresponds to Q",
+        "The angle at Q is 70°"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Draw two segments of lengths 5 cm and 6 cm from the same endpoint with a 60° angle between them. Join the free ends. Would drawing the 60° angle on the other side of the base change the triangle’s shape?",
+      "solution": "The two given sides stay 5 cm and 6 cm. The included angle stays 60°. SAS gives congruent triangles, so the reflected drawing has the same shape.",
+      "rubric": [
+        "The two given sides stay 5 cm and 6 cm",
+        "The included angle stays 60°",
+        "SAS gives congruent triangles, so the reflected drawing has the same shape"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Compare rectangles 5 × 7 cm and 6 × 6 cm. Find both perimeters, decide congruence and identify the false generalisation.",
+      "solution": "First perimeter is 24 cm. Second perimeter is 24 cm. The side lengths differ so they are not congruent. Equal perimeters alone do not imply congruence.",
+      "rubric": [
+        "First perimeter is 24 cm",
+        "Second perimeter is 24 cm",
+        "The side lengths differ so they are not congruent",
+        "Equal perimeters alone do not imply congruence"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Compare a 5 cm by 4 cm rectangle with a 10 cm by 2 cm rectangle. Find each area and decide whether one can be turned to cover the other exactly.",
+      "solution": "First area is 20 cm². Second area is 20 cm². A side of length 10 cm has no match in the first. No turn can make them coincide despite equal areas.",
+      "rubric": [
+        "First area is 20 cm²",
+        "Second area is 20 cm²",
+        "A side of length 10 cm has no match in the first",
+        "No turn can make them coincide despite equal areas"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Given △ABC ≅ △RPQ, AB = 5 cm, BC = 6 cm and the second triangle has perimeter 18 cm. Find all sides of the second triangle and check.",
+      "solution": "RP = 5 cm. PQ = 6 cm. QR = 18 − 11 = 7 cm. 5 + 6 + 7 = 18 cm.",
+      "rubric": [
+        "RP = 5 cm",
+        "PQ = 6 cm",
+        "QR = 18 − 11 = 7 cm",
+        "5 + 6 + 7 = 18 cm"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "What changes and what remains fixed in a mirror image of a scalene triangle?",
+      "solution": "Its orientation reverses. Its side lengths and angles remain fixed.",
+      "rubric": [
+        "Its orientation reverses",
+        "Its side lengths and angles remain fixed"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Two circles have diameters 8 cm and 80 mm. Find each radius in centimetres and decide congruence.",
+      "solution": "First radius is 4 cm. Second diameter is 8 cm so its radius is 4 cm. Equal radii guarantee congruence.",
+      "rubric": [
+        "First radius is 4 cm",
+        "Second diameter is 8 cm so its radius is 4 cm",
+        "Equal radii guarantee congruence"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Two right triangles have equal hypotenuses of 13 cm and one corresponding leg of 5 cm. Explain which congruence test works and what follows for the other legs.",
+      "solution": "Both have a right angle. Their hypotenuses match. One pair of legs also matches, so RHS applies. The remaining legs are equal.",
+      "rubric": [
+        "Both have a right angle",
+        "Their hypotenuses match",
+        "One pair of legs also matches, so RHS applies",
+        "The remaining legs are equal"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 2,
+    "edition": "October 2025 first edition",
+    "chapter": 1,
+    "title": "Geometric Twins",
+    "pages": "1–23",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp201.pdf"
+  }
+}

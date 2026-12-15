@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which number is irrational?",
+      "options": [
+        {
+          "id": "A",
+          "text": "√7"
+        },
+        {
+          "id": "B",
+          "text": "√9"
+        },
+        {
+          "id": "C",
+          "text": "0.25"
+        },
+        {
+          "id": "D",
+          "text": "−11"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Seven is not a perfect square. Its square root cannot be expressed as a ratio of integers."
+    },
+    {
+      "id": "2",
+      "question": "What is the positive square root of 0.81?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.405"
+        },
+        {
+          "id": "B",
+          "text": "0.09"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "0.9"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Multiplying 0.9 by itself gives 0.81."
+    },
+    {
+      "id": "3",
+      "question": "Which number lies between 3 and 4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "√8"
+        },
+        {
+          "id": "B",
+          "text": "√13"
+        },
+        {
+          "id": "C",
+          "text": "√17"
+        },
+        {
+          "id": "D",
+          "text": "√25"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Since 9 < 13 < 16, the positive roots lie in the same order."
+    },
+    {
+      "id": "4",
+      "question": "Which kind of decimal always represents a rational number?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An eventually recurring decimal"
+        },
+        {
+          "id": "B",
+          "text": "A decimal with infinitely many non-repeating, non-zero digits and no recurring tail"
+        },
+        {
+          "id": "C",
+          "text": "Every infinite decimal"
+        },
+        {
+          "id": "D",
+          "text": "The decimal expansion of the square root of any nonsquare positive integer"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "A recurring block can be eliminated by multiplying by a power of ten and subtracting to obtain a fraction."
+    },
+    {
+      "id": "5",
+      "question": "Which expression equals √72?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9√2"
+        },
+        {
+          "id": "B",
+          "text": "8√2"
+        },
+        {
+          "id": "C",
+          "text": "3√2"
+        },
+        {
+          "id": "D",
+          "text": "6√2"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Factor 72 as 36 × 2 and take the square root of 36."
+    },
+    {
+      "id": "6",
+      "question": "Which sum is rational?",
+      "options": [
+        {
+          "id": "A",
+          "text": "√5 − 2"
+        },
+        {
+          "id": "B",
+          "text": "2 + √5"
+        },
+        {
+          "id": "C",
+          "text": "√5 + √5"
+        },
+        {
+          "id": "D",
+          "text": "√5 + (−√5)"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The opposite terms cancel to zero, which is an integer."
+    },
+    {
+      "id": "7",
+      "question": "What is 0.272727… with 27 repeating, as a fraction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "27 over 90"
+        },
+        {
+          "id": "B",
+          "text": "27 over 100"
+        },
+        {
+          "id": "C",
+          "text": "3 over 11"
+        },
+        {
+          "id": "D",
+          "text": "2 over 7"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "If x is the decimal, then 100x − x = 27, giving x = 27 over 99."
+    },
+    {
+      "id": "8",
+      "question": "Which rational number lies strictly between √2 and √3?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.8"
+        },
+        {
+          "id": "B",
+          "text": "1.4"
+        },
+        {
+          "id": "C",
+          "text": "1.5"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "The square of 1.5 is 2.25, strictly between 2 and 3."
+    },
+    {
+      "id": "9",
+      "question": "Which example disproves the claim that two irrational factors always give an irrational product?",
+      "options": [
+        {
+          "id": "A",
+          "text": "√2 × √3"
+        },
+        {
+          "id": "B",
+          "text": "√3 × √3"
+        },
+        {
+          "id": "C",
+          "text": "√3 × 2"
+        },
+        {
+          "id": "D",
+          "text": "√4 × √9"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Both factors must be irrational. Two copies of √3 multiply to the integer 3."
+    },
+    {
+      "id": "10",
+      "question": "Why must 7 − √2 be irrational?",
+      "options": [
+        {
+          "id": "A",
+          "text": "If it were rational, subtracting it from 7 would make √2 rational."
+        },
+        {
+          "id": "B",
+          "text": "All differences are irrational."
+        },
+        {
+          "id": "C",
+          "text": "Seven is irrational."
+        },
+        {
+          "id": "D",
+          "text": "Every positive number below 7 is irrational."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Rational numbers are closed under subtraction. The proposed rational difference would contradict the irrationality of √2."
+    }
+  ]
+}

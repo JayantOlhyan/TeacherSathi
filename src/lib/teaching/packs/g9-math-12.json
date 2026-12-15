@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Use the midpoint theorem to prove a result about a quadrilateral and relate its sides to the original diagonals.",
+    "revision": [
+      "A convex quadrilateral has all interior angles below 180°.",
+      "A quadrilateral whose diagonals bisect one another is a parallelogram.",
+      "A triangle’s midpoint segment is parallel to the third side and half as long.",
+      "The centroid divides each median in a 2 to 1 ratio from the vertex."
+    ],
+    "misconception": "The midpoint segment is half the third side. The centroid rule divides a median into thirds. They describe different segments.",
+    "activity": "Draw an irregular convex quadrilateral and join consecutive side midpoints. Draw the original diagonals in a second colour and ask which triangle explains each new side.",
+    "example": "Why does joining consecutive side midpoints of convex ABCD produce a parallelogram?",
+    "steps": [
+      "In triangles ABC and ADC two opposite new sides are each parallel to AC.",
+      "The other two are parallel to BD by the same theorem.",
+      "Both opposite pairs are parallel, so the inner figure is a parallelogram."
+    ],
+    "exit": "If the diagonals of the original convex quadrilateral are 14 and 18 cm, find the inner perimeter.",
+    "answer": "The sides are 7 and 9 cm repeated twice. The perimeter is 32 cm."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "How many diagonals does a quadrilateral have? Name them for PQRS in order.",
+      "solution": "Two. PR and QS.",
+      "rubric": [
+        "Two",
+        "PR and QS"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "What distinguishes a concave simple quadrilateral by its angles?",
+      "solution": "One interior angle exceeds 180°. The figure therefore has a reflex corner.",
+      "rubric": [
+        "One interior angle exceeds 180°",
+        "The figure therefore has a reflex corner"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "A triangle has a side of 18 cm. Find the parallel midpoint segment.",
+      "solution": "It is half the third side. 9 cm.",
+      "rubric": [
+        "It is half the third side",
+        "9 cm"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "A triangle median is 15 cm. Find the longer centroid segment.",
+      "solution": "It is two thirds of the median. 10 cm.",
+      "rubric": [
+        "It is two thirds of the median",
+        "10 cm"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Two diagonals of a quadrilateral bisect each other. What does this establish and why?",
+      "solution": "It is a parallelogram. This is the converse diagonal-bisection test.",
+      "rubric": [
+        "It is a parallelogram",
+        "This is the converse diagonal-bisection test"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "A parallelogram has one angle 64°. Find its opposite and adjacent angles.",
+      "solution": "Opposite angle 64°. Each adjacent angle 116°.",
+      "rubric": [
+        "Opposite angle 64°",
+        "Each adjacent angle 116°"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Can opposite sides of a parallelogram be unequal? State the property.",
+      "solution": "No. Each opposite pair has equal lengths.",
+      "rubric": [
+        "No",
+        "Each opposite pair has equal lengths"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "In triangle ABC, M and N are midpoints of AB and AC. If MN is 7 cm, find BC and its direction relative to MN.",
+      "solution": "BC = 14 cm. BC is parallel to MN.",
+      "rubric": [
+        "BC = 14 cm",
+        "BC is parallel to MN"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "A centroid is 4 cm from the midpoint of the opposite side along a median. Find the full median.",
+      "solution": "That part is one third. Median is 12 cm.",
+      "rubric": [
+        "That part is one third",
+        "Median is 12 cm"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Why does a crossed bow-tie outline fail the simple quadrilateral definition?",
+      "solution": "Two nonadjacent sides intersect. The crossing belongs to two sides without being a vertex.",
+      "rubric": [
+        "Two nonadjacent sides intersect",
+        "The crossing belongs to two sides without being a vertex"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "One pair of opposite sides of a quadrilateral is equal and parallel. What follows? Give an example with coordinates.",
+      "solution": "The parallelogram criterion applies. The other pair is also parallel. For example (0,0), (5,0), (6,3), (1,3) in order.",
+      "rubric": [
+        "The parallelogram criterion applies",
+        "The other pair is also parallel",
+        "For example (0,0), (5,0), (6,3), (1,3) in order"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "In triangle ABC, D is the midpoint of AB. A line through D parallel to BC meets AC at E. If AC = 22 cm, find AE and EC.",
+      "solution": "The converse midpoint theorem makes E a midpoint. AE is 11 cm. EC is 11 cm.",
+      "rubric": [
+        "The converse midpoint theorem makes E a midpoint",
+        "AE is 11 cm",
+        "EC is 11 cm"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A triangle has sides 8, 10 and 14 cm. Find the perimeter of its midpoint triangle.",
+      "solution": "Each new side halves an original side. Lengths are 4, 5 and 7 cm. Perimeter is 16 cm.",
+      "rubric": [
+        "Each new side halves an original side",
+        "Lengths are 4, 5 and 7 cm",
+        "Perimeter is 16 cm"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A parallelogram diagonal is 4x + 2 cm. One half measures x + 5 cm. Find x and the full length.",
+      "solution": "4x + 2 = 2(x + 5). 2x = 8, so x = 4. The diagonal is 18 cm.",
+      "rubric": [
+        "4x + 2 = 2(x + 5)",
+        "2x = 8, so x = 4",
+        "The diagonal is 18 cm"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A convex quadrilateral has angles in order 70°, 110°, 70°, 110°. Classify it by a converse property.",
+      "solution": "Both opposite angle pairs are equal. The converse opposite-angle condition applies. It is a parallelogram.",
+      "rubric": [
+        "Both opposite angle pairs are equal",
+        "The converse opposite-angle condition applies",
+        "It is a parallelogram"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A triangle’s centroid G lies 14 cm from vertex A on median AM. Find GM and AM.",
+      "solution": "AG to GM is 2 to 1. GM = 7 cm. AM = 21 cm.",
+      "rubric": [
+        "AG to GM is 2 to 1",
+        "GM = 7 cm",
+        "AM = 21 cm"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A quadrilateral has side lengths 5, 8, 5 and 8 cm in order. Determine its type and perimeter.",
+      "solution": "Both opposite side pairs are equal. It must be a parallelogram. Perimeter is 26 cm.",
+      "rubric": [
+        "Both opposite side pairs are equal",
+        "It must be a parallelogram",
+        "Perimeter is 26 cm"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Explain why the four angles of a convex quadrilateral fit together around a point in a tiling construction.",
+      "solution": "A diagonal splits it into two triangles. Interior angles total 360°. The four corner angles together fill a full turn.",
+      "rubric": [
+        "A diagonal splits it into two triangles",
+        "Interior angles total 360°",
+        "The four corner angles together fill a full turn"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A convex quadrilateral has diagonals 12 and 20 cm. Give the side lengths and perimeter of its midpoint parallelogram.",
+      "solution": "One pair has length 6 cm. The other pair has length 10 cm. Perimeter is 32 cm.",
+      "rubric": [
+        "One pair has length 6 cm",
+        "The other pair has length 10 cm",
+        "Perimeter is 32 cm"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "In a triangle, a midpoint segment is 3x − 1 cm and the parallel side is 4x + 6 cm. Find x and both lengths.",
+      "solution": "2(3x − 1) = 4x + 6. 2x = 8 gives x = 4. The segment is 11 cm and the side is 22 cm.",
+      "rubric": [
+        "2(3x − 1) = 4x + 6",
+        "2x = 8 gives x = 4",
+        "The segment is 11 cm and the side is 22 cm"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Prove that a convex quadrilateral with both pairs of equal opposite sides is a parallelogram.",
+      "solution": "Draw diagonal AC of ABCD. Triangles ABC and CDA are congruent by SSS. Equal alternate interior angle pairs give AB parallel to CD and BC parallel to AD. Both pairs parallel establish a parallelogram.",
+      "rubric": [
+        "Draw diagonal AC of ABCD",
+        "Triangles ABC and CDA are congruent by SSS",
+        "Equal alternate interior angle pairs give AB parallel to CD and BC parallel to AD",
+        "Both pairs parallel establish a parallelogram"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Show that the midpoints of a rectangle’s sides form a rhombus.",
+      "solution": "Each side of the midpoint figure is half a diagonal of the rectangle. The rectangle has equal diagonals. The four midpoint lengths are equal. Thus the midpoint quadrilateral is a rhombus.",
+      "rubric": [
+        "Each side of the midpoint figure is half a diagonal of the rectangle",
+        "The rectangle has equal diagonals",
+        "The four midpoint lengths are equal",
+        "Thus the midpoint quadrilateral is a rhombus"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Show that the midpoints of a rhombus form a rectangle.",
+      "solution": "Each midpoint side is parallel to an original diagonal. Opposite midpoint sides are parallel. Rhombus diagonals are perpendicular, so adjacent midpoint sides meet at 90°. The midpoint figure is a rectangle.",
+      "rubric": [
+        "Each midpoint side is parallel to an original diagonal",
+        "Opposite midpoint sides are parallel",
+        "Rhombus diagonals are perpendicular, so adjacent midpoint sides meet at 90°",
+        "The midpoint figure is a rectangle"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Find the shape and perimeter obtained by joining the midpoints of a square of side 8 cm.",
+      "solution": "The original diagonals are equal and perpendicular. Midpoint sides are equal and adjacent sides perpendicular, forming a square. Each has length 8√2 ÷ 2 = 4√2 cm. Perimeter is 16√2 cm.",
+      "rubric": [
+        "The original diagonals are equal and perpendicular",
+        "Midpoint sides are equal and adjacent sides perpendicular, forming a square",
+        "Each has length 8√2 ÷ 2 = 4√2 cm",
+        "Perimeter is 16√2 cm"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Use the centroid property to compare three medians of lengths 12, 15 and 18 cm. List vertex-to-centroid lengths and remaining parts.",
+      "solution": "The longer part is two thirds of each median. The lengths from vertices are 8, 10 and 12 cm. The shorter parts are 4, 5 and 6 cm. Each corresponding pair has ratio 2 to 1.",
+      "rubric": [
+        "The longer part is two thirds of each median",
+        "The lengths from vertices are 8, 10 and 12 cm",
+        "The shorter parts are 4, 5 and 6 cm",
+        "Each corresponding pair has ratio 2 to 1"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A quadrilateral’s diagonals intersect at O with AO = OC = 5 cm and BO = OD = 8 cm. Classify it and decide whether it can be a rectangle.",
+      "solution": "Each diagonal is bisected. Thus the quadrilateral is a parallelogram. The diagonal lengths are 10 cm and 16 cm. They are unequal, excluding a rectangle.",
+      "rubric": [
+        "Each diagonal is bisected",
+        "Thus the quadrilateral is a parallelogram",
+        "The diagonal lengths are 10 cm and 16 cm",
+        "They are unequal, excluding a rectangle"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Prove that the segment joining the midpoints of the two nonparallel sides of a trapezium is parallel to its bases and has half their sum. Use a diagonal.",
+      "solution": "For AB parallel to CD let M, N be midpoints of AD, BC and P midpoint of AC. In ADC, MP is parallel to CD with length CD/2. In ABC, PN is parallel to AB with length AB/2. The segments lie on one line through P and MN = (AB + CD)/2.",
+      "rubric": [
+        "For AB parallel to CD let M, N be midpoints of AD, BC and P midpoint of AC",
+        "In ADC, MP is parallel to CD with length CD/2",
+        "In ABC, PN is parallel to AB with length AB/2",
+        "The segments lie on one line through P and MN = (AB + CD)/2"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A quadrilateral has one pair of equal opposite sides and another pair of parallel opposite sides. Does it have to be a parallelogram? Justify.",
+      "solution": "The equal pair may be different from the parallel pair. Take an isosceles trapezium with unequal bases. Its two legs are equal and its bases parallel. The unequal opposite bases rule out a parallelogram.",
+      "rubric": [
+        "The equal pair may be different from the parallel pair",
+        "Take an isosceles trapezium with unequal bases",
+        "Its two legs are equal and its bases parallel",
+        "The unequal opposite bases rule out a parallelogram"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Show that joining the midpoints of a triangle’s sides makes four congruent triangles. Compare their areas.",
+      "solution": "Each midpoint segment is half the parallel side. All four triangles have side lengths half the original three. SSS gives congruence. Each occupies one quarter of the original area.",
+      "rubric": [
+        "Each midpoint segment is half the parallel side",
+        "All four triangles have side lengths half the original three",
+        "SSS gives congruence",
+        "Each occupies one quarter of the original area"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "For a convex quadrilateral with diagonal lengths p and q, derive the perimeter of its midpoint figure. Does the answer depend on the angle between the diagonals?",
+      "solution": "Two midpoint sides have length p/2. The other two have length q/2. The perimeter is p + q. The angle is absent, so the perimeter depends only on those lengths.",
+      "rubric": [
+        "Two midpoint sides have length p/2",
+        "The other two have length q/2",
+        "The perimeter is p + q",
+        "The angle is absent, so the perimeter depends only on those lengths"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Manjari, Grade 9",
+    "part": 2,
+    "edition": "August 2026 first edition",
+    "chapter": 12,
+    "title": "Quadrilaterals",
+    "pages": "51–84",
+    "url": "https://ncert.nic.in/textbook/pdf/iemh204.pdf"
+  }
+}

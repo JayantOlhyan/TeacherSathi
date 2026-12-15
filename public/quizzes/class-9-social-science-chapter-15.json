@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What does an entrepreneur do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Organises resources to address an opportunity"
+        },
+        {
+          "id": "B",
+          "text": "Only buys goods for personal use"
+        },
+        {
+          "id": "C",
+          "text": "Guarantees a profit before selling"
+        },
+        {
+          "id": "D",
+          "text": "Eliminates every uncertainty"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Entrepreneurship combines initiative, resources and risk."
+    },
+    {
+      "id": "2",
+      "question": "What is market research intended to discover?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The colour of the office walls alone"
+        },
+        {
+          "id": "B",
+          "text": "The founder’s birthday only"
+        },
+        {
+          "id": "C",
+          "text": "Customer needs and preferences"
+        },
+        {
+          "id": "D",
+          "text": "The number of pages in a diary"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Research helps identify people who might use the product and why."
+    },
+    {
+      "id": "3",
+      "question": "Which business function focuses on recruiting and developing staff?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Packaging"
+        },
+        {
+          "id": "B",
+          "text": "Human resources"
+        },
+        {
+          "id": "C",
+          "text": "Bookkeeping"
+        },
+        {
+          "id": "D",
+          "text": "Distribution"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Human resources deals with people and their skills."
+    },
+    {
+      "id": "4",
+      "question": "Why prepare a business plan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To guarantee success"
+        },
+        {
+          "id": "B",
+          "text": "To remove the need for customers"
+        },
+        {
+          "id": "C",
+          "text": "To connect goals, resources, customers and costs"
+        },
+        {
+          "id": "D",
+          "text": "To avoid estimating costs"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "A plan organises the decisions needed to test whether an idea is workable."
+    },
+    {
+      "id": "5",
+      "question": "A stall sells 20 notebooks for ₹30 each. What is the revenue?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹900"
+        },
+        {
+          "id": "B",
+          "text": "₹50"
+        },
+        {
+          "id": "C",
+          "text": "₹300"
+        },
+        {
+          "id": "D",
+          "text": "₹600"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Sales revenue equals 20 × ₹30 before expenses."
+    },
+    {
+      "id": "6",
+      "question": "Revenue is ₹900 and total costs are ₹650. Find the profit.",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹250"
+        },
+        {
+          "id": "B",
+          "text": "₹1,550"
+        },
+        {
+          "id": "C",
+          "text": "₹650"
+        },
+        {
+          "id": "D",
+          "text": "₹350"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Profit equals revenue minus total costs."
+    },
+    {
+      "id": "7",
+      "question": "Which task belongs mainly to operations?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Choosing a personal hobby"
+        },
+        {
+          "id": "B",
+          "text": "Selecting a logo only"
+        },
+        {
+          "id": "C",
+          "text": "Calculating a household budget"
+        },
+        {
+          "id": "D",
+          "text": "Scheduling production and supplies"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Operations coordinates how goods or services are produced and delivered."
+    },
+    {
+      "id": "8",
+      "question": "Why test an early sample with customers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To avoid listening to buyers"
+        },
+        {
+          "id": "B",
+          "text": "To discover problems before large-scale production"
+        },
+        {
+          "id": "C",
+          "text": "To guarantee every future sale"
+        },
+        {
+          "id": "D",
+          "text": "To remove quality checks"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Feedback can expose faults while design changes are still manageable."
+    },
+    {
+      "id": "9",
+      "question": "A school stall has fixed costs of ₹120. Each item costs ₹8 to make and sells for ₹14. How many must sell to cover all costs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Each sale contributes ₹6 toward fixed costs. ₹120 divided by ₹6 gives 20."
+    },
+    {
+      "id": "10",
+      "question": "A notebook venture earns a surplus but creates much paper waste. Which change best addresses both concerns?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stop recording production costs."
+        },
+        {
+          "id": "B",
+          "text": "Ignore waste because sales are positive."
+        },
+        {
+          "id": "C",
+          "text": "Hide discarded paper from records."
+        },
+        {
+          "id": "D",
+          "text": "Test efficient cutting and compare cost and waste per notebook."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Measuring material use alongside cost tests both environmental and financial effects."
+    }
+  ]
+}

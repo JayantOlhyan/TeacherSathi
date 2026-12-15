@@ -11,7 +11,7 @@ export function PrintButton() {
   </button>
 }
 
-export function Board({ slides, title }: { slides: { heading: string; lines: string[] }[]; title: string }) {
+export function Board({ slides, title, language }: { language: string; slides: { heading: string; lines: string[] }[]; title: string }) {
   const hi = useLocale() === "hi"
   const [index, setIndex] = useState(0)
   const [full, setFull] = useState(false)
@@ -75,7 +75,7 @@ export function Board({ slides, title }: { slides: { heading: string; lines: str
           <span className="tabular-nums text-[#E8F3EA]">{index + 1} / {slides.length}</span>
           <span>{slide.heading}</span>
         </h2>
-        {slide.lines.map((line, i) => <p key={i} lang="en" className={"whitespace-pre-line font-medium leading-snug [overflow-wrap:anywhere] " + (isLarge ? "text-[clamp(1.625rem,3.35vw,4rem)]" : "text-[clamp(1.5rem,2.6vw,2.5rem)]")}>{line}</p>)}
+        {slide.lines.map((line, i) => <p key={i} lang={language} className={"whitespace-pre-line font-medium leading-snug [overflow-wrap:anywhere] " + (isLarge ? "text-[clamp(1.625rem,3.35vw,4rem)]" : "text-[clamp(1.5rem,2.6vw,2.5rem)]")}>{line}</p>)}
       </div>
     </div>
     <div className="flex items-center justify-between gap-2 border-t border-white/20 px-4 py-4 sm:px-9">

@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "The Amazing World of Solutes, Solvents, and Solutions",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu109.pdf",
+    "pages": "134–151"
+  },
+  "lesson": {
+    "objective": "Interpret saturation data and use density to predict floating or sinking.",
+    "revision": [
+      "A solute dissolves in a solvent to give a homogeneous solution.",
+      "At a fixed temperature a saturated solution holds the maximum dissolved solute for that solvent amount.",
+      "Many solids become more soluble as water warms, while many gases become less soluble.",
+      "Density equals mass divided by volume. An object’s average density helps predict floating."
+    ],
+    "misconception": "Stirring can speed dissolution without changing the maximum amount that dissolves under fixed conditions.",
+    "activity": "Give groups a table for an imaginary solid with solubilities of 20 and 32 g per 100 g water at two temperatures. Calculate which samples leave solid behind.",
+    "example": "A solid has solubility 20 g per 100 g water. What happens when 15 g is added to 50 g water at that temperature?",
+    "steps": [
+      "Half as much water dissolves up to 10 g.",
+      "The added amount exceeds this by 5 g.",
+      "At equilibrium 5 g remains undissolved."
+    ],
+    "exit": "A 24 g block occupies 30 cm³. Would it float in water of density 1 g/cm³?",
+    "answer": "Its density is 0.8 g/cm³, so it floats if it does not absorb water or dissolve."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Identify the solute and solvent in sugar water.",
+      "solution": "Sugar is the solute. Water is the solvent.",
+      "rubric": [
+        "Sugar is the solute.",
+        "Water is the solvent."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "What is a saturated solution?",
+      "solution": "It contains the maximum dissolved solute for a given solvent amount. Temperature must be specified.",
+      "rubric": [
+        "It contains the maximum dissolved solute for a given solvent amount.",
+        "Temperature must be specified."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Why can more salt dissolve in an unsaturated solution?",
+      "solution": "It holds less than the maximum. Some dissolving capacity remains.",
+      "rubric": [
+        "It holds less than the maximum.",
+        "Some dissolving capacity remains."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Give the formula and one unit for density.",
+      "solution": "Density is mass divided by volume. One unit is g/cm³.",
+      "rubric": [
+        "Density is mass divided by volume.",
+        "One unit is g/cm³."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Find the density of 50 g in 25 cm³.",
+      "solution": "Divide 50 by 25. Density is 2 g/cm³.",
+      "rubric": [
+        "Divide 50 by 25.",
+        "Density is 2 g/cm³."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "How does warming generally affect oxygen solubility in water?",
+      "solution": "Solubility generally decreases. Warm water can hold less dissolved oxygen under comparable conditions.",
+      "rubric": [
+        "Solubility generally decreases.",
+        "Warm water can hold less dissolved oxygen under comparable conditions."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Name instruments for measuring mass and liquid volume.",
+      "solution": "A balance measures mass. A measuring cylinder measures volume.",
+      "rubric": [
+        "A balance measures mass.",
+        "A measuring cylinder measures volume."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Why does a cork usually float on water?",
+      "solution": "Its average density is low. It is less dense than water.",
+      "rubric": [
+        "Its average density is low.",
+        "It is less dense than water."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "How can an unsaturated solution be made more concentrated without adding solute?",
+      "solution": "Remove some solvent by evaporation. The solute proportion rises.",
+      "rubric": [
+        "Remove some solvent by evaporation.",
+        "The solute proportion rises."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Give two examples of gases dissolved in liquids.",
+      "solution": "Oxygen dissolves in pond water. Carbon dioxide dissolves in fizzy drinks.",
+      "rubric": [
+        "Oxygen dissolves in pond water.",
+        "Carbon dioxide dissolves in fizzy drinks."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A solution contains 8 g salt and 92 g water. Find total mass and salt fraction.",
+      "solution": "Total mass is 100 g. Salt contributes 8 g. The salt fraction by mass is 8 percent.",
+      "rubric": [
+        "Total mass is 100 g.",
+        "Salt contributes 8 g.",
+        "The salt fraction by mass is 8 percent."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Why can two clear solutions contain different solute amounts?",
+      "solution": "Both may be homogeneous. Dissolved particles are too small to see. Equal clarity does not establish equal concentration.",
+      "rubric": [
+        "Both may be homogeneous.",
+        "Dissolved particles are too small to see.",
+        "Equal clarity does not establish equal concentration."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A 60 g object displaces 20 mL when fully immersed. Find its density.",
+      "solution": "Its volume is 20 cm³. Divide 60 by 20. Density is 3 g/cm³.",
+      "rubric": [
+        "Its volume is 20 cm³.",
+        "Divide 60 by 20.",
+        "Density is 3 g/cm³."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Describe a fair comparison of dissolving speed with stirring.",
+      "solution": "Use identical solute portions. Keep solvent quantity and temperature fixed. Stir one and compare dissolving times.",
+      "rubric": [
+        "Use identical solute portions.",
+        "Keep solvent quantity and temperature fixed.",
+        "Stir one and compare dissolving times."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Why may crystals appear when a warm saturated solution cools?",
+      "solution": "Solubility of many solids falls on cooling. The original dissolved amount may exceed the new limit. Excess solute can crystallise.",
+      "rubric": [
+        "Solubility of many solids falls on cooling.",
+        "The original dissolved amount may exceed the new limit.",
+        "Excess solute can crystallise."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A sample occupies 40 cm³ at density 1.5 g/cm³. Find mass.",
+      "solution": "Mass equals density times volume. Multiply 1.5 by 40. Mass is 60 g.",
+      "rubric": [
+        "Mass equals density times volume.",
+        "Multiply 1.5 by 40.",
+        "Mass is 60 g."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Why does a sealed drink often release bubbles when opened?",
+      "solution": "Pressure above the liquid falls. Less carbon dioxide remains soluble. Excess gas forms bubbles.",
+      "rubric": [
+        "Pressure above the liquid falls.",
+        "Less carbon dioxide remains soluble.",
+        "Excess gas forms bubbles."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Explain why an egg may float better in concentrated salt water.",
+      "solution": "Dissolved salt increases water density. The same displaced volume gives more buoyancy. The egg can float if solution density exceeds its average density.",
+      "rubric": [
+        "Dissolved salt increases water density.",
+        "The same displaced volume gives more buoyancy.",
+        "The egg can float if solution density exceeds its average density."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A solid dissolves up to 30 g per 100 g water. How much can 250 g water dissolve at the same temperature?",
+      "solution": "250 g is 2.5 times 100 g. Multiply 30 by 2.5. The limit is 75 g.",
+      "rubric": [
+        "250 g is 2.5 times 100 g.",
+        "Multiply 30 by 2.5.",
+        "The limit is 75 g."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Compare a concentrated solution with a saturated one.",
+      "solution": "Concentrated means relatively much solute. Saturated means the solubility limit has been reached. A concentrated solution can still accept more solute.",
+      "rubric": [
+        "Concentrated means relatively much solute.",
+        "Saturated means the solubility limit has been reached.",
+        "A concentrated solution can still accept more solute."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A solid dissolves up to 40 g per 100 g water when warm and 25 g when cool. Cool a saturated sample containing 200 g water. Find crystal mass assuming equilibrium and no evaporation.",
+      "solution": "Warm solution contains 80 g solute. Cool water holds 50 g. The difference is 30 g. That amount crystallises.",
+      "rubric": [
+        "Warm solution contains 80 g solute.",
+        "Cool water holds 50 g.",
+        "The difference is 30 g.",
+        "That amount crystallises."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "An object raises a water level from 40 to 65 mL on full immersion. Its mass is 20 g. Predict floating when released.",
+      "solution": "Volume is 25 mL. This equals 25 cm³. Density is 0.8 g/cm³. It floats in ordinary water if unchanged.",
+      "rubric": [
+        "Volume is 25 mL.",
+        "This equals 25 cm³.",
+        "Density is 0.8 g/cm³.",
+        "It floats in ordinary water if unchanged."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A and B each have mass 90 g. Their volumes are 30 and 100 cm³. Compare their behaviour in water.",
+      "solution": "A has density 3 g/cm³. B has density 0.9 g/cm³. A sinks. B floats under ordinary conditions.",
+      "rubric": [
+        "A has density 3 g/cm³.",
+        "B has density 0.9 g/cm³.",
+        "A sinks.",
+        "B floats under ordinary conditions."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "How could a class measure the density of a liquid?",
+      "solution": "Weigh an empty dry container. Add a measured liquid volume. Subtract container mass from filled mass. Divide liquid mass by volume.",
+      "rubric": [
+        "Weigh an empty dry container.",
+        "Add a measured liquid volume.",
+        "Subtract container mass from filled mass.",
+        "Divide liquid mass by volume."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A pupil concludes a quickly dissolving solid must be more soluble. Critique and improve.",
+      "solution": "Speed describes time taken. Solubility describes the equilibrium limit. Fix solvent mass and temperature. Compare the maximum mass dissolved for each solid.",
+      "rubric": [
+        "Speed describes time taken.",
+        "Solubility describes the equilibrium limit.",
+        "Fix solvent mass and temperature.",
+        "Compare the maximum mass dissolved for each solid."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Two solutions contain 10 g and 12 g salt in 90 g and 138 g water respectively. Which has more salt by mass fraction?",
+      "solution": "The first solution totals 100 g. The second totals 150 g. Their salt percentages are 10 and 8. The first has the greater salt fraction.",
+      "rubric": [
+        "The first solution totals 100 g.",
+        "The second totals 150 g.",
+        "Their salt percentages are 10 and 8.",
+        "The first has the greater salt fraction."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Why can warming a pond affect aquatic life even when water volume hardly changes?",
+      "solution": "Fish need dissolved oxygen. Oxygen solubility usually falls with warming. Available oxygen may decrease. This can stress aquatic organisms.",
+      "rubric": [
+        "Fish need dissolved oxygen.",
+        "Oxygen solubility usually falls with warming.",
+        "Available oxygen may decrease.",
+        "This can stress aquatic organisms."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A saturated solution contains 18 g solute in 60 g water. Calculate solubility per 100 g and capacity of another 30 g water at the same temperature.",
+      "solution": "Divide 18 by 60 to get 0.3. This gives 30 g per 100 g water. Another 30 g water holds 30 × 0.3 g. The extra capacity is 9 g.",
+      "rubric": [
+        "Divide 18 by 60 to get 0.3.",
+        "This gives 30 g per 100 g water.",
+        "Another 30 g water holds 30 × 0.3 g.",
+        "The extra capacity is 9 g."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "How would you distinguish undissolved solid from dissolved solute in a sample at equilibrium?",
+      "solution": "Look for settled solid. Filter at the same temperature. Retained material was undissolved. Dissolved solute passes into the filtrate.",
+      "rubric": [
+        "Look for settled solid.",
+        "Filter at the same temperature.",
+        "Retained material was undissolved.",
+        "Dissolved solute passes into the filtrate."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A sealed hollow object floats, but its solid material is denser than water. Explain.",
+      "solution": "The object contains air. Its outer volume includes the hollow space. Average density can be below that of water. Buoyancy can balance its weight before full immersion.",
+      "rubric": [
+        "The object contains air.",
+        "Its outer volume includes the hollow space.",
+        "Average density can be below that of water.",
+        "Buoyancy can balance its weight before full immersion."
+      ]
+    }
+  ]
+}

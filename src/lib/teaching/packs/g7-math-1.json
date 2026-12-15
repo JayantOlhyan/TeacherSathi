@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Read a number in Indian and international notation and estimate a total.",
+    "revision": [
+      "Group three digits from the right, then pairs in Indian notation.",
+      "A lakh is 100,000. A million is ten lakh.",
+      "A crore is ten million. A billion is one hundred crore.",
+      "For a nearest-unit estimate, compare distances to the two neighbouring multiples."
+    ],
+    "misconception": "Moving commas changes the reading convention. It leaves every digit in its original place.",
+    "activity": "Write 42700000 on digit cards. Keep the cards fixed while two teams place commas differently. Have each team read the number and estimate it in whole crores.",
+    "example": "How many lakh and how many million are in 3,20,00,000?",
+    "steps": [
+      "Read three crore and twenty lakh.",
+      "Each crore has 100 lakh, giving 320 lakh.",
+      "Group in tens of lakh to obtain 32 million."
+    ],
+    "exit": "Which is greater, 48 lakh or 5 million, and by how much?",
+    "answer": "5 million equals 50 lakh, so it is greater by 2 lakh."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Write 20400308 using Indian and international commas.",
+      "solution": "Indian grouping gives 2,04,00,308. International grouping gives 20,400,308.",
+      "rubric": [
+        "Indian grouping gives 2,04,00,308",
+        "International grouping gives 20,400,308"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Express 2 billion in millions and crores.",
+      "solution": "2000 million. 200 crore.",
+      "rubric": [
+        "2000 million",
+        "200 crore"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Find the place and value of 4 in 2,04,00,308.",
+      "solution": "It occupies the lakh place. Its value is 4,00,000.",
+      "rubric": [
+        "It occupies the lakh place",
+        "Its value is 4,00,000"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A town reports 2 million residents and a nearby town 4 lakh. Find the joint population in lakh and in digits.",
+      "solution": "2 million is 20 lakh. Together they have 24 lakh. That is 24,00,000 residents.",
+      "rubric": [
+        "2 million is 20 lakh",
+        "Together they have 24 lakh",
+        "That is 24,00,000 residents"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Round 2,04,00,308 to the nearest million. Explain using its neighbours.",
+      "solution": "The lower million is 20 million. The upper is 21 million. The remainder is 400,308, so choose 20 million.",
+      "rubric": [
+        "The lower million is 20 million",
+        "The upper is 21 million",
+        "The remainder is 400,308, so choose 20 million"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A pupil reads 2 crore 4 lakh as 2.4 crore. Correct the decimal and explain.",
+      "solution": "A crore has 100 lakh. 4 lakh is 0.04 crore. The total is 2.04 crore.",
+      "rubric": [
+        "A crore has 100 lakh",
+        "4 lakh is 0.04 crore",
+        "The total is 2.04 crore"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A press prints 4 lakh pages per day for 20 days. How many pages in lakh and crore? How far short of 5 crore is this in lakh?",
+      "solution": "Multiply 4 by 20. Output is 80 lakh. That is 0.8 crore. The shortfall is 420 lakh.",
+      "rubric": [
+        "Multiply 4 by 20",
+        "Output is 80 lakh",
+        "That is 0.8 crore",
+        "The shortfall is 420 lakh"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A library needs 2 million labels. It has 4 lakh. How many more packs of 5,000 are needed? Check the total.",
+      "solution": "Target is 20 lakh. The gap is 16 lakh. It takes 320 packs. 320 × 5,000 + 400,000 = 2,000,000.",
+      "rubric": [
+        "Target is 20 lakh",
+        "The gap is 16 lakh",
+        "It takes 320 packs",
+        "320 × 5,000 + 400,000 = 2,000,000"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Round 3,74,800 and 4,34,100 separately to the nearest lakh. Estimate their sum and report the direction and size of the error.",
+      "solution": "First rounds to 4 lakh. Second rounds to 4 lakh. Estimate is 8 lakh, exact sum is 8,08,900. The estimate is 8,900 too low.",
+      "rubric": [
+        "First rounds to 4 lakh",
+        "Second rounds to 4 lakh",
+        "Estimate is 8 lakh, exact sum is 8,08,900",
+        "The estimate is 8,900 too low"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Write 30500308 using Indian and international commas.",
+      "solution": "Indian grouping gives 3,05,00,308. International grouping gives 30,500,308.",
+      "rubric": [
+        "Indian grouping gives 3,05,00,308",
+        "International grouping gives 30,500,308"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Express 3 billion in millions and crores.",
+      "solution": "3000 million. 300 crore.",
+      "rubric": [
+        "3000 million",
+        "300 crore"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Find the place and value of 5 in 3,05,00,308.",
+      "solution": "It occupies the lakh place. Its value is 5,00,000.",
+      "rubric": [
+        "It occupies the lakh place",
+        "Its value is 5,00,000"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A town reports 3 million residents and a nearby town 5 lakh. Find the joint population in lakh and in digits.",
+      "solution": "3 million is 30 lakh. Together they have 35 lakh. That is 35,00,000 residents.",
+      "rubric": [
+        "3 million is 30 lakh",
+        "Together they have 35 lakh",
+        "That is 35,00,000 residents"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Round 3,05,00,308 to the nearest million. Explain using its neighbours.",
+      "solution": "The lower million is 30 million. The upper is 31 million. The remainder is 500,308, so choose 31 million.",
+      "rubric": [
+        "The lower million is 30 million",
+        "The upper is 31 million",
+        "The remainder is 500,308, so choose 31 million"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A pupil reads 3 crore 5 lakh as 3.5 crore. Correct the decimal and explain.",
+      "solution": "A crore has 100 lakh. 5 lakh is 0.05 crore. The total is 3.05 crore.",
+      "rubric": [
+        "A crore has 100 lakh",
+        "5 lakh is 0.05 crore",
+        "The total is 3.05 crore"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A press prints 5 lakh pages per day for 30 days. How many pages in lakh and crore? How far short of 5 crore is this in lakh?",
+      "solution": "Multiply 5 by 30. Output is 150 lakh. That is 1.5 crore. The shortfall is 350 lakh.",
+      "rubric": [
+        "Multiply 5 by 30",
+        "Output is 150 lakh",
+        "That is 1.5 crore",
+        "The shortfall is 350 lakh"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A library needs 3 million labels. It has 5 lakh. How many more packs of 5,000 are needed? Check the total.",
+      "solution": "Target is 30 lakh. The gap is 25 lakh. It takes 500 packs. 500 × 5,000 + 500,000 = 3,000,000.",
+      "rubric": [
+        "Target is 30 lakh",
+        "The gap is 25 lakh",
+        "It takes 500 packs",
+        "500 × 5,000 + 500,000 = 3,000,000"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Round 4,74,800 and 5,34,100 separately to the nearest lakh. Estimate their sum and report the direction and size of the error.",
+      "solution": "First rounds to 5 lakh. Second rounds to 5 lakh. Estimate is 10 lakh, exact sum is 10,08,900. The estimate is 8,900 too low.",
+      "rubric": [
+        "First rounds to 5 lakh",
+        "Second rounds to 5 lakh",
+        "Estimate is 10 lakh, exact sum is 10,08,900",
+        "The estimate is 8,900 too low"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Write 40600308 using Indian and international commas.",
+      "solution": "Indian grouping gives 4,06,00,308. International grouping gives 40,600,308.",
+      "rubric": [
+        "Indian grouping gives 4,06,00,308",
+        "International grouping gives 40,600,308"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Express 4 billion in millions and crores.",
+      "solution": "4000 million. 400 crore.",
+      "rubric": [
+        "4000 million",
+        "400 crore"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Find the place and value of 6 in 4,06,00,308.",
+      "solution": "It occupies the lakh place. Its value is 6,00,000.",
+      "rubric": [
+        "It occupies the lakh place",
+        "Its value is 6,00,000"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A town reports 4 million residents and a nearby town 6 lakh. Find the joint population in lakh and in digits.",
+      "solution": "4 million is 40 lakh. Together they have 46 lakh. That is 46,00,000 residents.",
+      "rubric": [
+        "4 million is 40 lakh",
+        "Together they have 46 lakh",
+        "That is 46,00,000 residents"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Round 4,06,00,308 to the nearest million. Explain using its neighbours.",
+      "solution": "The lower million is 40 million. The upper is 41 million. The remainder is 600,308, so choose 41 million.",
+      "rubric": [
+        "The lower million is 40 million",
+        "The upper is 41 million",
+        "The remainder is 600,308, so choose 41 million"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A pupil reads 4 crore 6 lakh as 4.6 crore. Correct the decimal and explain.",
+      "solution": "A crore has 100 lakh. 6 lakh is 0.06 crore. The total is 4.06 crore.",
+      "rubric": [
+        "A crore has 100 lakh",
+        "6 lakh is 0.06 crore",
+        "The total is 4.06 crore"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A press prints 6 lakh pages per day for 40 days. How many pages in lakh and crore? How far short of 5 crore is this in lakh?",
+      "solution": "Multiply 6 by 40. Output is 240 lakh. That is 2.4 crore. The shortfall is 260 lakh.",
+      "rubric": [
+        "Multiply 6 by 40",
+        "Output is 240 lakh",
+        "That is 2.4 crore",
+        "The shortfall is 260 lakh"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A library needs 4 million labels. It has 6 lakh. How many more packs of 5,000 are needed? Check the total.",
+      "solution": "Target is 40 lakh. The gap is 34 lakh. It takes 680 packs. 680 × 5,000 + 600,000 = 4,000,000.",
+      "rubric": [
+        "Target is 40 lakh",
+        "The gap is 34 lakh",
+        "It takes 680 packs",
+        "680 × 5,000 + 600,000 = 4,000,000"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Round 5,74,800 and 6,34,100 separately to the nearest lakh. Estimate their sum and report the direction and size of the error.",
+      "solution": "First rounds to 6 lakh. Second rounds to 6 lakh. Estimate is 12 lakh, exact sum is 12,08,900. The estimate is 8,900 too low.",
+      "rubric": [
+        "First rounds to 6 lakh",
+        "Second rounds to 6 lakh",
+        "Estimate is 12 lakh, exact sum is 12,08,900",
+        "The estimate is 8,900 too low"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "How many tens of thousands make one lakh? Show the division.",
+      "solution": "1,00,000 ÷ 10,000. 10 groups.",
+      "rubric": [
+        "1,00,000 ÷ 10,000",
+        "10 groups"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Write the successor of 9,99,99,999 in Indian notation, crore and million.",
+      "solution": "10,00,00,000. 10 crore. 100 million.",
+      "rubric": [
+        "10,00,00,000",
+        "10 crore",
+        "100 million"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A counter rises by 25,000 daily from 8,30,000. When will it first reach at least a million? Show the totals just before and after crossing.",
+      "solution": "The gap is 1,70,000. Six increases add 1,50,000, making 9,80,000. Seven increases give 10,05,000. It first crosses on day 7.",
+      "rubric": [
+        "The gap is 1,70,000",
+        "Six increases add 1,50,000, making 9,80,000",
+        "Seven increases give 10,05,000",
+        "It first crosses on day 7"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 1,
+    "edition": "January 2026 reprint",
+    "chapter": 1,
+    "title": "Large Numbers Around Us",
+    "pages": "1–23",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp101.pdf"
+  }
+}

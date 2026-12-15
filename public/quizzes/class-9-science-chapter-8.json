@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which particle carries negative charge?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Electron"
+        },
+        {
+          "id": "B",
+          "text": "Proton"
+        },
+        {
+          "id": "C",
+          "text": "Neutron"
+        },
+        {
+          "id": "D",
+          "text": "Alpha particle"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "An electron carries one negative elementary charge."
+    },
+    {
+      "id": "2",
+      "question": "What determines the atomic number?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neutron count"
+        },
+        {
+          "id": "B",
+          "text": "Proton count"
+        },
+        {
+          "id": "C",
+          "text": "Mass number"
+        },
+        {
+          "id": "D",
+          "text": "Shell count"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "The number of protons identifies an element."
+    },
+    {
+      "id": "3",
+      "question": "Which particles contribute to the mass number?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Protons and neutrons"
+        },
+        {
+          "id": "B",
+          "text": "Protons and electrons"
+        },
+        {
+          "id": "C",
+          "text": "Electrons and neutrons"
+        },
+        {
+          "id": "D",
+          "text": "Electrons alone"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Mass number counts nucleons in the nucleus."
+    },
+    {
+      "id": "4",
+      "question": "A neutral atom has 13 protons. How many electrons does it have?",
+      "options": [
+        {
+          "id": "A",
+          "text": "26"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Equal numbers of positive and negative charges produce neutrality."
+    },
+    {
+      "id": "5",
+      "question": "An atom has mass number 23 and atomic number 11. Find its neutrons.",
+      "options": [
+        {
+          "id": "A",
+          "text": "23"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "34"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Subtract the proton number from the mass number."
+    },
+    {
+      "id": "6",
+      "question": "Which pair represents isotopes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Carbon-12 and carbon-14"
+        },
+        {
+          "id": "B",
+          "text": "Carbon-14 and nitrogen-14"
+        },
+        {
+          "id": "C",
+          "text": "Oxygen-16 and nitrogen-15"
+        },
+        {
+          "id": "D",
+          "text": "Helium-4 and hydrogen-2"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Isotopes share proton number but have different neutron counts."
+    },
+    {
+      "id": "7",
+      "question": "Which observation suggested that most atomic volume is empty space?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every particle stopped."
+        },
+        {
+          "id": "B",
+          "text": "All particles bounced straight back."
+        },
+        {
+          "id": "C",
+          "text": "The foil turned blue."
+        },
+        {
+          "id": "D",
+          "text": "Most alpha particles crossed thin gold foil with little deflection."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Most particles encountered no concentrated positive charge along their path."
+    },
+    {
+      "id": "8",
+      "question": "What did rare large deflections in Rutherford’s experiment suggest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No charge in matter"
+        },
+        {
+          "id": "B",
+          "text": "A uniform cloud of positive charge only"
+        },
+        {
+          "id": "C",
+          "text": "A small concentrated positive nucleus"
+        },
+        {
+          "id": "D",
+          "text": "Electrons heavier than nuclei"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "A strong repulsion in a small region accounts for rare large-angle scattering."
+    },
+    {
+      "id": "9",
+      "question": "A particle has 12 protons, 13 neutrons and 10 electrons. What are its mass number and charge?",
+      "options": [
+        {
+          "id": "A",
+          "text": "13 and +2"
+        },
+        {
+          "id": "B",
+          "text": "22 and −2"
+        },
+        {
+          "id": "C",
+          "text": "25 and −2"
+        },
+        {
+          "id": "D",
+          "text": "25 and +2"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "The nucleons total 25 and there are two more protons than electrons."
+    },
+    {
+      "id": "10",
+      "question": "A neutral atom has shell distribution 2, 8, 7. It gains one electron. What changes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It becomes another element."
+        },
+        {
+          "id": "B",
+          "text": "It becomes a negative ion with 18 electrons."
+        },
+        {
+          "id": "C",
+          "text": "Its atomic number becomes 18."
+        },
+        {
+          "id": "D",
+          "text": "Its mass number rises by one."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "The nucleus still has 17 protons, while 18 electrons give a charge of −1."
+    }
+  ]
+}

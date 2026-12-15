@@ -1,4 +1,11 @@
 {
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Diversity in the Living World",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu102.pdf",
+    "pages": "9–34"
+  },
   "questions": [
     {
       "id": "1",
@@ -23,7 +30,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Herbs usually have soft green stems, unlike the hard woody stems of most shrubs and trees."
     },
     {
       "id": "2",
@@ -48,7 +55,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "A mature mango plant has a woody trunk with branches arising higher up, typical of a tree."
     },
     {
       "id": "3",
@@ -73,11 +80,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A creeper has a weak stem that trails over the ground, as in a pumpkin plant."
     },
     {
       "id": "4",
-      "question": "Animals that eat only plants or grass are classified as:",
+      "question": "What are animals that feed mainly on plant material called?",
       "options": [
         {
           "id": "A",
@@ -98,7 +105,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Herbivores feed mainly on plant material, including leaves, grass, seeds or fruit."
     },
     {
       "id": "5",
@@ -123,7 +130,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Lions spend their lives mainly on land. Sharks, octopuses and whales live in water."
     },
     {
       "id": "6",
@@ -148,11 +155,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A habitat provides the conditions and resources an organism needs, such as food, water and shelter."
     },
     {
       "id": "7",
-      "question": "Animals that can survive both on land and in water are called:",
+      "question": "Which group includes frogs and toads, many of which use both land and water during their lives?",
       "options": [
         {
           "id": "A",
@@ -173,11 +180,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Frogs are amphibians. Many begin life as aquatic tadpoles and later spend time on land as well."
     },
     {
       "id": "8",
-      "question": "Which of these plants requires external support to climb upwards?",
+      "question": "Which plant commonly climbs using tendrils rather than standing upright on a woody trunk?",
       "options": [
         {
           "id": "A",
@@ -189,20 +196,20 @@
         },
         {
           "id": "C",
-          "text": "Grass"
+          "text": "Wheat"
         },
         {
           "id": "D",
-          "text": "Pumpkin"
+          "text": "Mango tree"
         }
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "The correct answer is A."
+      "explanation": "A pea plant uses tendrils to grip a support as it grows upwards."
     },
     {
       "id": "9",
-      "question": "What do carnivorous animals primarily eat?",
+      "question": "What do carnivorous animals mainly feed on?",
       "options": [
         {
           "id": "A",
@@ -210,7 +217,7 @@
         },
         {
           "id": "B",
-          "text": "Only meat or insects"
+          "text": "Other animals"
         },
         {
           "id": "C",
@@ -223,11 +230,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Carnivores obtain most of their food from other animals, which can include insects and fish."
     },
     {
       "id": "10",
-      "question": "Which part of the plant anchors it to the soil and absorbs nutrients?",
+      "question": "Which part of a typical land plant anchors it and absorbs water and minerals?",
       "options": [
         {
           "id": "A",
@@ -248,7 +255,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "D",
-      "explanation": "The correct answer is D."
+      "explanation": "Roots help hold a plant in place and absorb water and dissolved minerals from the soil."
     },
     {
       "id": "11",
@@ -273,11 +280,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "In reticulate venation, veins branch and join to form a network across the leaf blade."
     },
     {
       "id": "12",
-      "question": "A plant with a cluster of thin, fiber-like roots spreading out in the soil has a:",
+      "question": "Which root system has many similarly sized thin roots arising near the base of the stem?",
       "options": [
         {
           "id": "A",
@@ -298,7 +305,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A fibrous system has many thin roots near the stem base instead of one dominant main root."
     },
     {
       "id": "13",
@@ -323,11 +330,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Shrubs typically have several hard, woody branches starting near ground level."
     },
     {
       "id": "14",
-      "question": "How does a camel's hump physiologically assist its survival in the desert?",
+      "question": "How does a camel’s hump help when food is scarce?",
       "options": [
         {
           "id": "A",
@@ -348,11 +355,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The hump contains stored fat. A camel can draw on this energy reserve when food is scarce."
     },
     {
       "id": "15",
-      "question": "What type of venation do monocot plants like grass and wheat typically exhibit?",
+      "question": "What kind of venation is typical of wheat and other grasses?",
       "options": [
         {
           "id": "A",
@@ -360,7 +367,7 @@
         },
         {
           "id": "B",
-          "text": "Net-like venation"
+          "text": "No veins"
         },
         {
           "id": "C",
@@ -368,16 +375,16 @@
         },
         {
           "id": "D",
-          "text": "No venation"
+          "text": "Only a single vein"
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "In wheat and many grasses, long veins run alongside one another from base towards tip."
     },
     {
       "id": "16",
-      "question": "Which specific adaptations help a fish survive in an aquatic habitat?",
+      "question": "Which features help a typical fish obtain oxygen and move through water?",
       "options": [
         {
           "id": "A",
@@ -385,7 +392,7 @@
         },
         {
           "id": "B",
-          "text": "Gills and streamlined fins"
+          "text": "Gills and a streamlined body"
         },
         {
           "id": "C",
@@ -398,7 +405,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Gills take up dissolved oxygen and a streamlined body helps a fish move through water."
     },
     {
       "id": "17",
@@ -423,11 +430,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Biodiversity means the variety of living organisms, including plants, animals and microorganisms."
     },
     {
       "id": "18",
-      "question": "Why do mountain trees like the Deodar naturally develop a conical shape?",
+      "question": "How does the cone-like shape of many deodar trees help in snowy habitats?",
       "options": [
         {
           "id": "A",
@@ -448,7 +455,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A tapering crown and sloping branches help shed snow, reducing the weight on branches."
     },
     {
       "id": "19",
@@ -473,11 +480,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Crows eat both plant foods such as grain and animal foods such as insects."
     },
     {
       "id": "20",
-      "question": "A seed that possesses two cotyledons (seed leaves) is categorized as a:",
+      "question": "In the grouping used in this chapter, what is a flowering plant with two seed leaves called?",
       "options": [
         {
           "id": "A",
@@ -498,11 +505,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The prefix di means two. Gram and bean are familiar examples of flowering plants with two seed leaves."
     },
     {
       "id": "21",
-      "question": "If a student discovers a leaf exhibiting reticulate venation, what kind of root system will this plant possess?",
+      "question": "A flowering plant has net-like leaf veins. Which root system would you predict from the usual pattern?",
       "options": [
         {
           "id": "A",
@@ -523,36 +530,36 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Net-like veins often occur with a taproot, but the pattern has exceptions and should be checked."
     },
     {
       "id": "22",
-      "question": "When examining a maize (corn) plant, which specific combination of morphological features will be observed?",
+      "question": "Which combination is typical of maize?",
       "options": [
         {
           "id": "A",
-          "text": "Dicot seed, reticulate venation, taproot"
+          "text": "Two seed leaves, net-like veins, taproot"
         },
         {
           "id": "B",
-          "text": "Monocot seed, parallel venation, fibrous root"
+          "text": "One seed leaf, parallel veins, fibrous roots"
         },
         {
           "id": "C",
-          "text": "Dicot seed, parallel venation"
+          "text": "Two seed leaves, parallel veins, taproot"
         },
         {
           "id": "D",
-          "text": "Monocot, reticulate"
+          "text": "One seed leaf, net-like veins, taproot"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Maize has one seed leaf, parallel leaf veins and many fibrous roots."
     },
     {
       "id": "23",
-      "question": "How do the thick, fleshy stems of a cactus contribute to its survival in a harsh desert ecosystem?",
+      "question": "How does the thick green stem of a typical desert cactus help it survive?",
       "options": [
         {
           "id": "A",
@@ -573,11 +580,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A cactus stores water in its fleshy stem. The green stem can also make food while spines reduce water loss."
     },
     {
       "id": "24",
-      "question": "From an ecological perspective, why are \"sacred groves\" vital for the living world?",
+      "question": "Why are sacred groves important for biodiversity?",
       "options": [
         {
           "id": "A",
@@ -585,7 +592,7 @@
         },
         {
           "id": "B",
-          "text": "They protect and preserve regional biodiversity through community cultural practices"
+          "text": "They protect natural habitats through community traditions"
         },
         {
           "id": "C",
@@ -598,11 +605,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Communities protect patches of forest as sacred groves. These areas shelter many local plants and animals."
     },
     {
       "id": "25",
-      "question": "Which statement best explains the evolutionary relationship between an animal's habitat and its body structure?",
+      "question": "Which statement best explains how an animal’s features can suit its habitat?",
       "options": [
         {
           "id": "A",
@@ -610,7 +617,7 @@
         },
         {
           "id": "B",
-          "text": "Organisms develop specific adaptations (like a polar bear's fur) to survive unique environmental conditions"
+          "text": "Inherited features such as thick fur can help animals survive in particular surroundings"
         },
         {
           "id": "C",
@@ -623,11 +630,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Inherited features that help organisms survive and reproduce in a habitat can become common over generations."
     },
     {
       "id": "26",
-      "question": "If a forest ecosystem abruptly loses all of its herbivore populations, what is the most direct ecological consequence?",
+      "question": "If herbivores disappear from a forest, what immediate problem would face predators that rely on them?",
       "options": [
         {
           "id": "A",
@@ -635,7 +642,7 @@
         },
         {
           "id": "B",
-          "text": "Carnivores will face starvation, collapsing the local food web"
+          "text": "They would lose an important source of food"
         },
         {
           "id": "C",
@@ -648,11 +655,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Predators that depend on herbivores would lose an important food source. The longer-term effect depends on other prey and conditions."
     },
     {
       "id": "27",
-      "question": "What is the fundamental structural difference between a creeper and a climber?",
+      "question": "How do the growth habits of creepers and climbers differ?",
       "options": [
         {
           "id": "A",
@@ -673,11 +680,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Both can have weak stems. Creepers trail over the ground, while climbers grow upwards with support."
     },
     {
       "id": "28",
-      "question": "Why have certain plants in cold, high-altitude mountainous regions evolved to have very small, needle-like leaves?",
+      "question": "How do narrow, waxy needles help many mountain conifers?",
       "options": [
         {
           "id": "A",
@@ -685,7 +692,7 @@
         },
         {
           "id": "B",
-          "text": "To withstand strong winds and minimize water loss through transpiration"
+          "text": "They help reduce water loss"
         },
         {
           "id": "C",
@@ -698,11 +705,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Narrow leaves with a waxy surface can reduce water loss when cold or frozen soil limits water uptake."
     },
     {
       "id": "29",
-      "question": "How is a frog biologically adapted to its amphibious lifestyle?",
+      "question": "Which change helps a frog move from an aquatic early life to life both in water and on land?",
       "options": [
         {
           "id": "A",
@@ -723,11 +730,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Young tadpoles use gills in water. Adult frogs can exchange gases through lungs and their moist skin."
     },
     {
       "id": "30",
-      "question": "Which of the following is NOT an ecological benefit of classifying and grouping plants and animals?",
+      "question": "Which statement does NOT describe a benefit of grouping plants and animals?",
       "options": [
         {
           "id": "A",
@@ -748,7 +755,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Grouping organisms highlights both shared and differing features. It does not imply every animal has the same body structure."
     }
   ]
 }

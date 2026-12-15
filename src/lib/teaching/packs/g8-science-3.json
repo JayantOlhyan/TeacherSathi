@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Health: The Ultimate Treasure",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu103.pdf",
+    "pages": "28–45"
+  },
+  "lesson": {
+    "objective": "Distinguish infectious from non-infectious conditions and explain how different preventive measures work.",
+    "revision": [
+      "Health includes physical, mental and social well-being.",
+      "Pathogens can spread through air, contaminated food or water, contact or carriers such as mosquitoes.",
+      "Non-communicable conditions do not spread from one person to another through infection.",
+      "Vaccines prepare immune responses. Antibiotics act against susceptible bacteria and do not treat viral infections."
+    ],
+    "misconception": "Similar symptoms can have different causes. A classroom description cannot establish a medical diagnosis.",
+    "activity": "Sort fictional public health posters by the route they address. Match clean water, improved ventilation, mosquito control and handwashing to examples. Discuss why more than one measure may help.",
+    "example": "Why would a clean water campaign fail to address every infection?",
+    "steps": [
+      "Safe water reduces exposure to some pathogens.",
+      "Other infections can spread through air or insects.",
+      "Prevention must match the route of transmission."
+    ],
+    "exit": "Can a non-communicable condition still affect a person’s social well-being?",
+    "answer": "Yes. Persistent illness can make attendance or participation difficult even when it cannot spread to classmates."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Name two dimensions of health besides physical health.",
+      "solution": "Mental well-being matters. Social well-being matters.",
+      "rubric": [
+        "Mental well-being matters.",
+        "Social well-being matters."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "What is a pathogen? Give one category.",
+      "solution": "A pathogen can cause disease. Some bacteria are pathogens.",
+      "rubric": [
+        "A pathogen can cause disease.",
+        "Some bacteria are pathogens."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "What does communicable mean?",
+      "solution": "An infectious agent can spread between hosts. Spread may be direct or indirect.",
+      "rubric": [
+        "An infectious agent can spread between hosts.",
+        "Spread may be direct or indirect."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Give two non-communicable conditions.",
+      "solution": "Diabetes is one. Asthma is another.",
+      "rubric": [
+        "Diabetes is one.",
+        "Asthma is another."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "How can unsafe water spread illness?",
+      "solution": "Water may contain pathogens. Drinking it can expose a person to them.",
+      "rubric": [
+        "Water may contain pathogens.",
+        "Drinking it can expose a person to them."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "What is a disease vector? Give an example.",
+      "solution": "A vector carries a pathogen between hosts. Some mosquitoes transmit malaria parasites.",
+      "rubric": [
+        "A vector carries a pathogen between hosts.",
+        "Some mosquitoes transmit malaria parasites."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Give two healthy daily habits.",
+      "solution": "Regular physical activity supports fitness. Adequate sleep supports recovery.",
+      "rubric": [
+        "Regular physical activity supports fitness.",
+        "Adequate sleep supports recovery."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "What does a vaccine prepare?",
+      "solution": "It trains the immune system. It helps the body respond to a particular infection.",
+      "rubric": [
+        "It trains the immune system.",
+        "It helps the body respond to a particular infection."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Why do antibiotics not cure viral colds?",
+      "solution": "Such colds are caused by viruses. Antibiotics act against bacteria.",
+      "rubric": [
+        "Such colds are caused by viruses.",
+        "Antibiotics act against bacteria."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Name two barriers to the spread of infections through food.",
+      "solution": "Clean hands reduce contamination. Safe preparation and storage reduce risk.",
+      "rubric": [
+        "Clean hands reduce contamination.",
+        "Safe preparation and storage reduce risk."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Distinguish health from the absence of visible illness.",
+      "solution": "A person may look physically well. Mental distress can still affect health. Social isolation can also reduce well-being.",
+      "rubric": [
+        "A person may look physically well.",
+        "Mental distress can still affect health.",
+        "Social isolation can also reduce well-being."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Why does ventilation matter in classrooms?",
+      "solution": "People release respiratory particles. Fresh air dilutes particles indoors. This can lower exposure to airborne pathogens.",
+      "rubric": [
+        "People release respiratory particles.",
+        "Fresh air dilutes particles indoors.",
+        "This can lower exposure to airborne pathogens."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Give three ways communities can improve water-related health.",
+      "solution": "Protect drinking water sources. Provide effective sanitation. Maintain safe water treatment and distribution.",
+      "rubric": [
+        "Protect drinking water sources.",
+        "Provide effective sanitation.",
+        "Maintain safe water treatment and distribution."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "How does vaccination relate to immune memory?",
+      "solution": "The immune system recognises a target. It develops memory of that target. A later response can be quicker.",
+      "rubric": [
+        "The immune system recognises a target.",
+        "It develops memory of that target.",
+        "A later response can be quicker."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Why should a symptom list not be used to diagnose a classmate?",
+      "solution": "Several conditions share symptoms. Important clinical information may be missing. A qualified professional should assess illness.",
+      "rubric": [
+        "Several conditions share symptoms.",
+        "Important clinical information may be missing.",
+        "A qualified professional should assess illness."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Distinguish a cause from a route using malaria.",
+      "solution": "A parasite causes malaria. Certain mosquitoes carry the parasite. An infected mosquito’s bite can transmit it.",
+      "rubric": [
+        "A parasite causes malaria.",
+        "Certain mosquitoes carry the parasite.",
+        "An infected mosquito’s bite can transmit it."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "How does handwashing reduce the spread of illness?",
+      "solution": "Hands can pick up pathogens. Washing with soap helps remove them. Fewer are transferred to food or the face.",
+      "rubric": [
+        "Hands can pick up pathogens.",
+        "Washing with soap helps remove them.",
+        "Fewer are transferred to food or the face."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Why do non-communicable conditions need varied responses?",
+      "solution": "Their causes differ. Some involve inherited or environmental influences. Prevention and care depend on the condition.",
+      "rubric": [
+        "Their causes differ.",
+        "Some involve inherited or environmental influences.",
+        "Prevention and care depend on the condition."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Why should antibiotics be used only with appropriate medical guidance?",
+      "solution": "Many illnesses do not need them. Unnecessary use contributes to antibiotic resistance. A qualified prescriber selects treatment when appropriate.",
+      "rubric": [
+        "Many illnesses do not need them.",
+        "Unnecessary use contributes to antibiotic resistance.",
+        "A qualified prescriber selects treatment when appropriate."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "How can schools support mental and social well-being?",
+      "solution": "Encourage respectful friendships. Address bullying. Provide access to trusted adults.",
+      "rubric": [
+        "Encourage respectful friendships.",
+        "Address bullying.",
+        "Provide access to trusted adults."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Compare an airborne infection with diabetes in terms of cause and spread.",
+      "solution": "A respiratory pathogen can cause infection. Airborne particles can transmit it. Diabetes involves regulation of blood glucose. It does not spread by sharing a classroom.",
+      "rubric": [
+        "A respiratory pathogen can cause infection.",
+        "Airborne particles can transmit it.",
+        "Diabetes involves regulation of blood glucose.",
+        "It does not spread by sharing a classroom."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Explain how four community measures address different health needs.",
+      "solution": "Safe water reduces waterborne exposure. Ventilation reduces indoor particle accumulation. Accessible play spaces support activity. Counselling supports emotional well-being.",
+      "rubric": [
+        "Safe water reduces waterborne exposure.",
+        "Ventilation reduces indoor particle accumulation.",
+        "Accessible play spaces support activity.",
+        "Counselling supports emotional well-being."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A campaign blames all chronic illness on personal choices. Evaluate.",
+      "solution": "Long-term illness has many causes. Inherited factors may contribute. Environmental conditions can matter. Support and prevention should avoid blame.",
+      "rubric": [
+        "Long-term illness has many causes.",
+        "Inherited factors may contribute.",
+        "Environmental conditions can matter.",
+        "Support and prevention should avoid blame."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Explain the difference between vaccines and antibiotics.",
+      "solution": "Vaccines prepare immune responses. They help prevent specific diseases or reduce severity. Antibiotics treat susceptible bacterial infections. They are ineffective against viruses.",
+      "rubric": [
+        "Vaccines prepare immune responses.",
+        "They help prevent specific diseases or reduce severity.",
+        "Antibiotics treat susceptible bacterial infections.",
+        "They are ineffective against viruses."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "How can schools address mosquito-related illness without stigmatising pupils?",
+      "solution": "Identify water-collecting containers. Arrange regular removal of standing water. Explain the role of insect vectors. Support affected pupils without blaming them.",
+      "rubric": [
+        "Identify water-collecting containers.",
+        "Arrange regular removal of standing water.",
+        "Explain the role of insect vectors.",
+        "Support affected pupils without blaming them."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Why might two communities need different disease-prevention priorities?",
+      "solution": "Local exposure routes may differ. One may lack safe water. Another may face crowded poorly ventilated rooms. Priorities should follow evidence about local risks.",
+      "rubric": [
+        "Local exposure routes may differ.",
+        "One may lack safe water.",
+        "Another may face crowded poorly ventilated rooms.",
+        "Priorities should follow evidence about local risks."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A pupil claims every microorganism causes disease. Refute using examples and a distinction.",
+      "solution": "Only some microbes are pathogens. Some bacteria help make curd. Many microbes recycle organic matter. Useful and harmful roles must be distinguished.",
+      "rubric": [
+        "Only some microbes are pathogens.",
+        "Some bacteria help make curd.",
+        "Many microbes recycle organic matter.",
+        "Useful and harmful roles must be distinguished."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Why is a reduction in absences after installing handwashing stations encouraging but inconclusive?",
+      "solution": "Absences decreased. Better hand hygiene may reduce transmission. Seasonal changes may also affect attendance. Compare similar periods and check other changes.",
+      "rubric": [
+        "Absences decreased.",
+        "Better hand hygiene may reduce transmission.",
+        "Seasonal changes may also affect attendance.",
+        "Compare similar periods and check other changes."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Explain why healthy living cannot guarantee freedom from disease.",
+      "solution": "Balanced meals support normal functions. Activity supports fitness. Exposure and inherited factors can still affect health. Prevention reduces risk without eliminating every cause.",
+      "rubric": [
+        "Balanced meals support normal functions.",
+        "Activity supports fitness.",
+        "Exposure and inherited factors can still affect health.",
+        "Prevention reduces risk without eliminating every cause."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Design four messages for a respectful school health poster.",
+      "solution": "Wash hands with soap. Keep shared spaces ventilated. Seek reliable help when unwell. Treat people experiencing illness with dignity.",
+      "rubric": [
+        "Wash hands with soap.",
+        "Keep shared spaces ventilated.",
+        "Seek reliable help when unwell.",
+        "Treat people experiencing illness with dignity."
+      ]
+    }
+  ]
+}

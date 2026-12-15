@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Combine group averages with suitable weights and distinguish percentages from absolute totals in charts.",
+    "revision": [
+      "Group total equals mean times group size.",
+      "An overall mean weights each group mean by its share of observations.",
+      "For mixtures, track the amount of the ingredient and the whole separately.",
+      "A 100% stacked bar preserves shares while hiding the original totals."
+    ],
+    "misconception": "Giving two group means equal weight assumes equal-sized groups unless both means are already the same.",
+    "activity": "Use ten slips, two marked 20 and eight marked 10. Compare the average of the two distinct values with the average of all slips. Ask which represents a randomly selected slip.",
+    "example": "A group of 2 averages 20 points. Another group of 8 averages 10. What is the combined mean?",
+    "steps": [
+      "The group totals are 2 × 20 = 40 and 8 × 10 = 80.",
+      "Together the groups have 120 points across 10 people.",
+      "The overall mean is 12 points."
+    ],
+    "exit": "Two classes each have a 60% club membership rate. Can we tell whether their clubs have the same number of members?",
+    "answer": "No. A class of 20 gives 12 members and a class of 30 gives 18."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "A group of 12 has mean 8. Find the total.",
+      "solution": "Multiply 12 by 8. 96.",
+      "rubric": [
+        "Multiply 12 by 8",
+        "96"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "What weights should groups of 10 and 30 receive in a combined mean?",
+      "solution": "10/40 = 1/4. 30/40 = 3/4.",
+      "rubric": [
+        "10/40 = 1/4",
+        "30/40 = 3/4"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Equal groups average 14 and 22. Find their combined mean.",
+      "solution": "Equal sizes give equal weights. (14 + 22)/2 = 18.",
+      "rubric": [
+        "Equal sizes give equal weights",
+        "(14 + 22)/2 = 18"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "What quantity of salt is in 250 g of a 12% by mass mixture?",
+      "solution": "0.12 × 250. 30 g.",
+      "rubric": [
+        "0.12 × 250",
+        "30 g"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A chart segment runs from 35 to 62 on a count scale. What count does it show?",
+      "solution": "Subtract the lower boundary. 62 − 35 = 27.",
+      "rubric": [
+        "Subtract the lower boundary",
+        "62 − 35 = 27"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "A category contains 45 of 60 responses. What share goes on its percentage bar?",
+      "solution": "45/60 = 3/4. 75%.",
+      "rubric": [
+        "45/60 = 3/4",
+        "75%"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "An assessment counts for 30% of the final score. A pupil earns 80%. Find its contribution.",
+      "solution": "0.30 × 80. 24 percentage points.",
+      "rubric": [
+        "0.30 × 80",
+        "24 percentage points"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Can a 100% stacked bar alone identify the larger group? Why?",
+      "solution": "No. Normalisation gives every group the same total bar height.",
+      "rubric": [
+        "No",
+        "Normalisation gives every group the same total bar height"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "A set of five observations averages 12. Add another 12. What happens to the mean?",
+      "solution": "The new total is 72. 72 ÷ 6 = 12, so it stays unchanged.",
+      "rubric": [
+        "The new total is 72",
+        "72 ÷ 6 = 12, so it stays unchanged"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "A shop records 6 ratings of 5 stars and 4 of 3 stars. Find the total stars and number of ratings.",
+      "solution": "6 × 5 + 4 × 3 = 42 stars. 10 ratings.",
+      "rubric": [
+        "6 × 5 + 4 × 3 = 42 stars",
+        "10 ratings"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Combine 10 scores averaging 64 with 15 averaging 74.",
+      "solution": "The totals are 640 and 1,110. Combined total is 1,750. Mean is 1,750 ÷ 25 = 70.",
+      "rubric": [
+        "The totals are 640 and 1,110",
+        "Combined total is 1,750",
+        "Mean is 1,750 ÷ 25 = 70"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A student earns 70% on coursework and 90% on an exam. The weights are 40% and 60%. Find the final score.",
+      "solution": "Coursework contributes 28 points. Exam contributes 54 points. Overall score is 82%.",
+      "rubric": [
+        "Coursework contributes 28 points",
+        "Exam contributes 54 points",
+        "Overall score is 82%"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Mix 100 g of a 10% solution and 300 g of a 20% solution of the same substance. Find mass percentage.",
+      "solution": "Ingredient masses are 10 g and 60 g. Total ingredient is 70 g in 400 g. Concentration is 17.5%.",
+      "rubric": [
+        "Ingredient masses are 10 g and 60 g",
+        "Total ingredient is 70 g in 400 g",
+        "Concentration is 17.5%"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A group of 20 averages 15. A member scoring 34 leaves. Find the revised mean.",
+      "solution": "Initial total is 300. Remaining total is 266. 266 ÷ 19 = 14.",
+      "rubric": [
+        "Initial total is 300",
+        "Remaining total is 266",
+        "266 ÷ 19 = 14"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "A club has 18 junior and 12 senior members. Express the stacked bar as two percentages.",
+      "solution": "Total is 30. Junior share is 60%. Senior share is 40%.",
+      "rubric": [
+        "Total is 30",
+        "Junior share is 60%",
+        "Senior share is 40%"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Two branches each report 25% returns. One sold 80 units and the other 200. Compare return counts.",
+      "solution": "First branch received 20. Second received 50. The second had 30 more returns despite equal rates.",
+      "rubric": [
+        "First branch received 20",
+        "Second received 50",
+        "The second had 30 more returns despite equal rates"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A three-component course uses weights 20%, 30% and 50%. Scores are 90, 70 and 80 out of 100. Find the overall score.",
+      "solution": "First contribution is 18. Next two contribute 21 and 40. Total is 79 out of 100.",
+      "rubric": [
+        "First contribution is 18",
+        "Next two contribute 21 and 40",
+        "Total is 79 out of 100"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A survey shows 30% walkers and 45% cyclists. The rest take a bus. If 200 respond once each, how many ride the bus?",
+      "solution": "The known shares total 75%. Bus share is 25%. 50 respondents take the bus.",
+      "rubric": [
+        "The known shares total 75%",
+        "Bus share is 25%",
+        "50 respondents take the bus"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Explain when to choose clustered bars, stacked count bars and 100% stacked bars.",
+      "solution": "Clustered bars compare category counts side by side. Stacked count bars display totals and composition. 100% stacked bars compare relative shares.",
+      "rubric": [
+        "Clustered bars compare category counts side by side",
+        "Stacked count bars display totals and composition",
+        "100% stacked bars compare relative shares"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Ten results have mean 17. After adding two results, the mean becomes 18. Find the mean of the new results.",
+      "solution": "Original total is 170. New total is 216. Added total is 46, giving mean 23.",
+      "rubric": [
+        "Original total is 170",
+        "New total is 216",
+        "Added total is 46, giving mean 23"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A school has two sections of 25 and 35 pupils with average marks 68 and 80. Find the combined mean and explain its position.",
+      "solution": "Section totals are 1,700 and 2,800. The total is 4,500 for 60 pupils. Combined mean is 75. It lies nearer 80 because the larger section scores 80 on average.",
+      "rubric": [
+        "Section totals are 1,700 and 2,800",
+        "The total is 4,500 for 60 pupils",
+        "Combined mean is 75",
+        "It lies nearer 80 because the larger section scores 80 on average"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A jar contains 500 g of a 30% sugar mixture. How much water must be added to reach 20% by mass? Verify.",
+      "solution": "Sugar mass is 150 g. At 20% the total must be 150 ÷ 0.2 = 750 g. Add 250 g of water. 150/750 = 20%.",
+      "rubric": [
+        "Sugar mass is 150 g",
+        "At 20% the total must be 150 ÷ 0.2 = 750 g",
+        "Add 250 g of water",
+        "150/750 = 20%"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A set of 8 values has mean 25. Adding two identical values raises it to 27. Find the new values and check.",
+      "solution": "Initial total is 200. Required total is 270. The pair totals 70, so each is 35. 270 ÷ 10 = 27.",
+      "rubric": [
+        "Initial total is 200",
+        "Required total is 270",
+        "The pair totals 70, so each is 35",
+        "270 ÷ 10 = 27"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A review site lists 12 four-star and 8 five-star ratings. Three one-star reviews arrive. Compare means.",
+      "solution": "Original total is 48 + 40 = 88. Original mean is 4.4. New total is 91 from 23 ratings. New mean is 91/23 ≈ 3.96, a decrease of about 0.44.",
+      "rubric": [
+        "Original total is 48 + 40 = 88",
+        "Original mean is 4.4",
+        "New total is 91 from 23 ratings",
+        "New mean is 91/23 ≈ 3.96, a decrease of about 0.44"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A bar for 80 pupils has 30% music, 25% dance and the rest sport. Find counts and all count-bar boundaries in that order.",
+      "solution": "Music has 24 pupils. Dance has 20. Sport has 36. Boundaries are 0, 24, 44 and 80.",
+      "rubric": [
+        "Music has 24 pupils",
+        "Dance has 20",
+        "Sport has 36",
+        "Boundaries are 0, 24, 44 and 80"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "An examination contributes 70% of a grade. Coursework score is 80% with weight 30%. What exam percentage gives overall 87%? Verify.",
+      "solution": "Coursework contributes 24. The exam must contribute 63. 63 ÷ 0.7 = 90%. 24 + 0.7 × 90 = 87.",
+      "rubric": [
+        "Coursework contributes 24",
+        "The exam must contribute 63",
+        "63 ÷ 0.7 = 90%",
+        "24 + 0.7 × 90 = 87"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A class of 30 has mean 72. A subgroup of 12 has mean 80. Find the remaining group’s mean and compare.",
+      "solution": "Class total is 2,160. Subgroup total is 960. The remaining 18 have total 1,200. Mean is 66⅔, below the class mean.",
+      "rubric": [
+        "Class total is 2,160",
+        "Subgroup total is 960",
+        "The remaining 18 have total 1,200",
+        "Mean is 66⅔, below the class mean"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A group of 20 has 12 cyclists. A group of 50 has 25 cyclists. Which leads in count and which in proportion? Give the combined share.",
+      "solution": "The larger group leads by count, 25 versus 12. First rate is 60%. Second rate is 50%, so the first leads by proportion. Combined share is 37/70, about 52.86%.",
+      "rubric": [
+        "The larger group leads by count, 25 versus 12",
+        "First rate is 60%",
+        "Second rate is 50%, so the first leads by proportion",
+        "Combined share is 37/70, about 52.86%"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Two batches have mean scores 40 and 70. Their combined mean is 50. Find their size ratio and verify with example sizes.",
+      "solution": "Let counts be a and b. 40a + 70b = 50(a + b). 20b = 10a gives a to b as 2 to 1. With counts 2 and 1 the mean is (80 + 70)/3 = 50.",
+      "rubric": [
+        "Let counts be a and b",
+        "40a + 70b = 50(a + b)",
+        "20b = 10a gives a to b as 2 to 1",
+        "With counts 2 and 1 the mean is (80 + 70)/3 = 50"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Explain why a 100% stacked bar with a 40% segment cannot recover its count without another fact. Give two examples and the needed fact.",
+      "solution": "The percentage gives only a ratio. With total 50 the segment contains 20. With total 200 it contains 80. Knowing the total would allow multiplication by 0.4.",
+      "rubric": [
+        "The percentage gives only a ratio",
+        "With total 50 the segment contains 20",
+        "With total 200 it contains 80",
+        "Knowing the total would allow multiplication by 0.4"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Manjari, Grade 9",
+    "part": 2,
+    "edition": "August 2026 first edition",
+    "chapter": 10,
+    "title": "How Quantities Combine: Understanding Data",
+    "pages": "8–36",
+    "url": "https://ncert.nic.in/textbook/pdf/iemh202.pdf"
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Exploration",
+    "edition": "NCERT First Edition, April 2026",
+    "title": "Cell: The Building Block of Life",
+    "url": "https://ncert.nic.in/textbook/pdf/iesc102.pdf",
+    "pages": "8–27"
+  },
+  "lesson": {
+    "objective": "Explain how selectively permeable boundaries, organelles and division sustain cells.",
+    "revision": [
+      "Cells arise from pre-existing cells and form the basic units of organisms.",
+      "A plasma membrane regulates exchange. Osmosis concerns water movement through a selectively permeable membrane.",
+      "Organelles cooperate in synthesis, transport and energy transfer.",
+      "Mitosis generally preserves chromosome number. Meiosis reduces it for sexual reproduction."
+    ],
+    "misconception": "Magnification makes an image larger. Resolution determines whether nearby details can be distinguished.",
+    "activity": "Annotate supplied diagrams of a leaf cell, an animal cell and a bacterium. Trace a secreted protein from ribosome through the membrane system and label which steps the bacterial drawing cannot represent.",
+    "example": "An animal cell is surrounded by a more concentrated solution of a non-penetrating solute. Why can the cell shrink?",
+    "steps": [
+      "The membrane allows water through more readily than that solute.",
+      "Net water movement is towards the more concentrated external solution.",
+      "Loss of water reduces cell volume."
+    ],
+    "exit": "Do bacteria lack genetic material because they lack a membrane-bound nucleus?",
+    "answer": "No. Their DNA occurs in a nucleoid region without a surrounding nuclear membrane."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Give two statements of cell theory.",
+      "solution": "Organisms consist of cells. New cells arise from existing cells.",
+      "rubric": [
+        "Organisms consist of cells.",
+        "New cells arise from existing cells."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "How does resolution differ from magnification?",
+      "solution": "Resolution separates close details. Magnification enlarges an image.",
+      "rubric": [
+        "Resolution separates close details.",
+        "Magnification enlarges an image."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "What is selective permeability?",
+      "solution": "Some substances cross more readily than others. This regulates exchange with surroundings.",
+      "rubric": [
+        "Some substances cross more readily than others.",
+        "This regulates exchange with surroundings."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Where are proteins synthesised? Name two locations of these structures in eukaryotic cells.",
+      "solution": "Ribosomes can occur free in cytoplasm. They also occur on rough endoplasmic reticulum.",
+      "rubric": [
+        "Ribosomes can occur free in cytoplasm.",
+        "They also occur on rough endoplasmic reticulum."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "How does a nucleoid differ from a nucleus?",
+      "solution": "A nucleoid contains DNA without a nuclear envelope. A nucleus encloses DNA within an envelope.",
+      "rubric": [
+        "A nucleoid contains DNA without a nuclear envelope.",
+        "A nucleus encloses DNA within an envelope."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "What is the main role of mitochondria in aerobic cells?",
+      "solution": "They support aerobic respiration. They produce much of the cell’s ATP.",
+      "rubric": [
+        "They support aerobic respiration.",
+        "They produce much of the cell’s ATP."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Name two structures distinguishing a typical green plant cell from a cheek cell.",
+      "solution": "The plant cell has a cellulose wall. It also has chloroplasts.",
+      "rubric": [
+        "The plant cell has a cellulose wall.",
+        "It also has chloroplasts."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "How do lysosomes contribute to cell maintenance?",
+      "solution": "They contain digestive enzymes. They break down worn cellular components.",
+      "rubric": [
+        "They contain digestive enzymes.",
+        "They break down worn cellular components."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Why is the Golgi apparatus associated with packaging?",
+      "solution": "It modifies and sorts cell products. It packages them into vesicles.",
+      "rubric": [
+        "It modifies and sorts cell products.",
+        "It packages them into vesicles."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "What does mitosis maintain in daughter nuclei?",
+      "solution": "It distributes copied genetic material. Chromosome number is generally preserved.",
+      "rubric": [
+        "It distributes copied genetic material.",
+        "Chromosome number is generally preserved."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Distinguish diffusion from osmosis.",
+      "solution": "Diffusion describes net spreading down a concentration gradient. Osmosis specifically concerns water. Osmosis requires a selectively permeable boundary.",
+      "rubric": [
+        "Diffusion describes net spreading down a concentration gradient.",
+        "Osmosis specifically concerns water.",
+        "Osmosis requires a selectively permeable boundary."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Why can plant cells become firm in dilute surroundings?",
+      "solution": "Water enters by osmosis. The cell contents press against the wall. The rigid wall resists expansion.",
+      "rubric": [
+        "Water enters by osmosis.",
+        "The cell contents press against the wall.",
+        "The rigid wall resists expansion."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Relate chloroplasts and mitochondria in a leaf.",
+      "solution": "Chloroplasts manufacture carbohydrates using light. Mitochondria support respiration using organic fuels. Both contribute to energy transformations.",
+      "rubric": [
+        "Chloroplasts manufacture carbohydrates using light.",
+        "Mitochondria support respiration using organic fuels.",
+        "Both contribute to energy transformations."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Explain why a cell secreting much protein may contain abundant rough ER.",
+      "solution": "Attached ribosomes synthesise proteins. The membrane system helps process them. Transport vesicles move them onward.",
+      "rubric": [
+        "Attached ribosomes synthesise proteins.",
+        "The membrane system helps process them.",
+        "Transport vesicles move them onward."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Why does an animal cell shrink in a hypertonic environment?",
+      "solution": "The outside has more effective non-penetrating solute. Water moves out by osmosis. Cell volume decreases.",
+      "rubric": [
+        "The outside has more effective non-penetrating solute.",
+        "Water moves out by osmosis.",
+        "Cell volume decreases."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A parent nucleus has 16 chromosomes. Compare products of mitosis and normal meiosis.",
+      "solution": "Mitosis gives two nuclei with 16 each. Meiosis gives four nuclei with 8 each. The latter halves the chromosome number.",
+      "rubric": [
+        "Mitosis gives two nuclei with 16 each.",
+        "Meiosis gives four nuclei with 8 each.",
+        "The latter halves the chromosome number."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Explain how cell division supports healing.",
+      "solution": "Cells near damage can divide. New cells replace lost cells. Tissue structure can be restored.",
+      "rubric": [
+        "Cells near damage can divide.",
+        "New cells replace lost cells.",
+        "Tissue structure can be restored."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Compare a cell wall with a plasma membrane.",
+      "solution": "The wall lies outside the membrane. It provides mechanical support. The membrane selectively controls molecular exchange.",
+      "rubric": [
+        "The wall lies outside the membrane.",
+        "It provides mechanical support.",
+        "The membrane selectively controls molecular exchange."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Why can a larger digital image remain blurry?",
+      "solution": "Original details may be unresolved. Digital enlargement increases display size. It cannot reconstruct missing structural evidence.",
+      "rubric": [
+        "Original details may be unresolved.",
+        "Digital enlargement increases display size.",
+        "It cannot reconstruct missing structural evidence."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "How does a large plant vacuole support function?",
+      "solution": "It stores cell sap. It influences water balance. It contributes to turgor pressure.",
+      "rubric": [
+        "It stores cell sap.",
+        "It influences water balance.",
+        "It contributes to turgor pressure."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Trace a secreted protein through a eukaryotic cell.",
+      "solution": "Ribosomes on rough ER synthesise it. It travels in vesicles to the Golgi apparatus. The Golgi sorts and packages it. Vesicles fuse with the plasma membrane to release it.",
+      "rubric": [
+        "Ribosomes on rough ER synthesise it.",
+        "It travels in vesicles to the Golgi apparatus.",
+        "The Golgi sorts and packages it.",
+        "Vesicles fuse with the plasma membrane to release it."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Compare a plant and animal cell in a sufficiently dilute solution.",
+      "solution": "Both tend to gain water. The animal cell can swell markedly. The plant cell develops turgor. Its wall limits expansion and helps prevent bursting.",
+      "rubric": [
+        "Both tend to gain water.",
+        "The animal cell can swell markedly.",
+        "The plant cell develops turgor.",
+        "Its wall limits expansion and helps prevent bursting."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Why would normal chromosome number change across generations if diploid gametes fused repeatedly?",
+      "solution": "Normal meiosis halves chromosome number. Diploid gametes would retain both sets. Fusion would combine four sets. Repeating this without reduction would increase chromosome sets each generation.",
+      "rubric": [
+        "Normal meiosis halves chromosome number.",
+        "Diploid gametes would retain both sets.",
+        "Fusion would combine four sets.",
+        "Repeating this without reduction would increase chromosome sets each generation."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A micrograph lacks a visible nucleus. Does it establish a prokaryotic cell?",
+      "solution": "A prokaryote lacks a membrane-bound nucleus. An image may miss the nucleus in a section. Some specialised animal cells also lack nuclei. Check for other membrane-bound organelles and additional views.",
+      "rubric": [
+        "A prokaryote lacks a membrane-bound nucleus.",
+        "An image may miss the nucleus in a section.",
+        "Some specialised animal cells also lack nuclei.",
+        "Check for other membrane-bound organelles and additional views."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "How do nucleus, ribosomes, Golgi apparatus and mitochondria cooperate in a secretory cell?",
+      "solution": "Nuclear DNA encodes proteins. Ribosomes assemble them. The Golgi modifies and dispatches products. Mitochondria supply ATP for cellular activities.",
+      "rubric": [
+        "Nuclear DNA encodes proteins.",
+        "Ribosomes assemble them.",
+        "The Golgi modifies and dispatches products.",
+        "Mitochondria supply ATP for cellular activities."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "An object appears 20 mm long at 400-fold magnification. Calculate actual length in mm and micrometres.",
+      "solution": "Actual length equals image length divided by magnification. 20 ÷ 400 = 0.05 mm. One millimetre equals 1000 micrometres. Actual length is 50 micrometres.",
+      "rubric": [
+        "Actual length equals image length divided by magnification.",
+        "20 ÷ 400 = 0.05 mm.",
+        "One millimetre equals 1000 micrometres.",
+        "Actual length is 50 micrometres."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Why are cells described as both structural and functional units?",
+      "solution": "Tissues are built from cells. Single cells can constitute whole organisms. Metabolic processes occur within cells. Organ function depends on coordinated cell activity.",
+      "rubric": [
+        "Tissues are built from cells.",
+        "Single cells can constitute whole organisms.",
+        "Metabolic processes occur within cells.",
+        "Organ function depends on coordinated cell activity."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Two cells differ in energy demand. Predict a structural difference and state its limits.",
+      "solution": "An active muscle cell requires much ATP. It often contains many mitochondria. A less active cell may contain fewer. A single section cannot establish total organelle numbers.",
+      "rubric": [
+        "An active muscle cell requires much ATP.",
+        "It often contains many mitochondria.",
+        "A less active cell may contain fewer.",
+        "A single section cannot establish total organelle numbers."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Describe plasmolysis in a plant cell exposed to concentrated non-penetrating solute.",
+      "solution": "Water leaves through the plasma membrane. The vacuole loses water. Living contents shrink. The membrane pulls away from parts of the rigid wall.",
+      "rubric": [
+        "Water leaves through the plasma membrane.",
+        "The vacuole loses water.",
+        "Living contents shrink.",
+        "The membrane pulls away from parts of the rigid wall."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Compare mitosis and meiosis in division count, products and role.",
+      "solution": "Mitosis usually involves one nuclear division. Meiosis involves two. Mitosis preserves chromosome number for growth or repair. Meiosis produces reduced chromosome sets for sexual reproduction.",
+      "rubric": [
+        "Mitosis usually involves one nuclear division.",
+        "Meiosis involves two.",
+        "Mitosis preserves chromosome number for growth or repair.",
+        "Meiosis produces reduced chromosome sets for sexual reproduction."
+      ]
+    }
+  ]
+}

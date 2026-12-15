@@ -1,4 +1,11 @@
 {
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "A Journey through States of Water",
+    "url": "https://ncert.nic.in/textbook/pdf/fecu108.pdf",
+    "pages": "143–162"
+  },
   "questions": [
     {
       "id": "1",
@@ -23,11 +30,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Water occurs as solid ice, liquid water and gaseous water vapour. All three are the same substance."
     },
     {
       "id": "2",
-      "question": "The physical process of liquid water changing into invisible water vapor due to the addition of heat is called:",
+      "question": "What is the change of liquid water into vapour at its surface called?",
       "options": [
         {
           "id": "A",
@@ -48,7 +55,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "During evaporation, water escapes from a liquid surface as invisible water vapour even below the boiling point."
     },
     {
       "id": "3",
@@ -73,11 +80,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Ice forms when liquid water freezes. Dew and fog contain tiny liquid droplets."
     },
     {
       "id": "4",
-      "question": "The physical process of gaseous water vapor cooling and turning back into liquid water droplets is called:",
+      "question": "What is the change of water vapour into liquid droplets on cooling called?",
       "options": [
         {
           "id": "A",
@@ -98,7 +105,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Cooling moist air can change its invisible water vapour into visible droplets. This change from gas to liquid is condensation."
     },
     {
       "id": "5",
@@ -123,11 +130,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Wet clothes become dry when liquid water in the fabric changes into vapour and enters the surrounding air."
     },
     {
       "id": "6",
-      "question": "What massive natural cycle constantly circulates water between the Earth's surface and the atmosphere?",
+      "question": "Which cycle moves water between the surface of Earth and the atmosphere?",
       "options": [
         {
           "id": "A",
@@ -148,11 +155,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Evaporation moves water into the air and precipitation returns it to the surface. These pathways form part of the water cycle."
     },
     {
       "id": "7",
-      "question": "When liquid water is heated strongly on a stove, it turns into a gas scientifically called:",
+      "question": "What is the gaseous form of water called?",
       "options": [
         {
           "id": "A",
@@ -173,11 +180,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Changing water to a gas does not split it into oxygen and hydrogen. It remains water in the form of vapour."
     },
     {
       "id": "8",
-      "question": "What physically happens to a block of ice when it is removed from a freezer and kept at room temperature?",
+      "question": "What happens to an ice cube left on a plate in a warm room?",
       "options": [
         {
           "id": "A",
@@ -198,11 +205,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A room warmer than freezing supplies energy to the ice, allowing it to melt."
     },
     {
       "id": "9",
-      "question": "High in the atmosphere, water vapor cools and condenses around tiny dust particles to form what massive structures?",
+      "question": "What forms when water vapour condenses into many tiny droplets high in the air?",
       "options": [
         {
           "id": "A",
@@ -223,7 +230,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Clouds consist of tiny water droplets or ice crystals in the air. Small particles help droplets form."
     },
     {
       "id": "10",
@@ -248,11 +255,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Freezing is the change from liquid water to solid ice as heat is removed."
     },
     {
       "id": "11",
-      "question": "Which of the following environmental factors does NOT increase the speed (rate) at which evaporation occurs?",
+      "question": "With other conditions unchanged, which factor usually slows evaporation?",
       "options": [
         {
           "id": "A",
@@ -273,11 +280,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Moist air already contains much water vapour, so it generally slows net evaporation compared with drier air."
     },
     {
       "id": "12",
-      "question": "Why do we routinely observe water droplets forming on the outer surface of a glass containing ice-cold water?",
+      "question": "Why do drops appear on the outside of a cold glass of water?",
       "options": [
         {
           "id": "A",
@@ -289,7 +296,7 @@
         },
         {
           "id": "C",
-          "text": "Invisible water vapor in the warm surrounding air rapidly cools and condenses when it touches the cold glass surface."
+          "text": "Water vapour from the surrounding air cools and condenses on the glass"
         },
         {
           "id": "D",
@@ -298,11 +305,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "The cold glass cools the surrounding air. Water vapour from that air condenses on the outside even when the glass does not leak."
     },
     {
       "id": "13",
-      "question": "How do ceiling fans help wet clothes dry much faster when hung indoors?",
+      "question": "How can a fan help damp clothes dry indoors?",
       "options": [
         {
           "id": "A",
@@ -310,7 +317,7 @@
         },
         {
           "id": "B",
-          "text": "They increase air circulation, which quickly removes the humid air near the clothes, speeding up the evaporation process."
+          "text": "It carries away humid air near the fabric"
         },
         {
           "id": "C",
@@ -323,11 +330,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Moving air replaces humid air close to the fabric with less humid air, allowing more water to evaporate."
     },
     {
       "id": "14",
-      "question": "What specific physical process causes the refreshing cooling effect in a traditional earthen pot (matka)?",
+      "question": "How does an unglazed earthen pot help cool water?",
       "options": [
         {
           "id": "A",
@@ -335,7 +342,7 @@
         },
         {
           "id": "B",
-          "text": "Water seeps through the porous clay and evaporates on the outside, drawing the necessary heat energy from the water left inside, cooling it."
+          "text": "Water seeps through tiny pores and evaporates from the outside"
         },
         {
           "id": "C",
@@ -348,11 +355,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "A little water reaches the outside through pores in the clay. As it evaporates, it takes heat from the pot and its contents."
     },
     {
       "id": "15",
-      "question": "At what temperatures does the process of evaporation take place?",
+      "question": "Which statement about the temperature needed for evaporation is correct?",
       "options": [
         {
           "id": "A",
@@ -364,7 +371,7 @@
         },
         {
           "id": "C",
-          "text": "At all temperatures above freezing, though the rate is much faster at higher temperatures."
+          "text": "It can occur at room temperature, well below boiling"
         },
         {
           "id": "D",
@@ -373,11 +380,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Puddles and damp clothes dry at ordinary temperatures. Boiling is unnecessary for surface evaporation."
     },
     {
       "id": "16",
-      "question": "If you place equal amounts of water in a narrow bottle cap and a wide, flat plate, which will evaporate faster and why?",
+      "question": "Equal small amounts of water are placed in a narrow cap and on a wide plate in the same room. Which usually dries first?",
       "options": [
         {
           "id": "A",
@@ -385,7 +392,7 @@
         },
         {
           "id": "B",
-          "text": "The plate, because it provides a much larger surface area exposed to the air for molecules to escape."
+          "text": "The plate, because a larger water surface is exposed"
         },
         {
           "id": "C",
@@ -398,11 +405,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "More of the water surface is exposed on a wide plate, so more water can evaporate in the same time under similar conditions."
     },
     {
       "id": "17",
-      "question": "Why do wet clothes take significantly longer to dry on a rainy or cloudy day?",
+      "question": "Why do clothes usually dry more slowly in very humid air?",
       "options": [
         {
           "id": "A",
@@ -410,7 +417,7 @@
         },
         {
           "id": "B",
-          "text": "Because the air is already highly humid (saturated with moisture), which severely slows down the rate of evaporation."
+          "text": "The air already contains a lot of water vapour"
         },
         {
           "id": "C",
@@ -423,11 +430,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "High humidity reduces net evaporation from the cloth. Cloud cover alone does not determine the drying rate."
     },
     {
       "id": "18",
-      "question": "What critical role does the process of condensation play in the global water cycle?",
+      "question": "How does condensation help form clouds?",
       "options": [
         {
           "id": "A",
@@ -435,7 +442,7 @@
         },
         {
           "id": "B",
-          "text": "It creates clouds by forcing water vapor to turn back into tiny, suspended liquid droplets."
+          "text": "Vapour changes into tiny droplets suspended in air"
         },
         {
           "id": "C",
@@ -448,11 +455,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Condensation converts water vapour into small droplets. Large numbers of these droplets can make a cloud visible."
     },
     {
       "id": "19",
-      "question": "When the black leather seat of a two-wheeler gets very hot in the summer sun, sprinkling a little water on it cools it down rapidly. Why?",
+      "question": "A little water evaporates from a warm seat. Why can the seat become cooler?",
       "options": [
         {
           "id": "A",
@@ -460,7 +467,7 @@
         },
         {
           "id": "B",
-          "text": "The water evaporates quickly, absorbing the intense thermal heat from the seat to change its state."
+          "text": "Evaporation takes heat from the seat"
         },
         {
           "id": "C",
@@ -473,11 +480,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Evaporation requires energy. Some comes from the warm surface, which loses heat as the water evaporates."
     },
     {
       "id": "20",
-      "question": "What is the primary, overarching source of energy that continuously drives the massive water cycle on Earth?",
+      "question": "What is the main source of energy for evaporation in Earth’s water cycle?",
       "options": [
         {
           "id": "A",
@@ -489,7 +496,7 @@
         },
         {
           "id": "C",
-          "text": "The immense thermal energy from the Sun"
+          "text": "The Sun"
         },
         {
           "id": "D",
@@ -498,11 +505,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Solar energy promotes evaporation from oceans, lakes and land, helping move water into the atmosphere."
     },
     {
       "id": "21",
-      "question": "What is the fundamental, scientific difference between the processes of evaporation and boiling?",
+      "question": "Which statement distinguishes evaporation from boiling?",
       "options": [
         {
           "id": "A",
@@ -510,7 +517,7 @@
         },
         {
           "id": "B",
-          "text": "Evaporation occurs only at the surface of a liquid at any temperature, while boiling is a rapid phase change occurring throughout the entire bulk of the liquid at a specific temperature (boiling point)."
+          "text": "Evaporation occurs at the surface, while boiling produces vapour bubbles throughout the liquid"
         },
         {
           "id": "C",
@@ -523,11 +530,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Water evaporates at an exposed surface below boiling temperature. During boiling, vapour bubbles form throughout the liquid."
     },
     {
       "id": "22",
-      "question": "If you accurately weigh a dry glass of ice water, and then weigh it again 30 minutes later after heavy condensation droplets have formed on the outside, what will you notice?",
+      "question": "A sealed, dry, chilled bottle is weighed before and after drops form outside it. What changes if all the drops stay on it?",
       "options": [
         {
           "id": "A",
@@ -535,7 +542,7 @@
         },
         {
           "id": "B",
-          "text": "The total mass will have slightly increased because condensation added new water molecules from the surrounding air to the outside of the glass."
+          "text": "The measured mass increases because water from the air has collected on it"
         },
         {
           "id": "C",
@@ -548,11 +555,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "The water on the outside came from the surrounding air. Including these drops on the balance adds mass to the sealed bottle and its contents."
     },
     {
       "id": "23",
-      "question": "Why do clouds typically form at high altitudes in the sky rather than close to the ground (excluding specific cases like fog)?",
+      "question": "Why can rising moist air form clouds?",
       "options": [
         {
           "id": "A",
@@ -560,7 +567,7 @@
         },
         {
           "id": "B",
-          "text": "Because warm, moist air is less dense and rises; as it gets higher, the atmospheric pressure and temperature drop, causing the vapor to lose capacity and condense."
+          "text": "It expands and cools, allowing water vapour to condense into droplets"
         },
         {
           "id": "C",
@@ -573,36 +580,36 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Rising moist air can expand and cool enough for water vapour to condense. Near the ground a similar process can form fog."
     },
     {
       "id": "24",
-      "question": "Assertion (A): Solid ice does not flow, while liquid water flows easily. Reason (R): Ice and water are made of the exact same chemical substance.",
+      "question": "A small ice cube keeps its shape in a glass, while liquid water flows. Both are made of water. Does their shared composition explain this difference?",
       "options": [
         {
           "id": "A",
-          "text": "Both A and R are true, and R is the correct explanation of A."
+          "text": "Yes, both must keep the same shape"
         },
         {
           "id": "B",
-          "text": "Both A and R are true, but R is NOT the correct explanation of A (ice doesn't flow due to its rigid molecular lattice, not just because they are the same substance)."
+          "text": "No, their different states explain the difference"
         },
         {
           "id": "C",
-          "text": "A is true, but R is false."
+          "text": "No, because ice is made of another substance"
         },
         {
           "id": "D",
-          "text": "A is false, but R is true."
+          "text": "Yes, liquid water cannot flow"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Ice and liquid water are the same substance, but their particles are arranged differently. Being the same substance does not explain their different behaviour."
     },
     {
       "id": "25",
-      "question": "How do the microscopic structural differences in water molecules explain the distinct macroscopic properties of its three states?",
+      "question": "Which model best explains how ice keeps its shape while water flows and vapour spreads?",
       "options": [
         {
           "id": "A",
@@ -610,7 +617,7 @@
         },
         {
           "id": "B",
-          "text": "In ice, molecules are locked in a rigid lattice; in water, they slide past each other; in vapor, they move freely at high speeds and are widely spaced."
+          "text": "Ice particles keep nearly fixed positions, liquid particles move past one another and gas particles spread widely"
         },
         {
           "id": "C",
@@ -623,11 +630,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Water particles keep their identity in all three states. Their arrangement and freedom to move change."
     },
     {
       "id": "26",
-      "question": "In municipal waste management, heavy sludge from a drain is often left in heaps next to the drain for 3-4 days in the sun. Why is this scientifically done?",
+      "question": "Why does wet sand become lighter when left to dry in the sun?",
       "options": [
         {
           "id": "A",
@@ -635,7 +642,7 @@
         },
         {
           "id": "B",
-          "text": "So the vast amount of water in the sludge evaporates, drastically reducing its volume and making it much lighter and easier to transport."
+          "text": "Some of the water evaporates into the air"
         },
         {
           "id": "C",
@@ -648,11 +655,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Evaporation transfers some of the water into the air, leaving less mass to transport. The solid material does not have to melt."
     },
     {
       "id": "27",
-      "question": "What specific biological process is termed \"transpiration\" in the context of the global water cycle?",
+      "question": "Which process in plants is called transpiration?",
       "options": [
         {
           "id": "A",
@@ -660,7 +667,7 @@
         },
         {
           "id": "B",
-          "text": "The continuous release of invisible water vapor from the stomata (pores) on the leaves of plants into the atmosphere."
+          "text": "Loss of water as vapour, mainly through small pores in leaves"
         },
         {
           "id": "C",
@@ -673,11 +680,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Leaves release water vapour through small openings called stomata, returning water to the atmosphere."
     },
     {
       "id": "28",
-      "question": "If the Earth's average global temperature continues to rise significantly due to climate change, what immediate, macro-level impact will this have on the water cycle?",
+      "question": "What can happen to evaporation from an exposed water surface as it warms, other conditions remaining similar?",
       "options": [
         {
           "id": "A",
@@ -689,7 +696,7 @@
         },
         {
           "id": "C",
-          "text": "Evaporation rates will aggressively increase, putting more moisture into the atmosphere, potentially leading to extreme, heavy rainfall in some areas and severe droughts in others."
+          "text": "More water can enter the air as vapour"
         },
         {
           "id": "D",
@@ -698,11 +705,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "The correct answer is C."
+      "explanation": "Warming can increase evaporation where water is available. The resulting moisture may later condense, and rainfall effects vary by region."
     },
     {
       "id": "29",
-      "question": "Which physical principle best explains why the biological mechanism of sweating cools the human body during exercise?",
+      "question": "Why does evaporating sweat help cool the skin?",
       "options": [
         {
           "id": "A",
@@ -710,7 +717,7 @@
         },
         {
           "id": "B",
-          "text": "Evaporative cooling; as the liquid sweat turns into a gas, it must absorb the required latent heat of vaporization directly from the body, lowering body temperature."
+          "text": "Changing liquid sweat into vapour requires heat from the skin"
         },
         {
           "id": "C",
@@ -723,11 +730,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Sweat takes heat from the skin as it evaporates. Sweat that drips away without evaporating gives less of this cooling effect."
     },
     {
       "id": "30",
-      "question": "Why is the statement \"Water is our responsibility before it is our right\" both scientifically and socially significant?",
+      "question": "Why conserve freshwater even though oceans cover most of Earth’s surface?",
       "options": [
         {
           "id": "A",
@@ -735,7 +742,7 @@
         },
         {
           "id": "B",
-          "text": "While the Earth has vast oceans (71% coverage), usable freshwater is a tiny, finite fraction (approx 2.6%); we must actively conserve it to prevent catastrophic scarcity."
+          "text": "Most water is salty and only some freshwater is readily available for use"
         },
         {
           "id": "C",
@@ -748,7 +755,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "The correct answer is B."
+      "explanation": "Most water on Earth is salty. Much freshwater is frozen or difficult to reach, so supplies of usable freshwater can be limited."
     }
   ]
 }

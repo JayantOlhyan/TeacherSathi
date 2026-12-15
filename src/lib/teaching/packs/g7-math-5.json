@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Determine unknown angles made by intersecting lines and a transversal of parallel lines.",
+    "revision": [
+      "A linear pair totals 180°.",
+      "Vertically opposite angles are equal.",
+      "A transversal makes equal corresponding angles on parallel lines.",
+      "Interior angles on the same side then sum to 180°."
+    ],
+    "misconception": "An angle in the same relative position at another crossing is guaranteed equal only when the two cut lines are parallel.",
+    "activity": "Fold a sheet twice to make parallel creases. Draw a slanting transversal. Trace an angle and slide it to the corresponding corner at the next crossing.",
+    "example": "Two parallel lines are cut by a transversal. One acute angle is 60°. Find its linear partner and its corresponding angle.",
+    "steps": [
+      "The partner and 60° form a straight angle.",
+      "The partner is 180° − 60° = 120°.",
+      "The corresponding angle is 60° because the lines are parallel."
+    ],
+    "exit": "Two lines intersect. One angle is 113°. Give the other three angles.",
+    "answer": "The opposite angle is 113°. Both neighbours are 67°."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "An angle of 35° and x form a linear pair. Find x.",
+      "solution": "They sum to 180°. x = 145°.",
+      "rubric": [
+        "They sum to 180°",
+        "x = 145°"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "At an intersection one angle is 145°. Give the vertically opposite angle with a reason.",
+      "solution": "It is 145°. Vertically opposite angles are equal.",
+      "rubric": [
+        "It is 145°",
+        "Vertically opposite angles are equal"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "A transversal crosses two parallel lines. Find the angle corresponding to 35° and name the property.",
+      "solution": "35°. Corresponding angles are equal for parallel lines.",
+      "rubric": [
+        "35°",
+        "Corresponding angles are equal for parallel lines"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "One angle at a crossing measures 35°. List the other three in order around the point and check the total.",
+      "solution": "First neighbour is 145°. Opposite is 35°, then 145°. Twice (35° + 145°) gives 360°.",
+      "rubric": [
+        "First neighbour is 145°",
+        "Opposite is 35°, then 145°",
+        "Twice (35° + 145°) gives 360°"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Two same-side interior angles are 35° and 140°. Can the lines be parallel?",
+      "solution": "Their sum is 175°. Parallel lines require a sum of 180°. These lines are not parallel.",
+      "rubric": [
+        "Their sum is 175°",
+        "Parallel lines require a sum of 180°",
+        "These lines are not parallel"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A ray splits a right angle. One part measures 35°. Find the other and the difference between the parts.",
+      "solution": "A right angle is 90°. The other is 55°. The difference is 20°.",
+      "rubric": [
+        "A right angle is 90°",
+        "The other is 55°",
+        "The difference is 20°"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "At a crossing one angle is 35°. A ray bisects its adjacent linear partner. Find both halves, the angle opposite 35° and check the straight angle.",
+      "solution": "The linear partner is 145°. Both halves are 72.5°. The opposite angle is 35°. 35° + 2 × 72.5° = 180°.",
+      "rubric": [
+        "The linear partner is 145°",
+        "Both halves are 72.5°",
+        "The opposite angle is 35°",
+        "35° + 2 × 72.5° = 180°"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "On two parallel lines cut by a transversal an interior angle is 145°. Find its alternate interior angle, its same-side interior partner and the difference. State reasons.",
+      "solution": "Alternate interior angles agree, giving 145°. Same-side interior angles total 180°. The partner is 35°. Their difference is 110°.",
+      "rubric": [
+        "Alternate interior angles agree, giving 145°",
+        "Same-side interior angles total 180°",
+        "The partner is 35°",
+        "Their difference is 110°"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A transversal crosses parallel lines. One angle is 35°. Count each angle size among all eight angles. Verify the total.",
+      "solution": "Each crossing has two opposite 35° angles. The other pair at each crossing measures 145° each. There are four of each size since corresponding angles agree. 4 × (35° + 145°) = 720°.",
+      "rubric": [
+        "Each crossing has two opposite 35° angles",
+        "The other pair at each crossing measures 145° each",
+        "There are four of each size since corresponding angles agree",
+        "4 × (35° + 145°) = 720°"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "An angle of 52° and x form a linear pair. Find x.",
+      "solution": "They sum to 180°. x = 128°.",
+      "rubric": [
+        "They sum to 180°",
+        "x = 128°"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "At an intersection one angle is 128°. Give the vertically opposite angle with a reason.",
+      "solution": "It is 128°. Vertically opposite angles are equal.",
+      "rubric": [
+        "It is 128°",
+        "Vertically opposite angles are equal"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "A transversal crosses two parallel lines. Find the angle corresponding to 52° and name the property.",
+      "solution": "52°. Corresponding angles are equal for parallel lines.",
+      "rubric": [
+        "52°",
+        "Corresponding angles are equal for parallel lines"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "One angle at a crossing measures 52°. List the other three in order around the point and check the total.",
+      "solution": "First neighbour is 128°. Opposite is 52°, then 128°. Twice (52° + 128°) gives 360°.",
+      "rubric": [
+        "First neighbour is 128°",
+        "Opposite is 52°, then 128°",
+        "Twice (52° + 128°) gives 360°"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Parallel lines are cut by a transversal. One interior angle is 52°. Find its same-side interior partner. Could the partner be 123°?",
+      "solution": "Same-side interior angles must sum to 180°. 180° − 52° = 128°. No, 123° falls short by 5°.",
+      "rubric": [
+        "Same-side interior angles must sum to 180°",
+        "180° − 52° = 128°",
+        "No, 123° falls short by 5°"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A ray splits a right angle. One part measures 52°. Find the other and the difference between the parts.",
+      "solution": "A right angle is 90°. The other is 38°. The difference is 14°.",
+      "rubric": [
+        "A right angle is 90°",
+        "The other is 38°",
+        "The difference is 14°"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "At a crossing one angle is 52°. A ray bisects its adjacent linear partner. Find both halves, the angle opposite 52° and check the straight angle.",
+      "solution": "The linear partner is 128°. Both halves are 64°. The opposite angle is 52°. 52° + 2 × 64° = 180°.",
+      "rubric": [
+        "The linear partner is 128°",
+        "Both halves are 64°",
+        "The opposite angle is 52°",
+        "52° + 2 × 64° = 180°"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "On two parallel lines cut by a transversal an interior angle is 128°. Find its alternate interior angle, its same-side interior partner and the difference. State reasons.",
+      "solution": "Alternate interior angles agree, giving 128°. Same-side interior angles total 180°. The partner is 52°. Their difference is 76°.",
+      "rubric": [
+        "Alternate interior angles agree, giving 128°",
+        "Same-side interior angles total 180°",
+        "The partner is 52°",
+        "Their difference is 76°"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A transversal crosses parallel lines. One angle is 52°. Count each angle size among all eight angles. Verify the total.",
+      "solution": "Each crossing has two opposite 52° angles. The other pair at each crossing measures 128° each. There are four of each size since corresponding angles agree. 4 × (52° + 128°) = 720°.",
+      "rubric": [
+        "Each crossing has two opposite 52° angles",
+        "The other pair at each crossing measures 128° each",
+        "There are four of each size since corresponding angles agree",
+        "4 × (52° + 128°) = 720°"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "An angle of 77° and x form a linear pair. Find x.",
+      "solution": "They sum to 180°. x = 103°.",
+      "rubric": [
+        "They sum to 180°",
+        "x = 103°"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "At an intersection one angle is 103°. Give the vertically opposite angle with a reason.",
+      "solution": "It is 103°. Vertically opposite angles are equal.",
+      "rubric": [
+        "It is 103°",
+        "Vertically opposite angles are equal"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "A transversal crosses two parallel lines. Find the angle corresponding to 77° and name the property.",
+      "solution": "77°. Corresponding angles are equal for parallel lines.",
+      "rubric": [
+        "77°",
+        "Corresponding angles are equal for parallel lines"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "One angle at a crossing measures 77°. List the other three in order around the point and check the total.",
+      "solution": "First neighbour is 103°. Opposite is 77°, then 103°. Twice (77° + 103°) gives 360°.",
+      "rubric": [
+        "First neighbour is 103°",
+        "Opposite is 77°, then 103°",
+        "Twice (77° + 103°) gives 360°"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A transversal makes same-side interior angles of 77° and 103°. A classmate says only equal angles can prove parallelism. Decide and justify.",
+      "solution": "77° + 103° = 180°. Supplementary same-side interior angles imply parallel lines. The lines are parallel even though these angles differ.",
+      "rubric": [
+        "77° + 103° = 180°",
+        "Supplementary same-side interior angles imply parallel lines",
+        "The lines are parallel even though these angles differ"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A ray splits a right angle. One part measures 77°. Find the other and the difference between the parts.",
+      "solution": "A right angle is 90°. The other is 13°. The difference is 64°.",
+      "rubric": [
+        "A right angle is 90°",
+        "The other is 13°",
+        "The difference is 64°"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "At a crossing one angle is 77°. A ray bisects its adjacent linear partner. Find both halves, the angle opposite 77° and check the straight angle.",
+      "solution": "The linear partner is 103°. Both halves are 51.5°. The opposite angle is 77°. 77° + 2 × 51.5° = 180°.",
+      "rubric": [
+        "The linear partner is 103°",
+        "Both halves are 51.5°",
+        "The opposite angle is 77°",
+        "77° + 2 × 51.5° = 180°"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "On two parallel lines cut by a transversal an interior angle is 103°. Find its alternate interior angle, its same-side interior partner and the difference. State reasons.",
+      "solution": "Alternate interior angles agree, giving 103°. Same-side interior angles total 180°. The partner is 77°. Their difference is 26°.",
+      "rubric": [
+        "Alternate interior angles agree, giving 103°",
+        "Same-side interior angles total 180°",
+        "The partner is 77°",
+        "Their difference is 26°"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A transversal crosses parallel lines. One angle is 77°. Count each angle size among all eight angles. Verify the total.",
+      "solution": "Each crossing has two opposite 77° angles. The other pair at each crossing measures 103° each. There are four of each size since corresponding angles agree. 4 × (77° + 103°) = 720°.",
+      "rubric": [
+        "Each crossing has two opposite 77° angles",
+        "The other pair at each crossing measures 103° each",
+        "There are four of each size since corresponding angles agree",
+        "4 × (77° + 103°) = 720°"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "What angle is made by perpendicular lines? How many such angles occur at the crossing?",
+      "solution": "90°. Four.",
+      "rubric": [
+        "90°",
+        "Four"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Two equal angles form a linear pair. Determine both and classify the lines.",
+      "solution": "They sum to 180°. Each is 90°. The lines are perpendicular.",
+      "rubric": [
+        "They sum to 180°",
+        "Each is 90°",
+        "The lines are perpendicular"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A pupil claims any two equal angles at one crossing must be opposite. Give a counterexample, state the angle sizes and explain.",
+      "solution": "Draw perpendicular lines. Choose two adjacent angles. Both measure 90°. They share an arm and so are not vertically opposite.",
+      "rubric": [
+        "Draw perpendicular lines",
+        "Choose two adjacent angles",
+        "Both measure 90°",
+        "They share an arm and so are not vertically opposite"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 1,
+    "edition": "January 2026 reprint",
+    "chapter": 5,
+    "title": "Parallel and Intersecting Lines",
+    "pages": "106–126",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp105.pdf"
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which is a direct observation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A shadow measures 20 cm."
+        },
+        {
+          "id": "B",
+          "text": "The light must be weak."
+        },
+        {
+          "id": "C",
+          "text": "The lamp caused a fault."
+        },
+        {
+          "id": "D",
+          "text": "Tomorrow’s shadow will be longer."
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "The measurement reports what was recorded without inferring a cause."
+    },
+    {
+      "id": "2",
+      "question": "Why use a scientific model?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To guarantee certainty"
+        },
+        {
+          "id": "B",
+          "text": "To reproduce every detail"
+        },
+        {
+          "id": "C",
+          "text": "To avoid all tests"
+        },
+        {
+          "id": "D",
+          "text": "To focus on relevant features"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "A model simplifies a system for a particular question."
+    },
+    {
+      "id": "3",
+      "question": "What does a scientific equation express?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A complete picture of nature"
+        },
+        {
+          "id": "B",
+          "text": "A personal preference"
+        },
+        {
+          "id": "C",
+          "text": "A relationship among quantities"
+        },
+        {
+          "id": "D",
+          "text": "An untestable belief"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "An equation states a quantitative relationship concisely."
+    },
+    {
+      "id": "4",
+      "question": "When could a moving bus be modelled as a point?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tracking its position along a long highway"
+        },
+        {
+          "id": "B",
+          "text": "Measuring seat width"
+        },
+        {
+          "id": "C",
+          "text": "Designing its doors"
+        },
+        {
+          "id": "D",
+          "text": "Counting its tyres"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The bus dimensions are small compared with the trip distance."
+    },
+    {
+      "id": "5",
+      "question": "Which question can be tested by measurements?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Which colour is most beautiful?"
+        },
+        {
+          "id": "B",
+          "text": "Does a longer pendulum take more time per swing?"
+        },
+        {
+          "id": "C",
+          "text": "Which shape is luckiest?"
+        },
+        {
+          "id": "D",
+          "text": "Which song is nicest?"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Both pendulum length and time per swing are measurable."
+    },
+    {
+      "id": "6",
+      "question": "What distinguishes a scientific theory from a mere guess?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It must be a single equation."
+        },
+        {
+          "id": "B",
+          "text": "It can never change."
+        },
+        {
+          "id": "C",
+          "text": "It needs no observations."
+        },
+        {
+          "id": "D",
+          "text": "It explains observations using evidence."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "A theory connects established observations through a tested explanation."
+    },
+    {
+      "id": "7",
+      "question": "A prediction fails repeatedly. What should investigators do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accept the prediction by vote."
+        },
+        {
+          "id": "B",
+          "text": "Delete the results."
+        },
+        {
+          "id": "C",
+          "text": "Check methods and reconsider assumptions."
+        },
+        {
+          "id": "D",
+          "text": "Ignore all future tests."
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Reliable contrary evidence can reveal where a model needs revision."
+    },
+    {
+      "id": "8",
+      "question": "Why record units with a length?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To make every measurement exact"
+        },
+        {
+          "id": "B",
+          "text": "To distinguish values such as 3 mm and 3 m"
+        },
+        {
+          "id": "C",
+          "text": "To remove instrument error"
+        },
+        {
+          "id": "D",
+          "text": "To ensure a larger value"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "A number alone does not identify the measurement scale."
+    },
+    {
+      "id": "9",
+      "question": "A tap loses about two drops each second. Estimate the number in an hour at that rate.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3600"
+        },
+        {
+          "id": "B",
+          "text": "120"
+        },
+        {
+          "id": "C",
+          "text": "7200"
+        },
+        {
+          "id": "D",
+          "text": "1440"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "One hour contains 3600 seconds, giving roughly twice as many drops."
+    },
+    {
+      "id": "10",
+      "question": "Two models both fit earlier measurements. What test helps distinguish them?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Choose the longer equation."
+        },
+        {
+          "id": "B",
+          "text": "Measure under conditions where they predict different results."
+        },
+        {
+          "id": "C",
+          "text": "Repeat only the shared prediction."
+        },
+        {
+          "id": "D",
+          "text": "Count how many people like each."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "A discriminating test provides evidence favouring one prediction over the other."
+    }
+  ]
+}

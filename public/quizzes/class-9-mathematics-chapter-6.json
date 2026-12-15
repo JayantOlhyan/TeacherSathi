@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What does the constant π represent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Radius divided by circumference"
+        },
+        {
+          "id": "B",
+          "text": "Diameter divided by radius"
+        },
+        {
+          "id": "C",
+          "text": "Area divided by diameter"
+        },
+        {
+          "id": "D",
+          "text": "Circumference divided by diameter"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "The circumference to diameter ratio is constant for all circles."
+    },
+    {
+      "id": "2",
+      "question": "What is the perimeter of a 7 cm by 4 cm rectangle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11 cm"
+        },
+        {
+          "id": "B",
+          "text": "28 cm"
+        },
+        {
+          "id": "C",
+          "text": "22 cm"
+        },
+        {
+          "id": "D",
+          "text": "14 cm"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "There are two sides of each length, giving 2 × 11 cm."
+    },
+    {
+      "id": "3",
+      "question": "A triangle has base 12 m and perpendicular height 5 m. Find its area.",
+      "options": [
+        {
+          "id": "A",
+          "text": "34 m²"
+        },
+        {
+          "id": "B",
+          "text": "60 m²"
+        },
+        {
+          "id": "C",
+          "text": "17 m²"
+        },
+        {
+          "id": "D",
+          "text": "30 m²"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Half the base times the height gives 30 m²."
+    },
+    {
+      "id": "4",
+      "question": "What is the circumference of a circle of radius 9 cm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18π cm"
+        },
+        {
+          "id": "B",
+          "text": "9π cm"
+        },
+        {
+          "id": "C",
+          "text": "81π cm"
+        },
+        {
+          "id": "D",
+          "text": "36π cm"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The diameter is 18 cm, so circumference is 18π cm."
+    },
+    {
+      "id": "5",
+      "question": "A quarter circle has radius 8 cm. What is its arc length?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16π cm"
+        },
+        {
+          "id": "B",
+          "text": "8π cm"
+        },
+        {
+          "id": "C",
+          "text": "4π cm"
+        },
+        {
+          "id": "D",
+          "text": "2π cm"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "One quarter of the circumference 16π cm is 4π cm."
+    },
+    {
+      "id": "6",
+      "question": "Find the semiperimeter of a triangle with sides 5, 6 and 7 cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "18 cm"
+        },
+        {
+          "id": "B",
+          "text": "9 cm"
+        },
+        {
+          "id": "C",
+          "text": "12 cm"
+        },
+        {
+          "id": "D",
+          "text": "8 cm"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "The semiperimeter is half the sum of the three sides."
+    },
+    {
+      "id": "7",
+      "question": "A circular garden has diameter 14 m. Find its area.",
+      "options": [
+        {
+          "id": "A",
+          "text": "49π m²"
+        },
+        {
+          "id": "B",
+          "text": "196π m²"
+        },
+        {
+          "id": "C",
+          "text": "14π m²"
+        },
+        {
+          "id": "D",
+          "text": "7π m²"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The radius is 7 m and the area is π times its square."
+    },
+    {
+      "id": "8",
+      "question": "Find the perimeter of a semicircle including its diameter if the radius is 5 cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(5π + 5) cm"
+        },
+        {
+          "id": "B",
+          "text": "5π cm"
+        },
+        {
+          "id": "C",
+          "text": "(10π + 5) cm"
+        },
+        {
+          "id": "D",
+          "text": "(5π + 10) cm"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Add the 10 cm straight edge to half the circumference."
+    },
+    {
+      "id": "9",
+      "question": "Use Heron’s formula for sides 13, 14 and 15 cm. What is the area?",
+      "options": [
+        {
+          "id": "A",
+          "text": "42 cm²"
+        },
+        {
+          "id": "B",
+          "text": "84 cm²"
+        },
+        {
+          "id": "C",
+          "text": "90 cm²"
+        },
+        {
+          "id": "D",
+          "text": "168 cm²"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "With s = 21, the area is √(21 × 8 × 7 × 6) = 84 cm²."
+    },
+    {
+      "id": "10",
+      "question": "A square lawn has side 10 m. A uniform path 2 m wide surrounds it outside. Find the path’s area.",
+      "options": [
+        {
+          "id": "A",
+          "text": "40 m²"
+        },
+        {
+          "id": "B",
+          "text": "44 m²"
+        },
+        {
+          "id": "C",
+          "text": "96 m²"
+        },
+        {
+          "id": "D",
+          "text": "196 m²"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "The outer side gains 2 m at each end. Subtract 10² from 14²."
+    }
+  ]
+}

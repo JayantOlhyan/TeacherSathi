@@ -1,4 +1,11 @@
 {
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Health: The Ultimate Treasure",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu103.pdf",
+    "pages": "28–45"
+  },
   "questions": [
     {
       "id": "1",
@@ -23,7 +30,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Health also includes how we relate to other people and participate in our community."
     },
     {
       "id": "2",
@@ -48,7 +55,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Infectious agents can pass between people directly or indirectly through air, food, water or vectors."
     },
     {
       "id": "3",
@@ -73,7 +80,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Moving regularly strengthens muscles and supports heart and mental health."
     },
     {
       "id": "4",
@@ -98,7 +105,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The immune system recognises and responds to harmful agents such as disease-causing microbes."
     },
     {
       "id": "5",
@@ -123,7 +130,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "An infected Aedes mosquito can pass the dengue virus to a person through a bite."
     },
     {
       "id": "6",
@@ -148,11 +155,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The index combines information about air pollutants to indicate how polluted the air is."
     },
     {
       "id": "7",
-      "question": "Who is credited with discovering the world's first antibiotic, penicillin?",
+      "question": "Who discovered penicillin?",
       "options": [
         {
           "id": "A",
@@ -173,7 +180,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Fleming noticed that bacteria did not grow near a particular mould. His observation led to penicillin."
     },
     {
       "id": "8",
@@ -198,7 +205,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Symptoms are experiences reported by a person. A measured temperature is an example of a sign."
     },
     {
       "id": "9",
@@ -223,7 +230,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "These foods supply fibre, vitamins and minerals as part of a varied diet."
     },
     {
       "id": "10",
@@ -248,7 +255,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Diabetes affects the regulation of blood glucose. It does not spread by contact with someone who has it."
     },
     {
       "id": "11",
@@ -273,11 +280,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Immune memory can help the body respond faster when it encounters the same germ later."
     },
     {
       "id": "12",
-      "question": "Why is excessive and unregulated screen time on social media considered harmful to overall health?",
+      "question": "How could excessive late-night screen use affect well-being?",
       "options": [
         {
           "id": "A",
@@ -285,7 +292,7 @@
         },
         {
           "id": "B",
-          "text": "It can lead to severe loneliness, poor sleep patterns, and negatively impact mental well-being"
+          "text": "It may disrupt sleep and reduce time with friends."
         },
         {
           "id": "C",
@@ -298,7 +305,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Time online late at night can displace sleep and leave less time for in-person friendships."
     },
     {
       "id": "13",
@@ -323,7 +330,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Cholera bacteria can reach people through food or water contaminated with faeces."
     },
     {
       "id": "14",
@@ -335,7 +342,7 @@
         },
         {
           "id": "B",
-          "text": "They are specifically effective against bacterial infections"
+          "text": "They can treat certain bacterial infections."
         },
         {
           "id": "C",
@@ -348,7 +355,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Antibiotics act on bacteria. They cannot treat viral infections such as the common cold."
     },
     {
       "id": "15",
@@ -373,11 +380,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Tobacco smoke harms lung tissue and nicotine can lead to dependence."
     },
     {
       "id": "16",
-      "question": "How do strict personal hygiene practices effectively prevent the onset of diseases?",
+      "question": "How can handwashing reduce the spread of infection?",
       "options": [
         {
           "id": "A",
@@ -385,7 +392,7 @@
         },
         {
           "id": "B",
-          "text": "They physically eliminate pathogens from the hands and body before an infection can take root"
+          "text": "It removes many germs from hands."
         },
         {
           "id": "C",
@@ -398,7 +405,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Soap and water help remove germs before they can move from hands to food or the mouth."
     },
     {
       "id": "17",
@@ -423,11 +430,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Uncovered waste attracts flies and standing water provides places for mosquitoes to breed."
     },
     {
       "id": "18",
-      "question": "Respiratory conditions like asthma are most frequently triggered and worsened by:",
+      "question": "Which environmental factor can worsen asthma symptoms?",
       "options": [
         {
           "id": "A",
@@ -448,7 +455,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Smoke and other pollutants can irritate airways. Triggers may differ between people."
     },
     {
       "id": "19",
@@ -473,11 +480,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Gentle movement and attention to breathing can help some people relax and manage everyday stress."
     },
     {
       "id": "20",
-      "question": "Why are non-communicable diseases (NCDs) seeing a sharp rise among young people today?",
+      "question": "Which habits can increase the risk of some non-communicable diseases?",
       "options": [
         {
           "id": "A",
@@ -485,7 +492,7 @@
         },
         {
           "id": "B",
-          "text": "Due to rapid shifts toward unhealthy eating (junk food) and highly sedentary lifestyles with insufficient physical activity"
+          "text": "Little physical activity and an unbalanced diet"
         },
         {
           "id": "C",
@@ -498,7 +505,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Too little movement and poorly balanced meals are two modifiable risks among many influences on health."
     },
     {
       "id": "21",
@@ -510,7 +517,7 @@
         },
         {
           "id": "B",
-          "text": "It drives antibiotic resistance, allowing bacteria to mutate and rendering the drugs ineffective in the future"
+          "text": "It can favour resistant bacteria, making infections harder to treat."
         },
         {
           "id": "C",
@@ -523,11 +530,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Bacteria that survive treatment can multiply. The bacteria become resistant, not the person."
     },
     {
       "id": "22",
-      "question": "A teenager feels isolated, stops interacting with peers, and relies entirely on a smartphone, leading to severe weight loss and chronic headaches. This complex scenario highlights a breakdown in which specific aspect of health?",
+      "question": "A student feels lonely, avoids friends and reports frequent headaches. Which aspects of health are involved?",
       "options": [
         {
           "id": "A",
@@ -539,7 +546,7 @@
         },
         {
           "id": "C",
-          "text": "Mental and social well-being, which subsequently degrades physical health"
+          "text": "Mental, social and physical health"
         },
         {
           "id": "D",
@@ -548,11 +555,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Loneliness, withdrawal from friends and physical complaints illustrate different dimensions of health. The example alone cannot identify a cause."
     },
     {
       "id": "23",
-      "question": "Modern vaccines are typically manufactured using:",
+      "question": "What can a vaccine use to prepare the immune system?",
       "options": [
         {
           "id": "A",
@@ -560,7 +567,7 @@
         },
         {
           "id": "B",
-          "text": "Weakened, dead, or inactive fragments of pathogens that cannot cause the disease but trigger an immune response"
+          "text": "An inactivated germ, a part of a germ or instructions for making a harmless part"
         },
         {
           "id": "C",
@@ -573,11 +580,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Vaccines introduce a recognisable target or instructions for making one, helping the immune system remember it."
     },
     {
       "id": "24",
-      "question": "How do communicable and non-communicable diseases differ fundamentally in their epidemiological transmission?",
+      "question": "How do communicable and non-communicable diseases differ?",
       "options": [
         {
           "id": "A",
@@ -585,7 +592,7 @@
         },
         {
           "id": "B",
-          "text": "Communicable diseases spread via pathogens through vectors, air, or water; non-communicable diseases result from lifestyle or genetics and cannot be passed person-to-person"
+          "text": "Communicable diseases can spread between hosts. Non-communicable diseases do not spread that way."
         },
         {
           "id": "C",
@@ -598,11 +605,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Cholera can pass through contaminated water. Diabetes does not spread from person to person."
     },
     {
       "id": "25",
-      "question": "In the event of a severe flu outbreak in a school, which immediate administrative action is scientifically the most effective at halting the spread?",
+      "question": "Which school measures can help reduce the spread of flu?",
       "options": [
         {
           "id": "A",
@@ -614,7 +621,7 @@
         },
         {
           "id": "C",
-          "text": "Mandate frequent handwashing and require symptomatic students to isolate at home"
+          "text": "Encourage students to stay home while sick, improve ventilation and promote handwashing."
         },
         {
           "id": "D",
@@ -623,11 +630,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Reducing contact while ill, improving ventilation and cleaning hands can limit opportunities for transmission."
     },
     {
       "id": "26",
-      "question": "According to traditional Ayurvedic concepts integrated into holistic health models, physical well-being relies heavily on consuming food suited to an individual's:",
+      "question": "In Ayurvedic terminology, what word describes a person’s natural constitution?",
       "options": [
         {
           "id": "A",
@@ -648,11 +655,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "In Ayurvedic tradition, prakriti describes an individual’s constitution. It is a traditional classification."
     },
     {
       "id": "27",
-      "question": "Why are diseases like diabetes and cardiovascular conditions now considered a rapidly growing, major public health threat in India?",
+      "question": "Which factors can raise the risk of both type 2 diabetes and cardiovascular disease?",
       "options": [
         {
           "id": "A",
@@ -664,7 +671,7 @@
         },
         {
           "id": "C",
-          "text": "Because rapid urbanization has caused drastic shifts to sedentary lifestyles and processed diets, increasing their prevalence"
+          "text": "Physical inactivity and an unhealthy diet"
         },
         {
           "id": "D",
@@ -673,7 +680,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Some risk factors are shared across conditions. Diet and activity matter alongside age, family history and environment."
     },
     {
       "id": "28",
@@ -698,7 +705,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A thermometer gives an observable reading, while only the person can describe how nauseated they feel."
     },
     {
       "id": "29",
@@ -723,11 +730,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Seasonal records help communities plan prevention before cases rise, including removing standing water."
     },
     {
       "id": "30",
-      "question": "If a person's immune system is chronically weakened by severe psychological stress, what is the most likely physical outcome according to psychosomatic medicine?",
+      "question": "How might long-lasting stress affect daily well-being?",
       "options": [
         {
           "id": "A",
@@ -735,7 +742,7 @@
         },
         {
           "id": "B",
-          "text": "They experience increased disease susceptibility, slower healing, and severely disrupted sleep patterns"
+          "text": "It may disturb sleep and make concentrating harder."
         },
         {
           "id": "C",
@@ -748,7 +755,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Sleep, mood and physical well-being can influence each other. An effect is possible without being inevitable."
     }
   ]
 }

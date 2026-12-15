@@ -1,4 +1,10 @@
 {
+  "source": {
+    "book": "Poorvi",
+    "title": "The Case of the Fifth Word",
+    "url": "https://ncert.nic.in/textbook/pdf/hepr103.pdf",
+    "edition": "Reprint 2026–27"
+  },
   "questions": [
     {
       "id": "1",
@@ -23,7 +29,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "The nickname compares the boy’s store of facts with a reference work covering many subjects."
     },
     {
       "id": "2",
@@ -48,7 +54,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "His parents and teachers use Leroy, while most other people call him by his nickname."
     },
     {
       "id": "3",
@@ -73,7 +79,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "Chief Brown is responsible for police investigations and takes particularly puzzling cases home to discuss."
     },
     {
       "id": "4",
@@ -98,7 +104,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "The old case concerns a robbery at the Diamond Mart on Sixth Avenue, where valuable jewellery disappeared."
     },
     {
       "id": "5",
@@ -123,7 +129,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "Chief Brown suspected Tim Nolan and Daniel Davenport, though he lacked enough evidence to establish their guilt."
     },
     {
       "id": "6",
@@ -148,11 +154,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "Chief Brown explains that the two became friends in a South Carolina prison before Nolan settled in Idaville."
     },
     {
       "id": "7",
-      "question": "What did Nolan leave on his kitchen table right before he died?",
+      "question": "What was attached to the will on Nolan’s kitchen table?",
       "options": [
         {
           "id": "A",
@@ -160,7 +166,7 @@
         },
         {
           "id": "B",
-          "text": "A desk calendar sheet with a strange four-word code"
+          "text": "A desk calendar sheet bearing a four-word code"
         },
         {
           "id": "C",
@@ -173,7 +179,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "A calendar sheet was clipped to Nolan’s will. The sheet gives Leroy a clue to the subject of the code."
     },
     {
       "id": "8",
@@ -198,7 +204,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "Chief Brown copies the sequence into his notebook. The order matters because each entry represents a successive weekday."
     },
     {
       "id": "9",
@@ -223,7 +229,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "The family is still eating soup when the detective asks the question that unlocks the puzzle."
     },
     {
       "id": "10",
@@ -248,7 +254,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "Leroy keeps quiet about helping because he wants to fit in with the other boys."
     },
     {
       "id": "11",
@@ -260,7 +266,7 @@
         },
         {
           "id": "B",
-          "text": "He read many books and had an incredibly amazing memory for facts"
+          "text": "He reads widely and remembers what he learns."
         },
         {
           "id": "C",
@@ -273,36 +279,36 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "The boy reads widely and remembers facts, so his friends liken him to a whole library."
     },
     {
       "id": "12",
-      "question": "Why did Davenport mysteriously disappear right after the robbery?",
+      "question": "What does Chief Brown know about Davenport after the robbery?",
       "options": [
         {
           "id": "A",
-          "text": "He got a new job"
+          "text": "He started a new job."
         },
         {
           "id": "B",
-          "text": "He desperately wanted to avoid being caught by the investigating police"
+          "text": "He has not been seen since the robbery."
         },
         {
           "id": "C",
-          "text": "He hated Nolan"
+          "text": "He moved in with Mrs. Brown."
         },
         {
           "id": "D",
-          "text": "He went on vacation"
+          "text": "He opened a shop."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "The chief reports that no one has seen Davenport since the robbery. He does not establish why Davenport left."
     },
     {
       "id": "13",
-      "question": "Why did Nolan write the message in a complex code rather than plain text?",
+      "question": "Why use a code in the message for Davenport?",
       "options": [
         {
           "id": "A",
@@ -310,7 +316,7 @@
         },
         {
           "id": "B",
-          "text": "To secretly and safely tell Davenport where the stolen jewellery was hidden"
+          "text": "It could point Davenport to the jewellery without revealing the location openly."
         },
         {
           "id": "C",
@@ -323,11 +329,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "Davenport would be looking for a hiding place. An ordinary reader might take the note for a random list of words."
     },
     {
       "id": "14",
-      "question": "How did Mrs. Brown incorrectly try to solve the code?",
+      "question": "How does Mrs. Brown first approach the four words?",
       "options": [
         {
           "id": "A",
@@ -335,7 +341,7 @@
         },
         {
           "id": "B",
-          "text": "She tried interpreting the words literally based on geography and tribal language"
+          "text": "She tries to explain each word separately."
         },
         {
           "id": "C",
@@ -348,7 +354,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "She recalls grammar, the name of a people and a country. These separate meanings do not reveal the link between the words."
     },
     {
       "id": "15",
@@ -360,7 +366,7 @@
         },
         {
           "id": "B",
-          "text": "They were anagrams of the first four days of the week with the letters 'd-a-y' removed"
+          "text": "They rearrange the letters left after removing DAY from Monday through Thursday."
         },
         {
           "id": "C",
@@ -373,11 +379,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "Removing DAY from MONDAY leaves MON. Rearranging those letters gives NOM, and the next three days follow the same rule."
     },
     {
       "id": "16",
-      "question": "What was the hidden \"fifth word\" that Encyclopedia figured out?",
+      "question": "What is the unwritten fifth word of the code?",
       "options": [
         {
           "id": "A",
@@ -385,7 +391,7 @@
         },
         {
           "id": "B",
-          "text": "Friday (spelled as Fir)"
+          "text": "Fir"
         },
         {
           "id": "C",
@@ -398,11 +404,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "Friday comes next in the weekday sequence. Its first three letters can be rearranged to name a tree."
     },
     {
       "id": "17",
-      "question": "What specific question did Encyclopedia ask his father to confirm his theory?",
+      "question": "What does Leroy ask his father to check?",
       "options": [
         {
           "id": "A",
@@ -410,7 +416,7 @@
         },
         {
           "id": "B",
-          "text": "\"Is there a young fir tree in Mr. Nolan's nursery?\""
+          "text": "Whether Nolan’s palm-tree nursery contains a young fir"
         },
         {
           "id": "C",
@@ -423,36 +429,36 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "A fir would be unusual among palm trees. Chief Brown confirms there is exactly one in the nursery."
     },
     {
       "id": "18",
-      "question": "Why was the jewellery cleverly hidden under a \"fir\" tree?",
+      "question": "How does Friday lead to the hiding place?",
       "options": [
         {
           "id": "A",
-          "text": "Because 'Fir' sounds exactly like the remaining letters of Friday without 'day'"
+          "text": "Remove day and rearrange FRI to FIR."
         },
         {
           "id": "B",
-          "text": "Because fir trees are very tall"
+          "text": "Read Friday backwards."
         },
         {
           "id": "C",
-          "text": "Because Davenport liked trees"
+          "text": "Translate Friday into another language."
         },
         {
           "id": "D",
-          "text": "Because it was Christmas"
+          "text": "Count the letters in Friday."
         }
       ],
       "difficulty": "Medium",
       "correctAnswerId": "A",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "The rearranged letters name the tree growing in the container of earth where the jewellery is found."
     },
     {
       "id": "19",
-      "question": "Why couldn't Chief Brown tell people his son solved the complex crimes?",
+      "question": "Why does Chief Brown keep quiet about his son’s help?",
       "options": [
         {
           "id": "A",
@@ -460,7 +466,7 @@
         },
         {
           "id": "B",
-          "text": "No one would ever believe that a young eighth grader was the best detective alive"
+          "text": "He doubts that others would believe an eighth grader solved the cases."
         },
         {
           "id": "C",
@@ -473,7 +479,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "The narrator’s repeated questions convey the chief’s doubt that people would credit a schoolboy with solving such cases."
     },
     {
       "id": "20",
@@ -485,7 +491,7 @@
         },
         {
           "id": "B",
-          "text": "A strong intuitive feeling or guess based on experience"
+          "text": "A strong intuitive guess"
         },
         {
           "id": "C",
@@ -498,7 +504,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "The chief suspects the men hid the stolen property until interest faded, but he has no proof at that point."
     },
     {
       "id": "21",
@@ -510,7 +516,7 @@
         },
         {
           "id": "B",
-          "text": "To make a formal, legally binding statement in court"
+          "text": "Give evidence formally in court"
         },
         {
           "id": "C",
@@ -523,11 +529,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "The clerk is uncertain whom she recognised and therefore declines to give formal evidence against Nolan."
     },
     {
       "id": "22",
-      "question": "What does Mrs. Brown's attempt to solve the puzzle reveal about her character?",
+      "question": "What does Mrs. Brown’s first attempt reveal about her?",
       "options": [
         {
           "id": "A",
@@ -535,7 +541,7 @@
         },
         {
           "id": "B",
-          "text": "She is highly analytical and knowledgeable, even if she missed the specific lateral trick"
+          "text": "She knows several subjects but misses the pattern connecting the words."
         },
         {
           "id": "C",
@@ -548,11 +554,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "Her knowledge as a former teacher helps her recognise possible meanings even though she misses the calendar pattern."
     },
     {
       "id": "23",
-      "question": "The code relies specifically on which complex linguistic trick?",
+      "question": "Which two steps produce the coded words?",
       "options": [
         {
           "id": "A",
@@ -560,7 +566,7 @@
         },
         {
           "id": "B",
-          "text": "Orthographic manipulation (removing letters and anagramming the remainder)"
+          "text": "Dropping a common ending and rearranging the remaining letters"
         },
         {
           "id": "C",
@@ -573,11 +579,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "For example, TUES becomes UTES after the last three letters of Tuesday are dropped and the remaining letters rearranged."
     },
     {
       "id": "24",
-      "question": "How does Encyclopedia's approach vastly differ from an adult's approach?",
+      "question": "How does Leroy’s method differ from his mother’s?",
       "options": [
         {
           "id": "A",
@@ -585,7 +591,7 @@
         },
         {
           "id": "B",
-          "text": "He looks for simple, lateral logic patterns rather than overcomplicating it with vast knowledge"
+          "text": "He uses the calendar as a clue and looks for a pattern."
         },
         {
           "id": "C",
@@ -598,7 +604,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "Mrs. Brown considers definitions. Leroy uses the paper the message was written on to connect the words with a sequence."
     },
     {
       "id": "25",
@@ -610,7 +616,7 @@
         },
         {
           "id": "B",
-          "text": "Age and formal authority do not exclusively determine intelligence and sharp reasoning"
+          "text": "Careful reasoning can come from someone of any age."
         },
         {
           "id": "C",
@@ -623,7 +629,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "The experienced chief brings the problem home, and a schoolboy spots the relationship that the adults missed."
     },
     {
       "id": "26",
@@ -635,7 +641,7 @@
         },
         {
           "id": "B",
-          "text": "A binding legal document stating exactly how a person's property should be distributed after death"
+          "text": "A document stating what should happen to someone’s property after death"
         },
         {
           "id": "C",
@@ -648,32 +654,32 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "Nolan’s will identifies Davenport as the person who is to receive his possessions, including the nursery."
     },
     {
       "id": "27",
-      "question": "The term \"circumstantial evidence\" (used to suspect Nolan initially) means:",
+      "question": "Why did the clerk refuse to testify against Nolan?",
       "options": [
         {
           "id": "A",
-          "text": "Absolute, undeniable proof"
+          "text": "She had never visited the shop."
         },
         {
           "id": "B",
-          "text": "Evidence that strongly suggests guilt but does not prove it directly"
+          "text": "She was not certain she had recognised him."
         },
         {
           "id": "C",
-          "text": "Fake evidence"
+          "text": "She had already recovered the jewellery."
         },
         {
           "id": "D",
-          "text": "A video confession"
+          "text": "She knew the code."
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "The clerk only thought she recognised Nolan. Her uncertainty explains why she refused to give evidence against him."
     },
     {
       "id": "28",
@@ -685,7 +691,7 @@
         },
         {
           "id": "B",
-          "text": "His absolute refusal to speak of or brag about the immense help he gave his father"
+          "text": "He does not boast about helping his father."
         },
         {
           "id": "C",
@@ -698,32 +704,32 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "His father would like to tell people about his achievements, but Leroy never boasts to his friends."
     },
     {
       "id": "29",
-      "question": "The phrase \"taken aback\" (often associated with surprising deductions) means:",
+      "question": "What does “leafed through” mean when Chief Brown handles his notebook?",
       "options": [
         {
           "id": "A",
-          "text": "Pushed backward violently"
+          "text": "Removed the cover"
         },
         {
           "id": "B",
-          "text": "Greatly surprised or temporarily shocked"
+          "text": "Turned the pages quickly"
         },
         {
           "id": "C",
-          "text": "Arrested immediately"
+          "text": "Added dried leaves"
         },
         {
           "id": "D",
-          "text": "Stolen"
+          "text": "Closed it without looking"
         }
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "The story uses this phrase when Chief Brown looks through his notebook to find his copy of the message."
     },
     {
       "id": "30",
@@ -735,7 +741,7 @@
         },
         {
           "id": "B",
-          "text": "Whodunit/Mystery fiction focusing on deductive logic"
+          "text": "Mystery fiction built around reasoning from clues"
         },
         {
           "id": "C",
@@ -748,7 +754,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT English Class 8 curriculum."
+      "explanation": "An unexplained message, a sequence of clues and a final discovery organise the story around solving a puzzle."
     }
   ]
 }

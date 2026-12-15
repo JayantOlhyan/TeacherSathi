@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is the basic structural unit of life?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cell"
+        },
+        {
+          "id": "B",
+          "text": "Organ"
+        },
+        {
+          "id": "C",
+          "text": "Tissue"
+        },
+        {
+          "id": "D",
+          "text": "Organ system"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Living organisms consist of one or more cells."
+    },
+    {
+      "id": "2",
+      "question": "Which structure regulates movement into and out of a cell?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nucleolus"
+        },
+        {
+          "id": "B",
+          "text": "Chromosome"
+        },
+        {
+          "id": "C",
+          "text": "Ribosome"
+        },
+        {
+          "id": "D",
+          "text": "Plasma membrane"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "The membrane selectively permits substances to pass."
+    },
+    {
+      "id": "3",
+      "question": "Where does photosynthesis take place in green plant cells?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mitochondria"
+        },
+        {
+          "id": "B",
+          "text": "Chloroplasts"
+        },
+        {
+          "id": "C",
+          "text": "Ribosomes"
+        },
+        {
+          "id": "D",
+          "text": "Golgi bodies"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Chloroplasts contain pigments that capture light energy."
+    },
+    {
+      "id": "4",
+      "question": "Which cell lacks a membrane-bound nucleus?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Human cheek cell"
+        },
+        {
+          "id": "B",
+          "text": "Onion epidermal cell"
+        },
+        {
+          "id": "C",
+          "text": "Bacterial cell"
+        },
+        {
+          "id": "D",
+          "text": "Leaf guard cell"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Bacteria have genetic material without a nuclear envelope."
+    },
+    {
+      "id": "5",
+      "question": "Which structure gives a typical plant cell extra rigidity outside the membrane?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cytoplasm"
+        },
+        {
+          "id": "B",
+          "text": "Nucleus"
+        },
+        {
+          "id": "C",
+          "text": "Cell wall"
+        },
+        {
+          "id": "D",
+          "text": "Ribosome"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "The cellulose-rich wall supports the plant cell."
+    },
+    {
+      "id": "6",
+      "question": "Which organelle is a major site of aerobic energy release?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mitochondrion"
+        },
+        {
+          "id": "B",
+          "text": "Golgi apparatus"
+        },
+        {
+          "id": "C",
+          "text": "Cell wall"
+        },
+        {
+          "id": "D",
+          "text": "Chromoplast"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Mitochondria generate much of the ATP during aerobic respiration."
+    },
+    {
+      "id": "7",
+      "question": "What is the main function of ribosomes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Storing cell sap"
+        },
+        {
+          "id": "B",
+          "text": "Building proteins"
+        },
+        {
+          "id": "C",
+          "text": "Absorbing sunlight"
+        },
+        {
+          "id": "D",
+          "text": "Packaging waste"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Ribosomes join amino acids into protein chains."
+    },
+    {
+      "id": "8",
+      "question": "Which structure often occupies most of a mature plant cell?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chromosome"
+        },
+        {
+          "id": "B",
+          "text": "Nucleolus"
+        },
+        {
+          "id": "C",
+          "text": "Ribosome"
+        },
+        {
+          "id": "D",
+          "text": "Central vacuole"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "A large fluid-filled vacuole stores cell sap and helps maintain pressure."
+    },
+    {
+      "id": "9",
+      "question": "A plant cell loses water to concentrated salt solution. Why does its membrane pull away from the wall?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chloroplasts swell."
+        },
+        {
+          "id": "B",
+          "text": "The wall dissolves."
+        },
+        {
+          "id": "C",
+          "text": "Water moves out by osmosis."
+        },
+        {
+          "id": "D",
+          "text": "The nucleus divides."
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Water loss shrinks the living contents inside the rigid wall."
+    },
+    {
+      "id": "10",
+      "question": "A leaf cell and a root hair cell have the same genetic information. Why may only one have many chloroplasts?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Roots are made of bacteria."
+        },
+        {
+          "id": "B",
+          "text": "Root cells have no membrane."
+        },
+        {
+          "id": "C",
+          "text": "Leaf cells lack nuclei."
+        },
+        {
+          "id": "D",
+          "text": "Different cell functions require different structures."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Photosynthetic leaf cells use light while underground root hairs mainly absorb water and minerals."
+    }
+  ]
+}

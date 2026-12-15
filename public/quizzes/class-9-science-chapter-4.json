@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which quantity includes direction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Speed"
+        },
+        {
+          "id": "B",
+          "text": "Velocity"
+        },
+        {
+          "id": "C",
+          "text": "Distance"
+        },
+        {
+          "id": "D",
+          "text": "Time"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Velocity specifies how fast and in which direction position changes."
+    },
+    {
+      "id": "2",
+      "question": "Which is an SI unit of acceleration?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Metre per second squared"
+        },
+        {
+          "id": "B",
+          "text": "Metre per second"
+        },
+        {
+          "id": "C",
+          "text": "Metre"
+        },
+        {
+          "id": "D",
+          "text": "Second"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Acceleration is change in velocity per unit time."
+    },
+    {
+      "id": "3",
+      "question": "A student walks 30 m east and 30 m west. Find the total distance.",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 m"
+        },
+        {
+          "id": "B",
+          "text": "0 m"
+        },
+        {
+          "id": "C",
+          "text": "60 m"
+        },
+        {
+          "id": "D",
+          "text": "90 m"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Distance adds both parts of the path."
+    },
+    {
+      "id": "4",
+      "question": "A runner completes one lap back at the start. Find the displacement.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Half a lap"
+        },
+        {
+          "id": "B",
+          "text": "One lap"
+        },
+        {
+          "id": "C",
+          "text": "Two laps"
+        },
+        {
+          "id": "D",
+          "text": "Zero"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The initial and final positions coincide."
+    },
+    {
+      "id": "5",
+      "question": "A train covers 120 km in 3 h. Find its average speed.",
+      "options": [
+        {
+          "id": "A",
+          "text": "360 km per hour"
+        },
+        {
+          "id": "B",
+          "text": "40 km per hour"
+        },
+        {
+          "id": "C",
+          "text": "60 km per hour"
+        },
+        {
+          "id": "D",
+          "text": "30 km per hour"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Divide total distance by total time."
+    },
+    {
+      "id": "6",
+      "question": "What does a horizontal position-time graph indicate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Constant nonzero velocity"
+        },
+        {
+          "id": "B",
+          "text": "Increasing speed"
+        },
+        {
+          "id": "C",
+          "text": "Rest"
+        },
+        {
+          "id": "D",
+          "text": "Falling position"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Position stays unchanged as time passes."
+    },
+    {
+      "id": "7",
+      "question": "Velocity changes from 3 to 15 m per second in 4 s. Find average acceleration in metres per second squared.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "4.5"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The change of 12 divided by 4 gives 3."
+    },
+    {
+      "id": "8",
+      "question": "How can a car accelerate at constant speed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "By changing direction"
+        },
+        {
+          "id": "B",
+          "text": "By keeping the same velocity"
+        },
+        {
+          "id": "C",
+          "text": "By remaining parked"
+        },
+        {
+          "id": "D",
+          "text": "By moving straight at steady speed"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Turning changes velocity even at fixed speed."
+    },
+    {
+      "id": "9",
+      "question": "A body starts from rest and accelerates uniformly to 12 m per second in 5 s along a straight line. How far does it travel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 m"
+        },
+        {
+          "id": "B",
+          "text": "60 m"
+        },
+        {
+          "id": "C",
+          "text": "12 m"
+        },
+        {
+          "id": "D",
+          "text": "30 m"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Its mean speed is 6 m per second, giving 30 m in 5 seconds."
+    },
+    {
+      "id": "10",
+      "question": "A cyclist travels equal distances at 10 and 20 km per hour. Find the overall average speed.",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 km per hour"
+        },
+        {
+          "id": "B",
+          "text": "13⅓ km per hour"
+        },
+        {
+          "id": "C",
+          "text": "12 km per hour"
+        },
+        {
+          "id": "D",
+          "text": "16⅔ km per hour"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "For 20 km each way, the total time is 3 hours and distance is 40 km."
+    }
+  ]
+}

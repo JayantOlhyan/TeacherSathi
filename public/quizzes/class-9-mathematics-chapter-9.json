@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Which is a proposition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Draw a line."
+        },
+        {
+          "id": "B",
+          "text": "What time is it?"
+        },
+        {
+          "id": "C",
+          "text": "Nine is a prime number."
+        },
+        {
+          "id": "D",
+          "text": "Please sit down."
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "A proposition has a truth value. The given statement is false but still a proposition."
+    },
+    {
+      "id": "2",
+      "question": "What is the converse of “If P, then Q”?",
+      "options": [
+        {
+          "id": "A",
+          "text": "P and Q"
+        },
+        {
+          "id": "B",
+          "text": "If not P, then Q"
+        },
+        {
+          "id": "C",
+          "text": "If P, then not Q"
+        },
+        {
+          "id": "D",
+          "text": "If Q, then P"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "The converse exchanges condition and conclusion."
+    },
+    {
+      "id": "3",
+      "question": "How many counterexamples disprove a universal claim?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ten"
+        },
+        {
+          "id": "B",
+          "text": "Two"
+        },
+        {
+          "id": "C",
+          "text": "One"
+        },
+        {
+          "id": "D",
+          "text": "Infinitely many"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "A single exception contradicts a claim about every member."
+    },
+    {
+      "id": "4",
+      "question": "What is the converse of “Every square is a rectangle”?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every square is a rhombus."
+        },
+        {
+          "id": "B",
+          "text": "Every rectangle is a square."
+        },
+        {
+          "id": "C",
+          "text": "No rectangle is a square."
+        },
+        {
+          "id": "D",
+          "text": "Every square is a rectangle."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Reverse the two classes. The resulting statement need not be true."
+    },
+    {
+      "id": "5",
+      "question": "Which rectangle disproves the claim that every rectangle is a square?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 cm by 5 cm"
+        },
+        {
+          "id": "B",
+          "text": "4 cm by 4 cm"
+        },
+        {
+          "id": "C",
+          "text": "1 cm by 1 cm"
+        },
+        {
+          "id": "D",
+          "text": "6 cm by 6 cm"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "A rectangle with unequal adjacent sides is not a square."
+    },
+    {
+      "id": "6",
+      "question": "Which integer refutes “Every even integer is divisible by 4”?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Six is even but leaves remainder 2 on division by 4."
+    },
+    {
+      "id": "7",
+      "question": "Which statement has a true converse for integers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "If divisible by 6, it is even."
+        },
+        {
+          "id": "B",
+          "text": "If an integer is even, then it is divisible by 2."
+        },
+        {
+          "id": "C",
+          "text": "If divisible by 10, it ends in 0 or 5."
+        },
+        {
+          "id": "D",
+          "text": "If divisible by 12, it is divisible by 3."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Divisibility by 2 defines even integers in both directions."
+    },
+    {
+      "id": "8",
+      "question": "A triangle has two equal angles. What follows from the converse of the isosceles triangle theorem?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All angles are right angles."
+        },
+        {
+          "id": "B",
+          "text": "The sides opposite those angles are equal."
+        },
+        {
+          "id": "C",
+          "text": "All three sides differ."
+        },
+        {
+          "id": "D",
+          "text": "The triangle has no symmetry."
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Equal angles in a triangle have equal opposite sides."
+    },
+    {
+      "id": "9",
+      "question": "If a real number equals 5, its square is 25. What refutes the converse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−5"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "The square of −5 is also 25."
+    },
+    {
+      "id": "10",
+      "question": "A learner checks 20 rectangles and concludes all quadrilaterals have equal diagonals. What is the strongest objection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The converse must also be true."
+        },
+        {
+          "id": "B",
+          "text": "Twenty examples prove every claim."
+        },
+        {
+          "id": "C",
+          "text": "Every quadrilateral is a rectangle."
+        },
+        {
+          "id": "D",
+          "text": "A non-square rhombus has unequal diagonals."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "A non-square rhombus is a quadrilateral outside the tested family and provides a counterexample."
+    }
+  ]
+}

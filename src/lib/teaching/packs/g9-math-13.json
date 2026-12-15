@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Represent two conditions by linear equations and interpret their shared solutions geometrically.",
+    "revision": [
+      "A linear equation ax + by = c with at least one nonzero coefficient describes a line.",
+      "Every point on that line satisfies the equation.",
+      "Two distinct nonparallel lines meet once. Coincident lines share all their points.",
+      "Elimination adds or subtracts matching multiples of the equations to remove one variable."
+    ],
+    "misconception": "One equation usually gives many ordered pairs. Check a proposed common solution in both original equations.",
+    "activity": "Plot x + y = 4 and x − y = 2 on a common grid. Compare the intersection with the result of adding the equations and substituting back.",
+    "example": "Find the point common to x + y = 4 and x − y = 2.",
+    "steps": [
+      "Adding the equations gives 2x = 6, hence x = 3.",
+      "Substitution gives y = 4 − 3 = 1.",
+      "Both 3 + 1 = 4 and 3 − 1 = 2 hold."
+    ],
+    "exit": "How many solutions do x + y = 4 and 2x + 2y = 9 share?",
+    "answer": "None. Doubling the first forces 2x + 2y = 8, contradicting 9."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Does (3, 2) satisfy 2x + y = 8? Verify.",
+      "solution": "2 × 3 + 2 = 8. Yes.",
+      "rubric": [
+        "2 × 3 + 2 = 8",
+        "Yes"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Find y in 3x − y = 7 when x = 4.",
+      "solution": "12 − y = 7. y = 5.",
+      "rubric": [
+        "12 − y = 7",
+        "y = 5"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Write 4x = 3y + 8 in the form ax + by + c = 0 and identify c.",
+      "solution": "4x − 3y − 8 = 0. c = −8.",
+      "rubric": [
+        "4x − 3y − 8 = 0",
+        "c = −8"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Give two distinct solutions of x + 2y = 6.",
+      "solution": "(6, 0). (0, 3).",
+      "rubric": [
+        "(6, 0)",
+        "(0, 3)"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Name the direction and x-coordinate of every point on x = −4.",
+      "solution": "The line is vertical. Every x-coordinate is −4.",
+      "rubric": [
+        "The line is vertical",
+        "Every x-coordinate is −4"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Find the y-intercept of 3x + 2y = 10.",
+      "solution": "Set x = 0. y = 5.",
+      "rubric": [
+        "Set x = 0",
+        "y = 5"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Is xy + 2 = 0 linear in x and y? Why?",
+      "solution": "The product xy has degree two. The equation is not linear.",
+      "rubric": [
+        "The product xy has degree two",
+        "The equation is not linear"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "How many solutions does a pair of distinct parallel lines have? Explain.",
+      "solution": "They share no point. There are zero common solutions.",
+      "rubric": [
+        "They share no point",
+        "There are zero common solutions"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Form the price equation for 3 pens at ₹x each and 2 pads at ₹y each costing ₹70.",
+      "solution": "Pens cost 3x and pads cost 2y. 3x + 2y = 70.",
+      "rubric": [
+        "Pens cost 3x and pads cost 2y",
+        "3x + 2y = 70"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "If x = 2 and y = −3, evaluate x + y and x − y.",
+      "solution": "x + y = −1. x − y = 5.",
+      "rubric": [
+        "x + y = −1",
+        "x − y = 5"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Solve x + y = 12 and x − y = 4.",
+      "solution": "Add to get 2x = 16. x = 8. y = 12 − 8 = 4.",
+      "rubric": [
+        "Add to get 2x = 16",
+        "x = 8",
+        "y = 12 − 8 = 4"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Use substitution for y = 2x and x + y = 18.",
+      "solution": "x + 2x = 18. x = 6. y = 12.",
+      "rubric": [
+        "x + 2x = 18",
+        "x = 6",
+        "y = 12"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Determine the solution count of x − 3y = 5 and 2x − 6y = 10.",
+      "solution": "Double the first to obtain the second. The graphs coincide. Infinitely many solutions.",
+      "rubric": [
+        "Double the first to obtain the second",
+        "The graphs coincide",
+        "Infinitely many solutions"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Construct a line through the intercepts of 2x + 3y = 12. Name the points.",
+      "solution": "Set y = 0 to get (6, 0). Set x = 0 to get (0, 4). Plot both and draw the straight line through them.",
+      "rubric": [
+        "Set y = 0 to get (6, 0)",
+        "Set x = 0 to get (0, 4)",
+        "Plot both and draw the straight line through them"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Solve x = 3 and 4x + 2y = 6. State the intersection.",
+      "solution": "Substitute to obtain 12 + 2y = 6. y = −3. The lines meet at (3, −3).",
+      "rubric": [
+        "Substitute to obtain 12 + 2y = 6",
+        "y = −3",
+        "The lines meet at (3, −3)"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Find k if (−1, 4) lies on kx + 2y = 11 and verify.",
+      "solution": "−k + 8 = 11. k = −3. 3 + 8 = 11.",
+      "rubric": [
+        "−k + 8 = 11",
+        "k = −3",
+        "3 + 8 = 11"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Why do x + 2y = 9 and 2x + 4y = 16 have no shared point?",
+      "solution": "Double the first to get 2x + 4y = 18. The same left side cannot equal both 18 and 16. The lines are distinct and parallel.",
+      "rubric": [
+        "Double the first to get 2x + 4y = 18",
+        "The same left side cannot equal both 18 and 16",
+        "The lines are distinct and parallel"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Find three integer points on y = 2x − 1, using x = −1, 0 and 2.",
+      "solution": "(−1, −3). (0, −1). (2, 3).",
+      "rubric": [
+        "(−1, −3)",
+        "(0, −1)",
+        "(2, 3)"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Solve 2x + y = 11 and x + y = 7 by subtraction.",
+      "solution": "Subtract to get x = 4. Substitute to get y = 3. Check 8 + 3 = 11 and 4 + 3 = 7.",
+      "rubric": [
+        "Subtract to get x = 4",
+        "Substitute to get y = 3",
+        "Check 8 + 3 = 11 and 4 + 3 = 7"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Describe all nonnegative integer solutions of x + y = 3.",
+      "solution": "x ranges over 0, 1, 2, 3. For each, y = 3 − x. Pairs are (0,3), (1,2), (2,1), (3,0).",
+      "rubric": [
+        "x ranges over 0, 1, 2, 3",
+        "For each, y = 3 − x",
+        "Pairs are (0,3), (1,2), (2,1), (3,0)"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Two notebooks and a pen cost ₹70. One notebook and two pens cost ₹50. Find individual prices and verify.",
+      "solution": "Let notebook and pen prices be x, y, giving 2x + y = 70 and x + 2y = 50. Double the first and subtract the second to get 3x = 90. Notebook ₹30 and pen ₹10. 60 + 10 = 70 and 30 + 20 = 50.",
+      "rubric": [
+        "Let notebook and pen prices be x, y, giving 2x + y = 70 and x + 2y = 50",
+        "Double the first and subtract the second to get 3x = 90",
+        "Notebook ₹30 and pen ₹10",
+        "60 + 10 = 70 and 30 + 20 = 50"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Solve 3x + 2y = 16 and 2x − 3y = 2 by elimination.",
+      "solution": "Multiply the first by 3 to get 9x + 6y = 48. Multiply the second by 2 to get 4x − 6y = 4. Add to get 13x = 52, so x = 4. Substitute to get y = 2.",
+      "rubric": [
+        "Multiply the first by 3 to get 9x + 6y = 48",
+        "Multiply the second by 2 to get 4x − 6y = 4",
+        "Add to get 13x = 52, so x = 4",
+        "Substitute to get y = 2"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A rectangle has perimeter 54 cm and length 5 cm more than width. Find its dimensions and area.",
+      "solution": "l + w = 27. l − w = 5. Adding gives l = 16 cm and w = 11 cm. Area is 176 cm².",
+      "rubric": [
+        "l + w = 27",
+        "l − w = 5",
+        "Adding gives l = 16 cm and w = 11 cm",
+        "Area is 176 cm²"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Solve x/2 + y/3 = 4 and x − y = 3.",
+      "solution": "Multiply the first equation by 6 to get 3x + 2y = 24. Use x = y + 3. 5y + 9 = 24 gives y = 3. x = 6.",
+      "rubric": [
+        "Multiply the first equation by 6 to get 3x + 2y = 24",
+        "Use x = y + 3",
+        "5y + 9 = 24 gives y = 3",
+        "x = 6"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Classify x + y = 2 paired separately with 2x + 2y = 4, x + y = 5 and x − y = 0. Give the unique solution where relevant.",
+      "solution": "The doubled equation coincides, giving infinitely many solutions. The second pair is parallel with no solution. The third pair intersects since x = y. 2x = 2 gives (1, 1).",
+      "rubric": [
+        "The doubled equation coincides, giving infinitely many solutions",
+        "The second pair is parallel with no solution",
+        "The third pair intersects since x = y",
+        "2x = 2 gives (1, 1)"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A two-digit number has digit sum 12. It exceeds its reversal by 18. Find the number and check.",
+      "solution": "Let digits x and y satisfy x + y = 12. 9(x − y) = 18 gives x − y = 2. x = 7, y = 5. 75 − 57 = 18.",
+      "rubric": [
+        "Let digits x and y satisfy x + y = 12",
+        "9(x − y) = 18 gives x − y = 2",
+        "x = 7, y = 5",
+        "75 − 57 = 18"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A class sells 30 tickets at ₹20 or ₹35, collecting ₹780. Find each ticket count.",
+      "solution": "Let x and y be the respective counts, x + y = 30. 20x + 35y = 780. Subtract 20 times the first equation to get 15y = 180. There are 12 higher-price and 18 lower-price tickets.",
+      "rubric": [
+        "Let x and y be the respective counts, x + y = 30",
+        "20x + 35y = 780",
+        "Subtract 20 times the first equation to get 15y = 180",
+        "There are 12 higher-price and 18 lower-price tickets"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Find k making 2x + 3y = 7 and 4x + 6y = k coincident. Explain all other values.",
+      "solution": "Doubling the first gives 4x + 6y = 14. k = 14 gives the same line. Any other value contradicts the doubled first equation. Other values give distinct parallel lines with no solution.",
+      "rubric": [
+        "Doubling the first gives 4x + 6y = 14",
+        "k = 14 gives the same line",
+        "Any other value contradicts the doubled first equation",
+        "Other values give distinct parallel lines with no solution"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A boat travels downstream at 18 km/h and upstream at 10 km/h. Assume constant still-water and current speeds. Find both and check.",
+      "solution": "Let b be boat speed and c current speed, so b + c = 18. Upstream b − c = 10. Adding gives b = 14 km/h and c = 4 km/h. 14 + 4 = 18 and 14 − 4 = 10.",
+      "rubric": [
+        "Let b be boat speed and c current speed, so b + c = 18",
+        "Upstream b − c = 10",
+        "Adding gives b = 14 km/h and c = 4 km/h",
+        "14 + 4 = 18 and 14 − 4 = 10"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A student says (4, 1) solves x + y = 5 and 2x − y = 4. Evaluate and correct the claim.",
+      "solution": "4 + 1 = 5 satisfies the first. 8 − 1 = 7 fails the second. Adding the equations gives 3x = 9, so x = 3. y = 2 gives both 3 + 2 = 5 and 6 − 2 = 4.",
+      "rubric": [
+        "4 + 1 = 5 satisfies the first",
+        "8 − 1 = 7 fails the second",
+        "Adding the equations gives 3x = 9, so x = 3",
+        "y = 2 gives both 3 + 2 = 5 and 6 − 2 = 4"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Manjari, Grade 9",
+    "part": 2,
+    "edition": "August 2026 first edition",
+    "chapter": 13,
+    "title": "Two Variables, One Line",
+    "pages": "85–122",
+    "url": "https://ncert.nic.in/textbook/pdf/iemh205.pdf"
+  }
+}

@@ -1,7 +1,7 @@
 """Generate additive SQL for the catalogue and classroom release. No network access."""
 import json
 import re
-from curriculum import APP, catalogue
+from curriculum import APP, EDITION, EXPECTED_ROWS, catalogue
 
 
 def slug(s):
@@ -9,9 +9,11 @@ def slug(s):
 
 
 def render():
-    syllabus = json.loads("{" + (APP/"src/lib/data/ncertSyllabus.ts").read_text().split("ClassSyllabus = {")[-1].strip().rstrip(";"))
+    syllabus = json.loads("{" + (APP/"src/lib/data/ncertSyllabus.ts").read_text().split("ClassSyllabus = {")[-1].split("};")[0]+"}")
+    syllabus["Class 9"].update(json.loads(EDITION.read_text()))
     videos = {path: json.loads(v) for path,v in re.findall(r'^  "([^"]+)": (\[.*\]),?$', (APP/"src/lib/data/verifiedVideos.ts").read_text(),re.M)}
     subjects={"Mathematics":"गणित","Science":"विज्ञान","English":"अंग्रेज़ी","Hindi":"हिंदी","Social Science":"सामाजिक विज्ञान"}
+    routes=json.loads((APP/"src/lib/teaching/routes.json").read_text())
     rows=[]
     for r in catalogue():
         g,s,n=r["grade"],r["subject"],int(r["chapter"])
@@ -23,21 +25,36 @@ def render():
         hold=bool(r["initial_hold"])
         row=dict(g=grade,s=subject,gn=g,sn=s,sh=subjects[s],n=n,en=ch["en"],hi=ch["hi"],v=video if not hold and title==ch["en"] else None,hold=hold,items=[])
         quiz=APP/"public/quizzes"/(path.replace("/","-")+".json")
-        if not hold and quiz.exists():
-            qs=json.loads(quiz.read_text())["questions"]
-            if len(qs)==10:
-                for q in qs:
-                    answer=next(o["text"] for o in q["options"] if o["id"]==q["correctAnswerId"])
-                    row["items"].append(dict(t=q["question"],m=1,d=q["difficulty"].upper(),a=answer,x=q["explanation"],o=[o["text"] for o in q["options"]],k=q["correctAnswerId"]))
-                    assert [o["id"] for o in q["options"]]==list("ABCD")
-        prefix={("class-6","mathematics"):"g6-math",("class-10","mathematics"):"math",("class-10","science"):"science"}.get((grade,subject))
-        if prefix and not hold:
-            pack=json.loads((APP/f"src/lib/teaching/packs/{prefix}-{n}.json").read_text())
+        if not hold and not quiz.is_file():
+            raise ValueError(f"Missing published quiz for {path}")
+        mcq_items = []
+        if not hold:
+            qs = json.loads(quiz.read_text())["questions"]
+            for q in qs:
+                options = {o["id"].upper(): o["text"] for o in q["options"]}
+                if len(q["options"]) != 4 or set(options) != set("ABCD"):
+                    raise ValueError(f"Invalid option keys in {path}")
+                key = q["correctAnswerId"].upper()
+                mcq_items.append(dict(t=q["question"], m=1, d=q["difficulty"].upper(),
+                                      a=options[key], x=q["explanation"],
+                                      o=[options[k] for k in "ABCD"], k=key))
+        # Ordinals determine question UUIDs. The original seed put ten-question
+        # quizzes first and skipped longer banks. Append those after the written
+        # questions so adding them does not renumber the existing written items.
+        if len(mcq_items) == 10:
+            row["items"].extend(mcq_items)
+        if path in routes and not hold:
+            pack=json.loads((APP/"src/lib/teaching/packs"/(routes[path]+".json")).read_text())
+            assert sorted(q["marks"] for q in pack["questions"]) == [2]*10 + [3]*10 + [4]*10
             row["objective"]=pack["lesson"]["objective"]
             for q in pack["questions"]:
                 row["items"].append(dict(t=q["question"],m=q["marks"],d="MEDIUM",a=q["solution"],x=" • ".join(q["rubric"])))
+        if len(mcq_items) != 10:
+            row["items"].extend(mcq_items)
         rows.append(row)
-    assert len(rows)==345 and sum(len(r["items"]) for r in rows)==1910
+    total=sum(len(r["items"]) for r in rows)
+    mcqs=sum(q["m"]==1 for r in rows for q in r["items"])
+    assert len(rows)==EXPECTED_ROWS and mcqs >= 10 * EXPECTED_ROWS and total == mcqs + 30*len(routes)
     data=",\n".join(json.dumps(row,ensure_ascii=False,separators=(',',':')) for row in rows)
     assert "$catalogue$" not in data
     return """BEGIN;
@@ -66,8 +83,9 @@ INSERT INTO public.question_options(question_id,option_key,text_en,text_hi,is_co
  SELECT qid,chr(64+i::int),opt,CASE WHEN s='hindi' THEN opt ELSE '' END,chr(64+i::int)=item->>'k'
  FROM ts_items CROSS JOIN LATERAL jsonb_array_elements_text(item->'o') WITH ORDINALITY AS a(opt,i) WHERE m=1 ON CONFLICT DO NOTHING;
 DO $$ BEGIN
- IF (SELECT count(*) FROM ts_mapped)<>345 OR (SELECT count(*) FROM questions JOIN ts_items ON qid=id WHERE text_en=item->>'t')<>1910
- OR (SELECT count(*) FROM question_options JOIN ts_items ON qid=question_id WHERE is_correct)<>800
+ IF (SELECT count(*) FROM ts_mapped)<>"""+str(EXPECTED_ROWS)+""" OR (SELECT count(*) FROM questions JOIN ts_items ON qid=id WHERE text_en=item->>'t' AND model_answer_en=item->>'a' AND explanation_en=item->>'x')<>"""+str(total)+"""
+ OR (SELECT count(*) FROM question_options JOIN ts_items ON qid=question_id WHERE m=1 AND text_en = (item->'o')->>(ascii(option_key::text)-65) AND is_correct=(option_key::text=item->>'k'))<>"""+str(mcqs*4)+"""
+ OR (SELECT count(*) FROM question_options JOIN ts_items ON qid=question_id WHERE is_correct)<>"""+str(mcqs)+"""
  THEN RAISE EXCEPTION 'Unexpected curriculum totals'; END IF;
 END $$;
 GRANT SELECT ON public.grades,public.subjects,public.books,public.chapters,public.concepts,public.questions,public.question_options TO anon,authenticated;

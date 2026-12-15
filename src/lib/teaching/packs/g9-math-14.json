@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Identify exposed surfaces and distinguish the material needed for a container from its capacity.",
+    "revision": [
+      "Surface area uses square units. Volume uses cubic units.",
+      "A cylinder has curved area 2πrh and volume πr²h.",
+      "A cone has curved area πrl with slant height l, and volume πr²h/3 with perpendicular height h.",
+      "A hemisphere has curved area 2πr². Its flat circular base adds πr²."
+    ],
+    "misconception": "Include only exposed surfaces. An open vessel has no lid, and a shared face inside a composite solid is hidden.",
+    "activity": "Wrap a rectangular sheet around a cylindrical container. Measure its length and height after unrolling. Ask how many circular pieces are needed for an open cup and for a closed can.",
+    "example": "An open cylindrical cup has inner radius 3 cm and height 8 cm. Ignoring thickness, find its inside area and capacity.",
+    "steps": [
+      "The curved wall has area 2π × 3 × 8 = 48π cm².",
+      "The base adds 9π cm², giving 57π cm².",
+      "Capacity is 9π × 8 = 72π cm³."
+    ],
+    "exit": "How much material would a flat lid of matching radius add?",
+    "answer": "One circle of area 9π cm²."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Find the volume of a cube of side 5 cm.",
+      "solution": "5³. 125 cm³.",
+      "rubric": [
+        "5³",
+        "125 cm³"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Find the total surface area of a cube of side 7 cm.",
+      "solution": "Six faces of 49 cm². 294 cm².",
+      "rubric": [
+        "Six faces of 49 cm²",
+        "294 cm²"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "A cuboid measures 4 by 5 by 8 cm. Find its volume.",
+      "solution": "4 × 5 × 8. 160 cm³.",
+      "rubric": [
+        "4 × 5 × 8",
+        "160 cm³"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Find the curved area of a cylinder of radius 2 m and height 9 m.",
+      "solution": "2π × 2 × 9. 36π m².",
+      "rubric": [
+        "2π × 2 × 9",
+        "36π m²"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A sphere has radius 3 cm. Find its surface area.",
+      "solution": "4π × 3². 36π cm².",
+      "rubric": [
+        "4π × 3²",
+        "36π cm²"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Find the volume of a cone of radius 3 cm and height 5 cm.",
+      "solution": "π × 9 × 5 ÷ 3. 15π cm³.",
+      "rubric": [
+        "π × 9 × 5 ÷ 3",
+        "15π cm³"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "A hemisphere of radius 4 cm includes its base. Find total area.",
+      "solution": "3π × 4². 48π cm².",
+      "rubric": [
+        "3π × 4²",
+        "48π cm²"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Convert 3.5 litres to cubic centimetres.",
+      "solution": "1 litre equals 1,000 cm³. 3,500 cm³.",
+      "rubric": [
+        "1 litre equals 1,000 cm³",
+        "3,500 cm³"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "How many vertices and triangular side faces does a square pyramid have?",
+      "solution": "Five vertices. Four triangular side faces.",
+      "rubric": [
+        "Five vertices",
+        "Four triangular side faces"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Find the volume of a cylinder of diameter 10 cm and height 6 cm.",
+      "solution": "Radius is 5 cm. Volume is 150π cm³.",
+      "rubric": [
+        "Radius is 5 cm",
+        "Volume is 150π cm³"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "A closed box measures 8 by 6 by 3 cm. Find total area.",
+      "solution": "The three face areas are 48, 18 and 24 cm². Their sum is 90 cm². Doubling gives 180 cm².",
+      "rubric": [
+        "The three face areas are 48, 18 and 24 cm²",
+        "Their sum is 90 cm²",
+        "Doubling gives 180 cm²"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "A right cone has radius 5 cm and height 12 cm. Find slant height and curved area.",
+      "solution": "Slant height squared is 25 + 144 = 169. Slant height is 13 cm. Curved area is 65π cm².",
+      "rubric": [
+        "Slant height squared is 25 + 144 = 169",
+        "Slant height is 13 cm",
+        "Curved area is 65π cm²"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "A sphere has diameter 12 cm. Find its volume.",
+      "solution": "Radius is 6 cm. Use 4π × 216 ÷ 3. Volume is 288π cm³.",
+      "rubric": [
+        "Radius is 6 cm",
+        "Use 4π × 216 ÷ 3",
+        "Volume is 288π cm³"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "A cubical box has volume 729 cm³. Find side and surface area.",
+      "solution": "Side is cube root of 729, or 9 cm. One face is 81 cm². Total is 486 cm².",
+      "rubric": [
+        "Side is cube root of 729, or 9 cm",
+        "One face is 81 cm²",
+        "Total is 486 cm²"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Compare volumes of a cone and cylinder sharing radius 4 cm and height 9 cm.",
+      "solution": "Cylinder volume is 144π cm³. Cone volume is 48π cm³. The cone holds one third as much.",
+      "rubric": [
+        "Cylinder volume is 144π cm³",
+        "Cone volume is 48π cm³",
+        "The cone holds one third as much"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Find the capacity in litres of a cuboid with internal dimensions 50, 40 and 30 cm.",
+      "solution": "Volume is 50 × 40 × 30 cm³. This is 60,000 cm³. Capacity is 60 L.",
+      "rubric": [
+        "Volume is 50 × 40 × 30 cm³",
+        "This is 60,000 cm³",
+        "Capacity is 60 L"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "A closed cylinder has radius 3 cm and height 7 cm. Find total area.",
+      "solution": "Curved area is 42π cm². Two bases add 18π cm². Total is 60π cm².",
+      "rubric": [
+        "Curved area is 42π cm²",
+        "Two bases add 18π cm²",
+        "Total is 60π cm²"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A hemispherical bowl of internal radius 6 cm is full. How much water does it hold in cm³ and mL?",
+      "solution": "Use 2π × 6³ ÷ 3. Volume is 144π cm³. Capacity is 144π mL.",
+      "rubric": [
+        "Use 2π × 6³ ÷ 3",
+        "Volume is 144π cm³",
+        "Capacity is 144π mL"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "A square pyramid has base side 6 m and vertical height 10 m. Find volume.",
+      "solution": "Base area is 36 m². Multiply by height and divide by 3. Volume is 120 m³.",
+      "rubric": [
+        "Base area is 36 m²",
+        "Multiply by height and divide by 3",
+        "Volume is 120 m³"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "What happens to the surface area and volume of a sphere if radius doubles?",
+      "solution": "Surface area scales with radius squared. Area becomes four times as large. Volume scales with the cube, so it becomes eight times as large.",
+      "rubric": [
+        "Surface area scales with radius squared",
+        "Area becomes four times as large",
+        "Volume scales with the cube, so it becomes eight times as large"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A solid consists of a hemisphere on a cylinder, both of radius 3 cm. Cylinder height is 7 cm. Find exposed area including the flat bottom.",
+      "solution": "Cylinder wall is 42π cm². Hemisphere contributes 18π cm². Bottom adds 9π cm², and the shared circle is hidden. Total is 69π cm².",
+      "rubric": [
+        "Cylinder wall is 42π cm²",
+        "Hemisphere contributes 18π cm²",
+        "Bottom adds 9π cm², and the shared circle is hidden",
+        "Total is 69π cm²"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A toy combines a cone of height 4 cm and a hemisphere of radius 3 cm joined along equal circular bases. Find total volume and exposed area.",
+      "solution": "Cone volume is 12π cm³ and hemisphere volume is 18π cm³. Combined volume is 30π cm³. Cone slant height is 5 cm, giving curved area 15π cm². Add 18π cm² for the dome, giving 33π cm².",
+      "rubric": [
+        "Cone volume is 12π cm³ and hemisphere volume is 18π cm³",
+        "Combined volume is 30π cm³",
+        "Cone slant height is 5 cm, giving curved area 15π cm²",
+        "Add 18π cm² for the dome, giving 33π cm²"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "A cube of side 6 cm is cut into cubes of side 2 cm. Find the count and compare total surface areas before and after separation.",
+      "solution": "Three fit per edge so 27 cubes result. Original area is 216 cm². Each new cube has area 24 cm², giving 648 cm². Total exposed area triples.",
+      "rubric": [
+        "Three fit per edge so 27 cubes result",
+        "Original area is 216 cm²",
+        "Each new cube has area 24 cm², giving 648 cm²",
+        "Total exposed area triples"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "A cylindrical tank of internal radius 0.7 m and height 2 m is three quarters full. Find the water volume in litres using π ≈ 22/7.",
+      "solution": "Base area is about 1.54 m². Full volume is 3.08 m³. Water occupies 2.31 m³. This is about 2,310 L.",
+      "rubric": [
+        "Base area is about 1.54 m²",
+        "Full volume is 3.08 m³",
+        "Water occupies 2.31 m³",
+        "This is about 2,310 L"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "An open rectangular box of length 12 cm, width 8 cm and height 5 cm has no lid. Ignoring thickness find sheet area and capacity.",
+      "solution": "Base area is 96 cm². Long walls add 120 cm² and short walls 80 cm². Total sheet area is 296 cm². Capacity is 480 cm³.",
+      "rubric": [
+        "Base area is 96 cm²",
+        "Long walls add 120 cm² and short walls 80 cm²",
+        "Total sheet area is 296 cm²",
+        "Capacity is 480 cm³"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A cone of radius 6 cm and height 8 cm is melted into small spheres of radius 2 cm. Ignore loss. Find how many spheres can be made.",
+      "solution": "Cone volume is 96π cm³. One sphere has volume 32π/3 cm³. Divide 96π by 32π/3. Exactly 9 spheres result.",
+      "rubric": [
+        "Cone volume is 96π cm³",
+        "One sphere has volume 32π/3 cm³",
+        "Divide 96π by 32π/3",
+        "Exactly 9 spheres result"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A closed cylinder of radius 4 cm has volume 160π cm³. Find height, curved area and total area.",
+      "solution": "16πh = 160π gives height 10 cm. Curved area is 80π cm². Both bases add 32π cm². Total is 112π cm².",
+      "rubric": [
+        "16πh = 160π gives height 10 cm",
+        "Curved area is 80π cm²",
+        "Both bases add 32π cm²",
+        "Total is 112π cm²"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A right square pyramid has base edge 10 cm and vertical height 12 cm. Find face slant height and total area.",
+      "solution": "Half the base edge is 5 cm. Slant height is √(144 + 25) = 13 cm. Four triangular faces total 4 × 10 × 13 ÷ 2 = 260 cm². Add 100 cm² to obtain 360 cm².",
+      "rubric": [
+        "Half the base edge is 5 cm",
+        "Slant height is √(144 + 25) = 13 cm",
+        "Four triangular faces total 4 × 10 × 13 ÷ 2 = 260 cm²",
+        "Add 100 cm² to obtain 360 cm²"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Compare a cube of edge 6 cm and a cuboid of dimensions 3, 6 and 12 cm. Which uses less surface area for equal volume?",
+      "solution": "Both volumes equal 216 cm³. Cube area is 216 cm². Cuboid area is 2 × (18 + 72 + 36) = 252 cm². The cube uses 36 cm² less.",
+      "rubric": [
+        "Both volumes equal 216 cm³",
+        "Cube area is 216 cm²",
+        "Cuboid area is 2 × (18 + 72 + 36) = 252 cm²",
+        "The cube uses 36 cm² less"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A ball of radius 3 cm is placed inside a cube of side 6 cm. Find the unoccupied volume and the fraction filled by the ball.",
+      "solution": "Cube volume is 216 cm³. Ball volume is 36π cm³. Unoccupied volume is (216 − 36π) cm³. Fraction occupied is 36π/216 = π/6.",
+      "rubric": [
+        "Cube volume is 216 cm³",
+        "Ball volume is 36π cm³",
+        "Unoccupied volume is (216 − 36π) cm³",
+        "Fraction occupied is 36π/216 = π/6"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Manjari, Grade 9",
+    "part": 2,
+    "edition": "August 2026 first edition",
+    "chapter": 14,
+    "title": "Math of Space: Surface Area and Volume",
+    "pages": "123–148",
+    "url": "https://ncert.nic.in/textbook/pdf/iemh206.pdf"
+  }
+}

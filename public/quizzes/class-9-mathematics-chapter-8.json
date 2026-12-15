@@ -1,0 +1,254 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "Find the common difference in 11, 8, 5, 2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "−3"
+        },
+        {
+          "id": "D",
+          "text": "−2"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Subtract the preceding term, for example 8 − 11."
+    },
+    {
+      "id": "2",
+      "question": "Which sequence is arithmetic?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2, 6, 10, 14"
+        },
+        {
+          "id": "B",
+          "text": "2, 4, 8, 16"
+        },
+        {
+          "id": "C",
+          "text": "1, 4, 9, 16"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 4, 7"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "The sequence 2, 6, 10, 14 has a constant difference of 4."
+    },
+    {
+      "id": "3",
+      "question": "For tₙ = 4n + 1, find t₃.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "17"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Set n = 3 to get 4 × 3 + 1."
+    },
+    {
+      "id": "4",
+      "question": "An AP begins with 7 and increases by 5. Find its tenth term.",
+      "options": [
+        {
+          "id": "A",
+          "text": "57"
+        },
+        {
+          "id": "B",
+          "text": "52"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "45"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "There are nine increases after the first term, giving 7 + 45."
+    },
+    {
+      "id": "5",
+      "question": "If t₁ = 2 and each new term doubles the preceding one, find t₅.",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "32"
+        },
+        {
+          "id": "C",
+          "text": "64"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "The first five terms are 2, 4, 8, 16 and 32."
+    },
+    {
+      "id": "6",
+      "question": "Which formula gives 6, 9, 12, 15, … for n starting at 1 and a constant difference?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6n − 3"
+        },
+        {
+          "id": "B",
+          "text": "6n"
+        },
+        {
+          "id": "C",
+          "text": "3n + 6"
+        },
+        {
+          "id": "D",
+          "text": "3n + 3"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The first value is 6 and each increase of n adds 3."
+    },
+    {
+      "id": "7",
+      "question": "Find the missing term in the AP 14, x, 32.",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "23"
+        },
+        {
+          "id": "C",
+          "text": "22"
+        },
+        {
+          "id": "D",
+          "text": "46"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "The middle term is the mean of its neighbours."
+    },
+    {
+      "id": "8",
+      "question": "Which rule is recursive?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use 2n + 1."
+        },
+        {
+          "id": "B",
+          "text": "Use 4n − 1."
+        },
+        {
+          "id": "C",
+          "text": "Use n²."
+        },
+        {
+          "id": "D",
+          "text": "Start at 3 and add 4 to the previous term."
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "A recursive rule obtains a term from earlier terms."
+    },
+    {
+      "id": "9",
+      "question": "Which position in the AP 5, 12, 19, … contains 103?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15th"
+        },
+        {
+          "id": "B",
+          "text": "14th"
+        },
+        {
+          "id": "C",
+          "text": "16th"
+        },
+        {
+          "id": "D",
+          "text": "17th"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "The increase is 98, or fourteen steps of 7 after position 1."
+    },
+    {
+      "id": "10",
+      "question": "The fourth term of an AP is 11 and the ninth is 31. Find its first term.",
+      "options": [
+        {
+          "id": "A",
+          "text": "−1"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Five steps add 20, so each adds 4. Move three steps back from 11."
+    }
+  ]
+}

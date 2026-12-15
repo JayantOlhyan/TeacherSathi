@@ -1,4 +1,11 @@
 {
+  "source": {
+    "book": "Curiosity",
+    "edition": "NCERT Reprint 2026-27",
+    "title": "Our Home: Earth, a Unique Life-Sustaining Planet",
+    "url": "https://ncert.nic.in/textbook/pdf/hecu113.pdf",
+    "pages": "210–228"
+  },
   "questions": [
     {
       "id": "1",
@@ -23,11 +30,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Earth has confirmed evidence of living organisms. Scientists continue to search for life elsewhere."
     },
     {
       "id": "2",
-      "question": "All living things exist in a very thin, delicate outermost layer of the solid Earth called the:",
+      "question": "What is the thin outermost solid layer of Earth called?",
       "options": [
         {
           "id": "A",
@@ -48,7 +55,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The crust forms the solid outer layer beneath continents and oceans. The biosphere also includes parts of air and water."
     },
     {
       "id": "3",
@@ -73,7 +80,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "About seven parts out of ten of Earth’s surface are covered by oceans and other water bodies."
     },
     {
       "id": "4",
@@ -98,7 +105,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Gravity holds a mixture of gases around Earth. This mixture includes nitrogen and oxygen."
     },
     {
       "id": "5",
@@ -123,11 +130,11 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "A",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Ozone high in the atmosphere absorbs much of the harmful ultraviolet radiation from the Sun."
     },
     {
       "id": "6",
-      "question": "Earth's perfect orbital position, where it is not too hot and not too cold for liquid water, is scientifically called the:",
+      "question": "What is the region around a star where a suitable planet could have liquid surface water called?",
       "options": [
         {
           "id": "A",
@@ -148,7 +155,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "At suitable distances from a star, liquid water could persist on a planet with the right atmosphere."
     },
     {
       "id": "7",
@@ -173,7 +180,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Human cells use oxygen in aerobic respiration to release energy from food."
     },
     {
       "id": "8",
@@ -198,7 +205,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Plants take carbon dioxide from air and use its carbon to build sugars in photosynthesis."
     },
     {
       "id": "9",
@@ -223,7 +230,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The conversion of forest into other land uses removes habitats and can increase soil erosion."
     },
     {
       "id": "10",
@@ -248,7 +255,7 @@
       ],
       "difficulty": "Easy",
       "correctAnswerId": "C",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "New individuals replace earlier generations, allowing a population to continue after individual organisms die."
     },
     {
       "id": "11",
@@ -273,11 +280,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "The dense atmosphere of Venus slows the escape of heat. Mercury has very little atmosphere to retain heat."
     },
     {
       "id": "12",
-      "question": "Why can't the planet Mars support complex life like Earth currently does?",
+      "question": "Why would organisms adapted to Earth’s surface face challenges on Mars?",
       "options": [
         {
           "id": "A",
@@ -285,7 +292,7 @@
         },
         {
           "id": "B",
-          "text": "It lacks a thick, protective atmosphere and possesses absolutely no stable liquid water on its surface"
+          "text": "Mars has a thin atmosphere and a cold, dry surface."
         },
         {
           "id": "C",
@@ -298,11 +305,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Low pressure and low temperatures on Mars make long-lived open bodies of liquid water difficult to maintain."
     },
     {
       "id": "13",
-      "question": "How does Earth's specific amount of gravity perfectly help sustain life?",
+      "question": "How does gravity contribute to conditions for life on Earth?",
       "options": [
         {
           "id": "A",
@@ -310,7 +317,7 @@
         },
         {
           "id": "B",
-          "text": "It is strong enough to hold the atmosphere from escaping into the vacuum of space, but not so crushingly strong that it prevents movement"
+          "text": "It helps Earth retain its atmosphere."
         },
         {
           "id": "C",
@@ -323,7 +330,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Earth’s gravitational attraction keeps much of its gaseous envelope around the planet."
     },
     {
       "id": "14",
@@ -348,7 +355,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Moving electrically conducting liquid in the outer core produces currents that generate a magnetic field."
     },
     {
       "id": "15",
@@ -360,7 +367,7 @@
         },
         {
           "id": "B",
-          "text": "It acts as a shield, deflecting highly dangerous, charged particles (solar wind and cosmic rays) shot from space"
+          "text": "It deflects many charged particles from the solar wind."
         },
         {
           "id": "C",
@@ -373,7 +380,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Charged particles can change direction in a magnetic field. Many particles from the Sun are diverted around Earth."
     },
     {
       "id": "16",
@@ -398,7 +405,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Greenhouse gases absorb and re-emit some outgoing infrared radiation, keeping the surface warmer than it would otherwise be."
     },
     {
       "id": "17",
@@ -423,7 +430,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Geodiversity describes variety in the physical setting. Biodiversity describes variety among living organisms."
     },
     {
       "id": "18",
@@ -435,7 +442,7 @@
         },
         {
           "id": "B",
-          "text": "It results in massive genetic variety (variation), giving offspring different traits that aid in adaptation and survival"
+          "text": "It can produce different combinations of inherited traits in offspring."
         },
         {
           "id": "C",
@@ -448,7 +455,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Offspring inherit different combinations of traits. Some may be better suited to changed conditions than others."
     },
     {
       "id": "19",
@@ -473,7 +480,7 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Water evaporates, condenses and falls as precipitation, replenishing rivers, soil moisture and groundwater."
     },
     {
       "id": "20",
@@ -498,11 +505,11 @@
       ],
       "difficulty": "Medium",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Energy moves through feeding relationships while decomposers make nutrients available to producers again."
     },
     {
       "id": "21",
-      "question": "What would be the most catastrophic result if Earth's orbit was highly elliptical (oval) instead of being nearly circular?",
+      "question": "How would a much more elongated orbit affect the sunlight Earth receives during a year?",
       "options": [
         {
           "id": "A",
@@ -510,7 +517,7 @@
         },
         {
           "id": "B",
-          "text": "Earth would swing too close and too far from the Sun, experiencing extreme, unstable temperature and seasonal fluctuations, making life nearly impossible"
+          "text": "The amount of incoming solar energy would vary more over the orbit."
         },
         {
           "id": "C",
@@ -523,11 +530,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A planet receives more sunlight per unit area when closer to its star. A larger distance change increases this variation."
     },
     {
       "id": "22",
-      "question": "How do advanced \"false-color\" satellite images heavily assist scientists in global environmental management?",
+      "question": "Why are false-colour satellite images useful?",
       "options": [
         {
           "id": "A",
@@ -535,7 +542,7 @@
         },
         {
           "id": "B",
-          "text": "They deliberately assign bright colors to invisible features (like infrared), making it vastly easier to distinguish vegetation health, hidden water pollution, and land use"
+          "text": "They display otherwise invisible information in colours we can distinguish."
         },
         {
           "id": "C",
@@ -548,7 +555,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Satellites can detect wavelengths our eyes cannot see. Displaying them in visible colours can reveal patterns in vegetation."
     },
     {
       "id": "23",
@@ -560,7 +567,7 @@
         },
         {
           "id": "B",
-          "text": "The atmosphere traps necessary heat while the massive hydrosphere absorbs excess heat and distributes it globally via currents, preventing extreme temperature swings"
+          "text": "The oceans store and move heat while the atmosphere helps retain and transport it."
         },
         {
           "id": "C",
@@ -573,11 +580,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Water warms and cools slowly. Ocean currents and winds redistribute heat between regions."
     },
     {
       "id": "24",
-      "question": "If a massive catastrophe abruptly wiped out a local ecosystem, how does the genetic variation provided by sexual reproduction ensure the species doesn't go entirely extinct?",
+      "question": "How might inherited variation help a population during an environmental change?",
       "options": [
         {
           "id": "A",
@@ -585,7 +592,7 @@
         },
         {
           "id": "B",
-          "text": "Because of genetic mixing, some individuals may randomly possess unique traits that allow them to survive the harsh new conditions, ensuring the species continues"
+          "text": "Some individuals may already have traits suited to the changed conditions."
         },
         {
           "id": "C",
@@ -598,11 +605,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A change may affect individuals differently. Variation increases the possibility of survival without guaranteeing it."
     },
     {
       "id": "25",
-      "question": "How do unchecked human activities, like massive deforestation and the burning of fossil fuels, directly disrupt the delicate \"Goldilocks conditions\"?",
+      "question": "How can deforestation and burning fossil fuels change Earth’s climate?",
       "options": [
         {
           "id": "A",
@@ -610,7 +617,7 @@
         },
         {
           "id": "B",
-          "text": "They artificially enhance the natural greenhouse effect beyond mild levels, leading to severe global warming and catastrophic climate change"
+          "text": "They can increase atmospheric carbon dioxide and strengthen greenhouse warming."
         },
         {
           "id": "C",
@@ -623,11 +630,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Fuel burning releases carbon dioxide. Clearing forests can also reduce the amount removed by photosynthesis."
     },
     {
       "id": "26",
-      "question": "Which of the following statements best explains why Jupiter, despite its massive, impressive size, cannot possibly support life as we know it?",
+      "question": "What makes Jupiter unlike the surface habitats we know on Earth?",
       "options": [
         {
           "id": "A",
@@ -635,7 +642,7 @@
         },
         {
           "id": "B",
-          "text": "It is a turbulent gas giant completely lacking a solid crust for organisms to live on, and it is far too freezing cold"
+          "text": "It is a giant planet without an Earth-like solid surface."
         },
         {
           "id": "C",
@@ -648,11 +655,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Jupiter has no Earth-like solid surface and conditions vary greatly with depth, including extreme pressures."
     },
     {
       "id": "27",
-      "question": "Why would rich, fertile soil completely cease to exist without the presence of the biosphere (living things)?",
+      "question": "How do organisms contribute to soil fertility?",
       "options": [
         {
           "id": "A",
@@ -660,7 +667,7 @@
         },
         {
           "id": "B",
-          "text": "True soil absolutely requires the biological decomposition of plant and animal matter (creating humus) over millions of years to become fertile"
+          "text": "Decomposition contributes to humus and nutrient recycling."
         },
         {
           "id": "C",
@@ -673,11 +680,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Decomposers break down dead material, contributing organic matter and returning nutrients to the soil."
     },
     {
       "id": "28",
-      "question": "What is the fundamental, evolutionary difference between vegetative propagation (asexual) and sexual reproduction in plants?",
+      "question": "How do vegetative and sexual reproduction usually differ in flowering plants?",
       "options": [
         {
           "id": "A",
@@ -685,7 +692,7 @@
         },
         {
           "id": "B",
-          "text": "Vegetative produces exact genetic clones quickly; sexual involves pollen and ovules to create massive genetic diversity"
+          "text": "Vegetative offspring are usually genetically alike, while sexual offspring can vary."
         },
         {
           "id": "C",
@@ -698,7 +705,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Vegetative offspring generally resemble one parent genetically. Sexual reproduction reshuffles inherited traits."
     },
     {
       "id": "29",
@@ -723,11 +730,11 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "Moving metal in the core generates a magnetic field. Processes in the mantle help reshape landforms over long periods."
     },
     {
       "id": "30",
-      "question": "If Earth were the size of Mars (much smaller), what is the most scientifically likely consequence for its long-term habitability?",
+      "question": "If Earth had much weaker surface gravity, what could happen to its atmosphere over time?",
       "options": [
         {
           "id": "A",
@@ -735,7 +742,7 @@
         },
         {
           "id": "B",
-          "text": "Its much weaker gravity would fail to hold a dense atmosphere, allowing essential life-giving gases to escape into the vacuum of space and surface water to boil off"
+          "text": "It could lose gases to space more readily."
         },
         {
           "id": "C",
@@ -748,7 +755,7 @@
       ],
       "difficulty": "Hard",
       "correctAnswerId": "B",
-      "explanation": "Please refer to NCERT Science Class 8 curriculum."
+      "explanation": "A weaker pull makes it easier for some gas particles to escape. Temperature and atmospheric composition also matter."
     }
   ]
 }

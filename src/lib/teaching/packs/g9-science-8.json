@@ -1,0 +1,360 @@
+{
+  "source": {
+    "book": "Exploration",
+    "edition": "NCERT First Edition, April 2026",
+    "title": "Journey Inside the Atom",
+    "url": "https://ncert.nic.in/textbook/pdf/iesc108.pdf",
+    "pages": "140–161"
+  },
+  "lesson": {
+    "objective": "Infer atomic structure from experimental evidence, particle counts and electron arrangements.",
+    "revision": [
+      "Atomic number counts protons. Mass number counts protons plus neutrons.",
+      "Neutral atoms contain equal numbers of protons and electrons.",
+      "Isotopes share an atomic number but differ in neutron count. Isobars have equal mass numbers and different atomic numbers.",
+      "Electron arrangements help explain valency for many main-group elements."
+    ],
+    "misconception": "Mass number describes a particular nucleus. A tabulated average atomic mass can be fractional because isotopes occur in different proportions.",
+    "activity": "Give groups atom cards with one missing quantity among proton, neutron, electron and mass counts. Sort completed cards into isotopes, isobars and ions. Explain which comparisons use nuclear data.",
+    "example": "An ion has 17 protons, 18 neutrons and 18 electrons. Find its atomic number, mass number and charge.",
+    "steps": [
+      "The proton count gives Z = 17.",
+      "Adding 17 and 18 gives A = 35.",
+      "One extra electron gives charge −1 in elementary charge units."
+    ],
+    "exit": "Do two atoms with the same electron count necessarily represent the same element if ions are included?",
+    "answer": "No. A sodium ion and neon atom can each have ten electrons but different proton numbers."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Which particles occupy an ordinary atomic nucleus?",
+      "solution": "Protons occur in it. Neutrons generally occur there too.",
+      "rubric": [
+        "Protons occur in it.",
+        "Neutrons generally occur there too."
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "What is atomic number? What does it determine?",
+      "solution": "It counts protons. It identifies the element.",
+      "rubric": [
+        "It counts protons.",
+        "It identifies the element."
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "An atom has Z = 8 and A = 16. Find neutrons.",
+      "solution": "Subtract Z from A. There are 8 neutrons.",
+      "rubric": [
+        "Subtract Z from A.",
+        "There are 8 neutrons."
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "What is an isotope pair? Give an example.",
+      "solution": "Atoms share proton number but differ in neutron count. Carbon-12 and carbon-14 are examples.",
+      "rubric": [
+        "Atoms share proton number but differ in neutron count.",
+        "Carbon-12 and carbon-14 are examples."
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Define isobars with an example.",
+      "solution": "Different elements have the same mass number. Argon-40 and calcium-40 illustrate this.",
+      "rubric": [
+        "Different elements have the same mass number.",
+        "Argon-40 and calcium-40 illustrate this."
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "What did Thomson’s atomic model propose?",
+      "solution": "Positive charge was spread through the atom. Electrons were embedded in it.",
+      "rubric": [
+        "Positive charge was spread through the atom.",
+        "Electrons were embedded in it."
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "What did Chadwick identify? State its charge.",
+      "solution": "He identified the neutron. It is electrically neutral.",
+      "rubric": [
+        "He identified the neutron.",
+        "It is electrically neutral."
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Find the maximum electron count in the L shell using 2n².",
+      "solution": "The L shell has n = 2. 2 × 2² = 8 electrons.",
+      "rubric": [
+        "The L shell has n = 2.",
+        "2 × 2² = 8 electrons."
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "What is valency? Give the usual value for hydrogen.",
+      "solution": "Valency describes combining capacity. Hydrogen usually has valency one.",
+      "rubric": [
+        "Valency describes combining capacity.",
+        "Hydrogen usually has valency one."
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "A neutral sodium atom loses an electron. What changes?",
+      "solution": "Electron count drops from 11 to 10. A singly positive ion forms.",
+      "rubric": [
+        "Electron count drops from 11 to 10.",
+        "A singly positive ion forms."
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Explain the main inference from most alpha particles passing through thin gold foil.",
+      "solution": "Most went through nearly straight. Large deflections were uncommon. Most atomic volume lacks concentrated positive matter.",
+      "rubric": [
+        "Most went through nearly straight.",
+        "Large deflections were uncommon.",
+        "Most atomic volume lacks concentrated positive matter."
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Why did rare large-angle deflections matter?",
+      "solution": "Some alpha particles met strong repulsion. Positive charge must be concentrated. A small massive nucleus could account for this.",
+      "rubric": [
+        "Some alpha particles met strong repulsion.",
+        "Positive charge must be concentrated.",
+        "A small massive nucleus could account for this."
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Write the electron arrangement and usual valency of magnesium, Z = 12.",
+      "solution": "A neutral atom has 12 electrons. Their shell arrangement is 2, 8, 2. The usual valency is 2.",
+      "rubric": [
+        "A neutral atom has 12 electrons.",
+        "Their shell arrangement is 2, 8, 2.",
+        "The usual valency is 2."
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Find the proton, neutron and electron counts for neutral chlorine-37 with Z = 17.",
+      "solution": "It has 17 protons. 37 − 17 gives 20 neutrons. It has 17 electrons.",
+      "rubric": [
+        "It has 17 protons.",
+        "37 − 17 gives 20 neutrons.",
+        "It has 17 electrons."
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Why are isotopes chemically similar in many reactions?",
+      "solution": "Their atomic numbers match. Neutral atoms have the same electron arrangement. The same outer electrons govern much chemical behaviour.",
+      "rubric": [
+        "Their atomic numbers match.",
+        "Neutral atoms have the same electron arrangement.",
+        "The same outer electrons govern much chemical behaviour."
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Compare a neutral oxygen atom with an oxide ion using Z = 8.",
+      "solution": "Both have eight protons. The neutral atom has eight electrons. The oxide ion has ten electrons.",
+      "rubric": [
+        "Both have eight protons.",
+        "The neutral atom has eight electrons.",
+        "The oxide ion has ten electrons."
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Distinguish Bohr’s shell model from Rutherford’s nuclear model.",
+      "solution": "Both include a central nucleus. Bohr introduced permitted electron energy levels. The shell model helps explain discrete energies.",
+      "rubric": [
+        "Both include a central nucleus.",
+        "Bohr introduced permitted electron energy levels.",
+        "The shell model helps explain discrete energies."
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "An atom has configuration 2, 8, 7. Infer Z, outer count and usual valency.",
+      "solution": "Z is 17 for a neutral atom. It has seven outer electrons. Its usual valency is one.",
+      "rubric": [
+        "Z is 17 for a neutral atom.",
+        "It has seven outer electrons.",
+        "Its usual valency is one."
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "How does a mass number differ from the number of electrons?",
+      "solution": "Mass number counts nuclear particles. Electrons lie outside the nucleus. Ion formation changes electron count without changing mass number.",
+      "rubric": [
+        "Mass number counts nuclear particles.",
+        "Electrons lie outside the nucleus.",
+        "Ion formation changes electron count without changing mass number."
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Why are helium and neon normally unreactive in the shell model?",
+      "solution": "Helium has two electrons filling its first shell. Neon has a filled outer shell of eight. Neither ordinarily needs to gain or lose electrons.",
+      "rubric": [
+        "Helium has two electrons filling its first shell.",
+        "Neon has a filled outer shell of eight.",
+        "Neither ordinarily needs to gain or lose electrons."
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Two isotopes with masses 10 u and 11 u occur in 20 and 80 percent abundance. Calculate mean atomic mass.",
+      "solution": "Use fractions 0.2 and 0.8. The lighter contribution is 2 u. The heavier contribution is 8.8 u. Mean mass is 10.8 u.",
+      "rubric": [
+        "Use fractions 0.2 and 0.8.",
+        "The lighter contribution is 2 u.",
+        "The heavier contribution is 8.8 u.",
+        "Mean mass is 10.8 u."
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "An ion has A = 27, 14 neutrons and 10 electrons. Determine its identity and charge.",
+      "solution": "Protons equal 27 − 14 = 13. Z = 13 identifies aluminium. There are three fewer electrons than protons. The ion is Al³⁺.",
+      "rubric": [
+        "Protons equal 27 − 14 = 13.",
+        "Z = 13 identifies aluminium.",
+        "There are three fewer electrons than protons.",
+        "The ion is Al³⁺."
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Compare carbon-14 and nitrogen-14 with atomic numbers 6 and 7.",
+      "solution": "Carbon has six protons and eight neutrons. Nitrogen has seven protons and seven neutrons. Mass numbers match. They are isobars rather than isotopes.",
+      "rubric": [
+        "Carbon has six protons and eight neutrons.",
+        "Nitrogen has seven protons and seven neutrons.",
+        "Mass numbers match.",
+        "They are isobars rather than isotopes."
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Why did the gold foil results require revision of Thomson’s model?",
+      "solution": "Thomson spread positive charge throughout the atom. This could not easily explain strong deflections. Most particles passed with little change. A small concentrated nucleus accounts for both observations.",
+      "rubric": [
+        "Thomson spread positive charge throughout the atom.",
+        "This could not easily explain strong deflections.",
+        "Most particles passed with little change.",
+        "A small concentrated nucleus accounts for both observations."
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "An unknown neutral atom has three occupied shells and two valence electrons, with its inner shells full. Infer identity and likely ion.",
+      "solution": "The arrangement is 2, 8, 2. Total electrons are 12. This is magnesium. Loss of two electrons produces Mg²⁺.",
+      "rubric": [
+        "The arrangement is 2, 8, 2.",
+        "Total electrons are 12.",
+        "This is magnesium.",
+        "Loss of two electrons produces Mg²⁺."
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A pupil fills the third shell to 18 before starting the fourth in calcium. Evaluate using the first 20 elements.",
+      "solution": "The 2n² rule gives capacity. Capacity does not prescribe complete filling order. Calcium has 20 electrons. Its ground-state shell distribution is 2, 8, 8, 2.",
+      "rubric": [
+        "The 2n² rule gives capacity.",
+        "Capacity does not prescribe complete filling order.",
+        "Calcium has 20 electrons.",
+        "Its ground-state shell distribution is 2, 8, 8, 2."
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Classify three nuclei P(8p,8n), Q(8p,10n) and R(9p,9n).",
+      "solution": "P has mass number 16. Q and R have mass number 18. P and Q are isotopes. Q and R are isobars.",
+      "rubric": [
+        "P has mass number 16.",
+        "Q and R have mass number 18.",
+        "P and Q are isotopes.",
+        "Q and R are isobars."
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Why can neutral atoms with different mass numbers have identical valency?",
+      "solution": "They may be isotopes. Their protons can match. Different neutron counts alter mass number. The outer electron arrangement and usual valency can remain unchanged.",
+      "rubric": [
+        "They may be isotopes.",
+        "Their protons can match.",
+        "Different neutron counts alter mass number.",
+        "The outer electron arrangement and usual valency can remain unchanged."
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A sample contains isotopes of masses 35 and 37 u with mean mass 35.5 u. Find the fractions.",
+      "solution": "Let x be the fraction of the heavier isotope. 35(1 − x) + 37x = 35.5. 2x = 0.5 gives x = 0.25. The sample has 25 percent heavier and 75 percent lighter atoms.",
+      "rubric": [
+        "Let x be the fraction of the heavier isotope.",
+        "35(1 − x) + 37x = 35.5.",
+        "2x = 0.5 gives x = 0.25.",
+        "The sample has 25 percent heavier and 75 percent lighter atoms."
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "How do proton, neutron and electron changes affect a starting neutral atom differently?",
+      "solution": "Changing protons changes element identity. Changing neutrons alone changes the isotope. Changing electrons alone produces an ion. Only changes to nuclear particle counts directly alter the mass number.",
+      "rubric": [
+        "Changing protons changes element identity.",
+        "Changing neutrons alone changes the isotope.",
+        "Changing electrons alone produces an ion.",
+        "Only changes to nuclear particle counts directly alter the mass number."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Choose between HCF and LCM by identifying what must divide or repeat.",
+    "revision": [
+      "A common factor divides each number exactly.",
+      "A common multiple is divisible by each number.",
+      "For HCF take shared prime factors with the lower count.",
+      "For LCM take each prime factor with the higher count."
+    ],
+    "misconception": "The greatest possible equal group count divides each supply. A first shared repeat must be a multiple of each period.",
+    "activity": "Use 12 green counters and 18 white counters. Make identical bundles with no leftovers. Then mark jumps of 12 and 18 on a number line and compare the two answers.",
+    "example": "Find the HCF and LCM of 12 and 18.",
+    "steps": [
+      "12 = 2 × 2 × 3 and 18 = 2 × 3 × 3.",
+      "The shared factors give 2 × 3 = 6.",
+      "The required maximum copies give 2 × 2 × 3 × 3 = 36."
+    ],
+    "exit": "Two lights blink together now and every 8 and 12 seconds respectively. When do they next coincide?",
+    "answer": "After 24 seconds, the least positive common multiple of 8 and 12."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "List all positive factors of 8 and identify the largest proper factor.",
+      "solution": "Factors are 1, 2, 4, 8. Largest below 8 is 4.",
+      "rubric": [
+        "Factors are 1, 2, 4, 8",
+        "Largest below 8 is 4"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Write the first three positive multiples of 12. Which is also a multiple of 8?",
+      "solution": "12, 24, 36. 24 is divisible by 8.",
+      "rubric": [
+        "12, 24, 36",
+        "24 is divisible by 8"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Is 4 a common factor of 8 and 12? Show the divisions.",
+      "solution": "8 ÷ 4 = 2. 12 ÷ 4 = 3, so yes.",
+      "rubric": [
+        "8 ÷ 4 = 2",
+        "12 ÷ 4 = 3, so yes"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Find the HCF of 8 and 12 by listing factors.",
+      "solution": "Factors of 8 are 1, 2, 4, 8. Factors of 12 are 1, 2, 3, 4, 6, 12. The largest shared one is 4.",
+      "rubric": [
+        "Factors of 8 are 1, 2, 4, 8",
+        "Factors of 12 are 1, 2, 3, 4, 6, 12",
+        "The largest shared one is 4"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Use prime factors to find the LCM of 12 and 16.",
+      "solution": "12 = 2 × 2 × 3. 16 = 2 × 2 × 2 × 2. Taking maximum counts gives 2 × 2 × 2 × 2 × 3 = 48.",
+      "rubric": [
+        "12 = 2 × 2 × 3",
+        "16 = 2 × 2 × 2 × 2",
+        "Taking maximum counts gives 2 × 2 × 2 × 2 × 3 = 48"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Find all positive common multiples of 8 and 12 up to 56.",
+      "solution": "The first is 24. Next comes 48. The next, 72, exceeds the limit.",
+      "rubric": [
+        "The first is 24",
+        "Next comes 48",
+        "The next, 72, exceeds the limit"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "Make the greatest number of identical packs from 16 pens and 20 pads with none left. Explain the choice and give each pack’s contents.",
+      "solution": "The pack count must divide both totals. HCF is 4, so make 4 packs. Each has 4 pens. Each has 5 pads.",
+      "rubric": [
+        "The pack count must divide both totals",
+        "HCF is 4, so make 4 packs",
+        "Each has 4 pens",
+        "Each has 5 pads"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Two bells sound together at 9 am and repeat every 8 and 12 minutes. Find the next joint time and each bell’s interval count.",
+      "solution": "Use the least positive common multiple. LCM is 24 minutes, so next time is 9:24 am. First completes 3 intervals. Second completes 2 intervals.",
+      "rubric": [
+        "Use the least positive common multiple",
+        "LCM is 24 minutes, so next time is 9:24 am",
+        "First completes 3 intervals",
+        "Second completes 2 intervals"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Cut lengths of 12 cm and 20 cm into equal pieces as long as possible. Find the piece length, piece counts and total.",
+      "solution": "The length must divide both lengths. HCF is 4 cm. The lengths give 3 and 5 pieces. Total is 8 pieces.",
+      "rubric": [
+        "The length must divide both lengths",
+        "HCF is 4 cm",
+        "The lengths give 3 and 5 pieces",
+        "Total is 8 pieces"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "List all positive factors of 10 and identify the largest proper factor.",
+      "solution": "Factors are 1, 2, 5, 10. Largest below 10 is 5.",
+      "rubric": [
+        "Factors are 1, 2, 5, 10",
+        "Largest below 10 is 5"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Write the first three positive multiples of 15. Which is also a multiple of 10?",
+      "solution": "15, 30, 45. 30 is divisible by 10.",
+      "rubric": [
+        "15, 30, 45",
+        "30 is divisible by 10"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Is 5 a common factor of 10 and 15? Show the divisions.",
+      "solution": "10 ÷ 5 = 2. 15 ÷ 5 = 3, so yes.",
+      "rubric": [
+        "10 ÷ 5 = 2",
+        "15 ÷ 5 = 3, so yes"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Find the HCF of 10 and 15 by listing factors.",
+      "solution": "Factors of 10 are 1, 2, 5, 10. Factors of 15 are 1, 3, 5, 15. The largest shared one is 5.",
+      "rubric": [
+        "Factors of 10 are 1, 2, 5, 10",
+        "Factors of 15 are 1, 3, 5, 15",
+        "The largest shared one is 5"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Use prime factors to find the LCM of 15 and 20.",
+      "solution": "15 = 3 × 5. 20 = 2 × 2 × 5. Taking maximum counts gives 2 × 2 × 3 × 5 = 60.",
+      "rubric": [
+        "15 = 3 × 5",
+        "20 = 2 × 2 × 5",
+        "Taking maximum counts gives 2 × 2 × 3 × 5 = 60"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Find all positive common multiples of 10 and 15 up to 70.",
+      "solution": "The first is 30. Next comes 60. The next, 90, exceeds the limit.",
+      "rubric": [
+        "The first is 30",
+        "Next comes 60",
+        "The next, 90, exceeds the limit"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Make the greatest number of identical packs from 20 pens and 25 pads with none left. Explain the choice and give each pack’s contents.",
+      "solution": "The pack count must divide both totals. HCF is 5, so make 5 packs. Each has 4 pens. Each has 5 pads.",
+      "rubric": [
+        "The pack count must divide both totals",
+        "HCF is 5, so make 5 packs",
+        "Each has 4 pens",
+        "Each has 5 pads"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "Two bells sound together at 9 am and repeat every 10 and 15 minutes. Find the next joint time and each bell’s interval count.",
+      "solution": "Use the least positive common multiple. LCM is 30 minutes, so next time is 9:30 am. First completes 3 intervals. Second completes 2 intervals.",
+      "rubric": [
+        "Use the least positive common multiple",
+        "LCM is 30 minutes, so next time is 9:30 am",
+        "First completes 3 intervals",
+        "Second completes 2 intervals"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Cut lengths of 15 cm and 25 cm into equal pieces as long as possible. Find the piece length, piece counts and total.",
+      "solution": "The length must divide both lengths. HCF is 5 cm. The lengths give 3 and 5 pieces. Total is 8 pieces.",
+      "rubric": [
+        "The length must divide both lengths",
+        "HCF is 5 cm",
+        "The lengths give 3 and 5 pieces",
+        "Total is 8 pieces"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "List all positive factors of 14 and identify the largest proper factor.",
+      "solution": "Factors are 1, 2, 7, 14. Largest below 14 is 7.",
+      "rubric": [
+        "Factors are 1, 2, 7, 14",
+        "Largest below 14 is 7"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Write the first three positive multiples of 21. Which is also a multiple of 14?",
+      "solution": "21, 42, 63. 42 is divisible by 14.",
+      "rubric": [
+        "21, 42, 63",
+        "42 is divisible by 14"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Is 7 a common factor of 14 and 21? Show the divisions.",
+      "solution": "14 ÷ 7 = 2. 21 ÷ 7 = 3, so yes.",
+      "rubric": [
+        "14 ÷ 7 = 2",
+        "21 ÷ 7 = 3, so yes"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Find the HCF of 14 and 21 by listing factors.",
+      "solution": "Factors of 14 are 1, 2, 7, 14. Factors of 21 are 1, 3, 7, 21. The largest shared one is 7.",
+      "rubric": [
+        "Factors of 14 are 1, 2, 7, 14",
+        "Factors of 21 are 1, 3, 7, 21",
+        "The largest shared one is 7"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Use prime factors to find the LCM of 21 and 28.",
+      "solution": "21 = 3 × 7. 28 = 2 × 2 × 7. Taking maximum counts gives 2 × 2 × 3 × 7 = 84.",
+      "rubric": [
+        "21 = 3 × 7",
+        "28 = 2 × 2 × 7",
+        "Taking maximum counts gives 2 × 2 × 3 × 7 = 84"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Find all positive common multiples of 14 and 21 up to 98.",
+      "solution": "The first is 42. Next comes 84. The next, 126, exceeds the limit.",
+      "rubric": [
+        "The first is 42",
+        "Next comes 84",
+        "The next, 126, exceeds the limit"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "Make the greatest number of identical packs from 28 pens and 35 pads with none left. Explain the choice and give each pack’s contents.",
+      "solution": "The pack count must divide both totals. HCF is 7, so make 7 packs. Each has 4 pens. Each has 5 pads.",
+      "rubric": [
+        "The pack count must divide both totals",
+        "HCF is 7, so make 7 packs",
+        "Each has 4 pens",
+        "Each has 5 pads"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "Two bells sound together at 9 am and repeat every 14 and 21 minutes. Find the next joint time and each bell’s interval count.",
+      "solution": "Use the least positive common multiple. LCM is 42 minutes, so next time is 9:42 am. First completes 3 intervals. Second completes 2 intervals.",
+      "rubric": [
+        "Use the least positive common multiple",
+        "LCM is 42 minutes, so next time is 9:42 am",
+        "First completes 3 intervals",
+        "Second completes 2 intervals"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Cut lengths of 21 cm and 35 cm into equal pieces as long as possible. Find the piece length, piece counts and total.",
+      "solution": "The length must divide both lengths. HCF is 7 cm. The lengths give 3 and 5 pieces. Total is 8 pieces.",
+      "rubric": [
+        "The length must divide both lengths",
+        "HCF is 7 cm",
+        "The lengths give 3 and 5 pieces",
+        "Total is 8 pieces"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "What are the common positive factors of 8 and 15? Name this relationship.",
+      "solution": "Only 1. They are coprime.",
+      "rubric": [
+        "Only 1",
+        "They are coprime"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Find the prime factorisation of 84 by successive division.",
+      "solution": "84 = 2 × 42. 42 = 2 × 21. 84 = 2 × 2 × 3 × 7.",
+      "rubric": [
+        "84 = 2 × 42",
+        "42 = 2 × 21",
+        "84 = 2 × 2 × 3 × 7"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "For 9 and 27 find HCF and LCM, then compare their product with the product of the original numbers.",
+      "solution": "HCF is 9. LCM is 27. Their product is 243. 9 × 27 is also 243.",
+      "rubric": [
+        "HCF is 9",
+        "LCM is 27",
+        "Their product is 243",
+        "9 × 27 is also 243"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 2,
+    "edition": "October 2025 first edition",
+    "chapter": 3,
+    "title": "Finding Common Ground",
+    "pages": "47–66",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp203.pdf"
+  }
+}

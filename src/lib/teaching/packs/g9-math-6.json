@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Distinguish arc length from sector area and select an appropriate formula for an irregular plot.",
+    "revision": [
+      "Circumference is 2πr and area is πr².",
+      "An arc and its sector use the same fraction of a full turn.",
+      "Sector perimeter includes the arc and two bounding radii for a proper sector.",
+      "For a triangle with semiperimeter s, Heron’s formula gives √[s(s − a)(s − b)(s − c)]."
+    ],
+    "misconception": "An arc is a length. Its sector covers an area. Even when numerical values coincide their units differ.",
+    "activity": "Draw a circle with radius 6 cm and split it into four equal sectors. Trace only one curved boundary in colour. Compare the string needed for the arc and for the complete sector edge.",
+    "example": "Find arc length and area for a 90° sector of radius 6 cm.",
+    "steps": [
+      "The fraction is 90/360 = 1/4.",
+      "A quarter of 12π cm gives arc length 3π cm.",
+      "A quarter of 36π cm² gives area 9π cm²."
+    ],
+    "exit": "What is the perimeter of this sector?",
+    "answer": "The two radii add 12 cm, so the perimeter is (12 + 3π) cm."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Find the circumference of a circle of diameter 18 cm.",
+      "solution": "Use π times diameter. 18π cm.",
+      "rubric": [
+        "Use π times diameter",
+        "18π cm"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Find the area of a disc of radius 7 m.",
+      "solution": "Use π × 7². 49π m².",
+      "rubric": [
+        "Use π × 7²",
+        "49π m²"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "What fraction of a full circle is a 135° sector?",
+      "solution": "135/360. 3/8.",
+      "rubric": [
+        "135/360",
+        "3/8"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "A rectangle has area 96 cm² and length 12 cm. Find its width.",
+      "solution": "96 ÷ 12. 8 cm.",
+      "rubric": [
+        "96 ÷ 12",
+        "8 cm"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "A triangle has sides 7, 9 and 12 cm. Find its semiperimeter.",
+      "solution": "Perimeter is 28 cm. Semiperimeter is 14 cm.",
+      "rubric": [
+        "Perimeter is 28 cm",
+        "Semiperimeter is 14 cm"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Find the arc length of a semicircle of radius 9 cm.",
+      "solution": "Half of 18π cm. 9π cm.",
+      "rubric": [
+        "Half of 18π cm",
+        "9π cm"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "If a radius triples, by what factor does the disc area change?",
+      "solution": "Area depends on the square of the radius. It increases by a factor of 9.",
+      "rubric": [
+        "Area depends on the square of the radius",
+        "It increases by a factor of 9"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "A parallelogram has base 11 cm and height 8 cm. Find its area.",
+      "solution": "11 × 8. 88 cm².",
+      "rubric": [
+        "11 × 8",
+        "88 cm²"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Find the radius if circumference is 40π m.",
+      "solution": "2πr = 40π. r = 20 m.",
+      "rubric": [
+        "2πr = 40π",
+        "r = 20 m"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Why is circumference divided by diameter the same for all circles?",
+      "solution": "All circles are similar. Scaling multiplies both lengths by the same factor, leaving π.",
+      "rubric": [
+        "All circles are similar",
+        "Scaling multiplies both lengths by the same factor, leaving π"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Find the perimeter of a semicircular region with diameter 14 m.",
+      "solution": "Radius is 7 m. Curved edge measures 7π m. Perimeter is (7π + 14) m.",
+      "rubric": [
+        "Radius is 7 m",
+        "Curved edge measures 7π m",
+        "Perimeter is (7π + 14) m"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Find the area of a sector of radius 12 cm and angle 60°.",
+      "solution": "A sixth of the circle is used. Full area is 144π cm². Sector area is 24π cm².",
+      "rubric": [
+        "A sixth of the circle is used",
+        "Full area is 144π cm²",
+        "Sector area is 24π cm²"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "An arc has length 5π cm on a circle of radius 10 cm. Find its angle.",
+      "solution": "Circumference is 20π cm. Arc fraction is 1/4. Angle is 90°.",
+      "rubric": [
+        "Circumference is 20π cm",
+        "Arc fraction is 1/4",
+        "Angle is 90°"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Use Heron’s formula for a triangle with sides 5, 5 and 6 cm.",
+      "solution": "s = 8 cm. Area is √(8 × 3 × 3 × 2). 12 cm².",
+      "rubric": [
+        "s = 8 cm",
+        "Area is √(8 × 3 × 3 × 2)",
+        "12 cm²"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Find the area between concentric circles of radii 8 m and 5 m.",
+      "solution": "Outer disc area is 64π m². Inner disc area is 25π m². Difference is 39π m².",
+      "rubric": [
+        "Outer disc area is 64π m²",
+        "Inner disc area is 25π m²",
+        "Difference is 39π m²"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "A 70 cm diameter wheel turns 100 times without slipping. Find distance in metres using π ≈ 22/7.",
+      "solution": "One turn covers about 220 cm. 100 turns cover 22,000 cm. This is about 220 m.",
+      "rubric": [
+        "One turn covers about 220 cm",
+        "100 turns cover 22,000 cm",
+        "This is about 220 m"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Compare the area and perimeter of a 10 by 6 rectangle with an 8 by 8 square, in metres.",
+      "solution": "Both perimeters are 32 m. Areas are 60 m² and 64 m². The square covers 4 m² more.",
+      "rubric": [
+        "Both perimeters are 32 m",
+        "Areas are 60 m² and 64 m²",
+        "The square covers 4 m² more"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "A circular garden has area 81π m². Find its radius and fencing length.",
+      "solution": "r² = 81. r = 9 m. Fencing length is 18π m.",
+      "rubric": [
+        "r² = 81",
+        "r = 9 m",
+        "Fencing length is 18π m"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Find the area of a triangle with sides 3, 4 and 5 cm using Heron’s formula.",
+      "solution": "s = 6 cm. Area is √(6 × 3 × 2 × 1). 6 cm².",
+      "rubric": [
+        "s = 6 cm",
+        "Area is √(6 × 3 × 2 × 1)",
+        "6 cm²"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "A 90° sector has area 16π cm². Find the full area and radius.",
+      "solution": "Multiply sector area by 4. Full area is 64π cm². Radius is 8 cm.",
+      "rubric": [
+        "Multiply sector area by 4",
+        "Full area is 64π cm²",
+        "Radius is 8 cm"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "A track has two straight sections of 80 m and two semicircular ends each of radius 21 m. Find one lap and the distance of five laps with π ≈ 22/7.",
+      "solution": "Straights total 160 m. Two arcs make a full circle of about 132 m. One lap is about 292 m. Five laps cover about 1,460 m.",
+      "rubric": [
+        "Straights total 160 m",
+        "Two arcs make a full circle of about 132 m",
+        "One lap is about 292 m",
+        "Five laps cover about 1,460 m"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "Use Heron’s formula for sides 13, 14 and 15 cm. Find the height to the 14 cm side.",
+      "solution": "s = 21 cm. Area squared is 21 × 8 × 7 × 6 = 7,056. Area is 84 cm². Height is 2 × 84 ÷ 14 = 12 cm.",
+      "rubric": [
+        "s = 21 cm",
+        "Area squared is 21 × 8 × 7 × 6 = 7,056",
+        "Area is 84 cm²",
+        "Height is 2 × 84 ÷ 14 = 12 cm"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Use Brahmagupta’s formula for a cyclic quadrilateral with sides 4, 6, 4 and 6 cm. Check against a rectangle.",
+      "solution": "s = 10 cm. The factors are 6, 4, 6, 4. Area is √576 = 24 cm². A 4 by 6 rectangle also has area 24 cm².",
+      "rubric": [
+        "s = 10 cm",
+        "The factors are 6, 4, 6, 4",
+        "Area is √576 = 24 cm²",
+        "A 4 by 6 rectangle also has area 24 cm²"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "Find both perimeter and area of a 120° sector with radius 9 cm.",
+      "solution": "Fraction is 1/3. Arc length is 6π cm. Perimeter is (18 + 6π) cm. Area is 27π cm².",
+      "rubric": [
+        "Fraction is 1/3",
+        "Arc length is 6π cm",
+        "Perimeter is (18 + 6π) cm",
+        "Area is 27π cm²"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A square of side 14 cm contains its inscribed circle. Find the uncovered area exactly and with π ≈ 22/7.",
+      "solution": "Square area is 196 cm². Circle radius is 7 cm. Uncovered area is (196 − 49π) cm². Approximately 42 cm².",
+      "rubric": [
+        "Square area is 196 cm²",
+        "Circle radius is 7 cm",
+        "Uncovered area is (196 − 49π) cm²",
+        "Approximately 42 cm²"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "A circular path is 2 m wide outside a circular pool of radius 5 m. Find the paving area and both edge lengths.",
+      "solution": "Outer radius is 7 m. Paving area is (49 − 25)π = 24π m². Inner edge is 10π m. Outer edge is 14π m.",
+      "rubric": [
+        "Outer radius is 7 m",
+        "Paving area is (49 − 25)π = 24π m²",
+        "Inner edge is 10π m",
+        "Outer edge is 14π m"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "A rectangle of sides 18 and 8 cm is replaced by a square of equal area. Find the side and compare perimeters.",
+      "solution": "Rectangle area is 144 cm². Square side is 12 cm. Original perimeter is 52 cm. Square perimeter is 48 cm, saving 4 cm.",
+      "rubric": [
+        "Rectangle area is 144 cm²",
+        "Square side is 12 cm",
+        "Original perimeter is 52 cm",
+        "Square perimeter is 48 cm, saving 4 cm"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A wire of length 44 cm forms a circle, then a square. Compare enclosed areas using π ≈ 22/7.",
+      "solution": "Circular radius is about 7 cm. Disc area is about 154 cm². Square side is 11 cm with area 121 cm². The circle encloses about 33 cm² more.",
+      "rubric": [
+        "Circular radius is about 7 cm",
+        "Disc area is about 154 cm²",
+        "Square side is 11 cm with area 121 cm²",
+        "The circle encloses about 33 cm² more"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "A chord joins the ends of a 90° arc in a circle of radius 10 cm. Find the area bounded by the chord and minor arc.",
+      "solution": "Quarter-circle area is 25π cm². The radii form perpendicular legs of a triangle. Triangle area is 50 cm². Subtract to get (25π − 50) cm².",
+      "rubric": [
+        "Quarter-circle area is 25π cm²",
+        "The radii form perpendicular legs of a triangle",
+        "Triangle area is 50 cm²",
+        "Subtract to get (25π − 50) cm²"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "A rectangular park measures 30 m by 20 m. An outward semicircle replaces a 20 m side. Find the new area and perimeter.",
+      "solution": "Rectangle area is 600 m². Semicircle radius is 10 m, adding 50π m². New area is (600 + 50π) m². Three straight edges plus arc give (80 + 10π) m.",
+      "rubric": [
+        "Rectangle area is 600 m²",
+        "Semicircle radius is 10 m, adding 50π m²",
+        "New area is (600 + 50π) m²",
+        "Three straight edges plus arc give (80 + 10π) m"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Manjari, Grade 9",
+    "part": 1,
+    "edition": "April 2026 first edition",
+    "chapter": 6,
+    "title": "Measuring Space: Perimeter and Area",
+    "pages": "118–154",
+    "url": "https://ncert.nic.in/textbook/pdf/iemh106.pdf"
+  }
+}

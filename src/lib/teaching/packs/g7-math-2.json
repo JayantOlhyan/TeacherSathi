@@ -1,0 +1,362 @@
+{
+  "lesson": {
+    "objective": "Describe how brackets change an expression and compare two ways to evaluate it.",
+    "revision": [
+      "Evaluate brackets first.",
+      "Multiplication and division share priority. Work from left to right within a chain.",
+      "Addition and subtraction share priority below them.",
+      "Distributing a factor multiplies each term inside the brackets."
+    ],
+    "misconception": "In 24 ÷ 4 × 2, multiplying 4 by 2 first inserts brackets that were absent.",
+    "activity": "Give pairs the cards 18, −, 4, × and 3. Ask them to keep the order and place brackets in two ways. Match each result with a story.",
+    "example": "Compare 36 − 6 × 4 and (36 − 6) × 4.",
+    "steps": [
+      "Multiply first in the first expression to obtain 36 − 24 = 12.",
+      "In the second, subtract inside the brackets to obtain 30.",
+      "Multiply by 4 to obtain 120."
+    ],
+    "exit": "Evaluate 30 ÷ 5 × 3. Where could brackets change the answer to 2?",
+    "answer": "Left to right gives 6 × 3 = 18. Instead 30 ÷ (5 × 3) = 2."
+  },
+  "questions": [
+    {
+      "id": "A01",
+      "marks": 2,
+      "question": "Evaluate 60 − 3 × 7.",
+      "solution": "The product is 21. The result is 39.",
+      "rubric": [
+        "The product is 21",
+        "The result is 39"
+      ]
+    },
+    {
+      "id": "A02",
+      "marks": 2,
+      "question": "Simplify 36 ÷ 3 × 2.",
+      "solution": "Divide first to get 12. Double to get 24.",
+      "rubric": [
+        "Divide first to get 12",
+        "Double to get 24"
+      ]
+    },
+    {
+      "id": "A03",
+      "marks": 2,
+      "question": "Write and evaluate the cost of 3 pens at ₹9 each and one ₹6 pad.",
+      "solution": "3 × 9 + 6. ₹33.",
+      "rubric": [
+        "3 × 9 + 6",
+        "₹33"
+      ]
+    },
+    {
+      "id": "B01",
+      "marks": 3,
+      "question": "Use distribution to multiply 98 by 3.",
+      "solution": "Write 98 as 100 − 2. Compute 300 − 6. The product is 294.",
+      "rubric": [
+        "Write 98 as 100 − 2",
+        "Compute 300 − 6",
+        "The product is 294"
+      ]
+    },
+    {
+      "id": "B02",
+      "marks": 3,
+      "question": "Which is larger, 48 − (12 − 3) or 48 − 12 − 3? By how much?",
+      "solution": "The first is 39. The second is 33. The first exceeds the second by 6.",
+      "rubric": [
+        "The first is 39",
+        "The second is 33",
+        "The first exceeds the second by 6"
+      ]
+    },
+    {
+      "id": "B03",
+      "marks": 3,
+      "question": "Place brackets in 8 + 3 × 5 to get 55. Show why they matter.",
+      "solution": "Group (8 + 3) × 5. This gives 11 × 5 = 55. Without brackets it gives 23.",
+      "rubric": [
+        "Group (8 + 3) × 5",
+        "This gives 11 × 5 = 55",
+        "Without brackets it gives 23"
+      ]
+    },
+    {
+      "id": "C01",
+      "marks": 4,
+      "question": "3 trays hold 15 cups each. Compare removing 2 cups from each tray with removing 2 from the total. Give both expressions, values and difference.",
+      "solution": "From each tray gives 3 × (15 − 2). That leaves 39 cups. From the total gives 3 × 15 − 2 = 43. The second leaves 4 more cups.",
+      "rubric": [
+        "From each tray gives 3 × (15 − 2)",
+        "That leaves 39 cups",
+        "From the total gives 3 × 15 − 2 = 43",
+        "The second leaves 4 more cups"
+      ]
+    },
+    {
+      "id": "C02",
+      "marks": 4,
+      "question": "A pupil evaluates 72 ÷ 3 × 2 as 12. Reconstruct the mistake, correct it and check by reversing the operations.",
+      "solution": "The pupil grouped 3 × 2. Division should come first, giving 24. Multiplication gives 48. 48 ÷ 2 × 3 = 72.",
+      "rubric": [
+        "The pupil grouped 3 × 2",
+        "Division should come first, giving 24",
+        "Multiplication gives 48",
+        "48 ÷ 2 × 3 = 72"
+      ]
+    },
+    {
+      "id": "C03",
+      "marks": 4,
+      "question": "Evaluate 3 × (19 + 11) − 8 directly and by expanding. Explain the agreement.",
+      "solution": "The bracket gives 30. Direct evaluation gives 82. Expansion gives 57 + 33 − 8 = 82. The distributive law preserves the value.",
+      "rubric": [
+        "The bracket gives 30",
+        "Direct evaluation gives 82",
+        "Expansion gives 57 + 33 − 8 = 82",
+        "The distributive law preserves the value"
+      ]
+    },
+    {
+      "id": "A04",
+      "marks": 2,
+      "question": "Evaluate 60 − 4 × 7.",
+      "solution": "The product is 28. The result is 32.",
+      "rubric": [
+        "The product is 28",
+        "The result is 32"
+      ]
+    },
+    {
+      "id": "A05",
+      "marks": 2,
+      "question": "Meera gets 6 for 48 ÷ 4 × 2 by multiplying first. Explain her error and correct it.",
+      "solution": "Division and multiplication have equal priority, so work from left to right. 48 ÷ 4 = 12 and 12 × 2 = 24.",
+      "rubric": [
+        "Division and multiplication have equal priority, so work from left to right",
+        "48 ÷ 4 = 12 and 12 × 2 = 24"
+      ]
+    },
+    {
+      "id": "A06",
+      "marks": 2,
+      "question": "Write and evaluate the cost of 4 pens at ₹9 each and one ₹6 pad.",
+      "solution": "4 × 9 + 6. ₹42.",
+      "rubric": [
+        "4 × 9 + 6",
+        "₹42"
+      ]
+    },
+    {
+      "id": "B04",
+      "marks": 3,
+      "question": "Use distribution to multiply 98 by 4.",
+      "solution": "Write 98 as 100 − 2. Compute 400 − 8. The product is 392.",
+      "rubric": [
+        "Write 98 as 100 − 2",
+        "Compute 400 − 8",
+        "The product is 392"
+      ]
+    },
+    {
+      "id": "B05",
+      "marks": 3,
+      "question": "Which is larger, 48 − (12 − 4) or 48 − 12 − 4? By how much?",
+      "solution": "The first is 40. The second is 32. The first exceeds the second by 8.",
+      "rubric": [
+        "The first is 40",
+        "The second is 32",
+        "The first exceeds the second by 8"
+      ]
+    },
+    {
+      "id": "B06",
+      "marks": 3,
+      "question": "Place brackets in 8 + 4 × 5 to get 60. Show why they matter.",
+      "solution": "Group (8 + 4) × 5. This gives 12 × 5 = 60. Without brackets it gives 28.",
+      "rubric": [
+        "Group (8 + 4) × 5",
+        "This gives 12 × 5 = 60",
+        "Without brackets it gives 28"
+      ]
+    },
+    {
+      "id": "C04",
+      "marks": 4,
+      "question": "4 trays hold 15 cups each. Compare removing 2 cups from each tray with removing 2 from the total. Give both expressions, values and difference.",
+      "solution": "From each tray gives 4 × (15 − 2). That leaves 52 cups. From the total gives 4 × 15 − 2 = 58. The second leaves 6 more cups.",
+      "rubric": [
+        "From each tray gives 4 × (15 − 2)",
+        "That leaves 52 cups",
+        "From the total gives 4 × 15 − 2 = 58",
+        "The second leaves 6 more cups"
+      ]
+    },
+    {
+      "id": "C05",
+      "marks": 4,
+      "question": "A pupil evaluates 72 ÷ 4 × 2 as 9. Reconstruct the mistake, correct it and check by reversing the operations.",
+      "solution": "The pupil grouped 4 × 2. Division should come first, giving 18. Multiplication gives 36. 36 ÷ 2 × 4 = 72.",
+      "rubric": [
+        "The pupil grouped 4 × 2",
+        "Division should come first, giving 18",
+        "Multiplication gives 36",
+        "36 ÷ 2 × 4 = 72"
+      ]
+    },
+    {
+      "id": "C06",
+      "marks": 4,
+      "question": "Evaluate 4 × (19 + 11) − 8 directly and by expanding. Explain the agreement.",
+      "solution": "The bracket gives 30. Direct evaluation gives 112. Expansion gives 76 + 44 − 8 = 112. The distributive law preserves the value.",
+      "rubric": [
+        "The bracket gives 30",
+        "Direct evaluation gives 112",
+        "Expansion gives 76 + 44 − 8 = 112",
+        "The distributive law preserves the value"
+      ]
+    },
+    {
+      "id": "A07",
+      "marks": 2,
+      "question": "Evaluate 60 − 6 × 7.",
+      "solution": "The product is 42. The result is 18.",
+      "rubric": [
+        "The product is 42",
+        "The result is 18"
+      ]
+    },
+    {
+      "id": "A08",
+      "marks": 2,
+      "question": "Insert brackets in 72 ÷ 6 × 2 to make 6. Show how they change the calculation.",
+      "solution": "Write 72 ÷ (6 × 2). The divisor becomes 12, so 72 ÷ 12 = 6.",
+      "rubric": [
+        "Write 72 ÷ (6 × 2)",
+        "The divisor becomes 12, so 72 ÷ 12 = 6"
+      ]
+    },
+    {
+      "id": "A09",
+      "marks": 2,
+      "question": "Write and evaluate the cost of 6 pens at ₹9 each and one ₹6 pad.",
+      "solution": "6 × 9 + 6. ₹60.",
+      "rubric": [
+        "6 × 9 + 6",
+        "₹60"
+      ]
+    },
+    {
+      "id": "B07",
+      "marks": 3,
+      "question": "Use distribution to multiply 98 by 6.",
+      "solution": "Write 98 as 100 − 2. Compute 600 − 12. The product is 588.",
+      "rubric": [
+        "Write 98 as 100 − 2",
+        "Compute 600 − 12",
+        "The product is 588"
+      ]
+    },
+    {
+      "id": "B08",
+      "marks": 3,
+      "question": "Which is larger, 48 − (12 − 6) or 48 − 12 − 6? By how much?",
+      "solution": "The first is 42. The second is 30. The first exceeds the second by 12.",
+      "rubric": [
+        "The first is 42",
+        "The second is 30",
+        "The first exceeds the second by 12"
+      ]
+    },
+    {
+      "id": "B09",
+      "marks": 3,
+      "question": "Place brackets in 8 + 6 × 5 to get 70. Show why they matter.",
+      "solution": "Group (8 + 6) × 5. This gives 14 × 5 = 70. Without brackets it gives 38.",
+      "rubric": [
+        "Group (8 + 6) × 5",
+        "This gives 14 × 5 = 70",
+        "Without brackets it gives 38"
+      ]
+    },
+    {
+      "id": "C07",
+      "marks": 4,
+      "question": "6 trays hold 15 cups each. Compare removing 2 cups from each tray with removing 2 from the total. Give both expressions, values and difference.",
+      "solution": "From each tray gives 6 × (15 − 2). That leaves 78 cups. From the total gives 6 × 15 − 2 = 88. The second leaves 10 more cups.",
+      "rubric": [
+        "From each tray gives 6 × (15 − 2)",
+        "That leaves 78 cups",
+        "From the total gives 6 × 15 − 2 = 88",
+        "The second leaves 10 more cups"
+      ]
+    },
+    {
+      "id": "C08",
+      "marks": 4,
+      "question": "A pupil evaluates 72 ÷ 6 × 2 as 6. Reconstruct the mistake, correct it and check by reversing the operations.",
+      "solution": "The pupil grouped 6 × 2. Division should come first, giving 12. Multiplication gives 24. 24 ÷ 2 × 6 = 72.",
+      "rubric": [
+        "The pupil grouped 6 × 2",
+        "Division should come first, giving 12",
+        "Multiplication gives 24",
+        "24 ÷ 2 × 6 = 72"
+      ]
+    },
+    {
+      "id": "C09",
+      "marks": 4,
+      "question": "Evaluate 6 × (19 + 11) − 8 directly and by expanding. Explain the agreement.",
+      "solution": "The bracket gives 30. Direct evaluation gives 172. Expansion gives 114 + 66 − 8 = 172. The distributive law preserves the value.",
+      "rubric": [
+        "The bracket gives 30",
+        "Direct evaluation gives 172",
+        "Expansion gives 114 + 66 − 8 = 172",
+        "The distributive law preserves the value"
+      ]
+    },
+    {
+      "id": "A10",
+      "marks": 2,
+      "question": "Write twice the sum of 5 and 7 as an expression and evaluate.",
+      "solution": "2 × (5 + 7). 24.",
+      "rubric": [
+        "2 × (5 + 7)",
+        "24"
+      ]
+    },
+    {
+      "id": "B10",
+      "marks": 3,
+      "question": "Which gives 15, 42 ÷ 3 + 1 or 42 ÷ (3 + 1)? Explain.",
+      "solution": "The first gives 14 + 1 = 15. The second gives 42 ÷ 4 = 10.5. Only the first works.",
+      "rubric": [
+        "The first gives 14 + 1 = 15",
+        "The second gives 42 ÷ 4 = 10.5",
+        "Only the first works"
+      ]
+    },
+    {
+      "id": "C10",
+      "marks": 4,
+      "question": "Use 2, 3 and 4 once each in order with addition, multiplication and brackets to give two different results using both operations. Show your steps.",
+      "solution": "(2 + 3) × 4. 5 × 4 = 20. 2 + (3 × 4). 2 + 12 = 14.",
+      "rubric": [
+        "(2 + 3) × 4",
+        "5 × 4 = 20",
+        "2 + (3 × 4)",
+        "2 + 12 = 14"
+      ]
+    }
+  ],
+  "source": {
+    "book": "NCERT Ganita Prakash, Grade 7",
+    "part": 1,
+    "edition": "January 2026 reprint",
+    "chapter": 2,
+    "title": "Arithmetic Expressions",
+    "pages": "24–45",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp102.pdf"
+  }
+}
