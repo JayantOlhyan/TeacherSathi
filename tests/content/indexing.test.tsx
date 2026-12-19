@@ -1,0 +1,57 @@
+import {describe, expect, it, vi} from "vitest";
+import {renderToStaticMarkup} from "react-dom/server";
+import {NextRequest} from "next/server";
+import {usePathname} from "next/navigation";
+import sitemap from "@/app/sitemap";
+import SEOLinks from "@/components/SEOLinks";
+import {currentProbability, previousProbability, publicRedirect, retiredChapters} from "@/lib/publicRedirects";
+import routes from "@/lib/teaching/routes.json";
+
+vi.mock("next/navigation", () => ({usePathname: vi.fn()}));
+
+const host = "https://teacher-sathi.online";
+const chapter = "/content/class-9/hindi/chapter-6";
+const redirect = (path: string, method = "GET") => {
+  const request = new NextRequest(host + path, {method});
+  return publicRedirect(request, request.nextUrl.pathname.replace(/^\/(en|hi)(?=\/|$)/, ""));
+};
+
+describe("public page indexing", () => {
+  it.each([["/en","/"], ["/","/"], ["/hi","/hi"], ["/en"+chapter,chapter],
+    [chapter,chapter], ["/hi"+chapter,"/hi"+chapter], ["/english","/english"]])(
+    "normalizes the initial rewrite and browser path %s", (pathname, expected) => {
+      vi.mocked(usePathname).mockReturnValue(pathname);
+      const html = renderToStaticMarkup(<SEOLinks/>);
+      expect(html.match(/rel="canonical"/g)).toHaveLength(1);
+      expect(html).toContain(`rel="canonical" href="${host}${expected}"`);
+      expect(html).not.toContain(host + "/en/");
+      expect(html).not.toContain(host + "/hi//");
+      if (pathname.startsWith("/hi/")) expect(html).toContain(host + chapter);
+    });
+  it("lists canonical public routes once, including every teaching pack and grade", () => {
+    const entries = sitemap();
+    const urls = new Set(entries.map(entry => entry.url));
+    expect(urls.size).toBe(entries.length);
+    for (const key of Object.keys(routes)) expect(urls.has(host + "/content/" + key)).toBe(true);
+    for (const grade of [6,7,8,9,10]) expect(urls.has(host + "/content/class-" + grade)).toBe(true);
+    for (const {url, lastModified} of entries) {
+      expect(url).toMatch(/^https:\/\/teacher-sathi\.online\//);
+      expect(new URL(url).pathname).not.toMatch(/^\/(en|dashboard|admin|login|signup)(\/|$)/);
+      expect(redirect(new URL(url).pathname)).toBeUndefined();
+      expect(lastModified).toBeUndefined();
+    }
+  });
+  it("preserves query strings and leaves protected paths and POSTs alone", () => {
+    expect(redirect("/en"+chapter+"?ref=1")?.headers.get("location")).toBe(host+chapter+"?ref=1");
+    expect(redirect("/en"+chapter)?.status).toBe(308);
+    expect(redirect("/en/dashboard")).toBeUndefined();
+    expect(redirect("/en/pricing","POST")).toBeUndefined();
+  });
+  it("retires old numbers without redirecting unrelated lessons", () => {
+    for (const prefix of ["", "/hi"]) {
+      for (const path of retiredChapters) expect(redirect(prefix+path)?.status).toBe(410);
+      expect(redirect(prefix+previousProbability)?.headers.get("location")).toBe(host+prefix+currentProbability);
+    }
+    expect(sitemap().map(entry => entry.url)).toContain(host + currentProbability);
+  });
+});

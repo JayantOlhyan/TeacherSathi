@@ -1,0 +1,5 @@
+# TeacherSathi teaching library
+
+Keep the existing bilingual classroom layout. Teachers need immediate access to the lesson and slides before they read supporting material. Preserve the chapter header, sprig illustration, download and teaching actions, and resource list. Follow the tools with an in-page lesson and a short link to it from the header.
+
+Use the root layout’s bundled IBM Plex Sans and Noto Sans Devanagari for text, Source Serif 4 for editorial headings. Use the current 64rem container with 16px side padding, 32px from 640px. Set lesson body text at 16px with 28px leading, section headings at 24px semibold and subheads at 20px semibold. Reuse #14532D on #F8FAFC and #dce4da dividers. Avoid panels inside panels. Keep the lesson in reading order on narrow screens and fit the original 900 × 420 curriculum SVG to available width with a full-size link. Use native keyboard-accessible disclosure for the exit question and the shared visible focus treatment. Mark the language of each lesson independently from navigation.

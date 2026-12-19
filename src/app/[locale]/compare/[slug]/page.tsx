@@ -90,9 +90,6 @@ export async function generateMetadata({ params }: { params: { slug: string; loc
   return {
     title: `${comp.title} | TeacherSathi`,
     description: comp.metaDescription,
-    alternates: {
-      canonical: `https://teacher-sathi.online/compare/${params.slug}`,
-    },
     openGraph: {
       title: comp.title,
       description: comp.metaDescription,

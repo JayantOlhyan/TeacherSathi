@@ -4,6 +4,7 @@ import {NCERT_SYLLABUS} from "@/lib/data/ncertSyllabus";
 import {getVideoChapter} from "@/lib/data/verifiedVideos";
 import {ArrowLeft, ArrowRight, BookOpen, ChevronRight, ClipboardList, Clock, Download, FileText, Monitor, NotebookPen, Play, RotateCcw} from "lucide-react";
 import {availability, slug, Sprig, subjectLabel} from "../../../Library";
+import LessonPreview from "./LessonPreview";
 import ChapterActions from "../../../ChapterActions";
 
 type Params = {grade:string;subject:string;chapter:string;locale:string};
@@ -21,7 +22,7 @@ function chapterInfo({grade,subject,chapter,locale}:Params){
   const hi = locale === "hi";
   const {className,subjectName,info} = entry;
   const base = `/content/${grade}/${subject}/${chapter}`;
-  const url = "https://teacher-sathi.online"+base;
+  const url = "https://teacher-sathi.online" + (hi ? "/hi" : "") + base;
   const classLabel = hi ? "कक्षा "+grade.slice(6) : className;
   const name = subjectLabel(subjectName,hi);
   const number = (hi?"अध्याय ":"Chapter ")+info.id;
@@ -35,7 +36,6 @@ export function generateMetadata({params}:{params:Params}) {
   const {title,description,url,heading,name,className} = chapterInfo(params);
   return {
     title,description,keywords:["NCERT",className,name,heading,"TeacherSathi"],
-    alternates:{canonical:url},
     openGraph:{title, description, url, siteName:"TeacherSathi",type:"article"},
   };
 }
@@ -68,7 +68,7 @@ export default function ChapterPage({params}:{params:Params}){
   const position = sequence.findIndex(c => c.id === info.id);
   const adjacent = sequence.filter((_, index) => Math.abs(index - position) === 1);
   const schema = {"@context":"https://schema.org","@type":"LearningResource",name:title,description,url,educationalLevel:className,about:subjectName,
-    hasPart:resources.map(r=>({"@type":"LearningResource",name:r.label,url:"https://teacher-sathi.online"+r.href}))};
+    hasPart:resources.map(r=>({"@type":"LearningResource",name:r.label,url:"https://teacher-sathi.online"+(hi?"/hi":"")+r.href}))};
   return <article className="min-h-[70vh] bg-[#F8FAFC] text-[#14532D]">
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,"\\u003c")}}/>
     <div className="mx-auto max-w-5xl px-4 pb-20 pt-3 sm:px-8 sm:pt-6">
@@ -88,11 +88,12 @@ export default function ChapterPage({params}:{params:Params}){
         {pack && <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2">
           <Link className="rounded-xl bg-[#14532D] px-5 py-3 font-semibold text-white hover:bg-[#245638]" href={base+"/practice"}>{t("Open teaching materials","शिक्षण सामग्री खोलें")}</Link>
           <a href={slides} download className="inline-flex min-h-11 items-center gap-2 font-semibold hover:underline"><Download aria-hidden size={18}/>{t("Download PPTX","PPTX डाउनलोड करें")}</a>
+          <a href="#lesson" className="py-3 font-semibold underline underline-offset-4">{t("Lesson overview","पाठ का सार")}</a>
         </div>}
       </header>
 
       <h2 className="mb-3 mt-8 text-2xl font-semibold">{t("Lesson materials","पाठ की सामग्री")}</h2>
-      {pack && hi && <p className="mb-3">पाठ योजना, लिखित अभ्यास और स्लाइड अंग्रेज़ी में हैं।</p>}
+      {pack && hi && subject !== "hindi" && <p className="mb-3">पाठ योजना, लिखित अभ्यास और स्लाइड अंग्रेज़ी में हैं।</p>}
       {resources.length ? <ul className="divide-y divide-[#dce4da] overflow-hidden rounded-xl border border-[#dce4da] bg-white">
         {resources.map(({icon:Icon,href,label,detail})=><li key={href}>
           <Link href={href} prefetch={false} className="flex items-center gap-4 px-4 py-4 hover:bg-[#E8F3EA] focus-visible:-outline-offset-4 sm:px-6">
@@ -114,8 +115,9 @@ export default function ChapterPage({params}:{params:Params}){
           ["/dashboard/whiteboard",t("Whiteboard","व्हाइटबोर्ड")],
           ["/assistant",t("Guided assistant","शिक्षक सहायक")],
           [`/dashboard/analytics?grade=${grade}&subject=${subject}`,t("Analytics","विश्लेषण")],
-        ].map(([href,label])=><Link key={href} href={href} prefetch={false} className="py-3 underline underline-offset-4">{label}</Link>)}
+        ].map(([href,label])=><Link key={href} href={href} rel={href.startsWith("/dashboard/") ? "nofollow" : undefined} prefetch={false} className="py-3 underline underline-offset-4">{label}</Link>)}
       </nav>
+      {pack && <LessonPreview grade={grade} subject={subject} chapter={chapter} hi={hi} heading={heading}/>}
       <nav className="mt-5 flex flex-col justify-between gap-4 border-t border-[#cbd6cb] pt-4 sm:flex-row" aria-label={t("More chapters","अन्य अध्याय")}>
         {adjacent.map(c=><Link key={c.id} href={subjectUrl+"/chapter-"+c.id} className="inline-flex items-center gap-2 py-3 font-medium hover:underline">
           {c.id<info.id && <ArrowLeft size={18} className="shrink-0"/>}{c.id}. {hi?c.hi:c.en}{c.id>info.id && <ArrowRight size={18} className="shrink-0"/>}

@@ -79,9 +79,6 @@ export async function generateMetadata({ params }: { params: { persona: string }
   return {
     title: `${p.title} | TeacherSathi`,
     description: p.heroSubheadline,
-    alternates: {
-      canonical: `https://teacher-sathi.online/for/${params.persona}`,
-    },
     openGraph: {
       title: p.title,
       description: p.heroSubheadline,

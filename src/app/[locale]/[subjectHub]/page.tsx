@@ -1,3 +1,4 @@
+import {getPack} from "@/lib/teaching";
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -56,8 +57,8 @@ export async function generateMetadata({ params }: { params: HubParams }): Promi
   const info = parseSubjectHubSlug(params.subjectHub);
   if (!info) return {};
 
-  const title = `NCERT ${info.className} ${info.subjectName} AI Lesson Plans & Worksheets | TeacherSathi`;
-  const description = `Free NCERT ${info.className} ${info.subjectName} AI lesson plans, mind maps, quizzes, and 75-inch smartboard presentations for all chapters. Built for Indian teachers.`;
+  const title = `NCERT ${info.className} ${info.subjectName} Lesson Plans & Worksheets`;
+  const description = `Free NCERT ${info.className} ${info.subjectName} lesson objectives, classroom activities, printable worksheets and practice papers by chapter.`;
 
   return {
     title,
@@ -68,9 +69,6 @@ export async function generateMetadata({ params }: { params: HubParams }): Promi
       `cbse class ${info.gradeNum} ${info.subjectSlug} question paper generator`,
       `teachersathi ncert class ${info.gradeNum} ${info.subjectSlug}`,
     ],
-    alternates: {
-      canonical: `https://teacher-sathi.online/${params.subjectHub}`,
-    },
     openGraph: {
       title,
       description,
@@ -87,36 +85,27 @@ export default function SubjectHubPage({ params }: { params: HubParams }) {
     notFound();
   }
 
+  const subjectPath = `/content/class-${info.gradeNum}/${info.subjectSlug}`;
+  const questions = [
+    {
+      question: `How can I print a ${info.subjectName} practice paper?`,
+      answer: "Choose a chapter, open Practice papers and select A, B or C. Use the print control to print the paper or save a PDF.",
+    },
+    {
+      question: "How can I prepare a lesson for the smartboard?",
+      answer: "Open a chapter and choose Smartboard to present the lesson, or select Download PPTX to save slides for offline use.",
+    },
+  ];
   const jsonLdFaq = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": `How do I generate an NCERT ${info.className} ${info.subjectName} question paper?`,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": `Select any chapter from NCERT ${info.className} ${info.subjectName} listed below and click 'Generate Quiz'. TeacherSathi creates printable PDF question papers with answer keys in 30 seconds.`
-        }
-      },
-      {
-        "@type": "Question",
-        "name": `Are NCERT ${info.className} ${info.subjectName} lesson kits aligned with NEP 2020?`,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": `Yes, all ${info.className} ${info.subjectName} slide decks and mind maps adhere to NEP 2020 competency-based learning outcomes.`
-        }
-      }
-    ]
+    "@context": "https://schema.org", "@type": "FAQPage",
+    mainEntity: questions.map(({question, answer}) => ({
+      "@type": "Question", name: question, acceptedAnswer: {"@type": "Answer", text: answer},
+    })),
   };
 
   return (
     <div className="min-h-screen bg-slate-50 font-sans text-slate-800 pb-24">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
-
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}/>
       {/* Header Banner */}
       <div className="bg-[#14532D] text-white py-14 px-4 border-b border-emerald-800">
         <div className="max-w-5xl mx-auto space-y-4">
@@ -124,10 +113,10 @@ export default function SubjectHubPage({ params }: { params: HubParams }) {
             <span>NCERT Curriculum Hub</span> &bull; <span>{info.className}</span> &bull; <span>{info.subjectName}</span>
           </div>
           <h1 className="text-3xl sm:text-5xl font-black font-serif tracking-tight">
-            NCERT {info.className} {info.subjectName} AI Teaching Kit &amp; Lesson Plans
+            NCERT {info.className} {info.subjectName} Lesson Plans &amp; Worksheets
           </h1>
           <p className="text-emerald-100 text-sm sm:text-base max-w-3xl leading-relaxed">
-            Complete chapter repository for NCERT {info.className} {info.subjectName}. Access 75-inch smartboard presentations, bilingual mind maps, printable worksheets, and automated quizzes for every chapter.
+            Compare learning goals for each chapter, then open a lesson for activities, worksheets and slides. <Link className="underline" href={subjectPath}>Search the chapter library</Link>
           </p>
         </div>
       </div>
@@ -154,13 +143,13 @@ export default function SubjectHubPage({ params }: { params: HubParams }) {
                 <div>
                   <h3 className="font-bold text-slate-900 text-base">{ch.en}</h3>
                   <p className="text-xs font-medium text-slate-500 mt-0.5">{ch.hi}</p>
-                  <p className="text-xs text-slate-600 mt-2 line-clamp-2">{ch.descEn}</p>
+                  <p className="text-sm text-slate-600 mt-2" lang={info.subjectSlug === "hindi" ? "hi" : "en"}>{getPack("class-"+info.gradeNum, info.subjectSlug, "chapter-"+ch.id)?.lesson.objective ?? ch.descEn}</p>
                 </div>
 
                 <div className="pt-3 border-t border-slate-100 flex justify-between items-center text-xs font-bold">
                   <span className="text-slate-400">Chapter {ch.id}</span>
                   <Link
-                    href={`/content/class-${info.gradeNum}/${info.subjectSlug}/chapter-${ch.id}`}
+                    href={`${subjectPath}/chapter-${ch.id}`} aria-label={`Open teaching kit for ${ch.en}`}
                     className="text-emerald-800 hover:text-emerald-900 flex items-center gap-1 group"
                   >
                     Open Teaching Kit <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
@@ -178,14 +167,12 @@ export default function SubjectHubPage({ params }: { params: HubParams }) {
           </h2>
 
           <div className="space-y-4">
-            <div className="border-b border-slate-100 pb-3">
-              <h3 className="font-bold text-slate-800 text-sm">How to make a question paper for {info.className} {info.subjectName}?</h3>
-              <p className="text-xs text-slate-600 mt-1">Select any chapter from the list above, click on &quot;Quiz Generator&quot;, and choose your desired difficulty. Your printable PDF question paper with answer keys will be ready in 30 seconds.</p>
-            </div>
-            <div className="border-b border-slate-100 pb-3">
-              <h3 className="font-bold text-slate-800 text-sm">Can I present these {info.subjectName} mind maps on a 75-inch smartboard?</h3>
-              <p className="text-xs text-slate-600 mt-1">Yes, all TeacherSathi mind maps and slide decks are rendered in high-contrast Devanagari Hindi and English typography optimized specifically for 75-inch smart classroom screens.</p>
-            </div>
+            {questions.map(({question, answer}) => (
+              <div key={question} className="border-b border-slate-100 pb-3">
+                <h3 className="font-bold text-slate-800 text-sm">{question}</h3>
+                <p className="text-sm text-slate-600 mt-1">{answer}</p>
+              </div>
+            ))}
           </div>
         </div>
       </div>

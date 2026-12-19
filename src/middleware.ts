@@ -1,3 +1,4 @@
+import {publicRedirect} from './lib/publicRedirects';
 import createMiddleware from 'next-intl/middleware';
 import {routing} from './i18n/routing';
 import {adminRole, updateSession} from './lib/supabase/middleware';
@@ -34,7 +35,7 @@ export default async function middleware(request: NextRequest) {
   if (admin && !adminRole(user)) {
     return finish(NextResponse.redirect(new URL('/dashboard', request.url)));
   }
-  return finish(intlMiddleware(request));
+  return finish(publicRedirect(request, path) ?? intlMiddleware(request));
 }
 
 export const config = {

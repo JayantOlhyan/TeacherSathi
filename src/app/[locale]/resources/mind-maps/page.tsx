@@ -506,6 +506,14 @@ export default function MindMapsPage() {
 
       </section>
 
+      <section className="mx-auto mt-10 max-w-[900px] px-4">
+        <h2 className="mb-3 text-2xl font-semibold text-[#14532D]">NCERT chapter concept maps</h2>
+        <ul className="space-y-2 text-[#14532D] underline underline-offset-4">
+          <li><Link href="/content/class-6/social-science/chapter-5#lesson">Class 6 Social Science · India, That is Bharat</Link></li>
+          <li><Link href="/content/class-7/science/chapter-6#lesson">Class 7 Science · Adolescence, A Stage of Growth and Change</Link></li>
+        </ul>
+      </section>
+
       {/* Feature Grid Details */}
       <section className="max-w-[900px] mx-auto px-4 mt-20 space-y-8">
         <h2 className="text-2xl font-black text-center text-[#166534]">

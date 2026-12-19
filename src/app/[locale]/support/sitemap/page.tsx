@@ -20,19 +20,20 @@ export default function SitemapPage() {
       <div className="max-w-6xl mx-auto px-6 pt-16">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12 sm:gap-8">
           
-          {/* Column 1: Products & Features */}
+          {/* Column 1: Teaching library */}
           <div className="space-y-8">
             <section>
               <h2 className="text-sm font-bold text-[#1C2B1C] mb-4 uppercase tracking-wider border-b border-[#DCE4D7] pb-2">
-                Products & Features
+                NCERT teaching library
               </h2>
               <ul className="space-y-3">
-                <li><Link href="/dashboard" className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">Interactive Dashboard</Link></li>
-                <li><Link href="/dashboard/create" className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">AI Content Generation</Link></li>
-                <li><Link href="/dashboard/classes" className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">Smart Classes</Link></li>
-                <li><Link href="/dashboard/whiteboard" className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">Real-time Whiteboard</Link></li>
-                <li><Link href="/dashboard/activity" className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">Activity Logs</Link></li>
-                <li><Link href="/dashboard/reports" className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">Reports & Analytics</Link></li>
+                {[6, 7, 8, 9, 10].map(grade => (
+                  <li key={grade}>
+                    <Link href={`/content/class-${grade}`} className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">
+                      Class {grade} subjects and chapters
+                    </Link>
+                  </li>
+                ))}
               </ul>
             </section>
           </div>

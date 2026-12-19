@@ -56,7 +56,7 @@ export default function SEOAuthorityLinks() {
                 <ArrowRight className="w-3.5 h-3.5 text-gray-400 group-hover:translate-x-0.5 transition-transform" />
               </Link>
               <Link
-                href="/dashboard/classes"
+                href="/dashboard/classes" rel="nofollow" prefetch={false}
                 className="group flex items-center justify-between p-3.5 rounded-2xl bg-white dark:bg-black/20 border border-gray-200 dark:border-white/10 hover:border-[#14532D] dark:hover:border-emerald-500 transition-all shadow-2xs hover:shadow-md"
               >
                 <span className="font-bold text-xs text-gray-800 dark:text-gray-200 group-hover:text-[#14532D] dark:group-hover:text-emerald-400">Smart Classroom CRM</span>

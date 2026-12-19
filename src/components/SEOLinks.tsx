@@ -3,15 +3,16 @@
 import { usePathname } from "next/navigation";
 
 export default function SEOLinks() {
-  const pathname = usePathname() || "/en";
+  const pathname = usePathname() || "/";
   const baseUrl = "https://teacher-sathi.online";
 
   // Strip leading /en or /hi if present to get clean route path
-  const cleanPath = pathname.replace(/^\/(en|hi)(?=\/|$)/, "") || "";
+  const cleanPath = pathname.replace(/^\/(en|hi)(?=\/|$)/, "").replace(/\/$/, "");
 
   const enUrl = `${baseUrl}${cleanPath || "/"}`;
   const hiUrl = `${baseUrl}/hi${cleanPath}`;
-  const currentUrl = `${baseUrl}${pathname}`;
+  // The server rewrite includes /en, but public English URLs never do.
+  const currentUrl = /^\/hi(?:\/|$)/.test(pathname) ? hiUrl : enUrl;
 
   return (
     <>
