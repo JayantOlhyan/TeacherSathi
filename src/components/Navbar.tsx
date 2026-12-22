@@ -1,5 +1,6 @@
 "use client";
 
+import SchoolProducts from "./SchoolProducts";
 import BrandLogo from "@/components/BrandLogo";
 import { useEffect, useRef, useState } from "react";
 import { useLocale } from "next-intl";
@@ -9,7 +10,7 @@ import { Link, usePathname, useRouter } from "@/i18n/routing";
 
 export function Wordmark({ dark = false, signedIn }: { dark?: boolean; signedIn: boolean }) {
   return <Link href={signedIn ? "/dashboard" : "/"} prefetch={false} className="flex min-h-11 shrink-0 items-center">
-    <BrandLogo dark={dark} className="w-[clamp(132px,44vw,204px)]"/>
+    <BrandLogo dark={dark} className="w-[clamp(110px,35vw,204px)]"/>
   </Link>;
 }
 
@@ -44,12 +45,13 @@ export default function Navbar({signedIn = false}: {signedIn?:boolean}) {
   const label = signedIn ? (hi ? "डैशबोर्ड" : "Dashboard") : path === "/signup" ? (hi ? "लॉग इन" : "Sign in") : (hi ? "शुरू करें" : "Get started");
   const navLink = "inline-flex min-h-11 items-center font-medium hover:underline underline-offset-4";
   return <header ref={header} className="no-print relative z-30 border-b border-[#14532D]/10 bg-[#F8FAFC] text-[#14532D]">
-    <div className="mx-auto flex min-h-[72px] w-[90%] max-w-[1440px] items-center justify-between gap-3 py-3 lg:min-h-[88px]">
+    <div className="mx-auto flex min-h-[72px] w-[90%] max-w-[1440px] items-center justify-between gap-1 py-3 lg:min-h-[88px]">
       <Wordmark signedIn={signedIn}/>
-      <nav aria-label={hi ? "मुख्य मेन्यू" : "Main"} className="hidden items-center gap-7 lg:flex xl:gap-10">
+      {path === "/" && <SchoolProducts hi={hi} gate={false} onOpen={() => setOpen(false)} />}
+      <nav aria-label={hi ? "मुख्य मेन्यू" : "Main"} className="hidden items-center gap-3 lg:flex xl:gap-7">
         {items.map(([href,name])=><Link key={href} className={navLink} href={href}>{name}</Link>)}
       </nav>
-      <div className="flex items-center gap-2 lg:gap-6">
+      <div className="flex items-center gap-1 xl:gap-5">
         <button type="button" onClick={()=>router.replace(path+window.location.search+window.location.hash, {locale:hi ? "en" : "hi"})} lang={hi ? "en" : "hi"} className={navLink+" justify-center min-w-11"}>{hi ? "English" : "हिन्दी"}</button>
         {!signedIn && !auth && <Link href="/login" className={navLink+" hidden sm:inline-flex"}>{hi ? "लॉग इन" : "Sign in"}</Link>}
         <Link href={target} className="hidden min-h-11 items-center rounded-lg bg-[#14532D] px-5 font-semibold text-white transition-colors hover:bg-[#0F5B38] sm:inline-flex">{label}</Link>
