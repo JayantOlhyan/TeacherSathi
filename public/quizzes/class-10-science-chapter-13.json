@@ -249,6 +249,506 @@
       "correctAnswerId": "A",
       "explanation": "One transfer delivers 10% of the grain energy, while two transfers deliver 1%. Their ratio is 10.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "What role does grass play in a grazing chain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tertiary consumer"
+        },
+        {
+          "id": "B",
+          "text": "Secondary consumer"
+        },
+        {
+          "id": "C",
+          "text": "Primary consumer"
+        },
+        {
+          "id": "D",
+          "text": "Producer"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "It converts sunlight into food.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "At ten percent transfer how many joules must plants store to supply 10 J to tertiary consumers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1000"
+        },
+        {
+          "id": "B",
+          "text": "10000"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Reverse three transfers by multiplying by ten three times.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "13",
+      "question": "Which older refrigerants release chlorine damaging stratospheric ozone?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ozone"
+        },
+        {
+          "id": "B",
+          "text": "Ultraviolet radiation"
+        },
+        {
+          "id": "C",
+          "text": "Carbon dioxide"
+        },
+        {
+          "id": "D",
+          "text": "Chlorofluorocarbons"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "CFCs release reactive chlorine under ultraviolet light.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "Which specific managed process converts peels into soil amendment in aerated bins?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ozone depletion"
+        },
+        {
+          "id": "B",
+          "text": "Composting"
+        },
+        {
+          "id": "C",
+          "text": "Biomagnification"
+        },
+        {
+          "id": "D",
+          "text": "Recycling"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Controlled decay produces compost.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "Which diatomic gas splits to supply atoms for ozone formation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chlorofluorocarbons"
+        },
+        {
+          "id": "B",
+          "text": "Ozone"
+        },
+        {
+          "id": "C",
+          "text": "Carbon dioxide"
+        },
+        {
+          "id": "D",
+          "text": "Oxygen gas"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "High-energy light splits O₂.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "Which part of sunlight can damage skin when ozone decreases?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oxygen gas"
+        },
+        {
+          "id": "B",
+          "text": "Ultraviolet radiation"
+        },
+        {
+          "id": "C",
+          "text": "Chlorofluorocarbons"
+        },
+        {
+          "id": "D",
+          "text": "Ozone"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Ozone normally absorbs harmful UV.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "Classify fungi breaking down dead wood.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Decomposer"
+        },
+        {
+          "id": "B",
+          "text": "Primary consumer"
+        },
+        {
+          "id": "C",
+          "text": "Secondary consumer"
+        },
+        {
+          "id": "D",
+          "text": "Producer"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "They recycle dead organic matter.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "Grass stores 100 J. How many joules reach grazers under the ten percent rule?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100"
+        },
+        {
+          "id": "B",
+          "text": "1000"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "10000"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "One tenth reaches grazers.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "19",
+      "question": "In leaves → caterpillar → bird → hawk, classify the hawk.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Secondary consumer"
+        },
+        {
+          "id": "B",
+          "text": "Primary consumer"
+        },
+        {
+          "id": "C",
+          "text": "Tertiary consumer"
+        },
+        {
+          "id": "D",
+          "text": "Producer"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "It eats a secondary consumer.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "Which three-atom oxygen form shields life in the stratosphere?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ultraviolet radiation"
+        },
+        {
+          "id": "B",
+          "text": "Oxygen gas"
+        },
+        {
+          "id": "C",
+          "text": "Ozone"
+        },
+        {
+          "id": "D",
+          "text": "Carbon dioxide"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "O₃ absorbs harmful UV wavelengths.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "Primary consumers receive 100 J. Find producer energy in joules under the ten percent rule.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10000"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "1000"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Multiply by ten to reverse one transfer.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "22",
+      "question": "What general process describes microbial breakdown of a fallen forest leaf?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biodegradation"
+        },
+        {
+          "id": "B",
+          "text": "Biomagnification"
+        },
+        {
+          "id": "C",
+          "text": "Composting"
+        },
+        {
+          "id": "D",
+          "text": "Ozone depletion"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Microbes convert organic matter into simpler substances.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "What atmospheric problem increases UV exposure by thinning a protective layer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ozone depletion"
+        },
+        {
+          "id": "B",
+          "text": "Composting"
+        },
+        {
+          "id": "C",
+          "text": "Recycling"
+        },
+        {
+          "id": "D",
+          "text": "Biomagnification"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Less ozone absorbs less ultraviolet light.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "What turns discarded glass into bottles by remelting?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Composting"
+        },
+        {
+          "id": "B",
+          "text": "Recycling"
+        },
+        {
+          "id": "C",
+          "text": "Ozone depletion"
+        },
+        {
+          "id": "D",
+          "text": "Biomagnification"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Material is processed into new products.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "From 10000 J in plants how many joules reach secondary consumers at ten percent per step?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "10000"
+        },
+        {
+          "id": "D",
+          "text": "1000"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Two steps leave one hundredth.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "Which carbon-containing gas enters leaves for photosynthesis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Carbon dioxide"
+        },
+        {
+          "id": "B",
+          "text": "Chlorofluorocarbons"
+        },
+        {
+          "id": "C",
+          "text": "Oxygen gas"
+        },
+        {
+          "id": "D",
+          "text": "Ultraviolet radiation"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Carbon from CO₂ becomes organic food.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "At ten percent transfer how many joules reach tertiary consumers from 1000 J in plants?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10000"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "100"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Three transfers leave 100, 10 then 1 J.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "28",
+      "question": "Why can fish-eating birds accumulate higher pesticide concentrations than prey?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Composting"
+        },
+        {
+          "id": "B",
+          "text": "Recycling"
+        },
+        {
+          "id": "C",
+          "text": "Biodegradation"
+        },
+        {
+          "id": "D",
+          "text": "Biomagnification"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Persistent chemicals concentrate up feeding levels.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "Classify zooplankton eating only algae.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Primary consumer"
+        },
+        {
+          "id": "B",
+          "text": "Producer"
+        },
+        {
+          "id": "C",
+          "text": "Secondary consumer"
+        },
+        {
+          "id": "D",
+          "text": "Tertiary consumer"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "It feeds directly on producers.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "Classify a frog eating herbivorous insects in this chain.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Producer"
+        },
+        {
+          "id": "B",
+          "text": "Primary consumer"
+        },
+        {
+          "id": "C",
+          "text": "Secondary consumer"
+        },
+        {
+          "id": "D",
+          "text": "Decomposer"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "It eats primary consumers.",
+      "difficulty": "Easy"
     }
   ]
 }
