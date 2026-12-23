@@ -6,8 +6,9 @@ permissions:
   contents: read
 jobs:
   sources:
+    name: Compare textbook fingerprints and lesson metadata
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
