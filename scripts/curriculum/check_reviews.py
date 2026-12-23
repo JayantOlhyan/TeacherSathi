@@ -1,6 +1,7 @@
 """Check signed-off bank fingerprints against a freshly generated evidence register."""
 import csv
 import hashlib
+import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -20,9 +21,25 @@ def fingerprint(rows):
     return hashlib.sha256("".join("\t".join(row) + "\n" for row in rows).encode()).hexdigest()
 
 
+def current_items():
+    app = DOCS.parent
+    routes = json.loads((app / "src/lib/teaching/routes.json").read_text())
+    for route, name in routes.items():
+        filename = route.replace("/", "-") + ".json"
+        pack = json.loads((app / "src/lib/teaching/packs" / (name + ".json")).read_text())
+        banks = {"written": pack, "mcq": json.loads((app / "public/quizzes" / filename).read_text())}
+        extra = app / "public/qa" / filename
+        if extra.exists():
+            banks["qa"] = json.loads(extra.read_text())
+        for kind, bank in banks.items():
+            for item in bank["questions"]:
+                digest = hashlib.sha256(json.dumps(item, sort_keys=True).encode()).hexdigest()
+                yield route, kind, str(item["id"]), digest, pack["source"]["url"]
+
+
 def check():
     pending = inventory()
-    reviewed = Counter()
+    signed = set()
     with (DOCS / "direct-review.csv").open() as handle:
         for record in csv.DictReader(handle):
             key = record["route"], record["bank"]
@@ -33,9 +50,13 @@ def check():
                 raise ValueError(f"Review out of date for {key}")
             if not (DOCS / record["notes"]).is_file():
                 raise ValueError(f"No notes for {key}")
-            reviewed[key[1]] += len(rows)
-    print("Direct review", sum(reviewed.values()), dict(reviewed))
-    print("Outstanding", sum(map(len, pending.values())))
+            signed.update((*key, row[0], row[1], row[2]) for row in rows)
+    reviewed, outstanding = Counter(), Counter()
+    for item in current_items():
+        target = reviewed if item in signed else outstanding
+        target[item[1]] += 1
+    print("Matching previous review", sum(reviewed.values()), dict(reviewed))
+    print("Outstanding", sum(outstanding.values()), dict(outstanding))
 
 
 if __name__ == "__main__":

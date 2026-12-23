@@ -1,3 +1,13 @@
+# Curriculum review update · 23 December 2026
+
+[Chapter branches and commits](chapter-branches.csv) cover 3,430 new questions across 175 chapters. The combined review branch also refreshes counts, tests and 4,936 written answers. Use the combined branch for classroom testing. Individual branches contain quiz files only.
+
+[Pending academic review](pending-curriculum-review.csv) lists the changed IDs against each NCERT source. Page numbers are search leads from the official domain. They do not certify an answer, edition or complete PDF. Each item needs independent checking before sign-off. The historical register below applies only to matching items. Run `python3 -B scripts/curriculum/check_reviews.py` to compare current items against that register.
+
+The edits cover selected answers in 238 chapters. Some solutions are short worked keys. Repeated exercise formats, difficulty calibration and response depth still need editorial review. The first ten questions in Class 10 mathematics and science retain the previous difficulty split. No uniform difficulty split has been certified for the additional questions.
+
+---
+
 # Assessment review • 15 December 2026
 
 The [item register](assessment-items.csv) covers the 20,212 items published in 368 routes. It separates chapter lookup from academic judgement. See the review notes for [languages](review-languages.md), [mathematics](review-maths.md), and [science and social science](review-sciences.md). Those notes cover successive reviews and their edits can overlap.
