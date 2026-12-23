@@ -249,6 +249,506 @@
       "correctAnswerId": "B",
       "difficulty": "Hard",
       "explanation": "The nucleus still has 17 protons, while 18 electrons give a charge of −1."
+    },
+    {
+      "id": "11",
+      "question": "An ion has 10 electrons and charge −2. How many protons?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Two excess electrons mean eight positive charges.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "12",
+      "question": "How many shells are occupied in neutral aluminium with 13 electrons?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Its arrangement is 2,8,3.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "13",
+      "question": "How many protons are in sodium-23 with 12 neutrons?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Subtract 12 from 23.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "Which positive particle determines element identity by its count?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neutron"
+        },
+        {
+          "id": "B",
+          "text": "Nucleus"
+        },
+        {
+          "id": "C",
+          "text": "Electron"
+        },
+        {
+          "id": "D",
+          "text": "Proton"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Atomic number counts protons.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "Which occupied shell is outermost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Valence shell"
+        },
+        {
+          "id": "B",
+          "text": "Proton"
+        },
+        {
+          "id": "C",
+          "text": "Electron"
+        },
+        {
+          "id": "D",
+          "text": "Neutron"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Its electrons participate in bonding.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "Where is nearly all atomic mass concentrated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Valence shell"
+        },
+        {
+          "id": "B",
+          "text": "Nucleus"
+        },
+        {
+          "id": "C",
+          "text": "Proton"
+        },
+        {
+          "id": "D",
+          "text": "Electron"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Protons and neutrons carry nearly all the mass.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "Find usual valency for configuration 2,8,1.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Losing one electron exposes a filled shell.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "Which neutral particle differs in number between isotopes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Electron"
+        },
+        {
+          "id": "B",
+          "text": "Neutron"
+        },
+        {
+          "id": "C",
+          "text": "Proton"
+        },
+        {
+          "id": "D",
+          "text": "Nucleus"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Proton count stays fixed as nuclear mass changes.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "Classify a particle with 17 protons and 18 electrons.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Isobars"
+        },
+        {
+          "id": "B",
+          "text": "Neutral atom"
+        },
+        {
+          "id": "C",
+          "text": "Anion"
+        },
+        {
+          "id": "D",
+          "text": "Cation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "One excess electron gives negative charge.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "20",
+      "question": "How many electrons fill the K shell?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The first shell holds two.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "How are argon-40 and calcium-40 related?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Isotopes"
+        },
+        {
+          "id": "B",
+          "text": "Cation"
+        },
+        {
+          "id": "C",
+          "text": "Anion"
+        },
+        {
+          "id": "D",
+          "text": "Isobars"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Different elements share a mass number.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "22",
+      "question": "How many electrons remain in Mg²⁺ if atomic number is 12?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Two electrons are lost.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "How many neutrons are in carbon-18 with atomic number 6?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Subtract proton number from mass number.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "24",
+      "question": "How are chlorine-35 and chlorine-37 related?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Isotopes"
+        },
+        {
+          "id": "B",
+          "text": "Neutral atom"
+        },
+        {
+          "id": "C",
+          "text": "Isobars"
+        },
+        {
+          "id": "D",
+          "text": "Anion"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Atomic number matches but mass numbers differ.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "25",
+      "question": "What describes a single unbound atom with ten protons and ten electrons?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neutral atom"
+        },
+        {
+          "id": "B",
+          "text": "Cation"
+        },
+        {
+          "id": "C",
+          "text": "Anion"
+        },
+        {
+          "id": "D",
+          "text": "Isobars"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Charges cancel exactly.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "How many outer electrons does chlorine have in configuration 2,8,7?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Read the last occupied shell.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "27",
+      "question": "What forms when a neutral atom loses electrons?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neutral atom"
+        },
+        {
+          "id": "B",
+          "text": "Isobars"
+        },
+        {
+          "id": "C",
+          "text": "Anion"
+        },
+        {
+          "id": "D",
+          "text": "Cation"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Positive charges outnumber negative charges.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "How many valence electrons are in carbon of atomic number 6?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Two occupy the first shell leaving four.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "29",
+      "question": "Find atomic number for a neutral atom configured 2,7.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Nine electrons balance nine protons.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "30",
+      "question": "Which particle leaves sodium as it becomes Na⁺?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nucleus"
+        },
+        {
+          "id": "B",
+          "text": "Valence shell"
+        },
+        {
+          "id": "C",
+          "text": "Electron"
+        },
+        {
+          "id": "D",
+          "text": "Proton"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Losing a negative charge gives a positive ion.",
+      "difficulty": "Easy"
     }
   ]
 }
