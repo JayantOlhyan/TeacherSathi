@@ -249,6 +249,506 @@
       "correctAnswerId": "C",
       "difficulty": "Hard",
       "explanation": "Seat totals depend on local victories and the distribution of votes across constituencies."
+    },
+    {
+      "id": "11",
+      "question": "A list wins 30% of votes for 20 seats allocated in exact proportion. Which observation explains why this matters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The first candidate wins with 42 of 100 votes, less than half."
+        },
+        {
+          "id": "B",
+          "text": "The list gets 30% of 20 seats, or 6 seats."
+        },
+        {
+          "id": "C",
+          "text": "Turnout is 600 ÷ 800 × 100 = 75%."
+        },
+        {
+          "id": "D",
+          "text": "The quality of an election depends on conditions before polling too."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Proportional representation — A system aiming to relate seat shares to vote shares. The list gets 30% of 20 seats, or 6 seats.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "12",
+      "question": "An area whose voters choose representatives. Which idea is defined here?",
+      "options": [
+        {
+          "id": "A",
+          "text": "proportional representation"
+        },
+        {
+          "id": "B",
+          "text": "electoral fairness"
+        },
+        {
+          "id": "C",
+          "text": "electoral constituency"
+        },
+        {
+          "id": "D",
+          "text": "electoral participation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "One parliamentary constituency elects a member. Geographical boundaries help organise representation.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "200 ballots among 500 electors. What was turnout?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50%"
+        },
+        {
+          "id": "B",
+          "text": "40%"
+        },
+        {
+          "id": "C",
+          "text": "60%"
+        },
+        {
+          "id": "D",
+          "text": "80%"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "40% — 200 ÷ 500 gives 0.4.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "Of 800 registered electors, 600 vote. What can a student infer from this case?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The first candidate wins with 42 of 100 votes, less than half."
+        },
+        {
+          "id": "B",
+          "text": "Geographical boundaries help organise representation."
+        },
+        {
+          "id": "C",
+          "text": "Turnout is 600 ÷ 800 × 100 = 75%."
+        },
+        {
+          "id": "D",
+          "text": "The list gets 30% of 20 seats, or 6 seats."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Electoral participation — Taking part in the process of choosing representatives. Turnout is 600 ÷ 800 × 100 = 75%.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "15",
+      "question": "Monitoring irregularities. Which safeguard fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Electoral roll"
+        },
+        {
+          "id": "B",
+          "text": "Voter education"
+        },
+        {
+          "id": "C",
+          "text": "Indelible ink"
+        },
+        {
+          "id": "D",
+          "text": "Observers"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Observers — independent scrutiny supports fairness.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "16",
+      "question": "Concealing individual choices. Which safeguard fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Secret ballot"
+        },
+        {
+          "id": "B",
+          "text": "Electoral roll"
+        },
+        {
+          "id": "C",
+          "text": "Voter education"
+        },
+        {
+          "id": "D",
+          "text": "Observers"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Secret ballot — privacy limits pressure.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "17",
+      "question": "Listing eligible voters. Which safeguard fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Indelible ink"
+        },
+        {
+          "id": "B",
+          "text": "Voter education"
+        },
+        {
+          "id": "C",
+          "text": "Electoral roll"
+        },
+        {
+          "id": "D",
+          "text": "Secret ballot"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Electoral roll — registration identifies participants.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "Competing candidates can campaign under common rules. Which statement best interprets this evidence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Geographical boundaries help organise representation."
+        },
+        {
+          "id": "B",
+          "text": "The first candidate wins with 42 of 100 votes, less than half."
+        },
+        {
+          "id": "C",
+          "text": "Turnout is 600 ÷ 800 × 100 = 75%."
+        },
+        {
+          "id": "D",
+          "text": "The quality of an election depends on conditions before polling too."
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Electoral fairness — Conditions allowing genuine and equal political choice. The quality of an election depends on conditions before polling too.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "19",
+      "question": "Conditions allowing genuine and equal political choice. Which label fits this description?",
+      "options": [
+        {
+          "id": "A",
+          "text": "plurality system"
+        },
+        {
+          "id": "B",
+          "text": "electoral fairness"
+        },
+        {
+          "id": "C",
+          "text": "proportional representation"
+        },
+        {
+          "id": "D",
+          "text": "electoral constituency"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Competing candidates can campaign under common rules. The quality of an election depends on conditions before polling too.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "A system aiming to relate seat shares to vote shares. What is the term for this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "proportional representation"
+        },
+        {
+          "id": "B",
+          "text": "electoral constituency"
+        },
+        {
+          "id": "C",
+          "text": "electoral participation"
+        },
+        {
+          "id": "D",
+          "text": "electoral fairness"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A list wins 30% of votes for 20 seats allocated in exact proportion. The list gets 30% of 20 seats, or 6 seats.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "560 ballots among 800 electors. What was turnout?",
+      "options": [
+        {
+          "id": "A",
+          "text": "70%"
+        },
+        {
+          "id": "B",
+          "text": "80%"
+        },
+        {
+          "id": "C",
+          "text": "40%"
+        },
+        {
+          "id": "D",
+          "text": "60%"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "70% — 560 ÷ 800 gives 0.7.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "22",
+      "question": "In a single-seat election decided by the highest vote count, three candidates receive 42, 35 and 23 votes. What does the case most directly show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The quality of an election depends on conditions before polling too."
+        },
+        {
+          "id": "B",
+          "text": "The first candidate wins with 42 of 100 votes, less than half."
+        },
+        {
+          "id": "C",
+          "text": "The list gets 30% of 20 seats, or 6 seats."
+        },
+        {
+          "id": "D",
+          "text": "Turnout is 600 ÷ 800 × 100 = 75%."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Plurality system — The candidate with the most votes wins in a single-seat contest. The first candidate wins with 42 of 100 votes, less than half.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "23",
+      "question": "One parliamentary constituency elects a member. Which conclusion is best supported by this example?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The list gets 30% of 20 seats, or 6 seats."
+        },
+        {
+          "id": "B",
+          "text": "Turnout is 600 ÷ 800 × 100 = 75%."
+        },
+        {
+          "id": "C",
+          "text": "The first candidate wins with 42 of 100 votes, less than half."
+        },
+        {
+          "id": "D",
+          "text": "Geographical boundaries help organise representation."
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Electoral constituency — An area whose voters choose representatives. Geographical boundaries help organise representation.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "24",
+      "question": "900 ballots among 1500 electors. What was turnout?",
+      "options": [
+        {
+          "id": "A",
+          "text": "40%"
+        },
+        {
+          "id": "B",
+          "text": "80%"
+        },
+        {
+          "id": "C",
+          "text": "60%"
+        },
+        {
+          "id": "D",
+          "text": "50%"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "60% — 900 ÷ 1500 gives 0.6.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "25",
+      "question": "Preventing repeat voting. Which safeguard fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Observers"
+        },
+        {
+          "id": "B",
+          "text": "Voter education"
+        },
+        {
+          "id": "C",
+          "text": "Secret ballot"
+        },
+        {
+          "id": "D",
+          "text": "Indelible ink"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Indelible ink — visible marks record participation.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "Taking part in the process of choosing representatives. Which concept has this meaning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "proportional representation"
+        },
+        {
+          "id": "B",
+          "text": "electoral participation"
+        },
+        {
+          "id": "C",
+          "text": "plurality system"
+        },
+        {
+          "id": "D",
+          "text": "electoral constituency"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Of 800 registered electors, 600 vote. Turnout is 600 ÷ 800 × 100 = 75%.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "Guiding first-time electors. Which safeguard fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Indelible ink"
+        },
+        {
+          "id": "B",
+          "text": "Secret ballot"
+        },
+        {
+          "id": "C",
+          "text": "Voter education"
+        },
+        {
+          "id": "D",
+          "text": "Observers"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Voter education — instructions reduce confusion.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "28",
+      "question": "1000 ballots among 1250 electors. What was turnout?",
+      "options": [
+        {
+          "id": "A",
+          "text": "80%"
+        },
+        {
+          "id": "B",
+          "text": "70%"
+        },
+        {
+          "id": "C",
+          "text": "40%"
+        },
+        {
+          "id": "D",
+          "text": "60%"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "80% — 1000 ÷ 1250 gives 0.8.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "29",
+      "question": "400 ballots among 800 electors. What was turnout?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60%"
+        },
+        {
+          "id": "B",
+          "text": "40%"
+        },
+        {
+          "id": "C",
+          "text": "70%"
+        },
+        {
+          "id": "D",
+          "text": "50%"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "50% — 400 ÷ 800 gives 0.5.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "30",
+      "question": "The candidate with the most votes wins in a single-seat contest. Which entry belongs beside this definition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "plurality system"
+        },
+        {
+          "id": "B",
+          "text": "proportional representation"
+        },
+        {
+          "id": "C",
+          "text": "electoral fairness"
+        },
+        {
+          "id": "D",
+          "text": "electoral constituency"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "In a single-seat election decided by the highest vote count, three candidates receive 42, 35 and 23 votes. The first candidate wins with 42 of 100 votes, less than half.",
+      "difficulty": "Easy"
     }
   ]
 }

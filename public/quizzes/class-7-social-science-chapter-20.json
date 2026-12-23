@@ -255,6 +255,506 @@
       "difficulty": "Hard",
       "correctAnswerId": "C",
       "explanation": "The bank receives ₹70 and pays ₹30. Subtracting gives ₹40 before expenses. (pp. 199–200)"
+    },
+    {
+      "id": "11",
+      "question": "₹2000 at 4% for one year. What is simple interest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹60"
+        },
+        {
+          "id": "B",
+          "text": "₹50"
+        },
+        {
+          "id": "C",
+          "text": "₹90"
+        },
+        {
+          "id": "D",
+          "text": "₹80"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "₹80 — 2000 × 0.04 gives 80.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "12",
+      "question": "Money borrowed with an obligation to repay. Which entry belongs beside this definition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "financial intermediation"
+        },
+        {
+          "id": "B",
+          "text": "loan"
+        },
+        {
+          "id": "C",
+          "text": "deposit"
+        },
+        {
+          "id": "D",
+          "text": "payment transfer"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A business borrows to buy equipment. The business owes the agreed repayments even if its sales fall.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "A loan of ₹1,000 carries simple interest at 5% per year for one year, with no fees. Which observation explains why this matters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The bank has obligations to depositors while borrowers repay it."
+        },
+        {
+          "id": "B",
+          "text": "Interest is ₹50 and the total is ₹1,050."
+        },
+        {
+          "id": "C",
+          "text": "The business owes the agreed repayments even if its sales fall."
+        },
+        {
+          "id": "D",
+          "text": "The balance becomes ₹1,000 before other transactions."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Simple interest — Interest calculated on the original principal. Interest is ₹50 and the total is ₹1,050.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "14",
+      "question": "Money placed with a bank in an account. Which idea is defined here?",
+      "options": [
+        {
+          "id": "A",
+          "text": "simple interest"
+        },
+        {
+          "id": "B",
+          "text": "financial intermediation"
+        },
+        {
+          "id": "C",
+          "text": "payment transfer"
+        },
+        {
+          "id": "D",
+          "text": "deposit"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A shopkeeper puts ₹800 into an account holding ₹200. The balance becomes ₹1,000 before other transactions.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "Printed transaction history. Which tool fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cheque"
+        },
+        {
+          "id": "B",
+          "text": "Fixed deposit"
+        },
+        {
+          "id": "C",
+          "text": "Passbook"
+        },
+        {
+          "id": "D",
+          "text": "UPI"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Passbook — entries show balances.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "16",
+      "question": "Phone transfer using merchant code. Which tool fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "UPI"
+        },
+        {
+          "id": "B",
+          "text": "Passbook"
+        },
+        {
+          "id": "C",
+          "text": "Fixed deposit"
+        },
+        {
+          "id": "D",
+          "text": "Cheque"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "UPI — linked accounts transfer funds.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "17",
+      "question": "₹1000 at 3% for two years. What is simple interest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹60"
+        },
+        {
+          "id": "B",
+          "text": "₹50"
+        },
+        {
+          "id": "C",
+          "text": "₹90"
+        },
+        {
+          "id": "D",
+          "text": "₹80"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "₹60 — 30 yearly for two years.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "A bank accepts deposits and makes loans. Which statement best interprets this evidence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "With no other changes the payer has ₹600 left."
+        },
+        {
+          "id": "B",
+          "text": "The business owes the agreed repayments even if its sales fall."
+        },
+        {
+          "id": "C",
+          "text": "The balance becomes ₹1,000 before other transactions."
+        },
+        {
+          "id": "D",
+          "text": "The bank has obligations to depositors while borrowers repay it."
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Financial intermediation — Connecting savers and borrowers through a financial institution. The bank has obligations to depositors while borrowers repay it.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "19",
+      "question": "A payer sends ₹300 from a balance of ₹900. What can a student infer from this case?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The bank has obligations to depositors while borrowers repay it."
+        },
+        {
+          "id": "B",
+          "text": "With no other changes the payer has ₹600 left."
+        },
+        {
+          "id": "C",
+          "text": "The balance becomes ₹1,000 before other transactions."
+        },
+        {
+          "id": "D",
+          "text": "Interest is ₹50 and the total is ₹1,050."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Payment transfer — Moving funds from one account to another. With no other changes the payer has ₹600 left.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "20",
+      "question": "A shopkeeper puts ₹800 into an account holding ₹200. Which conclusion is best supported by this example?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The business owes the agreed repayments even if its sales fall."
+        },
+        {
+          "id": "B",
+          "text": "Interest is ₹50 and the total is ₹1,050."
+        },
+        {
+          "id": "C",
+          "text": "The balance becomes ₹1,000 before other transactions."
+        },
+        {
+          "id": "D",
+          "text": "With no other changes the payer has ₹600 left."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Deposit — Money placed with a bank in an account. The balance becomes ₹1,000 before other transactions.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "21",
+      "question": "A business borrows to buy equipment. What does the case most directly show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The balance becomes ₹1,000 before other transactions."
+        },
+        {
+          "id": "B",
+          "text": "With no other changes the payer has ₹600 left."
+        },
+        {
+          "id": "C",
+          "text": "The business owes the agreed repayments even if its sales fall."
+        },
+        {
+          "id": "D",
+          "text": "Interest is ₹50 and the total is ₹1,050."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Loan — Money borrowed with an obligation to repay. The business owes the agreed repayments even if its sales fall.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "22",
+      "question": "Agreed term and rate. Which tool fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passbook"
+        },
+        {
+          "id": "B",
+          "text": "ATM"
+        },
+        {
+          "id": "C",
+          "text": "UPI"
+        },
+        {
+          "id": "D",
+          "text": "Fixed deposit"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Fixed deposit — interest follows contract.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "Connecting savers and borrowers through a financial institution. Which label fits this description?",
+      "options": [
+        {
+          "id": "A",
+          "text": "simple interest"
+        },
+        {
+          "id": "B",
+          "text": "financial intermediation"
+        },
+        {
+          "id": "C",
+          "text": "loan"
+        },
+        {
+          "id": "D",
+          "text": "payment transfer"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A bank accepts deposits and makes loans. The bank has obligations to depositors while borrowers repay it.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "Signed payment instruction. Which tool fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cheque"
+        },
+        {
+          "id": "B",
+          "text": "Passbook"
+        },
+        {
+          "id": "C",
+          "text": "ATM"
+        },
+        {
+          "id": "D",
+          "text": "Fixed deposit"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Cheque — bank pays recipient.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "25",
+      "question": "₹500 at 5% for two years. What is simple interest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹80"
+        },
+        {
+          "id": "B",
+          "text": "₹50"
+        },
+        {
+          "id": "C",
+          "text": "₹40"
+        },
+        {
+          "id": "D",
+          "text": "₹90"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "₹50 — 25 yearly for two years.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "Moving funds from one account to another. Which concept has this meaning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "payment transfer"
+        },
+        {
+          "id": "B",
+          "text": "deposit"
+        },
+        {
+          "id": "C",
+          "text": "loan"
+        },
+        {
+          "id": "D",
+          "text": "simple interest"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A payer sends ₹300 from a balance of ₹900. With no other changes the payer has ₹600 left.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "Interest calculated on the original principal. What is the term for this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "loan"
+        },
+        {
+          "id": "B",
+          "text": "deposit"
+        },
+        {
+          "id": "C",
+          "text": "simple interest"
+        },
+        {
+          "id": "D",
+          "text": "financial intermediation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A loan of ₹1,000 carries simple interest at 5% per year for one year, with no fees. Interest is ₹50 and the total is ₹1,050.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "Machine dispensing banknotes. Which tool fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passbook"
+        },
+        {
+          "id": "B",
+          "text": "UPI"
+        },
+        {
+          "id": "C",
+          "text": "Fixed deposit"
+        },
+        {
+          "id": "D",
+          "text": "ATM"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "ATM — customers authenticate withdrawals.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "29",
+      "question": "₹1000 at 4% for one year. What is simple interest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹50"
+        },
+        {
+          "id": "B",
+          "text": "₹40"
+        },
+        {
+          "id": "C",
+          "text": "₹90"
+        },
+        {
+          "id": "D",
+          "text": "₹60"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "₹40 — 1000 × 0.04 gives 40.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "30",
+      "question": "₹1500 at 3% for two years. What is simple interest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹90"
+        },
+        {
+          "id": "B",
+          "text": "₹80"
+        },
+        {
+          "id": "C",
+          "text": "₹50"
+        },
+        {
+          "id": "D",
+          "text": "₹60"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "₹90 — 45 yearly for two years.",
+      "difficulty": "Medium"
     }
   ]
 }

@@ -249,6 +249,506 @@
       "correctAnswerId": "D",
       "difficulty": "Hard",
       "explanation": "Inertia keeps the upper body moving until a force slows it."
+    },
+    {
+      "id": "11",
+      "question": "What measures inertia in kilograms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mass"
+        },
+        {
+          "id": "B",
+          "text": "Inertia"
+        },
+        {
+          "id": "C",
+          "text": "Acceleration"
+        },
+        {
+          "id": "D",
+          "text": "Momentum"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Larger mass requires greater force for equal acceleration.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "What accelerates a dropped stone in vacuum?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Friction"
+        },
+        {
+          "id": "B",
+          "text": "Magnetic force"
+        },
+        {
+          "id": "C",
+          "text": "Gravity"
+        },
+        {
+          "id": "D",
+          "text": "Normal reaction"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Earth attracts it even without air.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "An object accelerates at 3 m/s² under 45 N net force. Find mass in kg.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Divide force by acceleration.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "A constant 5 N net force acts for 0.2 s. Find momentum change in kg m/s.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Multiply 5 by 0.2.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "15",
+      "question": "What pulls a hanging lamp along its cord?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Normal reaction"
+        },
+        {
+          "id": "B",
+          "text": "Gravity"
+        },
+        {
+          "id": "C",
+          "text": "Tension"
+        },
+        {
+          "id": "D",
+          "text": "Magnetic force"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The taut cord transmits a pull.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "What horizontal force propels a walker on rough level ground?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Friction"
+        },
+        {
+          "id": "B",
+          "text": "Magnetic force"
+        },
+        {
+          "id": "C",
+          "text": "Gravity"
+        },
+        {
+          "id": "D",
+          "text": "Tension"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Static friction pushes the foot forward.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "What is resultant force divided by mass?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Net force"
+        },
+        {
+          "id": "B",
+          "text": "Momentum"
+        },
+        {
+          "id": "C",
+          "text": "Inertia"
+        },
+        {
+          "id": "D",
+          "text": "Acceleration"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Newton's second law gives this rate of velocity change.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "What is the vector sum of pushes on one body?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inertia"
+        },
+        {
+          "id": "B",
+          "text": "Net force"
+        },
+        {
+          "id": "C",
+          "text": "Mass"
+        },
+        {
+          "id": "D",
+          "text": "Acceleration"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Combining forces gives their resultant.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "Which directed quantity has units kg m/s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Momentum"
+        },
+        {
+          "id": "B",
+          "text": "Net force"
+        },
+        {
+          "id": "C",
+          "text": "Inertia"
+        },
+        {
+          "id": "D",
+          "text": "Mass"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Mass times velocity gives momentum.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "Find momentum magnitude in kg m/s of 4 kg moving at 2 m/s.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Multiply mass by speed.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "21",
+      "question": "A 6 N net force acts on 3 kg. Find acceleration in m/s².",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Divide 6 by 3.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "22",
+      "question": "A 10 kg trolley has momentum 50 kg m/s. Find speed in m/s.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Divide momentum by mass.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "Find net force in N for 2 kg accelerating at 3 m/s².",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Multiply mass by acceleration.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "24",
+      "question": "Which support force acts perpendicular to a ramp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tension"
+        },
+        {
+          "id": "B",
+          "text": "Normal reaction"
+        },
+        {
+          "id": "C",
+          "text": "Friction"
+        },
+        {
+          "id": "D",
+          "text": "Magnetic force"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A surface pushes along its normal.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "A momentum change of 12 kg m/s takes 4 s. Find mean net force in N.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Divide change by duration.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "Why does unsecured luggage continue forward during braking?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inertia"
+        },
+        {
+          "id": "B",
+          "text": "Mass"
+        },
+        {
+          "id": "C",
+          "text": "Momentum"
+        },
+        {
+          "id": "D",
+          "text": "Acceleration"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "It tends to retain its earlier motion.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "What deflects a compass near a current-carrying wire?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Normal reaction"
+        },
+        {
+          "id": "B",
+          "text": "Magnetic force"
+        },
+        {
+          "id": "C",
+          "text": "Gravity"
+        },
+        {
+          "id": "D",
+          "text": "Friction"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The current creates a magnetic field.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "A book rests on a desk. Find resultant force in N.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Support balances weight.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "A 2 kg ball slows from 5 m/s to rest. Find momentum loss magnitude in kg m/s.",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Subtract zero from 2 × 5.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "30",
+      "question": "Opposing forces are 11 N and 7 N. Find resultant magnitude in N.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Subtract the smaller force.",
+      "difficulty": "Medium"
     }
   ]
 }

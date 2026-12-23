@@ -256,6 +256,506 @@
       "difficulty": "Hard",
       "correctAnswerId": "B",
       "explanation": "The composition of a population affects which services residents need, even when total numbers are equal. (NCERT, Part 2, pp. 168, 181–185.)"
+    },
+    {
+      "id": "11",
+      "question": "90 births, 60 deaths and 20 net arrivals. What is population change?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+50"
+        },
+        {
+          "id": "B",
+          "text": "−10"
+        },
+        {
+          "id": "C",
+          "text": "+80"
+        },
+        {
+          "id": "D",
+          "text": "+20"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "+50 — 30 plus 20 gives 50.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "12",
+      "question": "The distribution of a population among age groups. Which concept has this meaning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "birth rate"
+        },
+        {
+          "id": "B",
+          "text": "population distribution"
+        },
+        {
+          "id": "C",
+          "text": "natural increase"
+        },
+        {
+          "id": "D",
+          "text": "age structure"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A district has a growing share of young children. Demand for primary classrooms may rise.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "A town of 6,000 people records 120 live births in one year. Which conclusion is best supported by this example?",
+      "options": [
+        {
+          "id": "A",
+          "text": "There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year."
+        },
+        {
+          "id": "B",
+          "text": "Natural increase is 40 people before migration."
+        },
+        {
+          "id": "C",
+          "text": "A district average can hide local concentrations."
+        },
+        {
+          "id": "D",
+          "text": "Net migration is 90 − 110 = −20, so departures exceed arrivals by 20."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Birth rate — Live births per 1,000 people in a year. There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "14",
+      "question": "Settlement concentration. Which dataset fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Age distribution"
+        },
+        {
+          "id": "B",
+          "text": "Density map"
+        },
+        {
+          "id": "C",
+          "text": "Life expectancy series"
+        },
+        {
+          "id": "D",
+          "text": "Migration records"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Density map — area standardises comparisons.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "15",
+      "question": "Arrivals minus departures over a period. What is the term for this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "birth rate"
+        },
+        {
+          "id": "B",
+          "text": "population distribution"
+        },
+        {
+          "id": "C",
+          "text": "natural increase"
+        },
+        {
+          "id": "D",
+          "text": "net migration"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "In one year, 90 people move into a town and 110 move out. Net migration is 90 − 110 = −20, so departures exceed arrivals by 20.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "Live births per 1,000 people in a year. Which idea is defined here?",
+      "options": [
+        {
+          "id": "A",
+          "text": "age structure"
+        },
+        {
+          "id": "B",
+          "text": "natural increase"
+        },
+        {
+          "id": "C",
+          "text": "birth rate"
+        },
+        {
+          "id": "D",
+          "text": "net migration"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A town of 6,000 people records 120 live births in one year. There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "Changing longevity. Which dataset fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Density map"
+        },
+        {
+          "id": "B",
+          "text": "Age distribution"
+        },
+        {
+          "id": "C",
+          "text": "Life expectancy series"
+        },
+        {
+          "id": "D",
+          "text": "Birth register"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Life expectancy series — estimates reveal trends.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "Most residents live near a river while uplands are sparsely settled. Which statement best interprets this evidence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Net migration is 90 − 110 = −20, so departures exceed arrivals by 20."
+        },
+        {
+          "id": "B",
+          "text": "There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year."
+        },
+        {
+          "id": "C",
+          "text": "Demand for primary classrooms may rise."
+        },
+        {
+          "id": "D",
+          "text": "A district average can hide local concentrations."
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Population distribution — The spatial pattern of settlement. A district average can hide local concentrations.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "19",
+      "question": "50 births, 60 deaths and 10 net arrivals. What is population change?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+20"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "−10"
+        },
+        {
+          "id": "D",
+          "text": "+50"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "0 — migration offsets natural loss.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "20",
+      "question": "Movement between districts. Which dataset fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Migration records"
+        },
+        {
+          "id": "B",
+          "text": "Life expectancy series"
+        },
+        {
+          "id": "C",
+          "text": "Density map"
+        },
+        {
+          "id": "D",
+          "text": "Birth register"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Migration records — origins reveal flows.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "21",
+      "question": "A settlement records 120 births and 80 deaths in a year. What does the case most directly show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Natural increase is 40 people before migration."
+        },
+        {
+          "id": "B",
+          "text": "A district average can hide local concentrations."
+        },
+        {
+          "id": "C",
+          "text": "There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year."
+        },
+        {
+          "id": "D",
+          "text": "Net migration is 90 − 110 = −20, so departures exceed arrivals by 20."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Natural increase — Births minus deaths over a period. Natural increase is 40 people before migration.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "22",
+      "question": "Estimating school places. Which dataset fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Life expectancy series"
+        },
+        {
+          "id": "B",
+          "text": "Migration records"
+        },
+        {
+          "id": "C",
+          "text": "Density map"
+        },
+        {
+          "id": "D",
+          "text": "Age distribution"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Age distribution — child counts forecast demand.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "In one year, 90 people move into a town and 110 move out. Which observation explains why this matters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Demand for primary classrooms may rise."
+        },
+        {
+          "id": "B",
+          "text": "Net migration is 90 − 110 = −20, so departures exceed arrivals by 20."
+        },
+        {
+          "id": "C",
+          "text": "A district average can hide local concentrations."
+        },
+        {
+          "id": "D",
+          "text": "There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Net migration — Arrivals minus departures over a period. Net migration is 90 − 110 = −20, so departures exceed arrivals by 20.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "24",
+      "question": "The spatial pattern of settlement. Which label fits this description?",
+      "options": [
+        {
+          "id": "A",
+          "text": "natural increase"
+        },
+        {
+          "id": "B",
+          "text": "age structure"
+        },
+        {
+          "id": "C",
+          "text": "population distribution"
+        },
+        {
+          "id": "D",
+          "text": "net migration"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Most residents live near a river while uplands are sparsely settled. A district average can hide local concentrations.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "70 births, 50 deaths and 30 net departures. What is population change?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "+20"
+        },
+        {
+          "id": "C",
+          "text": "−10"
+        },
+        {
+          "id": "D",
+          "text": "+50"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "−10 — 20 minus 30 gives negative ten.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "Annual newborn counts. Which dataset fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Life expectancy series"
+        },
+        {
+          "id": "B",
+          "text": "Birth register"
+        },
+        {
+          "id": "C",
+          "text": "Age distribution"
+        },
+        {
+          "id": "D",
+          "text": "Density map"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Birth register — dates identify periods.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "27",
+      "question": "A district has a growing share of young children. What can a student infer from this case?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Demand for primary classrooms may rise."
+        },
+        {
+          "id": "B",
+          "text": "There are 120 ÷ 6,000 × 1,000 = 20 live births per 1,000 people that year."
+        },
+        {
+          "id": "C",
+          "text": "Natural increase is 40 people before migration."
+        },
+        {
+          "id": "D",
+          "text": "Net migration is 90 − 110 = −20, so departures exceed arrivals by 20."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Age structure — The distribution of a population among age groups. Demand for primary classrooms may rise.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "28",
+      "question": "Births minus deaths over a period. Which entry belongs beside this definition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "population distribution"
+        },
+        {
+          "id": "B",
+          "text": "age structure"
+        },
+        {
+          "id": "C",
+          "text": "net migration"
+        },
+        {
+          "id": "D",
+          "text": "natural increase"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A settlement records 120 births and 80 deaths in a year. Natural increase is 40 people before migration.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "130 births and 50 deaths without migration. What is population change?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+80"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "−10"
+        },
+        {
+          "id": "D",
+          "text": "+50"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "+80 — 130 minus 50 gives 80.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "30",
+      "question": "40 births, 10 deaths and 10 net departures. What is population change?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−10"
+        },
+        {
+          "id": "B",
+          "text": "+80"
+        },
+        {
+          "id": "C",
+          "text": "+20"
+        },
+        {
+          "id": "D",
+          "text": "+50"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "+20 — 30 minus 10 gives 20.",
+      "difficulty": "Medium"
     }
   ]
 }

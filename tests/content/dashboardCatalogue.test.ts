@@ -17,4 +17,10 @@ it.each(["en", "hi"])("offers every active lesson in the %s dashboard selector",
   const paths = Array.from(html.matchAll(/<option [^>]*value="([^"]+)"/g), m => m[1])
   expect(paths.sort()).toEqual(Object.keys(routes).sort())
   expect(html.match(/<optgroup /g)).toHaveLength(25)
+  const chapter = "/content/class-6/mathematics/chapter-1"
+  for (const suffix of ["/video", "/quiz", "/test", "/qa", ...["lesson","board","worksheet","A","bank","revision"].map(view => "/practice?view=" + view)]) {
+    expect(html).toContain('href="' + chapter + suffix + '"')
+  }
+  expect(html).toContain('href="/api/teaching/mathematics/chapter-1?grade=class-6"')
+  expect(html).toContain(language === "hi" ? "वीडियो पाठ" : "Video lesson")
 })

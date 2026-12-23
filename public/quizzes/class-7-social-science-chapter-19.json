@@ -255,6 +255,506 @@
       "difficulty": "Hard",
       "correctAnswerId": "D",
       "explanation": "Comparing the same journeys measures how a transport link changes access to a social facility. (pp. 175, 188)"
+    },
+    {
+      "id": "11",
+      "question": "Faster file transfers. Which metric fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Queue duration"
+        },
+        {
+          "id": "B",
+          "text": "Travel time"
+        },
+        {
+          "id": "C",
+          "text": "Download speed"
+        },
+        {
+          "id": "D",
+          "text": "Outage hours"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Download speed — measure data per second.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "12",
+      "question": "A cold store depends on reliable electricity. Which observation explains why this matters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Power interruptions can cause losses for farmers."
+        },
+        {
+          "id": "B",
+          "text": "Development includes access to essential services."
+        },
+        {
+          "id": "C",
+          "text": "Without the road, farmers may struggle to get goods to the railway."
+        },
+        {
+          "id": "D",
+          "text": "One facility can serve many activities."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Energy supply — Systems delivering usable power. Power interruptions can cause losses for farmers.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "13",
+      "question": "Vegetables spoiling before sale. Which investment fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Substation"
+        },
+        {
+          "id": "B",
+          "text": "Broadband"
+        },
+        {
+          "id": "C",
+          "text": "Bridge"
+        },
+        {
+          "id": "D",
+          "text": "Cold storage"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Cold storage — cooling slows decay.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "River blocks school access. Which investment fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cold storage"
+        },
+        {
+          "id": "B",
+          "text": "Substation"
+        },
+        {
+          "id": "C",
+          "text": "Bridge"
+        },
+        {
+          "id": "D",
+          "text": "Broadband"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Bridge — crossing restores travel.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "15",
+      "question": "Online lessons disconnect. Which investment fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Broadband"
+        },
+        {
+          "id": "B",
+          "text": "Sewage treatment"
+        },
+        {
+          "id": "C",
+          "text": "Substation"
+        },
+        {
+          "id": "D",
+          "text": "Cold storage"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Broadband — data links support video.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "16",
+      "question": "Facilities supporting health, education and well-being. Which label fits this description?",
+      "options": [
+        {
+          "id": "A",
+          "text": "transport network"
+        },
+        {
+          "id": "B",
+          "text": "social infrastructure"
+        },
+        {
+          "id": "C",
+          "text": "digital connectivity"
+        },
+        {
+          "id": "D",
+          "text": "energy supply"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A district opens a health centre near villages. Development includes access to essential services.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "Drains pollute river. Which investment fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bridge"
+        },
+        {
+          "id": "B",
+          "text": "Substation"
+        },
+        {
+          "id": "C",
+          "text": "Cold storage"
+        },
+        {
+          "id": "D",
+          "text": "Sewage treatment"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Sewage treatment — processing removes contaminants.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "Systems delivering usable power. What is the term for this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "infrastructure"
+        },
+        {
+          "id": "B",
+          "text": "digital connectivity"
+        },
+        {
+          "id": "C",
+          "text": "energy supply"
+        },
+        {
+          "id": "D",
+          "text": "transport network"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A cold store depends on reliable electricity. Power interruptions can cause losses for farmers.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "Several villages use a shared water supply system. Which conclusion is best supported by this example?",
+      "options": [
+        {
+          "id": "A",
+          "text": "One facility can serve many activities."
+        },
+        {
+          "id": "B",
+          "text": "Power interruptions can cause losses for farmers."
+        },
+        {
+          "id": "C",
+          "text": "Without the road, farmers may struggle to get goods to the railway."
+        },
+        {
+          "id": "D",
+          "text": "A network can extend the reach of educational services."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Infrastructure — Basic facilities and systems supporting society. One facility can serve many activities.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "20",
+      "question": "A remote school joins an online lesson. What can a student infer from this case?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Without the road, farmers may struggle to get goods to the railway."
+        },
+        {
+          "id": "B",
+          "text": "A network can extend the reach of educational services."
+        },
+        {
+          "id": "C",
+          "text": "Power interruptions can cause losses for farmers."
+        },
+        {
+          "id": "D",
+          "text": "One facility can serve many activities."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Digital connectivity — Access to communication through electronic networks. A network can extend the reach of educational services.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "21",
+      "question": "Basic facilities and systems supporting society. Which idea is defined here?",
+      "options": [
+        {
+          "id": "A",
+          "text": "digital connectivity"
+        },
+        {
+          "id": "B",
+          "text": "transport network"
+        },
+        {
+          "id": "C",
+          "text": "social infrastructure"
+        },
+        {
+          "id": "D",
+          "text": "infrastructure"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Several villages use a shared water supply system. One facility can serve many activities.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "22",
+      "question": "Reliable electricity. Which metric fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Outage hours"
+        },
+        {
+          "id": "B",
+          "text": "Queue duration"
+        },
+        {
+          "id": "C",
+          "text": "Travel time"
+        },
+        {
+          "id": "D",
+          "text": "Download speed"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Outage hours — count disruptions by duration.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "Cleaner filtered supply. Which metric fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Travel time"
+        },
+        {
+          "id": "B",
+          "text": "Outage hours"
+        },
+        {
+          "id": "C",
+          "text": "Water quality"
+        },
+        {
+          "id": "D",
+          "text": "Queue duration"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Water quality — test contaminants.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "24",
+      "question": "Connected routes for moving people and goods. Which entry belongs beside this definition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "digital connectivity"
+        },
+        {
+          "id": "B",
+          "text": "transport network"
+        },
+        {
+          "id": "C",
+          "text": "social infrastructure"
+        },
+        {
+          "id": "D",
+          "text": "infrastructure"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A rural road links growers to a railway station. Without the road, farmers may struggle to get goods to the railway.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "A rural road links growers to a railway station. What does the case most directly show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Power interruptions can cause losses for farmers."
+        },
+        {
+          "id": "B",
+          "text": "Development includes access to essential services."
+        },
+        {
+          "id": "C",
+          "text": "Without the road, farmers may struggle to get goods to the railway."
+        },
+        {
+          "id": "D",
+          "text": "One facility can serve many activities."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Transport network — Connected routes for moving people and goods. Without the road, farmers may struggle to get goods to the railway.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "26",
+      "question": "A district opens a health centre near villages. Which statement best interprets this evidence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Development includes access to essential services."
+        },
+        {
+          "id": "B",
+          "text": "A network can extend the reach of educational services."
+        },
+        {
+          "id": "C",
+          "text": "One facility can serve many activities."
+        },
+        {
+          "id": "D",
+          "text": "Power interruptions can cause losses for farmers."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Social infrastructure — Facilities supporting health, education and well-being. Development includes access to essential services.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "27",
+      "question": "Access to communication through electronic networks. Which concept has this meaning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "energy supply"
+        },
+        {
+          "id": "B",
+          "text": "infrastructure"
+        },
+        {
+          "id": "C",
+          "text": "transport network"
+        },
+        {
+          "id": "D",
+          "text": "digital connectivity"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A remote school joins an online lesson. A network can extend the reach of educational services.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "Faster road journeys. Which metric fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Water quality"
+        },
+        {
+          "id": "B",
+          "text": "Travel time"
+        },
+        {
+          "id": "C",
+          "text": "Outage hours"
+        },
+        {
+          "id": "D",
+          "text": "Queue duration"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Travel time — compare minutes.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "29",
+      "question": "Voltage needs adjustment. Which investment fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Substation"
+        },
+        {
+          "id": "B",
+          "text": "Sewage treatment"
+        },
+        {
+          "id": "C",
+          "text": "Broadband"
+        },
+        {
+          "id": "D",
+          "text": "Bridge"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Substation — transformers change voltage.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "30",
+      "question": "Shorter clinic waits. Which metric fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Travel time"
+        },
+        {
+          "id": "B",
+          "text": "Water quality"
+        },
+        {
+          "id": "C",
+          "text": "Queue duration"
+        },
+        {
+          "id": "D",
+          "text": "Download speed"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Queue duration — record time before consultation.",
+      "difficulty": "Medium"
     }
   ]
 }

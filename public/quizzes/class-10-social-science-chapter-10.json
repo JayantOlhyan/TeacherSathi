@@ -249,6 +249,506 @@
       "correctAnswerId": "B",
       "explanation": "Hydropower uses renewed water flows, while coal generation consumes a finite stock.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "Insulating sheets. Which mineral fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mica"
+        },
+        {
+          "id": "B",
+          "text": "Bauxite"
+        },
+        {
+          "id": "C",
+          "text": "Limestone"
+        },
+        {
+          "id": "D",
+          "text": "Manganese"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Mica — dielectric strength suits electronics.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "12",
+      "question": "A concentration of mineral material from which a useful substance can be extracted economically. Which idea is defined here?",
+      "options": [
+        {
+          "id": "A",
+          "text": "non-ferrous mineral"
+        },
+        {
+          "id": "B",
+          "text": "fossil fuel"
+        },
+        {
+          "id": "C",
+          "text": "ore"
+        },
+        {
+          "id": "D",
+          "text": "ferrous mineral"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "One deposit yields enough metal to cover costs and earn a profit, but a poorer deposit does not. Presence alone does not make a deposit economically workable.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "Energy from sources replenished on human timescales. Which label fits this description?",
+      "options": [
+        {
+          "id": "A",
+          "text": "renewable energy"
+        },
+        {
+          "id": "B",
+          "text": "ferrous mineral"
+        },
+        {
+          "id": "C",
+          "text": "fossil fuel"
+        },
+        {
+          "id": "D",
+          "text": "ore"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A windy coastal district installs turbines. Output varies with local wind conditions.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "Rotors in coastal breezes. Which source fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Geothermal"
+        },
+        {
+          "id": "B",
+          "text": "Biogas"
+        },
+        {
+          "id": "C",
+          "text": "Solar"
+        },
+        {
+          "id": "D",
+          "text": "Wind"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Wind — air turns turbines.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "15",
+      "question": "Photovoltaic panels. Which source fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Geothermal"
+        },
+        {
+          "id": "B",
+          "text": "Solar"
+        },
+        {
+          "id": "C",
+          "text": "Biogas"
+        },
+        {
+          "id": "D",
+          "text": "Wind"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Solar — light generates electricity.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "16",
+      "question": "Reddish wiring metal. Which mineral fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bauxite"
+        },
+        {
+          "id": "B",
+          "text": "Mica"
+        },
+        {
+          "id": "C",
+          "text": "Copper"
+        },
+        {
+          "id": "D",
+          "text": "Manganese"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Copper — conductivity is high.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "17",
+      "question": "One deposit yields enough metal to cover costs and earn a profit, but a poorer deposit does not. Which conclusion is best supported by this example?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rapid use draws down a finite stock."
+        },
+        {
+          "id": "B",
+          "text": "Presence alone does not make a deposit economically workable."
+        },
+        {
+          "id": "C",
+          "text": "Output varies with local wind conditions."
+        },
+        {
+          "id": "D",
+          "text": "A mineral deposit and the finished metal are distinct products."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Ore — A concentration of mineral material from which a useful substance can be extracted economically. Presence alone does not make a deposit economically workable.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "18",
+      "question": "Hot springs. Which source fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Geothermal"
+        },
+        {
+          "id": "B",
+          "text": "Biogas"
+        },
+        {
+          "id": "C",
+          "text": "Wind"
+        },
+        {
+          "id": "D",
+          "text": "Tidal"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Geothermal — underground heat warms water.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "19",
+      "question": "Aluminium ore. Which mineral fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mica"
+        },
+        {
+          "id": "B",
+          "text": "Limestone"
+        },
+        {
+          "id": "C",
+          "text": "Manganese"
+        },
+        {
+          "id": "D",
+          "text": "Bauxite"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Bauxite — refining produces alumina.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "20",
+      "question": "Cement raw material. Which mineral fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Copper"
+        },
+        {
+          "id": "B",
+          "text": "Mica"
+        },
+        {
+          "id": "C",
+          "text": "Limestone"
+        },
+        {
+          "id": "D",
+          "text": "Bauxite"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Limestone — carbonate supplies lime.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "21",
+      "question": "Bauxite is processed to obtain aluminium. Which observation explains why this matters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Presence alone does not make a deposit economically workable."
+        },
+        {
+          "id": "B",
+          "text": "A mineral deposit and the finished metal are distinct products."
+        },
+        {
+          "id": "C",
+          "text": "Rapid use draws down a finite stock."
+        },
+        {
+          "id": "D",
+          "text": "Output varies with local wind conditions."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Non-ferrous mineral — A mineral resource used for metals other than iron. A mineral deposit and the finished metal are distinct products.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "22",
+      "question": "A mineral in the iron and steel group, such as iron ore or manganese. Which entry belongs beside this definition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "renewable energy"
+        },
+        {
+          "id": "B",
+          "text": "non-ferrous mineral"
+        },
+        {
+          "id": "C",
+          "text": "ore"
+        },
+        {
+          "id": "D",
+          "text": "ferrous mineral"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Hematite supplies iron for steelmaking. Mineral availability can affect industrial location.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "Energy resource formed from ancient organic matter over geological time. Which concept has this meaning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "fossil fuel"
+        },
+        {
+          "id": "B",
+          "text": "ore"
+        },
+        {
+          "id": "C",
+          "text": "ferrous mineral"
+        },
+        {
+          "id": "D",
+          "text": "renewable energy"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Coal is consumed in thermal power generation. Rapid use draws down a finite stock.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "A mineral resource used for metals other than iron. What is the term for this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "ferrous mineral"
+        },
+        {
+          "id": "B",
+          "text": "ore"
+        },
+        {
+          "id": "C",
+          "text": "non-ferrous mineral"
+        },
+        {
+          "id": "D",
+          "text": "fossil fuel"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Bauxite is processed to obtain aluminium. A mineral deposit and the finished metal are distinct products.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "Periodic sea levels. Which source fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidal"
+        },
+        {
+          "id": "B",
+          "text": "Wind"
+        },
+        {
+          "id": "C",
+          "text": "Biogas"
+        },
+        {
+          "id": "D",
+          "text": "Solar"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Tidal — lunar attraction drives tides.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "Hematite supplies iron for steelmaking. What does the case most directly show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rapid use draws down a finite stock."
+        },
+        {
+          "id": "B",
+          "text": "Mineral availability can affect industrial location."
+        },
+        {
+          "id": "C",
+          "text": "Output varies with local wind conditions."
+        },
+        {
+          "id": "D",
+          "text": "Presence alone does not make a deposit economically workable."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Ferrous mineral — A mineral in the iron and steel group, such as iron ore or manganese. Mineral availability can affect industrial location.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "27",
+      "question": "Steel hardener. Which mineral fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bauxite"
+        },
+        {
+          "id": "B",
+          "text": "Limestone"
+        },
+        {
+          "id": "C",
+          "text": "Manganese"
+        },
+        {
+          "id": "D",
+          "text": "Mica"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Manganese — alloys gain strength.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "28",
+      "question": "Coal is consumed in thermal power generation. What can a student infer from this case?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Output varies with local wind conditions."
+        },
+        {
+          "id": "B",
+          "text": "Presence alone does not make a deposit economically workable."
+        },
+        {
+          "id": "C",
+          "text": "A mineral deposit and the finished metal are distinct products."
+        },
+        {
+          "id": "D",
+          "text": "Rapid use draws down a finite stock."
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Fossil fuel — Energy resource formed from ancient organic matter over geological time. Rapid use draws down a finite stock.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "29",
+      "question": "Dung digested without oxygen. Which source fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biogas"
+        },
+        {
+          "id": "B",
+          "text": "Tidal"
+        },
+        {
+          "id": "C",
+          "text": "Geothermal"
+        },
+        {
+          "id": "D",
+          "text": "Wind"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Biogas — microbes release methane.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "30",
+      "question": "A windy coastal district installs turbines. Which statement best interprets this evidence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rapid use draws down a finite stock."
+        },
+        {
+          "id": "B",
+          "text": "Mineral availability can affect industrial location."
+        },
+        {
+          "id": "C",
+          "text": "Presence alone does not make a deposit economically workable."
+        },
+        {
+          "id": "D",
+          "text": "Output varies with local wind conditions."
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Renewable energy — Energy from sources replenished on human timescales. Output varies with local wind conditions.",
+      "difficulty": "Hard"
     }
   ]
 }

@@ -249,6 +249,506 @@
       "correctAnswerId": "D",
       "difficulty": "Hard",
       "explanation": "A restricted range makes local habitat loss a threat to much of the species, as illustrated by the Sangai deer."
+    },
+    {
+      "id": "11",
+      "question": "Which major rank groups orders immediately below phylum?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Order"
+        },
+        {
+          "id": "B",
+          "text": "Family"
+        },
+        {
+          "id": "C",
+          "text": "Class"
+        },
+        {
+          "id": "D",
+          "text": "Species"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Related orders form classes.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "Which example encloses a seed in a fleshy fruit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mango"
+        },
+        {
+          "id": "B",
+          "text": "Green alga"
+        },
+        {
+          "id": "C",
+          "text": "Moss"
+        },
+        {
+          "id": "D",
+          "text": "Pine"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Mango is a flowering plant.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "Which group includes segmented earthworms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bacterium"
+        },
+        {
+          "id": "B",
+          "text": "Insect"
+        },
+        {
+          "id": "C",
+          "text": "Annelid"
+        },
+        {
+          "id": "D",
+          "text": "Flowering plant"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Their bodies have repeated ring-like segments.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "Which group includes unicellular Chlamydomonas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Moss"
+        },
+        {
+          "id": "B",
+          "text": "Green alga"
+        },
+        {
+          "id": "C",
+          "text": "Pine"
+        },
+        {
+          "id": "D",
+          "text": "Mango"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Some green algae are unicellular.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "Classify rohu with fins and gills.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bird"
+        },
+        {
+          "id": "B",
+          "text": "Mammal"
+        },
+        {
+          "id": "C",
+          "text": "Fish"
+        },
+        {
+          "id": "D",
+          "text": "Amphibian"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Rohu is an aquatic vertebrate with paired fins.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "Which nonvascular land plant forms damp green mats with rhizoids?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Moss"
+        },
+        {
+          "id": "B",
+          "text": "Mango"
+        },
+        {
+          "id": "C",
+          "text": "Fern"
+        },
+        {
+          "id": "D",
+          "text": "Pine"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Mosses attach by rhizoids and lack vascular tissue.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "What type produces fruits containing seeds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Annelid"
+        },
+        {
+          "id": "B",
+          "text": "Flowering plant"
+        },
+        {
+          "id": "C",
+          "text": "Insect"
+        },
+        {
+          "id": "D",
+          "text": "Bacterium"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Angiosperms enclose seeds within fruits.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "Which major rank sits immediately above family?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Genus"
+        },
+        {
+          "id": "B",
+          "text": "Class"
+        },
+        {
+          "id": "C",
+          "text": "Order"
+        },
+        {
+          "id": "D",
+          "text": "Species"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Related families form orders.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "Which seedless vascular plant bears spores under fronds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fern"
+        },
+        {
+          "id": "B",
+          "text": "Mango"
+        },
+        {
+          "id": "C",
+          "text": "Moss"
+        },
+        {
+          "id": "D",
+          "text": "Pine"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Ferns have conducting tissues and reproduce by spores.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "Classify a mushroom with chitinous walls.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Flowering plant"
+        },
+        {
+          "id": "B",
+          "text": "Fungus"
+        },
+        {
+          "id": "C",
+          "text": "Bacterium"
+        },
+        {
+          "id": "D",
+          "text": "Annelid"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Fungi digest externally and absorb nutrients.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "Where does a frog with moist skin and aquatic tadpoles belong?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Amphibian"
+        },
+        {
+          "id": "B",
+          "text": "Fish"
+        },
+        {
+          "id": "C",
+          "text": "Reptile"
+        },
+        {
+          "id": "D",
+          "text": "Bird"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Frogs undergo metamorphosis from aquatic larvae.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "22",
+      "question": "A whale feeds milk to young. Which group fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mammal"
+        },
+        {
+          "id": "B",
+          "text": "Reptile"
+        },
+        {
+          "id": "C",
+          "text": "Bird"
+        },
+        {
+          "id": "D",
+          "text": "Fish"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Mammary glands identify mammals.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "In Mangifera indica, what rank does Mangifera denote?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Class"
+        },
+        {
+          "id": "B",
+          "text": "Order"
+        },
+        {
+          "id": "C",
+          "text": "Species"
+        },
+        {
+          "id": "D",
+          "text": "Genus"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The first word identifies genus.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "Classify a butterfly with three pairs of jointed legs.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bacterium"
+        },
+        {
+          "id": "B",
+          "text": "Insect"
+        },
+        {
+          "id": "C",
+          "text": "Fungus"
+        },
+        {
+          "id": "D",
+          "text": "Flowering plant"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Adult insects have six legs.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "What major rank groups closely related genera?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Species"
+        },
+        {
+          "id": "B",
+          "text": "Order"
+        },
+        {
+          "id": "C",
+          "text": "Class"
+        },
+        {
+          "id": "D",
+          "text": "Family"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Related genera form a family.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "Classify a lizard with dry scales.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Amphibian"
+        },
+        {
+          "id": "B",
+          "text": "Fish"
+        },
+        {
+          "id": "C",
+          "text": "Mammal"
+        },
+        {
+          "id": "D",
+          "text": "Reptile"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Dry epidermal scales characterise reptiles.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "Classify a flightless feathered penguin.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fish"
+        },
+        {
+          "id": "B",
+          "text": "Amphibian"
+        },
+        {
+          "id": "C",
+          "text": "Bird"
+        },
+        {
+          "id": "D",
+          "text": "Mammal"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Feathers identify birds even without flight.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "What is a single prokaryotic cell such as Lactobacillus?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Flowering plant"
+        },
+        {
+          "id": "B",
+          "text": "Annelid"
+        },
+        {
+          "id": "C",
+          "text": "Fungus"
+        },
+        {
+          "id": "D",
+          "text": "Bacterium"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Bacteria lack a membrane-bound nucleus.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "Which plant bears exposed seeds on cones?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fern"
+        },
+        {
+          "id": "B",
+          "text": "Pine"
+        },
+        {
+          "id": "C",
+          "text": "Green alga"
+        },
+        {
+          "id": "D",
+          "text": "Moss"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Pine is a gymnosperm.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "What is the basic unit of biological classification?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Family"
+        },
+        {
+          "id": "B",
+          "text": "Order"
+        },
+        {
+          "id": "C",
+          "text": "Genus"
+        },
+        {
+          "id": "D",
+          "text": "Species"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Individuals of the same species form the basic group.",
+      "difficulty": "Easy"
     }
   ]
 }

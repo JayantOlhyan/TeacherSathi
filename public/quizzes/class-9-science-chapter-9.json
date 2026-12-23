@@ -249,6 +249,506 @@
       "correctAnswerId": "A",
       "difficulty": "Hard",
       "explanation": "Oxygen accounts for eight of nine equal mass parts, each weighing 5 g."
+    },
+    {
+      "id": "11",
+      "question": "A closed reaction yields 10 g from 6 g A and some B fully consumed. Find B in g.",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Subtract 6 from 10 by conservation of mass.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "12",
+      "question": "How many grams of oxygen combine with 1 g hydrogen to form water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The mass ratio is 1 to 8.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "13",
+      "question": "How many carbon atoms occur in one CO₂ molecule?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "An omitted subscript means one.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "Find molecular mass of CH₄ in u using C 12 and H 1.",
+      "options": [
+        {
+          "id": "A",
+          "text": "28"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "32"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Add 12 and four units.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "15",
+      "question": "What mass of water in grams forms from 1 g hydrogen and 8 g oxygen reacting fully?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Reactant masses add.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "16",
+      "question": "Find molecular mass of CO in u using C 12 and O 16.",
+      "options": [
+        {
+          "id": "A",
+          "text": "28"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "44"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Add 12 and 16.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "17",
+      "question": "Find atomicity of nitrogen gas N₂.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Two atoms form each molecule.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "Find molecular mass of CO₂ in u using C 12 and O 16.",
+      "options": [
+        {
+          "id": "A",
+          "text": "32"
+        },
+        {
+          "id": "B",
+          "text": "44"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "28"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Add 12 to twice 16.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "19",
+      "question": "Water has H to O mass ratio 1 to 8. Find grams of hydrogen in 18 g water.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Hydrogen is one ninth of total mass.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "20",
+      "question": "Which salt combines Mg²⁺ with chloride ions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Na₂CO₃"
+        },
+        {
+          "id": "B",
+          "text": "NaCl"
+        },
+        {
+          "id": "C",
+          "text": "MgCl₂"
+        },
+        {
+          "id": "D",
+          "text": "Al₂O₃"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Two chlorides balance one magnesium ion.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "21",
+      "question": "How many hydrogen atoms are in two water molecules?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Each contains two hydrogens.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "22",
+      "question": "Which formula needs two hydroxide groups per calcium ion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MgCl₂"
+        },
+        {
+          "id": "B",
+          "text": "NaCl"
+        },
+        {
+          "id": "C",
+          "text": "Ca(OH)₂"
+        },
+        {
+          "id": "D",
+          "text": "Al₂O₃"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Each hydroxide carries one negative charge.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "How many oxygen atoms occur in one CaCO₃ formula unit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The oxygen subscript is three.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "24",
+      "question": "How many atoms make up CH₄ in total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Add one carbon and four hydrogens.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "25",
+      "question": "Which oxide balances Al³⁺ with O²⁻?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al₂O₃"
+        },
+        {
+          "id": "B",
+          "text": "MgCl₂"
+        },
+        {
+          "id": "C",
+          "text": "Ca(OH)₂"
+        },
+        {
+          "id": "D",
+          "text": "NaCl"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Two aluminium and three oxide ions balance six charges.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "Find molecular mass of O₂ in u if oxygen has atomic mass 16 u.",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "28"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "32"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Two atoms each contribute 16.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "27",
+      "question": "Find molecular mass of H₂O in u using H 1 and O 16.",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "32"
+        },
+        {
+          "id": "C",
+          "text": "28"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Add two hydrogens to 16.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "28",
+      "question": "Which formula pairs Na⁺ with Cl⁻ in the simplest neutral ratio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al₂O₃"
+        },
+        {
+          "id": "B",
+          "text": "MgCl₂"
+        },
+        {
+          "id": "C",
+          "text": "Na₂CO₃"
+        },
+        {
+          "id": "D",
+          "text": "NaCl"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Equal opposite charges require equal counts.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "How many oxygen atoms occur in four H₂SO₄ molecules?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Multiply four by four.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "30",
+      "question": "Which formula balances one carbonate with sodium ions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Al₂O₃"
+        },
+        {
+          "id": "B",
+          "text": "MgCl₂"
+        },
+        {
+          "id": "C",
+          "text": "Na₂CO₃"
+        },
+        {
+          "id": "D",
+          "text": "Ca(OH)₂"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Carbonate needs two Na⁺ ions.",
+      "difficulty": "Easy"
     }
   ]
 }

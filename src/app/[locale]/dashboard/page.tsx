@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useLocale } from "next-intl";
 import {
   ArrowRight, Bell, BookOpen, ChevronDown, ClipboardCheck, FileText,
-  NotebookPen, PenLine, Presentation, QrCode, ScrollText, Users,
+  NotebookPen, PenLine, PlayCircle, Files, Timer, Presentation, QrCode, ScrollText, Users,
 } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import ClassroomSessionHeader from "@/components/dashboard/ClassroomSessionHeader";
@@ -123,10 +123,14 @@ export default function DashboardPage() {
   const count = quizCount(grade, subject, chapter);
   const materials = [
     [BookOpen, "Lesson plan", "पाठ योजना", "40 min", "40 मिनट", "Open", "खोलें", practice+"lesson"],
+    [PlayCircle, "Video lesson", "वीडियो पाठ", "YouTube", "YouTube", "Watch", "देखें", base+"/video"],
     [FileText, "Worksheet", "कार्यपत्रक", "9 marks", "9 अंक", "View & print", "देखें व छापें", practice+"worksheet"],
     [ClipboardCheck, "Quiz", "प्रश्नोत्तरी", count + " questions", count + " प्रश्न", "Start", "शुरू करें", base+"/quiz"],
+    [Timer, "Timed practice", "समयबद्ध अभ्यास", "30 minutes", "30 मिनट", "Start", "शुरू करें", base+"/test"],
+    [Files, "Practice papers", "अभ्यास प्रश्नपत्र", "A · B · C", "A · B · C", "View & print", "देखें व छापें", practice+"A"],
     [Presentation, "Presentation", "प्रस्तुति", "PowerPoint", "पावरपॉइंट", "Download", "डाउनलोड", "/api/teaching/"+subject+"/"+chapter+"?grade="+grade],
     [NotebookPen, "Written questions", "लिखित प्रश्न", "30 questions", "30 प्रश्न", "Open", "खोलें", practice+"bank"],
+    [BookOpen, "Questions and answers", "प्रश्न और उत्तर", "Read or present", "पढ़ें या दिखाएँ", "Open", "खोलें", base+"/qa"],
     [ScrollText, "Revision", "पुनरावृत्ति", "Key ideas", "मुख्य बिंदु", "Review", "दोहराएँ", practice+"revision"],
   ] as const;
 

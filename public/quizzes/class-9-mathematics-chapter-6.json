@@ -249,6 +249,506 @@
       "correctAnswerId": "C",
       "difficulty": "Hard",
       "explanation": "The outer side gains 2 m at each end. Subtract 10² from 14²."
+    },
+    {
+      "id": "11",
+      "question": "An isosceles triangle has sides 10, 10, 12. Find its area.",
+      "options": [
+        {
+          "id": "A",
+          "text": "48"
+        },
+        {
+          "id": "B",
+          "text": "47"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "96"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Halve the base and use Pythagoras for height 8. Multiply base by height and halve. The result is 48."
+    },
+    {
+      "id": "12",
+      "question": "Find the area of a triangle with sides 26, 28, 30.",
+      "options": [
+        {
+          "id": "A",
+          "text": "336"
+        },
+        {
+          "id": "B",
+          "text": "338"
+        },
+        {
+          "id": "C",
+          "text": "337"
+        },
+        {
+          "id": "D",
+          "text": "333"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Heron’s formula gives √(42 × 16 × 14 × 12). The result is 336."
+    },
+    {
+      "id": "13",
+      "question": "A trapezium has parallel sides 3 and 7 and height 4. Find its area.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Multiply average parallel length by height. The result is 20."
+    },
+    {
+      "id": "14",
+      "question": "A triangle has sides 6, 8, 10. Find its semiperimeter.",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Halve the sum of all sides. The result is 12."
+    },
+    {
+      "id": "15",
+      "question": "A circle has radius 14 cm. Use π = 22/7 to find circumference in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "87"
+        },
+        {
+          "id": "B",
+          "text": "89"
+        },
+        {
+          "id": "C",
+          "text": "88"
+        },
+        {
+          "id": "D",
+          "text": "90"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Multiply diameter by π. The result is 88."
+    },
+    {
+      "id": "16",
+      "question": "Find the area of a rhombus with diagonals 6 and 14.",
+      "options": [
+        {
+          "id": "A",
+          "text": "42"
+        },
+        {
+          "id": "B",
+          "text": "41"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "45"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Halve the product of perpendicular diagonals. The result is 42."
+    },
+    {
+      "id": "17",
+      "question": "A semicircle has diameter 28 cm. Using π = 22/7 find perimeter in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "70"
+        },
+        {
+          "id": "B",
+          "text": "74"
+        },
+        {
+          "id": "C",
+          "text": "72"
+        },
+        {
+          "id": "D",
+          "text": "75"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Add half the circumference to the straight diameter. The result is 72."
+    },
+    {
+      "id": "18",
+      "question": "A quarter circle of radius 4 has area Mπ. Find M.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Divide the radius squared by four. The result is 4."
+    },
+    {
+      "id": "19",
+      "question": "A circular strip has outer radius 7 and inner radius 3. Find area divided by π.",
+      "options": [
+        {
+          "id": "A",
+          "text": "80"
+        },
+        {
+          "id": "B",
+          "text": "39"
+        },
+        {
+          "id": "C",
+          "text": "37"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Subtract the squared inner radius from the squared outer radius. The result is 40."
+    },
+    {
+      "id": "20",
+      "question": "A plot is 14 m by 7 m. A square of side 4 m is removed. Find remaining area in m².",
+      "options": [
+        {
+          "id": "A",
+          "text": "82"
+        },
+        {
+          "id": "B",
+          "text": "81"
+        },
+        {
+          "id": "C",
+          "text": "164"
+        },
+        {
+          "id": "D",
+          "text": "85"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Subtract square area from rectangle area. The result is 82."
+    },
+    {
+      "id": "21",
+      "question": "A plot is 22 m by 11 m. A square of side 6 m is removed. Find remaining area in m².",
+      "options": [
+        {
+          "id": "A",
+          "text": "207"
+        },
+        {
+          "id": "B",
+          "text": "209"
+        },
+        {
+          "id": "C",
+          "text": "412"
+        },
+        {
+          "id": "D",
+          "text": "206"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Subtract square area from rectangle area. The result is 206."
+    },
+    {
+      "id": "22",
+      "question": "A trapezium has parallel sides 5 and 11 and height 6. Find its area.",
+      "options": [
+        {
+          "id": "A",
+          "text": "47"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "45"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Multiply average parallel length by height. The result is 48."
+    },
+    {
+      "id": "23",
+      "question": "Find the area of a triangle with sides 39, 42, 45.",
+      "options": [
+        {
+          "id": "A",
+          "text": "756"
+        },
+        {
+          "id": "B",
+          "text": "754"
+        },
+        {
+          "id": "C",
+          "text": "755"
+        },
+        {
+          "id": "D",
+          "text": "1512"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Heron’s formula gives √(63 × 24 × 21 × 18). The result is 756."
+    },
+    {
+      "id": "24",
+      "question": "A triangle has sides 9, 12, 15. Find its semiperimeter.",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Halve the sum of all sides. The result is 18."
+    },
+    {
+      "id": "25",
+      "question": "An isosceles triangle has sides 15, 15, 18. Find its area.",
+      "options": [
+        {
+          "id": "A",
+          "text": "216"
+        },
+        {
+          "id": "B",
+          "text": "108"
+        },
+        {
+          "id": "C",
+          "text": "105"
+        },
+        {
+          "id": "D",
+          "text": "109"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Halve the base and use Pythagoras for height 12. Multiply base by height and halve. The result is 108."
+    },
+    {
+      "id": "26",
+      "question": "Find the area of a rhombus with diagonals 10 and 22.",
+      "options": [
+        {
+          "id": "A",
+          "text": "112"
+        },
+        {
+          "id": "B",
+          "text": "108"
+        },
+        {
+          "id": "C",
+          "text": "111"
+        },
+        {
+          "id": "D",
+          "text": "110"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Halve the product of perpendicular diagonals. The result is 110."
+    },
+    {
+      "id": "27",
+      "question": "A semicircle has diameter 42 cm. Using π = 22/7 find perimeter in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "109"
+        },
+        {
+          "id": "B",
+          "text": "54"
+        },
+        {
+          "id": "C",
+          "text": "108"
+        },
+        {
+          "id": "D",
+          "text": "110"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Add half the circumference to the straight diameter. The result is 108."
+    },
+    {
+      "id": "28",
+      "question": "A circle has radius 21 cm. Use π = 22/7 to find circumference in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "66"
+        },
+        {
+          "id": "B",
+          "text": "132"
+        },
+        {
+          "id": "C",
+          "text": "131"
+        },
+        {
+          "id": "D",
+          "text": "264"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Multiply diameter by π. The result is 132."
+    },
+    {
+      "id": "29",
+      "question": "A circular strip has outer radius 11 and inner radius 5. Find area divided by π.",
+      "options": [
+        {
+          "id": "A",
+          "text": "97"
+        },
+        {
+          "id": "B",
+          "text": "94"
+        },
+        {
+          "id": "C",
+          "text": "98"
+        },
+        {
+          "id": "D",
+          "text": "96"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Subtract the squared inner radius from the squared outer radius. The result is 96."
+    },
+    {
+      "id": "30",
+      "question": "A quarter circle of radius 6 has area Mπ. Find M.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Divide the radius squared by four. The result is 9."
     }
   ]
 }

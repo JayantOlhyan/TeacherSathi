@@ -56,7 +56,7 @@ it("matches each dashboard entry to its chapter, quiz and teaching resources", (
         expect(hasQuiz(grade, subject, chapter), path).toBe(true)
         const data = JSON.parse(readFileSync("public/quizzes/" + path.replaceAll("/", "-") + ".json", "utf8"))
         expect(data.questions.length, path).toBe(quizCount(grade, subject, chapter))
-        expect(data.questions.length, path).toBeGreaterThanOrEqual(10)
+        expect(data.questions.length, path).toBe(30)
         expect(new Set(data.questions.map((q: {explanation: string}) => q.explanation.trim())).size, path)
           .toBe(data.questions.length)
         for (const q of data.questions) {

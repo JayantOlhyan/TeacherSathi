@@ -1,3 +1,20 @@
+# Curriculum review update · 23 December 2026
+
+[Chapter branches and commits](chapter-branches.csv) cover 3,430 new questions across 175 chapters. The combined release also updates counts, tests and 4,936 written answers. Individual branches contain quiz files only.
+
+[Pending academic review](pending-curriculum-review.csv) lists the changed IDs against each NCERT source. Page numbers are search leads from the official domain. They do not certify an answer, edition or complete PDF. Each item needs independent checking before sign-off. The historical register below applies only to matching items. Run `python3 -B scripts/curriculum/check_reviews.py` to compare current items against that register.
+
+The edits cover selected answers in 238 chapters. Some solutions are short worked keys. Repeated exercise formats, difficulty calibration and response depth still need editorial review. The first ten questions in Class 10 mathematics and science retain the previous difficulty split. No uniform difficulty split has been certified for the additional questions.
+
+## Classroom checks
+
+- Rendered the 368 chapters with both interface languages. Checked worksheet toggles, chapter links, diagrams, revision, quiz counts and slide files. Dashboard checks simulated teacher and signed-out sessions. A simulated session cannot establish that a particular Google or email account can sign in.
+- All 760 added mathematics keys matched separate calculations. Four mismatched four-mark solutions in Class 9 Science, Cell, were reassigned to the correct prompts. A scan compared all 11,040 written answers with their rubrics for possible mix-ups. Semantic accuracy, difficulty and textbook alignment still require individual review.
+- [Video checks](video-report.md) separate actual playback samples from search index evidence. A direct YouTube link and a local reading option remain available when embedding fails.
+- 8,366 changed items await independent review. The older register includes 1,562 supplementary bilingual items in addition to the main banks. Run the checker above before using previous sign-off as evidence.
+
+---
+
 # Assessment review • 15 December 2026
 
 The [item register](assessment-items.csv) covers the 20,212 items published in 368 routes. It separates chapter lookup from academic judgement. See the review notes for [languages](review-languages.md), [mathematics](review-maths.md), and [science and social science](review-sciences.md). Those notes cover successive reviews and their edits can overlap.

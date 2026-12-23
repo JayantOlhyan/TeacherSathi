@@ -249,6 +249,506 @@
       "correctAnswerId": "D",
       "explanation": "Both acidic hydrogen ions must be neutralised. H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "Which acid is associated with nettle stings in the textbook?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Citric acid"
+        },
+        {
+          "id": "B",
+          "text": "Methanoic acid"
+        },
+        {
+          "id": "C",
+          "text": "Hydrochloric acid"
+        },
+        {
+          "id": "D",
+          "text": "Ethanoic acid"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Formic acid is another name for methanoic acid.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "Which compound releases CO₂ with tartaric acid in baking powder?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Baking soda"
+        },
+        {
+          "id": "B",
+          "text": "Common salt"
+        },
+        {
+          "id": "C",
+          "text": "Washing soda"
+        },
+        {
+          "id": "D",
+          "text": "Bleaching powder"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Sodium hydrogen carbonate reacts with acid.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "13",
+      "question": "Which disinfectant forms when chlorine passes over dry slaked lime?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plaster of Paris"
+        },
+        {
+          "id": "B",
+          "text": "Common salt"
+        },
+        {
+          "id": "C",
+          "text": "Washing soda"
+        },
+        {
+          "id": "D",
+          "text": "Bleaching powder"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The textbook represents it as CaOCl₂.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "Hydrogen ion concentration is 100 times that at pH 4. Find pH.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A hundredfold rise lowers pH by two.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "15",
+      "question": "Which alkali accumulates near the cathode during brine electrolysis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Calcium carbonate"
+        },
+        {
+          "id": "B",
+          "text": "Chlorine"
+        },
+        {
+          "id": "C",
+          "text": "Sodium hydroxide"
+        },
+        {
+          "id": "D",
+          "text": "Hydrogen"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Sodium and hydroxide ions remain in solution.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "Which water softener has ten waters of crystallisation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bleaching powder"
+        },
+        {
+          "id": "B",
+          "text": "Washing soda"
+        },
+        {
+          "id": "C",
+          "text": "Common salt"
+        },
+        {
+          "id": "D",
+          "text": "Plaster of Paris"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Sodium carbonate decahydrate removes hardness ions.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "Hydrogen ion concentration is one thousandth that at pH 9. Find pH.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Three tenfold decreases raise pH by three.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "Which acid forms during curd production?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lactic acid"
+        },
+        {
+          "id": "B",
+          "text": "Methanoic acid"
+        },
+        {
+          "id": "C",
+          "text": "Hydrochloric acid"
+        },
+        {
+          "id": "D",
+          "text": "Ethanoic acid"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Bacteria convert milk sugar to lactic acid.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "Which material makes a hard gypsum cast with water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Baking soda"
+        },
+        {
+          "id": "B",
+          "text": "Bleaching powder"
+        },
+        {
+          "id": "C",
+          "text": "Plaster of Paris"
+        },
+        {
+          "id": "D",
+          "text": "Common salt"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Calcium sulphate hemihydrate takes up water.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "Which gas forms from chloride ions at the anode?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hydrogen"
+        },
+        {
+          "id": "B",
+          "text": "Chlorine"
+        },
+        {
+          "id": "C",
+          "text": "Sodium hydroxide"
+        },
+        {
+          "id": "D",
+          "text": "Carbon dioxide"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Chloride loses electrons to form Cl₂.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "What dissolves to form brine for chlor-alkali production?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plaster of Paris"
+        },
+        {
+          "id": "B",
+          "text": "Washing soda"
+        },
+        {
+          "id": "C",
+          "text": "Common salt"
+        },
+        {
+          "id": "D",
+          "text": "Baking soda"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Brine is concentrated sodium chloride solution.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "22",
+      "question": "Which pH is two units above neutral at 25 °C?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Add two to seven.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "Which pH is one unit more acidic than 6?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Greater acidity means lower pH.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "24",
+      "question": "Which gas from acid and bicarbonate clouds limewater?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sodium hydroxide"
+        },
+        {
+          "id": "B",
+          "text": "Chlorine"
+        },
+        {
+          "id": "C",
+          "text": "Calcium carbonate"
+        },
+        {
+          "id": "D",
+          "text": "Carbon dioxide"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "It forms insoluble calcium carbonate.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "Which acid occurs in gastric juice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Methanoic acid"
+        },
+        {
+          "id": "B",
+          "text": "Citric acid"
+        },
+        {
+          "id": "C",
+          "text": "Lactic acid"
+        },
+        {
+          "id": "D",
+          "text": "Hydrochloric acid"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Gastric glands release HCl.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "What initially precipitates when a little CO₂ enters limewater?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sodium hydroxide"
+        },
+        {
+          "id": "B",
+          "text": "Calcium carbonate"
+        },
+        {
+          "id": "C",
+          "text": "Carbon dioxide"
+        },
+        {
+          "id": "D",
+          "text": "Hydrogen"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Calcium ions form insoluble carbonate.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "27",
+      "question": "Which acid gives vinegar its sourness?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ethanoic acid"
+        },
+        {
+          "id": "B",
+          "text": "Methanoic acid"
+        },
+        {
+          "id": "C",
+          "text": "Citric acid"
+        },
+        {
+          "id": "D",
+          "text": "Hydrochloric acid"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Vinegar contains dilute acetic acid.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "Find pH of pure water at 25 °C.",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Hydrogen and hydroxide concentrations are equal.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "29",
+      "question": "Which acid is abundant in lemons?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lactic acid"
+        },
+        {
+          "id": "B",
+          "text": "Hydrochloric acid"
+        },
+        {
+          "id": "C",
+          "text": "Ethanoic acid"
+        },
+        {
+          "id": "D",
+          "text": "Citric acid"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Citrus fruits contain citric acid.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "Which gas evolves at the cathode in brine electrolysis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chlorine"
+        },
+        {
+          "id": "B",
+          "text": "Sodium hydroxide"
+        },
+        {
+          "id": "C",
+          "text": "Hydrogen"
+        },
+        {
+          "id": "D",
+          "text": "Calcium carbonate"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Water is reduced to hydrogen and hydroxide ions.",
+      "difficulty": "Easy"
     }
   ]
 }

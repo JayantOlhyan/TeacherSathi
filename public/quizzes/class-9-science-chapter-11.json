@@ -249,6 +249,506 @@
       "correctAnswerId": "D",
       "difficulty": "Hard",
       "explanation": "Different gametes can combine inherited information in different ways."
+    },
+    {
+      "id": "11",
+      "question": "Where does a flower produce pollen grains?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Style"
+        },
+        {
+          "id": "B",
+          "text": "Anther"
+        },
+        {
+          "id": "C",
+          "text": "Stigma"
+        },
+        {
+          "id": "D",
+          "text": "Ovule"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Pollen develops in anther sacs.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "Which organ receives the implanting embryo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uterus"
+        },
+        {
+          "id": "B",
+          "text": "Placenta"
+        },
+        {
+          "id": "C",
+          "text": "Testis"
+        },
+        {
+          "id": "D",
+          "text": "Oviduct"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Its lining supports implantation.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "What begins when a viable seed resumes growth and a root emerges?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pollination"
+        },
+        {
+          "id": "B",
+          "text": "Fertilisation"
+        },
+        {
+          "id": "C",
+          "text": "Germination"
+        },
+        {
+          "id": "D",
+          "text": "Embryo development"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The dormant embryo resumes active growth.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "What turns a zygote into a multicellular young organism before birth?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seed dispersal"
+        },
+        {
+          "id": "B",
+          "text": "Fertilisation"
+        },
+        {
+          "id": "C",
+          "text": "Embryo development"
+        },
+        {
+          "id": "D",
+          "text": "Pollination"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Division and differentiation build the embryo.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "Bread mould releases tiny units from a sporangium. Name the mode.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Budding"
+        },
+        {
+          "id": "B",
+          "text": "Binary fission"
+        },
+        {
+          "id": "C",
+          "text": "Spore formation"
+        },
+        {
+          "id": "D",
+          "text": "Fragmentation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Spores disperse and germinate.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "A potato eye produces a plant. Which mode is this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Binary fission"
+        },
+        {
+          "id": "B",
+          "text": "Fragmentation"
+        },
+        {
+          "id": "C",
+          "text": "Spore formation"
+        },
+        {
+          "id": "D",
+          "text": "Vegetative propagation"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A stem bud grows without a seed.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "A Hydra outgrowth develops tentacles and detaches. Name the mode.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vegetative propagation"
+        },
+        {
+          "id": "B",
+          "text": "Fragmentation"
+        },
+        {
+          "id": "C",
+          "text": "Budding"
+        },
+        {
+          "id": "D",
+          "text": "Spore formation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Growth starts from a bud.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "What happens when wind carries winged seeds away?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Germination"
+        },
+        {
+          "id": "B",
+          "text": "Fertilisation"
+        },
+        {
+          "id": "C",
+          "text": "Pollination"
+        },
+        {
+          "id": "D",
+          "text": "Seed dispersal"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Offspring spread away from the parent.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "Which organ releases a human egg?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Testis"
+        },
+        {
+          "id": "B",
+          "text": "Ovary"
+        },
+        {
+          "id": "C",
+          "text": "Uterus"
+        },
+        {
+          "id": "D",
+          "text": "Placenta"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Ovulation releases an egg from an ovary.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "What receives pollen at the pistil tip?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Style"
+        },
+        {
+          "id": "B",
+          "text": "Stigma"
+        },
+        {
+          "id": "C",
+          "text": "Ovary"
+        },
+        {
+          "id": "D",
+          "text": "Ovule"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A receptive surface catches grains.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "What temporary structure exchanges materials between maternal and foetal circulations?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Testis"
+        },
+        {
+          "id": "B",
+          "text": "Placenta"
+        },
+        {
+          "id": "C",
+          "text": "Uterus"
+        },
+        {
+          "id": "D",
+          "text": "Oviduct"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Nutrients and wastes cross its surface.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "22",
+      "question": "Which flower part normally becomes fruit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ovary"
+        },
+        {
+          "id": "B",
+          "text": "Style"
+        },
+        {
+          "id": "C",
+          "text": "Ovule"
+        },
+        {
+          "id": "D",
+          "text": "Stigma"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "It enlarges around developing seeds.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "Through which stalk does a pollen tube grow towards the ovary?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stigma"
+        },
+        {
+          "id": "B",
+          "text": "Ovary"
+        },
+        {
+          "id": "C",
+          "text": "Ovule"
+        },
+        {
+          "id": "D",
+          "text": "Style"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The style connects stigma and ovary.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "Which process splits Amoeba into two daughters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Budding"
+        },
+        {
+          "id": "B",
+          "text": "Binary fission"
+        },
+        {
+          "id": "C",
+          "text": "Fragmentation"
+        },
+        {
+          "id": "D",
+          "text": "Vegetative propagation"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "One parent divides into a pair.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "Spirogyra breaks into pieces which grow independently. What occurs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fragmentation"
+        },
+        {
+          "id": "B",
+          "text": "Vegetative propagation"
+        },
+        {
+          "id": "C",
+          "text": "Budding"
+        },
+        {
+          "id": "D",
+          "text": "Binary fission"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Each fragment continues growth.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "Where do human gametes normally fuse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ovary"
+        },
+        {
+          "id": "B",
+          "text": "Testis"
+        },
+        {
+          "id": "C",
+          "text": "Placenta"
+        },
+        {
+          "id": "D",
+          "text": "Oviduct"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "They usually meet in a fallopian tube.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "What produces a zygote by joining gametes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fertilisation"
+        },
+        {
+          "id": "B",
+          "text": "Pollination"
+        },
+        {
+          "id": "C",
+          "text": "Germination"
+        },
+        {
+          "id": "D",
+          "text": "Seed dispersal"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Two gametes fuse into one cell.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "What occurs when bees transfer pollen to a stigma?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pollination"
+        },
+        {
+          "id": "B",
+          "text": "Fertilisation"
+        },
+        {
+          "id": "C",
+          "text": "Seed dispersal"
+        },
+        {
+          "id": "D",
+          "text": "Germination"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Pollen moves before gametes fuse.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "What normally becomes a seed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ovary"
+        },
+        {
+          "id": "B",
+          "text": "Style"
+        },
+        {
+          "id": "C",
+          "text": "Ovule"
+        },
+        {
+          "id": "D",
+          "text": "Anther"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The ovule develops a seed coat around the embryo.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "Where are human sperm produced?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ovary"
+        },
+        {
+          "id": "B",
+          "text": "Uterus"
+        },
+        {
+          "id": "C",
+          "text": "Placenta"
+        },
+        {
+          "id": "D",
+          "text": "Testis"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Sperm develop within testes.",
+      "difficulty": "Easy"
     }
   ]
 }

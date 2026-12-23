@@ -249,6 +249,506 @@
       "correctAnswerId": "B",
       "difficulty": "Hard",
       "explanation": "A discriminating test provides evidence favouring one prediction over the other."
+    },
+    {
+      "id": "11",
+      "question": "All pots contain equal soil masses by design. What is soil mass?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Controlled variable"
+        },
+        {
+          "id": "B",
+          "text": "Independent variable"
+        },
+        {
+          "id": "C",
+          "text": "Dependent variable"
+        },
+        {
+          "id": "D",
+          "text": "Confounding factor"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "It is held fixed across groups.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "Another school repeats a study with its own equipment. What is this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Larger sample"
+        },
+        {
+          "id": "B",
+          "text": "Random variation"
+        },
+        {
+          "id": "C",
+          "text": "Greater precision"
+        },
+        {
+          "id": "D",
+          "text": "Independent replication"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A separate team checks reproducibility.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "A survey uses 100 pupils instead of ten. Which feature changed directly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Independent replication"
+        },
+        {
+          "id": "B",
+          "text": "Random variation"
+        },
+        {
+          "id": "C",
+          "text": "Larger sample"
+        },
+        {
+          "id": "D",
+          "text": "Systematic error"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "More individuals are represented.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "A balance always reads 2 g too high. What is present?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Systematic error"
+        },
+        {
+          "id": "B",
+          "text": "Independent replication"
+        },
+        {
+          "id": "C",
+          "text": "Random variation"
+        },
+        {
+          "id": "D",
+          "text": "Greater precision"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A fixed offset biases every reading.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "15",
+      "question": "Readings cluster more tightly around the same mean. What improved?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Independent replication"
+        },
+        {
+          "id": "B",
+          "text": "Greater precision"
+        },
+        {
+          "id": "C",
+          "text": "Systematic error"
+        },
+        {
+          "id": "D",
+          "text": "Larger sample"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Precision concerns agreement between repeats.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "A ruler shows a leaf is 7 cm long. What is recorded?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Observation"
+        },
+        {
+          "id": "B",
+          "text": "Model"
+        },
+        {
+          "id": "C",
+          "text": "Inference"
+        },
+        {
+          "id": "D",
+          "text": "Prediction"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The reading comes directly from an instrument.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "17",
+      "question": "A pupil deliberately varies lamp distance. What is distance here?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Confounding factor"
+        },
+        {
+          "id": "B",
+          "text": "Independent variable"
+        },
+        {
+          "id": "C",
+          "text": "Control group"
+        },
+        {
+          "id": "D",
+          "text": "Dependent variable"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The pupil chooses the input values.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "Three trials take 3, 4 and 5 seconds. Find the mean in seconds.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Divide the total of 12 s by three.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "19",
+      "question": "On a map 1 cm represents 4 m. How many metres does 3 cm represent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Three scale intervals represent 3 × 4 m.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "20",
+      "question": "What is the role of the untreated plants in a fertiliser trial?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Control group"
+        },
+        {
+          "id": "B",
+          "text": "Confounding factor"
+        },
+        {
+          "id": "C",
+          "text": "Independent variable"
+        },
+        {
+          "id": "D",
+          "text": "Controlled variable"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Their growth provides a baseline for comparison.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "A graph suggests tomorrow's water level will be 8 cm. What is this estimate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inference"
+        },
+        {
+          "id": "B",
+          "text": "Hypothesis"
+        },
+        {
+          "id": "C",
+          "text": "Prediction"
+        },
+        {
+          "id": "D",
+          "text": "Observation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "It forecasts a future reading.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "22",
+      "question": "Wet ground suggests earlier rain. How is this conclusion reached?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inference"
+        },
+        {
+          "id": "B",
+          "text": "Model"
+        },
+        {
+          "id": "C",
+          "text": "Hypothesis"
+        },
+        {
+          "id": "D",
+          "text": "Observation"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A past event is inferred from present evidence.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "A cylinder reads 14 mL then 20 mL. How many mL were added?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Subtract the initial reading from the final reading.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "24",
+      "question": "Plant height is recorded as the outcome. What role does it have?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Confounding factor"
+        },
+        {
+          "id": "B",
+          "text": "Independent variable"
+        },
+        {
+          "id": "C",
+          "text": "Dependent variable"
+        },
+        {
+          "id": "D",
+          "text": "Control group"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The response is measured after treatment.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "What is a scale globe used to represent Earth?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prediction"
+        },
+        {
+          "id": "B",
+          "text": "Model"
+        },
+        {
+          "id": "C",
+          "text": "Hypothesis"
+        },
+        {
+          "id": "D",
+          "text": "Observation"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A globe represents selected features at reduced size.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "A toy moves 24 m in 12 s. Find mean speed in m/s.",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Divide 24 by 12.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "27",
+      "question": "Only fertilised pots also get extra water. What is the extra watering?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dependent variable"
+        },
+        {
+          "id": "B",
+          "text": "Control group"
+        },
+        {
+          "id": "C",
+          "text": "Independent variable"
+        },
+        {
+          "id": "D",
+          "text": "Confounding factor"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Two changes could now explain a growth difference.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "What is a proposed explanation that light changes growth by altering food production?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inference"
+        },
+        {
+          "id": "B",
+          "text": "Model"
+        },
+        {
+          "id": "C",
+          "text": "Prediction"
+        },
+        {
+          "id": "D",
+          "text": "Hypothesis"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The proposed mechanism can be tested.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "What describes unpredictable small differences in reaction time?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Larger sample"
+        },
+        {
+          "id": "B",
+          "text": "Independent replication"
+        },
+        {
+          "id": "C",
+          "text": "Systematic error"
+        },
+        {
+          "id": "D",
+          "text": "Random variation"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The fluctuations vary across attempts.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "At 2 pulses each second, how many pulses occur in 4 s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Multiply rate by duration.",
+      "difficulty": "Medium"
     }
   ]
 }

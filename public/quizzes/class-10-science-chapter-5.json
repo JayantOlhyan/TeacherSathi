@@ -249,6 +249,506 @@
       "correctAnswerId": "A",
       "explanation": "Tubule cells return useful substances such as glucose to the blood.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "What stomach enzyme digests proteins in acid?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bile"
+        },
+        {
+          "id": "B",
+          "text": "Villi"
+        },
+        {
+          "id": "C",
+          "text": "Salivary amylase"
+        },
+        {
+          "id": "D",
+          "text": "Pepsin"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Acidic conditions favour pepsin.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "What returns oxygenated blood to the left atrium?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Septum"
+        },
+        {
+          "id": "B",
+          "text": "Vena cava"
+        },
+        {
+          "id": "C",
+          "text": "Aorta"
+        },
+        {
+          "id": "D",
+          "text": "Pulmonary vein"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Blood from lungs returns through pulmonary veins.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "What provides thin surfaces for gas exchange in lungs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ureters"
+        },
+        {
+          "id": "B",
+          "text": "Alveoli"
+        },
+        {
+          "id": "C",
+          "text": "Diaphragm"
+        },
+        {
+          "id": "D",
+          "text": "Nephrons"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Capillaries surround air sacs.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "What starts digesting starch during chewing?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bile"
+        },
+        {
+          "id": "B",
+          "text": "Villi"
+        },
+        {
+          "id": "C",
+          "text": "Salivary amylase"
+        },
+        {
+          "id": "D",
+          "text": "Lipase"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Salivary enzymes split starch into sugars.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "Which cell fragments limit blood loss?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ureters"
+        },
+        {
+          "id": "B",
+          "text": "Platelets"
+        },
+        {
+          "id": "C",
+          "text": "Alveoli"
+        },
+        {
+          "id": "D",
+          "text": "Nephrons"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "They help initiate clotting.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "Which vessel carries oxygen-poor blood towards lungs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pulmonary artery"
+        },
+        {
+          "id": "B",
+          "text": "Vena cava"
+        },
+        {
+          "id": "C",
+          "text": "Septum"
+        },
+        {
+          "id": "D",
+          "text": "Aorta"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The right ventricle pumps into this artery.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "Which openings close when guard cells lose water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stomata"
+        },
+        {
+          "id": "B",
+          "text": "Root hairs"
+        },
+        {
+          "id": "C",
+          "text": "Phloem"
+        },
+        {
+          "id": "D",
+          "text": "Xylem"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Loss of turgor narrows pores.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "Where does transpiration pull water up trees?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phloem"
+        },
+        {
+          "id": "B",
+          "text": "Stomata"
+        },
+        {
+          "id": "C",
+          "text": "Xylem"
+        },
+        {
+          "id": "D",
+          "text": "Root hairs"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Vessels conduct water upwards.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "What enlarges root contact with moist soil?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Root hairs"
+        },
+        {
+          "id": "B",
+          "text": "Stomata"
+        },
+        {
+          "id": "C",
+          "text": "Phloem"
+        },
+        {
+          "id": "D",
+          "text": "Xylem"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Thin outgrowths increase absorbing area.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "Where does chlorophyll capture light in leaf cells?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chloroplasts"
+        },
+        {
+          "id": "B",
+          "text": "Stomata"
+        },
+        {
+          "id": "C",
+          "text": "Xylem"
+        },
+        {
+          "id": "D",
+          "text": "Phloem"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Pigment lies in chloroplast membranes.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "What emulsifies fat without acting as an enzyme?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salivary amylase"
+        },
+        {
+          "id": "B",
+          "text": "Pepsin"
+        },
+        {
+          "id": "C",
+          "text": "Bile"
+        },
+        {
+          "id": "D",
+          "text": "Lipase"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Bile salts disperse fat droplets.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "22",
+      "question": "What carries urine from kidneys to bladder?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ureters"
+        },
+        {
+          "id": "B",
+          "text": "Diaphragm"
+        },
+        {
+          "id": "C",
+          "text": "Platelets"
+        },
+        {
+          "id": "D",
+          "text": "Nephrons"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "One tube descends from each kidney.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "What partition separates heart halves?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vena cava"
+        },
+        {
+          "id": "B",
+          "text": "Aorta"
+        },
+        {
+          "id": "C",
+          "text": "Pulmonary artery"
+        },
+        {
+          "id": "D",
+          "text": "Septum"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "It prevents mixing between sides.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "What muscular sheet flattens during inhalation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ureters"
+        },
+        {
+          "id": "B",
+          "text": "Diaphragm"
+        },
+        {
+          "id": "C",
+          "text": "Alveoli"
+        },
+        {
+          "id": "D",
+          "text": "Nephrons"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Its contraction enlarges chest volume.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "Which main vessel receives blood from the left ventricle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pulmonary vein"
+        },
+        {
+          "id": "B",
+          "text": "Aorta"
+        },
+        {
+          "id": "C",
+          "text": "Pulmonary artery"
+        },
+        {
+          "id": "D",
+          "text": "Septum"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "It distributes oxygenated blood to the body.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "Which projections increase intestinal absorption area?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pepsin"
+        },
+        {
+          "id": "B",
+          "text": "Salivary amylase"
+        },
+        {
+          "id": "C",
+          "text": "Lipase"
+        },
+        {
+          "id": "D",
+          "text": "Villi"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Finger-like folds increase exposed lining.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "What carries sucrose from leaves to fruits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xylem"
+        },
+        {
+          "id": "B",
+          "text": "Root hairs"
+        },
+        {
+          "id": "C",
+          "text": "Chloroplasts"
+        },
+        {
+          "id": "D",
+          "text": "Phloem"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Sugars travel through sieve tubes.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "What units filter blood and reabsorb useful substances?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ureters"
+        },
+        {
+          "id": "B",
+          "text": "Alveoli"
+        },
+        {
+          "id": "C",
+          "text": "Nephrons"
+        },
+        {
+          "id": "D",
+          "text": "Diaphragm"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Kidneys contain microscopic filtering units.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "What breaks fats into fatty acids and glycerol?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salivary amylase"
+        },
+        {
+          "id": "B",
+          "text": "Bile"
+        },
+        {
+          "id": "C",
+          "text": "Lipase"
+        },
+        {
+          "id": "D",
+          "text": "Pepsin"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Lipase acts on emulsified fats.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "What returns systemic blood to the right atrium?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pulmonary artery"
+        },
+        {
+          "id": "B",
+          "text": "Vena cava"
+        },
+        {
+          "id": "C",
+          "text": "Septum"
+        },
+        {
+          "id": "D",
+          "text": "Aorta"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The venae cavae collect systemic venous blood.",
+      "difficulty": "Easy"
     }
   ]
 }

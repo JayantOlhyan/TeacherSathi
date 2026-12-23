@@ -249,6 +249,506 @@
       "correctAnswerId": "C",
       "explanation": "The first parent passes ry with probability 1/2 × 1/2. The second always passes ry.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "How many gamete types does TT make for this locus?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "All receive T.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "Which complete genotype set gives tall peas if T dominates?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TT"
+        },
+        {
+          "id": "B",
+          "text": "tt"
+        },
+        {
+          "id": "C",
+          "text": "Tt and tt"
+        },
+        {
+          "id": "D",
+          "text": "TT and Tt"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "At least one T suffices.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "What DNA segment specifies an inherited product?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Protein"
+        },
+        {
+          "id": "B",
+          "text": "Zygote"
+        },
+        {
+          "id": "C",
+          "text": "Chromosome"
+        },
+        {
+          "id": "D",
+          "text": "Gene"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Genes contain instructions for functional products.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "Which complete offspring genotype set follows Tt × tt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TT and Tt"
+        },
+        {
+          "id": "B",
+          "text": "Tt"
+        },
+        {
+          "id": "C",
+          "text": "Tt and tt"
+        },
+        {
+          "id": "D",
+          "text": "tt"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "One parent contributes only t.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "Under complete dominance what fraction of Tt × Tt show the dominant trait?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100%"
+        },
+        {
+          "id": "B",
+          "text": "25%"
+        },
+        {
+          "id": "C",
+          "text": "0%"
+        },
+        {
+          "id": "D",
+          "text": "75%"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "TT and two Tt outcomes give three quarters.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "Which single genotype gives dwarf peas if T dominates?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TT and Tt"
+        },
+        {
+          "id": "B",
+          "text": "Tt"
+        },
+        {
+          "id": "C",
+          "text": "tt"
+        },
+        {
+          "id": "D",
+          "text": "Tt and tt"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Both copies must be recessive.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "Which thread-like nuclear structure carries many genes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chromosome"
+        },
+        {
+          "id": "B",
+          "text": "Protein"
+        },
+        {
+          "id": "C",
+          "text": "Gamete"
+        },
+        {
+          "id": "D",
+          "text": "Zygote"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Chromosomes package long DNA molecules.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "What fraction of TT × tt offspring are heterozygotes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25%"
+        },
+        {
+          "id": "B",
+          "text": "100%"
+        },
+        {
+          "id": "C",
+          "text": "50%"
+        },
+        {
+          "id": "D",
+          "text": "0%"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Each receives T and t.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "Which reproductive cell carries one chromosome set in humans?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gene"
+        },
+        {
+          "id": "B",
+          "text": "Chromosome"
+        },
+        {
+          "id": "C",
+          "text": "Protein"
+        },
+        {
+          "id": "D",
+          "text": "Gamete"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Meiosis reduces chromosome number.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "In TT × tt what fraction are tt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25%"
+        },
+        {
+          "id": "B",
+          "text": "0%"
+        },
+        {
+          "id": "C",
+          "text": "50%"
+        },
+        {
+          "id": "D",
+          "text": "100%"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The first parent always supplies T.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "What percentage of gametes from Tt carry T on average?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100%"
+        },
+        {
+          "id": "B",
+          "text": "50%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "75%"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Alleles separate equally.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "22",
+      "question": "What cell first restores two sets when gametes fuse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chromosome"
+        },
+        {
+          "id": "B",
+          "text": "Protein"
+        },
+        {
+          "id": "C",
+          "text": "Gene"
+        },
+        {
+          "id": "D",
+          "text": "Zygote"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Fertilisation combines parental sets.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "Name the single homozygous dominant genotype.",
+      "options": [
+        {
+          "id": "A",
+          "text": "TT and Tt"
+        },
+        {
+          "id": "B",
+          "text": "Tt"
+        },
+        {
+          "id": "C",
+          "text": "TT"
+        },
+        {
+          "id": "D",
+          "text": "Tt and tt"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Both alleles must be dominant.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "How many boxes in a full RrYy × RrYy Punnett square under independent assortment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Four rows multiply by four columns.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "How many phenotypes occur in monohybrid F₂ with complete dominance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Dominant and recessive appearances occur.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "Name the single heterozygous genotype for height.",
+      "options": [
+        {
+          "id": "A",
+          "text": "TT"
+        },
+        {
+          "id": "B",
+          "text": "Tt"
+        },
+        {
+          "id": "C",
+          "text": "TT and Tt"
+        },
+        {
+          "id": "D",
+          "text": "Tt and tt"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "It contains one copy of each allele.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "How many gamete types arise from RrYy under independent assortment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Two possibilities at each locus give 2 × 2.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "In Tt × Tt what is the chance of tt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25%"
+        },
+        {
+          "id": "B",
+          "text": "100%"
+        },
+        {
+          "id": "C",
+          "text": "0%"
+        },
+        {
+          "id": "D",
+          "text": "75%"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Each parent supplies t with probability one half.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "What kind of molecule is an enzyme synthesising plant growth hormone?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chromosome"
+        },
+        {
+          "id": "B",
+          "text": "Gene"
+        },
+        {
+          "id": "C",
+          "text": "Protein"
+        },
+        {
+          "id": "D",
+          "text": "Gamete"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Such enzymes are proteins encoded by genes.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "How many different genotypes arise in Tt × Tt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "They are TT, Tt and tt.",
+      "difficulty": "Easy"
     }
   ]
 }

@@ -249,6 +249,506 @@
       "correctAnswerId": "B",
       "explanation": "The hemisphere contributes 72π cm², leaving 60π cm² for the cone. Its slant height is 60 ÷ 6 = 10 cm, so its height is √(10² − 6²) = 8 cm. The volumes add to 144π + 96π = 240π cm³.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "A cylinder of radius 3 and height 7 carries a cone of equal base radius and height 6. Find total volume divided by π.",
+      "options": [
+        {
+          "id": "A",
+          "text": "82"
+        },
+        {
+          "id": "B",
+          "text": "78"
+        },
+        {
+          "id": "C",
+          "text": "81"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Multiply squared radius by cylinder height plus one third of cone height. The result is 81."
+    },
+    {
+      "id": "12",
+      "question": "An open cylindrical tank has radius 3 and height 7. Find material area divided by π, ignoring thickness.",
+      "options": [
+        {
+          "id": "A",
+          "text": "53"
+        },
+        {
+          "id": "B",
+          "text": "51"
+        },
+        {
+          "id": "C",
+          "text": "48"
+        },
+        {
+          "id": "D",
+          "text": "102"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Count the curved side and one circular bottom. The result is 51."
+    },
+    {
+      "id": "13",
+      "question": "Two solid hemispheres of radius 6 join at their bases. Find volume divided by π.",
+      "options": [
+        {
+          "id": "A",
+          "text": "288"
+        },
+        {
+          "id": "B",
+          "text": "144"
+        },
+        {
+          "id": "C",
+          "text": "286"
+        },
+        {
+          "id": "D",
+          "text": "285"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "The sphere volume equals four thirds π times cubed radius. The result is 288."
+    },
+    {
+      "id": "14",
+      "question": "A solid cone of radius 6 and slant height 10 sits on a solid hemisphere of equal radius. Find outer area divided by π.",
+      "options": [
+        {
+          "id": "A",
+          "text": "132"
+        },
+        {
+          "id": "B",
+          "text": "129"
+        },
+        {
+          "id": "C",
+          "text": "130"
+        },
+        {
+          "id": "D",
+          "text": "134"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Add πrl and 2πr² excluding the shared circular face. The result is 132."
+    },
+    {
+      "id": "15",
+      "question": "A sphere of radius 6 is melted into balls of radius 3. Count balls with no loss.",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Cube the radius ratio since volume scales with the third power. The result is 8."
+    },
+    {
+      "id": "16",
+      "question": "Two equal cubes of edge 3 share one complete face. Find total exposed area.",
+      "options": [
+        {
+          "id": "A",
+          "text": "88"
+        },
+        {
+          "id": "B",
+          "text": "90"
+        },
+        {
+          "id": "C",
+          "text": "87"
+        },
+        {
+          "id": "D",
+          "text": "93"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Two of twelve square faces are hidden. The result is 90."
+    },
+    {
+      "id": "17",
+      "question": "A cone and cylinder have equal volumes and equal base radii. Cylinder height is 7. Find cone height.",
+      "options": [
+        {
+          "id": "A",
+          "text": "21"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "19"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The cone needs three times the height to offset the factor of one third. The result is 21."
+    },
+    {
+      "id": "18",
+      "question": "A capsule has hemispherical ends of radius 6 and cylindrical middle length 7. Find volume divided by π.",
+      "options": [
+        {
+          "id": "A",
+          "text": "542"
+        },
+        {
+          "id": "B",
+          "text": "539"
+        },
+        {
+          "id": "C",
+          "text": "540"
+        },
+        {
+          "id": "D",
+          "text": "543"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Add one sphere volume to the cylindrical middle. The result is 540."
+    },
+    {
+      "id": "19",
+      "question": "A solid hemisphere caps one end of a closed cylinder with radius 4 and height 7. Find exterior area divided by π.",
+      "options": [
+        {
+          "id": "A",
+          "text": "101"
+        },
+        {
+          "id": "B",
+          "text": "104"
+        },
+        {
+          "id": "C",
+          "text": "103"
+        },
+        {
+          "id": "D",
+          "text": "105"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Add cylinder wall, one base and curved hemisphere. Exclude the joint. The result is 104."
+    },
+    {
+      "id": "20",
+      "question": "A cylinder of radius 7 and height 4 has an axial cylindrical hole of radius 3 drilled completely through. Find remaining volume divided by π.",
+      "options": [
+        {
+          "id": "A",
+          "text": "161"
+        },
+        {
+          "id": "B",
+          "text": "158"
+        },
+        {
+          "id": "C",
+          "text": "80"
+        },
+        {
+          "id": "D",
+          "text": "160"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Multiply difference of squared radii by height. The result is 160."
+    },
+    {
+      "id": "21",
+      "question": "A capsule has hemispherical ends of radius 9 and cylindrical middle length 11. Find volume divided by π.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3726"
+        },
+        {
+          "id": "B",
+          "text": "1864"
+        },
+        {
+          "id": "C",
+          "text": "1866"
+        },
+        {
+          "id": "D",
+          "text": "1863"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Add one sphere volume to the cylindrical middle. The result is 1863."
+    },
+    {
+      "id": "22",
+      "question": "Two solid hemispheres of radius 9 join at their bases. Find volume divided by π.",
+      "options": [
+        {
+          "id": "A",
+          "text": "972"
+        },
+        {
+          "id": "B",
+          "text": "973"
+        },
+        {
+          "id": "C",
+          "text": "1944"
+        },
+        {
+          "id": "D",
+          "text": "971"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "The sphere volume equals four thirds π times cubed radius. The result is 972."
+    },
+    {
+      "id": "23",
+      "question": "An open cylindrical tank has radius 5 and height 11. Find material area divided by π, ignoring thickness.",
+      "options": [
+        {
+          "id": "A",
+          "text": "67"
+        },
+        {
+          "id": "B",
+          "text": "132"
+        },
+        {
+          "id": "C",
+          "text": "133"
+        },
+        {
+          "id": "D",
+          "text": "135"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Count the curved side and one circular bottom. The result is 135."
+    },
+    {
+      "id": "24",
+      "question": "A cone and cylinder have equal volumes and equal base radii. Cylinder height is 11. Find cone height.",
+      "options": [
+        {
+          "id": "A",
+          "text": "33"
+        },
+        {
+          "id": "B",
+          "text": "36"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "31"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The cone needs three times the height to offset the factor of one third. The result is 33."
+    },
+    {
+      "id": "25",
+      "question": "A solid hemisphere caps one end of a closed cylinder with radius 6 and height 11. Find exterior area divided by π.",
+      "options": [
+        {
+          "id": "A",
+          "text": "120"
+        },
+        {
+          "id": "B",
+          "text": "240"
+        },
+        {
+          "id": "C",
+          "text": "238"
+        },
+        {
+          "id": "D",
+          "text": "242"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Add cylinder wall, one base and curved hemisphere. Exclude the joint. The result is 240."
+    },
+    {
+      "id": "26",
+      "question": "Two equal cubes of edge 5 share one complete face. Find total exposed area.",
+      "options": [
+        {
+          "id": "A",
+          "text": "251"
+        },
+        {
+          "id": "B",
+          "text": "125"
+        },
+        {
+          "id": "C",
+          "text": "247"
+        },
+        {
+          "id": "D",
+          "text": "250"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Two of twelve square faces are hidden. The result is 250."
+    },
+    {
+      "id": "27",
+      "question": "A cylinder of radius 5 and height 11 carries a cone of equal base radius and height 6. Find total volume divided by π.",
+      "options": [
+        {
+          "id": "A",
+          "text": "323"
+        },
+        {
+          "id": "B",
+          "text": "328"
+        },
+        {
+          "id": "C",
+          "text": "650"
+        },
+        {
+          "id": "D",
+          "text": "325"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Multiply squared radius by cylinder height plus one third of cone height. The result is 325."
+    },
+    {
+      "id": "28",
+      "question": "A solid cone of radius 9 and slant height 15 sits on a solid hemisphere of equal radius. Find outer area divided by π.",
+      "options": [
+        {
+          "id": "A",
+          "text": "300"
+        },
+        {
+          "id": "B",
+          "text": "297"
+        },
+        {
+          "id": "C",
+          "text": "294"
+        },
+        {
+          "id": "D",
+          "text": "594"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Add πrl and 2πr² excluding the shared circular face. The result is 297."
+    },
+    {
+      "id": "29",
+      "question": "A sphere of radius 10 is melted into balls of radius 5. Count balls with no loss.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Volumes are proportional to cubes of radii. The ratio is 10³/5³ = 1000/125 = 8."
+    },
+    {
+      "id": "30",
+      "question": "A cylinder of radius 11 and height 6 has an axial cylindrical hole of radius 5 drilled completely through. Find remaining volume divided by π.",
+      "options": [
+        {
+          "id": "A",
+          "text": "573"
+        },
+        {
+          "id": "B",
+          "text": "1152"
+        },
+        {
+          "id": "C",
+          "text": "576"
+        },
+        {
+          "id": "D",
+          "text": "578"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Multiply difference of squared radii by height. The result is 576."
     }
   ]
 }

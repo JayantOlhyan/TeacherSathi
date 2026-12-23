@@ -28,13 +28,14 @@ function download(subject: string, chapter: string) {
 describe.each(chapters)("Class 10 $subject $chapter", ({ subject, chapter }) => {
   const slug = "class-10-" + subject + "-" + chapter
 
-  it("provides ten unique quizzes with unambiguous key references", () => {
+  it("provides thirty unique questions with unambiguous key references", () => {
     const items: MCQ[] = JSON.parse(readFileSync("public/quizzes/" + slug + ".json", "utf8")).questions
-    expect(items).toHaveLength(10)
-    expect(new Set(items.map(q => q.question.trim())).size).toBe(10)
-    expect(new Set(items.map(q => q.id)).size).toBe(10)
-    expect(["Easy", "Medium", "Hard"].map(d => items.filter(q => q.difficulty === d).length)).toEqual([3,4,3])
+    expect(items).toHaveLength(30)
+    expect(new Set(items.map(q => q.question.trim())).size).toBe(30)
+    expect(new Set(items.map(q => q.id)).size).toBe(30)
+    expect(["Easy", "Medium", "Hard"].map(d => items.slice(0,10).filter(q => q.difficulty === d).length)).toEqual([3,4,3])
     for (const q of items) {
+      expect(["Easy","Medium","Hard"]).toContain(q.difficulty)
       expect(q.question).toMatch(/\S/)
       expect(q.explanation).toMatch(/\S/)
       expect(q.options.map(o => o.id).sort()).toEqual(["A", "B", "C", "D"])
