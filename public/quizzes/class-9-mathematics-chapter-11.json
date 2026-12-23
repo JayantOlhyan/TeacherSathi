@@ -249,6 +249,506 @@
       "correctAnswerId": "B",
       "difficulty": "Hard",
       "explanation": "The greatest common divisor is 12. Each bunch gets seven red and five white flowers."
+    },
+    {
+      "id": "11",
+      "question": "Double 1 until the result reaches or exceeds 15. Count doublings.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Each step increases the power of two by one. The result is 4."
+    },
+    {
+      "id": "12",
+      "question": "Start with x = 3, y = 7. Set x ← x + y, then y ← x − y. Find final y.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Subtracting original y from the updated sum recovers original x. The result is 3."
+    },
+    {
+      "id": "13",
+      "question": "Start x at 7. Repeat x ← x − 2 while x > 0. How many updates occur?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "The odd starting value reaches one before the final subtraction. The result is 4."
+    },
+    {
+      "id": "14",
+      "question": "Start at 4. Divide by two once then square. Find the output.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Square the halved value. The result is 4."
+    },
+    {
+      "id": "15",
+      "question": "Run an outer loop 3 times and an inner loop 7 times per outer pass. Count inner passes.",
+      "options": [
+        {
+          "id": "A",
+          "text": "42"
+        },
+        {
+          "id": "B",
+          "text": "21"
+        },
+        {
+          "id": "C",
+          "text": "23"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Multiply the iteration counts. The result is 21."
+    },
+    {
+      "id": "16",
+      "question": "Subtract the smaller positive value from the larger until equal, starting at 35 and 21. Find the common value.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "The pairs become (14, 21), (14, 7) then equal. The result is 7."
+    },
+    {
+      "id": "17",
+      "question": "Euclid’s algorithm starts with 49 and 21. Find the first remainder.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Subtract two copies of the smaller value. The result is 7."
+    },
+    {
+      "id": "18",
+      "question": "Count multiples of 3 in [1, 3, 4, 6, 9, 11].",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "The second, fourth and fifth leave zero remainder. The result is 3."
+    },
+    {
+      "id": "19",
+      "question": "A running minimum starts at 7. Feed it 4, 3, 8, 5. Find the final minimum.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Keep only values below the current minimum. The result is 3."
+    },
+    {
+      "id": "20",
+      "question": "An accumulator starts at 3. Add 1, 2, 3, 4 successively. Find the output.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "The additions contribute ten. The result is 13."
+    },
+    {
+      "id": "21",
+      "question": "Run an outer loop 5 times and an inner loop 11 times per outer pass. Count inner passes.",
+      "options": [
+        {
+          "id": "A",
+          "text": "56"
+        },
+        {
+          "id": "B",
+          "text": "27"
+        },
+        {
+          "id": "C",
+          "text": "55"
+        },
+        {
+          "id": "D",
+          "text": "58"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Multiply the iteration counts. The result is 55."
+    },
+    {
+      "id": "22",
+      "question": "Start x at 11. Repeat x ← x − 2 while x > 0. How many updates occur?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "The odd starting value reaches one before the final subtraction. The result is 6."
+    },
+    {
+      "id": "23",
+      "question": "Double 1 until the result reaches or exceeds 63. Count doublings.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Each step increases the power of two by one. The result is 6."
+    },
+    {
+      "id": "24",
+      "question": "A running minimum starts at 11. Feed it 6, 5, 12, 7. Find the final minimum.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Keep only values below the current minimum. The result is 5."
+    },
+    {
+      "id": "25",
+      "question": "Subtract the smaller positive value from the larger until equal, starting at 55 and 33. Find the common value.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "The pairs become (22, 33), (22, 11) then equal. The result is 11."
+    },
+    {
+      "id": "26",
+      "question": "Start with x = 5, y = 11. Set x ← x + y, then y ← x − y. Find final y.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Subtracting original y from the updated sum recovers original x. The result is 5."
+    },
+    {
+      "id": "27",
+      "question": "An accumulator starts at 5. Add 1, 2, 3, 4 successively. Find the output.",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "The additions contribute ten. The result is 15."
+    },
+    {
+      "id": "28",
+      "question": "Euclid’s algorithm starts with 77 and 33. Find the first remainder.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "22"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Subtract two copies of the smaller value. The result is 11."
+    },
+    {
+      "id": "29",
+      "question": "Count multiples of 5 in [1, 5, 6, 10, 15, 11].",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The second, fourth and fifth leave zero remainder. The result is 3."
+    },
+    {
+      "id": "30",
+      "question": "Start at 6. Divide by two once then square. Find the output.",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Square the halved value. The result is 9."
     }
   ]
 }
