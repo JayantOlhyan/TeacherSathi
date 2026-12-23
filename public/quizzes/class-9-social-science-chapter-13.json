@@ -249,6 +249,506 @@
       "correctAnswerId": "A",
       "difficulty": "Hard",
       "explanation": "Disaggregated results reveal uneven coverage and guide a better response."
+    },
+    {
+      "id": "11",
+      "question": "Faster grievance handling. Which metric fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Resolution time"
+        },
+        {
+          "id": "B",
+          "text": "Vaccination coverage"
+        },
+        {
+          "id": "C",
+          "text": "Attendance rate"
+        },
+        {
+          "id": "D",
+          "text": "Water tests"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Resolution time — elapsed days capture delays.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "12",
+      "question": "Comparing buses with hostels. Which policy stage fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Problem identification"
+        },
+        {
+          "id": "B",
+          "text": "Evaluation"
+        },
+        {
+          "id": "C",
+          "text": "Adoption"
+        },
+        {
+          "id": "D",
+          "text": "Option appraisal"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Option appraisal — costs guide selection.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "13",
+      "question": "Regular school participation. Which metric fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Resolution time"
+        },
+        {
+          "id": "B",
+          "text": "Travel time"
+        },
+        {
+          "id": "C",
+          "text": "Attendance rate"
+        },
+        {
+          "id": "D",
+          "text": "Water tests"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Attendance rate — count days attended.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "A municipal council approves a waste collection scheme. Which conclusion is best supported by this example?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The decision has an identifiable institutional authority."
+        },
+        {
+          "id": "B",
+          "text": "The comparison is useful but other changes may also affect attendance."
+        },
+        {
+          "id": "C",
+          "text": "The policy links a goal, better attendance, to a means of achieving it."
+        },
+        {
+          "id": "D",
+          "text": "A budget alone does not deliver a service."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Government — Formal bodies empowered to make and implement public decisions. The decision has an identifiable institutional authority.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "15",
+      "question": "Reaching eligible children. Which metric fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Travel time"
+        },
+        {
+          "id": "B",
+          "text": "Vaccination coverage"
+        },
+        {
+          "id": "C",
+          "text": "Attendance rate"
+        },
+        {
+          "id": "D",
+          "text": "Resolution time"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Vaccination coverage — calculate share vaccinated.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "16",
+      "question": "Reducing contamination. Which metric fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Resolution time"
+        },
+        {
+          "id": "B",
+          "text": "Attendance rate"
+        },
+        {
+          "id": "C",
+          "text": "Travel time"
+        },
+        {
+          "id": "D",
+          "text": "Water tests"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Water tests — samples reveal pollutants.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "17",
+      "question": "Assessing results against stated goals. Which label fits this description?",
+      "options": [
+        {
+          "id": "A",
+          "text": "evaluation"
+        },
+        {
+          "id": "B",
+          "text": "implementation"
+        },
+        {
+          "id": "C",
+          "text": "governance"
+        },
+        {
+          "id": "D",
+          "text": "public policy"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A district compares attendance before and after transport begins. The comparison is useful but other changes may also affect attendance.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "Processes through which shared affairs are managed. Which entry belongs beside this definition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "public policy"
+        },
+        {
+          "id": "B",
+          "text": "evaluation"
+        },
+        {
+          "id": "C",
+          "text": "governance"
+        },
+        {
+          "id": "D",
+          "text": "implementation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Officials, residents and workers coordinate waste collection schedules after a municipal council decision. Residents and workers can help put a council decision into practice.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "Cabinet approves plan. Which policy stage fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Option appraisal"
+        },
+        {
+          "id": "B",
+          "text": "Implementation"
+        },
+        {
+          "id": "C",
+          "text": "Problem identification"
+        },
+        {
+          "id": "D",
+          "text": "Adoption"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Adoption — proposal becomes policy.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "20",
+      "question": "Comparing attendance changes with similar untreated areas. Which policy stage fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Problem identification"
+        },
+        {
+          "id": "B",
+          "text": "Evaluation"
+        },
+        {
+          "id": "C",
+          "text": "Adoption"
+        },
+        {
+          "id": "D",
+          "text": "Implementation"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Evaluation — outcomes test impact.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "21",
+      "question": "Bus routes and timetables are arranged after approval. What can a student infer from this case?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The policy links a goal, better attendance, to a means of achieving it."
+        },
+        {
+          "id": "B",
+          "text": "A budget alone does not deliver a service."
+        },
+        {
+          "id": "C",
+          "text": "Residents and workers can help put a council decision into practice."
+        },
+        {
+          "id": "D",
+          "text": "The decision has an identifiable institutional authority."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Implementation — Converting a policy decision into action. A budget alone does not deliver a service.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "22",
+      "question": "A district compares attendance before and after transport begins. Which statement best interprets this evidence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The comparison is useful but other changes may also affect attendance."
+        },
+        {
+          "id": "B",
+          "text": "The decision has an identifiable institutional authority."
+        },
+        {
+          "id": "C",
+          "text": "The policy links a goal, better attendance, to a means of achieving it."
+        },
+        {
+          "id": "D",
+          "text": "A budget alone does not deliver a service."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Evaluation — Assessing results against stated goals. The comparison is useful but other changes may also affect attendance.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "23",
+      "question": "Officials, residents and workers coordinate waste collection schedules after a municipal council decision. What does the case most directly show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The comparison is useful but other changes may also affect attendance."
+        },
+        {
+          "id": "B",
+          "text": "The policy links a goal, better attendance, to a means of achieving it."
+        },
+        {
+          "id": "C",
+          "text": "Residents and workers can help put a council decision into practice."
+        },
+        {
+          "id": "D",
+          "text": "A budget alone does not deliver a service."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Governance — Processes through which shared affairs are managed. Residents and workers can help put a council decision into practice.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "24",
+      "question": "Ease of reaching clinics. Which metric fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vaccination coverage"
+        },
+        {
+          "id": "B",
+          "text": "Water tests"
+        },
+        {
+          "id": "C",
+          "text": "Resolution time"
+        },
+        {
+          "id": "D",
+          "text": "Travel time"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Travel time — duration measures access.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "25",
+      "question": "An organised course of action addressing a public problem. What is the term for this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "evaluation"
+        },
+        {
+          "id": "B",
+          "text": "government"
+        },
+        {
+          "id": "C",
+          "text": "public policy"
+        },
+        {
+          "id": "D",
+          "text": "governance"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A district funds school transport to improve attendance. The policy links a goal, better attendance, to a means of achieving it.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "Converting a policy decision into action. Which concept has this meaning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "public policy"
+        },
+        {
+          "id": "B",
+          "text": "implementation"
+        },
+        {
+          "id": "C",
+          "text": "governance"
+        },
+        {
+          "id": "D",
+          "text": "government"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Bus routes and timetables are arranged after approval. A budget alone does not deliver a service.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "Formal bodies empowered to make and implement public decisions. Which idea is defined here?",
+      "options": [
+        {
+          "id": "A",
+          "text": "government"
+        },
+        {
+          "id": "B",
+          "text": "public policy"
+        },
+        {
+          "id": "C",
+          "text": "implementation"
+        },
+        {
+          "id": "D",
+          "text": "evaluation"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A municipal council approves a waste collection scheme. The decision has an identifiable institutional authority.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "A district funds school transport to improve attendance. Which observation explains why this matters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The comparison is useful but other changes may also affect attendance."
+        },
+        {
+          "id": "B",
+          "text": "The decision has an identifiable institutional authority."
+        },
+        {
+          "id": "C",
+          "text": "Residents and workers can help put a council decision into practice."
+        },
+        {
+          "id": "D",
+          "text": "The policy links a goal, better attendance, to a means of achieving it."
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Public policy — An organised course of action addressing a public problem. The policy links a goal, better attendance, to a means of achieving it.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "29",
+      "question": "Survey reveals distance prevents attendance. Which policy stage fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adoption"
+        },
+        {
+          "id": "B",
+          "text": "Evaluation"
+        },
+        {
+          "id": "C",
+          "text": "Problem identification"
+        },
+        {
+          "id": "D",
+          "text": "Option appraisal"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Problem identification — evidence defines need.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "30",
+      "question": "Bus routes start. Which policy stage fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Problem identification"
+        },
+        {
+          "id": "B",
+          "text": "Adoption"
+        },
+        {
+          "id": "C",
+          "text": "Option appraisal"
+        },
+        {
+          "id": "D",
+          "text": "Implementation"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Implementation — decisions become services.",
+      "difficulty": "Medium"
     }
   ]
 }
