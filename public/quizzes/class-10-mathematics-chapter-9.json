@@ -249,6 +249,506 @@
       "correctAnswerId": "B",
       "explanation": "For height h, the horizontal distances are h√3 and h/√3. They sum to 48 m, so 4h/√3 = 48 and h = 12√3 m.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "A plane 300 m above an observer is seen at 30° elevation. Find direct sight distance in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "602"
+        },
+        {
+          "id": "B",
+          "text": "600"
+        },
+        {
+          "id": "C",
+          "text": "1200"
+        },
+        {
+          "id": "D",
+          "text": "601"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Divide vertical height by sin 30°. The result is 600."
+    },
+    {
+      "id": "12",
+      "question": "A lighthouse is 7√3 m high. The depression to a boat at base level is 60°. Find horizontal distance in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Elevation from the boat is 60°. Divide height by √3. The result is 7."
+    },
+    {
+      "id": "13",
+      "question": "A ladder of length 16 m leans against a vertical wall at 60° to level ground. How many metres from the wall is its foot?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Multiply hypotenuse by cos 60°. The result is 8."
+    },
+    {
+      "id": "14",
+      "question": "From level ground 70 m away, the tip of a vertical pole has elevation 45°. Find height in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "68"
+        },
+        {
+          "id": "B",
+          "text": "71"
+        },
+        {
+          "id": "C",
+          "text": "70"
+        },
+        {
+          "id": "D",
+          "text": "73"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "At 45° vertical rise equals horizontal distance. The result is 70."
+    },
+    {
+      "id": "15",
+      "question": "A vertical post casts a 3√3 m shadow on level ground at solar elevation 60°. Find height in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Multiply the shadow length by √3. The result is 9."
+    },
+    {
+      "id": "16",
+      "question": "From level ground a tower tip is seen at 30°. After walking 8 m straight towards its foot, elevation is 60°. Find remaining horizontal distance in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "The initial distance is three times the second since tan 60° equals three times tan 30°. Halve the difference. The result is 4."
+    },
+    {
+      "id": "17",
+      "question": "A taut string of length 14 m makes 30° with horizontal. How many metres above the hand is the kite?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Multiply string length by sin 30°. The result is 7."
+    },
+    {
+      "id": "18",
+      "question": "An observer with eyes 2 m high sees a rooftop at 45° from 30 m away horizontally on level ground. Find roof height in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "32"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "34"
+        },
+        {
+          "id": "D",
+          "text": "35"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Add eye height to horizontal distance as tan 45° is one. The result is 32."
+    },
+    {
+      "id": "19",
+      "question": "A mast rises 3 m above a 7 m building. Its tip is seen from level ground at 45°. Find horizontal distance in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "The full vertical rise equals horizontal run. The result is 10."
+    },
+    {
+      "id": "20",
+      "question": "A tower casts a 7√3 m shadow on level ground at solar elevation 30°. Find height in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Multiply the shadow length by tan 30°, equal to 1/√3. The result is 7."
+    },
+    {
+      "id": "21",
+      "question": "A tower casts a 11√3 m shadow on level ground at solar elevation 30°. Find height in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "22"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Multiply the shadow length by tan 30°, equal to 1/√3. The result is 11."
+    },
+    {
+      "id": "22",
+      "question": "A vertical post casts a 5√3 m shadow on level ground at solar elevation 60°. Find height in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Multiply the shadow length by √3. The result is 15."
+    },
+    {
+      "id": "23",
+      "question": "A mast rises 5 m above a 11 m building. Its tip is seen from level ground at 45°. Find horizontal distance in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "19"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "The full vertical rise equals horizontal run. The result is 16."
+    },
+    {
+      "id": "24",
+      "question": "A lighthouse is 11√3 m high. The depression to a boat at base level is 60°. Find horizontal distance in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Elevation from the boat is 60°. Divide height by √3. The result is 11."
+    },
+    {
+      "id": "25",
+      "question": "A plane 500 m above an observer is seen at 30° elevation. Find direct sight distance in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "999"
+        },
+        {
+          "id": "B",
+          "text": "997"
+        },
+        {
+          "id": "C",
+          "text": "998"
+        },
+        {
+          "id": "D",
+          "text": "1000"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Divide vertical height by sin 30°. The result is 1000."
+    },
+    {
+      "id": "26",
+      "question": "An observer with eyes 2 m high sees a rooftop at 45° from 50 m away horizontally on level ground. Find roof height in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "51"
+        },
+        {
+          "id": "B",
+          "text": "54"
+        },
+        {
+          "id": "C",
+          "text": "26"
+        },
+        {
+          "id": "D",
+          "text": "52"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Add eye height to horizontal distance as tan 45° is one. The result is 52."
+    },
+    {
+      "id": "27",
+      "question": "From level ground 110 m away, the tip of a vertical pole has elevation 45°. Find height in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "112"
+        },
+        {
+          "id": "B",
+          "text": "55"
+        },
+        {
+          "id": "C",
+          "text": "110"
+        },
+        {
+          "id": "D",
+          "text": "111"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "At 45° vertical rise equals horizontal distance. The result is 110."
+    },
+    {
+      "id": "28",
+      "question": "From level ground a tower tip is seen at 30°. After walking 12 m straight towards its foot, elevation is 60°. Find remaining horizontal distance in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "The initial distance is three times the second since tan 60° equals three times tan 30°. Halve the difference. The result is 6."
+    },
+    {
+      "id": "29",
+      "question": "A ladder of length 24 m leans against a vertical wall at 60° to level ground. How many metres from the wall is its foot?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Multiply hypotenuse by cos 60°. The result is 12."
+    },
+    {
+      "id": "30",
+      "question": "A taut string of length 22 m makes 30° with horizontal. How many metres above the hand is the kite?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Multiply string length by sin 30°. The result is 11."
     }
   ]
 }
