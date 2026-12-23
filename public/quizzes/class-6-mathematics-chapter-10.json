@@ -249,6 +249,506 @@
       "correctAnswerId": "C",
       "explanation": "Each pair from −5 and 5 down to −1 and 1 cancels. Zero contributes nothing, leaving −7 − 6 = −13.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "A diver at −7 m descends another 4 m. Find the signed position in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "-6"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "-11"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Descending moves farther below zero. The result is -11."
+    },
+    {
+      "id": "12",
+      "question": "Find −3 − (−7).",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Subtracting a negative adds its opposite. The result is 4."
+    },
+    {
+      "id": "13",
+      "question": "Find the midpoint of −14 and −6.",
+      "options": [
+        {
+          "id": "A",
+          "text": "-20"
+        },
+        {
+          "id": "B",
+          "text": "-10"
+        },
+        {
+          "id": "C",
+          "text": "-9"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Add both signed values and halve. The result is -10."
+    },
+    {
+      "id": "14",
+      "question": "Which integer added to −7 gives −3?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Count the steps right to the second value. The result is 4."
+    },
+    {
+      "id": "15",
+      "question": "A game awards 7 points per win and removes 3 per loss. Starting from zero find the score after two wins and three losses.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Subtract three penalties from two rewards. The result is 5."
+    },
+    {
+      "id": "16",
+      "question": "The temperature falls 7 degrees from 3°C. Give the new reading in °C.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "-4"
+        },
+        {
+          "id": "C",
+          "text": "-1"
+        },
+        {
+          "id": "D",
+          "text": "-2"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Subtract the drop from the starting temperature. The result is -4."
+    },
+    {
+      "id": "17",
+      "question": "How many integers lie strictly between −3 and 7?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Subtract one from the endpoint distance. The result is 9."
+    },
+    {
+      "id": "18",
+      "question": "Find the opposite of 4 − 7.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Reverse the sign of the difference. The result is 3."
+    },
+    {
+      "id": "19",
+      "question": "A lift travels from floor −3 to floor 4. How many floors does it rise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "First reach zero then climb the positive floors. The result is 7."
+    },
+    {
+      "id": "20",
+      "question": "Start at −7 and move 3 places right. Where do you land?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-4"
+        },
+        {
+          "id": "B",
+          "text": "-5"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "-2"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "A move right increases the integer. The result is -4."
+    },
+    {
+      "id": "21",
+      "question": "The temperature falls 11 degrees from 5°C. Give the new reading in °C.",
+      "options": [
+        {
+          "id": "A",
+          "text": "-6"
+        },
+        {
+          "id": "B",
+          "text": "-12"
+        },
+        {
+          "id": "C",
+          "text": "-3"
+        },
+        {
+          "id": "D",
+          "text": "-4"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Subtract the drop from the starting temperature. The result is -6."
+    },
+    {
+      "id": "22",
+      "question": "A diver at −11 m descends another 6 m. Find the signed position in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "-20"
+        },
+        {
+          "id": "B",
+          "text": "-34"
+        },
+        {
+          "id": "C",
+          "text": "-17"
+        },
+        {
+          "id": "D",
+          "text": "-15"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Descending moves farther below zero. The result is -17."
+    },
+    {
+      "id": "23",
+      "question": "Find the midpoint of −22 and −10.",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "-8"
+        },
+        {
+          "id": "C",
+          "text": "-19"
+        },
+        {
+          "id": "D",
+          "text": "-16"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Add both signed values and halve. The result is -16."
+    },
+    {
+      "id": "24",
+      "question": "A game awards 11 points per win and removes 5 per loss. Starting from zero find the score after two wins and three losses.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Subtract three penalties from two rewards. The result is 7."
+    },
+    {
+      "id": "25",
+      "question": "Start at −11 and move 5 places right. Where do you land?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-7"
+        },
+        {
+          "id": "B",
+          "text": "-6"
+        },
+        {
+          "id": "C",
+          "text": "-12"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "A move right increases the integer. The result is -6."
+    },
+    {
+      "id": "26",
+      "question": "Find the opposite of 6 − 11.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Reverse the sign of the difference. The result is 5."
+    },
+    {
+      "id": "27",
+      "question": "A lift travels from floor −5 to floor 6. How many floors does it rise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "First reach zero then climb the positive floors. The result is 11."
+    },
+    {
+      "id": "28",
+      "question": "How many integers lie strictly between −5 and 11?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "17"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Subtract one from the endpoint distance. The result is 15."
+    },
+    {
+      "id": "29",
+      "question": "Find −5 − (−11).",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Subtracting a negative adds its opposite. The result is 6."
+    },
+    {
+      "id": "30",
+      "question": "Which integer added to −11 gives −5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Count the steps right to the second value. The result is 6."
     }
   ]
 }

@@ -249,6 +249,506 @@
       "correctAnswerId": "D",
       "difficulty": "Hard",
       "explanation": "Photosynthetic leaf cells use light while underground root hairs mainly absorb water and minerals."
+    },
+    {
+      "id": "11",
+      "question": "How many cells arise from one after three rounds of doubling?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The count becomes 2³.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "A protoplast pulls away from its wall in salt solution. Name the result.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diffusion of oxygen"
+        },
+        {
+          "id": "B",
+          "text": "Plasmolysis"
+        },
+        {
+          "id": "C",
+          "text": "Mitosis"
+        },
+        {
+          "id": "D",
+          "text": "Meiosis"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Water loss shrinks living contents.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "What surrounds organelles between the nucleus and cell boundary?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cytoplasm"
+        },
+        {
+          "id": "B",
+          "text": "Plasma membrane"
+        },
+        {
+          "id": "C",
+          "text": "Vacuole"
+        },
+        {
+          "id": "D",
+          "text": "Nucleus"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Organelles lie in cytoplasmic material.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "What rigid structure resists swelling in onion cells?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cytoplasm"
+        },
+        {
+          "id": "B",
+          "text": "Vacuole"
+        },
+        {
+          "id": "C",
+          "text": "Cell wall"
+        },
+        {
+          "id": "D",
+          "text": "Plasma membrane"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Cellulose gives mechanical support.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "An image measures 4 mm at 100×. Find actual length in micrometres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "4/100 mm equals 0.04 mm or 40 µm.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "16",
+      "question": "What sorts proteins into vesicles for export?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lysosome"
+        },
+        {
+          "id": "B",
+          "text": "Mitochondrion"
+        },
+        {
+          "id": "C",
+          "text": "Golgi apparatus"
+        },
+        {
+          "id": "D",
+          "text": "Ribosome"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Golgi stacks process and package cargo.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "What joins amino acids during protein synthesis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mitochondrion"
+        },
+        {
+          "id": "B",
+          "text": "Chloroplast"
+        },
+        {
+          "id": "C",
+          "text": "Lysosome"
+        },
+        {
+          "id": "D",
+          "text": "Ribosome"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Ribosomes translate instructions into proteins.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "Which organelle produces ATP through aerobic respiration in roots?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mitochondrion"
+        },
+        {
+          "id": "B",
+          "text": "Golgi apparatus"
+        },
+        {
+          "id": "C",
+          "text": "Lysosome"
+        },
+        {
+          "id": "D",
+          "text": "Ribosome"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Root cells also need energy from respiration.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "How does oxygen enter cells down its concentration gradient?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plasmolysis"
+        },
+        {
+          "id": "B",
+          "text": "Mitosis"
+        },
+        {
+          "id": "C",
+          "text": "Meiosis"
+        },
+        {
+          "id": "D",
+          "text": "Diffusion of oxygen"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Molecules spread from higher to lower concentration.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "Where are most chromosomes of a leaf cell located?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nucleus"
+        },
+        {
+          "id": "B",
+          "text": "Plasma membrane"
+        },
+        {
+          "id": "C",
+          "text": "Cell wall"
+        },
+        {
+          "id": "D",
+          "text": "Cytoplasm"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The nuclear envelope encloses the main genetic material.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "What holds most cell sap in mature plant cells?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plasma membrane"
+        },
+        {
+          "id": "B",
+          "text": "Vacuole"
+        },
+        {
+          "id": "C",
+          "text": "Cell wall"
+        },
+        {
+          "id": "D",
+          "text": "Cytoplasm"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A large central sac stores the sap.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "22",
+      "question": "One cell divides once. How many daughter cells result?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "One division produces a pair.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "Where is light trapped by chlorophyll in a leaf cell?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ribosome"
+        },
+        {
+          "id": "B",
+          "text": "Golgi apparatus"
+        },
+        {
+          "id": "C",
+          "text": "Chloroplast"
+        },
+        {
+          "id": "D",
+          "text": "Lysosome"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The pigment lies in chloroplast membranes.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "What regulates selective exchange even in cells without walls?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cytoplasm"
+        },
+        {
+          "id": "B",
+          "text": "Nucleus"
+        },
+        {
+          "id": "C",
+          "text": "Vacuole"
+        },
+        {
+          "id": "D",
+          "text": "Plasma membrane"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The flexible boundary controls substance movement.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "What explains water entering a raisin across a selective membrane?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diffusion of oxygen"
+        },
+        {
+          "id": "B",
+          "text": "Meiosis"
+        },
+        {
+          "id": "C",
+          "text": "Osmosis"
+        },
+        {
+          "id": "D",
+          "text": "Plasmolysis"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Water moves towards the concentrated solution.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "Each gamete has eight chromosomes. How many are in the diploid zygote?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Fusion restores two sets of eight.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "A 20× objective becomes 80× with unchanged eyepiece. Find the magnification factor increase.",
+      "options": [
+        {
+          "id": "A",
+          "text": "40"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The ratio is 80/20.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "28",
+      "question": "What halves chromosome number during human gamete formation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mitosis"
+        },
+        {
+          "id": "B",
+          "text": "Diffusion of oxygen"
+        },
+        {
+          "id": "C",
+          "text": "Osmosis"
+        },
+        {
+          "id": "D",
+          "text": "Meiosis"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Homologous sets separate during reduction division.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "Which compartment digests worn cell parts?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chloroplast"
+        },
+        {
+          "id": "B",
+          "text": "Golgi apparatus"
+        },
+        {
+          "id": "C",
+          "text": "Mitochondrion"
+        },
+        {
+          "id": "D",
+          "text": "Lysosome"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Lysosomal enzymes break down cellular debris.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "Which nuclear division maintains chromosome count in growing roots?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Osmosis"
+        },
+        {
+          "id": "B",
+          "text": "Mitosis"
+        },
+        {
+          "id": "C",
+          "text": "Meiosis"
+        },
+        {
+          "id": "D",
+          "text": "Diffusion of oxygen"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Daughter nuclei receive matching sets.",
+      "difficulty": "Easy"
     }
   ]
 }

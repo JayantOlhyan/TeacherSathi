@@ -730,6 +730,31 @@
       "difficulty": "Hard",
       "correctAnswerId": "B",
       "explanation": "The group hopes for an audience with the king. Being accused of theft unexpectedly gives them that very opportunity."
+    },
+    {
+      "id": "30",
+      "question": "If wind erased the hoofprints before the travellers arrived, which deduction would lose its most direct support?",
+      "options": [
+        {
+          "id": "A",
+          "text": "One leg bore weight differently from the others."
+        },
+        {
+          "id": "B",
+          "text": "The camel carried a load."
+        },
+        {
+          "id": "C",
+          "text": "The camel grazed on one side."
+        },
+        {
+          "id": "D",
+          "text": "The merchant distrusted the travellers."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The contrast between three clear prints and one faint mark suggests the camel limped.",
+      "difficulty": "Hard"
     }
   ]
 }

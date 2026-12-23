@@ -255,6 +255,506 @@
       "correctAnswerId": "B",
       "explanation": "The sentence begins by describing the incident. Its main verb and emotional outcome arrive only after the break.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "Which detail under “A slight disturbance” best supports this interpretation? An ordinary winter encounter interrupts the speaker’s thoughts.",
+      "options": [
+        {
+          "id": "A",
+          "text": "The unexpected shower improves the speaker’s mood."
+        },
+        {
+          "id": "B",
+          "text": "A dark bird appears with white snow."
+        },
+        {
+          "id": "C",
+          "text": "The speaker looks back on a day he had regretted until the snow fell."
+        },
+        {
+          "id": "D",
+          "text": "A crow causes loose snow to fall."
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A crow causes loose snow to fall. The snow comes from a hemlock tree. An ordinary winter encounter interrupts the speaker’s thoughts.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "12",
+      "question": "Which detail under “A partial recovery” best supports this interpretation? The limited claim makes the emotional change believable.",
+      "options": [
+        {
+          "id": "A",
+          "text": "The speaker looks back on a day he had regretted until the snow fell."
+        },
+        {
+          "id": "B",
+          "text": "A crow causes loose snow to fall."
+        },
+        {
+          "id": "C",
+          "text": "The snow comes from a hemlock tree."
+        },
+        {
+          "id": "D",
+          "text": "A dark bird appears with white snow."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The speaker looks back on a day he had regretted until the snow fell. Only part of the day is reclaimed. The limited claim makes the emotional change believable.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "13",
+      "question": "Complete the reading note accurately. The snow comes from a ____ tree.",
+      "options": [
+        {
+          "id": "A",
+          "text": "hemlock"
+        },
+        {
+          "id": "B",
+          "text": "pine"
+        },
+        {
+          "id": "C",
+          "text": "oak"
+        },
+        {
+          "id": "D",
+          "text": "birch"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A crow causes loose snow to fall. The snow comes from a hemlock tree.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "A bright kite stands out against a dark sky. Which term best describes this situation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "contrast"
+        },
+        {
+          "id": "B",
+          "text": "remorse"
+        },
+        {
+          "id": "C",
+          "text": "incident"
+        },
+        {
+          "id": "D",
+          "text": "regret"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Here “contrast” means a difference made more striking by juxtaposition. A dark bird appears with white snow.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "15",
+      "question": "Which note goes beyond describing “A slight disturbance” to explain its significance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A crow causes loose snow to fall."
+        },
+        {
+          "id": "B",
+          "text": "The limited claim makes the emotional change believable."
+        },
+        {
+          "id": "C",
+          "text": "An ordinary winter encounter interrupts the speaker’s thoughts."
+        },
+        {
+          "id": "D",
+          "text": "The snow comes from a hemlock tree."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A crow causes loose snow to fall. An ordinary winter encounter interrupts the speaker’s thoughts.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "16",
+      "question": "Which glossary entry best explains “regret” in this context?",
+      "options": [
+        {
+          "id": "A",
+          "text": "a difference made more striking by juxtaposition"
+        },
+        {
+          "id": "B",
+          "text": "a particular event"
+        },
+        {
+          "id": "C",
+          "text": "sorrow about something past"
+        },
+        {
+          "id": "D",
+          "text": "a wish to possess what someone else has"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Here “regret” means sorrow about something past. The speaker looks back on a day he had regretted until the snow fell.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "A gust blows off a hat. Which idea from the reading does this example illustrate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "regret"
+        },
+        {
+          "id": "B",
+          "text": "incident"
+        },
+        {
+          "id": "C",
+          "text": "impatience"
+        },
+        {
+          "id": "D",
+          "text": "contrast"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Here “incident” means a particular event. A crow causes loose snow to fall.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "Which two headings illustrate “incident” and “contrast”, in that order?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An unlikely gift / A partial recovery"
+        },
+        {
+          "id": "B",
+          "text": "A slight disturbance / An unlikely gift"
+        },
+        {
+          "id": "C",
+          "text": "An unlikely gift / A slight disturbance"
+        },
+        {
+          "id": "D",
+          "text": "A partial recovery / A slight disturbance"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Here “incident” means a particular event. A crow causes loose snow to fall. A dark bird appears with white snow. An uplifting moment arrives from an unconventional source.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "19",
+      "question": "Which subheading best groups these two notes? A crow causes loose snow to fall. The snow comes from a hemlock tree.",
+      "options": [
+        {
+          "id": "A",
+          "text": "An unlikely gift"
+        },
+        {
+          "id": "B",
+          "text": "A partial recovery"
+        },
+        {
+          "id": "C",
+          "text": "A planned celebration"
+        },
+        {
+          "id": "D",
+          "text": "A slight disturbance"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "An ordinary winter encounter interrupts the speaker’s thoughts. The snow comes from a hemlock tree.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "20",
+      "question": "Which choice restores the missing detail? The unexpected shower ____ the speaker’s mood.",
+      "options": [
+        {
+          "id": "A",
+          "text": "confuses"
+        },
+        {
+          "id": "B",
+          "text": "reflects"
+        },
+        {
+          "id": "C",
+          "text": "worsens"
+        },
+        {
+          "id": "D",
+          "text": "improves"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A dark bird appears with white snow. The unexpected shower improves the speaker’s mood.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "A reader labels this detail “contrast”. Which meaning fits? “A dark bird appears with white snow.”",
+      "options": [
+        {
+          "id": "A",
+          "text": "sorrow about something past"
+        },
+        {
+          "id": "B",
+          "text": "a difference made more striking by juxtaposition"
+        },
+        {
+          "id": "C",
+          "text": "a particular event"
+        },
+        {
+          "id": "D",
+          "text": "regret for doing something wrong"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The best match is “a difference made more striking by juxtaposition”. Here “contrast” means a difference made more striking by juxtaposition. A dark bird appears with white snow.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "22",
+      "question": "Which subheading best groups these two notes? A dark bird appears with white snow. The unexpected shower improves the speaker’s mood.",
+      "options": [
+        {
+          "id": "A",
+          "text": "An unlikely gift"
+        },
+        {
+          "id": "B",
+          "text": "A planned celebration"
+        },
+        {
+          "id": "C",
+          "text": "A partial recovery"
+        },
+        {
+          "id": "D",
+          "text": "A slight disturbance"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "An uplifting moment arrives from an unconventional source. The unexpected shower improves the speaker’s mood.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "How do these notes work together? (1) An uplifting moment arrives from an unconventional source. (2) A dark bird appears with white snow.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both offer opinions without citing any details."
+        },
+        {
+          "id": "B",
+          "text": "The first interprets the detail given in the second."
+        },
+        {
+          "id": "C",
+          "text": "The first gives a detail and the second interprets it."
+        },
+        {
+          "id": "D",
+          "text": "Both only report details from the reading."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A dark bird appears with white snow. The unexpected shower improves the speaker’s mood. An uplifting moment arrives from an unconventional source.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "24",
+      "question": "Someone wishes yesterday’s harsh words could be withdrawn. Which concept does this new example help explain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "regret"
+        },
+        {
+          "id": "B",
+          "text": "envy"
+        },
+        {
+          "id": "C",
+          "text": "contrast"
+        },
+        {
+          "id": "D",
+          "text": "incident"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The best match is “regret”. Here “regret” means sorrow about something past. The speaker looks back on a day he had regretted until the snow fell.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "25",
+      "question": "Which detail under “An unlikely gift” best supports this interpretation? An uplifting moment arrives from an unconventional source.",
+      "options": [
+        {
+          "id": "A",
+          "text": "The speaker looks back on a day he had regretted until the snow fell."
+        },
+        {
+          "id": "B",
+          "text": "A dark bird appears with white snow."
+        },
+        {
+          "id": "C",
+          "text": "A crow causes loose snow to fall."
+        },
+        {
+          "id": "D",
+          "text": "Only part of the day is reclaimed."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The best match is “A dark bird appears with white snow”. A dark bird appears with white snow. The unexpected shower improves the speaker’s mood. An uplifting moment arrives from an unconventional source.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "26",
+      "question": "Which terms label these two examples in order? (1) A dark bird appears with white snow. (2) The speaker looks back on a day he had regretted until the snow fell.",
+      "options": [
+        {
+          "id": "A",
+          "text": "incident / regret"
+        },
+        {
+          "id": "B",
+          "text": "regret / contrast"
+        },
+        {
+          "id": "C",
+          "text": "contrast / regret"
+        },
+        {
+          "id": "D",
+          "text": "contrast / incident"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Here “contrast” means a difference made more striking by juxtaposition. A dark bird appears with white snow. The speaker looks back on a day he had regretted until the snow fell. The limited claim makes the emotional change believable.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "27",
+      "question": "Fill the gap to match the text. Only ____ of the day is reclaimed.",
+      "options": [
+        {
+          "id": "A",
+          "text": "all"
+        },
+        {
+          "id": "B",
+          "text": "most"
+        },
+        {
+          "id": "C",
+          "text": "part"
+        },
+        {
+          "id": "D",
+          "text": "none"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The speaker looks back on a day he had regretted until the snow fell. Only part of the day is reclaimed.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "What does “incident” mean in a discussion of this reading?",
+      "options": [
+        {
+          "id": "A",
+          "text": "annoyance at having to wait"
+        },
+        {
+          "id": "B",
+          "text": "a difference made more striking by juxtaposition"
+        },
+        {
+          "id": "C",
+          "text": "sorrow about something past"
+        },
+        {
+          "id": "D",
+          "text": "a particular event"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The best match is “a particular event”. Here “incident” means a particular event. A crow causes loose snow to fall.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "Which subheading best groups these two notes? The speaker looks back on a day he had regretted until the snow fell. Only part of the day is reclaimed.",
+      "options": [
+        {
+          "id": "A",
+          "text": "A slight disturbance"
+        },
+        {
+          "id": "B",
+          "text": "An unlikely gift"
+        },
+        {
+          "id": "C",
+          "text": "A planned celebration"
+        },
+        {
+          "id": "D",
+          "text": "A partial recovery"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The limited claim makes the emotional change believable. Only part of the day is reclaimed.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "30",
+      "question": "A paragraph on “A partial recovery” opens with “The speaker looks back on a day he had regretted until the snow fell.” Which conclusion follows most naturally?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An ordinary winter encounter interrupts the speaker’s thoughts."
+        },
+        {
+          "id": "B",
+          "text": "An uplifting moment arrives from an unconventional source."
+        },
+        {
+          "id": "C",
+          "text": "The limited claim makes the emotional change believable."
+        },
+        {
+          "id": "D",
+          "text": "The snow comes from a hemlock tree."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Only part of the day is reclaimed. The limited claim makes the emotional change believable.",
+      "difficulty": "Hard"
     }
   ]
 }

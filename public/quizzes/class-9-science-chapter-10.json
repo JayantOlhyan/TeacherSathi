@@ -249,6 +249,506 @@
       "correctAnswerId": "D",
       "difficulty": "Hard",
       "explanation": "The product of frequency and wavelength stays fixed at the wave speed."
+    },
+    {
+      "id": "11",
+      "question": "What is the usual approximate upper human hearing limit in Hz?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "1000"
+        },
+        {
+          "id": "C",
+          "text": "20000"
+        },
+        {
+          "id": "D",
+          "text": "0.1"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The upper limit is about 20 kHz.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "How many seconds does sound at 340 m/s take to travel 680 m?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Divide path by speed.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "13",
+      "question": "An echo returns after 0.25 s at 400 m/s. Find wall distance in metres.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The 100 m round trip is twice the distance.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "What is a distinctly delayed repetition of a shout?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compression"
+        },
+        {
+          "id": "B",
+          "text": "Echo"
+        },
+        {
+          "id": "C",
+          "text": "Reverberation"
+        },
+        {
+          "id": "D",
+          "text": "Vacuum"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A reflection returns after a perceptible interval.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "What is the greatest displacement from equilibrium?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wavelength"
+        },
+        {
+          "id": "B",
+          "text": "Amplitude"
+        },
+        {
+          "id": "C",
+          "text": "Frequency"
+        },
+        {
+          "id": "D",
+          "text": "Time period"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "It measures the extent of vibration.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "What is the duration of one complete oscillation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Time period"
+        },
+        {
+          "id": "B",
+          "text": "Frequency"
+        },
+        {
+          "id": "C",
+          "text": "Amplitude"
+        },
+        {
+          "id": "D",
+          "text": "Wavelength"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "It is the reciprocal of frequency.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "Which region has lower density than undisturbed air?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reverberation"
+        },
+        {
+          "id": "B",
+          "text": "Rarefaction"
+        },
+        {
+          "id": "C",
+          "text": "Echo"
+        },
+        {
+          "id": "D",
+          "text": "Compression"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Particles spread further apart.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "What quantity in hertz sets pitch?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frequency"
+        },
+        {
+          "id": "B",
+          "text": "Amplitude"
+        },
+        {
+          "id": "C",
+          "text": "Time period"
+        },
+        {
+          "id": "D",
+          "text": "Wavelength"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "More oscillations per second raise pitch.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "What separates adjacent compressions in distance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wavelength"
+        },
+        {
+          "id": "B",
+          "text": "Amplitude"
+        },
+        {
+          "id": "C",
+          "text": "Time period"
+        },
+        {
+          "id": "D",
+          "text": "Frequency"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The pattern repeats after one wavelength.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "What does frequency times wavelength give?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wave speed"
+        },
+        {
+          "id": "B",
+          "text": "Wavelength"
+        },
+        {
+          "id": "C",
+          "text": "Frequency"
+        },
+        {
+          "id": "D",
+          "text": "Time period"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Metres per cycle times cycles per second gives metres per second.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "An oscillation takes 0.05 s. Find frequency in Hz.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The reciprocal of 0.05 is 20.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "22",
+      "question": "Find the period in seconds for a 10 Hz vibration.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20000"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "0.1"
+        },
+        {
+          "id": "D",
+          "text": "1000"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Divide one second by ten cycles.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "What environment prevents ordinary sound transmission?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reverberation"
+        },
+        {
+          "id": "B",
+          "text": "Compression"
+        },
+        {
+          "id": "C",
+          "text": "Vacuum"
+        },
+        {
+          "id": "D",
+          "text": "Echo"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "No material particles can vibrate.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "A wave at 200 m/s has wavelength 2 m. Find frequency in Hz.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1000"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "0.1"
+        },
+        {
+          "id": "D",
+          "text": "100"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Divide speed by wavelength.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "25",
+      "question": "Convert 1 kHz to Hz.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.1"
+        },
+        {
+          "id": "B",
+          "text": "1000"
+        },
+        {
+          "id": "C",
+          "text": "20000"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Kilo means one thousand.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "Where is pressure highest in a longitudinal sound wave?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Echo"
+        },
+        {
+          "id": "B",
+          "text": "Rarefaction"
+        },
+        {
+          "id": "C",
+          "text": "Reverberation"
+        },
+        {
+          "id": "D",
+          "text": "Compression"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Particles crowd together locally.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "How many cycles does a 5 Hz source complete in 2 seconds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1000"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "0.1"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Multiply frequency by time.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "28",
+      "question": "A wave travels at 300 m/s with frequency 30 Hz. Find wavelength in m.",
+      "options": [
+        {
+          "id": "A",
+          "text": "50"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Divide 300 by 30.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "29",
+      "question": "A source makes 100 vibrations in 20 s. Find frequency in Hz.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Divide count by duration.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "30",
+      "question": "Why does speech linger in a hall?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vacuum"
+        },
+        {
+          "id": "B",
+          "text": "Rarefaction"
+        },
+        {
+          "id": "C",
+          "text": "Compression"
+        },
+        {
+          "id": "D",
+          "text": "Reverberation"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Multiple reflections overlap in time.",
+      "difficulty": "Easy"
     }
   ]
 }

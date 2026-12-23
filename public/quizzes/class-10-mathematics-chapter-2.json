@@ -249,6 +249,506 @@
       "correctAnswerId": "A",
       "explanation": "The new sum is 4 + 2 = 6. The new product is αβ + α + β + 1 = 7.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "Find the sum of reciprocals of zeroes of x² − 7x + 3.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7/3"
+        },
+        {
+          "id": "B",
+          "text": "8/3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Divide the sum by the nonzero product. The result is 7/3."
+    },
+    {
+      "id": "12",
+      "question": "A monic quadratic has zeroes 3 and −7. Find its linear coefficient.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Negate the sum of zeroes. The result is 4."
+    },
+    {
+      "id": "13",
+      "question": "Two zeroes sum to 10. One is 3. Find the other.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Subtract the known zero from the sum. The result is 7."
+    },
+    {
+      "id": "14",
+      "question": "One zero of x² − 10x + 21 is 7. Find the other.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Divide the product of zeroes by the known nonzero root. The result is 3."
+    },
+    {
+      "id": "15",
+      "question": "Find the product of zeroes of 2x² − 14x + 6.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Divide constant by leading coefficient. The result is 3."
+    },
+    {
+      "id": "16",
+      "question": "Count distinct points shared by y = (x − 3)² and the x-axis.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "A repeated root gives one contact. The result is 1."
+    },
+    {
+      "id": "17",
+      "question": "Find p(1) if p(x) = 4x² − 3x + 7.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "At one the polynomial equals the sum of its coefficients. The result is 8."
+    },
+    {
+      "id": "18",
+      "question": "If 3 is a zero of x² − t, find t.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "The polynomial must vanish at the stated input. The result is 9."
+    },
+    {
+      "id": "19",
+      "question": "For x² − 7x + 3 with zeroes u and v, find u² + v².",
+      "options": [
+        {
+          "id": "A",
+          "text": "21"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "43"
+        },
+        {
+          "id": "D",
+          "text": "86"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Square the sum and subtract twice the product. The result is 43."
+    },
+    {
+      "id": "20",
+      "question": "Find the sum of the zeroes of x² − 7x + 3.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Negate the linear coefficient of this monic quadratic. The result is 7."
+    },
+    {
+      "id": "21",
+      "question": "A monic quadratic has zeroes 5 and −11. Find its linear coefficient.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Negate the sum of zeroes. The result is 6."
+    },
+    {
+      "id": "22",
+      "question": "Two zeroes sum to 16. One is 5. Find the other.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Subtract the known zero from the sum. The result is 11."
+    },
+    {
+      "id": "23",
+      "question": "Find the product of zeroes of 2x² − 22x + 10.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Divide constant by leading coefficient. The result is 5."
+    },
+    {
+      "id": "24",
+      "question": "Count distinct points shared by y = (x − 5)² and the x-axis.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "On the axis y = 0, so x − 5 must be zero. Only (5, 0) is shared."
+    },
+    {
+      "id": "25",
+      "question": "One zero of x² − 16x + 55 is 11. Find the other.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Divide the product of zeroes by the known nonzero root. The result is 5."
+    },
+    {
+      "id": "26",
+      "question": "For x² − 11x + 5 with zeroes u and v, find u² + v².",
+      "options": [
+        {
+          "id": "A",
+          "text": "111"
+        },
+        {
+          "id": "B",
+          "text": "222"
+        },
+        {
+          "id": "C",
+          "text": "110"
+        },
+        {
+          "id": "D",
+          "text": "109"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Square the sum and subtract twice the product. The result is 111."
+    },
+    {
+      "id": "27",
+      "question": "Find the sum of the zeroes of x² − 11x + 5.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Negate the linear coefficient of this monic quadratic. The result is 11."
+    },
+    {
+      "id": "28",
+      "question": "If 5 is a zero of x² − t, find t.",
+      "options": [
+        {
+          "id": "A",
+          "text": "28"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "The polynomial must vanish at the stated input. The result is 25."
+    },
+    {
+      "id": "29",
+      "question": "Find p(1) if p(x) = 6x² − 5x + 11.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "At one the polynomial equals the sum of its coefficients. The result is 12."
+    },
+    {
+      "id": "30",
+      "question": "Find the sum of reciprocals of zeroes of x² − 11x + 5.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11/5"
+        },
+        {
+          "id": "B",
+          "text": "12/5"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "13/5"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Divide the sum by the nonzero product. The result is 11/5."
     }
   ]
 }

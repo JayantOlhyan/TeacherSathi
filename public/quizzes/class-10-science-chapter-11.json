@@ -249,6 +249,506 @@
       "correctAnswerId": "C",
       "explanation": "At equal voltage and time, heat varies as 1/R. The ratio is 8/2 = 4.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "How many coulombs pass in 8 s at 0.5 A?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Multiply current by duration.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "12",
+      "question": "What variable resistor regulates experimental current?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Resistivity"
+        },
+        {
+          "id": "B",
+          "text": "Voltmeter"
+        },
+        {
+          "id": "C",
+          "text": "Ammeter"
+        },
+        {
+          "id": "D",
+          "text": "Rheostat"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Changing effective wire length adjusts resistance.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "Find work in joules moving 2 C through 3 V.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Each coulomb transfers 3 J.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "Current of 1 A flows through 10 Ω for 10 s. Find heat in joules.",
+      "options": [
+        {
+          "id": "A",
+          "text": "80"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "100"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Multiply current squared by resistance and time.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "15",
+      "question": "Which commercial unit represents 3.6 million joules?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ammeter"
+        },
+        {
+          "id": "B",
+          "text": "Kilowatt-hour"
+        },
+        {
+          "id": "C",
+          "text": "Voltmeter"
+        },
+        {
+          "id": "D",
+          "text": "Resistivity"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Multiply 1000 watts by 3600 seconds.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "16",
+      "question": "Which property has SI unit ohm metre?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rheostat"
+        },
+        {
+          "id": "B",
+          "text": "Resistivity"
+        },
+        {
+          "id": "C",
+          "text": "Ammeter"
+        },
+        {
+          "id": "D",
+          "text": "Voltmeter"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Multiply resistance by area and divide by length.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "Combine 5 Ω and 7 Ω in series.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 Ω"
+        },
+        {
+          "id": "B",
+          "text": "3 Ω"
+        },
+        {
+          "id": "C",
+          "text": "12 Ω"
+        },
+        {
+          "id": "D",
+          "text": "2 Ω"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Add both resistances.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "Double the area of a 12 Ω conductor at fixed length, material and temperature. Find resistance.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 Ω"
+        },
+        {
+          "id": "B",
+          "text": "12 Ω"
+        },
+        {
+          "id": "C",
+          "text": "4 Ω"
+        },
+        {
+          "id": "D",
+          "text": "6 Ω"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Resistance varies inversely with area.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "19",
+      "question": "Combine 3 Ω and 6 Ω in parallel.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 Ω"
+        },
+        {
+          "id": "B",
+          "text": "4 Ω"
+        },
+        {
+          "id": "C",
+          "text": "6 Ω"
+        },
+        {
+          "id": "D",
+          "text": "12 Ω"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Conductances sum to half a siemens.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "20",
+      "question": "A 10 W lamp runs for 4 s. Find energy in joules.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "80"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Multiply power by time.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "21",
+      "question": "Find volts needed for 0.5 A through 6 Ω.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Multiply 0.5 by 6.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "22",
+      "question": "A 2 Ω wire is extended in series by an identical wire. Find resistance.",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 Ω"
+        },
+        {
+          "id": "B",
+          "text": "2 Ω"
+        },
+        {
+          "id": "C",
+          "text": "4 Ω"
+        },
+        {
+          "id": "D",
+          "text": "3 Ω"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Series resistances add.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "Which instrument compares potentials across a resistor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ammeter"
+        },
+        {
+          "id": "B",
+          "text": "Resistivity"
+        },
+        {
+          "id": "C",
+          "text": "Voltmeter"
+        },
+        {
+          "id": "D",
+          "text": "Rheostat"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "It connects in parallel.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "A 12 V battery drives 6 A. Find resistance in ohms.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Divide voltage by current.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "25",
+      "question": "Current of 2 A flows through 5 Ω. Find heating power in watts.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Square 2 then multiply by 5.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "A wire carries 60 C per minute. Find current in amperes.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Divide by 60 seconds.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "27",
+      "question": "A 5 V device draws 2 A. Find power in watts.",
+      "options": [
+        {
+          "id": "A",
+          "text": "100"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "80"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Multiply voltage by current.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "28",
+      "question": "A heater runs at 20 V across 5 Ω. Find power in watts.",
+      "options": [
+        {
+          "id": "A",
+          "text": "40"
+        },
+        {
+          "id": "B",
+          "text": "80"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Divide 20 squared by 5.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "29",
+      "question": "Which meter goes in series to measure charge flow per second?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Resistivity"
+        },
+        {
+          "id": "B",
+          "text": "Ammeter"
+        },
+        {
+          "id": "C",
+          "text": "Kilowatt-hour"
+        },
+        {
+          "id": "D",
+          "text": "Voltmeter"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "It carries the circuit current.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "Combine four equal 12 Ω resistors in parallel.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 Ω"
+        },
+        {
+          "id": "B",
+          "text": "12 Ω"
+        },
+        {
+          "id": "C",
+          "text": "3 Ω"
+        },
+        {
+          "id": "D",
+          "text": "6 Ω"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Divide one resistance by four.",
+      "difficulty": "Medium"
     }
   ]
 }

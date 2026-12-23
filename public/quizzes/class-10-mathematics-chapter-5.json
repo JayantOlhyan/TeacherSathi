@@ -249,6 +249,506 @@
       "correctAnswerId": "A",
       "explanation": "Terms equally far from the middle have the same pair sum. There are ten pairs of 48 and one middle term of 24, giving 504.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "The sum of 7 consecutive AP terms is 28. Find their middle term.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Opposite pairs average to the middle term. Divide the sum by the odd count. The result is 4."
+    },
+    {
+      "id": "12",
+      "question": "Which term number of the AP 3, 6, 9, … equals 24?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Divide the increase by three and add one. The result is 8."
+    },
+    {
+      "id": "13",
+      "question": "An AP has first term 3 and seventh term 27. Find the fourth term.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Average the two equally distant terms. The result is 15."
+    },
+    {
+      "id": "14",
+      "question": "An AP has nth term 3n + 7. Find the common difference.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Increasing n by one adds the coefficient of n. The result is 3."
+    },
+    {
+      "id": "15",
+      "question": "An AP starts at 3 with difference 4. Find term 15.",
+      "options": [
+        {
+          "id": "A",
+          "text": "29"
+        },
+        {
+          "id": "B",
+          "text": "59"
+        },
+        {
+          "id": "C",
+          "text": "61"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "There are fourteen steps from term one. The result is 59."
+    },
+    {
+      "id": "16",
+      "question": "An AP starts at 15 and decreases by two. Count positive terms.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Count descending odd numbers through one. The result is 8."
+    },
+    {
+      "id": "17",
+      "question": "Term 4 of an AP is 7 and term 9 is 22. Find the common difference.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Divide the change by five gaps. The result is 3."
+    },
+    {
+      "id": "18",
+      "question": "Sum the first 4 terms of the AP 3, 5, 7, …",
+      "options": [
+        {
+          "id": "A",
+          "text": "25"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "27"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Average first and last values 3 and 9 then multiply by 4. The result is 24."
+    },
+    {
+      "id": "19",
+      "question": "An AP has partial sums S(n) = n² + 3n. Find term 7.",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Subtract S(n − 1) from S(n) to obtain 2n − 1 plus the linear coefficient. The result is 16."
+    },
+    {
+      "id": "20",
+      "question": "Seats start at 7 in row one and increase by two per row. Find the total in 10 rows.",
+      "options": [
+        {
+          "id": "A",
+          "text": "163"
+        },
+        {
+          "id": "B",
+          "text": "161"
+        },
+        {
+          "id": "C",
+          "text": "158"
+        },
+        {
+          "id": "D",
+          "text": "160"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The last row has eighteen more seats than the first. Multiply their average by ten. The result is 160."
+    },
+    {
+      "id": "21",
+      "question": "An AP starts at 23 and decreases by two. Count positive terms.",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Count descending odd numbers through one. The result is 12."
+    },
+    {
+      "id": "22",
+      "question": "Which term number of the AP 5, 8, 11, … equals 38?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "24"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Divide the increase by three and add one. The result is 12."
+    },
+    {
+      "id": "23",
+      "question": "Sum the first 6 terms of the AP 5, 7, 9, …",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "58"
+        },
+        {
+          "id": "C",
+          "text": "120"
+        },
+        {
+          "id": "D",
+          "text": "61"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Average first and last values 5 and 15 then multiply by 6. The result is 60."
+    },
+    {
+      "id": "24",
+      "question": "An AP has partial sums S(n) = n² + 5n. Find term 11.",
+      "options": [
+        {
+          "id": "A",
+          "text": "25"
+        },
+        {
+          "id": "B",
+          "text": "24"
+        },
+        {
+          "id": "C",
+          "text": "26"
+        },
+        {
+          "id": "D",
+          "text": "29"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Subtract S(n − 1) from S(n) to obtain 2n − 1 plus the linear coefficient. The result is 26."
+    },
+    {
+      "id": "25",
+      "question": "An AP starts at 5 with difference 6. Find term 15.",
+      "options": [
+        {
+          "id": "A",
+          "text": "91"
+        },
+        {
+          "id": "B",
+          "text": "86"
+        },
+        {
+          "id": "C",
+          "text": "92"
+        },
+        {
+          "id": "D",
+          "text": "89"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "There are fourteen steps from term one. The result is 89."
+    },
+    {
+      "id": "26",
+      "question": "Term 4 of an AP is 11 and term 9 is 36. Find the common difference.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Divide the change by five gaps. The result is 5."
+    },
+    {
+      "id": "27",
+      "question": "Seats start at 11 in row one and increase by two per row. Find the total in 10 rows.",
+      "options": [
+        {
+          "id": "A",
+          "text": "200"
+        },
+        {
+          "id": "B",
+          "text": "199"
+        },
+        {
+          "id": "C",
+          "text": "197"
+        },
+        {
+          "id": "D",
+          "text": "201"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The last row has eighteen more seats than the first. Multiply their average by ten. The result is 200."
+    },
+    {
+      "id": "28",
+      "question": "An AP has first term 5 and seventh term 41. Find the fourth term.",
+      "options": [
+        {
+          "id": "A",
+          "text": "22"
+        },
+        {
+          "id": "B",
+          "text": "26"
+        },
+        {
+          "id": "C",
+          "text": "23"
+        },
+        {
+          "id": "D",
+          "text": "46"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Average the two equally distant terms. The result is 23."
+    },
+    {
+      "id": "29",
+      "question": "An AP has nth term 5n + 11. Find the common difference.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Increasing n by one adds the coefficient of n. The result is 5."
+    },
+    {
+      "id": "30",
+      "question": "The sum of 11 consecutive AP terms is 66. Find their middle term.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Opposite pairs average to the middle term. Divide the sum by the odd count. The result is 6."
     }
   ]
 }

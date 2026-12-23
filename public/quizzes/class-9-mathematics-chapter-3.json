@@ -249,6 +249,506 @@
       "correctAnswerId": "A",
       "difficulty": "Hard",
       "explanation": "Rational numbers are closed under subtraction. The proposed rational difference would contradict the irrationality of √2."
+    },
+    {
+      "id": "11",
+      "question": "Find √18 × √2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Combine radicals to obtain √36. The result is 6."
+    },
+    {
+      "id": "12",
+      "question": "Find the number halfway between 3/10 and 7/10.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "1/3"
+        },
+        {
+          "id": "C",
+          "text": "1/2"
+        },
+        {
+          "id": "D",
+          "text": "2/5"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Add and divide by two. The result is 1/2."
+    },
+    {
+      "id": "13",
+      "question": "How many decimal places are needed to write 1/16 exactly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Multiply top and bottom by 5 raised to 4. The numerator ends in 5. The result is 4."
+    },
+    {
+      "id": "14",
+      "question": "What is the denominator in lowest terms of 6/21?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Cancel 3. The remaining numerator two is coprime to the odd denominator. The result is 7."
+    },
+    {
+      "id": "15",
+      "question": "Which integer lies immediately below √51?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "The radicand falls between 49 and 64. The result is 7."
+    },
+    {
+      "id": "16",
+      "question": "Express 0.3 as a fraction.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/10"
+        },
+        {
+          "id": "B",
+          "text": "2/5"
+        },
+        {
+          "id": "C",
+          "text": "1/5"
+        },
+        {
+          "id": "D",
+          "text": "7/10"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "The tenths digit gives the numerator over ten. The result is 3/10."
+    },
+    {
+      "id": "17",
+      "question": "How many irrational numbers occur in √49, √50, π, 3/7?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Only π and the root of the nonsquare integer are irrational. The result is 2."
+    },
+    {
+      "id": "18",
+      "question": "Find (√11 + 2)(√11 − 2).",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Use the difference of squares. The result is 7."
+    },
+    {
+      "id": "19",
+      "question": "Express 0.333… with one repeating digit as a fraction.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/3"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "1/3"
+        },
+        {
+          "id": "D",
+          "text": "2/5"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Subtract the number from ten times itself to remove the tail. The result is 1/3."
+    },
+    {
+      "id": "20",
+      "question": "For x = √7 + 3, find (x − 3)².",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Remove the rational part before squaring. The result is 7."
+    },
+    {
+      "id": "21",
+      "question": "Find (√15 + 2)(√15 − 2).",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Use the difference of squares. The result is 11."
+    },
+    {
+      "id": "22",
+      "question": "What is the denominator in lowest terms of 10/55?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Cancel 5. The remaining numerator two is coprime to the odd denominator. The result is 11."
+    },
+    {
+      "id": "23",
+      "question": "Which integer lies immediately below √123?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "The radicand falls between 121 and 144. The result is 11."
+    },
+    {
+      "id": "24",
+      "question": "How many irrational numbers occur in √121, √122, π, 5/7?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "√121 equals 11 and 5/7 is rational. Since 121 < 122 < 144, √122 is irrational, as is π."
+    },
+    {
+      "id": "25",
+      "question": "Express 0.555… with one repeating digit as a fraction.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/3"
+        },
+        {
+          "id": "B",
+          "text": "4/9"
+        },
+        {
+          "id": "C",
+          "text": "7/9"
+        },
+        {
+          "id": "D",
+          "text": "5/9"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Subtract the number from ten times itself to remove the tail. The result is 5/9."
+    },
+    {
+      "id": "26",
+      "question": "Find the number halfway between 5/10 and 11/10.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "3/5"
+        },
+        {
+          "id": "C",
+          "text": "4/5"
+        },
+        {
+          "id": "D",
+          "text": "1/5"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Add and divide by two. The result is 4/5."
+    },
+    {
+      "id": "27",
+      "question": "For x = √11 + 5, find (x − 5)².",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Remove the rational part before squaring. The result is 11."
+    },
+    {
+      "id": "28",
+      "question": "Express 0.5 as a fraction.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "1/3"
+        },
+        {
+          "id": "C",
+          "text": "1/2"
+        },
+        {
+          "id": "D",
+          "text": "2/5"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "The tenths digit gives the numerator over ten. The result is 1/2."
+    },
+    {
+      "id": "29",
+      "question": "How many decimal places are needed to write 1/64 exactly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Multiply top and bottom by 5 raised to 6. The numerator ends in 5. The result is 6."
+    },
+    {
+      "id": "30",
+      "question": "Find √50 × √2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Combine radicals to obtain √100. The result is 10."
     }
   ]
 }

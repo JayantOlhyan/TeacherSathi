@@ -249,6 +249,506 @@
       "correctAnswerId": "B",
       "explanation": "Each full cycle includes two reversals. In half a second there are 25 cycles and 50 reversals.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "What predicts force direction from current and external magnetic field?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solenoid"
+        },
+        {
+          "id": "B",
+          "text": "Fleming’s left-hand rule"
+        },
+        {
+          "id": "C",
+          "text": "Compass"
+        },
+        {
+          "id": "D",
+          "text": "Electromagnet"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Thumb indicates force when fingers indicate field and current.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "How many cycles occur in one second at 50 Hz?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "0.02"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "50"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Hertz counts cycles per second.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "13",
+      "question": "How is field direction found around a straight current-carrying wire?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solenoid"
+        },
+        {
+          "id": "B",
+          "text": "Compass"
+        },
+        {
+          "id": "C",
+          "text": "Electromagnet"
+        },
+        {
+          "id": "D",
+          "text": "Right-hand thumb rule"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Point the thumb with current and curl fingers along field.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "A 1100 W resistive heater uses 220 V. Find current in amperes.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.02"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Divide power by voltage.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "15",
+      "question": "What cylindrical coil has a nearly uniform internal field when long?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solenoid"
+        },
+        {
+          "id": "B",
+          "text": "Electromagnet"
+        },
+        {
+          "id": "C",
+          "text": "Right-hand thumb rule"
+        },
+        {
+          "id": "D",
+          "text": "Compass"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Fields of successive turns reinforce.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "What small instrument traces local magnetic direction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solenoid"
+        },
+        {
+          "id": "B",
+          "text": "Compass"
+        },
+        {
+          "id": "C",
+          "text": "Electromagnet"
+        },
+        {
+          "id": "D",
+          "text": "Fleming’s left-hand rule"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A magnetised needle aligns with the field.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "Which resettable switch trips automatically on overload?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Live wire"
+        },
+        {
+          "id": "B",
+          "text": "Circuit breaker"
+        },
+        {
+          "id": "C",
+          "text": "Neutral wire"
+        },
+        {
+          "id": "D",
+          "text": "Earth wire"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Its mechanism opens without replacing a melted link.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "How does field strength change farther from a long straight current-carrying wire?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Remains unchanged"
+        },
+        {
+          "id": "B",
+          "text": "Reverses at unchanged magnitude"
+        },
+        {
+          "id": "C",
+          "text": "Increases"
+        },
+        {
+          "id": "D",
+          "text": "Decreases"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Field weakens with distance.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "What temporary magnet uses a current-carrying coil around soft iron?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solenoid"
+        },
+        {
+          "id": "B",
+          "text": "Fleming’s left-hand rule"
+        },
+        {
+          "id": "C",
+          "text": "Electromagnet"
+        },
+        {
+          "id": "D",
+          "text": "Compass"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Current magnetises the core.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "Find period in seconds of a 50 Hz supply.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.02"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "50"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A cycle lasts one fiftieth of a second.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "21",
+      "question": "Which device interrupts excess current by melting?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Live wire"
+        },
+        {
+          "id": "B",
+          "text": "Neutral wire"
+        },
+        {
+          "id": "C",
+          "text": "Earth wire"
+        },
+        {
+          "id": "D",
+          "text": "Fuse"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Heating breaks a thin link.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "22",
+      "question": "At fixed distance how does field strength change if straight wire current doubles?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increases"
+        },
+        {
+          "id": "B",
+          "text": "Remains unchanged"
+        },
+        {
+          "id": "C",
+          "text": "Reverses at unchanged magnitude"
+        },
+        {
+          "id": "D",
+          "text": "Falls to zero"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "More current strengthens the field.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "What provides a protective path from metal casing?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Earth wire"
+        },
+        {
+          "id": "B",
+          "text": "Live wire"
+        },
+        {
+          "id": "C",
+          "text": "Neutral wire"
+        },
+        {
+          "id": "D",
+          "text": "Fuse"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Earthing carries fault current.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "Parallel heaters draw 4 A and 6 A. Find total current in amperes.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.02"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Branch currents add.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "25",
+      "question": "Which conductor normally has high alternating potential relative to earth?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Live wire"
+        },
+        {
+          "id": "B",
+          "text": "Neutral wire"
+        },
+        {
+          "id": "C",
+          "text": "Earth wire"
+        },
+        {
+          "id": "D",
+          "text": "Circuit breaker"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The live conductor supplies changing potential.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "What returns normal operating current near earth potential?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Live wire"
+        },
+        {
+          "id": "B",
+          "text": "Fuse"
+        },
+        {
+          "id": "C",
+          "text": "Neutral wire"
+        },
+        {
+          "id": "D",
+          "text": "Circuit breaker"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Neutral completes the circuit.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "What happens to a solenoid field when current reverses at equal magnitude?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increases"
+        },
+        {
+          "id": "B",
+          "text": "Reverses at unchanged magnitude"
+        },
+        {
+          "id": "C",
+          "text": "Falls to zero"
+        },
+        {
+          "id": "D",
+          "text": "Decreases"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Magnetic poles interchange.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "A 440 W resistive appliance uses 220 V. Find current in amperes.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "0.02"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Divide 440 by 220.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "29",
+      "question": "How does magnetic force change as wire rotates from perpendicular to parallel to field?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reverses at unchanged magnitude"
+        },
+        {
+          "id": "B",
+          "text": "Decreases"
+        },
+        {
+          "id": "C",
+          "text": "Falls to zero"
+        },
+        {
+          "id": "D",
+          "text": "Remains unchanged"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Only perpendicular current contributes.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "What happens to force when current and field both reverse at unchanged magnitudes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increases"
+        },
+        {
+          "id": "B",
+          "text": "Decreases"
+        },
+        {
+          "id": "C",
+          "text": "Reverses at unchanged magnitude"
+        },
+        {
+          "id": "D",
+          "text": "Remains unchanged"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Two direction reversals cancel.",
+      "difficulty": "Easy"
     }
   ]
 }

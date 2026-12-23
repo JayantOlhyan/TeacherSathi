@@ -249,6 +249,506 @@
       "correctAnswerId": "D",
       "explanation": "The wire measures 48 cm, so the square has side 12 cm. The areas differ by 144 − 135 = 9 cm².",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "How many unit tiles cover a 7 by 5 rectangle after removing a 2 by 2 corner?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "31"
+        },
+        {
+          "id": "C",
+          "text": "32"
+        },
+        {
+          "id": "D",
+          "text": "62"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Subtract the missing square area. The result is 31."
+    },
+    {
+      "id": "12",
+      "question": "A path 3 m by 7 m costs ₹5 per square metre to pave. Find cost in rupees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "102"
+        },
+        {
+          "id": "B",
+          "text": "103"
+        },
+        {
+          "id": "C",
+          "text": "107"
+        },
+        {
+          "id": "D",
+          "text": "105"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Multiply area by the unit cost. The result is 105."
+    },
+    {
+      "id": "13",
+      "question": "A rectangle of area 21 cm² has width 3 cm. Find length in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Divide area by width. The result is 7."
+    },
+    {
+      "id": "14",
+      "question": "Find the perimeter in metres of a 7 m by 4 m garden.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "23"
+        },
+        {
+          "id": "C",
+          "text": "22"
+        },
+        {
+          "id": "D",
+          "text": "44"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Count each side length twice. The result is 22."
+    },
+    {
+      "id": "15",
+      "question": "Find the width in metres given length 7 m and rectangle perimeter 20 m.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Remove length from half the perimeter. The result is 3."
+    },
+    {
+      "id": "16",
+      "question": "A square of side 3 cm doubles its side. Find its new area in cm².",
+      "options": [
+        {
+          "id": "A",
+          "text": "38"
+        },
+        {
+          "id": "B",
+          "text": "35"
+        },
+        {
+          "id": "C",
+          "text": "34"
+        },
+        {
+          "id": "D",
+          "text": "36"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Square the doubled side. The result is 36."
+    },
+    {
+      "id": "17",
+      "question": "How many cm of string go around a square of side 5 cm twice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "38"
+        },
+        {
+          "id": "B",
+          "text": "39"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "37"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Two turns cover eight sides. The result is 40."
+    },
+    {
+      "id": "18",
+      "question": "Two squares of side 5 cm share exactly one side without overlap. Find the outer perimeter in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "32"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "29"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Six edges remain after excluding both copies of the shared side. The result is 30."
+    },
+    {
+      "id": "19",
+      "question": "How many metres fence a 7 m by 4 m garden excluding a 2 m gate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "23"
+        },
+        {
+          "id": "B",
+          "text": "22"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Subtract the gate width from the perimeter. The result is 20."
+    },
+    {
+      "id": "20",
+      "question": "A square encloses 49 square units. Find its side.",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "The side multiplied by itself gives 49. The result is 7."
+    },
+    {
+      "id": "21",
+      "question": "Find the perimeter in metres of a 11 m by 6 m garden.",
+      "options": [
+        {
+          "id": "A",
+          "text": "34"
+        },
+        {
+          "id": "B",
+          "text": "17"
+        },
+        {
+          "id": "C",
+          "text": "37"
+        },
+        {
+          "id": "D",
+          "text": "35"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Count each side length twice. The result is 34."
+    },
+    {
+      "id": "22",
+      "question": "Two squares of side 8 cm share exactly one side without overlap. Find the outer perimeter in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "47"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "46"
+        },
+        {
+          "id": "D",
+          "text": "48"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Six edges remain after excluding both copies of the shared side. The result is 48."
+    },
+    {
+      "id": "23",
+      "question": "A square of side 5 cm doubles its side. Find its new area in cm².",
+      "options": [
+        {
+          "id": "A",
+          "text": "100"
+        },
+        {
+          "id": "B",
+          "text": "99"
+        },
+        {
+          "id": "C",
+          "text": "98"
+        },
+        {
+          "id": "D",
+          "text": "102"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Square the doubled side. The result is 100."
+    },
+    {
+      "id": "24",
+      "question": "How many unit tiles cover a 11 by 8 rectangle after removing a 3 by 3 corner?",
+      "options": [
+        {
+          "id": "A",
+          "text": "81"
+        },
+        {
+          "id": "B",
+          "text": "158"
+        },
+        {
+          "id": "C",
+          "text": "79"
+        },
+        {
+          "id": "D",
+          "text": "39"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Subtract the missing square area. The result is 79."
+    },
+    {
+      "id": "25",
+      "question": "Find the width in metres given length 11 m and rectangle perimeter 32 m.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Remove length from half the perimeter. The result is 5."
+    },
+    {
+      "id": "26",
+      "question": "How many cm of string go around a square of side 8 cm twice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "63"
+        },
+        {
+          "id": "B",
+          "text": "65"
+        },
+        {
+          "id": "C",
+          "text": "66"
+        },
+        {
+          "id": "D",
+          "text": "64"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Two turns cover eight sides. The result is 64."
+    },
+    {
+      "id": "27",
+      "question": "How many metres fence a 11 m by 6 m garden excluding a 3 m gate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "29"
+        },
+        {
+          "id": "B",
+          "text": "31"
+        },
+        {
+          "id": "C",
+          "text": "32"
+        },
+        {
+          "id": "D",
+          "text": "33"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Subtract the gate width from the perimeter. The result is 31."
+    },
+    {
+      "id": "28",
+      "question": "A rectangle of area 55 cm² has width 5 cm. Find length in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Divide area by width. The result is 11."
+    },
+    {
+      "id": "29",
+      "question": "A path 5 m by 11 m costs ₹5 per square metre to pave. Find cost in rupees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "550"
+        },
+        {
+          "id": "B",
+          "text": "273"
+        },
+        {
+          "id": "C",
+          "text": "274"
+        },
+        {
+          "id": "D",
+          "text": "275"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Multiply area by the unit cost. The result is 275."
+    },
+    {
+      "id": "30",
+      "question": "A square encloses 121 square units. Find its side.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "The side multiplied by itself gives 121. The result is 11."
     }
   ]
 }

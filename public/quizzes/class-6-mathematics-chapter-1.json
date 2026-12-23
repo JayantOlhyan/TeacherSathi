@@ -249,6 +249,506 @@
       "correctAnswerId": "C",
       "explanation": "The terms are 2, 5, 10, 17 and 26.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "Find the next term after 3, 7, 11, 15 with a fixed difference.",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "21"
+        },
+        {
+          "id": "C",
+          "text": "19"
+        },
+        {
+          "id": "D",
+          "text": "38"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Add four to the last term. The result is 19."
+    },
+    {
+      "id": "12",
+      "question": "How many dots fill a square of 7 rows with 7 dots each?",
+      "options": [
+        {
+          "id": "A",
+          "text": "48"
+        },
+        {
+          "id": "B",
+          "text": "52"
+        },
+        {
+          "id": "C",
+          "text": "49"
+        },
+        {
+          "id": "D",
+          "text": "98"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Multiply rows by dots per row. The result is 49."
+    },
+    {
+      "id": "13",
+      "question": "How many sticks form all sides in a row of 5 adjoining unit squares including internal boundaries?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "19"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Start at four and add three per new square. The result is 16."
+    },
+    {
+      "id": "14",
+      "question": "Beads repeat red, blue, gold. Count gold beads in the first 23 positions.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Every full triple contributes one. The final two add none. The result is 7."
+    },
+    {
+      "id": "15",
+      "question": "Start at 3 and double three times. Where do you end?",
+      "options": [
+        {
+          "id": "A",
+          "text": "48"
+        },
+        {
+          "id": "B",
+          "text": "27"
+        },
+        {
+          "id": "C",
+          "text": "22"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Three doublings multiply by eight. The result is 24."
+    },
+    {
+      "id": "16",
+      "question": "A pattern sums its previous two terms. What follows 3 and 7?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Add 3 to 7. The result is 10."
+    },
+    {
+      "id": "17",
+      "question": "Find the smallest square exceeding 51.",
+      "options": [
+        {
+          "id": "A",
+          "text": "62"
+        },
+        {
+          "id": "B",
+          "text": "61"
+        },
+        {
+          "id": "C",
+          "text": "67"
+        },
+        {
+          "id": "D",
+          "text": "64"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Square the next integer after 7. The result is 64."
+    },
+    {
+      "id": "18",
+      "question": "Find the sum of the first 5 positive odd numbers.",
+      "options": [
+        {
+          "id": "A",
+          "text": "26"
+        },
+        {
+          "id": "B",
+          "text": "24"
+        },
+        {
+          "id": "C",
+          "text": "28"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Successive odd layers form a square of side 5. The result is 25."
+    },
+    {
+      "id": "19",
+      "question": "A staircase has rows of 1 to 4 bricks. Find its brick count.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Two copies make a 4 by 5 rectangle. The result is 10."
+    },
+    {
+      "id": "20",
+      "question": "How many dots grow a solid 7 by 7 square into a 8 by 8 square?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "17"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Count one extra row and column with a shared corner. The result is 15."
+    },
+    {
+      "id": "21",
+      "question": "Find the next term after 5, 9, 13, 17 with a fixed difference.",
+      "options": [
+        {
+          "id": "A",
+          "text": "19"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Add four to the last term. The result is 21."
+    },
+    {
+      "id": "22",
+      "question": "Beads repeat red, blue, gold. Count gold beads in the first 35 positions.",
+      "options": [
+        {
+          "id": "A",
+          "text": "22"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Every full triple contributes one. The final two add none. The result is 11."
+    },
+    {
+      "id": "23",
+      "question": "A staircase has rows of 1 to 6 bricks. Find its brick count.",
+      "options": [
+        {
+          "id": "A",
+          "text": "42"
+        },
+        {
+          "id": "B",
+          "text": "21"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "19"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Two copies make a 6 by 7 rectangle. The result is 21."
+    },
+    {
+      "id": "24",
+      "question": "Find the sum of the first 8 positive odd numbers.",
+      "options": [
+        {
+          "id": "A",
+          "text": "64"
+        },
+        {
+          "id": "B",
+          "text": "63"
+        },
+        {
+          "id": "C",
+          "text": "61"
+        },
+        {
+          "id": "D",
+          "text": "65"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Successive odd layers form a square of side 8. The result is 64."
+    },
+    {
+      "id": "25",
+      "question": "Find the smallest square exceeding 123.",
+      "options": [
+        {
+          "id": "A",
+          "text": "144"
+        },
+        {
+          "id": "B",
+          "text": "72"
+        },
+        {
+          "id": "C",
+          "text": "288"
+        },
+        {
+          "id": "D",
+          "text": "146"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Square the next integer after 11. The result is 144."
+    },
+    {
+      "id": "26",
+      "question": "Start at 5 and double three times. Where do you end?",
+      "options": [
+        {
+          "id": "A",
+          "text": "40"
+        },
+        {
+          "id": "B",
+          "text": "43"
+        },
+        {
+          "id": "C",
+          "text": "39"
+        },
+        {
+          "id": "D",
+          "text": "37"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Three doublings multiply by eight. The result is 40."
+    },
+    {
+      "id": "27",
+      "question": "How many dots fill a square of 11 rows with 11 dots each?",
+      "options": [
+        {
+          "id": "A",
+          "text": "242"
+        },
+        {
+          "id": "B",
+          "text": "60"
+        },
+        {
+          "id": "C",
+          "text": "121"
+        },
+        {
+          "id": "D",
+          "text": "118"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Multiply rows by dots per row. The result is 121."
+    },
+    {
+      "id": "28",
+      "question": "How many sticks form all sides in a row of 8 adjoining unit squares including internal boundaries?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "22"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Start at four and add three per new square. The result is 25."
+    },
+    {
+      "id": "29",
+      "question": "How many dots grow a solid 11 by 11 square into a 12 by 12 square?",
+      "options": [
+        {
+          "id": "A",
+          "text": "22"
+        },
+        {
+          "id": "B",
+          "text": "23"
+        },
+        {
+          "id": "C",
+          "text": "26"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Count one extra row and column with a shared corner. The result is 23."
+    },
+    {
+      "id": "30",
+      "question": "A pattern sums its previous two terms. What follows 5 and 11?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "19"
+        },
+        {
+          "id": "D",
+          "text": "32"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Add 5 to 11. The result is 16."
     }
   ]
 }

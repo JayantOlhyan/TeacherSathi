@@ -249,6 +249,506 @@
       "correctAnswerId": "D",
       "explanation": "The carboxyl group explains both the reaction with hydrogen carbonate and ester formation.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "Which hydrocarbon contains one carbon with four single bonds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ethyne"
+        },
+        {
+          "id": "B",
+          "text": "Propane"
+        },
+        {
+          "id": "C",
+          "text": "Ethane"
+        },
+        {
+          "id": "D",
+          "text": "Methane"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "One carbon shares pairs with four hydrogens.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "How many single bonds surround carbon in methane?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Carbon completes its octet with four pairs.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "Classify CH₃COCH₃.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alcohol"
+        },
+        {
+          "id": "B",
+          "text": "Ester"
+        },
+        {
+          "id": "C",
+          "text": "Ketone"
+        },
+        {
+          "id": "D",
+          "text": "Carboxylic acid"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Its carbonyl lies between two carbon groups.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "What yields ethyl ethanoate from ethanol and ethanoic acid?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Esterification"
+        },
+        {
+          "id": "B",
+          "text": "Saponification"
+        },
+        {
+          "id": "C",
+          "text": "Oxidation to an acid"
+        },
+        {
+          "id": "D",
+          "text": "Substitution"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The alcohol and acid produce ester and water.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "What converts ethanol to ethanoic acid using permanganate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Substitution"
+        },
+        {
+          "id": "B",
+          "text": "Saponification"
+        },
+        {
+          "id": "C",
+          "text": "Addition"
+        },
+        {
+          "id": "D",
+          "text": "Oxidation to an acid"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The alcohol gains oxygen.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "Find the mass difference in u between successive homologues using C 12 and H 1.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "One CH₂ unit adds 12 + 2.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "17",
+      "question": "Which saturated hydrocarbon contains two carbon atoms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ethyne"
+        },
+        {
+          "id": "B",
+          "text": "Propane"
+        },
+        {
+          "id": "C",
+          "text": "Methane"
+        },
+        {
+          "id": "D",
+          "text": "Ethane"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "One carbon–carbon bond leaves six bonds to hydrogen.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "What converts vegetable oils to more saturated fats using hydrogen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Esterification"
+        },
+        {
+          "id": "B",
+          "text": "Saponification"
+        },
+        {
+          "id": "C",
+          "text": "Addition"
+        },
+        {
+          "id": "D",
+          "text": "Substitution"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Hydrogen joins across unsaturated bonds.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "Classify the fragrant product of ethanol reacting with ethanoic acid.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ester"
+        },
+        {
+          "id": "B",
+          "text": "Carboxylic acid"
+        },
+        {
+          "id": "C",
+          "text": "Aldehyde"
+        },
+        {
+          "id": "D",
+          "text": "Ketone"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A –COO– linkage joins carbon groups.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "Count hydrogens in a saturated open-chain hydrocarbon of three carbons.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Use 2 × 3 + 2.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "How many shared electron pairs form a double bond?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Each bond represents one pair.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "22",
+      "question": "How does chlorine replace hydrogen in methane under sunlight?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Substitution"
+        },
+        {
+          "id": "B",
+          "text": "Saponification"
+        },
+        {
+          "id": "C",
+          "text": "Esterification"
+        },
+        {
+          "id": "D",
+          "text": "Addition"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "One atom replaces another.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "Which alkane has formula C₃H₈?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ethyne"
+        },
+        {
+          "id": "B",
+          "text": "Methane"
+        },
+        {
+          "id": "C",
+          "text": "Propane"
+        },
+        {
+          "id": "D",
+          "text": "Ethane"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Three carbons give the prefix prop-.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "24",
+      "question": "Which hydrocarbon has two hydrogens and a carbon triple bond?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Methane"
+        },
+        {
+          "id": "B",
+          "text": "Ethyne"
+        },
+        {
+          "id": "C",
+          "text": "Propane"
+        },
+        {
+          "id": "D",
+          "text": "Ethane"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Each carbon shares three pairs with the other.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "Classify CH₃CH₂OH.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Carboxylic acid"
+        },
+        {
+          "id": "B",
+          "text": "Alcohol"
+        },
+        {
+          "id": "C",
+          "text": "Ketone"
+        },
+        {
+          "id": "D",
+          "text": "Ester"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "The hydroxyl group attaches to saturated carbon.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "How many hydrogen atoms occur in ethane?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Two carbons give 2 × 2 + 2 hydrogens.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "Which family has terminal –CHO?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aldehyde"
+        },
+        {
+          "id": "B",
+          "text": "Carboxylic acid"
+        },
+        {
+          "id": "C",
+          "text": "Ketone"
+        },
+        {
+          "id": "D",
+          "text": "Ester"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The carbonyl carbon bonds to hydrogen.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "Which two-carbon compound has a double bond and adds one H₂ to form ethane?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ethyne"
+        },
+        {
+          "id": "B",
+          "text": "Methane"
+        },
+        {
+          "id": "C",
+          "text": "Ethene"
+        },
+        {
+          "id": "D",
+          "text": "Propane"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The double bond becomes single.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "29",
+      "question": "Which family has –COOH and reacts with bicarbonate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Carboxylic acid"
+        },
+        {
+          "id": "B",
+          "text": "Alcohol"
+        },
+        {
+          "id": "C",
+          "text": "Ester"
+        },
+        {
+          "id": "D",
+          "text": "Ketone"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The acidic group releases carbon dioxide from bicarbonate.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "Name alkaline hydrolysis of fats to make soap.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Esterification"
+        },
+        {
+          "id": "B",
+          "text": "Addition"
+        },
+        {
+          "id": "C",
+          "text": "Saponification"
+        },
+        {
+          "id": "D",
+          "text": "Oxidation to an acid"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Alkali breaks ester links to yield fatty acid salts.",
+      "difficulty": "Easy"
     }
   ]
 }

@@ -249,6 +249,506 @@
       "correctAnswerId": "B",
       "difficulty": "Hard",
       "explanation": "Keeping products usable longer can delay replacement and extraction."
+    },
+    {
+      "id": "11",
+      "question": "Distribution of scarce inputs among competing purposes. What is the term for this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "economic system"
+        },
+        {
+          "id": "B",
+          "text": "scarcity"
+        },
+        {
+          "id": "C",
+          "text": "production choice"
+        },
+        {
+          "id": "D",
+          "text": "resource allocation"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A village divides available water between homes and farms. More water for one use may leave less for another.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "Walking chosen over football with music third. Which alternative represents opportunity cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Walking"
+        },
+        {
+          "id": "B",
+          "text": "Drawing"
+        },
+        {
+          "id": "C",
+          "text": "Football"
+        },
+        {
+          "id": "D",
+          "text": "Music"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Football — football ranked second.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "13",
+      "question": "Music chosen over reading with walking third. Which alternative represents opportunity cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Walking"
+        },
+        {
+          "id": "B",
+          "text": "Music"
+        },
+        {
+          "id": "C",
+          "text": "Football"
+        },
+        {
+          "id": "D",
+          "text": "Reading"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Reading — reading ranked second.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "Machines versus manual tools. Which decision fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "How to produce"
+        },
+        {
+          "id": "B",
+          "text": "For whom to produce"
+        },
+        {
+          "id": "C",
+          "text": "When to produce"
+        },
+        {
+          "id": "D",
+          "text": "What to produce"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "How to produce — technology determines method.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "15",
+      "question": "A decision about what or how to produce. Which concept has this meaning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "opportunity cost"
+        },
+        {
+          "id": "B",
+          "text": "production choice"
+        },
+        {
+          "id": "C",
+          "text": "economic system"
+        },
+        {
+          "id": "D",
+          "text": "resource allocation"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A workshop considers using machines because skilled labour is scarce. Input availability affects the method chosen.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "A village divides available water between homes and farms. Which observation explains why this matters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A mixed economy combines market and government decisions."
+        },
+        {
+          "id": "B",
+          "text": "The cost is the value the pupil places on the missed football session."
+        },
+        {
+          "id": "C",
+          "text": "More water for one use may leave less for another."
+        },
+        {
+          "id": "D",
+          "text": "Input availability affects the method chosen."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Resource allocation — Distribution of scarce inputs among competing purposes. More water for one use may leave less for another.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "17",
+      "question": "100 versus 150 units. Which decision fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "How to produce"
+        },
+        {
+          "id": "B",
+          "text": "For whom to produce"
+        },
+        {
+          "id": "C",
+          "text": "When to produce"
+        },
+        {
+          "id": "D",
+          "text": "How much to produce"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "How much to produce — volume varies.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "Football chosen over music with reading third. Which alternative represents opportunity cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Football"
+        },
+        {
+          "id": "B",
+          "text": "Music"
+        },
+        {
+          "id": "C",
+          "text": "Reading"
+        },
+        {
+          "id": "D",
+          "text": "Drawing"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Music — music ranked second.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "19",
+      "question": "Music chosen over drawing with football third. Which alternative represents opportunity cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Drawing"
+        },
+        {
+          "id": "B",
+          "text": "Reading"
+        },
+        {
+          "id": "C",
+          "text": "Football"
+        },
+        {
+          "id": "D",
+          "text": "Music"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Drawing — drawing ranked second.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "20",
+      "question": "Selecting housing recipients. Which decision fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "When to produce"
+        },
+        {
+          "id": "B",
+          "text": "How to produce"
+        },
+        {
+          "id": "C",
+          "text": "For whom to produce"
+        },
+        {
+          "id": "D",
+          "text": "What to produce"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "For whom to produce — distribution determines access.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "21",
+      "question": "A pupil chooses music over the next best option of football. What does the case most directly show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A mixed economy combines market and government decisions."
+        },
+        {
+          "id": "B",
+          "text": "Input availability affects the method chosen."
+        },
+        {
+          "id": "C",
+          "text": "The cost is the value the pupil places on the missed football session."
+        },
+        {
+          "id": "D",
+          "text": "Time must be allocated even when no money is involved."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Opportunity cost — The value of the best alternative forgone. The cost is the value the pupil places on the missed football session.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "22",
+      "question": "A class has one hour for several activities. Which conclusion is best supported by this example?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The cost is the value the pupil places on the missed football session."
+        },
+        {
+          "id": "B",
+          "text": "Time must be allocated even when no money is involved."
+        },
+        {
+          "id": "C",
+          "text": "A mixed economy combines market and government decisions."
+        },
+        {
+          "id": "D",
+          "text": "Input availability affects the method chosen."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Scarcity — Resources being limited relative to competing uses. Time must be allocated even when no money is involved.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "23",
+      "question": "A workshop considers using machines because skilled labour is scarce. What can a student infer from this case?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Time must be allocated even when no money is involved."
+        },
+        {
+          "id": "B",
+          "text": "The cost is the value the pupil places on the missed football session."
+        },
+        {
+          "id": "C",
+          "text": "More water for one use may leave less for another."
+        },
+        {
+          "id": "D",
+          "text": "Input availability affects the method chosen."
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Production choice — A decision about what or how to produce. Input availability affects the method chosen.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "24",
+      "question": "Resources being limited relative to competing uses. Which idea is defined here?",
+      "options": [
+        {
+          "id": "A",
+          "text": "scarcity"
+        },
+        {
+          "id": "B",
+          "text": "production choice"
+        },
+        {
+          "id": "C",
+          "text": "opportunity cost"
+        },
+        {
+          "id": "D",
+          "text": "economic system"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "A class has one hour for several activities. Time must be allocated even when no money is involved.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "Arrangements determining how production and distribution decisions are made. Which label fits this description?",
+      "options": [
+        {
+          "id": "A",
+          "text": "resource allocation"
+        },
+        {
+          "id": "B",
+          "text": "opportunity cost"
+        },
+        {
+          "id": "C",
+          "text": "scarcity"
+        },
+        {
+          "id": "D",
+          "text": "economic system"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Private firms and public authorities both supply services. A mixed economy combines market and government decisions.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "Starting now versus after harvest. Which decision fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "When to produce"
+        },
+        {
+          "id": "B",
+          "text": "For whom to produce"
+        },
+        {
+          "id": "C",
+          "text": "What to produce"
+        },
+        {
+          "id": "D",
+          "text": "How much to produce"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "When to produce — timing varies.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "27",
+      "question": "Private firms and public authorities both supply services. Which statement best interprets this evidence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "More water for one use may leave less for another."
+        },
+        {
+          "id": "B",
+          "text": "A mixed economy combines market and government decisions."
+        },
+        {
+          "id": "C",
+          "text": "Input availability affects the method chosen."
+        },
+        {
+          "id": "D",
+          "text": "The cost is the value the pupil places on the missed football session."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Economic system — Arrangements determining how production and distribution decisions are made. A mixed economy combines market and government decisions.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "28",
+      "question": "Rice versus wheat. Which decision fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "When to produce"
+        },
+        {
+          "id": "B",
+          "text": "How much to produce"
+        },
+        {
+          "id": "C",
+          "text": "What to produce"
+        },
+        {
+          "id": "D",
+          "text": "How to produce"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "What to produce — choice determines output type.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "29",
+      "question": "The value of the best alternative forgone. Which entry belongs beside this definition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "resource allocation"
+        },
+        {
+          "id": "B",
+          "text": "scarcity"
+        },
+        {
+          "id": "C",
+          "text": "production choice"
+        },
+        {
+          "id": "D",
+          "text": "opportunity cost"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A pupil chooses music over the next best option of football. The cost is the value the pupil places on the missed football session.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "Reading chosen over walking with music third. Which alternative represents opportunity cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Music"
+        },
+        {
+          "id": "B",
+          "text": "Walking"
+        },
+        {
+          "id": "C",
+          "text": "Drawing"
+        },
+        {
+          "id": "D",
+          "text": "Reading"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Walking — walking ranked second.",
+      "difficulty": "Medium"
     }
   ]
 }

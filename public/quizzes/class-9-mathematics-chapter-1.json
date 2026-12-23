@@ -249,6 +249,506 @@
       "correctAnswerId": "B",
       "difficulty": "Hard",
       "explanation": "Distances give the magnitudes of x and y respectively. Quadrant IV requires positive x and negative y."
+    },
+    {
+      "id": "11",
+      "question": "Find the distance between (1, 2) and (7, 10).",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "The offsets are 6 and 8. Use the scaled 3–4–5 triangle. The result is 10."
+    },
+    {
+      "id": "12",
+      "question": "Find the distance from (−3, 1) to (7, 1).",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Add the horizontal distances to the vertical axis. The result is 10."
+    },
+    {
+      "id": "13",
+      "question": "Where does the horizontal through (3, 7) cut the vertical axis? Give y.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Horizontal movement leaves y unchanged. The result is 7."
+    },
+    {
+      "id": "14",
+      "question": "From (−3, 4) walk 7 units east. Find x.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "East increases the first coordinate. The result is 4."
+    },
+    {
+      "id": "15",
+      "question": "Count distinct points from choosing signs independently in (±3, ±7).",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Multiply two horizontal choices by two vertical choices. The result is 4."
+    },
+    {
+      "id": "16",
+      "question": "Reflect (7, −4) across the x-axis. Find the new ordinate.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Reverse the sign of y. The result is 4."
+    },
+    {
+      "id": "17",
+      "question": "Which quadrant number contains (−7, −3)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Both coordinates are negative. The result is 3."
+    },
+    {
+      "id": "18",
+      "question": "Find the distance from (3, −7) to the x-axis.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Use the absolute ordinate. The result is 7."
+    },
+    {
+      "id": "19",
+      "question": "From (1, −3) go 7 units south. Find y.",
+      "options": [
+        {
+          "id": "A",
+          "text": "-13"
+        },
+        {
+          "id": "B",
+          "text": "-7"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "-10"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Subtract the southward distance from the ordinate. The result is -10."
+    },
+    {
+      "id": "20",
+      "question": "Find the squared distance from (3, 7) to the origin.",
+      "options": [
+        {
+          "id": "A",
+          "text": "59"
+        },
+        {
+          "id": "B",
+          "text": "57"
+        },
+        {
+          "id": "C",
+          "text": "58"
+        },
+        {
+          "id": "D",
+          "text": "56"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Add the squares of both coordinates. The result is 58."
+    },
+    {
+      "id": "21",
+      "question": "Reflect (11, −6) across the x-axis. Find the new ordinate.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Reverse the sign of y. The result is 6."
+    },
+    {
+      "id": "22",
+      "question": "Find the squared distance from (5, 11) to the origin.",
+      "options": [
+        {
+          "id": "A",
+          "text": "292"
+        },
+        {
+          "id": "B",
+          "text": "148"
+        },
+        {
+          "id": "C",
+          "text": "73"
+        },
+        {
+          "id": "D",
+          "text": "146"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Add the squares of both coordinates. The result is 146."
+    },
+    {
+      "id": "23",
+      "question": "From (1, −5) go 11 units south. Find y.",
+      "options": [
+        {
+          "id": "A",
+          "text": "-19"
+        },
+        {
+          "id": "B",
+          "text": "-15"
+        },
+        {
+          "id": "C",
+          "text": "-16"
+        },
+        {
+          "id": "D",
+          "text": "-17"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Subtract the southward distance from the ordinate. The result is -16."
+    },
+    {
+      "id": "24",
+      "question": "Where does the horizontal through (5, 11) cut the vertical axis? Give y.",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Horizontal movement leaves y unchanged. The result is 11."
+    },
+    {
+      "id": "25",
+      "question": "Find the distance from (5, −11) to the x-axis.",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "22"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Use the absolute ordinate. The result is 11."
+    },
+    {
+      "id": "26",
+      "question": "Find the distance between (1, 2) and (10, 14).",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "17"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The offsets are 9 and 12. Use the scaled 3–4–5 triangle. The result is 15."
+    },
+    {
+      "id": "27",
+      "question": "Which quadrant number contains (−11, −5)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Moving 11 units left then 5 down places the point in quadrant III."
+    },
+    {
+      "id": "28",
+      "question": "Find the distance from (−5, 1) to (11, 1).",
+      "options": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "17"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Add the horizontal distances to the vertical axis. The result is 16."
+    },
+    {
+      "id": "29",
+      "question": "From (−5, 6) walk 11 units east. Find x.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "East increases the first coordinate. The result is 6."
+    },
+    {
+      "id": "30",
+      "question": "Count distinct points from choosing signs independently in (±5, ±11).",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Each of the two choices for ±5 pairs with both +11 and −11, giving four points."
     }
   ]
 }

@@ -249,6 +249,506 @@
       "correctAnswerId": "D",
       "explanation": "The new per capita income is 1.10/1.25 = 0.88 times its original level.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "A group of five earns ₹50,000 in total during a month. What does the case most directly show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Limiting extraction can help preserve water for future crops."
+        },
+        {
+          "id": "B",
+          "text": "Different groups may value competing outcomes."
+        },
+        {
+          "id": "C",
+          "text": "Average income is ₹10,000 even if individual earnings differ."
+        },
+        {
+          "id": "D",
+          "text": "Income alone cannot capture every dimension of well-being."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Per capita income — Total income divided by population. Average income is ₹10,000 even if individual earnings differ.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "12",
+      "question": "People per square kilometre. Which measure fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Infant mortality rate"
+        },
+        {
+          "id": "B",
+          "text": "Life expectancy"
+        },
+        {
+          "id": "C",
+          "text": "Net attendance ratio"
+        },
+        {
+          "id": "D",
+          "text": "Population density"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Population density — area is the denominator.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "13",
+      "question": "Deaths before age one per thousand births. Which measure fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Life expectancy"
+        },
+        {
+          "id": "B",
+          "text": "Net attendance ratio"
+        },
+        {
+          "id": "C",
+          "text": "Infant mortality rate"
+        },
+        {
+          "id": "D",
+          "text": "Population density"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Infant mortality rate — the denominator counts live births.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "An approach considering health, education and living standards. Which concept has this meaning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "development goals"
+        },
+        {
+          "id": "B",
+          "text": "human development"
+        },
+        {
+          "id": "C",
+          "text": "per capita income"
+        },
+        {
+          "id": "D",
+          "text": "sustainability"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Two regions have similar incomes but different life expectancy. The regions need not have equal development outcomes.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "A community has access to safe drinking water and a school. Which observation explains why this matters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Income alone cannot capture every dimension of well-being."
+        },
+        {
+          "id": "B",
+          "text": "Average income is ₹10,000 even if individual earnings differ."
+        },
+        {
+          "id": "C",
+          "text": "Different groups may value competing outcomes."
+        },
+        {
+          "id": "D",
+          "text": "Limiting extraction can help preserve water for future crops."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Public facilities — Shared services provided for collective welfare. Income alone cannot capture every dimension of well-being.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "16",
+      "question": "₹12 lakh across 60 people. What is annual income per person?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹18,000"
+        },
+        {
+          "id": "B",
+          "text": "₹15,000"
+        },
+        {
+          "id": "C",
+          "text": "₹10,000"
+        },
+        {
+          "id": "D",
+          "text": "₹20,000"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "₹20,000 — 1200000 ÷ 60 gives 20000.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "17",
+      "question": "₹5 lakh across 50 people. What is annual income per person?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹10,000"
+        },
+        {
+          "id": "B",
+          "text": "₹12,000"
+        },
+        {
+          "id": "C",
+          "text": "₹18,000"
+        },
+        {
+          "id": "D",
+          "text": "₹20,000"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "₹10,000 — 500000 ÷ 50 gives 10000.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "Share aged seven and above reading and writing with understanding. Which measure fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Population density"
+        },
+        {
+          "id": "B",
+          "text": "Literacy rate"
+        },
+        {
+          "id": "C",
+          "text": "Infant mortality rate"
+        },
+        {
+          "id": "D",
+          "text": "Life expectancy"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Literacy rate — it measures literacy.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "19",
+      "question": "Shared services provided for collective welfare. What is the term for this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "human development"
+        },
+        {
+          "id": "B",
+          "text": "sustainability"
+        },
+        {
+          "id": "C",
+          "text": "public facilities"
+        },
+        {
+          "id": "D",
+          "text": "development goals"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A community has access to safe drinking water and a school. Income alone cannot capture every dimension of well-being.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "₹6 lakh across 50 people. What is annual income per person?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹20,000"
+        },
+        {
+          "id": "B",
+          "text": "₹10,000"
+        },
+        {
+          "id": "C",
+          "text": "₹18,000"
+        },
+        {
+          "id": "D",
+          "text": "₹12,000"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "₹12,000 — 600000 ÷ 50 gives 12000.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "21",
+      "question": "₹9 lakh across 50 people. What is annual income per person?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹20,000"
+        },
+        {
+          "id": "B",
+          "text": "₹18,000"
+        },
+        {
+          "id": "C",
+          "text": "₹12,000"
+        },
+        {
+          "id": "D",
+          "text": "₹15,000"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "₹18,000 — 900000 ÷ 50 gives 18000.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "22",
+      "question": "Age group attending school. Which measure fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Net attendance ratio"
+        },
+        {
+          "id": "B",
+          "text": "Infant mortality rate"
+        },
+        {
+          "id": "C",
+          "text": "Life expectancy"
+        },
+        {
+          "id": "D",
+          "text": "Literacy rate"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Net attendance ratio — enrolment can overstate participation.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "Meeting present needs while preserving future possibilities. Which label fits this description?",
+      "options": [
+        {
+          "id": "A",
+          "text": "development goals"
+        },
+        {
+          "id": "B",
+          "text": "public facilities"
+        },
+        {
+          "id": "C",
+          "text": "sustainability"
+        },
+        {
+          "id": "D",
+          "text": "per capita income"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A village faces falling water levels and plans to limit pumping to long-term recharge. Limiting extraction can help preserve water for future crops.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "Residents seek secure work while employers seek lower costs. Which conclusion is best supported by this example?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Average income is ₹10,000 even if individual earnings differ."
+        },
+        {
+          "id": "B",
+          "text": "The regions need not have equal development outcomes."
+        },
+        {
+          "id": "C",
+          "text": "Income alone cannot capture every dimension of well-being."
+        },
+        {
+          "id": "D",
+          "text": "Different groups may value competing outcomes."
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Development goals — Improvements valued by individuals or groups. Different groups may value competing outcomes.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "25",
+      "question": "Two regions have similar incomes but different life expectancy. What can a student infer from this case?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Average income is ₹10,000 even if individual earnings differ."
+        },
+        {
+          "id": "B",
+          "text": "Limiting extraction can help preserve water for future crops."
+        },
+        {
+          "id": "C",
+          "text": "The regions need not have equal development outcomes."
+        },
+        {
+          "id": "D",
+          "text": "Different groups may value competing outcomes."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Human development — An approach considering health, education and living standards. The regions need not have equal development outcomes.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "26",
+      "question": "Improvements valued by individuals or groups. Which idea is defined here?",
+      "options": [
+        {
+          "id": "A",
+          "text": "public facilities"
+        },
+        {
+          "id": "B",
+          "text": "sustainability"
+        },
+        {
+          "id": "C",
+          "text": "per capita income"
+        },
+        {
+          "id": "D",
+          "text": "development goals"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Residents seek secure work while employers seek lower costs. Different groups may value competing outcomes.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "₹9 lakh across 60 people. What is annual income per person?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹15,000"
+        },
+        {
+          "id": "B",
+          "text": "₹10,000"
+        },
+        {
+          "id": "C",
+          "text": "₹18,000"
+        },
+        {
+          "id": "D",
+          "text": "₹12,000"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "₹15,000 — 900000 ÷ 60 gives 15000.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "28",
+      "question": "Expected lifespan at birth. Which measure fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Net attendance ratio"
+        },
+        {
+          "id": "B",
+          "text": "Life expectancy"
+        },
+        {
+          "id": "C",
+          "text": "Population density"
+        },
+        {
+          "id": "D",
+          "text": "Literacy rate"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Life expectancy — mortality shapes estimates.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "29",
+      "question": "A village faces falling water levels and plans to limit pumping to long-term recharge. Which statement best interprets this evidence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Limiting extraction can help preserve water for future crops."
+        },
+        {
+          "id": "B",
+          "text": "Different groups may value competing outcomes."
+        },
+        {
+          "id": "C",
+          "text": "The regions need not have equal development outcomes."
+        },
+        {
+          "id": "D",
+          "text": "Average income is ₹10,000 even if individual earnings differ."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Sustainability — Meeting present needs while preserving future possibilities. Limiting extraction can help preserve water for future crops.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "30",
+      "question": "Total income divided by population. Which entry belongs beside this definition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "sustainability"
+        },
+        {
+          "id": "B",
+          "text": "per capita income"
+        },
+        {
+          "id": "C",
+          "text": "public facilities"
+        },
+        {
+          "id": "D",
+          "text": "development goals"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A group of five earns ₹50,000 in total during a month. Average income is ₹10,000 even if individual earnings differ.",
+      "difficulty": "Easy"
     }
   ]
 }

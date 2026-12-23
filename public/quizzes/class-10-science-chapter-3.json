@@ -249,6 +249,506 @@
       "correctAnswerId": "C",
       "explanation": "Carbon cannot readily remove oxygen from the more stable oxide of aluminium.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "Which ion forms when oxygen gains two electrons?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mg²⁺"
+        },
+        {
+          "id": "B",
+          "text": "O²⁻"
+        },
+        {
+          "id": "C",
+          "text": "Al³⁺"
+        },
+        {
+          "id": "D",
+          "text": "Na⁺"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Each electron adds one negative charge.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "How is brass produced from copper and zinc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Calcination"
+        },
+        {
+          "id": "B",
+          "text": "Electrolytic refining"
+        },
+        {
+          "id": "C",
+          "text": "Alloying"
+        },
+        {
+          "id": "D",
+          "text": "Galvanisation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Mixing metals produces an alloy.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "Which metal is stored under kerosene because it reacts vigorously with water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Silver"
+        },
+        {
+          "id": "B",
+          "text": "Mercury"
+        },
+        {
+          "id": "C",
+          "text": "Aluminium"
+        },
+        {
+          "id": "D",
+          "text": "Sodium"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Oil keeps moisture and air away.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "What metal comes from electrolysis of alumina in molten cryolite?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aluminium"
+        },
+        {
+          "id": "B",
+          "text": "Silver"
+        },
+        {
+          "id": "C",
+          "text": "Mercury"
+        },
+        {
+          "id": "D",
+          "text": "Sodium"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Aluminium is too reactive for carbon reduction.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "What rapidly warms the far end of a heated spoon?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thermal conductivity"
+        },
+        {
+          "id": "B",
+          "text": "Ductility"
+        },
+        {
+          "id": "C",
+          "text": "Malleability"
+        },
+        {
+          "id": "D",
+          "text": "Sonority"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Heat travels along metal.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "What forms when sodium loses one electron?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cl⁻"
+        },
+        {
+          "id": "B",
+          "text": "Na⁺"
+        },
+        {
+          "id": "C",
+          "text": "Al³⁺"
+        },
+        {
+          "id": "D",
+          "text": "Mg²⁺"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Eleven protons remain with ten electrons.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "Which ion forms when configuration 2,8,3 loses its three outer electrons?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mg²⁺"
+        },
+        {
+          "id": "B",
+          "text": "Al³⁺"
+        },
+        {
+          "id": "C",
+          "text": "Cl⁻"
+        },
+        {
+          "id": "D",
+          "text": "Na⁺"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Aluminium loses three electrons.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "Which white metal tarnishes with a black sulphide layer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sodium"
+        },
+        {
+          "id": "B",
+          "text": "Aluminium"
+        },
+        {
+          "id": "C",
+          "text": "Silver"
+        },
+        {
+          "id": "D",
+          "text": "Mercury"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Silver sulphide darkens the surface.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "What protects iron with zinc coating?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Galvanisation"
+        },
+        {
+          "id": "B",
+          "text": "Alloying"
+        },
+        {
+          "id": "C",
+          "text": "Calcination"
+        },
+        {
+          "id": "D",
+          "text": "Electrolytic refining"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Zinc shields iron and oxidises preferentially.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "Which liquid metal comes from cinnabar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sodium"
+        },
+        {
+          "id": "B",
+          "text": "Aluminium"
+        },
+        {
+          "id": "C",
+          "text": "Mercury"
+        },
+        {
+          "id": "D",
+          "text": "Copper"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Cinnabar is mercury sulphide.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "Which reddish metal develops a green basic carbonate coating?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Copper"
+        },
+        {
+          "id": "B",
+          "text": "Sodium"
+        },
+        {
+          "id": "C",
+          "text": "Mercury"
+        },
+        {
+          "id": "D",
+          "text": "Silver"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Copper reacts with moisture, CO₂ and oxygen.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "22",
+      "question": "Which ion has 12 protons and 10 electrons?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cl⁻"
+        },
+        {
+          "id": "B",
+          "text": "Na⁺"
+        },
+        {
+          "id": "C",
+          "text": "Mg²⁺"
+        },
+        {
+          "id": "D",
+          "text": "O²⁻"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Magnesium has two excess positive charges.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "What converts zinc sulphide to oxide in excess air?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alloying"
+        },
+        {
+          "id": "B",
+          "text": "Electrolytic refining"
+        },
+        {
+          "id": "C",
+          "text": "Galvanisation"
+        },
+        {
+          "id": "D",
+          "text": "Roasting"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Oxygen converts sulphide to oxide and sulphur dioxide.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "Why does a metal bell ring when struck?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sonority"
+        },
+        {
+          "id": "B",
+          "text": "Ductility"
+        },
+        {
+          "id": "C",
+          "text": "Electrical conductivity"
+        },
+        {
+          "id": "D",
+          "text": "Malleability"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Metals sustain audible vibrations.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "What lets charge flow through a metal lead?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thermal conductivity"
+        },
+        {
+          "id": "B",
+          "text": "Ductility"
+        },
+        {
+          "id": "C",
+          "text": "Malleability"
+        },
+        {
+          "id": "D",
+          "text": "Electrical conductivity"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Mobile electrons carry current.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "What lets aluminium be beaten into foil?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sonority"
+        },
+        {
+          "id": "B",
+          "text": "Malleability"
+        },
+        {
+          "id": "C",
+          "text": "Thermal conductivity"
+        },
+        {
+          "id": "D",
+          "text": "Electrical conductivity"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "It can spread into thin sheets.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "What transfers copper from impure anode to pure cathode?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alloying"
+        },
+        {
+          "id": "B",
+          "text": "Roasting"
+        },
+        {
+          "id": "C",
+          "text": "Calcination"
+        },
+        {
+          "id": "D",
+          "text": "Electrolytic refining"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Current deposits refined copper.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "Which ion has 17 protons and 18 electrons?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mg²⁺"
+        },
+        {
+          "id": "B",
+          "text": "Na⁺"
+        },
+        {
+          "id": "C",
+          "text": "O²⁻"
+        },
+        {
+          "id": "D",
+          "text": "Cl⁻"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Chlorine gains one electron.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "29",
+      "question": "What allows copper to be drawn into fine strands?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Malleability"
+        },
+        {
+          "id": "B",
+          "text": "Sonority"
+        },
+        {
+          "id": "C",
+          "text": "Ductility"
+        },
+        {
+          "id": "D",
+          "text": "Electrical conductivity"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Ductile metals stretch into wires.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "Which process heats zinc carbonate in limited air to expel CO₂?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Galvanisation"
+        },
+        {
+          "id": "B",
+          "text": "Calcination"
+        },
+        {
+          "id": "C",
+          "text": "Alloying"
+        },
+        {
+          "id": "D",
+          "text": "Electrolytic refining"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Carbonate decomposes to oxide.",
+      "difficulty": "Medium"
     }
   ]
 }

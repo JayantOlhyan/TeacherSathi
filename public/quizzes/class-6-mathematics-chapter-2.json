@@ -249,6 +249,506 @@
       "correctAnswerId": "C",
       "explanation": "The remaining angle is 360° − 85° − 112° = 163°. Subtracting 90° gives 73°.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "How many degrees does a minute hand sweep in 5 minutes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "29"
+        },
+        {
+          "id": "C",
+          "text": "27"
+        },
+        {
+          "id": "D",
+          "text": "33"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Each minute covers 360° divided by 60. The result is 30."
+    },
+    {
+      "id": "12",
+      "question": "How many distinct segments join pairs of 4 different points on one line?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Each point has 3 partners. Halve the total to avoid counting twice. The result is 6."
+    },
+    {
+      "id": "13",
+      "question": "Divide one turn into 4 equal angles. Find one in degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "180"
+        },
+        {
+          "id": "B",
+          "text": "87"
+        },
+        {
+          "id": "C",
+          "text": "90"
+        },
+        {
+          "id": "D",
+          "text": "45"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Divide 360° by 4. The result is 90."
+    },
+    {
+      "id": "14",
+      "question": "A straight angle includes a part measuring 30°. Find the remaining degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "150"
+        },
+        {
+          "id": "B",
+          "text": "75"
+        },
+        {
+          "id": "C",
+          "text": "147"
+        },
+        {
+          "id": "D",
+          "text": "300"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Subtract the part from 180°. The result is 150."
+    },
+    {
+      "id": "15",
+      "question": "At 3 o’clock find the smaller angle between the clock hands in degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "88"
+        },
+        {
+          "id": "B",
+          "text": "90"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "92"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Each of the twelve hour gaps measures 30°. The result is 90."
+    },
+    {
+      "id": "16",
+      "question": "Two rays form a smaller angle of 70°. Find their reflex angle in degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "293"
+        },
+        {
+          "id": "B",
+          "text": "288"
+        },
+        {
+          "id": "C",
+          "text": "289"
+        },
+        {
+          "id": "D",
+          "text": "290"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Subtract the smaller angle from a full turn. The result is 290."
+    },
+    {
+      "id": "17",
+      "question": "How many degrees are swept by 3 quarter turns, counting complete turns?",
+      "options": [
+        {
+          "id": "A",
+          "text": "269"
+        },
+        {
+          "id": "B",
+          "text": "540"
+        },
+        {
+          "id": "C",
+          "text": "267"
+        },
+        {
+          "id": "D",
+          "text": "270"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Each quarter turn contributes 90°. The result is 270."
+    },
+    {
+      "id": "18",
+      "question": "An angle of 35° is part of a right angle. How many degrees remain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "56"
+        },
+        {
+          "id": "B",
+          "text": "27"
+        },
+        {
+          "id": "C",
+          "text": "110"
+        },
+        {
+          "id": "D",
+          "text": "55"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Remove the given part from 90°. The result is 55."
+    },
+    {
+      "id": "19",
+      "question": "A pointer turns 30° then 70° clockwise. How many more degrees make a half turn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "160"
+        },
+        {
+          "id": "B",
+          "text": "79"
+        },
+        {
+          "id": "C",
+          "text": "80"
+        },
+        {
+          "id": "D",
+          "text": "82"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Subtract both turns from 180°. The result is 80."
+    },
+    {
+      "id": "20",
+      "question": "Two arms read 30° and 145° on one protractor scale. Find the opening in degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "117"
+        },
+        {
+          "id": "B",
+          "text": "230"
+        },
+        {
+          "id": "C",
+          "text": "115"
+        },
+        {
+          "id": "D",
+          "text": "112"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Subtract the smaller reading from the larger. The result is 115."
+    },
+    {
+      "id": "21",
+      "question": "How many distinct segments join pairs of 6 different points on one line?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "17"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Each point has 5 partners. Halve the total to avoid counting twice. The result is 15."
+    },
+    {
+      "id": "22",
+      "question": "Two arms read 50° and 145° on one protractor scale. Find the opening in degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "95"
+        },
+        {
+          "id": "B",
+          "text": "93"
+        },
+        {
+          "id": "C",
+          "text": "190"
+        },
+        {
+          "id": "D",
+          "text": "97"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Subtract the smaller reading from the larger. The result is 95."
+    },
+    {
+      "id": "23",
+      "question": "An angle of 55° is part of a right angle. How many degrees remain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "35"
+        },
+        {
+          "id": "B",
+          "text": "38"
+        },
+        {
+          "id": "C",
+          "text": "37"
+        },
+        {
+          "id": "D",
+          "text": "17"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Remove the given part from 90°. The result is 35."
+    },
+    {
+      "id": "24",
+      "question": "A pointer turns 50° then 110° clockwise. How many more degrees make a half turn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Subtract both turns from 180°. The result is 20."
+    },
+    {
+      "id": "25",
+      "question": "Two rays form a smaller angle of 110°. Find their reflex angle in degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "248"
+        },
+        {
+          "id": "B",
+          "text": "251"
+        },
+        {
+          "id": "C",
+          "text": "252"
+        },
+        {
+          "id": "D",
+          "text": "250"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Subtract the smaller angle from a full turn. The result is 250."
+    },
+    {
+      "id": "26",
+      "question": "How many degrees does a minute hand sweep in 8 minutes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "48"
+        },
+        {
+          "id": "B",
+          "text": "46"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Each minute covers 360° divided by 60. The result is 48."
+    },
+    {
+      "id": "27",
+      "question": "How many degrees are swept by 5 quarter turns, counting complete turns?",
+      "options": [
+        {
+          "id": "A",
+          "text": "451"
+        },
+        {
+          "id": "B",
+          "text": "449"
+        },
+        {
+          "id": "C",
+          "text": "450"
+        },
+        {
+          "id": "D",
+          "text": "448"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Each quarter turn contributes 90°. The result is 450."
+    },
+    {
+      "id": "28",
+      "question": "A straight angle includes a part measuring 50°. Find the remaining degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "127"
+        },
+        {
+          "id": "B",
+          "text": "130"
+        },
+        {
+          "id": "C",
+          "text": "128"
+        },
+        {
+          "id": "D",
+          "text": "129"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Subtract the part from 180°. The result is 130."
+    },
+    {
+      "id": "29",
+      "question": "At 5 o’clock find the smaller angle between the clock hands in degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "153"
+        },
+        {
+          "id": "B",
+          "text": "152"
+        },
+        {
+          "id": "C",
+          "text": "300"
+        },
+        {
+          "id": "D",
+          "text": "150"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Each of the twelve hour gaps measures 30°. The result is 150."
+    },
+    {
+      "id": "30",
+      "question": "Divide one turn into 6 equal angles. Find one in degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "59"
+        },
+        {
+          "id": "B",
+          "text": "60"
+        },
+        {
+          "id": "C",
+          "text": "120"
+        },
+        {
+          "id": "D",
+          "text": "61"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Divide 360° by 6. The result is 60."
     }
   ]
 }

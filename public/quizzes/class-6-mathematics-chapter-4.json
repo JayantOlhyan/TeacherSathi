@@ -249,6 +249,506 @@
       "correctAnswerId": "A",
       "explanation": "The corrected counts are 16 red, 10 blue and 14 green. Green is second, two behind red.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "In 3, 2, 3, 1, 4, 3, 7, 2, 7, find the frequency of 3.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Check entries 1, 3 and 6. The result is 3."
+    },
+    {
+      "id": "12",
+      "question": "A bar rises 7 spaces from zero with 4 books per space. Find the count.",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "28"
+        },
+        {
+          "id": "D",
+          "text": "31"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Multiply height by scale. The result is 28."
+    },
+    {
+      "id": "13",
+      "question": "For sales of 28, 21, 6 and 9 units, how much did the largest exceed the smallest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "22"
+        },
+        {
+          "id": "B",
+          "text": "21"
+        },
+        {
+          "id": "C",
+          "text": "44"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Subtract the minimum from the maximum. The result is 22."
+    },
+    {
+      "id": "14",
+      "question": "A chart uses one mark per 4 students. How many marks must be added to change 12 to 28?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Divide the increase by the scale. The result is 4."
+    },
+    {
+      "id": "15",
+      "question": "A tally has 3 full groups of five and 2 extra marks. Find its count.",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "19"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Count each complete group as five. The result is 17."
+    },
+    {
+      "id": "16",
+      "question": "One symbol means 8 trees. What do two and a half symbols show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "19"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Count five half symbols. The result is 20."
+    },
+    {
+      "id": "17",
+      "question": "Of 50 votes, 9 went to chess and 14 to cricket. The rest chose hockey. How many chose hockey?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "26"
+        },
+        {
+          "id": "C",
+          "text": "27"
+        },
+        {
+          "id": "D",
+          "text": "28"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Subtract both known counts. The result is 27."
+    },
+    {
+      "id": "18",
+      "question": "Two rows have 7 and 3 icons each worth 4 tickets. Find total tickets.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "41"
+        },
+        {
+          "id": "C",
+          "text": "80"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Add icons then multiply by the key. The result is 40."
+    },
+    {
+      "id": "19",
+      "question": "Each star stands for 3 pupils. How many pupils do 7 stars show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "21"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Multiply the key by the symbol count. The result is 21."
+    },
+    {
+      "id": "20",
+      "question": "A bar showing 28 runs rises 4 spaces from zero. Find runs per space.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Divide runs by spaces. The result is 7."
+    },
+    {
+      "id": "21",
+      "question": "For sales of 44, 33, 10 and 15 units, how much did the largest exceed the smallest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "34"
+        },
+        {
+          "id": "B",
+          "text": "68"
+        },
+        {
+          "id": "C",
+          "text": "37"
+        },
+        {
+          "id": "D",
+          "text": "31"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Subtract the minimum from the maximum. The result is 34."
+    },
+    {
+      "id": "22",
+      "question": "In 5, 2, 5, 1, 4, 5, 11, 2, 11, find the frequency of 5.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Five occurs twice in the first three entries and once more in position six, a total of three."
+    },
+    {
+      "id": "23",
+      "question": "Each star stands for 5 pupils. How many pupils do 11 stars show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "58"
+        },
+        {
+          "id": "B",
+          "text": "55"
+        },
+        {
+          "id": "C",
+          "text": "52"
+        },
+        {
+          "id": "D",
+          "text": "110"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Multiply the key by the symbol count. The result is 55."
+    },
+    {
+      "id": "24",
+      "question": "A bar rises 11 spaces from zero with 6 books per space. Find the count.",
+      "options": [
+        {
+          "id": "A",
+          "text": "65"
+        },
+        {
+          "id": "B",
+          "text": "67"
+        },
+        {
+          "id": "C",
+          "text": "66"
+        },
+        {
+          "id": "D",
+          "text": "132"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Multiply height by scale. The result is 66."
+    },
+    {
+      "id": "25",
+      "question": "Of 50 votes, 15 went to chess and 22 to cricket. The rest chose hockey. How many chose hockey?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Subtract both known counts. The result is 13."
+    },
+    {
+      "id": "26",
+      "question": "Two rows have 11 and 5 icons each worth 6 tickets. Find total tickets.",
+      "options": [
+        {
+          "id": "A",
+          "text": "93"
+        },
+        {
+          "id": "B",
+          "text": "96"
+        },
+        {
+          "id": "C",
+          "text": "48"
+        },
+        {
+          "id": "D",
+          "text": "192"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Add icons then multiply by the key. The result is 96."
+    },
+    {
+      "id": "27",
+      "question": "One symbol means 12 trees. What do two and a half symbols show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "27"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Count five half symbols. The result is 30."
+    },
+    {
+      "id": "28",
+      "question": "A tally has 5 full groups of five and 3 extra marks. Find its count.",
+      "options": [
+        {
+          "id": "A",
+          "text": "27"
+        },
+        {
+          "id": "B",
+          "text": "28"
+        },
+        {
+          "id": "C",
+          "text": "25"
+        },
+        {
+          "id": "D",
+          "text": "56"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Count each complete group as five. The result is 28."
+    },
+    {
+      "id": "29",
+      "question": "A chart uses one mark per 6 students. How many marks must be added to change 30 to 66?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Divide the increase by the scale. The result is 6."
+    },
+    {
+      "id": "30",
+      "question": "A bar showing 66 runs rises 6 spaces from zero. Find runs per space.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Divide runs by spaces. The result is 11."
     }
   ]
 }

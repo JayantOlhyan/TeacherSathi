@@ -249,6 +249,506 @@
       "correctAnswerId": "B",
       "explanation": "Since 1/x = √3 − √2, the choices simplify to 5 + 2√6, 10, 2√3 and 4√6 respectively.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "What is the exponent of 2 in the prime factorisation of 240?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "After removing odd factor 15 the power of two is 16. The result is 4."
+    },
+    {
+      "id": "12",
+      "question": "Find the smallest positive integer multiplying 147 to make a square.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "The number equals 3 times a square. The prime 3 needs one more copy. The result is 3."
+    },
+    {
+      "id": "13",
+      "question": "Find the HCF of 2^3 × 3² and 2² × 3^4.",
+      "options": [
+        {
+          "id": "A",
+          "text": "33"
+        },
+        {
+          "id": "B",
+          "text": "38"
+        },
+        {
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "id": "D",
+          "text": "37"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Take smaller exponents to obtain 2² × 3². The result is 36."
+    },
+    {
+      "id": "14",
+      "question": "Two positive integers have product 504 and HCF 6. Find the LCM.",
+      "options": [
+        {
+          "id": "A",
+          "text": "84"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "168"
+        },
+        {
+          "id": "D",
+          "text": "87"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Divide the product by the HCF. The result is 84."
+    },
+    {
+      "id": "15",
+      "question": "Find the largest divisor leaving remainder 2 on dividing both 51 and 65.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Remove the remainder from both numbers and take the HCF. The result is 7."
+    },
+    {
+      "id": "16",
+      "question": "Two positive integers have HCF 3 and LCM 36. One number is 9. Find the other.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "24"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Divide the product of HCF and LCM by the known number. The result is 12."
+    },
+    {
+      "id": "17",
+      "question": "Find the least positive multiple of both 7 and 4.",
+      "options": [
+        {
+          "id": "A",
+          "text": "56"
+        },
+        {
+          "id": "B",
+          "text": "31"
+        },
+        {
+          "id": "C",
+          "text": "27"
+        },
+        {
+          "id": "D",
+          "text": "28"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The numbers are coprime so multiply them. The result is 28."
+    },
+    {
+      "id": "18",
+      "question": "A floor 35 cm by 49 cm needs identical square tiles with no cutting. Find the largest tile side in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The side must divide both dimensions. Five and seven are coprime. The result is 7."
+    },
+    {
+      "id": "19",
+      "question": "Alarms sound every 12 and 18 minutes. When in minutes will they next coincide after sounding together?",
+      "options": [
+        {
+          "id": "A",
+          "text": "34"
+        },
+        {
+          "id": "B",
+          "text": "36"
+        },
+        {
+          "id": "C",
+          "text": "39"
+        },
+        {
+          "id": "D",
+          "text": "33"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "The LCM of 4 and 6 is 12. Restore the common scale factor. The result is 36."
+    },
+    {
+      "id": "20",
+      "question": "Find the HCF of 84 and 105.",
+      "options": [
+        {
+          "id": "A",
+          "text": "22"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Remove 21. The remaining factors 4 and 5 are coprime. The result is 21."
+    },
+    {
+      "id": "21",
+      "question": "Two positive integers have product 792 and HCF 6. Find the LCM.",
+      "options": [
+        {
+          "id": "A",
+          "text": "131"
+        },
+        {
+          "id": "B",
+          "text": "134"
+        },
+        {
+          "id": "C",
+          "text": "132"
+        },
+        {
+          "id": "D",
+          "text": "130"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Divide the product by the HCF. The result is 132."
+    },
+    {
+      "id": "22",
+      "question": "Find the least positive multiple of both 11 and 6.",
+      "options": [
+        {
+          "id": "A",
+          "text": "69"
+        },
+        {
+          "id": "B",
+          "text": "67"
+        },
+        {
+          "id": "C",
+          "text": "68"
+        },
+        {
+          "id": "D",
+          "text": "66"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The numbers are coprime so multiply them. The result is 66."
+    },
+    {
+      "id": "23",
+      "question": "Find the largest divisor leaving remainder 2 on dividing both 79 and 101.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Remove the remainder from both numbers and take the HCF. The result is 11."
+    },
+    {
+      "id": "24",
+      "question": "Find the HCF of 132 and 165.",
+      "options": [
+        {
+          "id": "A",
+          "text": "66"
+        },
+        {
+          "id": "B",
+          "text": "35"
+        },
+        {
+          "id": "C",
+          "text": "34"
+        },
+        {
+          "id": "D",
+          "text": "33"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Remove 33. The remaining factors 4 and 5 are coprime. The result is 33."
+    },
+    {
+      "id": "25",
+      "question": "A floor 55 cm by 77 cm needs identical square tiles with no cutting. Find the largest tile side in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The side must divide both dimensions. Five and seven are coprime. The result is 11."
+    },
+    {
+      "id": "26",
+      "question": "Find the HCF of 2^5 × 3² and 2² × 3^6.",
+      "options": [
+        {
+          "id": "A",
+          "text": "36"
+        },
+        {
+          "id": "B",
+          "text": "39"
+        },
+        {
+          "id": "C",
+          "text": "35"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The second integer limits the power of 2 to two and the first limits the power of 3 to two. Thus 4 × 9 = 36."
+    },
+    {
+      "id": "27",
+      "question": "Two positive integers have HCF 5 and LCM 60. One number is 15. Find the other.",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "22"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "Divide the product of HCF and LCM by the known number. The result is 20."
+    },
+    {
+      "id": "28",
+      "question": "Find the smallest positive integer multiplying 605 to make a square.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "The number equals 5 times a square. The prime 5 needs one more copy. The result is 5."
+    },
+    {
+      "id": "29",
+      "question": "Alarms sound every 20 and 30 minutes. When in minutes will they next coincide after sounding together?",
+      "options": [
+        {
+          "id": "A",
+          "text": "58"
+        },
+        {
+          "id": "B",
+          "text": "60"
+        },
+        {
+          "id": "C",
+          "text": "61"
+        },
+        {
+          "id": "D",
+          "text": "62"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "The LCM of 4 and 6 is 12. Restore the common scale factor. The result is 60."
+    },
+    {
+      "id": "30",
+      "question": "What is the exponent of 2 in the prime factorisation of 960?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "After removing odd factor 15 the power of two is 64. The result is 6."
     }
   ]
 }

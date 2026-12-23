@@ -11,32 +11,32 @@ This limited check can miss other weak explanations and incorrect answers.
 
 | Class | Subject | Chapters | Lessons | Diagrams | MCQs | Written | Sources | Videos | Generic |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Class 6 | Mathematics | 10 | 10 | 10 | 100 | 300 | 10 | 10 | 0 |
+| Class 6 | Mathematics | 10 | 10 | 10 | 300 | 300 | 10 | 10 | 0 |
 | Class 6 | Science | 12 | 12 | 12 | 360 | 360 | 12 | 12 | 0 |
-| Class 6 | Hindi | 13 | 13 | 13 | 330 | 390 | 13 | 13 | 0 |
+| Class 6 | Hindi | 13 | 13 | 13 | 390 | 390 | 13 | 13 | 0 |
 | Class 6 | English | 16 | 16 | 16 | 480 | 480 | 16 | 16 | 0 |
-| Class 6 | Social Science | 14 | 14 | 14 | 380 | 420 | 14 | 14 | 0 |
+| Class 6 | Social Science | 14 | 14 | 14 | 420 | 420 | 14 | 14 | 0 |
 | Class 7 | Mathematics | 15 | 15 | 15 | 450 | 450 | 15 | 15 | 0 |
 | Class 7 | Science | 12 | 12 | 12 | 360 | 360 | 12 | 12 | 0 |
 | Class 7 | Hindi | 10 | 10 | 10 | 300 | 300 | 10 | 10 | 0 |
 | Class 7 | English | 15 | 15 | 15 | 450 | 450 | 15 | 15 | 0 |
-| Class 7 | Social Science | 20 | 20 | 20 | 500 | 600 | 20 | 20 | 0 |
+| Class 7 | Social Science | 20 | 20 | 20 | 600 | 600 | 20 | 20 | 0 |
 | Class 8 | Mathematics | 14 | 14 | 14 | 420 | 420 | 14 | 14 | 0 |
 | Class 8 | Science | 13 | 13 | 13 | 390 | 390 | 13 | 13 | 0 |
-| Class 8 | Hindi | 10 | 10 | 10 | 200 | 300 | 10 | 10 | 0 |
-| Class 8 | English | 15 | 15 | 15 | 447 | 450 | 15 | 15 | 0 |
-| Class 8 | Social Science | 15 | 15 | 15 | 283 | 450 | 15 | 15 | 0 |
+| Class 8 | Hindi | 10 | 10 | 10 | 300 | 300 | 10 | 10 | 0 |
+| Class 8 | English | 15 | 15 | 15 | 450 | 450 | 15 | 15 | 0 |
+| Class 8 | Social Science | 15 | 15 | 15 | 450 | 450 | 15 | 15 | 0 |
 | Class 9 | Hindi | 12 | 12 | 12 | 360 | 360 | 12 | 12 | 0 |
-| Class 9 | Mathematics | 14 | 14 | 14 | 140 | 420 | 14 | 14 | 0 |
-| Class 9 | Science | 13 | 13 | 13 | 130 | 390 | 13 | 13 | 0 |
-| Class 9 | Social Science | 15 | 15 | 15 | 150 | 450 | 15 | 15 | 0 |
-| Class 9 | English | 16 | 16 | 16 | 160 | 480 | 16 | 16 | 0 |
-| Class 10 | Mathematics | 14 | 14 | 14 | 140 | 420 | 14 | 14 | 0 |
-| Class 10 | Science | 13 | 13 | 13 | 130 | 390 | 13 | 13 | 0 |
-| Class 10 | Hindi | 17 | 17 | 17 | 450 | 510 | 17 | 17 | 0 |
-| Class 10 | English | 28 | 28 | 28 | 280 | 840 | 28 | 28 | 0 |
-| Class 10 | Social Science | 22 | 22 | 22 | 220 | 660 | 22 | 22 | 0 |
-| All | Total | 368 | 368 | 368 | 7610 | 11040 | 368 | 368 | 0 |
+| Class 9 | Mathematics | 14 | 14 | 14 | 420 | 420 | 14 | 14 | 0 |
+| Class 9 | Science | 13 | 13 | 13 | 390 | 390 | 13 | 13 | 0 |
+| Class 9 | Social Science | 15 | 15 | 15 | 450 | 450 | 15 | 15 | 0 |
+| Class 9 | English | 16 | 16 | 16 | 480 | 480 | 16 | 16 | 0 |
+| Class 10 | Mathematics | 14 | 14 | 14 | 420 | 420 | 14 | 14 | 0 |
+| Class 10 | Science | 13 | 13 | 13 | 390 | 390 | 13 | 13 | 0 |
+| Class 10 | Hindi | 17 | 17 | 17 | 510 | 510 | 17 | 17 | 0 |
+| Class 10 | English | 28 | 28 | 28 | 840 | 840 | 28 | 28 | 0 |
+| Class 10 | Social Science | 22 | 22 | 22 | 660 | 660 | 22 | 22 | 0 |
+| All | Total | 368 | 368 | 368 | 11040 | 11040 | 368 | 368 | 0 |
 
 ## Release checks
 

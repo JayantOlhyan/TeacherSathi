@@ -249,6 +249,506 @@
       "correctAnswerId": "C",
       "difficulty": "Hard",
       "explanation": "The share falls from 50% to 40% even though the count rises."
+    },
+    {
+      "id": "11",
+      "question": "Equal volumes at 30% and 35% fruit are mixed. Assuming additive volumes find the fruit percentage in percentage points.",
+      "options": [
+        {
+          "id": "A",
+          "text": "33"
+        },
+        {
+          "id": "B",
+          "text": "32"
+        },
+        {
+          "id": "C",
+          "text": "67/2"
+        },
+        {
+          "id": "D",
+          "text": "65/2"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Average the two percentages because volumes match. The result is 65/2."
+    },
+    {
+      "id": "12",
+      "question": "Four observations average 3. Increasing every observation by 7 gives what new mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "The mean changes by the same amount as each observation. The result is 10."
+    },
+    {
+      "id": "13",
+      "question": "Remove a score of 11 from five scores averaging 7. Find the new mean.",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Subtract the score from the total and divide by four. The result is 6."
+    },
+    {
+      "id": "14",
+      "question": "Ten scores average 3 and twenty average 9. Find their overall mean.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Weight the second mean twice and divide the weighted sum by three. The result is 7."
+    },
+    {
+      "id": "15",
+      "question": "A 70 g solution is 20% salt. How many grams of salt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "One fifth of total mass is salt. The result is 14."
+    },
+    {
+      "id": "16",
+      "question": "3 scores have mean 7. Find their total.",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "21"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Multiply count by mean. The result is 21."
+    },
+    {
+      "id": "17",
+      "question": "Of 40 passengers, 30% are children. How many are adults if all others are adults?",
+      "options": [
+        {
+          "id": "A",
+          "text": "56"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "28"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Adults make up 70% of passengers. The result is 28."
+    },
+    {
+      "id": "18",
+      "question": "In a 100% bar, 30% choose music and 20% sport. What percentage chooses neither if groups are disjoint?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100"
+        },
+        {
+          "id": "B",
+          "text": "47"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "50"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Subtract both shares from 100. The result is 50."
+    },
+    {
+      "id": "19",
+      "question": "Two groups of equal size have means 3 and 7. Find the combined mean.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Equal weights permit a simple average. The result is 5."
+    },
+    {
+      "id": "20",
+      "question": "4 values average 7. Adding one value raises the mean by one. Find the added value.",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "24"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Subtract the old total from the enlarged count times the new mean. The result is 12."
+    },
+    {
+      "id": "21",
+      "question": "5 scores have mean 11. Find their total.",
+      "options": [
+        {
+          "id": "A",
+          "text": "110"
+        },
+        {
+          "id": "B",
+          "text": "58"
+        },
+        {
+          "id": "C",
+          "text": "57"
+        },
+        {
+          "id": "D",
+          "text": "55"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Multiply count by mean. The result is 55."
+    },
+    {
+      "id": "22",
+      "question": "Two groups of equal size have means 5 and 11. Find the combined mean.",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Equal weights permit a simple average. The result is 8."
+    },
+    {
+      "id": "23",
+      "question": "Of 60 passengers, 30% are children. How many are adults if all others are adults?",
+      "options": [
+        {
+          "id": "A",
+          "text": "21"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "84"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Adults make up 70% of passengers. The result is 42."
+    },
+    {
+      "id": "24",
+      "question": "A 110 g solution is 20% salt. How many grams of salt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "22"
+        },
+        {
+          "id": "B",
+          "text": "24"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "23"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "One fifth of total mass is salt. The result is 22."
+    },
+    {
+      "id": "25",
+      "question": "6 values average 11. Adding one value raises the mean by one. Find the added value.",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "19"
+        },
+        {
+          "id": "D",
+          "text": "36"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Subtract the old total from the enlarged count times the new mean. The result is 18."
+    },
+    {
+      "id": "26",
+      "question": "In a 100% bar, 50% choose music and 30% sport. What percentage chooses neither if groups are disjoint?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "21"
+        },
+        {
+          "id": "C",
+          "text": "17"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Subtract both shares from 100. The result is 20."
+    },
+    {
+      "id": "27",
+      "question": "Equal volumes at 50% and 55% fruit are mixed. Assuming additive volumes find the fruit percentage in percentage points.",
+      "options": [
+        {
+          "id": "A",
+          "text": "53"
+        },
+        {
+          "id": "B",
+          "text": "52"
+        },
+        {
+          "id": "C",
+          "text": "107/2"
+        },
+        {
+          "id": "D",
+          "text": "105/2"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Average the two percentages because volumes match. The result is 105/2."
+    },
+    {
+      "id": "28",
+      "question": "Remove a score of 15 from five scores averaging 11. Find the new mean.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Subtract the score from the total and divide by four. The result is 10."
+    },
+    {
+      "id": "29",
+      "question": "Ten scores average 5 and twenty average 11. Find their overall mean.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Weight the second mean twice and divide the weighted sum by three. The result is 9."
+    },
+    {
+      "id": "30",
+      "question": "Four observations average 5. Increasing every observation by 11 gives what new mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "The mean changes by the same amount as each observation. The result is 16."
     }
   ]
 }
