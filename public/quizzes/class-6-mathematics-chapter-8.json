@@ -623,7 +623,7 @@
       ],
       "correctAnswerId": "D",
       "difficulty": "Medium",
-      "explanation": "The separation exceeds the sum of radii. The result is 0."
+      "explanation": "The radii sum to 10 cm. A gap of 1 cm remains, so the circles never meet."
     },
     {
       "id": "26",
@@ -698,7 +698,7 @@
       ],
       "correctAnswerId": "A",
       "difficulty": "Medium",
-      "explanation": "Each centre lies on the other circle so intersections occur on both sides of the centre line. The result is 2."
+      "explanation": "The two centres and an intersection form an equilateral triangle of side 6 cm. Its third vertex can lie on either side of the baseline."
     },
     {
       "id": "29",
