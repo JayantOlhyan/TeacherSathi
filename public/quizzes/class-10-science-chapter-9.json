@@ -249,6 +249,506 @@
       "correctAnswerId": "C",
       "explanation": "Divide the speed in A by the speed in B to get 2.4/2.0 = 1.2.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "What mirror gives same-size virtual images at every object distance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Concave lens"
+        },
+        {
+          "id": "B",
+          "text": "Convex mirror"
+        },
+        {
+          "id": "C",
+          "text": "Concave mirror"
+        },
+        {
+          "id": "D",
+          "text": "Plane mirror"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A flat mirror places images symmetrically behind it.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "A concave mirror has radius magnitude 30 cm. Find focal length magnitude in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Halve the radius.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "13",
+      "question": "Find power for focal length −25 cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "−4 D"
+        },
+        {
+          "id": "B",
+          "text": "+1 D"
+        },
+        {
+          "id": "C",
+          "text": "−1 D"
+        },
+        {
+          "id": "D",
+          "text": "+2 D"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The reciprocal of −0.25 m is −4 D.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "Magnifier closer to print than its focal length. Describe image.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Virtual and smaller"
+        },
+        {
+          "id": "B",
+          "text": "Real and larger"
+        },
+        {
+          "id": "C",
+          "text": "Virtual and larger"
+        },
+        {
+          "id": "D",
+          "text": "Real and equal in size"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Diverging rays appear to come from enlarged print.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "What diverging lens in air is thinner centrally?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plane mirror"
+        },
+        {
+          "id": "B",
+          "text": "Convex mirror"
+        },
+        {
+          "id": "C",
+          "text": "Concave lens"
+        },
+        {
+          "id": "D",
+          "text": "Convex lens"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Concave surfaces spread transmitted rays.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "A pin is 5 cm from a plane mirror. Find pin-image separation in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Image lies 5 cm behind.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "17",
+      "question": "Combine thin +3 D and −2 D lenses in contact.",
+      "options": [
+        {
+          "id": "A",
+          "text": "+1 D"
+        },
+        {
+          "id": "B",
+          "text": "+2 D"
+        },
+        {
+          "id": "C",
+          "text": "+4 D"
+        },
+        {
+          "id": "D",
+          "text": "−4 D"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Signed powers add.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "A ray makes 60° with a mirror surface. Find reflection angle in degrees from normal.",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Subtract 60° from 90°.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "19",
+      "question": "What power corresponds to +50 cm focal length?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+2 D"
+        },
+        {
+          "id": "B",
+          "text": "+1 D"
+        },
+        {
+          "id": "C",
+          "text": "−4 D"
+        },
+        {
+          "id": "D",
+          "text": "−1 D"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The reciprocal of 0.5 m is 2 D.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "20",
+      "question": "Which glass lens in air projects a real candle image?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Convex lens"
+        },
+        {
+          "id": "B",
+          "text": "Concave lens"
+        },
+        {
+          "id": "C",
+          "text": "Plane mirror"
+        },
+        {
+          "id": "D",
+          "text": "Concave mirror"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Converging lenses bring transmitted rays together.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "Combine two thin +2 D lenses in contact.",
+      "options": [
+        {
+          "id": "A",
+          "text": "+1 D"
+        },
+        {
+          "id": "B",
+          "text": "−4 D"
+        },
+        {
+          "id": "C",
+          "text": "+2 D"
+        },
+        {
+          "id": "D",
+          "text": "+4 D"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Both converging powers add.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "22",
+      "question": "Candle between F and 2F of convex lens. Describe image.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Virtual and larger"
+        },
+        {
+          "id": "B",
+          "text": "Real and equal in size"
+        },
+        {
+          "id": "C",
+          "text": "Real and larger"
+        },
+        {
+          "id": "D",
+          "text": "Virtual and smaller"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Rays meet beyond 2F.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "Find power for focal length −100 cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "+1 D"
+        },
+        {
+          "id": "B",
+          "text": "+2 D"
+        },
+        {
+          "id": "C",
+          "text": "−4 D"
+        },
+        {
+          "id": "D",
+          "text": "−1 D"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Convert to −1 m first.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "24",
+      "question": "Convex lens focal length is 20 cm and object distance magnitude 30 cm. Find image distance in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "60"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Reciprocal image distance is 1/20 minus 1/30.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "25",
+      "question": "An object lies beyond 2F of a convex lens. Describe image.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Real and larger"
+        },
+        {
+          "id": "B",
+          "text": "Real and smaller"
+        },
+        {
+          "id": "C",
+          "text": "Virtual and smaller"
+        },
+        {
+          "id": "D",
+          "text": "Real and equal in size"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Rays meet between F and 2F.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "Real object before a concave lens. Describe image.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Real and equal in size"
+        },
+        {
+          "id": "B",
+          "text": "Virtual and smaller"
+        },
+        {
+          "id": "C",
+          "text": "Real and larger"
+        },
+        {
+          "id": "D",
+          "text": "Virtual and larger"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Rays appear to originate between lens and near focus.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "Which mirror projects distant trees onto a screen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plane mirror"
+        },
+        {
+          "id": "B",
+          "text": "Convex lens"
+        },
+        {
+          "id": "C",
+          "text": "Concave mirror"
+        },
+        {
+          "id": "D",
+          "text": "Concave lens"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Reflected rays converge to real images.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "Object at a concave mirror's centre of curvature. Describe image.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Virtual and smaller"
+        },
+        {
+          "id": "B",
+          "text": "Virtual and larger"
+        },
+        {
+          "id": "C",
+          "text": "Real and larger"
+        },
+        {
+          "id": "D",
+          "text": "Real and equal in size"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Rays meet at the centre with unit magnification magnitude.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "Which reflecting surface gives a wide rear view?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Convex lens"
+        },
+        {
+          "id": "B",
+          "text": "Convex mirror"
+        },
+        {
+          "id": "C",
+          "text": "Plane mirror"
+        },
+        {
+          "id": "D",
+          "text": "Concave mirror"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Outward curvature reduces image size.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "A candle lies 20 cm from a convex lens of focal length 10 cm. Find image distance in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "At twice focal length image distance equals object distance.",
+      "difficulty": "Medium"
     }
   ]
 }
