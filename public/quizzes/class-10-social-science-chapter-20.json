@@ -249,6 +249,506 @@
       "correctAnswerId": "B",
       "explanation": "The bank retains ₹1 lakh, leaving ₹4 lakh available in this example.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "Annual percentage cost. Which term fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Collateral"
+        },
+        {
+          "id": "B",
+          "text": "Documentation"
+        },
+        {
+          "id": "C",
+          "text": "Interest rate"
+        },
+        {
+          "id": "D",
+          "text": "Principal"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Interest rate — interest relates to principal.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "12",
+      "question": "Owner advancing wages. Who fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Employer"
+        },
+        {
+          "id": "B",
+          "text": "Cooperative"
+        },
+        {
+          "id": "C",
+          "text": "Trader"
+        },
+        {
+          "id": "D",
+          "text": "Moneylender"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Employer — work links borrower and lender.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "13",
+      "question": "Individual lending informally for interest. Who fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Moneylender"
+        },
+        {
+          "id": "B",
+          "text": "Trader"
+        },
+        {
+          "id": "C",
+          "text": "RBI"
+        },
+        {
+          "id": "D",
+          "text": "Cooperative"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Moneylender — credit lies outside banking.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "A tailor sells a shirt and uses the proceeds to buy rice. Which conclusion is best supported by this example?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A borrower lacking suitable assets may face difficulty obtaining secured credit."
+        },
+        {
+          "id": "B",
+          "text": "Payments can occur without passing physical currency."
+        },
+        {
+          "id": "C",
+          "text": "The rice seller need not want a shirt."
+        },
+        {
+          "id": "D",
+          "text": "Pooled savings can finance small loans to members."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Medium of exchange — A commonly accepted means of payment. The rice seller need not want a shirt.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "15",
+      "question": "A group pooling regular savings and making collective lending decisions. Which label fits this description?",
+      "options": [
+        {
+          "id": "A",
+          "text": "demand deposit"
+        },
+        {
+          "id": "B",
+          "text": "self-help group"
+        },
+        {
+          "id": "C",
+          "text": "medium of exchange"
+        },
+        {
+          "id": "D",
+          "text": "terms of credit"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Members regularly contribute small sums to a common fund and decide together how to lend to members. Pooled savings can finance small loans to members.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "Members regularly contribute small sums to a common fund and decide together how to lend to members. Which statement best interprets this evidence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A borrower lacking suitable assets may face difficulty obtaining secured credit."
+        },
+        {
+          "id": "B",
+          "text": "Payments can occur without passing physical currency."
+        },
+        {
+          "id": "C",
+          "text": "The rice seller need not want a shirt."
+        },
+        {
+          "id": "D",
+          "text": "Pooled savings can finance small loans to members."
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Self-help group — A group pooling regular savings and making collective lending decisions. Pooled savings can finance small loans to members.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "17",
+      "question": "An account holder pays a bill from a bank balance that can be withdrawn at any time. What does the case most directly show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A borrower lacking suitable assets may face difficulty obtaining secured credit."
+        },
+        {
+          "id": "B",
+          "text": "The rice seller need not want a shirt."
+        },
+        {
+          "id": "C",
+          "text": "Payments can occur without passing physical currency."
+        },
+        {
+          "id": "D",
+          "text": "Pooled savings can finance small loans to members."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Demand deposit — A bank balance available for withdrawal on demand. Payments can occur without passing physical currency.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "18",
+      "question": "A commonly accepted means of payment. Which idea is defined here?",
+      "options": [
+        {
+          "id": "A",
+          "text": "collateral"
+        },
+        {
+          "id": "B",
+          "text": "terms of credit"
+        },
+        {
+          "id": "C",
+          "text": "self-help group"
+        },
+        {
+          "id": "D",
+          "text": "medium of exchange"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A tailor sells a shirt and uses the proceeds to buy rice. The rice seller need not want a shirt.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "Member-owned lending organisation. Who fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cooperative"
+        },
+        {
+          "id": "B",
+          "text": "RBI"
+        },
+        {
+          "id": "C",
+          "text": "Trader"
+        },
+        {
+          "id": "D",
+          "text": "Moneylender"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Cooperative — members pool resources.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "20",
+      "question": "A borrower offers land as security for a loan. Which observation explains why this matters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The rice seller need not want a shirt."
+        },
+        {
+          "id": "B",
+          "text": "A borrower lacking suitable assets may face difficulty obtaining secured credit."
+        },
+        {
+          "id": "C",
+          "text": "Pooled savings can finance small loans to members."
+        },
+        {
+          "id": "D",
+          "text": "Payments can occur without passing physical currency."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Collateral — An asset pledged as security for a loan. A borrower lacking suitable assets may face difficulty obtaining secured credit.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "21",
+      "question": "A classroom loan of ₹2,000 carries ten percent simple interest for one year. What can a student infer from this case?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The rice seller need not want a shirt."
+        },
+        {
+          "id": "B",
+          "text": "Payments can occur without passing physical currency."
+        },
+        {
+          "id": "C",
+          "text": "With no fees, ₹2,000 plus ₹200 interest gives ₹2,200 due."
+        },
+        {
+          "id": "D",
+          "text": "A borrower lacking suitable assets may face difficulty obtaining secured credit."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Terms of credit — Conditions governing a loan including repayment and charges. With no fees, ₹2,000 plus ₹200 interest gives ₹2,200 due.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "22",
+      "question": "Buyer financing future harvest. Who fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trader"
+        },
+        {
+          "id": "B",
+          "text": "RBI"
+        },
+        {
+          "id": "C",
+          "text": "Moneylender"
+        },
+        {
+          "id": "D",
+          "text": "Employer"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Trader — credit influences sale terms.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "Pledged land. Which term fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Repayment period"
+        },
+        {
+          "id": "B",
+          "text": "Collateral"
+        },
+        {
+          "id": "C",
+          "text": "Interest rate"
+        },
+        {
+          "id": "D",
+          "text": "Documentation"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Collateral — security protects lenders.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "24",
+      "question": "Conditions governing a loan including repayment and charges. Which concept has this meaning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "collateral"
+        },
+        {
+          "id": "B",
+          "text": "self-help group"
+        },
+        {
+          "id": "C",
+          "text": "medium of exchange"
+        },
+        {
+          "id": "D",
+          "text": "terms of credit"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A classroom loan of ₹2,000 carries ten percent simple interest for one year. With no fees, ₹2,000 plus ₹200 interest gives ₹2,200 due.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "Income and identity proofs. Which term fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Repayment period"
+        },
+        {
+          "id": "B",
+          "text": "Documentation"
+        },
+        {
+          "id": "C",
+          "text": "Collateral"
+        },
+        {
+          "id": "D",
+          "text": "Principal"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Documentation — records support assessment.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "Supervises commercial banks. Who fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Employer"
+        },
+        {
+          "id": "B",
+          "text": "Trader"
+        },
+        {
+          "id": "C",
+          "text": "RBI"
+        },
+        {
+          "id": "D",
+          "text": "Cooperative"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "RBI — central oversight regulates credit.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "27",
+      "question": "A bank balance available for withdrawal on demand. Which entry belongs beside this definition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "demand deposit"
+        },
+        {
+          "id": "B",
+          "text": "terms of credit"
+        },
+        {
+          "id": "C",
+          "text": "collateral"
+        },
+        {
+          "id": "D",
+          "text": "medium of exchange"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "An account holder pays a bill from a bank balance that can be withdrawn at any time. Payments can occur without passing physical currency.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "An asset pledged as security for a loan. What is the term for this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "self-help group"
+        },
+        {
+          "id": "B",
+          "text": "medium of exchange"
+        },
+        {
+          "id": "C",
+          "text": "demand deposit"
+        },
+        {
+          "id": "D",
+          "text": "collateral"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A borrower offers land as security for a loan. A borrower lacking suitable assets may face difficulty obtaining secured credit.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "Original borrowing. Which term fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Principal"
+        },
+        {
+          "id": "B",
+          "text": "Documentation"
+        },
+        {
+          "id": "C",
+          "text": "Interest rate"
+        },
+        {
+          "id": "D",
+          "text": "Repayment period"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Principal — interest applies to borrowed funds.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "30",
+      "question": "Time to clear debt. Which term fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Interest rate"
+        },
+        {
+          "id": "B",
+          "text": "Principal"
+        },
+        {
+          "id": "C",
+          "text": "Documentation"
+        },
+        {
+          "id": "D",
+          "text": "Repayment period"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Repayment period — the schedule fixes deadlines.",
+      "difficulty": "Medium"
     }
   ]
 }
