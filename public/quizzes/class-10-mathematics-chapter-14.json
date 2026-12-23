@@ -623,7 +623,7 @@
       ],
       "correctAnswerId": "B",
       "difficulty": "Hard",
-      "explanation": "Excluding that face leaves 25 ordered pairs. Subtract these from 36. The result is 11/36."
+      "explanation": "Six outcomes start with 5 and five more end in 5 without starting in 5. The probability is 11/36."
     },
     {
       "id": "26",
@@ -748,7 +748,7 @@
       ],
       "correctAnswerId": "D",
       "difficulty": "Easy",
-      "explanation": "Four numbers in every block of six qualify counting overlaps once. The result is 2/3."
+      "explanation": "There are 33 multiples of 2 and 22 of 3. Subtract the 11 multiples of 6 counted twice to get 44/66 = 2/3."
     }
   ]
 }
