@@ -249,6 +249,506 @@
       "correctAnswerId": "A",
       "explanation": "4Al + 3O₂ → 2Al₂O₃ conserves both elements. The coefficients total 9.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "Classify quicklime reacting with water to give only slaked lime.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Decomposition"
+        },
+        {
+          "id": "B",
+          "text": "Physical change"
+        },
+        {
+          "id": "C",
+          "text": "Combination"
+        },
+        {
+          "id": "D",
+          "text": "Double displacement"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Two reactants give one product.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "Find x in 2Al + xCl₂ → 2AlCl₃.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Six chlorine atoms require three molecules.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "13",
+      "question": "What happens when limestone splits into lime and CO₂ on heating?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Physical change"
+        },
+        {
+          "id": "B",
+          "text": "Combination"
+        },
+        {
+          "id": "C",
+          "text": "Decomposition"
+        },
+        {
+          "id": "D",
+          "text": "Double displacement"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "One compound yields simpler substances.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "Which gas becomes oxidised while reducing CuO to copper and forming steam?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Water"
+        },
+        {
+          "id": "B",
+          "text": "Hydrogen"
+        },
+        {
+          "id": "C",
+          "text": "Oxygen"
+        },
+        {
+          "id": "D",
+          "text": "Copper"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "H₂ gains oxygen to become H₂O.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "What splits water using electric current?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thermal decomposition"
+        },
+        {
+          "id": "B",
+          "text": "Electrolytic decomposition"
+        },
+        {
+          "id": "C",
+          "text": "Photochemical decomposition"
+        },
+        {
+          "id": "D",
+          "text": "Rancidity"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Electrical energy drives decomposition.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "What condenses on cooling vapour from CuO reduction by hydrogen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oxygen"
+        },
+        {
+          "id": "B",
+          "text": "Copper oxide"
+        },
+        {
+          "id": "C",
+          "text": "Water"
+        },
+        {
+          "id": "D",
+          "text": "Hydrogen"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Removed oxygen combines with hydrogen.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "Classify melting ice.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Physical change"
+        },
+        {
+          "id": "B",
+          "text": "Single displacement"
+        },
+        {
+          "id": "C",
+          "text": "Decomposition"
+        },
+        {
+          "id": "D",
+          "text": "Double displacement"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Water molecules remain chemically unchanged.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "How many H₂ molecules combine with one O₂ to form only water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Two waters require four hydrogen atoms.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "19",
+      "question": "Count oxygen atoms in two CO₂ molecules.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Each molecule contains two.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "20",
+      "question": "Balance Mg + O₂ → MgO with smallest integers. What coefficient belongs to O₂?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "One oxygen molecule supplies two MgO units.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "21",
+      "question": "Which gas forms at the inert positive electrode during electrolysis of water acidified with dilute sulphuric acid?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Copper oxide"
+        },
+        {
+          "id": "B",
+          "text": "Water"
+        },
+        {
+          "id": "C",
+          "text": "Copper"
+        },
+        {
+          "id": "D",
+          "text": "Oxygen"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Water yields oxygen at the anode.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "22",
+      "question": "Why does silver chloride turn grey in sunlight?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Photochemical decomposition"
+        },
+        {
+          "id": "B",
+          "text": "Electrolytic decomposition"
+        },
+        {
+          "id": "C",
+          "text": "Corrosion"
+        },
+        {
+          "id": "D",
+          "text": "Thermal decomposition"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Light releases metallic silver.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "What splits lead nitrate on strong heating?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Electrolytic decomposition"
+        },
+        {
+          "id": "B",
+          "text": "Photochemical decomposition"
+        },
+        {
+          "id": "C",
+          "text": "Rancidity"
+        },
+        {
+          "id": "D",
+          "text": "Thermal decomposition"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Heat drives formation of oxide and gases.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "What describes unpleasant odour from oxidation of oils in old chips?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Electrolytic decomposition"
+        },
+        {
+          "id": "B",
+          "text": "Rancidity"
+        },
+        {
+          "id": "C",
+          "text": "Photochemical decomposition"
+        },
+        {
+          "id": "D",
+          "text": "Thermal decomposition"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Oxidised fats develop off flavours.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "Which red-brown solid remains after hydrogen reduces CuO?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oxygen"
+        },
+        {
+          "id": "B",
+          "text": "Copper oxide"
+        },
+        {
+          "id": "C",
+          "text": "Copper"
+        },
+        {
+          "id": "D",
+          "text": "Hydrogen"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Removing oxygen restores the metal.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "Count hydrogen atoms in three water molecules.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Multiply three by two.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "Classify zinc replacing copper in copper sulphate.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Decomposition"
+        },
+        {
+          "id": "B",
+          "text": "Single displacement"
+        },
+        {
+          "id": "C",
+          "text": "Double displacement"
+        },
+        {
+          "id": "D",
+          "text": "Combination"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "One element replaces another in a compound.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "What black coating forms when copper is heated in air?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Copper"
+        },
+        {
+          "id": "B",
+          "text": "Hydrogen"
+        },
+        {
+          "id": "C",
+          "text": "Copper oxide"
+        },
+        {
+          "id": "D",
+          "text": "Oxygen"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Copper combines with oxygen to form CuO.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "Classify barium chloride exchanging ions with sodium sulphate.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Decomposition"
+        },
+        {
+          "id": "B",
+          "text": "Double displacement"
+        },
+        {
+          "id": "C",
+          "text": "Combination"
+        },
+        {
+          "id": "D",
+          "text": "Physical change"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Partners exchange and barium sulphate precipitates.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "What process causes iron railings to rust?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Corrosion"
+        },
+        {
+          "id": "B",
+          "text": "Electrolytic decomposition"
+        },
+        {
+          "id": "C",
+          "text": "Rancidity"
+        },
+        {
+          "id": "D",
+          "text": "Photochemical decomposition"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Iron reacts with oxygen and moisture.",
+      "difficulty": "Easy"
     }
   ]
 }
