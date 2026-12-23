@@ -249,6 +249,506 @@
       "correctAnswerId": "D",
       "explanation": "Each step is 1/8. Starting at 4/8 and moving three steps gives 7/8.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "Share 3 chapatis equally among 7 children. How much does each get?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4/7"
+        },
+        {
+          "id": "B",
+          "text": "2/7"
+        },
+        {
+          "id": "C",
+          "text": "3/7"
+        },
+        {
+          "id": "D",
+          "text": "5/7"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Divide chapatis by children. The result is 3/7."
+    },
+    {
+      "id": "12",
+      "question": "Complete 3/7 = □/28.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Multiply both entries by 4. The result is 12."
+    },
+    {
+      "id": "13",
+      "question": "Find 7/4 minus 1/2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/4"
+        },
+        {
+          "id": "B",
+          "text": "3/2"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "7/4"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Subtract 2 parts of size 1/4. The result is 5/4."
+    },
+    {
+      "id": "14",
+      "question": "Which fraction lies halfway between zero and 3/7?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/7"
+        },
+        {
+          "id": "B",
+          "text": "1/7"
+        },
+        {
+          "id": "C",
+          "text": "3/14"
+        },
+        {
+          "id": "D",
+          "text": "11/14"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Halving doubles the denominator. The result is 3/14."
+    },
+    {
+      "id": "15",
+      "question": "Of 7 equal slices, 3 are eaten. What fraction remains?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/7"
+        },
+        {
+          "id": "B",
+          "text": "4/7"
+        },
+        {
+          "id": "C",
+          "text": "3/7"
+        },
+        {
+          "id": "D",
+          "text": "6/7"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Subtract eaten slices from the total and retain the denominator. The result is 4/7."
+    },
+    {
+      "id": "16",
+      "question": "Write 2 and 1/7 as an improper fraction.",
+      "options": [
+        {
+          "id": "A",
+          "text": "16/7"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "15/7"
+        },
+        {
+          "id": "D",
+          "text": "17/7"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Every whole gives 7 parts. Add one more. The result is 15/7."
+    },
+    {
+      "id": "17",
+      "question": "Add 1/4 and 1/8.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2"
+        },
+        {
+          "id": "B",
+          "text": "3/8"
+        },
+        {
+          "id": "C",
+          "text": "1/4"
+        },
+        {
+          "id": "D",
+          "text": "5/8"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Express the first as two parts with the second denominator. The result is 3/8."
+    },
+    {
+      "id": "18",
+      "question": "A student reads 1/4 of a book then 2/4 more. What fraction is unread?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/4"
+        },
+        {
+          "id": "B",
+          "text": "1/2"
+        },
+        {
+          "id": "C",
+          "text": "3/4"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Subtract three parts from all 4. The result is 1/4."
+    },
+    {
+      "id": "19",
+      "question": "Find 3/7 of 28 marbles.",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "One part is 4 marbles. Take 3 parts. The result is 12."
+    },
+    {
+      "id": "20",
+      "question": "Find the difference between 1/3 and 1/6.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/6"
+        },
+        {
+          "id": "B",
+          "text": "1/3"
+        },
+        {
+          "id": "C",
+          "text": "5/6"
+        },
+        {
+          "id": "D",
+          "text": "1/2"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "The first fraction is twice the second. The result is 1/6."
+    },
+    {
+      "id": "21",
+      "question": "Of 11 equal slices, 5 are eaten. What fraction remains?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7/11"
+        },
+        {
+          "id": "B",
+          "text": "5/11"
+        },
+        {
+          "id": "C",
+          "text": "6/11"
+        },
+        {
+          "id": "D",
+          "text": "8/11"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Subtract eaten slices from the total and retain the denominator. The result is 6/11."
+    },
+    {
+      "id": "22",
+      "question": "Complete 5/11 = □/66.",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "31"
+        },
+        {
+          "id": "C",
+          "text": "28"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Multiply both entries by 6. The result is 30."
+    },
+    {
+      "id": "23",
+      "question": "Find 5/11 of 66 marbles.",
+      "options": [
+        {
+          "id": "A",
+          "text": "27"
+        },
+        {
+          "id": "B",
+          "text": "60"
+        },
+        {
+          "id": "C",
+          "text": "28"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "One part is 6 marbles. Take 5 parts. The result is 30."
+    },
+    {
+      "id": "24",
+      "question": "A student reads 1/6 of a book then 2/6 more. What fraction is unread?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "1/3"
+        },
+        {
+          "id": "D",
+          "text": "2/5"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Subtract three parts from all 6. The result is 1/2."
+    },
+    {
+      "id": "25",
+      "question": "Find 11/6 minus 1/2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/3"
+        },
+        {
+          "id": "B",
+          "text": "4/3"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Subtract 3 parts of size 1/6. The result is 4/3."
+    },
+    {
+      "id": "26",
+      "question": "Add 1/6 and 1/12.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2"
+        },
+        {
+          "id": "B",
+          "text": "3/4"
+        },
+        {
+          "id": "C",
+          "text": "1/4"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Express the first as two parts with the second denominator. The result is 1/4."
+    },
+    {
+      "id": "27",
+      "question": "Find the difference between 1/5 and 1/10.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/5"
+        },
+        {
+          "id": "B",
+          "text": "1/10"
+        },
+        {
+          "id": "C",
+          "text": "9/10"
+        },
+        {
+          "id": "D",
+          "text": "3/10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "The first fraction is twice the second. The result is 1/10."
+    },
+    {
+      "id": "28",
+      "question": "Write 3 and 1/11 as an improper fraction.",
+      "options": [
+        {
+          "id": "A",
+          "text": "35/11"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "36/11"
+        },
+        {
+          "id": "D",
+          "text": "34/11"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Every whole gives 11 parts. Add one more. The result is 34/11."
+    },
+    {
+      "id": "29",
+      "question": "Which fraction lies halfway between zero and 5/11?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/11"
+        },
+        {
+          "id": "B",
+          "text": "2/11"
+        },
+        {
+          "id": "C",
+          "text": "17/22"
+        },
+        {
+          "id": "D",
+          "text": "5/22"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Halving doubles the denominator. The result is 5/22."
+    },
+    {
+      "id": "30",
+      "question": "Share 5 chapatis equally among 11 children. How much does each get?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6/11"
+        },
+        {
+          "id": "B",
+          "text": "5/11"
+        },
+        {
+          "id": "C",
+          "text": "4/11"
+        },
+        {
+          "id": "D",
+          "text": "7/11"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Divide chapatis by children. The result is 5/11."
     }
   ]
 }
