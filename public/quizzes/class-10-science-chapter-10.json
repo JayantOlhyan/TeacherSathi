@@ -249,6 +249,506 @@
       "correctAnswerId": "C",
       "explanation": "The second prism bends the different colours back together, reconstructing white light.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "A relaxed eye focuses parallel rays on its retina. What does this show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Presbyopia"
+        },
+        {
+          "id": "B",
+          "text": "Normal distance vision"
+        },
+        {
+          "id": "C",
+          "text": "Hypermetropia"
+        },
+        {
+          "id": "D",
+          "text": "Myopia"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "No distance correction is needed.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "Through what opening in the iris does light pass?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iris"
+        },
+        {
+          "id": "B",
+          "text": "Retina"
+        },
+        {
+          "id": "C",
+          "text": "Cornea"
+        },
+        {
+          "id": "D",
+          "text": "Pupil"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The pupil is the central opening.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "What redirects sunlight inside the rear of a raindrop in a primary rainbow?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accommodation"
+        },
+        {
+          "id": "B",
+          "text": "Atmospheric refraction"
+        },
+        {
+          "id": "C",
+          "text": "Scattering"
+        },
+        {
+          "id": "D",
+          "text": "Internal reflection"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Light reflects at the water–air boundary.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "Which transparent front surface provides most eye refraction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iris"
+        },
+        {
+          "id": "B",
+          "text": "Ciliary muscles"
+        },
+        {
+          "id": "C",
+          "text": "Cornea"
+        },
+        {
+          "id": "D",
+          "text": "Pupil"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Light bends strongly at the air–cornea boundary.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "Which visible colour deviates least through ordinary glass prisms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Violet"
+        },
+        {
+          "id": "B",
+          "text": "Blue"
+        },
+        {
+          "id": "C",
+          "text": "Red"
+        },
+        {
+          "id": "D",
+          "text": "Yellow"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Glass has lower refractive index for red.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "Which sensitive layer receives the focused image?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pupil"
+        },
+        {
+          "id": "B",
+          "text": "Iris"
+        },
+        {
+          "id": "C",
+          "text": "Ciliary muscles"
+        },
+        {
+          "id": "D",
+          "text": "Retina"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Receptors generate signals for the brain.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "What spectral colour lies between orange and green?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yellow"
+        },
+        {
+          "id": "B",
+          "text": "Violet"
+        },
+        {
+          "id": "C",
+          "text": "Blue"
+        },
+        {
+          "id": "D",
+          "text": "Red"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Its wavelength lies between those bands.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "Which colour dominates clear daytime skies to human eyes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Red"
+        },
+        {
+          "id": "B",
+          "text": "Blue"
+        },
+        {
+          "id": "C",
+          "text": "Violet"
+        },
+        {
+          "id": "D",
+          "text": "Green"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Short wavelengths scatter strongly and eyes are sensitive to blue.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "What makes the eye lens cloudy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cataract"
+        },
+        {
+          "id": "B",
+          "text": "Normal distance vision"
+        },
+        {
+          "id": "C",
+          "text": "Hypermetropia"
+        },
+        {
+          "id": "D",
+          "text": "Myopia"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Loss of lens transparency obscures vision.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "What age-related condition follows weakening accommodation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Presbyopia"
+        },
+        {
+          "id": "B",
+          "text": "Cataract"
+        },
+        {
+          "id": "C",
+          "text": "Normal distance vision"
+        },
+        {
+          "id": "D",
+          "text": "Hypermetropia"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The lens gradually loses flexibility.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "Why does a prism separate white light into colours?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Atmospheric refraction"
+        },
+        {
+          "id": "B",
+          "text": "Dispersion"
+        },
+        {
+          "id": "C",
+          "text": "Internal reflection"
+        },
+        {
+          "id": "D",
+          "text": "Scattering"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Refractive index varies with wavelength.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "22",
+      "question": "Distant rays focus before the retina. Identify the defect.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Normal distance vision"
+        },
+        {
+          "id": "B",
+          "text": "Hypermetropia"
+        },
+        {
+          "id": "C",
+          "text": "Cataract"
+        },
+        {
+          "id": "D",
+          "text": "Myopia"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Excessive convergence needs diverging correction.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "A child's near rays focus behind the retina. Identify the defect.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Myopia"
+        },
+        {
+          "id": "B",
+          "text": "Presbyopia"
+        },
+        {
+          "id": "C",
+          "text": "Hypermetropia"
+        },
+        {
+          "id": "D",
+          "text": "Cataract"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Insufficient convergence shifts near point away.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "Why is sunrise visible before geometric sunrise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Atmospheric refraction"
+        },
+        {
+          "id": "B",
+          "text": "Scattering"
+        },
+        {
+          "id": "C",
+          "text": "Accommodation"
+        },
+        {
+          "id": "D",
+          "text": "Internal reflection"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Air layers bend sunlight.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "What lies between yellow and blue in the seven-colour spectrum?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Red"
+        },
+        {
+          "id": "B",
+          "text": "Green"
+        },
+        {
+          "id": "C",
+          "text": "Violet"
+        },
+        {
+          "id": "D",
+          "text": "Blue"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Green follows yellow towards shorter wavelengths.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "Which coloured structure changes the eye aperture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cornea"
+        },
+        {
+          "id": "B",
+          "text": "Pupil"
+        },
+        {
+          "id": "C",
+          "text": "Ciliary muscles"
+        },
+        {
+          "id": "D",
+          "text": "Iris"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Its muscles regulate pupil size.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "Which spectral colour has shortest visible wavelength?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Blue"
+        },
+        {
+          "id": "B",
+          "text": "Red"
+        },
+        {
+          "id": "C",
+          "text": "Violet"
+        },
+        {
+          "id": "D",
+          "text": "Yellow"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Violet lies at the short-wavelength end.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "How does an eye shift focus from board to book?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Internal reflection"
+        },
+        {
+          "id": "B",
+          "text": "Accommodation"
+        },
+        {
+          "id": "C",
+          "text": "Atmospheric refraction"
+        },
+        {
+          "id": "D",
+          "text": "Dispersion"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Lens curvature changes focal length.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "What contracts to increase lens curvature for near vision?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cornea"
+        },
+        {
+          "id": "B",
+          "text": "Pupil"
+        },
+        {
+          "id": "C",
+          "text": "Ciliary muscles"
+        },
+        {
+          "id": "D",
+          "text": "Retina"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Contraction reduces tension on lens supports.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "Why is a light beam visible sideways in dusty air?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Scattering"
+        },
+        {
+          "id": "B",
+          "text": "Dispersion"
+        },
+        {
+          "id": "C",
+          "text": "Atmospheric refraction"
+        },
+        {
+          "id": "D",
+          "text": "Internal reflection"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Particles redirect light towards observers.",
+      "difficulty": "Easy"
     }
   ]
 }
