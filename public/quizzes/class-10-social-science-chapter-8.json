@@ -249,6 +249,506 @@
       "correctAnswerId": "D",
       "explanation": "Persistent withdrawals above replenishment reduce stored groundwater.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "A reservoir supports irrigation and electricity production. Which observation explains why this matters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The water table may fall even where seasonal rain occurs."
+        },
+        {
+          "id": "B",
+          "text": "Project benefits and social costs may fall on different communities."
+        },
+        {
+          "id": "C",
+          "text": "Scarcity can concern quality as well as quantity."
+        },
+        {
+          "id": "D",
+          "text": "Operating decisions may have to reconcile competing demands."
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Multipurpose project — A river project serving several functions. Operating decisions may have to reconcile competing demands.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "12",
+      "question": "Hirakud. Which river carries this dam?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Narmada"
+        },
+        {
+          "id": "B",
+          "text": "Mahanadi"
+        },
+        {
+          "id": "C",
+          "text": "Bhagirathi"
+        },
+        {
+          "id": "D",
+          "text": "Sutlej"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Mahanadi — flow is regulated above Odisha’s delta.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "13",
+      "question": "Tehri. Which river carries this dam?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Krishna"
+        },
+        {
+          "id": "B",
+          "text": "Bhagirathi"
+        },
+        {
+          "id": "C",
+          "text": "Mahanadi"
+        },
+        {
+          "id": "D",
+          "text": "Sutlej"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Bhagirathi — this is a Ganga headstream.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "A sustained decline in underground water reserves. Which entry belongs beside this definition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "groundwater depletion"
+        },
+        {
+          "id": "B",
+          "text": "multipurpose project"
+        },
+        {
+          "id": "C",
+          "text": "water scarcity"
+        },
+        {
+          "id": "D",
+          "text": "rainwater harvesting"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Year after year, wells draw more groundwater than is replenished. The water table may fall even where seasonal rain occurs.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "Bengal flood irrigation. Which system fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tankas"
+        },
+        {
+          "id": "B",
+          "text": "Kuls"
+        },
+        {
+          "id": "C",
+          "text": "Inundation channels"
+        },
+        {
+          "id": "D",
+          "text": "Khadins"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Inundation channels — channels spread river water.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "16",
+      "question": "Capturing rain for storage or recharge. Which label fits this description?",
+      "options": [
+        {
+          "id": "A",
+          "text": "multipurpose project"
+        },
+        {
+          "id": "B",
+          "text": "groundwater depletion"
+        },
+        {
+          "id": "C",
+          "text": "water scarcity"
+        },
+        {
+          "id": "D",
+          "text": "rainwater harvesting"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A roof channels rain into a covered tank. A household can retain water that would otherwise run off.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "Sardar Sarovar. Which river carries this dam?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bhagirathi"
+        },
+        {
+          "id": "B",
+          "text": "Mahanadi"
+        },
+        {
+          "id": "C",
+          "text": "Krishna"
+        },
+        {
+          "id": "D",
+          "text": "Narmada"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Narmada — the river flows west.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "Bhakra. Which river carries this dam?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Krishna"
+        },
+        {
+          "id": "B",
+          "text": "Bhagirathi"
+        },
+        {
+          "id": "C",
+          "text": "Sutlej"
+        },
+        {
+          "id": "D",
+          "text": "Narmada"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Sutlej — the reservoir stores Himalayan water.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "19",
+      "question": "Underground Rajasthan storage. Which system fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inundation channels"
+        },
+        {
+          "id": "B",
+          "text": "Tankas"
+        },
+        {
+          "id": "C",
+          "text": "Bamboo drip"
+        },
+        {
+          "id": "D",
+          "text": "Kuls"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Tankas — covered tanks preserve runoff.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "20",
+      "question": "Nagarjuna Sagar. Which river carries this dam?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Krishna"
+        },
+        {
+          "id": "B",
+          "text": "Bhagirathi"
+        },
+        {
+          "id": "C",
+          "text": "Sutlej"
+        },
+        {
+          "id": "D",
+          "text": "Mahanadi"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Krishna — canals irrigate the basin.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "21",
+      "question": "Year after year, wells draw more groundwater than is replenished. What does the case most directly show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The water table may fall even where seasonal rain occurs."
+        },
+        {
+          "id": "B",
+          "text": "Operating decisions may have to reconcile competing demands."
+        },
+        {
+          "id": "C",
+          "text": "A household can retain water that would otherwise run off."
+        },
+        {
+          "id": "D",
+          "text": "Project benefits and social costs may fall on different communities."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Groundwater depletion — A sustained decline in underground water reserves. The water table may fall even where seasonal rain occurs.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "22",
+      "question": "A roof channels rain into a covered tank. Which statement best interprets this evidence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Project benefits and social costs may fall on different communities."
+        },
+        {
+          "id": "B",
+          "text": "Operating decisions may have to reconcile competing demands."
+        },
+        {
+          "id": "C",
+          "text": "A household can retain water that would otherwise run off."
+        },
+        {
+          "id": "D",
+          "text": "The water table may fall even where seasonal rain occurs."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Rainwater harvesting — Capturing rain for storage or recharge. A household can retain water that would otherwise run off.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "23",
+      "question": "A wet district lacks clean water because local sources are polluted. Which conclusion is best supported by this example?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A household can retain water that would otherwise run off."
+        },
+        {
+          "id": "B",
+          "text": "The water table may fall even where seasonal rain occurs."
+        },
+        {
+          "id": "C",
+          "text": "Project benefits and social costs may fall on different communities."
+        },
+        {
+          "id": "D",
+          "text": "Scarcity can concern quality as well as quantity."
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Water scarcity — An inadequate usable supply relative to demand. Scarcity can concern quality as well as quantity.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "24",
+      "question": "A reservoir submerges settled areas. What can a student infer from this case?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Scarcity can concern quality as well as quantity."
+        },
+        {
+          "id": "B",
+          "text": "Project benefits and social costs may fall on different communities."
+        },
+        {
+          "id": "C",
+          "text": "Operating decisions may have to reconcile competing demands."
+        },
+        {
+          "id": "D",
+          "text": "The water table may fall even where seasonal rain occurs."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Displacement — People having to move from their homes or land. Project benefits and social costs may fall on different communities.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "25",
+      "question": "Western Himalayan channels. Which system fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tankas"
+        },
+        {
+          "id": "B",
+          "text": "Inundation channels"
+        },
+        {
+          "id": "C",
+          "text": "Kuls"
+        },
+        {
+          "id": "D",
+          "text": "Khadins"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Kuls — gravity carries streams.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "Arid field embankments. Which system fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khadins"
+        },
+        {
+          "id": "B",
+          "text": "Tankas"
+        },
+        {
+          "id": "C",
+          "text": "Inundation channels"
+        },
+        {
+          "id": "D",
+          "text": "Bamboo drip"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Khadins — retained moisture supports crops.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "27",
+      "question": "Meghalaya hollow stems. Which system fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tankas"
+        },
+        {
+          "id": "B",
+          "text": "Khadins"
+        },
+        {
+          "id": "C",
+          "text": "Inundation channels"
+        },
+        {
+          "id": "D",
+          "text": "Bamboo drip"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Bamboo drip — branches regulate flow.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "28",
+      "question": "An inadequate usable supply relative to demand. Which idea is defined here?",
+      "options": [
+        {
+          "id": "A",
+          "text": "multipurpose project"
+        },
+        {
+          "id": "B",
+          "text": "water scarcity"
+        },
+        {
+          "id": "C",
+          "text": "groundwater depletion"
+        },
+        {
+          "id": "D",
+          "text": "rainwater harvesting"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A wet district lacks clean water because local sources are polluted. Scarcity can concern quality as well as quantity.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "A river project serving several functions. What is the term for this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "rainwater harvesting"
+        },
+        {
+          "id": "B",
+          "text": "multipurpose project"
+        },
+        {
+          "id": "C",
+          "text": "water scarcity"
+        },
+        {
+          "id": "D",
+          "text": "displacement"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A reservoir supports irrigation and electricity production. Operating decisions may have to reconcile competing demands.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "People having to move from their homes or land. Which concept has this meaning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "groundwater depletion"
+        },
+        {
+          "id": "B",
+          "text": "water scarcity"
+        },
+        {
+          "id": "C",
+          "text": "displacement"
+        },
+        {
+          "id": "D",
+          "text": "rainwater harvesting"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A reservoir submerges settled areas. Project benefits and social costs may fall on different communities.",
+      "difficulty": "Easy"
     }
   ]
 }
