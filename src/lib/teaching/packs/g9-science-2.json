@@ -30,7 +30,7 @@
       "id": "A01",
       "marks": 2,
       "question": "Give two statements of cell theory.",
-      "solution": "Organisms consist of cells. New cells arise from existing cells.",
+      "solution": "All living organisms consist of one or more cells. New cells arise from existing cells by division. A bacterium illustrates the first statement with a single cell, while the growth of a root illustrates the second.",
       "rubric": [
         "Organisms consist of cells.",
         "New cells arise from existing cells."
@@ -40,7 +40,7 @@
       "id": "A02",
       "marks": 2,
       "question": "How does resolution differ from magnification?",
-      "solution": "Resolution separates close details. Magnification enlarges an image.",
+      "solution": "Magnification tells us how many times larger an image appears than the object. Resolution tells us whether two nearby points can be distinguished. Enlarging a blurred photograph increases magnification without revealing any additional detail.",
       "rubric": [
         "Resolution separates close details.",
         "Magnification enlarges an image."
@@ -50,7 +50,7 @@
       "id": "A03",
       "marks": 2,
       "question": "What is selective permeability?",
-      "solution": "Some substances cross more readily than others. This regulates exchange with surroundings.",
+      "solution": "A selectively permeable membrane allows some substances to cross more readily than others. For example, oxygen can diffuse through the membrane, while many charged particles need specific transport proteins to pass through it.",
       "rubric": [
         "Some substances cross more readily than others.",
         "This regulates exchange with surroundings."
@@ -60,7 +60,7 @@
       "id": "A04",
       "marks": 2,
       "question": "Where are proteins synthesised? Name two locations of these structures in eukaryotic cells.",
-      "solution": "Proteins are built on ribosomes, which can be free in the cytoplasm. Other ribosomes are attached to the rough endoplasmic reticulum.",
+      "solution": "Ribosomes assemble amino acids into proteins. In a eukaryotic cell, some ribosomes float freely in the cytoplasm while others attach to the outer surface of the rough endoplasmic reticulum. Both types synthesise proteins.",
       "rubric": [
         "Proteins are built on ribosomes, which can be free in the cytoplasm.",
         "Other ribosomes are attached to the rough endoplasmic reticulum."
@@ -70,7 +70,7 @@
       "id": "A05",
       "marks": 2,
       "question": "How does a nucleoid differ from a nucleus?",
-      "solution": "A nucleoid contains DNA without a nuclear envelope. A nucleus encloses DNA within an envelope.",
+      "solution": "A nucleoid is a region containing DNA in a prokaryotic cell. No nuclear membrane separates it from the cytoplasm. In contrast, a eukaryotic nucleus encloses its chromosomes within a double membrane called the nuclear envelope.",
       "rubric": [
         "A nucleoid contains DNA without a nuclear envelope.",
         "A nucleus encloses DNA within an envelope."
@@ -80,7 +80,7 @@
       "id": "A06",
       "marks": 2,
       "question": "What is the main role of mitochondria in aerobic cells?",
-      "solution": "They support aerobic respiration. They produce much of the cell’s ATP.",
+      "solution": "Mitochondria carry out major stages of aerobic respiration. They transfer energy from the breakdown of food into ATP, which the cell uses to power activities such as active transport and muscle contraction.",
       "rubric": [
         "They support aerobic respiration.",
         "They produce much of the cell’s ATP."
@@ -90,7 +90,7 @@
       "id": "A07",
       "marks": 2,
       "question": "Name two structures distinguishing a typical green plant cell from a cheek cell.",
-      "solution": "The plant cell has a cellulose wall. It also has chloroplasts.",
+      "solution": "A typical green leaf cell has a cellulose wall outside its plasma membrane and chloroplasts that capture light. A human cheek cell lacks both structures, although it also has a plasma membrane.",
       "rubric": [
         "The plant cell has a cellulose wall.",
         "It also has chloroplasts."
@@ -100,7 +100,7 @@
       "id": "A08",
       "marks": 2,
       "question": "How do lysosomes contribute to cell maintenance?",
-      "solution": "They contain digestive enzymes. They break down worn cellular components.",
+      "solution": "Lysosomes contain digestive enzymes enclosed by a membrane. They break down damaged cell parts and other material into smaller molecules. The cell can reuse some of these products to build new structures.",
       "rubric": [
         "They contain digestive enzymes.",
         "They break down worn cellular components."
@@ -110,7 +110,7 @@
       "id": "A09",
       "marks": 2,
       "question": "Why is the Golgi apparatus associated with packaging?",
-      "solution": "It modifies and sorts cell products. It packages them into vesicles.",
+      "solution": "The Golgi apparatus receives proteins and other materials in small vesicles. It modifies and sorts the materials, then encloses them in new vesicles for delivery to specific destinations inside or outside the cell.",
       "rubric": [
         "It modifies and sorts cell products.",
         "It packages them into vesicles."
@@ -120,7 +120,7 @@
       "id": "A10",
       "marks": 2,
       "question": "What does mitosis maintain in daughter nuclei?",
-      "solution": "It distributes copied genetic material. Chromosome number is generally preserved.",
+      "solution": "Mitosis normally preserves the chromosome number and genetic information of the parent nucleus. After DNA is copied, matching copies separate into two daughter nuclei. For example, a nucleus with sixteen chromosomes produces two nuclei with sixteen each.",
       "rubric": [
         "It distributes copied genetic material.",
         "Chromosome number is generally preserved."
@@ -130,7 +130,7 @@
       "id": "B01",
       "marks": 3,
       "question": "Distinguish diffusion from osmosis.",
-      "solution": "Diffusion describes net spreading down a concentration gradient. Osmosis specifically concerns water. Osmosis requires a selectively permeable boundary.",
+      "solution": "Diffusion is the net movement of particles from a region of higher concentration to one of lower concentration. A drop of dye spreading through water illustrates diffusion without a membrane. Osmosis specifically concerns water moving through a selectively permeable membrane. At equal pressure, water moves towards the side with more dissolved non-penetrating solute, as when a raisin swells in water.",
       "rubric": [
         "Diffusion describes net spreading down a concentration gradient.",
         "Osmosis specifically concerns water.",
@@ -141,7 +141,7 @@
       "id": "B02",
       "marks": 3,
       "question": "Why can plant cells become firm in dilute surroundings?",
-      "solution": "Water enters by osmosis. The cell contents press against the wall. The rigid wall resists expansion.",
+      "solution": "When the surrounding solution is more dilute than the cell sap, water enters through the selectively permeable membrane by osmosis. The central vacuole expands and pushes the living contents against the cell wall. The wall resists further expansion, so pressure builds inside the cell. This turgor pressure makes the cell firm and helps keep a soft plant stem upright.",
       "rubric": [
         "Water enters by osmosis.",
         "The cell contents press against the wall.",
@@ -152,7 +152,7 @@
       "id": "B03",
       "marks": 3,
       "question": "Relate chloroplasts and mitochondria in a leaf.",
-      "solution": "Chloroplasts manufacture carbohydrates using light. Mitochondria support respiration using organic fuels. Both contribute to energy transformations.",
+      "solution": "Chloroplasts capture light energy and use it to make sugars from carbon dioxide and water. Oxygen is released in the process. Mitochondria use oxygen during aerobic respiration to release energy from food and make ATP. The carbon dioxide and water produced can be used in photosynthesis. Respiration continues in darkness even when light is unavailable for photosynthesis.",
       "rubric": [
         "Chloroplasts manufacture carbohydrates using light.",
         "Mitochondria support respiration using organic fuels.",
@@ -163,7 +163,7 @@
       "id": "B04",
       "marks": 3,
       "question": "Explain why a cell secreting much protein may contain abundant rough ER.",
-      "solution": "Attached ribosomes synthesise proteins. The membrane system helps process them. Transport vesicles move them onward.",
+      "solution": "Proteins destined for secretion are generally made by ribosomes attached to the rough endoplasmic reticulum. Newly forming proteins enter this membrane system, where they fold and begin processing. Transport vesicles carry them towards the Golgi apparatus. A cell producing large quantities of digestive enzymes benefits from extensive rough ER because it provides space for many ribosomes to work simultaneously.",
       "rubric": [
         "Attached ribosomes synthesise proteins.",
         "The membrane system helps process them.",
@@ -174,7 +174,7 @@
       "id": "B05",
       "marks": 3,
       "question": "Why does an animal cell shrink in a hypertonic environment?",
-      "solution": "The outside has more effective non-penetrating solute. Water moves out by osmosis. Cell volume decreases.",
+      "solution": "A hypertonic solution contains a higher concentration of effective non-penetrating solutes than the cell interior. Water can move through the plasma membrane more readily than these solutes. Although water crosses in both directions, more water leaves than enters. The animal cell loses volume and shrinks. Unlike a plant cell, it has no rigid cell wall to retain an outer shape.",
       "rubric": [
         "The outside has more effective non-penetrating solute.",
         "Water moves out by osmosis.",
@@ -185,7 +185,7 @@
       "id": "B06",
       "marks": 3,
       "question": "A diploid parent nucleus has 16 chromosomes. Compare the products of mitosis and normal meiosis.",
-      "solution": "Mitosis gives two nuclei with 16 each. Meiosis gives four nuclei with 8 each. The latter halves the chromosome number.",
+      "solution": "The diploid number is sixteen, so the haploid number is eight. Mitosis produces two daughter nuclei, each with sixteen chromosomes. Meiosis separates homologous chromosomes in the first division and sister chromatids in the second. It produces four haploid nuclei with eight chromosomes each. Copying DNA before division doubles the DNA content without doubling the chromosome count at that stage.",
       "rubric": [
         "Mitosis gives two nuclei with 16 each.",
         "Meiosis gives four nuclei with 8 each.",
@@ -196,7 +196,7 @@
       "id": "B07",
       "marks": 3,
       "question": "Explain how cell division supports healing.",
-      "solution": "Cells near damage can divide. New cells replace lost cells. Tissue structure can be restored.",
+      "solution": "When skin is cut, some cells are lost and others are damaged. Surviving cells near the wound can copy their DNA and divide by mitosis. The daughter cells retain the chromosome number needed for normal function. As cells multiply, move into the gap and develop the appropriate tissue features, they help restore the protective covering over the wound.",
       "rubric": [
         "Cells near damage can divide.",
         "New cells replace lost cells.",
@@ -207,7 +207,7 @@
       "id": "B08",
       "marks": 3,
       "question": "Compare a cell wall with a plasma membrane.",
-      "solution": "The wall lies outside the membrane. It provides mechanical support. The membrane selectively controls molecular exchange.",
+      "solution": "A plant cell wall is a relatively rigid outer layer containing cellulose. It supports the cell and resists excessive expansion when water enters. The plasma membrane lies just inside the wall and selectively controls the exchange of substances. Both plant and animal cells have a plasma membrane, but animal cells lack a cellulose wall. The two boundaries therefore serve different purposes.",
       "rubric": [
         "The wall lies outside the membrane.",
         "It provides mechanical support.",
@@ -218,7 +218,7 @@
       "id": "B09",
       "marks": 3,
       "question": "Why can a larger digital image remain blurry?",
-      "solution": "Original details may be unresolved. Digital enlargement increases display size. It cannot reconstruct missing structural evidence.",
+      "solution": "A digital photograph stores a limited amount of detail in its pixels. If two nearby structures were recorded as one blurred patch, enlarging the image only spreads that patch over a larger area. Software may smooth the edges but cannot reliably recover the missing separation. A microscope with better resolving power and suitable focus is needed to record that detail.",
       "rubric": [
         "Original details may be unresolved.",
         "Digital enlargement increases display size.",
@@ -229,7 +229,7 @@
       "id": "B10",
       "marks": 3,
       "question": "How does a large plant vacuole support function?",
-      "solution": "It stores cell sap. It influences water balance. It contributes to turgor pressure.",
+      "solution": "A large central vacuole stores cell sap containing water, ions and other dissolved substances. When water enters by osmosis, the vacuole expands and presses the surrounding cytoplasm against the cell wall. The resulting turgor helps support soft plant tissues. When many cells lose water, their vacuoles shrink, turgor decreases and the leaves may begin to wilt.",
       "rubric": [
         "It stores cell sap.",
         "It influences water balance.",
@@ -240,7 +240,7 @@
       "id": "C01",
       "marks": 4,
       "question": "Trace a secreted protein through a eukaryotic cell.",
-      "solution": "Ribosomes on rough ER synthesise it. It travels in vesicles to the Golgi apparatus. The Golgi sorts and packages it. Vesicles fuse with the plasma membrane to release it.",
+      "solution": "A sufficiently dilute solution has fewer dissolved non-penetrating particles than the fluid inside either cell. Water therefore enters both cells by osmosis across their selectively permeable membranes. In the animal cell the membrane stretches as the cell gains volume. If the difference is large and sustained, the cell may burst. In the plant cell water enters the central vacuole and the expanding contents press against the cellulose wall. The wall resists that pressure, so the cell becomes firm or turgid. Eventually the pressure opposing entry can balance the osmotic tendency. The difference between the outcomes comes from the supporting wall, not from a different direction of water movement.",
       "rubric": [
         "Ribosomes on rough ER synthesise it.",
         "It travels in vesicles to the Golgi apparatus.",
@@ -252,7 +252,7 @@
       "id": "C02",
       "marks": 4,
       "question": "Compare a plant and animal cell in a sufficiently dilute solution.",
-      "solution": "Both tend to gain water. The animal cell can swell markedly. The plant cell develops turgor. Its wall limits expansion and helps prevent bursting.",
+      "solution": "Let the original diploid chromosome number be 2n. Normally meiosis makes gametes with n chromosomes, allowing fertilisation to restore 2n. Under the proposed condition, each parent contributes a gamete containing 2n chromosomes. Fusion gives 2n + 2n = 4n. If those offspring survive and reproduce under the same rule, each contributes 4n chromosomes and the next generation receives 8n. For example, parents with sixteen chromosomes would produce offspring with thirty-two and then sixty-four. The number would double at each generation instead of remaining constant. This prediction assumes that all products are viable and that gametes with the full chromosome number can continue to fuse.",
       "rubric": [
         "Both tend to gain water.",
         "The animal cell can swell markedly.",
@@ -264,7 +264,7 @@
       "id": "C03",
       "marks": 4,
       "question": "Starting with diploid parents, what would happen over generations if gametes always retained the full parental chromosome number and fused in pairs?",
-      "solution": "Meiosis normally halves the chromosome number. Without reduction, the first parents would produce gametes with two sets each. Fusion would produce a zygote with four sets. If its gametes retained all four sets, the next fusion would give eight sets, so the number would double each generation.",
+      "solution": "The photograph alone cannot establish that the cell is prokaryotic. A micrograph shows only what the preparation, section and instrument reveal. A thin slice through the edge of a eukaryotic cell may miss its nucleus entirely. Weak staining or poor resolution could also hide the nuclear boundary. Some specialised eukaryotic cells, including mature human red blood cells, normally lack a nucleus. To distinguish the possibilities, examine additional sections or intact cells, use a suitable stain and look for membrane-bound organelles. Evidence of DNA in a nucleoid without a nuclear envelope would support a prokaryotic identification. Failure to see one structure in one image is insufficient.",
       "rubric": [
         "Meiosis normally halves the chromosome number.",
         "Without reduction, the first parents would produce gametes with two sets each.",
@@ -276,7 +276,7 @@
       "id": "C04",
       "marks": 4,
       "question": "A micrograph lacks a visible nucleus. Does it establish a prokaryotic cell?",
-      "solution": "A prokaryote lacks a membrane-bound nucleus. An image may miss the nucleus in a section. Some specialised animal cells also lack nuclei. Check for other membrane-bound organelles and additional views.",
+      "solution": "The nucleus contains a gene carrying instructions for the protein. A copy of the relevant information leaves the nucleus as messenger RNA. Ribosomes associated with the rough endoplasmic reticulum read these instructions and join amino acids in the required order. The growing protein enters the endoplasmic reticulum, folds and is carried in a transport vesicle to the Golgi apparatus. The Golgi modifies and sorts it, then packages it into a secretory vesicle. When this vesicle fuses with the plasma membrane, the protein is released outside the cell. The membrane system allows the cell to move its product between compartments without releasing it freely into the cytoplasm.",
       "rubric": [
         "A prokaryote lacks a membrane-bound nucleus.",
         "An image may miss the nucleus in a section.",
@@ -288,7 +288,7 @@
       "id": "C05",
       "marks": 4,
       "question": "How do nucleus, ribosomes, Golgi apparatus and mitochondria cooperate in a secretory cell?",
-      "solution": "Nuclear DNA encodes proteins. Ribosomes assemble them. The Golgi modifies and dispatches products. Mitochondria supply ATP for cellular activities.",
+      "solution": "A secretory cell needs instructions, a site for assembly, a system for dispatch and a supply of energy. The nucleus holds the gene that specifies the protein. Messenger RNA carries the instructions to ribosomes, which link amino acids in the correct sequence. Proteins for export usually enter the rough endoplasmic reticulum and travel in vesicles to the Golgi apparatus. The Golgi modifies, sorts and packages them for release at the cell surface. Mitochondria supply much of the ATP needed for synthesis and transport. If the Golgi stopped working, a cell might still make protein but fail to process and deliver it correctly.",
       "rubric": [
         "Nuclear DNA encodes proteins.",
         "Ribosomes assemble them.",
@@ -300,7 +300,7 @@
       "id": "C06",
       "marks": 4,
       "question": "An object appears 20 mm long at 400-fold magnification. Calculate actual length in mm and micrometres.",
-      "solution": "Actual length equals image length divided by magnification. 20 ÷ 400 = 0.05 mm. One millimetre equals 1000 micrometres. Actual length is 50 micrometres.",
+      "solution": "Magnification compares the length of an image with the actual length of the object, using the same unit for both measurements. Here the image is 400 times as long as the object, so divide the measured image length by 400. The actual length is 20 mm ÷ 400 = 0.05 mm. To convert this to micrometres, use 1 mm = 1000 µm. Multiplying gives 0.05 × 1000 = 50 µm. Check by reversing the calculation. A 50 µm object enlarged 400 times would appear 20,000 µm long, which is 20 mm. The two required measurements are therefore 0.05 mm and 50 µm.",
       "rubric": [
         "Actual length equals image length divided by magnification.",
         "20 ÷ 400 = 0.05 mm.",
@@ -312,7 +312,7 @@
       "id": "C07",
       "marks": 4,
       "question": "Why are cells described as both structural and functional units?",
-      "solution": "Tissues are built from cells. Single cells can constitute whole organisms. Metabolic processes occur within cells. Organ function depends on coordinated cell activity.",
+      "solution": "Cells are structural units because every organism consists of one or more cells. In a multicellular organism, groups of specialised cells form tissues, and tissues combine to form organs. A leaf, for example, contains cells arranged into a protective surface and internal tissues. Cells are also functional units because life processes occur within them. Green leaf cells use chloroplasts to make food, while guard cells control the openings through which gases pass. In a single-celled organism such as Amoeba, one cell carries out feeding, respiration, waste removal and reproduction. These examples show how cells provide both the physical organisation of life and the activities that sustain it.",
       "rubric": [
         "Tissues are built from cells.",
         "Single cells can constitute whole organisms.",
@@ -324,7 +324,7 @@
       "id": "C08",
       "marks": 4,
       "question": "Two cells differ in energy demand. Predict a structural difference and state its limits.",
-      "solution": "An active muscle cell requires much ATP. It often contains many mitochondria. A less active cell may contain fewer. A single section cannot establish total organelle numbers.",
+      "solution": "If both cells depend mainly on aerobic respiration, the one with the greater sustained energy demand would usually contain more mitochondria or a greater total volume of mitochondria. Mitochondria supply ATP that supports activities such as muscle contraction and active transport. A continuously contracting heart muscle cell therefore needs considerable capacity for aerobic respiration. The prediction has limits. A larger cell might contain more mitochondria simply because of its size. Individual mitochondria can also differ in activity and internal membrane area. A fair comparison would examine similar cell volumes and measure ATP production or oxygen use under comparable conditions before drawing a firm conclusion.",
       "rubric": [
         "An active muscle cell requires much ATP.",
         "It often contains many mitochondria.",
@@ -336,7 +336,7 @@
       "id": "C09",
       "marks": 4,
       "question": "Describe plasmolysis in a plant cell exposed to concentrated non-penetrating solute.",
-      "solution": "Water leaves through the plasma membrane. The vacuole loses water. Living contents shrink. The membrane pulls away from parts of the rigid wall.",
+      "solution": "In a concentrated solution of a solute that cannot readily cross the plasma membrane, water leaves the plant cell by osmosis. The central vacuole loses water and becomes smaller. As the pressure of the living contents against the cell wall falls, the cell loses turgor. Continued water loss causes the protoplast to shrink and the plasma membrane to pull away from parts of the wall. This separation is called plasmolysis. The rigid cellulose wall largely retains its outline, so a visible gap can appear between it and the shrunken contents. If the cell remains viable, returning it to dilute surroundings can reverse the change.",
       "rubric": [
         "Water leaves through the plasma membrane.",
         "The vacuole loses water.",
@@ -348,7 +348,7 @@
       "id": "C10",
       "marks": 4,
       "question": "Compare mitosis and meiosis in division count, products and role.",
-      "solution": "One mitotic division produces two daughter nuclei. Two meiotic divisions normally give four nuclei. Mitosis preserves chromosome number for growth or repair. Meiosis halves chromosome number for sexual reproduction.",
+      "solution": "Mitosis involves one nuclear division after DNA replication and normally produces two daughter nuclei with the same chromosome number as the parent. It allows a multicellular organism to grow and replace damaged cells while retaining its chromosome complement. Meiosis involves two successive divisions after one round of DNA replication. Homologous chromosomes separate in the first division and sister chromatids separate in the second. A diploid starting cell generally yields four haploid nuclei that can differ genetically. In humans this reduction supports the formation of gametes. When two haploid gametes fuse, fertilisation restores the diploid chromosome number instead of doubling it at every generation.",
       "rubric": [
         "One mitotic division produces two daughter nuclei.",
         "Two meiotic divisions normally give four nuclei.",
