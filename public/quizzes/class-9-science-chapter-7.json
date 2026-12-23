@@ -249,6 +249,506 @@
       "correctAnswerId": "C",
       "difficulty": "Hard",
       "explanation": "Speed is squared in the formula, so the factor is 3²."
+    },
+    {
+      "id": "11",
+      "question": "What changes pull direction using one stationary grooved wheel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inclined plane"
+        },
+        {
+          "id": "B",
+          "text": "Second-class lever"
+        },
+        {
+          "id": "C",
+          "text": "Third-class lever"
+        },
+        {
+          "id": "D",
+          "text": "Fixed pulley"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The axle stays fixed as the wheel turns.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "What energy depends directly on cart speed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elastic potential energy"
+        },
+        {
+          "id": "B",
+          "text": "Chemical energy"
+        },
+        {
+          "id": "C",
+          "text": "Thermal energy"
+        },
+        {
+          "id": "D",
+          "text": "Kinetic energy"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Motion gives kinetic energy.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "What accounts for warmer brake pads?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elastic potential energy"
+        },
+        {
+          "id": "B",
+          "text": "Gravitational potential energy"
+        },
+        {
+          "id": "C",
+          "text": "Thermal energy"
+        },
+        {
+          "id": "D",
+          "text": "Kinetic energy"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Friction transfers energy into internal motion.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "What energy is stored in fuel before combustion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kinetic energy"
+        },
+        {
+          "id": "B",
+          "text": "Thermal energy"
+        },
+        {
+          "id": "C",
+          "text": "Chemical energy"
+        },
+        {
+          "id": "D",
+          "text": "Gravitational potential energy"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Chemical reactions release stored energy.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "Lift 1 kg through 2 m with g of 10 m/s². Find energy gain in J.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Multiply 1 × 10 × 2.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "16",
+      "question": "A 5 kg body moves at 4 m/s. Find kinetic energy in J.",
+      "options": [
+        {
+          "id": "A",
+          "text": "40"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Half of 5 times 4 squared is 40.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "17",
+      "question": "What machine lets a trolley climb a sloping board?",
+      "options": [
+        {
+          "id": "A",
+          "text": "First-class lever"
+        },
+        {
+          "id": "B",
+          "text": "Inclined plane"
+        },
+        {
+          "id": "C",
+          "text": "Fixed pulley"
+        },
+        {
+          "id": "D",
+          "text": "Second-class lever"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A longer travel distance reduces ideal effort.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "What does a compressed ideal spring store?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elastic potential energy"
+        },
+        {
+          "id": "B",
+          "text": "Thermal energy"
+        },
+        {
+          "id": "C",
+          "text": "Kinetic energy"
+        },
+        {
+          "id": "D",
+          "text": "Gravitational potential energy"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Deformation stores recoverable energy.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "Classify a seesaw with a central pivot.",
+      "options": [
+        {
+          "id": "A",
+          "text": "First-class lever"
+        },
+        {
+          "id": "B",
+          "text": "Second-class lever"
+        },
+        {
+          "id": "C",
+          "text": "Inclined plane"
+        },
+        {
+          "id": "D",
+          "text": "Fixed pulley"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The pivot lies between effort and load.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "How much energy in J does a 2 W device transfer in 5 s?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "0"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Multiply power by time.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "21",
+      "question": "A lever lifts 100 N using 50 N effort. Find mechanical advantage.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Divide load by effort.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "22",
+      "question": "A 10 N force acts along 0.5 m. Find work in J.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Multiply force by distance.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "What increases when a resting book is placed on a higher shelf at rest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elastic potential energy"
+        },
+        {
+          "id": "B",
+          "text": "Kinetic energy"
+        },
+        {
+          "id": "C",
+          "text": "Gravitational potential energy"
+        },
+        {
+          "id": "D",
+          "text": "Thermal energy"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Height relative to Earth increases.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "Speed doubles at fixed mass. By what factor does kinetic energy increase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Speed appears squared.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "A ramp rises 1 m over 3 m of slope. Find velocity ratio.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Effort travels three times the load rise.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "26",
+      "question": "A porter walks horizontally. Find work in joules by the vertical support force.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Force and displacement are perpendicular.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "Classify a wheelbarrow with load between wheel and handles.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inclined plane"
+        },
+        {
+          "id": "B",
+          "text": "Fixed pulley"
+        },
+        {
+          "id": "C",
+          "text": "Second-class lever"
+        },
+        {
+          "id": "D",
+          "text": "First-class lever"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "The load lies between pivot and effort.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "How many seconds does a 5 W motor need for 40 J?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Divide 40 by 5.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "29",
+      "question": "A motor does 72 J in 12 s. Find power in W.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Divide work by time.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "30",
+      "question": "Classify a forearm with biceps pulling between elbow and hand.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Second-class lever"
+        },
+        {
+          "id": "B",
+          "text": "First-class lever"
+        },
+        {
+          "id": "C",
+          "text": "Inclined plane"
+        },
+        {
+          "id": "D",
+          "text": "Third-class lever"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The effort lies between pivot and load.",
+      "difficulty": "Easy"
     }
   ]
 }
