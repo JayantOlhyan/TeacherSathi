@@ -249,6 +249,506 @@
       "correctAnswerId": "A",
       "explanation": "The matching turns are 72°, 144°, 216° and 288°. The question excludes 0° and 360°.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "The smallest matching rotation is 90°. Find the order.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Divide 360° by the smallest turn. The result is 4."
+    },
+    {
+      "id": "12",
+      "question": "Count square matches over 2 full turns excluding the start but including the finish.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "A square matches four times each turn. The result is 8."
+    },
+    {
+      "id": "13",
+      "question": "A design has 7 dots on its mirror axis and 3 to the left. How many in the full symmetric design?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "26"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Count axis dots once and off-axis dots twice. The result is 13."
+    },
+    {
+      "id": "14",
+      "question": "A dot and image are 10 cm apart. Find the dot’s distance from the mirror line in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "The line is halfway between them. The result is 5."
+    },
+    {
+      "id": "15",
+      "question": "A pinwheel has 3 identical equally spaced blades and no markings. Find its smallest matching turn in degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "123"
+        },
+        {
+          "id": "B",
+          "text": "122"
+        },
+        {
+          "id": "C",
+          "text": "120"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Each blade moves one equal step. The result is 120."
+    },
+    {
+      "id": "16",
+      "question": "A dot is 7 cm from a mirror line. Find the distance to its image in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "28"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The mirror bisects the joining segment. The result is 14."
+    },
+    {
+      "id": "17",
+      "question": "Count reflection axes of a regular 8-sided polygon.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "There are 4 axes through opposite vertices and 4 through opposite edge midpoints. The result is 8."
+    },
+    {
+      "id": "18",
+      "question": "A plain 7 cm by 4 cm rectangle has how many diagonal mirror lines?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "A diagonal would exchange unequal side lengths. The result is 0."
+    },
+    {
+      "id": "19",
+      "question": "A wheel has 8 evenly spaced identical spokes. How many gaps make a half turn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Count half the gaps. The result is 4."
+    },
+    {
+      "id": "20",
+      "question": "Find the smallest positive matching rotation in degrees for a regular 8-sided polygon.",
+      "options": [
+        {
+          "id": "A",
+          "text": "45"
+        },
+        {
+          "id": "B",
+          "text": "43"
+        },
+        {
+          "id": "C",
+          "text": "44"
+        },
+        {
+          "id": "D",
+          "text": "90"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Divide a full turn by the side count. The result is 45."
+    },
+    {
+      "id": "21",
+      "question": "A dot and image are 16 cm apart. Find the dot’s distance from the mirror line in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "The line is halfway between them. The result is 8."
+    },
+    {
+      "id": "22",
+      "question": "A design has 11 dots on its mirror axis and 5 to the left. How many in the full symmetric design?",
+      "options": [
+        {
+          "id": "A",
+          "text": "21"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Count axis dots once and off-axis dots twice. The result is 21."
+    },
+    {
+      "id": "23",
+      "question": "Find the smallest positive matching rotation in degrees for a regular 12-sided polygon.",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "28"
+        },
+        {
+          "id": "C",
+          "text": "32"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Divide a full turn by the side count. The result is 30."
+    },
+    {
+      "id": "24",
+      "question": "A pinwheel has 5 identical equally spaced blades and no markings. Find its smallest matching turn in degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "74"
+        },
+        {
+          "id": "B",
+          "text": "75"
+        },
+        {
+          "id": "C",
+          "text": "72"
+        },
+        {
+          "id": "D",
+          "text": "73"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Each blade moves one equal step. The result is 72."
+    },
+    {
+      "id": "25",
+      "question": "Count reflection axes of a regular 12-sided polygon.",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "There are 6 axes through opposite vertices and 6 through opposite edge midpoints. The result is 12."
+    },
+    {
+      "id": "26",
+      "question": "Count square matches over 3 full turns excluding the start but including the finish.",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "A square matches four times each turn. The result is 12."
+    },
+    {
+      "id": "27",
+      "question": "A dot is 11 cm from a mirror line. Find the distance to its image in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "22"
+        },
+        {
+          "id": "B",
+          "text": "44"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "The mirror bisects the joining segment. The result is 22."
+    },
+    {
+      "id": "28",
+      "question": "A wheel has 12 evenly spaced identical spokes. How many gaps make a half turn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Count half the gaps. The result is 6."
+    },
+    {
+      "id": "29",
+      "question": "The smallest matching rotation is 60°. Find the order.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Divide 360° by the smallest turn. The result is 6."
+    },
+    {
+      "id": "30",
+      "question": "A plain 11 cm by 6 cm rectangle has how many diagonal mirror lines?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "A diagonal would exchange unequal side lengths. The result is 0."
     }
   ]
 }
