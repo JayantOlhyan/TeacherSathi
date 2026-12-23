@@ -249,6 +249,506 @@
       "correctAnswerId": "D",
       "explanation": "The largest is 9631 and the smallest is 1369. Subtracting gives 8262.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "How often does digit 3 appear on pages 1 through 34?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "There are five tens appearances and 4 units appearances. The result is 9."
+    },
+    {
+      "id": "12",
+      "question": "Add 32 to its reversal.",
+      "options": [
+        {
+          "id": "A",
+          "text": "110"
+        },
+        {
+          "id": "B",
+          "text": "55"
+        },
+        {
+          "id": "C",
+          "text": "53"
+        },
+        {
+          "id": "D",
+          "text": "52"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Each digit appears once as tens and once as units. The result is 55."
+    },
+    {
+      "id": "13",
+      "question": "A cell must beat both neighbours 74 and 38. Find the smallest possible integer.",
+      "options": [
+        {
+          "id": "A",
+          "text": "76"
+        },
+        {
+          "id": "B",
+          "text": "78"
+        },
+        {
+          "id": "C",
+          "text": "75"
+        },
+        {
+          "id": "D",
+          "text": "37"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Go one above the larger neighbour. The result is 75."
+    },
+    {
+      "id": "14",
+      "question": "Find the positive difference between 93 and its reversal.",
+      "options": [
+        {
+          "id": "A",
+          "text": "57"
+        },
+        {
+          "id": "B",
+          "text": "108"
+        },
+        {
+          "id": "C",
+          "text": "54"
+        },
+        {
+          "id": "D",
+          "text": "53"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Swapping tens and units gives nine times the digit gap. The result is 54."
+    },
+    {
+      "id": "15",
+      "question": "Find the digit sum of 3844.",
+      "options": [
+        {
+          "id": "A",
+          "text": "19"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Add all four digits ignoring their positions. The result is 19."
+    },
+    {
+      "id": "16",
+      "question": "Find the largest three-digit number with digit sum 12.",
+      "options": [
+        {
+          "id": "A",
+          "text": "931"
+        },
+        {
+          "id": "B",
+          "text": "930"
+        },
+        {
+          "id": "C",
+          "text": "933"
+        },
+        {
+          "id": "D",
+          "text": "927"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Hard",
+      "explanation": "Maximise hundreds first then tens. The result is 930."
+    },
+    {
+      "id": "17",
+      "question": "The tens digit is 3 and the digit sum is 11. Find the two-digit number.",
+      "options": [
+        {
+          "id": "A",
+          "text": "40"
+        },
+        {
+          "id": "B",
+          "text": "19"
+        },
+        {
+          "id": "C",
+          "text": "38"
+        },
+        {
+          "id": "D",
+          "text": "76"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Subtract the tens digit from 11 for the units place. The result is 38."
+    },
+    {
+      "id": "18",
+      "question": "What is the smallest four-digit number using 0, 3, 9 and 4 once each?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3049"
+        },
+        {
+          "id": "B",
+          "text": "3050"
+        },
+        {
+          "id": "C",
+          "text": "3046"
+        },
+        {
+          "id": "D",
+          "text": "3048"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Start with the smallest nonzero digit and arrange the rest in ascending order. The result is 3049."
+    },
+    {
+      "id": "19",
+      "question": "Find the next palindrome after 3223.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6666"
+        },
+        {
+          "id": "B",
+          "text": "3331"
+        },
+        {
+          "id": "C",
+          "text": "3330"
+        },
+        {
+          "id": "D",
+          "text": "3333"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Increase both middle digits by one. The result is 3333."
+    },
+    {
+      "id": "20",
+      "question": "Reverse the digits of 3042.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2400"
+        },
+        {
+          "id": "B",
+          "text": "2403"
+        },
+        {
+          "id": "C",
+          "text": "2406"
+        },
+        {
+          "id": "D",
+          "text": "2402"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Write the units digit first and the thousands digit last. The result is 2403."
+    },
+    {
+      "id": "21",
+      "question": "Reverse the digits of 5062.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2608"
+        },
+        {
+          "id": "B",
+          "text": "1302"
+        },
+        {
+          "id": "C",
+          "text": "2606"
+        },
+        {
+          "id": "D",
+          "text": "2605"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Write the units digit first and the thousands digit last. The result is 2605."
+    },
+    {
+      "id": "22",
+      "question": "How often does digit 5 appear on pages 1 through 54?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Hard",
+      "explanation": "There are five tens appearances and 5 units appearances. The result is 10."
+    },
+    {
+      "id": "23",
+      "question": "Add 52 to its reversal.",
+      "options": [
+        {
+          "id": "A",
+          "text": "77"
+        },
+        {
+          "id": "B",
+          "text": "154"
+        },
+        {
+          "id": "C",
+          "text": "78"
+        },
+        {
+          "id": "D",
+          "text": "79"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Each digit appears once as tens and once as units. The result is 77."
+    },
+    {
+      "id": "24",
+      "question": "Find the next palindrome after 5225.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5336"
+        },
+        {
+          "id": "B",
+          "text": "2667"
+        },
+        {
+          "id": "C",
+          "text": "5333"
+        },
+        {
+          "id": "D",
+          "text": "5335"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Increase both middle digits by one. The result is 5335."
+    },
+    {
+      "id": "25",
+      "question": "A cell must beat both neighbours 114 and 58. Find the smallest possible integer.",
+      "options": [
+        {
+          "id": "A",
+          "text": "116"
+        },
+        {
+          "id": "B",
+          "text": "115"
+        },
+        {
+          "id": "C",
+          "text": "113"
+        },
+        {
+          "id": "D",
+          "text": "118"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Go one above the larger neighbour. The result is 115."
+    },
+    {
+      "id": "26",
+      "question": "Find the digit sum of 5864.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "21"
+        },
+        {
+          "id": "C",
+          "text": "26"
+        },
+        {
+          "id": "D",
+          "text": "23"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Easy",
+      "explanation": "Add all four digits ignoring their positions. The result is 23."
+    },
+    {
+      "id": "27",
+      "question": "Find the positive difference between 95 and its reversal.",
+      "options": [
+        {
+          "id": "A",
+          "text": "34"
+        },
+        {
+          "id": "B",
+          "text": "37"
+        },
+        {
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "id": "D",
+          "text": "35"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Swapping tens and units gives nine times the digit gap. The result is 36."
+    },
+    {
+      "id": "28",
+      "question": "The tens digit is 5 and the digit sum is 11. Find the two-digit number.",
+      "options": [
+        {
+          "id": "A",
+          "text": "58"
+        },
+        {
+          "id": "B",
+          "text": "59"
+        },
+        {
+          "id": "C",
+          "text": "56"
+        },
+        {
+          "id": "D",
+          "text": "57"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Medium",
+      "explanation": "Subtract the tens digit from 11 for the units place. The result is 56."
+    },
+    {
+      "id": "29",
+      "question": "What is the smallest four-digit number using 0, 5, 9 and 6 once each?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5069"
+        },
+        {
+          "id": "B",
+          "text": "5072"
+        },
+        {
+          "id": "C",
+          "text": "5070"
+        },
+        {
+          "id": "D",
+          "text": "5071"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Start with the smallest nonzero digit and arrange the rest in ascending order. The result is 5069."
+    },
+    {
+      "id": "30",
+      "question": "Find the largest three-digit number with digit sum 14.",
+      "options": [
+        {
+          "id": "A",
+          "text": "950"
+        },
+        {
+          "id": "B",
+          "text": "1900"
+        },
+        {
+          "id": "C",
+          "text": "948"
+        },
+        {
+          "id": "D",
+          "text": "951"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Maximise hundreds first then tens. The result is 950."
     }
   ]
 }
