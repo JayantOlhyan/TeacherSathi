@@ -1,20 +1,19 @@
-import { Metadata } from "next";
+import type { Metadata } from "next";
+import { getVideoChapter } from "@/lib/data/verifiedVideos";
 
-export async function generateMetadata({ params }: { params: { grade: string; subject: string; chapter: string } }): Promise<Metadata> {
-  const subj = params.subject ? params.subject.charAt(0).toUpperCase() + params.subject.slice(1) : 'Subject';
-  const chap = params.chapter.replace(/[-_]/g, ' ').replace(/\b\w/g, (l) => l.toUpperCase());
-  
-  let titleStr = `${chap} Video Lesson`;
-  if (titleStr.length > 40) titleStr = titleStr.slice(0, 37) + "...";
-
-  let desc = `Watch AI animated video lessons and visual explanations for ${subj} ${chap}. Make learning interactive and engaging for government school students in India.`;
-  if (desc.length < 150) desc += " Enhance classroom focus.";
-  if (desc.length > 160) desc = desc.slice(0, 157) + "...";
-  while (desc.length < 150) desc += " Watch now.";
-
+export function generateMetadata({ params }: {
+  params: { grade: string; subject: string; chapter: string; locale: string };
+}): Metadata {
+  const { grade, subject, chapter, locale } = params;
+  const lesson = getVideoChapter(grade, subject, chapter);
+  if (!lesson) return { robots: { index: false } };
+  const hi = locale === "hi";
+  const title = hi ? lesson.info.hi : lesson.info.en;
   return {
-    title: titleStr,
-    description: desc,
+    title: hi ? `${title} | वीडियो पाठ` : `${title} | Video lesson`,
+    description: hi
+      ? `${title} का वीडियो देखें, मुख्य बिंदु पढ़ें और अभ्यास प्रश्न हल करें।`
+      : `Watch the ${lesson.className} ${lesson.subjectName} lesson on ${title}, review the key ideas and try the chapter quiz.`,
   };
 }
 
