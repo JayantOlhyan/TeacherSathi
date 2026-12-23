@@ -249,6 +249,506 @@
       "correctAnswerId": "A",
       "difficulty": "Hard",
       "explanation": "An interior angle exceeding 180° creates an inward corner."
+    },
+    {
+      "id": "11",
+      "question": "A rhombus has diagonals 12 and 16. Find its side.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Hard",
+      "explanation": "Half-diagonals are perpendicular legs of a scaled 3–4–5 triangle. The result is 10."
+    },
+    {
+      "id": "12",
+      "question": "A parallelogram diagonal is 14 cm. Find the distance in cm from its endpoint to the diagonal intersection.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Diagonals bisect each other. The result is 7."
+    },
+    {
+      "id": "13",
+      "question": "A rectangle diagonal measures 10. Find the distance from any vertex to the diagonal intersection.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Equal diagonals bisect each other. The result is 5."
+    },
+    {
+      "id": "14",
+      "question": "A median of length 21 meets centroid G. Find vertex distance to G.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "17"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "The vertex receives two thirds of the median. The result is 14."
+    },
+    {
+      "id": "15",
+      "question": "A parallelogram has angle 30°. Find an adjacent angle in degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "152"
+        },
+        {
+          "id": "B",
+          "text": "150"
+        },
+        {
+          "id": "C",
+          "text": "151"
+        },
+        {
+          "id": "D",
+          "text": "149"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Consecutive angles are supplementary. The result is 150."
+    },
+    {
+      "id": "16",
+      "question": "Three quadrilateral angles are 80°, 100° and 70°. Find the fourth in degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "110"
+        },
+        {
+          "id": "B",
+          "text": "108"
+        },
+        {
+          "id": "C",
+          "text": "220"
+        },
+        {
+          "id": "D",
+          "text": "113"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Easy",
+      "explanation": "Remove the known angles from 360°. The result is 110."
+    },
+    {
+      "id": "17",
+      "question": "In triangle ABC the segment joining midpoints of AB and AC measures 4. Find BC.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The midpoint segment equals half the base. The result is 8."
+    },
+    {
+      "id": "18",
+      "question": "Adjacent parallelogram sides are 3 and 4. Find perimeter.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Opposite sides match. The result is 14."
+    },
+    {
+      "id": "19",
+      "question": "Join consecutive side midpoints of a quadrilateral with diagonals 6 and 14. Find the resulting perimeter.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "17"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "19"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Each new edge equals half a diagonal and both diagonals occur twice. The result is 20."
+    },
+    {
+      "id": "20",
+      "question": "A rhombus has perimeter 28 cm. Find its side in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Divide by four equal sides. The result is 7."
+    },
+    {
+      "id": "21",
+      "question": "Three quadrilateral angles are 80°, 100° and 110°. Find the fourth in degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "67"
+        },
+        {
+          "id": "B",
+          "text": "71"
+        },
+        {
+          "id": "C",
+          "text": "70"
+        },
+        {
+          "id": "D",
+          "text": "35"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Remove the known angles from 360°. The result is 70."
+    },
+    {
+      "id": "22",
+      "question": "A parallelogram has angle 50°. Find an adjacent angle in degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "128"
+        },
+        {
+          "id": "B",
+          "text": "65"
+        },
+        {
+          "id": "C",
+          "text": "130"
+        },
+        {
+          "id": "D",
+          "text": "129"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Easy",
+      "explanation": "Consecutive angles are supplementary. The result is 130."
+    },
+    {
+      "id": "23",
+      "question": "A median of length 33 meets centroid G. Find vertex distance to G.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "21"
+        },
+        {
+          "id": "C",
+          "text": "23"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The vertex receives two thirds of the median. The result is 22."
+    },
+    {
+      "id": "24",
+      "question": "A rectangle diagonal measures 16. Find the distance from any vertex to the diagonal intersection.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Equal diagonals bisect each other. The result is 8."
+    },
+    {
+      "id": "25",
+      "question": "A rhombus has diagonals 18 and 24. Find its side.",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "C",
+      "difficulty": "Hard",
+      "explanation": "Half-diagonals are perpendicular legs of a scaled 3–4–5 triangle. The result is 15."
+    },
+    {
+      "id": "26",
+      "question": "In triangle ABC the segment joining midpoints of AB and AC measures 6. Find BC.",
+      "options": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "The midpoint segment equals half the base. The result is 12."
+    },
+    {
+      "id": "27",
+      "question": "Adjacent parallelogram sides are 5 and 6. Find perimeter.",
+      "options": [
+        {
+          "id": "A",
+          "text": "44"
+        },
+        {
+          "id": "B",
+          "text": "22"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Medium",
+      "explanation": "Opposite sides match. The result is 22."
+    },
+    {
+      "id": "28",
+      "question": "A rhombus has perimeter 44 cm. Find its side in cm.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "22"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctAnswerId": "A",
+      "difficulty": "Medium",
+      "explanation": "Divide by four equal sides. The result is 11."
+    },
+    {
+      "id": "29",
+      "question": "Join consecutive side midpoints of a quadrilateral with diagonals 10 and 22. Find the resulting perimeter.",
+      "options": [
+        {
+          "id": "A",
+          "text": "64"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "33"
+        },
+        {
+          "id": "D",
+          "text": "32"
+        }
+      ],
+      "correctAnswerId": "D",
+      "difficulty": "Medium",
+      "explanation": "Each new edge equals half a diagonal and both diagonals occur twice. The result is 32."
+    },
+    {
+      "id": "30",
+      "question": "A parallelogram diagonal is 22 cm. Find the distance in cm from its endpoint to the diagonal intersection.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctAnswerId": "B",
+      "difficulty": "Easy",
+      "explanation": "Diagonals bisect each other. The result is 11."
     }
   ]
 }
