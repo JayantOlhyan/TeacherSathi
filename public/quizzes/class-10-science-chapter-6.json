@@ -249,6 +249,506 @@
       "correctAnswerId": "A",
       "explanation": "Insulin lowers elevated glucose, reducing the stimulus for its own release.",
       "difficulty": "Hard"
+    },
+    {
+      "id": "11",
+      "question": "Which forebrain region helps plan voluntary movements?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Medulla"
+        },
+        {
+          "id": "B",
+          "text": "Cerebrum"
+        },
+        {
+          "id": "C",
+          "text": "Pituitary"
+        },
+        {
+          "id": "D",
+          "text": "Spinal cord"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Conscious decisions involve cerebral regions.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "12",
+      "question": "What hindbrain region regulates blood pressure?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cerebellum"
+        },
+        {
+          "id": "B",
+          "text": "Cerebrum"
+        },
+        {
+          "id": "C",
+          "text": "Spinal cord"
+        },
+        {
+          "id": "D",
+          "text": "Medulla"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Medullary centres control automatic functions.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "What plant hormone promotes bolting and stem elongation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cytokinin"
+        },
+        {
+          "id": "B",
+          "text": "Abscisic acid"
+        },
+        {
+          "id": "C",
+          "text": "Gibberellin"
+        },
+        {
+          "id": "D",
+          "text": "Auxin"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Gibberellins stimulate internode growth.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "A pollen tube follows chemical signals. Name the response.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Geotropism"
+        },
+        {
+          "id": "B",
+          "text": "Chemotropism"
+        },
+        {
+          "id": "C",
+          "text": "Thigmotropism"
+        },
+        {
+          "id": "D",
+          "text": "Phototropism"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Chemical cues determine direction.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "15",
+      "question": "What helps cyclists coordinate balance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Medulla"
+        },
+        {
+          "id": "B",
+          "text": "Pituitary"
+        },
+        {
+          "id": "C",
+          "text": "Cerebellum"
+        },
+        {
+          "id": "D",
+          "text": "Spinal cord"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "It coordinates muscle activity and posture.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "What accumulates on a shoot's shaded side during bending?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Abscisic acid"
+        },
+        {
+          "id": "B",
+          "text": "Auxin"
+        },
+        {
+          "id": "C",
+          "text": "Adrenaline"
+        },
+        {
+          "id": "D",
+          "text": "Gibberellin"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Extra elongation there bends shoots towards light.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "17",
+      "question": "Which growth inhibitor closes stomata during drought?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Abscisic acid"
+        },
+        {
+          "id": "B",
+          "text": "Adrenaline"
+        },
+        {
+          "id": "C",
+          "text": "Auxin"
+        },
+        {
+          "id": "D",
+          "text": "Gibberellin"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "This hormone reduces water loss.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "Where does chemical signalling bridge neurons?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Receptor"
+        },
+        {
+          "id": "B",
+          "text": "Axon"
+        },
+        {
+          "id": "C",
+          "text": "Synapse"
+        },
+        {
+          "id": "D",
+          "text": "Dendrite"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Transmitters cross a narrow gap.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "What causes a tendril to curl around a support?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phototropism"
+        },
+        {
+          "id": "B",
+          "text": "Chemotropism"
+        },
+        {
+          "id": "C",
+          "text": "Geotropism"
+        },
+        {
+          "id": "D",
+          "text": "Thigmotropism"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Unequal growth follows touch.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "Where can a hand withdrawal reflex be coordinated before conscious awareness?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Spinal cord"
+        },
+        {
+          "id": "B",
+          "text": "Cerebrum"
+        },
+        {
+          "id": "C",
+          "text": "Medulla"
+        },
+        {
+          "id": "D",
+          "text": "Cerebellum"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Short spinal circuits activate motor neurons.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "What prepares humans for rapid action during alarm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gibberellin"
+        },
+        {
+          "id": "B",
+          "text": "Adrenaline"
+        },
+        {
+          "id": "C",
+          "text": "Cytokinin"
+        },
+        {
+          "id": "D",
+          "text": "Abscisic acid"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Adrenal secretion increases heart rate.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "22",
+      "question": "Which branching part carries signals towards a neuron's cell body?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Receptor"
+        },
+        {
+          "id": "B",
+          "text": "Synapse"
+        },
+        {
+          "id": "C",
+          "text": "Dendrite"
+        },
+        {
+          "id": "D",
+          "text": "Axon"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Dendrites receive incoming signals.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "A shoot curves towards a window. Name the response.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hydrotropism"
+        },
+        {
+          "id": "B",
+          "text": "Geotropism"
+        },
+        {
+          "id": "C",
+          "text": "Phototropism"
+        },
+        {
+          "id": "D",
+          "text": "Thigmotropism"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Light determines growth direction.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "24",
+      "question": "What guides roots towards wetter ground under equal gravity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thigmotropism"
+        },
+        {
+          "id": "B",
+          "text": "Geotropism"
+        },
+        {
+          "id": "C",
+          "text": "Phototropism"
+        },
+        {
+          "id": "D",
+          "text": "Hydrotropism"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Growth follows moisture gradients.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "What detects stimuli at the start of reflex pathways?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Receptor"
+        },
+        {
+          "id": "B",
+          "text": "Axon"
+        },
+        {
+          "id": "C",
+          "text": "Synapse"
+        },
+        {
+          "id": "D",
+          "text": "Dendrite"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Sensory structures respond to stimuli.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "A root grows down in uniformly moist darkness. Why?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chemotropism"
+        },
+        {
+          "id": "B",
+          "text": "Geotropism"
+        },
+        {
+          "id": "C",
+          "text": "Thigmotropism"
+        },
+        {
+          "id": "D",
+          "text": "Phototropism"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Gravity guides root growth.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "Which gland releases growth hormone?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pituitary"
+        },
+        {
+          "id": "B",
+          "text": "Cerebellum"
+        },
+        {
+          "id": "C",
+          "text": "Cerebrum"
+        },
+        {
+          "id": "D",
+          "text": "Spinal cord"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Pituitary secretions regulate growth.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "What is the functional name for a muscle executing a reflex?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dendrite"
+        },
+        {
+          "id": "B",
+          "text": "Axon"
+        },
+        {
+          "id": "C",
+          "text": "Synapse"
+        },
+        {
+          "id": "D",
+          "text": "Effector"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "The muscle produces the final action.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "Which hormone promotes cell division in plant tissues?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Abscisic acid"
+        },
+        {
+          "id": "B",
+          "text": "Adrenaline"
+        },
+        {
+          "id": "C",
+          "text": "Gibberellin"
+        },
+        {
+          "id": "D",
+          "text": "Cytokinin"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Cytokinins stimulate cytokinesis.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "What long fibre carries impulses away from a neuron's cell body?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Axon"
+        },
+        {
+          "id": "B",
+          "text": "Dendrite"
+        },
+        {
+          "id": "C",
+          "text": "Synapse"
+        },
+        {
+          "id": "D",
+          "text": "Receptor"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Signals travel to axon terminals.",
+      "difficulty": "Easy"
     }
   ]
 }
