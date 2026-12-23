@@ -724,6 +724,31 @@
       "difficulty": "Hard",
       "correctAnswerId": "B",
       "explanation": "Moving from a Himalayan valley to a river delta and then a beach lets readers compare very different environments."
+    },
+    {
+      "id": "30",
+      "question": "Which test could establish the true slope at Magnetic Hill without relying on appearances?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Count people watching the cars."
+        },
+        {
+          "id": "B",
+          "text": "Ask drivers which way the road appears to slope."
+        },
+        {
+          "id": "C",
+          "text": "Compare the colours of passing cars."
+        },
+        {
+          "id": "D",
+          "text": "Measure both ends against the same reference level."
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Measured heights reveal the real slope even if the horizon misleads observers.",
+      "difficulty": "Hard"
     }
   ]
 }
