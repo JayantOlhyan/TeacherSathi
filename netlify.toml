@@ -4,3 +4,6 @@
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
+
+[context.deploy-preview]
+  command = "python3 scripts/curriculum/preview_sources.py && npm run build"
