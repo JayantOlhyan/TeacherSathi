@@ -249,6 +249,506 @@
       "correctAnswerId": "B",
       "difficulty": "Hard",
       "explanation": "Tectonic processes raise the region while a river cuts into its surface."
+    },
+    {
+      "id": "11",
+      "question": "Layers bending under compression. Which process fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Folding"
+        },
+        {
+          "id": "B",
+          "text": "Frost action"
+        },
+        {
+          "id": "C",
+          "text": "Abrasion"
+        },
+        {
+          "id": "D",
+          "text": "Volcanism"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Folding — pressure deforms strata.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "12",
+      "question": "River mouth accumulation. Which feature fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dune"
+        },
+        {
+          "id": "B",
+          "text": "Delta"
+        },
+        {
+          "id": "C",
+          "text": "Meander"
+        },
+        {
+          "id": "D",
+          "text": "Moraine"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Delta — slower flow deposits material.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "13",
+      "question": "River bend. Which feature fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Moraine"
+        },
+        {
+          "id": "B",
+          "text": "Delta"
+        },
+        {
+          "id": "C",
+          "text": "Meander"
+        },
+        {
+          "id": "D",
+          "text": "Dune"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Meander — outer banks erode.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "14",
+      "question": "Water freezes and expands in rock cracks. What does the case most directly show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A U-shaped profile can indicate earlier ice movement."
+        },
+        {
+          "id": "B",
+          "text": "Repeated freezing can widen cracks without transporting debris."
+        },
+        {
+          "id": "C",
+          "text": "Compression contributes to uplift of the Himalayas."
+        },
+        {
+          "id": "D",
+          "text": "Removal of sediment from a bank can gradually shift a river’s channel."
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Weathering — Breakdown of rock in place. Repeated freezing can widen cracks without transporting debris.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "15",
+      "question": "Magma reaching surface. Which process fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frost action"
+        },
+        {
+          "id": "B",
+          "text": "Abrasion"
+        },
+        {
+          "id": "C",
+          "text": "Folding"
+        },
+        {
+          "id": "D",
+          "text": "Volcanism"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Volcanism — eruptions build land.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "16",
+      "question": "The Indian and Eurasian plates converge. Which conclusion is best supported by this example?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compression contributes to uplift of the Himalayas."
+        },
+        {
+          "id": "B",
+          "text": "Repeated accumulation may build a delta."
+        },
+        {
+          "id": "C",
+          "text": "A U-shaped profile can indicate earlier ice movement."
+        },
+        {
+          "id": "D",
+          "text": "Repeated freezing can widen cracks without transporting debris."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Plate tectonics — Movement and interaction of Earth’s lithospheric plates. Compression contributes to uplift of the Himalayas.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "17",
+      "question": "Blocks shifting along fractures. Which process fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Abrasion"
+        },
+        {
+          "id": "B",
+          "text": "Volcanism"
+        },
+        {
+          "id": "C",
+          "text": "Folding"
+        },
+        {
+          "id": "D",
+          "text": "Faulting"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Faulting — stress displaces rocks.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "18",
+      "question": "A river slows and drops sediment near its mouth. What can a student infer from this case?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Repeated accumulation may build a delta."
+        },
+        {
+          "id": "B",
+          "text": "Removal of sediment from a bank can gradually shift a river’s channel."
+        },
+        {
+          "id": "C",
+          "text": "Compression contributes to uplift of the Himalayas."
+        },
+        {
+          "id": "D",
+          "text": "A U-shaped profile can indicate earlier ice movement."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Deposition — Accumulation of material transported by water, ice or wind. Repeated accumulation may build a delta.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "19",
+      "question": "Accumulation of material transported by water, ice or wind. Which concept has this meaning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "plate tectonics"
+        },
+        {
+          "id": "B",
+          "text": "deposition"
+        },
+        {
+          "id": "C",
+          "text": "weathering"
+        },
+        {
+          "id": "D",
+          "text": "erosion"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "A river slows and drops sediment near its mouth. Repeated accumulation may build a delta.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "A surface feature shaped by moving ice. Which label fits this description?",
+      "options": [
+        {
+          "id": "A",
+          "text": "erosion"
+        },
+        {
+          "id": "B",
+          "text": "deposition"
+        },
+        {
+          "id": "C",
+          "text": "glacial landform"
+        },
+        {
+          "id": "D",
+          "text": "weathering"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "A mountain valley has a broad floor and steep sides after glaciation. A U-shaped profile can indicate earlier ice movement.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "Windblown sand pile. Which feature fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Moraine"
+        },
+        {
+          "id": "B",
+          "text": "Dune"
+        },
+        {
+          "id": "C",
+          "text": "Sea arch"
+        },
+        {
+          "id": "D",
+          "text": "Delta"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Dune — wind loses energy.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "22",
+      "question": "Pebbles scraping riverbeds. Which process fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Folding"
+        },
+        {
+          "id": "B",
+          "text": "Volcanism"
+        },
+        {
+          "id": "C",
+          "text": "Abrasion"
+        },
+        {
+          "id": "D",
+          "text": "Faulting"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Abrasion — friction wears surfaces.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "23",
+      "question": "A mountain valley has a broad floor and steep sides after glaciation. Which statement best interprets this evidence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A U-shaped profile can indicate earlier ice movement."
+        },
+        {
+          "id": "B",
+          "text": "Compression contributes to uplift of the Himalayas."
+        },
+        {
+          "id": "C",
+          "text": "Repeated freezing can widen cracks without transporting debris."
+        },
+        {
+          "id": "D",
+          "text": "Removal of sediment from a bank can gradually shift a river’s channel."
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Glacial landform — A surface feature shaped by moving ice. A U-shaped profile can indicate earlier ice movement.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "24",
+      "question": "Removal of surface material by moving agents. What is the term for this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "deposition"
+        },
+        {
+          "id": "B",
+          "text": "plate tectonics"
+        },
+        {
+          "id": "C",
+          "text": "glacial landform"
+        },
+        {
+          "id": "D",
+          "text": "erosion"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "A fast river cuts into a bank and carries sediment away. Removal of sediment from a bank can gradually shift a river’s channel.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "Movement and interaction of Earth’s lithospheric plates. Which idea is defined here?",
+      "options": [
+        {
+          "id": "A",
+          "text": "plate tectonics"
+        },
+        {
+          "id": "B",
+          "text": "deposition"
+        },
+        {
+          "id": "C",
+          "text": "weathering"
+        },
+        {
+          "id": "D",
+          "text": "erosion"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "The Indian and Eurasian plates converge. Compression contributes to uplift of the Himalayas.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "Coastal headland opening. Which feature fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dune"
+        },
+        {
+          "id": "B",
+          "text": "Delta"
+        },
+        {
+          "id": "C",
+          "text": "Moraine"
+        },
+        {
+          "id": "D",
+          "text": "Sea arch"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Sea arch — waves enlarge caves.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "27",
+      "question": "Glacial debris ridge. Which feature fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meander"
+        },
+        {
+          "id": "B",
+          "text": "Moraine"
+        },
+        {
+          "id": "C",
+          "text": "Dune"
+        },
+        {
+          "id": "D",
+          "text": "Delta"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Moraine — ice transports material.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "28",
+      "question": "A fast river cuts into a bank and carries sediment away. Which observation explains why this matters?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compression contributes to uplift of the Himalayas."
+        },
+        {
+          "id": "B",
+          "text": "A U-shaped profile can indicate earlier ice movement."
+        },
+        {
+          "id": "C",
+          "text": "Removal of sediment from a bank can gradually shift a river’s channel."
+        },
+        {
+          "id": "D",
+          "text": "Repeated accumulation may build a delta."
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Erosion — Removal of surface material by moving agents. Removal of sediment from a bank can gradually shift a river’s channel.",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "29",
+      "question": "Breakdown of rock in place. Which entry belongs beside this definition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "erosion"
+        },
+        {
+          "id": "B",
+          "text": "weathering"
+        },
+        {
+          "id": "C",
+          "text": "glacial landform"
+        },
+        {
+          "id": "D",
+          "text": "plate tectonics"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Water freezes and expands in rock cracks. Repeated freezing can widen cracks without transporting debris.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "Water freezing inside cracks. Which process fits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Volcanism"
+        },
+        {
+          "id": "B",
+          "text": "Folding"
+        },
+        {
+          "id": "C",
+          "text": "Abrasion"
+        },
+        {
+          "id": "D",
+          "text": "Frost action"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Frost action — expansion splits rocks.",
+      "difficulty": "Medium"
     }
   ]
 }
