@@ -249,6 +249,506 @@
       "correctAnswerId": "A",
       "difficulty": "Hard",
       "explanation": "Water dissolves the salt, the filter retains sand, and removing water recovers the salt."
+    },
+    {
+      "id": "11",
+      "question": "Find mass percentage of 5 g salt in 95 g water.",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Salt contributes 5 g to 100 g solution.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "12",
+      "question": "What colloid has gas bubbles in soapy water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Emulsion"
+        },
+        {
+          "id": "B",
+          "text": "Aerosol"
+        },
+        {
+          "id": "C",
+          "text": "Suspension"
+        },
+        {
+          "id": "D",
+          "text": "Foam"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Gas is dispersed through liquid.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "13",
+      "question": "What yields purified crystals on cooling a hot concentrated solution?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Crystallisation"
+        },
+        {
+          "id": "B",
+          "text": "Evaporation without collection"
+        },
+        {
+          "id": "C",
+          "text": "Fractional distillation"
+        },
+        {
+          "id": "D",
+          "text": "Simple distillation"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Reduced solubility promotes solid crystal growth.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "14",
+      "question": "Find mass percentage after dissolving 10 g sugar in 30 g water.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Divide 10 by 40 and multiply by 100.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "15",
+      "question": "What drains the lower layer of immiscible liquids through a tap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Separating funnel"
+        },
+        {
+          "id": "B",
+          "text": "Centrifugation"
+        },
+        {
+          "id": "C",
+          "text": "Filtration"
+        },
+        {
+          "id": "D",
+          "text": "Magnetic separation"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Distinct layers are released separately.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "16",
+      "question": "A 60 g salt solution contains 45 g water. Find grams of salt.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "25"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Subtract water mass from total mass.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "17",
+      "question": "How is fog classified?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suspension"
+        },
+        {
+          "id": "B",
+          "text": "Solution"
+        },
+        {
+          "id": "C",
+          "text": "Emulsion"
+        },
+        {
+          "id": "D",
+          "text": "Aerosol"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Water droplets are dispersed through air.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "18",
+      "question": "How can water be recovered from brine using a condenser without a column?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Evaporation without collection"
+        },
+        {
+          "id": "B",
+          "text": "Sublimation"
+        },
+        {
+          "id": "C",
+          "text": "Crystallisation"
+        },
+        {
+          "id": "D",
+          "text": "Simple distillation"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Vapour condenses leaving salt behind.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "19",
+      "question": "What separates camphor from sand by forming vapour directly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sublimation"
+        },
+        {
+          "id": "B",
+          "text": "Simple distillation"
+        },
+        {
+          "id": "C",
+          "text": "Fractional distillation"
+        },
+        {
+          "id": "D",
+          "text": "Evaporation without collection"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Camphor passes from solid to vapour.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "20",
+      "question": "What selectively removes iron filings from sand without wetting?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Centrifugation"
+        },
+        {
+          "id": "B",
+          "text": "Separating funnel"
+        },
+        {
+          "id": "C",
+          "text": "Filtration"
+        },
+        {
+          "id": "D",
+          "text": "Magnetic separation"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Iron responds strongly to magnets.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "21",
+      "question": "How many grams of solution contain 2 g salt at 10% by mass?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Salt is one tenth of total mass.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "22",
+      "question": "How is clear unsaturated salt water classified?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Foam"
+        },
+        {
+          "id": "B",
+          "text": "Suspension"
+        },
+        {
+          "id": "C",
+          "text": "Aerosol"
+        },
+        {
+          "id": "D",
+          "text": "Solution"
+        }
+      ],
+      "correctAnswerId": "D",
+      "explanation": "Ions are evenly distributed throughout water.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "23",
+      "question": "How many grams of sugar are in 50 g of 20% sugar solution by mass?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "One fifth of 50 is 10.",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "24",
+      "question": "What describes fat droplets dispersed in milk?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aerosol"
+        },
+        {
+          "id": "B",
+          "text": "Emulsion"
+        },
+        {
+          "id": "C",
+          "text": "Suspension"
+        },
+        {
+          "id": "D",
+          "text": "Foam"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "One liquid is dispersed in another.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "25",
+      "question": "Chalk settles in water and leaves filter residue. What is this mixture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suspension"
+        },
+        {
+          "id": "B",
+          "text": "Foam"
+        },
+        {
+          "id": "C",
+          "text": "Aerosol"
+        },
+        {
+          "id": "D",
+          "text": "Solution"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Coarse particles settle under gravity.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "26",
+      "question": "What uses a column for liquids of close boiling points?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Evaporation without collection"
+        },
+        {
+          "id": "B",
+          "text": "Fractional distillation"
+        },
+        {
+          "id": "C",
+          "text": "Simple distillation"
+        },
+        {
+          "id": "D",
+          "text": "Crystallisation"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Repeated vaporisation and condensation improve separation.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "27",
+      "question": "What separates ink colours as solvent rises along paper?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Filtration"
+        },
+        {
+          "id": "B",
+          "text": "Centrifugation"
+        },
+        {
+          "id": "C",
+          "text": "Chromatography"
+        },
+        {
+          "id": "D",
+          "text": "Magnetic separation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Pigments have different affinities and travel different distances.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "28",
+      "question": "What separates cream by rapid spinning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chromatography"
+        },
+        {
+          "id": "B",
+          "text": "Filtration"
+        },
+        {
+          "id": "C",
+          "text": "Centrifugation"
+        },
+        {
+          "id": "D",
+          "text": "Magnetic separation"
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": "Spinning accelerates separation by density.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "29",
+      "question": "How do open salt pans remove water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Evaporation without collection"
+        },
+        {
+          "id": "B",
+          "text": "Simple distillation"
+        },
+        {
+          "id": "C",
+          "text": "Crystallisation"
+        },
+        {
+          "id": "D",
+          "text": "Fractional distillation"
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": "Water escapes into air leaving salt.",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "30",
+      "question": "What traps sand on porous paper while water passes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chromatography"
+        },
+        {
+          "id": "B",
+          "text": "Filtration"
+        },
+        {
+          "id": "C",
+          "text": "Centrifugation"
+        },
+        {
+          "id": "D",
+          "text": "Separating funnel"
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": "Sand grains exceed pore size.",
+      "difficulty": "Easy"
     }
   ]
 }
