@@ -1,0 +1,47 @@
+name: Textbook and video availability
+on:
+  push:
+    branches: [checks/classroom-sources-20261223]
+permissions:
+  contents: read
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check textbook editions and public YouTube metadata
+        run: |
+          python3 - <<'PY'
+          import json, csv, hashlib, concurrent.futures, urllib.request, urllib.error, re, time
+          books={r['source']:r['pdf_sha256'] for r in csv.DictReader(open('docs/assessment-items.csv'))}
+          videos=json.load(open('src/lib/data/videoLessons.json'))
+          def check(item):
+              key,url,expected=item
+              for attempt in range(2):
+                  try:
+                      with urllib.request.urlopen(url,timeout=15) as f:
+                          b=f.read(35000000)
+                      if expected:
+                          return key, 'same' if hashlib.sha256(b).hexdigest()==expected else 'changed' if b.startswith(b'%PDF') else 'invalid'
+                      v=json.loads(b)
+                      return key, 'matched' if v.get('title','').strip()==videos[key]['title'].strip() else 'title-changed'
+                  except Exception as e:
+                      reason=str(getattr(e,'code',type(e).__name__))
+                      if reason in ('401','403','404','429'):break
+                      time.sleep(1)
+              return key,reason
+          def run(items):
+              with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+                  for key,reason in ex.map(check,items):
+                      print('CHECK',key,reason,flush=True)
+          assert all(re.fullmatch(r'https://ncert\.nic\.in/textbook/pdf/[a-z0-9]+\.pdf',u) for u in books)
+          assert all(re.fullmatch(r'[a-zA-Z0-9_-]{11}',v['videoId']) for v in videos.values())
+          with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
+              a=ex.submit(run,[(url.split('/')[-1],url,h) for url,h in books.items()])
+              b=ex.submit(run,[(k,'https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D'+v['videoId'],None) for k,v in videos.items()])
+              a.result()
+              b.result()
+          PY
