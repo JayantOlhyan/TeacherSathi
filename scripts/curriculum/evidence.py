@@ -81,8 +81,8 @@ def entries(folder):
         text = pdf.with_suffix(".pages").read_text()
         index = page_index(text)
         filename = route.replace("/", "-") + ".json"
-        banks = {"mcq": json.loads((APP / "public/quizzes" / filename).read_text()), "written": pack}
-        extra = APP / "public/qa" / filename
+        banks = {"mcq": json.loads((APP / "private/quizzes" / filename).read_text()), "written": pack}
+        extra = APP / "private/qa" / filename
         if extra.exists():
             banks["qa"] = json.loads(extra.read_text())
         for kind, bank in banks.items():

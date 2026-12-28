@@ -1,6 +1,6 @@
 # Class 7 Science direct review
 
-Baseline 837d6e8. For each chapter recorded below I read the full quiz prompts, all options, keys and explanations (MCQs 1–30) and teaching pack prompts, solutions and individual rubric points (A01–A10, B01–B10 and C01–C10). No separate Class 7 Science supplemental files were present in public/qa. The page ranges identify the textbook concepts behind original classroom applications. The checks compare IDs, order, marks, difficulty, type, option IDs and answer letters with the baseline, check distinct options, prompts and explanations, and compare each written solution with its rubric.
+Baseline 837d6e8. For each chapter recorded below I read the full quiz prompts, all options, keys and explanations (MCQs 1–30) and teaching pack prompts, solutions and individual rubric points (A01–A10, B01–B10 and C01–C10). No separate Class 7 Science supplemental files were present in private/qa. The page ranges identify the textbook concepts behind original classroom applications. The checks compare IDs, order, marks, difficulty, type, option IDs and answer letters with the baseline, check distinct options, prompts and explanations, and compare each written solution with its rubric.
 
 ## Chapter 1 · The Ever-Evolving World of Science
 

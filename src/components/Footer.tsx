@@ -39,8 +39,15 @@ export default function Footer({signedIn = false}: {signedIn?:boolean}) {
     return ()=>{document.removeEventListener("mouseover",read); window.speechSynthesis.cancel();};
   },[active]);
   const sections = [
-    {title:t("resources"), items:[[signedIn ? "/content" : "/#resources",hi ? "अध्याय खोजें":"Find a chapter"],["/assistant",hi ? "सहायक":"Guided assistant"],["/dashboard",hi ? "डैशबोर्ड":"Dashboard"]]},
-    {title:t("support_heading"), items:[...(signedIn ? [] : [["/#faq",hi ? "आम सवाल":"Common questions"]]),["/support/contact",t("contact_support")],["/pricing",hi ? "योजनाएँ":"Plans"]]},
+    {title:t("resources"), items:signedIn ? [
+      ["/content",hi ? "अध्याय खोजें":"Find a chapter"],["/assistant",hi ? "सहायक":"Guided assistant"],["/dashboard",hi ? "डैशबोर्ड":"Dashboard"]
+    ] : [
+      ["/best-teaching-platform",hi ? "शिक्षण प्लेटफ़ॉर्म चुनें":"Teaching platform checklist"],
+      ["/resources/lesson-plans",hi ? "पाठ योजनाएँ":"NCERT lesson planner"],
+      ["/resources/quiz-generator",hi ? "प्रश्नोत्तरी":"AI quiz generator"],
+      ["/support/sitemap",hi ? "सभी गाइड":"All teaching guides"]
+    ]},
+    {title:t("support_heading"), items:[...(signedIn ? [] : [["/support",hi ? "आम सवाल":"Common questions"]]),["/support/contact",t("contact_support")],["/pricing",hi ? "योजनाएँ":"Plans"]]},
   ];
   return <footer className="bg-[#14532D] text-[#F8FAFC]">
     <div className="mx-auto w-[90%] max-w-[1440px] py-10 lg:py-14">

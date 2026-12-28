@@ -1,6 +1,6 @@
 # Class 10 Science direct review
 
-For each chapter listed, I read MCQs 1–10 including options, keys and explanations, and written items 1–30 in file order (IDs A01–C10 for chapters 4–8), including model solutions and all marking criteria. There were no additional Class 10 Science records in public/qa. References are to NCERT Science, reprint 2026–27. Page references count pages within each linked chapter PDF, beginning at 1. Examples are applications of the concepts unless specified. Structural comparisons use baseline 837d6e8.
+For each chapter listed, I read MCQs 1–10 including options, keys and explanations, and written items 1–30 in file order (IDs A01–C10 for chapters 4–8), including model solutions and all marking criteria. There were no additional Class 10 Science records in private/qa. References are to NCERT Science, reprint 2026–27. Page references count pages within each linked chapter PDF, beginning at 1. Examples are applications of the concepts unless specified. Structural comparisons use baseline 837d6e8.
 
 ## Chapter 1 · Chemical Reactions and Equations
 

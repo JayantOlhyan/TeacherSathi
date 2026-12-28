@@ -71,11 +71,11 @@ export default function Home() {
 
             <div className="space-y-5">
               <h1 className="hero-element text-4xl sm:text-5xl md:text-6xl font-black text-[#1A2E20] tracking-tighter leading-[1.08]">
-                NCERT AI Lesson Plan Generator <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0F5B38] to-[#1a935b]">&amp; CBSE Worksheet Creator</span>
+                AI Teaching Platform <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0F5B38] to-[#1a935b]">for CBSE Teachers</span>
               </h1>
               
               <p className="hero-element text-base sm:text-lg text-[#2C4A35] font-semibold leading-relaxed max-w-lg">
-                Instantly convert any NCERT Class 6 to 10 chapter into bilingual 75-inch smartboard slide decks, HD explainer videos, interactive mind maps, quizzes, and print-ready worksheets in 30 seconds.
+                Turn an NCERT chapter for Classes 6–10 into a <a className="underline underline-offset-4" href="/resources/lesson-plans">lesson plan</a>, printable worksheets and a <a className="underline underline-offset-4" href="/resources/quiz-generator">classroom quiz</a>. Teach in Hindi or English, on a smartboard or on paper.
               </p>
             </div>
 
@@ -147,6 +147,7 @@ export default function Home() {
         {/* 4. Act 2: The Honest Tension (Empirical Manual vs AI Comparison) */}
         <section className="mb-16 relative z-20">
           <TensionComparison />
+          <a href="/best-teaching-platform" className="block mt-6 text-center font-semibold text-[#14532D] underline underline-offset-4">How to choose the best teaching platform for your classroom</a>
         </section>
 
         {/* 5. Act 3: The Engineered Peak (The Metamorphic Live Smartboard Console) */}

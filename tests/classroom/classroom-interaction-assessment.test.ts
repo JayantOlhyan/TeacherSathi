@@ -5,7 +5,7 @@ import { getChapterQuickCheck, loadChapterChecks, summarizeResponses } from '@/l
 import type { QuizData } from '@/lib/data/quizData';
 
 const readBank = (route: string): QuizData =>
-  JSON.parse(readFileSync('public/quizzes/' + route + '.json', 'utf8'));
+  JSON.parse(readFileSync('private/quizzes/' + route + '.json', 'utf8'));
 
 afterEach(() => vi.unstubAllGlobals());
 

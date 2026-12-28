@@ -1,5 +1,5 @@
 // TeacherSathi Progressive Web App Service Worker
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v2';
 const APP_CACHE = `teachersathi-app-${CACHE_VERSION}`;
 const STATIC_CACHE = `teachersathi-static-${CACHE_VERSION}`;
 
@@ -47,6 +47,7 @@ self.addEventListener('fetch', (event) => {
 
   // 2. Explicitly bypass caching for database connections (Supabase), internal API routes, and hot reloading
   if (
+    /^\/(qa|teaching|quizzes)\//.test(url.pathname) ||
     url.pathname.startsWith('/api') ||
     url.hostname.includes('supabase') ||
     url.pathname.includes('_next/webpack-hmr') ||

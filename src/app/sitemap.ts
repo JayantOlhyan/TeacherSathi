@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next';
-import { NCERT_SYLLABUS } from '@/lib/data/ncertSyllabus';
+
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://teacher-sathi.online';
@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/support/sitemap', priority: 0.6, changeFrequency: 'monthly' as const },
     { path: '/privacy', priority: 0.5, changeFrequency: 'yearly' as const },
     { path: '/terms', priority: 0.5, changeFrequency: 'yearly' as const },
+    { path: '/best-teaching-platform', priority: 0.9, changeFrequency: 'monthly' as const },
     // Competitor comparison pages
     { path: '/compare/teachersathi-vs-chatgpt', priority: 0.8, changeFrequency: 'weekly' as const },
     { path: '/compare/teachersathi-vs-magicschool-ai', priority: 0.8, changeFrequency: 'weekly' as const },
@@ -32,20 +33,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...fields,
   }));
 
-  // next-intl emits language alternates via HTTP headers. Omit synthetic lastmod dates.
-  for (const [grade, subjects] of Object.entries(NCERT_SYLLABUS)) {
-    const gradeSlug = grade.toLowerCase().replace(/\s+/g, '-');
-    const gradeUrl = baseUrl + '/content/' + gradeSlug;
-    sitemapEntries.push({url: gradeUrl});
-    for (const [subject, chapters] of Object.entries(subjects)) {
-      const subjectSlug = subject.toLowerCase().replace(/\s+/g, '-');
-      const subjectUrl = gradeUrl + '/' + subjectSlug;
-      sitemapEntries.push({url: baseUrl + '/ncert-' + gradeSlug + '-' + subjectSlug});
-      sitemapEntries.push({url: subjectUrl});
-      for (const chapter of chapters) {
-        sitemapEntries.push({url: subjectUrl + '/chapter-' + chapter.id});
-      }
-    }
-  }
   return sitemapEntries;
 }

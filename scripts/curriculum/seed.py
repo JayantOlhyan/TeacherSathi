@@ -28,7 +28,7 @@ def render():
         title,video=videos.get(path,(None,None))
         hold=bool(r["initial_hold"])
         row=dict(g=grade,s=subject,gn=g,sn=s,sh=subjects[s],n=n,en=ch["en"],hi=ch["hi"],v=video if not hold and title==ch["en"] else None,hold=hold,items=[])
-        quiz=APP/"public/quizzes"/(path.replace("/","-")+".json")
+        quiz=APP/"private/quizzes"/(path.replace("/","-")+".json")
         if not hold and not quiz.is_file():
             raise ValueError(f"Missing published quiz for {path}")
         mcq_items = []

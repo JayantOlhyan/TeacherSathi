@@ -28,12 +28,14 @@ describe("public page indexing", () => {
       expect(html).not.toContain(host + "/hi//");
       if (pathname.startsWith("/hi/")) expect(html).toContain(host + chapter);
     });
-  it("lists canonical public routes once, including every teaching pack and grade", () => {
+  it("lists canonical public routes once, excluding every teaching pack and grade", () => {
     const entries = sitemap();
     const urls = new Set(entries.map(entry => entry.url));
     expect(urls.size).toBe(entries.length);
-    for (const key of Object.keys(routes)) expect(urls.has(host + "/content/" + key)).toBe(true);
-    for (const grade of [6,7,8,9,10]) expect(urls.has(host + "/content/class-" + grade)).toBe(true);
+    for (const key of Object.keys(routes)) expect(urls.has(host + "/content/" + key)).toBe(false);
+    for (const grade of [6,7,8,9,10]) expect(urls.has(host + "/content/class-" + grade)).toBe(false);
+    expect(urls.has(host + "/best-teaching-platform")).toBe(true);
+    expect(entries.some(e=>e.url.includes("/ncert-class-"))).toBe(false);
     for (const {url, lastModified} of entries) {
       expect(url).toMatch(/^https:\/\/teacher-sathi\.online\//);
       expect(new URL(url).pathname).not.toMatch(/^\/(en|dashboard|admin|login|signup)(\/|$)/);
@@ -52,6 +54,6 @@ describe("public page indexing", () => {
       for (const path of retiredChapters) expect(redirect(prefix+path)?.status).toBe(410);
       expect(redirect(prefix+previousProbability)?.headers.get("location")).toBe(host+prefix+currentProbability);
     }
-    expect(sitemap().map(entry => entry.url)).toContain(host + currentProbability);
+    expect(sitemap().map(entry => entry.url)).not.toContain(host + currentProbability);
   });
 });

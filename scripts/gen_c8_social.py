@@ -35,7 +35,7 @@ for idx, chap_raw in enumerate(chapters_raw, 1):
             "rationale": rationale.strip()
         })
         
-    out_filename = f"public/quizzes/class-8-social-science-chapter-{idx}.json"
+    out_filename = f"private/quizzes/class-8-social-science-chapter-{idx}.json"
     with open(out_filename, "w") as f:
         json.dump(questions, f, indent=2, ensure_ascii=False)
         

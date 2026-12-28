@@ -93,9 +93,9 @@ interface CanonicalQuestion {
 
 | Assessment Surface | Current State in Codebase | Technical Gap / Production Risk |
 | :--- | :--- | :--- |
-| **Interactive Quiz (`/quiz`)** | Fetches static JSON from `public/quizzes/${grade}-${subject}-${chapter}.json`. | **File-system bound**: Adding or correcting a question requires redeploying static JSON files. Not in a database. |
+| **Interactive Quiz (`/quiz`)** | Fetches static JSON from `private/quizzes/${grade}-${subject}-${chapter}.json`. | **File-system bound**: Adding or correcting a question requires redeploying static JSON files. Not in a database. |
 | **Chapter Test (`/test`)** | Single question hardcoded directly into JSX in `src/app/[locale]/content/.../test/page.tsx`. | **Static Mock**: Only 1 question exists in the UI; question matrix 1–25 is visual mock only. |
-| **Question Bank (`/qa`)** | Static JSON reader in `public/qa/*.json`. | Read-only; lacks section classification and Bloom's metadata. |
+| **Question Bank (`/qa`)** | Static JSON reader in `private/qa/*.json`. | Read-only; lacks section classification and Bloom's metadata. |
 | **Admin Questions (`/admin/questions`)** | CRUD operations stored in browser `localStorage` (`adminStore.ts`). | **High Data Loss Risk**: Admin imports and changes are wiped whenever browser cache is cleared. |
 | **Duplication Control** | None currently implemented. | Importing bulk questions risks duplicate entries across chapters. |
 | **Section Standards** | Unenforced in existing JSON files (quizzes have 5-10 random MCQs without Section A/B/C division). | Canonical database in Phase 1 must enforce the 10 $\times$ 2m, 10 $\times$ 3m, 10 $\times$ 4m distribution. |

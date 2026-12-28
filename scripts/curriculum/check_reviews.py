@@ -27,8 +27,8 @@ def current_items():
     for route, name in routes.items():
         filename = route.replace("/", "-") + ".json"
         pack = json.loads((app / "src/lib/teaching/packs" / (name + ".json")).read_text())
-        banks = {"written": pack, "mcq": json.loads((app / "public/quizzes" / filename).read_text())}
-        extra = app / "public/qa" / filename
+        banks = {"written": pack, "mcq": json.loads((app / "private/quizzes" / filename).read_text())}
+        extra = app / "private/qa" / filename
         if extra.exists():
             banks["qa"] = json.loads(extra.read_text())
         for kind, bank in banks.items():

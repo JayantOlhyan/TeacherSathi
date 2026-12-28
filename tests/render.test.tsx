@@ -44,3 +44,5 @@ it.each(Object.entries(routes))('check %s', async(route,name)=>{
  const board=await GET(new Request(api+'&format=classroom'),{params})
  expect((await board.json()).lesson).toEqual(pack.lesson)
 })
+
+vi.mock("@/lib/librarySession", () => ({hasLibrarySession: async () => true}));

@@ -2,7 +2,7 @@ import json
 import os
 import re
 
-os.makedirs("public/quizzes", exist_ok=True)
+os.makedirs("private/quizzes", exist_ok=True)
 
 def generate_quizzes():
     with open("c8_science_10to13.txt", "r", encoding="utf-8") as f:
@@ -43,7 +43,7 @@ def generate_quizzes():
                 "explanation": "Please refer to NCERT Science Class 8 curriculum."
             })
             
-        filepath = f"public/quizzes/class-8-science-chapter-{chap_num}.json"
+        filepath = f"private/quizzes/class-8-science-chapter-{chap_num}.json"
         with open(filepath, "w", encoding="utf-8") as f:
             json.dump({"questions": formatted}, f, indent=2, ensure_ascii=False)
         print(f"Generated {filepath} with {len(formatted)} questions.")

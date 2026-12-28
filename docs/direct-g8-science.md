@@ -1,6 +1,6 @@
 # Class 8 Science direct review
 
-Baseline 837d6e8. For each listed chapter I read all prompts, choices, correct choices and explanations in MCQs 1–30, and all written questions, solutions and individual rubric points in A01–A10, B01–B10 and C01–C10. There were no supplemental Class 8 Science records in public/qa. Page ranges refer to the 2026–27 reprint of NCERT Curiosity and identify concepts used in original applications. Structural checks compare IDs, ordering, marks, type, difficulty and correct letters to baseline, require distinct options and questions, and compare the written answers with their marking points.
+Baseline 837d6e8. For each listed chapter I read all prompts, choices, correct choices and explanations in MCQs 1–30, and all written questions, solutions and individual rubric points in A01–A10, B01–B10 and C01–C10. There were no supplemental Class 8 Science records in private/qa. Page ranges refer to the 2026–27 reprint of NCERT Curiosity and identify concepts used in original applications. Structural checks compare IDs, ordering, marks, type, difficulty and correct letters to baseline, require distinct options and questions, and compare the written answers with their marking points.
 
 ## Chapter 1 · Exploring the Investigative World of Science
 

@@ -3,6 +3,9 @@ import createNextIntlPlugin from 'next-intl/plugin';
 const withNextIntl = createNextIntlPlugin();
  
 const nextConfig = {
+  experimental: {
+    outputFileTracingIncludes: { '/api/library/**': ['./private/**/*'] },
+  },
   trailingSlash: false,
   compress: true,
   webpack: (config, { dev }) => {
@@ -60,7 +63,7 @@ const nextConfig = {
         ],
       },
       {
-        source: '/(.*)\\.(png|jpg|jpeg|svg|webp|avif|woff2)',
+        source: '/(.*)\\.(png|jpg|jpeg|webp|avif|woff2)',
         headers: [
           {
             key: 'Cache-Control',

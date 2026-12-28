@@ -1,3 +1,4 @@
+import {notFound} from "next/navigation";
 import React from "react";
 import type { Metadata } from "next";
 import { Link } from "@/i18n/routing";
@@ -86,9 +87,10 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: { slug: string; locale: string } }): Promise<Metadata> {
-  const comp = COMPARISONS[params.slug] || COMPARISONS["teachersathi-vs-chatgpt"];
+  const comp = Object.hasOwn(COMPARISONS, params.slug) && COMPARISONS[params.slug];
+  if (!comp) notFound();
   return {
-    title: `${comp.title} | TeacherSathi`,
+    title: {absolute: comp.title},
     description: comp.metaDescription,
     openGraph: {
       title: comp.title,
@@ -101,7 +103,8 @@ export async function generateMetadata({ params }: { params: { slug: string; loc
 }
 
 export default function ComparisonPage({ params }: { params: { slug: string } }) {
-  const comp = COMPARISONS[params.slug] || COMPARISONS["teachersathi-vs-chatgpt"];
+  const comp = Object.hasOwn(COMPARISONS, params.slug) && COMPARISONS[params.slug];
+  if (!comp) notFound();
 
   const jsonLdFaq = {
     "@context": "https://schema.org",

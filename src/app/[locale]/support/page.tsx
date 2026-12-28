@@ -58,9 +58,9 @@ export default function SupportPage() {
       id: "library",
       title: t("categories.library"),
       items: [
-        { name: "Grade 10 Science Bookshelf", path: "/content/class-10", icon: BookOpen, desc: "Explore NCERT chapters and materials for Class 10 Science." },
-        { name: "Immersive Video Player", path: "/content/class-10/science/reflection-refraction/video", icon: Play, desc: "Smart screen video player with timestamps and classroom mode." },
-        { name: "Live MCQ Quiz Mode", path: "/content/class-10/science/reflection-refraction/quiz", icon: CheckSquare, desc: "Run instant assessments with paired clicker responses." }
+        { name: "Teaching platform checklist", path: "/best-teaching-platform", icon: BookOpen, desc: "Compare tools with a classroom trial." },
+        { name: "Teaching demo", path: "/demo", icon: Play, desc: "Preview the classroom experience." },
+        { name: "Quiz generator", path: "/resources/quiz-generator", icon: CheckSquare, desc: "Try a classroom assessment." }
       ]
     }
   ];

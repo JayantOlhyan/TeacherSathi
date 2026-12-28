@@ -24,15 +24,19 @@ export default function SitemapPage() {
           <div className="space-y-8">
             <section>
               <h2 className="text-sm font-bold text-[#1C2B1C] mb-4 uppercase tracking-wider border-b border-[#DCE4D7] pb-2">
-                NCERT teaching library
+                Teaching platform guides
               </h2>
               <ul className="space-y-3">
-                {[6, 7, 8, 9, 10].map(grade => (
-                  <li key={grade}>
-                    <Link href={`/content/class-${grade}`} className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">
-                      Class {grade} subjects and chapters
-                    </Link>
-                  </li>
+                {[
+                  ["/best-teaching-platform","Choosing a teaching platform"],
+                  ["/for/cbse-teachers","CBSE teachers"],
+                  ["/for/kvs-teachers","KVS teachers"],
+                  ["/for/state-board-teachers","State board teachers"],
+                  ["/compare/teachersathi-vs-chatgpt","TeacherSathi vs ChatGPT"],
+                  ["/compare/teachersathi-vs-magicschool-ai","TeacherSathi vs MagicSchool AI"],
+                  ["/compare/teachersathi-vs-khanmigo","TeacherSathi vs Khanmigo"]
+                ].map(([href,label]) => (
+                  <li key={href}><Link href={href} className="text-[#5E6C5A] hover:underline text-sm font-medium">{label}</Link></li>
                 ))}
               </ul>
             </section>
@@ -49,7 +53,6 @@ export default function SitemapPage() {
                 <li><Link href="/resources/lesson-plans" className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">AI Lesson Plans</Link></li>
                 <li><Link href="/resources/mind-maps" className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">Interactive Mind Maps</Link></li>
                 <li><Link href="/resources/quiz-generator" className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">Quiz Generator</Link></li>
-                <li><Link href="/content/class-10/science" className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">Science Hub (Class 10)</Link></li>
               </ul>
             </section>
           </div>

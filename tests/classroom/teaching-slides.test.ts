@@ -1,3 +1,4 @@
+import {vi} from "vitest";
 import { describe, expect, it } from "vitest";
 import { GET } from "@/app/api/teaching/[subject]/[chapter]/route";
 import { classroomSlides } from "@/lib/teaching/classroomSlides";
@@ -13,7 +14,7 @@ describe("Classroom lessons", () => {
       const url = new URL("https://example.org/api/teaching/" + subject + "/" + chapter);
       url.searchParams.set("grade", grade);
       url.searchParams.set("format", "classroom");
-      const response = GET(new Request(url), { params: { subject, chapter } });
+      const response = await GET(new Request(url), { params: { subject, chapter } });
       expect(response.status, route).toBe(200);
       const { title, lesson } = await response.json();
       expect(lesson, route).toEqual(pack.lesson);
@@ -24,9 +25,9 @@ describe("Classroom lessons", () => {
     }
   });
 
-  it("rejects retired chapter numbers without falling back to another lesson", () => {
+  it("rejects retired chapter numbers without falling back to another lesson", async () => {
     const request = new Request("https://example.org/api/teaching/english/chapter-5?grade=class-10&format=classroom");
-    expect(GET(request, {params: {subject: "english", chapter: "chapter-5"}}).status).toBe(404);
+    expect((await GET(request, {params: {subject: "english", chapter: "chapter-5"}})).status).toBe(404);
   });
 });
 
@@ -37,7 +38,7 @@ import type { QAData } from "@/lib/data/qaData";
 it("keeps both languages and marking guidance in the supplemental bank", () => {
   let count = 0;
   for (const route of supplements) {
-    const bank: QAData = JSON.parse(readFileSync("public/qa/" + route + ".json", "utf8"));
+    const bank: QAData = JSON.parse(readFileSync("private/qa/" + route + ".json", "utf8"));
     for (const item of bank.questions) {
       const ref = route + "/" + item.id;
       expect(item.question, ref).toMatch(/[a-z]/i);
@@ -51,3 +52,5 @@ it("keeps both languages and marking guidance in the supplemental bank", () => {
   }
   expect(count).toBe(1562);
 });
+
+vi.mock("@/lib/librarySession", () => ({hasLibrarySession: async () => true}));

@@ -5,10 +5,10 @@ const state = vi.hoisted(()=>({user:null as null | {id:string, app_metadata:{rol
 vi.mock('@/lib/supabase/middleware',async(imp)=>({...await imp(),updateSession:async()=>({user:state.user,finish:(x:Response)=>x})}))
 const run=(path:string)=>middleware(new NextRequest('https://teacher-sathi.online'+path))
 describe.each(['','/hi'])('%s access',lang=>{
-it('anonymous: public lessons, dashboard requires login',async()=>{
+it('anonymous: lessons and dashboard require login',async()=>{
  state.user=null
  expect((await run(lang+'/dashboard')).headers.get('location')).toContain('/login?redirectTo=')
- expect((await run(lang+'/content/class-6/science/chapter-1')).status).toBe(200)
+ expect((await run(lang+'/content/class-6/science/chapter-1')).status).toBe(307)
 })
 it('teacher: dashboard and materials allowed, admin denied',async()=>{
  state.user={id:'demo',app_metadata:{role:'TEACHER'}}

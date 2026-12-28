@@ -16,6 +16,10 @@ export function publicRedirect(request: NextRequest, path: string) {
   if (request.method !== "GET" && request.method !== "HEAD") return;
   const url = request.nextUrl.clone();
   const hi = url.pathname.startsWith("/hi/");
+  if (path === "/resources/teachersathi-vs-magicschool-ai") {
+    url.pathname = (hi ? "/hi" : "") + "/compare/teachersathi-vs-magicschool-ai";
+    return NextResponse.redirect(url, 308);
+  }
   if (retiredChapters.includes(path)) {
     const subject = (hi ? "/hi" : "") + path.slice(0, path.lastIndexOf("/"));
     const title = hi ? "यह अध्याय अब पाठ्यक्रम में नहीं है" : "This chapter has left the syllabus";

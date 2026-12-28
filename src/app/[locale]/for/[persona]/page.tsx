@@ -77,7 +77,7 @@ export async function generateMetadata({ params }: { params: { persona: string }
   if (!p) return {};
 
   return {
-    title: `${p.title} | TeacherSathi`,
+    title: {absolute: p.title},
     description: p.heroSubheadline,
     openGraph: {
       title: p.title,

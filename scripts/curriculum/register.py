@@ -14,7 +14,7 @@ def register():
             continue
         if row["initial_hold"]:
             raise ValueError("Resolve hold before registration: " + name)
-        if not (APP / "public/teaching" / (name + ".svg")).is_file():
+        if not (APP / "private/teaching" / (name + ".svg")).is_file():
             raise ValueError("Missing diagram: " + name)
         route = "{grade}/{subject}/chapter-{chapter}".format(**row).lower().replace(" ", "-")
         names[route] = name
@@ -22,9 +22,9 @@ def register():
         imports.append(f'import {alias} from "./packs/{name}.json"')
         entries.append(f'  "{route}": {alias},')
     counts = {p.stem: len(json.loads(p.read_text())["questions"])
-              for p in sorted((APP / "public/quizzes").glob("class-*.json"))}
+              for p in sorted((APP / "private/quizzes").glob("class-*.json"))}
     (folder.parent / "data/quizCounts.json").write_text(json.dumps(counts, indent=2) + "\n")
-    supplements = sorted(p.stem for p in (APP / "public/qa").glob("*.json"))
+    supplements = sorted(p.stem for p in (APP / "private/qa").glob("*.json"))
     (folder / "supplements.json").write_text(json.dumps(supplements, indent=2) + "\n")
     (folder / "routes.json").write_text(json.dumps(names, indent=2) + "\n")
     (folder / "registry.ts").write_text("\n".join(imports + ["", "const registry = {"] + entries + ["}", "", "export default registry", ""]))

@@ -1,7 +1,7 @@
 import json
 import os
 
-os.makedirs("public/quizzes", exist_ok=True)
+os.makedirs("private/quizzes", exist_ok=True)
 
 def create_quiz(chapter_num, questions_data):
     formatted = []
@@ -20,7 +20,7 @@ def create_quiz(chapter_num, questions_data):
             "explanation": q["exp"]
         })
     
-    filepath = f"public/quizzes/class-8-mathematics-chapter-{chapter_num}.json"
+    filepath = f"private/quizzes/class-8-mathematics-chapter-{chapter_num}.json"
     with open(filepath, "w", encoding="utf-8") as f:
         json.dump({"questions": formatted}, f, indent=2, ensure_ascii=False)
     print(f"Generated {filepath} with {len(formatted)} questions.")

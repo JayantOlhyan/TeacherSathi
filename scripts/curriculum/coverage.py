@@ -23,7 +23,7 @@ def inventory(writer=None):
         if name != pack_name(row):
             raise ValueError(route)
         pack = json.loads((APP / 'src/lib/teaching/packs' / (name + '.json')).read_text())
-        quiz = json.loads((APP / 'public/quizzes' / (route.replace('/', '-') + '.json')).read_text())
+        quiz = json.loads((APP / 'private/quizzes' / (route.replace('/', '-') + '.json')).read_text())
         generic = sum(bool(re.match(r'^(?:Please refer to NCERT|The correct answer is [A-D]\.$|सही उत्तर [A-D] है।$)',
                                     q['explanation'].strip())) for q in quiz['questions'])
         title, video_id = videos.get(route, (None, None))
@@ -33,7 +33,7 @@ def inventory(writer=None):
                              video_id if title == row["title"] else "", generic])
         groups[grade, subject].update(
             chapters=1, lessons=int(bool(pack.get('lesson'))),
-            diagrams=int((APP / 'public/teaching' / (name + '.svg')).is_file()),
+            diagrams=int((APP / 'private/teaching' / (name + '.svg')).is_file()),
             mcq=len(quiz['questions']), written=len(pack['questions']),
             sources=int(pack.get('source', {}).get('url', '').startswith('https://ncert.nic.in/')),
             videos=int(videos.get(route, [None])[0] == row['title']), generic=generic)

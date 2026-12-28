@@ -1,6 +1,6 @@
 # Class 8 Hindi direct reading record
 
-The source is NCERT मल्हार, 2026–27 reprint. Each entry covers all quiz prompts, choices, keys and explanations plus the lesson, prompts, solutions and individual rubric points of written items A01–A10, B01–B10 and C01–C10. Identical statements were read together and checked in the context of each prompt. Interpretations and creative responses are examples. There is no separate bilingual Class 8 Hindi question bank in public/qa.
+The source is NCERT मल्हार, 2026–27 reprint. Each entry covers all quiz prompts, choices, keys and explanations plus the lesson, prompts, solutions and individual rubric points of written items A01–A10, B01–B10 and C01–C10. Identical statements were read together and checked in the context of each prompt. Interpretations and creative responses are examples. There is no separate bilingual Class 8 Hindi question bank in private/qa.
 
 ## 1. स्वदेश
 

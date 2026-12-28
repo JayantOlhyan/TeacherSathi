@@ -1,6 +1,6 @@
 # Class 9 Science direct review
 
-For each chapter listed below, I read MCQs 1–10 with every option, correct answer and explanation, plus A01–A10, B01–B10 and C01–C10 with solutions and each marking point. There were no supplemental Class 9 Science records in public/qa. Page numbers refer to NCERT Exploration, first edition 2026. Applications and numerical examples are original unless specified. Structural comparisons use 837d6e8 as the baseline.
+For each chapter listed below, I read MCQs 1–10 with every option, correct answer and explanation, plus A01–A10, B01–B10 and C01–C10 with solutions and each marking point. There were no supplemental Class 9 Science records in private/qa. Page numbers refer to NCERT Exploration, first edition 2026. Applications and numerical examples are original unless specified. Structural comparisons use 837d6e8 as the baseline.
 
 ## Chapter 1 · Exploration · Entering the World of Secondary Science
 

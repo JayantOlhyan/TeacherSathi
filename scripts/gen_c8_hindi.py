@@ -2,7 +2,7 @@ import json
 import os
 import re
 
-os.makedirs("public/quizzes", exist_ok=True)
+os.makedirs("private/quizzes", exist_ok=True)
 
 def generate_quizzes():
     for filename in ["c8_hindi_1to3.txt", "c8_hindi_6to8.txt"]:
@@ -50,7 +50,7 @@ def generate_quizzes():
                         "explanation": "Please refer to NCERT Hindi Class 8 curriculum."
                     })
                 
-            filepath = f"public/quizzes/class-8-hindi-chapter-{chap_num}.json"
+            filepath = f"private/quizzes/class-8-hindi-chapter-{chap_num}.json"
             with open(filepath, "w", encoding="utf-8") as f:
                 json.dump({"questions": formatted}, f, indent=2, ensure_ascii=False)
             print(f"Generated {filepath} with {len(formatted)} questions.")
@@ -58,4 +58,4 @@ def generate_quizzes():
 if __name__ == "__main__":
     generate_quizzes()
     #python gen_c8_hindi.py
-    #cd public/quizzes  
+    #cd private/quizzes

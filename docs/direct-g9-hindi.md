@@ -1,6 +1,6 @@
 # Class 9 Hindi direct reading record
 
-Source: NCERT गंगा, March 2026. Each entry covers every quiz stem, option, answer key and explanation and the lesson, written prompts, solutions and mark-specific rubrics for A01–A10, B01–B10 and C01–C10. Shared sentences were checked against each prompt. Creative and interpretive responses are models. No additional Class 9 Hindi question bank was present in public/qa.
+Source: NCERT गंगा, March 2026. Each entry covers every quiz stem, option, answer key and explanation and the lesson, written prompts, solutions and mark-specific rubrics for A01–A10, B01–B10 and C01–C10. Shared sentences were checked against each prompt. Creative and interpretive responses are models. No additional Class 9 Hindi question bank was present in private/qa.
 
 ## 1. दो बैलों की कथा
 

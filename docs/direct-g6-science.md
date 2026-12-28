@@ -1,6 +1,6 @@
 # Class 6 Science direct review
 
-The baseline is 837d6e8. The app’s practice questions come from the teaching packs. The bilingual supplemental files in public/qa were checked separately. An original application can test a textbook skill without appearing as an example in the book. The page references identify the concepts being assessed.
+The baseline is 837d6e8. The app’s practice questions come from the teaching packs. The bilingual supplemental files in private/qa were checked separately. An original application can test a textbook skill without appearing as an example in the book. The page references identify the concepts being assessed.
 
 ## Chapter 1 · The Wonderful World of Science
 

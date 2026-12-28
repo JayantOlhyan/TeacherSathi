@@ -1,3 +1,4 @@
+import {vi} from "vitest";
 import { getQAData } from "@/lib/data/qaData"
 import supplements from "@/lib/teaching/supplements.json"
 import { NCERT_SYLLABUS } from "@/lib/data/ncertSyllabus"
@@ -22,7 +23,7 @@ it.each(Object.entries(routes))("%s serves matching papers, diagram, guidance an
   const pack = getPack(grade, subject, chapter)!
   expect(pack.source.url).toMatch(/^https:\/\/ncert\.nic\.in\/textbook\/pdf\/[a-z0-9]+\d{2}\.pdf$/)
   expect(pack).toEqual(JSON.parse(readFileSync("src/lib/teaching/packs/" + name + ".json", "utf8")))
-  expect(readFileSync("public/teaching/" + name + ".svg", "utf8")).toContain("<svg")
+  expect(readFileSync("private/teaching/" + name + ".svg", "utf8")).toContain("<svg")
   expect(getGuidance({ grade, subject, chapter, prompt: "worksheet" }).links.some(link =>
     link.href.includes(route + "/practice?view=worksheet"))).toBe(true)
   const { questions } = pack
@@ -54,7 +55,7 @@ it("matches each dashboard entry to its chapter, quiz and teaching resources", (
         expect(getVideoChapter(grade, subject, chapter)?.info.en, path).toBe(item.en)
         expect(getGuidance({grade, subject, chapter, prompt:"lesson plan"}).links.length, path).toBeGreaterThan(0)
         expect(hasQuiz(grade, subject, chapter), path).toBe(true)
-        const data = JSON.parse(readFileSync("public/quizzes/" + path.replaceAll("/", "-") + ".json", "utf8"))
+        const data = JSON.parse(readFileSync("private/quizzes/" + path.replaceAll("/", "-") + ".json", "utf8"))
         expect(data.questions.length, path).toBe(quizCount(grade, subject, chapter))
         expect(data.questions.length, path).toBe(30)
         expect(new Set(data.questions.map((q: {explanation: string}) => q.explanation.trim())).size, path)
@@ -74,9 +75,11 @@ it("matches each dashboard entry to its chapter, quiz and teaching resources", (
 })
 
 it("keeps existing supplemental Q&A files available and excludes retired chapters", () => {
-  expect(supplements.map(key => key + ".json")).toEqual(readdirSync("public/qa").filter(f => f.endsWith(".json")).sort())
+  expect(supplements.map(key => key + ".json")).toEqual(readdirSync("private/qa").filter(f => f.endsWith(".json")).sort())
   const paths = new Set(Object.keys(routes).map(route => route.replaceAll("/", "-")))
   for (const key of supplements) expect(paths.has(key), key).toBe(true)
   expect(getQAData("class-10", "english", "chapter-5")).toBeNull()
   expect(getQAData("class-9", "mathematics", "chapter-15")).toBeNull()
 })
+
+vi.mock("@/lib/librarySession", () => ({hasLibrarySession: async () => true}));

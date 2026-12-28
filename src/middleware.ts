@@ -24,6 +24,34 @@ export default async function middleware(request: NextRequest) {
     return finish(response);
   }
 
+  const alias = publicRedirect(request, path);
+  if (alias) return finish(alias);
+
+  // File URLs must bypass locale rewrites and must never be shared by a CDN.
+  const file = /^\/(qa|teaching|quizzes)\//.test(path);
+  const api = /^\/api\/(teaching|curriculum|library)(?:\/|$)/.test(path);
+  const library = /^\/(?:content(?:\/|$)|ncert-class-|classroom(?:\/|$)|resources$)/i.test(path);
+  if (file || api || library) {
+    let response: NextResponse;
+    if (!user && (file || api)) {
+      response = NextResponse.json({error: 'Unauthorized'}, {status: 401});
+    } else if (!user) {
+      const hi = request.nextUrl.pathname.startsWith('/hi/');
+      const login = new URL(hi ? '/hi/login' : '/login', request.url);
+      login.searchParams.set('redirectTo', (hi ? '/hi' : '') + path);
+      response = NextResponse.redirect(login);
+    } else if (file) {
+      const url = request.nextUrl.clone();
+      url.pathname = '/api/library' + path;
+      response = NextResponse.rewrite(url, {request: {headers: request.headers}});
+    } else {
+      response = api ? NextResponse.next({request: {headers: request.headers}}) : intlMiddleware(request);
+    }
+    response.headers.set('X-Robots-Tag', 'noindex, nofollow');
+    response.headers.set('Cache-Control', 'private, no-store');
+    return finish(response);
+  }
+
   const admin = /^\/(?:dashboard\/)?admin(?:\/|$)/.test(path);
   const protectedPath = admin || /^\/dashboard(?:\/|$)/.test(path);
 
@@ -35,13 +63,21 @@ export default async function middleware(request: NextRequest) {
   if (admin && !adminRole(user)) {
     return finish(NextResponse.redirect(new URL('/dashboard', request.url)));
   }
-  return finish(publicRedirect(request, path) ?? intlMiddleware(request));
+  return finish(intlMiddleware(request));
 }
 
 export const config = {
   matcher: [
     '/((?!api|_next|_vercel|.*\\..*).*)',
     '/api/admin/operations/:path*',
+    '/api/teaching/:path*',
+    '/api/curriculum/:path*',
+    '/api/library/:path*',
+    '/qa/:path*',
+    '/quizzes/:path*',
+    '/teaching/:path*',
+    '/content/:path*',
+    '/:locale(en|hi)/content/:path*',
     '/admin/:path*',
     '/dashboard/:path*',
     '/:locale(en|hi)/admin/:path*',

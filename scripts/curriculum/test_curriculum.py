@@ -34,7 +34,7 @@ class CurriculumTest(unittest.TestCase):
     def test_inventory_handles_old_and_broken_files(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            path = root / "public/quizzes/class-6-mathematics-chapter-1.json"
+            path = root / "private/quizzes/class-6-mathematics-chapter-1.json"
             path.parent.mkdir(parents=True)
             for data, expected in [("[{}]", "raw_array"), ("{}", "invalid"), ("{", "unreadable")]:
                 path.write_text(data)

@@ -70,10 +70,10 @@ def pack_name(row):
 def observe(row, root=APP):
     grade, subject, number = row["grade"], row["subject"], row["chapter"]
     slug = f"{grade}-{subject}-chapter-{number}".lower().replace(" ", "-")
-    quiz, q = inspect_json(root / "public/quizzes" / (slug + ".json"))
+    quiz, q = inspect_json(root / "private/quizzes" / (slug + ".json"))
     name = pack_name(row)
     pack, content = inspect_json(root / "src/lib/teaching/packs" / (name + ".json"))
-    diagram = (root / "public/teaching" / (name + ".svg")).is_file()
+    diagram = (root / "private/teaching" / (name + ".svg")).is_file()
     return dict(row, quiz=quiz, mcqs=len(q.get("questions", [])), pack=pack,
                 written=len(content.get("questions", [])),
                 lesson=isinstance(content.get("lesson"), dict), diagram=diagram)

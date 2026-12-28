@@ -1,6 +1,6 @@
 # Class 7 Hindi direct reading record
 
-The source is NCERT मल्हार, 2026–27 reprint. Each chapter below covers all prompts, options, keys and explanations in its quiz, the lesson and written IDs A01–A10, B01–B10 and C01–C10, including each solution and mark-specific rubric. Identical statements in multiple solutions and rubrics were compared in context. No separate bilingual Class 7 Hindi question bank was present in public/qa. Interpretations and writing examples are model responses.
+The source is NCERT मल्हार, 2026–27 reprint. Each chapter below covers all prompts, options, keys and explanations in its quiz, the lesson and written IDs A01–A10, B01–B10 and C01–C10, including each solution and mark-specific rubric. Identical statements in multiple solutions and rubrics were compared in context. No separate bilingual Class 7 Hindi question bank was present in private/qa. Interpretations and writing examples are model responses.
 
 ## 1. माँ, कह एक कहानी
 

@@ -213,7 +213,7 @@ If you are an AI agent or a developer tasked with building out the backend:
 
 * **To add a real Database:** Replace `src/lib/adminStore.ts` logic with actual API calls or Server Actions querying a PostgreSQL database.
 * **To implement the AI Pipeline:** You will need to create Next.js API routes (`src/app/api/...`) or Server Actions to handle queueing and generation logic, replacing the hardcoded arrays in `src/app/[locale]/admin/pipeline/page.tsx`.
-* **To add new Content:** Currently, you must manually edit the JSON structures in `src/lib/data/` and `public/quizzes/`.
+* **To add new Content:** Currently, you must manually edit the JSON structures in `src/lib/data/` and `private/quizzes/`.
 * **UI/UX Changes:** The landing page components are highly segmented in `src/components/landing/`. Most dashboard logic is localized within `src/app/[locale]/dashboard`.
 
 ---

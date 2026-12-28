@@ -28,8 +28,8 @@ export const viewport: Viewport = {
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }): Promise<Metadata> {
   const isHi = locale === 'hi';
-  const title = isHi ? "TeacherSathi — कक्षा 6 से 10 के लिए शिक्षण सामग्री" : "TeacherSathi — NCERT teaching resources for Classes 6–10";
-  const description = isHi ? "अध्याय के अनुसार पाठ योजनाएँ, अभ्यास पत्र, प्रश्नोत्तरी और स्मार्टबोर्ड सामग्री खोजें।" : "Find NCERT chapter quizzes, printable worksheets, lesson plans and smartboard materials for your classroom.";
+  const title = isHi ? "TeacherSathi — कक्षा 6 से 10 के लिए शिक्षण सामग्री" : "TeacherSathi | AI Teaching Platform for CBSE Teachers";
+  const description = isHi ? "अध्याय के अनुसार पाठ योजनाएँ, अभ्यास पत्र, प्रश्नोत्तरी और स्मार्टबोर्ड सामग्री खोजें।" : "Plan NCERT lessons for Classes 6–10, create CBSE worksheets and run classroom quizzes in Hindi and English. Explore TeacherSathi’s tools for Indian teachers.";
   
   return {
     metadataBase: new URL("https://teacher-sathi.online"),

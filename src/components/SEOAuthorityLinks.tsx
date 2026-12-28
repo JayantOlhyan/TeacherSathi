@@ -17,7 +17,7 @@ export default function SEOAuthorityLinks() {
               <h2 id="authority-resources-heading">Explore Related AI Teaching Tools</h2>
             </div>
             <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
-              Supercharge your classroom productivity with TeacherSathi&apos;s interconnected suite of NCERT & CBSE aligned AI utilities designed specifically for Indian educators.
+              Start with a lesson plan, map the key ideas and check what your class remembers with a short quiz.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
               <Link
@@ -49,17 +49,17 @@ export default function SEOAuthorityLinks() {
                 <ArrowRight className="w-3.5 h-3.5 text-gray-400 group-hover:translate-x-0.5 transition-transform" />
               </Link>
               <Link
-                href="/content/class-10"
+                href="/best-teaching-platform"
                 className="group flex items-center justify-between p-3.5 rounded-2xl bg-white dark:bg-black/20 border border-gray-200 dark:border-white/10 hover:border-[#14532D] dark:hover:border-emerald-500 transition-all shadow-2xs hover:shadow-md"
               >
-                <span className="font-bold text-xs text-gray-800 dark:text-gray-200 group-hover:text-[#14532D] dark:group-hover:text-emerald-400">Class 10 Content Hub</span>
+                <span className="font-bold text-xs text-gray-800 dark:text-gray-200 group-hover:text-[#14532D] dark:group-hover:text-emerald-400">Teaching platform checklist</span>
                 <ArrowRight className="w-3.5 h-3.5 text-gray-400 group-hover:translate-x-0.5 transition-transform" />
               </Link>
               <Link
-                href="/dashboard/classes" rel="nofollow" prefetch={false}
+                href="/for/cbse-teachers"
                 className="group flex items-center justify-between p-3.5 rounded-2xl bg-white dark:bg-black/20 border border-gray-200 dark:border-white/10 hover:border-[#14532D] dark:hover:border-emerald-500 transition-all shadow-2xs hover:shadow-md"
               >
-                <span className="font-bold text-xs text-gray-800 dark:text-gray-200 group-hover:text-[#14532D] dark:group-hover:text-emerald-400">Smart Classroom CRM</span>
+                <span className="font-bold text-xs text-gray-800 dark:text-gray-200 group-hover:text-[#14532D] dark:group-hover:text-emerald-400">Tools for CBSE teachers</span>
                 <ArrowRight className="w-3.5 h-3.5 text-gray-400 group-hover:translate-x-0.5 transition-transform" />
               </Link>
             </div>

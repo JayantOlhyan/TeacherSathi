@@ -1,3 +1,4 @@
+import {teacherDestination} from '@/lib/teacherAuthDestination';
 import {beforeEach, afterEach, describe, expect, it, vi} from 'vitest';
 import {NextRequest} from 'next/server';
 import middleware, {config} from '@/middleware';
@@ -48,11 +49,29 @@ describe('server route access', () => {
       expect(res.headers.get('location')).toBe('https://example.test' + dashboard);
       expect(res.headers.get('cache-control')).toContain('no-store');
     });
-  it.each(['/', '/hi', '/assistant', '/content/class-6/mathematics/chapter-1/practice'])(
+  it.each(['/', '/hi', '/assistant', '/resources/lesson-plans', '/best-teaching-platform', '/pricing'])(
     'keeps guest access to %s', async path => {
       expect((await middleware(request(path))).headers.has('location')).toBe(false);
     });
-  it('keeps a signed-in teacher on a free resource deep link', async () => {
+  it.each(['/content', '/hi/content/class-6/mathematics/chapter-1/practice', '/ncert-class-8-science', '/classroom', '/resources'])(
+    'requires login and returns to %s', async path => {
+      const res = await middleware(request(path));
+      const target = new URL(res.headers.get('location')!);
+      expect(target.pathname).toMatch(/^\/(hi\/)?login$/);
+      expect(target.searchParams.get('redirectTo')).toBe(path);
+      expect(teacherDestination(path)).toBe(path);
+      expect(res.headers.get('cache-control')).toContain('no-store');
+    });
+  it.each(['/api/teaching/science/chapter-1', '/api/library/qa/test.json', '/quizzes/test.json', '/teaching/test.svg', '/qa/test.json'])(
+    'protects direct lesson downloads at %s', async path => {
+      expect((await middleware(request(path))).status).toBe(401);
+      getUser.mockResolvedValueOnce(verified('TEACHER'));
+      const res = await middleware(request(path));
+      expect(res.status).toBe(200);
+      expect(res.headers.get('cache-control')).toContain('no-store');
+      if (!path.startsWith('/api/')) expect(res.headers.get('x-middleware-rewrite')).toContain('/api/library'+path);
+    });
+  it('keeps a signed-in teacher on a library deep link', async () => {
     getUser.mockResolvedValueOnce(verified('TEACHER'));
     expect((await middleware(request('/content/class-6'))).headers.has('location')).toBe(false);
   });

@@ -134,7 +134,7 @@ describe('Phase 18 — Reliability, Accessibility & Exhibition Polish', () => {
     });
 
     it('verifies Whiteboard DOM preservation in classroom page source', () => {
-      const classroomPagePath = path.resolve(process.cwd(), 'src/app/[locale]/classroom/page.tsx');
+      const classroomPagePath = path.resolve(process.cwd(), 'src/app/[locale]/classroom/ClassroomKiosk.tsx');
       const content = fs.readFileSync(classroomPagePath, 'utf8');
 
       // The whiteboard must NOT be unmounted conditionally with `{activeTab === "whiteboard" && <ClassroomWhiteboard />}`

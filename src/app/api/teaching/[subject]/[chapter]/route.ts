@@ -1,8 +1,10 @@
+import {hasLibrarySession} from "@/lib/librarySession";
 import { getPack } from "@/lib/teaching"
 import { lessonPptx } from "@/lib/teaching/pptx"
 import { getChapterDetails } from "@/lib/data/chapters"
 
-export function GET(request: Request, {params}: {params: {subject: string; chapter: string}}) {
+export async function GET(request: Request, {params}: {params: {subject: string; chapter: string}}) {
+  if (!await hasLibrarySession()) return new Response(null, {status: 401, headers: {"Cache-Control": "private, no-store"}});
   const {subject, chapter} = params
   const query = new URL(request.url).searchParams
   const grade = query.get("grade") ?? "class-10"

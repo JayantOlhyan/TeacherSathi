@@ -1,3 +1,4 @@
+import {vi} from "vitest";
 import { readFileSync } from "node:fs"
 import { inflateRawSync } from "node:zlib"
 import { describe, expect, it } from "vitest"
@@ -29,7 +30,7 @@ describe.each(chapters)("Class 10 $subject $chapter", ({ subject, chapter }) => 
   const slug = "class-10-" + subject + "-" + chapter
 
   it("provides thirty unique questions with unambiguous key references", () => {
-    const items: MCQ[] = JSON.parse(readFileSync("public/quizzes/" + slug + ".json", "utf8")).questions
+    const items: MCQ[] = JSON.parse(readFileSync("private/quizzes/" + slug + ".json", "utf8")).questions
     expect(items).toHaveLength(30)
     expect(new Set(items.map(q => q.question.trim())).size).toBe(30)
     expect(new Set(items.map(q => q.id)).size).toBe(30)
@@ -139,3 +140,5 @@ describe.each(Array.from({length:10}, (_,i)=>"chapter-"+(i+1)))("Class 6 Mathema
     expect(r.status).toBe(200)
   })
 })
+
+vi.mock("@/lib/librarySession", () => ({hasLibrarySession: async () => true}));
