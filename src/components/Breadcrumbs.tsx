@@ -54,14 +54,24 @@ export default function Breadcrumbs() {
   const baseUrl = "https://teacher-sathi.online";
   const locale = pathname.startsWith("/hi") ? "hi" : "en";
 
+  const prefix = locale === "hi" ? "/hi" : "";
+
   // Build breadcrumb items for UI and JSON-LD
   const breadcrumbItems = [
-    { label: locale === "hi" ? "होम" : "Home", href: "/", url: `${baseUrl}/${locale}` },
+    { label: locale === "hi" ? "होम" : "Home", href: "/", url: baseUrl + (prefix || "/") },
   ];
 
   let currentPath = "";
   segments.forEach((segment) => {
     currentPath += `/${segment}`;
+    // These route groups have no index page. Use the public guides that link to them.
+    if (currentPath === "/compare" || currentPath === "/for") {
+      const compare = currentPath === "/compare";
+      const href = compare ? "/best-teaching-platform" : "/support/sitemap";
+      const label = compare ? "Teaching platform checklist" : "Teaching guides";
+      breadcrumbItems.push({label, href, url: baseUrl + prefix + href});
+      return;
+    }
     const formattedLabel =
       segmentLabels[segment] ||
       segment
@@ -72,7 +82,7 @@ export default function Breadcrumbs() {
     breadcrumbItems.push({
       label: formattedLabel,
       href: currentPath,
-      url: `${baseUrl}/${locale}${currentPath}`,
+      url: baseUrl + prefix + currentPath,
     });
   });
 
