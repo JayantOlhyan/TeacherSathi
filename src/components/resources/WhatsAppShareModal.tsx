@@ -41,7 +41,7 @@ export function WhatsAppShareModal({
     if (typeof window !== "undefined") {
       return window.location.href;
     }
-    return "https://teachersathi.in";
+    return "https://teacher-sathi.online";
   }, [shareUrl]);
 
   // Generate localized pre-filled text

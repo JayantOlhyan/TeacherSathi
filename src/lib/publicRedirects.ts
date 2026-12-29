@@ -1,5 +1,7 @@
 import {NextResponse, type NextRequest} from "next/server";
 
+import {publicPages} from './publicPages';
+
 // Keep retired numbers separate from live chapter URLs. Check against the syllabus in tests.
 export const retiredChapters = [
   "/content/class-10/english/chapter-5",
@@ -15,6 +17,13 @@ export const currentProbability = "/content/class-9/mathematics/chapter-7";
 export function publicRedirect(request: NextRequest, path: string) {
   if (request.method !== "GET" && request.method !== "HEAD") return;
   const url = request.nextUrl.clone();
+  // Only consolidate public pages. Keep callbacks, APIs and signed links on their original host.
+  if (url.hostname === 'teachersathi.netlify.app' && publicPages.some(page => page.path === (path === '/' ? '' : path))) {
+    const target = new URL('https://teacher-sathi.online/');
+    target.pathname = url.pathname.replace(/^\/en(?=\/|$)/, '') || '/';
+    target.search = url.search;
+    return NextResponse.redirect(target, 308);
+  }
   const hi = url.pathname.startsWith("/hi/");
   if (path === "/resources/teachersathi-vs-magicschool-ai") {
     url.pathname = (hi ? "/hi" : "") + "/compare/teachersathi-vs-magicschool-ai";

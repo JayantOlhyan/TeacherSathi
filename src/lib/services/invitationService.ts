@@ -21,7 +21,7 @@ export const invitationService = {
   async createInvitation(
     input: CreateInvitationInput,
     actorProfileId?: string,
-    baseUrl = 'https://teachersathi.in',
+    baseUrl = 'https://teacher-sathi.online',
     client: SupabaseClient = defaultClient
   ): Promise<GeneratedInvitationResult> {
     const rawToken = crypto.randomBytes(32).toString('hex');

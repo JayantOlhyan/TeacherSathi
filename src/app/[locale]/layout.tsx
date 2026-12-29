@@ -59,8 +59,8 @@ export async function generateMetadata({ params: { locale } }: { params: { local
       images: [
         {
           url: 'https://teacher-sathi.online/logo-horizontal.png',
-          width: 1200,
-          height: 630,
+          width: 431,
+          height: 111,
           alt: 'TeacherSathi',
         },
       ],
@@ -72,8 +72,8 @@ export async function generateMetadata({ params: { locale } }: { params: { local
     },
     manifest: '/manifest.webmanifest',
     icons: {
-      icon: '/favicon-green.png',
-      shortcut: '/favicon-green.png',
+      icon: '/icons/icon-192.png',
+      shortcut: '/icons/icon-192.png',
       apple: '/icons/apple-touch-icon.png',
     },
     verification: {
@@ -99,22 +99,10 @@ export default async function RootLayout({
   setRequestLocale(locale === "hi" ? "hi" : "en");
   const messages = await getMessages();
 
-  const organization = {
-    "@context": "https://schema.org", "@type": "EducationalOrganization",
-    name: "TeacherSathi", url: "https://teacher-sathi.online",
-    logo: "https://teacher-sathi.online/logo-horizontal.png", areaServed: "IN",
-  };
-  const app = {
-    "@context": "https://schema.org", "@type": "WebApplication", name: "TeacherSathi",
-    applicationCategory: "EducationalApplication", operatingSystem: "Web",
-    audience: {"@type": "EducationalAudience", educationalRole: "Teacher"},
-    inLanguage: ["en-IN", "hi-IN"],
-  };
   return (
     <html lang={locale} suppressHydrationWarning>
       <head>
         <SEOLinks />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([organization,app]) }}/>
       </head>
       <body className={`${plex.variable} ${editorial.variable} ${hindi.variable} font-sans antialiased bg-background text-foreground`}>
         <NextIntlClientProvider locale={locale} messages={messages}>

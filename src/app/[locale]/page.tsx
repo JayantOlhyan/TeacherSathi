@@ -8,8 +8,7 @@ import {
   CheckCircle2,
   Heart,
   Monitor,
-  BookOpen,
-  Star
+  BookOpen
 } from "lucide-react";
 import JungleBackground from "@/components/landing/JungleBackground";
 import SmartboardFrame from "@/components/landing/SmartboardFrame";
@@ -18,7 +17,7 @@ import TensionComparison from "@/components/landing/TensionComparison";
 import MetamorphicBoardConsole from "@/components/landing/MetamorphicBoardConsole";
 import TrustStrip from "@/components/landing/TrustStrip";
 import HowItWorksSteps from "@/components/landing/HowItWorksSteps";
-import TestimonialGrid from "@/components/landing/TestimonialGrid";
+import {brandGraph} from "@/lib/brandGraph";
 import SampleResourcesExplorer from "@/components/landing/SampleResourcesExplorer";
 import CurriculumCoverage from "@/components/landing/CurriculumCoverage";
 import TimeSavedCalculator from "@/components/landing/TimeSavedCalculator";
@@ -50,6 +49,7 @@ export default function Home() {
   return (
     <div className="relative min-h-screen flex flex-col font-sans text-ink overflow-x-hidden selection:bg-brand selection:text-white">
       
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(brandGraph)}} />
       {/* 1. Global Atmospheric Mesh Background */}
       <JungleBackground />
 
@@ -71,11 +71,11 @@ export default function Home() {
 
             <div className="space-y-5">
               <h1 className="hero-element text-4xl sm:text-5xl md:text-6xl font-black text-[#1A2E20] tracking-tighter leading-[1.08]">
-                AI Teaching Platform <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0F5B38] to-[#1a935b]">for CBSE Teachers</span>
+                TeacherSathi <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0F5B38] to-[#1a935b]">AI tools for CBSE teachers</span>
               </h1>
               
               <p className="hero-element text-base sm:text-lg text-[#2C4A35] font-semibold leading-relaxed max-w-lg">
-                Turn an NCERT chapter for Classes 6–10 into a <a className="underline underline-offset-4" href="/resources/lesson-plans">lesson plan</a>, printable worksheets and a <a className="underline underline-offset-4" href="/resources/quiz-generator">classroom quiz</a>. Teach in Hindi or English, on a smartboard or on paper.
+                Turn an <a className="underline underline-offset-4" href="/resources/ncert">NCERT chapter</a> for Classes 6–10 into a <a className="underline underline-offset-4" href="/resources/lesson-plans">lesson plan</a>, printable worksheets and a <a className="underline underline-offset-4" href="/resources/quiz-generator">classroom quiz</a>. Teach in Hindi or English, on a smartboard or on paper.
               </p>
             </div>
 
@@ -105,21 +105,9 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Social Proof Avatars & Active Teacher Count */}
-            <div className="hero-element flex items-center gap-4 pt-2">
-              <div className="flex -space-x-3">
-                <div className="w-10 h-10 rounded-full border-2 border-white bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center text-blue-700 font-black text-[10px] shadow-sm z-30">AR</div>
-                <div className="w-10 h-10 rounded-full border-2 border-white bg-gradient-to-br from-emerald-100 to-emerald-200 flex items-center justify-center text-emerald-700 font-black text-[10px] shadow-sm z-20">SK</div>
-                <div className="w-10 h-10 rounded-full border-2 border-white bg-gradient-to-br from-amber-100 to-amber-200 flex items-center justify-center text-amber-700 font-black text-[10px] shadow-sm z-10">MJ</div>
-                <div className="w-10 h-10 rounded-full border-2 border-white bg-brand-50 flex items-center justify-center text-brand font-black text-[10px] shadow-sm z-0">+9k</div>
-              </div>
-              <div className="flex flex-col">
-                <div className="flex items-center gap-0.5">
-                  {[1,2,3,4,5].map(i => <Star key={i} className="w-3 h-3 fill-amber-400 text-amber-400" />)}
-                </div>
-                <span className="text-xs font-bold text-[#2C4A35]">Join 10,000+ Teachers across CBSE, KVS &amp; State Boards</span>
-              </div>
-            </div>
+            <p className="hero-element text-sm font-semibold text-brand">
+              <a className="underline underline-offset-4" href="/about">About Teacher Sathi</a> · <a className="underline underline-offset-4" href="/pricing">Plans for teachers and schools</a>
+            </p>
 
             {/* Hardware Compatibility & Low Bandwidth Micro-copy */}
             <div className="hero-element flex flex-wrap items-center gap-x-4 gap-y-2 pt-4 border-t border-brand-900/10 text-xs font-bold text-[#1A2E20]">
@@ -160,9 +148,10 @@ export default function Home() {
           <HowItWorksSteps />
         </section>
 
-        {/* 7. Act 5: Real Verified Educator Feedback */}
-        <section id="teacher-tested" className="mb-24 relative z-20">
-          <TestimonialGrid />
+        <section id="teacher-tested" className="mx-auto max-w-3xl mb-24 relative z-20 space-y-4 text-lg leading-8 [&_a]:underline [&_a]:underline-offset-4">
+          <h2 className="text-3xl font-bold text-[#14532D]">What should students be able to explain by the bell?</h2>
+          <p>Take a Class 10 maths lesson. Can students explain why 24 red flags and 36 blue flags can make 12 identical sets, but not 18? Try the <a href="/resources/lesson-plans">45-minute CBSE lesson plan and blank template</a>. Then draw a <a href="/resources/mind-maps">mind map</a> connecting factors, common factors and equal groups.</p>
+          <p>Adapt the activity for <a href="/for/cbse-teachers">CBSE classes</a>, <a href="/for/kvs-teachers">Kendriya Vidyalayas</a> or <a href="/for/state-board-teachers">state board classrooms</a>. If you already use a chatbot, compare <a href="/compare/teachersathi-vs-chatgpt">TeacherSathi and ChatGPT for lesson planning</a>.</p>
         </section>
 
         {/* 8. Act 6: Interactive Sample Resources Explorer */}

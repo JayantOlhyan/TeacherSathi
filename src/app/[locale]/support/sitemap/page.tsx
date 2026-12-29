@@ -28,6 +28,7 @@ export default function SitemapPage() {
               </h2>
               <ul className="space-y-3">
                 {[
+                  ["/about","About TeacherSathi"],
                   ["/best-teaching-platform","Choosing a teaching platform"],
                   ["/for/cbse-teachers","CBSE teachers"],
                   ["/for/kvs-teachers","KVS teachers"],

@@ -2,7 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/routing";
-import { CheckCircle2, ArrowRight, Zap, Star } from "lucide-react";
+import { CheckCircle2, ArrowRight, Zap } from "lucide-react";
 
 interface PersonaData {
   title: string;
@@ -10,57 +10,45 @@ interface PersonaData {
   heroHeadline: string;
   heroSubheadline: string;
   benefits: string[];
-  testimonials: Array<{ name: string; school: string; quote: string }>;
+  example: string;
 }
 
 const PERSONAS: Record<string, PersonaData> = {
   "kvs-teachers": {
-    title: "TeacherSathi for Kendriya Vidyalaya (KVS) Educators",
-    badge: "KVS & NVS Curricular Sync",
-    heroHeadline: "Purpose-Built NCERT AI Assistant for KVS Educators",
-    heroSubheadline: "Save 10+ hours every week in preparing 75-inch smartboard slide decks, bilingual Devanagari mind maps, and CBSE competency worksheets for Classes 6 to 10.",
+    title: "TeacherSathi for KVS Teachers | NCERT Lesson Planning",
+    badge: "Kendriya Vidyalaya",
+    heroHeadline: "Plan one NCERT lesson for parallel KVS sections",
+    heroSubheadline: "Prepare a common learning goal and exit question for two sections, then adapt the activity for the time and equipment in each room.",
     benefits: [
-      "100% Sync with KVS Annual Pedagogical Plans & NEP 2020",
-      "Native 75-inch Smart Classroom Display Presentation Mode",
-      "Bilingual Devanagari Hindi & English Scientific Vocabulary",
-      "Instant Printable PDF Worksheets with Teacher Answer Keys",
-      "Works on Low-Bandwidth 2G/3G School Networks"
+      "Check the chapter and edition against your school’s teaching schedule.",
+      "Put the same prompt on a smartboard in one section and on paper in the other.",
+      "Compare the errors on both exit tickets before deciding what to revisit."
     ],
-    testimonials: [
-      { name: "Ramesh Kumar (KVS PGT)", school: "Kendriya Vidyalaya No. 1, Jaipur", quote: "TeacherSathi generates my entire 75-inch smartboard lesson kit in 30 seconds. A must-have for all KVS teachers." }
-    ]
+    example: "Ask both sections to draw two rectangles with a perimeter of 24 cm. A 5 × 7 rectangle and a 4 × 8 rectangle have different areas, 35 and 32 square centimetres. Ask why the same length of fence encloses different amounts of land."
   },
   "cbse-teachers": {
-    title: "TeacherSathi for CBSE School Educators",
-    badge: "CBSE & Competency Learning Aligned",
-    heroHeadline: "India's #1 CBSE AI Lesson Plan & Quiz Generator",
-    heroSubheadline: "Automate competency-based NCERT lesson kits, chapter mind maps, and chapter test papers tailored for CBSE Class 6 to 10 curriculum.",
+    title: "AI Tools for CBSE Teachers | TeacherSathi",
+    badge: "Classes 6–10",
+    heroHeadline: "AI tools for CBSE lesson plans and classroom quizzes",
+    heroSubheadline: "Use an NCERT topic to plan a classroom activity, practise a competency and check understanding with a short quiz in Hindi or English.",
     benefits: [
-      "NEP 2020 Competency-Based Learning Outcome Mapping",
-      "CBSE Question Paper Generator by Difficulty (Easy, Medium, Hard)",
-      "Instant Slide Deck Export to PPTX & PDF Formats",
-      "Real-Time Student Comprehension & Clicker Polls",
-      "Zero Setup Required & Works on Any Smart TV or Laptop"
+      "Choose a skill students can demonstrate, such as explaining a percentage change.",
+      "Write one question that asks for a calculation and another that asks for the reasoning.",
+      "Review the answer key and turn a common error into a discussion prompt."
     ],
-    testimonials: [
-      { name: "Sunita Verma (CBSE TGT)", school: "Government Senior Secondary School, Bhopal", quote: "Creating test papers with answer keys used to take 2 hours. With TeacherSathi, it takes 30 seconds." }
-    ]
+    example: "A ₹500 bag goes up by 20% and then down by 20%. Is it back to ₹500? The new price is ₹600, so the discount is ₹120. Ask students to explain why the final price is ₹480 even though the percentages match."
   },
   "state-board-teachers": {
-    title: "TeacherSathi for State Board & Government Educators",
-    badge: "State Board & Regional Language Support",
-    heroHeadline: "Bilingual NCERT AI Co-Pilot for State Board Teachers",
-    heroSubheadline: "Empowering state government school educators in MP, Bihar, Rajasthan, UP, Gujarat, and Tamil Nadu with bilingual lesson kits and offline PDF downloads.",
+    title: "TeacherSathi for State Board Teachers | Bilingual Lessons",
+    badge: "Hindi and English",
+    heroHeadline: "Adapt NCERT activities to your state board textbook",
+    heroSubheadline: "Match a lesson to your textbook by concept, check the terms in your edition and prepare a bilingual explanation for the classroom.",
     benefits: [
-      "Bilingual Devanagari Hindi & English Text Output",
-      "Optimized for Low-Bandwidth 2G/3G Rural School Connections",
-      "Downloadable Offline PDF Packs for Projection",
-      "100% Free Forever for Individual Teachers",
-      "DPDP Act 2023 Compliant & Audited Data Privacy"
+      "Match the learning goal first. Chapter numbers can differ across boards.",
+      "Write the local textbook term next to its English equivalent.",
+      "Replace unfamiliar examples with objects students see at home or in the market."
     ],
-    testimonials: [
-      { name: "Anjali Kumari (State Teacher)", school: "JNV Patna, Bihar", quote: "Finally an AI tool built with accurate Hindi scientific terminology. My students love the interactive mind maps." }
-    ]
+    example: "Write अनुपात and ratio side by side. A fruit seller packs 2 oranges for every 3 guavas. Ask how many guavas go with 8 oranges. Students can draw four groups to show why the answer is 12, then explain the grouping in their own words."
   }
 };
 
@@ -111,7 +99,7 @@ export default function PersonaLandingPage({ params }: { params: { persona: stri
               href="/signup"
               className="px-8 py-4 bg-amber-500 hover:bg-amber-600 text-slate-950 font-black rounded-full text-sm shadow-lg transition-transform active:scale-95 flex items-center gap-2 cursor-pointer border border-amber-400"
             >
-              <span>Get Free Lesson Kit Now 🚀</span>
+              <span>Create a free account</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -122,7 +110,7 @@ export default function PersonaLandingPage({ params }: { params: { persona: stri
         {/* Benefits Card */}
         <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm space-y-6">
           <h2 className="text-2xl font-black text-slate-900 font-serif flex items-center gap-2">
-            <Zap className="w-6 h-6 text-amber-500" /> Why Educators Choose TeacherSathi
+            <Zap className="w-6 h-6 text-amber-500" /> How to prepare the lesson
           </h2>
 
           <ul className="space-y-4">
@@ -135,19 +123,12 @@ export default function PersonaLandingPage({ params }: { params: { persona: stri
           </ul>
         </div>
 
-        {/* Testimonials */}
-        <div className="bg-gradient-to-r from-emerald-800 to-teal-900 rounded-3xl p-8 text-white space-y-4 shadow-xl">
-          <div className="flex items-center gap-1">
-            {[1,2,3,4,5].map(s => <Star key={s} className="w-4 h-4 fill-amber-400 text-amber-400" />)}
-          </div>
-          <p className="text-lg font-serif italic leading-relaxed">&ldquo;{p.testimonials[0].quote}&rdquo;</p>
-          <div className="pt-2">
-            <p className="font-extrabold text-sm">{p.testimonials[0].name}</p>
-            <p className="text-xs text-emerald-200">{p.testimonials[0].school}</p>
-          </div>
-        </div>
+        <section className="bg-emerald-900 rounded-3xl p-8 text-white space-y-4 leading-7">
+          <h2 className="text-2xl font-semibold">Try this with your class</h2>
+          <p>{p.example}</p>
+          <p>Use the <Link className="underline" href="/resources/lesson-plans">lesson plan template</Link> to time the activity or prepare a follow-up with the <Link className="underline" href="/resources/quiz-generator">quiz generator</Link>.</p>
+        </section>
       </div>
-
     </div>
   );
 }

@@ -49,6 +49,18 @@ describe("public page indexing", () => {
     expect(redirect("/en/dashboard")).toBeUndefined();
     expect(redirect("/en/pricing","POST")).toBeUndefined();
   });
+  it("consolidates only public Netlify URLs and preserves referrals", () => {
+    const legacy = "https://teachersathi.netlify.app";
+    for (const {url} of sitemap()) {
+      const path = new URL(url).pathname;
+      const result = publicRedirect(new NextRequest(legacy + path + "?ref=li"), path);
+      expect(result?.status).toBe(308);
+      expect(result?.headers.get("location")).toBe(url + "?ref=li");
+    }
+    for (const path of ["/auth/callback", "/api/library", "/dashboard", chapter]) {
+      expect(publicRedirect(new NextRequest(legacy + path),path)).toBeUndefined();
+    }
+  });
   it("retires old numbers without redirecting unrelated lessons", () => {
     for (const prefix of ["", "/hi"]) {
       for (const path of retiredChapters) expect(redirect(prefix+path)?.status).toBe(410);

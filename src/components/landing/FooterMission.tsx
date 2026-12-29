@@ -33,7 +33,7 @@ export default function FooterMission() {
               Get 100% Free Forever Teacher Access
             </h3>
             <p className="text-[#A3B8AA] font-semibold text-sm max-w-lg">
-              No Credit Card Required • Join 10,000+ educators transforming their classrooms with TeacherSathi.
+              Sign in to open the chapter library and classroom materials. No credit card required.
             </p>
           </div>
           <a 

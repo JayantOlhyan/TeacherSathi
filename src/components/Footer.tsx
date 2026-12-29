@@ -47,7 +47,7 @@ export default function Footer({signedIn = false}: {signedIn?:boolean}) {
       ["/resources/quiz-generator",hi ? "प्रश्नोत्तरी":"AI quiz generator"],
       ["/support/sitemap",hi ? "सभी गाइड":"All teaching guides"]
     ]},
-    {title:t("support_heading"), items:[...(signedIn ? [] : [["/support",hi ? "आम सवाल":"Common questions"]]),["/support/contact",t("contact_support")],["/pricing",hi ? "योजनाएँ":"Plans"]]},
+    {title:t("support_heading"), items:[...(signedIn ? [] : [["/about",hi ? "हमारे बारे में":"About TeacherSathi"],["/support",hi ? "आम सवाल":"Common questions"]]),["/support/contact",t("contact_support")],["/pricing",hi ? "योजनाएँ":"Plans"]]},
   ];
   return <footer className="bg-[#14532D] text-[#F8FAFC]">
     <div className="mx-auto w-[90%] max-w-[1440px] py-10 lg:py-14">

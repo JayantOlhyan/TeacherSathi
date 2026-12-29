@@ -12,10 +12,10 @@ export default function TrustStrip() {
   ];
 
   const trustBadges = [
-    { icon: BadgeCheck, title: "100% NCERT Aligned", desc: "Classes 6 to 10" },
+    { icon: BadgeCheck, title: "NCERT chapters", desc: "Classes 6 to 10" },
     { icon: MonitorCheck, title: "75\" Smart Board Ready", desc: "Native Display Kits" },
-    { icon: Users, title: "10,000+ Active Teachers", desc: "Across 28 States" },
-    { icon: ShieldCheck, title: "DPDP Act 2023", desc: "Data Compliant" },
+    { icon: Users, title: "Bilingual materials", desc: "Hindi and English" },
+    { icon: ShieldCheck, title: "Member library", desc: "Sign-in required" },
     { icon: Award, title: "NEP 2020 Framework", desc: "Competency Based" },
   ];
 
@@ -24,8 +24,8 @@ export default function TrustStrip() {
       {/* Top Strip: School Boards Logos / Pills */}
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 pb-6">
         <div className="text-center sm:text-left">
-          <span className="text-[10px] font-black uppercase tracking-widest text-emerald-800 block">Verified School Boards</span>
-          <h2 className="text-sm font-black text-slate-800">Designed for CBSE, KVS, NVS &amp; All Indian State Boards</h2>
+          <span className="text-[10px] font-black uppercase tracking-widest text-emerald-800 block">Classroom settings</span>
+          <h2 className="text-sm font-black text-slate-800">For teachers using NCERT textbooks</h2>
         </div>
 
         <div className="flex flex-wrap items-center gap-2">

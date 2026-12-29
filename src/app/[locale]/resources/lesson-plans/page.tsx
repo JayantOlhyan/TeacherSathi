@@ -1,288 +1,143 @@
-"use client";
-
-import { useState } from "react";
+import { ArrowLeft, Clock, FileText } from "lucide-react";
 import { Link } from "@/i18n/routing";
-import { useLocale } from "next-intl";
-import { FileText, Sparkles, Wand2, Clock, CheckCircle2, ArrowLeft, Loader2, Settings } from "lucide-react";
-import { Button } from "@/components/ui/Button";
 import SEOAuthorityLinks from "@/components/SEOAuthorityLinks";
 
-export default function LessonPlansPage() {
-  const locale = useLocale();
-  const isHi = locale === "hi";
+type Props = { params: { locale: string } };
 
-  const [subject, setSubject] = useState("science");
-  const [grade, setGrade] = useState("10");
-  const [loading, setLoading] = useState(false);
-  const [generated, setGenerated] = useState(true);
-
-  const handleGenerate = () => {
-    setLoading(true);
-    setGenerated(false);
-    setTimeout(() => {
-      setLoading(false);
-      setGenerated(true);
-    }, 1200);
+export function generateMetadata({ params }: Props) {
+  return params.locale === "hi" ? {
+    title: "CBSE पाठ योजना का प्रारूप और कक्षा 10 के उदाहरण",
+    description: "कक्षा 10 के लिए 45 मिनट की गणित पाठ योजना, विज्ञान और सामाजिक विज्ञान की गतिविधियाँ और भरने योग्य प्रारूप।",
+  } : {
+    title: "CBSE Lesson Plan Format and Class 10 Examples",
+    description: "Use a 45-minute Class 10 maths lesson plan with a worked example, exit ticket and answer key. Adapt the blank template for your next NCERT lesson.",
   };
+}
 
-  const getPlanData = () => {
-    if (subject === "science") {
-      return {
-        topic: "Life Processes (Nutrition)",
-        topicHi: "जैव प्रक्रम (पोषण)",
-        objectives: [
-          "Differentiate autotrophic and heterotrophic nutrition.",
-          "Describe raw materials needed for photosynthesis.",
-          "Understand the biochemical pathways of light/dark reactions."
-        ],
-        objectivesHi: [
-          "स्वपोषी और विषमपोषी पोषण के बीच अंतर को समझना।",
-          "प्रकाश संश्लेषण के लिए आवश्यक कच्चे माल का वर्णन करना।",
-          "प्रकाश/अंधकार अभिक्रियाओं के जैव रासायनिक मार्गों को समझना।"
-        ],
-        hook: "Show a green potted plant and a mushroom. Ask: 'Both are alive, but how does each get its breakfast?'",
-        hookHi: "एक हरा गमले का पौधा और एक मशरूम दिखाएं। पूछें: 'दोनों जीवित हैं, लेकिन प्रत्येक को अपना भोजन कैसे मिलता है?'",
-        timeline: [
-          { time: "5 mins", title: "Class Hook & Brainstorming", titleHi: "क्लास हुक और विचार-मंथन" },
-          { time: "20 mins", title: "Direct Instruction (Stomata & Chloroplast)", titleHi: "प्रत्यक्ष निर्देश (स्टोमेटा और क्लोरोप्लास्ट)" },
-          { time: "15 mins", title: "Interactive Stomata Drawing Activity", titleHi: "इंटरएक्टिव रंध्र (Stomata) चित्र गतिविधि" },
-          { time: "5 mins", title: "Exit Ticket Q&A Assessment", titleHi: "एग्जिट टिकट प्रश्नोत्तर मूल्यांकन" }
-        ],
-        homework: "Draw a labeled diagram of chloroplasts and list 3 limiting factors of photosynthesis.",
-        homeworkHi: "क्लोरोप्लास्ट का एक नामांकित आरेख बनाएं और प्रकाश संश्लेषण के 3 सीमित कारकों की सूची बनाएं।"
-      };
-    } else if (subject === "maths") {
-      return {
-        topic: "Real Numbers (Euclid's Division)",
-        topicHi: "वास्तविक संख्याएँ (यूक्लिड विभाजन)",
-        objectives: [
-          "State and apply Euclid's Division Lemma.",
-          "Compute HCF of two large integers systematically.",
-          "Understand divisibility rules geometrically."
-        ],
-        objectivesHi: [
-          "यूक्लिड विभाजन प्रमेयिका को समझना और लागू करना।",
-          "दो बड़े पूर्णांकों का HCF व्यवस्थित रूप से निकालना।",
-          "विभाज्यता के नियमों को ज्यामितीय रूप से समझना।"
-        ],
-        hook: "Ask: 'If you have 15 apples and 6 baskets, how do you distribute them equally with the minimum remainder?'",
-        hookHi: "पूछें: 'यदि आपके पास 15 सेब और 6 टोकरियाँ हैं, तो आप उन्हें न्यूनतम शेषफल के साथ समान रूप से कैसे वितरित करेंगे?'",
-        timeline: [
-          { time: "5 mins", title: "Mathematical Remainder Puzzle", titleHi: "गणितीय शेषफल पहेली" },
-          { time: "20 mins", title: "Step-by-step Division Lemma Proof", titleHi: "चरण-दर-चरण विभाजन प्रमेयिका प्रमाण" },
-          { time: "15 mins", title: "HCF Board Solving Challenge", titleHi: "HCF बोर्ड सॉल्विंग चैलेंज" },
-          { time: "5 mins", title: "Exit Quiz", titleHi: "एग्जिट क्विज़" }
-        ],
-        homework: "Solve Exercise 1.1 Q1 to Q3 in NCERT class textbook.",
-        homeworkHi: "कक्षा की NCERT पाठ्यपुस्तक में प्रश्नावली 1.1 के प्रश्न 1 से 3 हल करें।"
-      };
-    } else {
-      return {
-        topic: "General Chapter Highlights",
-        topicHi: "अध्याय की मुख्य बातें",
-        objectives: ["Analyze core concepts.", "Understand the textual context.", "List key historical occurrences."],
-        objectivesHi: ["मूल अवधारणाओं का विश्लेषण करना।", "पाठ्य संदर्भ को समझना।", "प्रमुख ऐतिहासिक घटनाओं की सूची बनाना।"],
-        hook: "Relate the chapter to an everyday object or current event.",
-        hookHi: "अध्याय को किसी रोजमर्रा की वस्तु या वर्तमान घटना से जोड़ें।",
-        timeline: [
-          { time: "5 mins", title: "Context Setting", titleHi: "संदर्भ निर्धारण" },
-          { time: "20 mins", title: "Concept Explanation", titleHi: "अवधारणा व्याख्या" },
-          { time: "15 mins", title: "Bilingual Reading Review", titleHi: "द्विभाषी पठन समीक्षा" },
-          { time: "5 mins", title: "Exit Quiz", titleHi: "एग्जिट क्विज़" }
-        ],
-        homework: "Write a 150-word summary of the chapter's main idea.",
-        homeworkHi: "अध्याय के मुख्य विचार का 150 शब्दों में सारांश लिखें।"
-      };
-    }
-  };
+const stages = [
+  [5, "Draw 12 red and 18 blue flags. Ask whether three teams could each get the same mix of colours with no flags left over. Each team gets four red and six blue flags.",
+    "बोर्ड पर 12 लाल और 18 नीले झंडे बनाएँ। क्या तीन टीमों में दोनों रंगों के झंडे बराबर बाँट सकते हैं? हर टीम को चार लाल और छह नीले झंडे मिलेंगे।"],
+  [10, "Ask pairs to try four teams. Twelve red flags divide evenly, but two blue flags are left over. Ask why a team count has to divide both totals.",
+    "जोड़ी बनाकर चार टीमों में झंडे बँटवाएँ। लाल झंडे बराबर बँट जाएँगे, पर दो नीले बचेंगे। पूछें कि टीमों की संख्या से दोनों संख्याएँ पूरी तरह क्यों कटनी चाहिए।"],
+  [10, "List the factors of 12 (1, 2, 3, 4, 6, 12) and 18 (1, 2, 3, 6, 9, 18). Circle the common factors 1, 2, 3 and 6. The highest common factor (HCF) is 6. Each of six teams gets two red and three blue flags.",
+    "12 के गुणनखंड (1, 2, 3, 4, 6, 12) और 18 के गुणनखंड (1, 2, 3, 6, 9, 18) लिखें। उभयनिष्ठ गुणनखंड 1, 2, 3 और 6 पर गोला लगाएँ। महत्तम समापवर्तक 6 है। छह टीमों में हर टीम को दो लाल और तीन नीले झंडे मिलेंगे।"],
+  [15, "Give pairs 24 red and 36 blue flags on paper. One student finds the greatest number of teams and the other checks by multiplication. Look for 12 teams, with 12 × 2 = 24 red and 12 × 3 = 36 blue. Ask how they ruled out more teams.",
+    "अब कागज़ पर 24 लाल और 36 नीले झंडे दें। एक विद्यार्थी टीमों की अधिकतम संख्या निकाले और दूसरा गुणा करके जाँचे। 12 टीमों के लिए 12 × 2 = 24 लाल और 12 × 3 = 36 नीले झंडे हैं। पूछें कि इससे अधिक टीमें क्यों नहीं बन सकतीं।"],
+  [5, "Ask each student to work alone. With 20 pencils and 30 erasers, how many identical kits can you make at most using every item? Show what goes in each kit.",
+    "हर विद्यार्थी अकेले हल करे। 20 पेंसिलों और 30 रबरों से बिना कुछ बचाए अधिकतम कितनी एक जैसी किट बनेंगी? हर किट में क्या होगा?"],
+] as const;
 
-  const plan = getPlanData();
+const template = {
+  en: `Date ___   Class ___   Subject ___   Minutes ___
+NCERT topic and page in my edition ___
+By the end, students will be able to ___
+Prior knowledge and materials ___
+Opening question (___ min) ___
+Worked example (___ min) ___
+Student task (___ min) ___
+Likely mistake and follow-up question ___
+Exit ticket (___ min) ___
+Expected answer and evidence of understanding ___
+Homework ___
+What to revisit next lesson ___`,
+  hi: `तारीख ___   कक्षा ___   विषय ___   अवधि ___
+मेरी NCERT पुस्तक में विषय और पृष्ठ ___
+पाठ के अंत तक विद्यार्थी कर सकेंगे ___
+पूर्व ज्ञान और सामग्री ___
+प्रारंभिक प्रश्न (___ मिनट) ___
+हल किया हुआ उदाहरण (___ मिनट) ___
+विद्यार्थियों की गतिविधि (___ मिनट) ___
+संभावित गलती और अगला प्रश्न ___
+अंतिम प्रश्न (___ मिनट) ___
+अपेक्षित उत्तर और समझ का प्रमाण ___
+गृहकार्य ___
+अगली कक्षा में दोहराने योग्य बिंदु ___`,
+};
+
+export default function LessonPlansPage({ params }: Props) {
+  const hi = params.locale === "hi";
+  const blank = hi ? template.hi : template.en;
+  const link = "font-semibold text-[#166534] underline underline-offset-4";
 
   return (
-    <div className="min-h-screen bg-[#F7F9F4] text-[#1C2B1C] font-sans pb-20">
-      
-      {/* Top Banner */}
-      <div className="max-w-[1200px] mx-auto px-4 pt-8">
+    <article lang={hi ? "hi" : "en"} className="bg-[#F7F9F4] text-[#1C2B1C] font-sans pb-12">
+      <div className="mx-auto max-w-5xl px-4 pt-8 sm:px-8">
         <Link href="/" className="inline-flex items-center gap-2 text-[#166534] hover:underline font-semibold text-sm">
-          <ArrowLeft className="w-4 h-4" /> 
-          {isHi ? "मुख्य पृष्ठ पर वापस जाएं" : "Back to Home"}
+          <ArrowLeft className="w-4 h-4" aria-hidden /> TeacherSathi
         </Link>
+        <header className="mx-auto max-w-3xl py-10 text-center space-y-4">
+          <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-[#166534] leading-tight">
+            {hi ? "CBSE पाठ योजना का प्रारूप और कक्षा 10 के उदाहरण" : "CBSE lesson plan format and Class 10 examples"}
+          </h1>
+          <p className="text-lg leading-relaxed">
+            {hi ? "TeacherSathi के इस उदाहरण में झंडे बाँटकर महत्तम समापवर्तक समझाएँ। अपने स्कूल के प्रारूप और NCERT पुस्तक के अनुसार गतिविधियाँ बदलें।"
+              : "Use this TeacherSathi lesson plan to teach the highest common factor with paper flags. Adapt the timings and headings to your school diary and the NCERT edition your class uses."}
+          </p>
+          <a className={link} href="#template">{hi ? "खाली प्रारूप पर जाएँ" : "Jump to the blank lesson plan template"}</a>
+        </header>
+
+        <div className="grid items-start gap-8 lg:grid-cols-3 text-base leading-7">
+          <section className="bg-white border border-[#DCE4D7] rounded-3xl p-5 sm:p-8 shadow-sm space-y-5 lg:col-span-2">
+            <h2 className="text-2xl font-semibold text-[#14532D]">
+              {hi ? "कक्षा 10 गणित · समान समूह बनाना" : "Class 10 maths lesson plan · Making equal groups"}
+            </h2>
+            <p className="flex gap-2 items-center font-semibold text-[#166534]">
+              <Clock className="w-5 h-5" aria-hidden /> {hi ? "45 मिनट" : "45 minutes"}
+            </p>
+            <p>{hi ? "विद्यार्थी गुणनखंडों की सूची से समझाएँगे कि बिना कुछ बचाए अधिकतम कितने एक जैसे समूह बन सकते हैं। पहले जाँचें कि वे गुणनखंड पहचानते हैं। बोर्ड, कॉपी और दो रंगों की पेंसिलें रखें।"
+              : "Students will use factor lists to justify the greatest number of identical groups they can make without leftovers. Check that they can list factors first. Bring two coloured pencils, notebooks and a board."}</p>
+            <h3 className="text-xl font-semibold">{hi ? "कक्षा की गतिविधियाँ" : "Teaching sequence"}</h3>
+            <ol className="space-y-4">
+              {stages.map(([minutes, english, hindi]) => (
+                <li key={english} className="border-l-4 border-[#DCE4D7] pl-4">
+                  <strong className="block text-[#166534]">{minutes} {hi ? "मिनट" : "minutes"}</strong>
+                  {hi ? hindi : english}
+                </li>
+              ))}
+            </ol>
+            <details className="bg-[#EEF2EA] p-4 rounded-xl">
+              <summary className="cursor-pointer font-semibold text-[#14532D]">{hi ? "अंतिम प्रश्न का उत्तर और दोहराव" : "Exit ticket answer and follow-up"}</summary>
+              <p className="mt-2">{hi ? "10 किट बनेंगी। हर किट में दो पेंसिलें और तीन रबर होंगे। यदि किसी ने पाँच किट बनाई हैं तो पूछें कि क्या हर किट को दो बराबर भागों में बाँटा जा सकता है।"
+                : "Ten kits, each with two pencils and three erasers. If someone answers five kits, ask them to split each kit into two identical smaller kits. Which word in the question did they miss?"}</p>
+            </details>
+            <h3 className="text-xl font-semibold">{hi ? "गृहकार्य" : "Homework"}</h3>
+            <p>{hi ? "ऐसी दो संख्याएँ चुनें जिनका महत्तम समापवर्तक छह हो। दोनों के गुणनखंड लिखकर अपना उत्तर सिद्ध करें।"
+              : "Choose two different numbers whose HCF is six. Prove your choice by listing all the factors of each number."}</p>
+          </section>
+
+          <section id="template" className="scroll-mt-28 min-w-0 bg-white border border-[#DCE4D7] rounded-3xl p-5 shadow-sm space-y-4">
+            <h2 className="text-2xl font-semibold text-[#14532D]">
+              <label htmlFor="lesson-draft">{hi ? "पाठ योजना का खाली प्रारूप" : "Blank lesson plan template"}</label>
+            </h2>
+            <p id="draft-help">{hi ? "यहाँ लिखें और पेज छोड़ने से पहले अपनी कॉपी सुरक्षित कर लें। बदलाव अपने आप सेव नहीं होते।"
+              : "Type here and copy your draft into your diary before leaving. Edits are temporary."}</p>
+            <textarea id="lesson-draft" aria-describedby="draft-help" defaultValue={blank} rows={15}
+              className="block w-full rounded-xl border border-[#DCE4D7] bg-[#EEF2EA]/60 p-3 text-base leading-7 focus:outline-[#166534]" />
+            <a className={link + " inline-flex items-center gap-2"} download="TeacherSathi-lesson-plan.txt"
+              href={"data:text/plain;charset=utf-8," + encodeURIComponent(blank)}>
+              <FileText className="h-5 w-5 shrink-0" aria-hidden />
+              {hi ? "खाली प्रारूप डाउनलोड करें (.txt)" : "Download blank template (.txt)"}
+            </a>
+          </section>
+        </div>
+
+        <section className="max-w-3xl mx-auto pt-10 space-y-4 text-base leading-7">
+          <h2 className="text-2xl font-semibold text-[#14532D]">{hi ? "दूसरे विषयों के उदाहरण" : "How to adapt the format for other subjects"}</h2>
+          <h3 className="text-xl font-semibold">{hi ? "विज्ञान · पोषण" : "Science · Nutrition"}</h3>
+          <p>{hi ? "एक हरे पौधे और मशरूम का चित्र बनाएँ। पूछें कि दोनों को भोजन कैसे मिलता है। विद्यार्थी समझाएँ कि हरा पौधा प्रकाश संश्लेषण से भोजन बनाता है और मशरूम कार्बनिक पदार्थों से पोषक तत्व सोखता है।"
+            : "Sketch a green plant and a mushroom. Ask pairs how each gets food. Listen for two ideas in the exit answer. The plant makes sugars by photosynthesis. The mushroom absorbs nutrients from organic matter."}</p>
+          <h3 className="text-xl font-semibold">{hi ? "सामाजिक विज्ञान · रोजगार" : "Social science · Employment"}</h3>
+          <p>{hi ? "गेहूँ उगाने, आटा बनाने और आटा बेचने के चित्रों को क्रम में लगवाएँ। विद्यार्थी हर काम को प्राथमिक, द्वितीयक या तृतीयक क्षेत्र से जोड़कर कारण बताएँ।"
+            : "Ask students to order three picture cards showing wheat farming, milling and retail. Have them explain why farming belongs to the primary sector, milling to the secondary sector and retail to the tertiary sector."}</p>
+          <p>
+            <Link className={link} href="/resources/mind-maps">{hi ? "माइंड मैप से विचार जोड़ें" : "Connect the ideas with a mind map"}</Link>
+            {hi ? " और " : " or "}
+            <Link className={link} href="/resources/quiz-generator">{hi ? "एक छोटी प्रश्नोत्तरी बनाएँ" : "prepare a short revision quiz"}</Link>
+            {hi ? "।" : "."}
+          </p>
+        </section>
       </div>
-
-      {/* Hero */}
-      <section className="max-w-[900px] mx-auto px-4 py-12 text-center space-y-4">
-        <div className="inline-flex items-center gap-2 bg-[#166534]/5 border border-[#166534]/10 px-4 py-1.5 rounded-full text-xs font-bold text-[#166534] uppercase tracking-wider">
-          <Wand2 className="w-4 h-4 text-emerald-600 animate-pulse-slow" /> AI lesson planner
-        </div>
-        <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-[#166534] leading-tight">
-          {isHi ? "AI-संचालित पाठ योजना (Lesson Plans)" : "AI-Powered Lesson Plans"}
-        </h1>
-        <p className="text-lg text-[#3C4B3A]/80 max-w-2xl mx-auto leading-relaxed">
-          {isHi 
-            ? "पाठ्यक्रम तैयार करने में घंटे बर्बाद करना बंद करें। TeacherSathi सेकंडों में NCERT पर आधारित पाठ योजनाएं, अवधारणा रूपरेखा और वर्कशीट तैयार करता है।"
-            : "Generate comprehensive AI lesson plans aligned with NCERT Class 6–10 syllabus in seconds. Built for Indian government school teachers with Bloom's Taxonomy, class activities, and quizzes tailored for smart classrooms."}
-        </p>
-      </section>
-
-      {/* Playground Selector & Dynamic Board */}
-      <section className="max-w-[1100px] mx-auto px-4 grid grid-cols-1 lg:grid-cols-12 gap-10">
-        
-        {/* Selector panel */}
-        <div className="lg:col-span-4 bg-white border border-[#DCE4D7] rounded-3xl p-6 shadow-sm h-fit space-y-6">
-          <h2 className="text-base font-bold text-[#1C2B1C] border-b border-[#DCE4D7] pb-3 flex items-center gap-2">
-            <Settings className="w-4 h-4 text-[#166534]" />
-            {isHi ? "पाठ सेटिंग्स" : "Lesson Settings"}
-          </h2>
-
-          {/* Subject Selector */}
-          <div className="space-y-2">
-            <label className="text-xs font-bold uppercase tracking-wider text-[#5E6C5A] block">
-              {isHi ? "विषय" : "Subject"}
-            </label>
-            <select 
-              value={subject} 
-              onChange={(e) => setSubject(e.target.value)}
-              className="w-full bg-[#EEF2EA]/60 border border-[#DCE4D7] rounded-xl px-3 py-2.5 text-sm font-semibold focus:outline-none focus:border-[#166534] text-ink"
-            >
-              <option value="science">Science / विज्ञान</option>
-              <option value="maths">Mathematics / गणित</option>
-              <option value="social">Social Science / सामाजिक विज्ञान</option>
-            </select>
-          </div>
-
-          {/* Grade Selector */}
-          <div className="space-y-2">
-            <label className="text-xs font-bold uppercase tracking-wider text-[#5E6C5A] block">
-              {isHi ? "कक्षा" : "Class / Grade"}
-            </label>
-            <select 
-              value={grade} 
-              onChange={(e) => setGrade(e.target.value)}
-              className="w-full bg-[#EEF2EA]/60 border border-[#DCE4D7] rounded-xl px-3 py-2.5 text-sm font-semibold focus:outline-none focus:border-[#166534] text-ink"
-            >
-              <option value="10">Class 10 / कक्षा 10</option>
-              <option value="9">Class 9 / कक्षा 9</option>
-              <option value="8">Class 8 / कक्षा 8</option>
-              <option value="7">Class 7 / कक्षा 7</option>
-              <option value="6">Class 6 / कक्षा 6</option>
-            </select>
-          </div>
-
-          <Button 
-            className="w-full bg-[#16A34A] hover:bg-[#128A3E] text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2"
-            onClick={handleGenerate}
-            disabled={loading}
-          >
-            {loading ? (
-              <>
-                <Loader2 className="w-5 h-5 animate-spin" />
-                {isHi ? "AI योजना बना रहा है..." : "Saathi AI generating..."}
-              </>
-            ) : (
-              <>
-                <Wand2 className="w-5 h-5" />
-                {isHi ? "पाठ योजना बनाएं" : "Generate Plan"}
-              </>
-            )}
-          </Button>
-        </div>
-
-        {/* Dynamic Display Card */}
-        <div className="lg:col-span-8 bg-white border border-[#DCE4D7] rounded-3xl p-8 shadow-card min-h-[400px] flex flex-col justify-between relative overflow-hidden">
-          
-          {loading && (
-            <div className="absolute inset-0 bg-[#F7F9F4]/70 backdrop-blur-xs z-20 flex flex-col items-center justify-center space-y-4">
-              <div className="w-12 h-12 rounded-full border-4 border-brand border-t-transparent animate-spin"></div>
-              <p className="text-sm font-bold text-brand animate-pulse">
-                {isHi ? "शिक्षा शास्त्र (Pedagogy) संरेखित की जा रही है..." : "Aligning standard NCERT pedagogy..."}
-              </p>
-            </div>
-          )}
-
-          {generated && (
-            <div className="space-y-6 animate-fadeIn">
-              
-              {/* Header */}
-              <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-2 border-b border-[#DCE4D7] pb-4">
-                <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 bg-brand/5 rounded-2xl flex items-center justify-center text-brand">
-                    <FileText className="w-6 h-6" />
-                  </div>
-                  <div>
-                    <h2 className="text-xl font-extrabold text-brand">
-                      {isHi ? plan.topicHi : plan.topic}
-                    </h2>
-                    <p className="text-xs text-[#5E6C5A] uppercase tracking-wider font-semibold">
-                      Class {grade} · NCERT Blueprint
-                    </p>
-                  </div>
-                </div>
-                <div className="flex items-center gap-1.5 bg-emerald-50 text-emerald-700 text-xs font-bold px-3 py-1 rounded-full border border-emerald-100 w-fit">
-                  <CheckCircle2 className="w-3.5 h-3.5" /> Checked
-                </div>
-              </div>
-
-              {/* Objectives */}
-              <div className="space-y-2">
-                <h4 className="text-xs font-bold uppercase tracking-wider text-[#166534]">
-                  {isHi ? "शिक्षण उद्देश्य (Learning Objectives)" : "Learning Objectives"}
-                </h4>
-                <ul className="list-disc pl-5 text-sm text-ink-2 space-y-1 font-medium">
-                  {(isHi ? plan.objectivesHi : plan.objectives).map((obj, i) => (
-                    <li key={i}>{obj}</li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Attention Grabber / Hook */}
-              <div className="bg-[#EEF2EA] border-l-4 border-brand p-4 rounded-r-xl space-y-1">
-                <h4 className="text-xs font-bold uppercase tracking-wider text-brand flex items-center gap-1.5">
-                  <Sparkles className="w-3.5 h-3.5 text-amber-500 fill-amber-500" />
-                  {isHi ? "कक्षा हुक (Class Hook Activity)" : "Classroom Attention Grabber / Hook"}
-                </h4>
-                <p className="text-sm text-ink-2 font-medium italic">
-                  &ldquo;{isHi ? plan.hookHi : plan.hook}&rdquo;
-                </p>
-              </div>
-
-              {/* Timeline */}
-              <div className="space-y-3">
-                <h4 className="text-xs font-bold uppercase tracking-wider text-[#166534]">
-                  {isHi ? "समय-सीमा ब्रेकडाउन (Timeline Breakdown)" : "Timeline Breakdown"}
-                </h4>
-                <div className="space-y-2.5">
-                  {plan.timeline.map((step, idx) => (
-                    <div key={idx} className="flex items-center gap-4 text-sm bg-white border border-[#DCE4D7] p-3 rounded-xl shadow-xs">
-                      <div className="flex items-center gap-1 text-[#166534] bg-[#166534]/10 px-2.5 py-1 rounded-lg font-bold text-xs shrink-0">
-                        <Clock className="w-3.5 h-3.5" />
-                        {step.time}
-                      </div>
-                      <span className="font-semibold text-ink-2">
-                        {isHi ? step.titleHi : step.title}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Homework */}
-              <div className="space-y-1.5 border-t border-[#DCE4D7] pt-4">
-                <h4 className="text-xs font-bold uppercase tracking-wider text-[#166534]">
-                  {isHi ? "गृहकार्य (Homework)" : "Homework Assignment"}
-                </h4>
-                <p className="text-sm text-ink-3 font-medium">
-                  {isHi ? plan.homeworkHi : plan.homework}
-                </p>
-              </div>
-
-            </div>
-          )}
-
-        </div>
-
-      </section>
-
       <SEOAuthorityLinks />
-    </div>
+    </article>
   );
 }
