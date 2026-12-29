@@ -1,3 +1,4 @@
+import {gateUrl, checkerUrl, gameUrl} from "@/lib/schoolLinks";
 import {Link} from "@/i18n/routing";
 
 export const metadata = {
@@ -15,6 +16,14 @@ export default function AboutUsPage() {
     <p>For a bilingual class, ask students to explain their method in the language they use at home. Then pair the English and Hindi terms on the board. Check the wording and the answer key against your book before sharing any AI-generated material.</p>
     <h2 className="text-2xl font-semibold">What requires an account?</h2>
     <p>The <Link href="/best-teaching-platform">teaching platform checklist</Link>, <Link href="/resources/ncert">NCERT guide</Link> and <Link href="/pricing">pricing</Link> are public. <Link href="/login">Sign in to TeacherSathi</Link> for the chapter library and classroom files.</p>
+    <h2 className="text-2xl font-semibold">Which tool does your school need?</h2>
+    <ul className="list-disc pl-5 space-y-3">
+      <li><Link href="/">TeacherSathi</Link> helps teachers plan lessons, prepare activities and run classroom quizzes.</li>
+      <li><a href={gateUrl}>GateSathi</a> helps school staff record visitors and request a teacher’s approval for a pickup.</li>
+      <li><a href={checkerUrl}>CheckerSathi</a> helps teachers review photographed answer sheets against a marking scheme. The teacher decides the final marks.</li>
+    </ul>
+    <h2 className="text-2xl font-semibold">A separate classroom game</h2>
+    <p>In <a href={gameUrl}>Last Bench</a>, your challenge is to pass a secret note to Meera before the bell rings. Play it in your browser.</p>
     <h2 className="text-2xl font-semibold">Contact the team</h2>
     <p>Find <a href="https://www.linkedin.com/company/teacher-sathi/">Teacher Sathi on LinkedIn</a> or <Link href="/support/contact">contact support</Link>. To report a lesson error, include the class, subject, textbook edition and question number. Leave out student details.</p>
   </article>;

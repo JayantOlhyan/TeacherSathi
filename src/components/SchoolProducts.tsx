@@ -1,5 +1,6 @@
 "use client";
 
+import {gateUrl, checkerUrl} from "@/lib/schoolLinks";
 import { useEffect, useId, useRef, useState } from "react";
 
 export default function SchoolProducts({ hi, gate, onOpen }: {
@@ -38,11 +39,18 @@ export default function SchoolProducts({ hi, gate, onOpen }: {
     icon: "M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20"
   };
   const entry = {
-    name: "GateSathi", url: "https://gate-sathi.netlify.app/",
+    name: "GateSathi", url: gateUrl,
     area: hi ? "स्कूल का गेट" : "School gate",
     copy: hi ? "आगंतुकों की एंट्री दर्ज करें और शिक्षक से अनुमति लें।" : "Log visitors and request teacher approval at the gate.",
     color: "#15488b", tint: "#edf4ff",
     icon: "M12 2L21 6V11Q21 18 12 22Q3 18 3 11V6Z M8 12L11 15L16 9"
+  };
+  const checker = {
+    name: "CheckerSathi", url: checkerUrl,
+    area: hi ? "मूल्यांकन" : "Assessment",
+    copy: hi ? "उत्तर पुस्तिका को अंक योजना से मिलाएँ और अंतिम अंक खुद तय करें।" : "Compare answers with a marking scheme and decide the final marks.",
+    color: "#6b4120", tint: "#fff7ed",
+    icon: "M5 3H19V21H5ZM8 8H16M8 14L11 17L16 11"
   };
   const label = hi ? "उत्पाद" : "Products";
   return (
@@ -64,11 +72,11 @@ export default function SchoolProducts({ hi, gate, onOpen }: {
       <nav id={id} aria-label={label} hidden={!open}
         className="absolute inset-x-0 top-full z-50 mx-auto mt-2 max-w-2xl overflow-y-auto rounded-2xl border border-slate-200 bg-white p-3 text-left shadow-2xl"
         style={{ width: "min(42rem, 94vw)", maxHeight: "calc(100dvh - 110px)" }}>
-        {open && <div className="grid gap-2 sm:grid-cols-2" ref={node => {
+        {open && <div className="grid gap-2 sm:grid-cols-3" ref={node => {
           if (node && !window.matchMedia("(prefers-reduced-motion: reduce)").matches)
             node.animate?.([{ opacity: 0, transform: "translateY(-6px)" }, { opacity: 1, transform: "none" }], { duration: 170, easing: "ease-out" });
         }}>
-          {(gate ? [entry, teacher] : [teacher, entry]).map((item, i) =>
+          {(gate ? [entry, teacher, checker] : [teacher, entry, checker]).map((item, i) =>
             <a key={item.name} href={i ? item.url : gate ? "#act-how-it-works" : "#how-it-works"}
               onClick={() => setOpen(false)}
               style={{ backgroundColor: i ? "white" : item.tint, color: item.color }}

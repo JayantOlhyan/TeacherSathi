@@ -17,6 +17,7 @@ import TensionComparison from "@/components/landing/TensionComparison";
 import MetamorphicBoardConsole from "@/components/landing/MetamorphicBoardConsole";
 import TrustStrip from "@/components/landing/TrustStrip";
 import HowItWorksSteps from "@/components/landing/HowItWorksSteps";
+import {gateUrl, checkerUrl} from "@/lib/schoolLinks";
 import {brandGraph} from "@/lib/brandGraph";
 import SampleResourcesExplorer from "@/components/landing/SampleResourcesExplorer";
 import CurriculumCoverage from "@/components/landing/CurriculumCoverage";
@@ -157,6 +158,11 @@ export default function Home() {
         {/* 8. Act 6: Interactive Sample Resources Explorer */}
         <section id="resources" className="mb-24 relative z-20">
           <SampleResourcesExplorer />
+        </section>
+
+        <section className="mx-auto max-w-3xl mb-16 relative z-20 space-y-3 text-lg leading-8 [&_a]:underline [&_a]:underline-offset-4">
+          <h2 className="text-3xl font-bold text-[#14532D]">Planning for a whole school?</h2>
+          <p>Compare <a href="/pricing">TeacherSathi school plans</a> for classroom teaching. For answer sheet review, explore <a href={checkerUrl}>CheckerSathi</a>. For a digital visitor register and pickup approvals, visit <a href={gateUrl}>GateSathi</a>.</p>
         </section>
 
         {/* 9. Act 7: Full Curriculum Coverage */}
