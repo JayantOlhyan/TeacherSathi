@@ -137,6 +137,11 @@ export default function Home() {
         {/* 3. Verified Boards & Trust Strip */}
         <section id="about" className="mb-14 relative z-20">
           <TrustStrip />
+          <p className="mt-5 text-center text-sm font-semibold text-brand">
+            <a className="underline underline-offset-4" href="/about#founder">
+              {hi ? "TeacherSathi के संस्थापक Jayant Olhyan के बारे में पढ़ें" : "Meet Jayant Olhyan, founder of TeacherSathi"}
+            </a>
+          </p>
         </section>
 
         {/* 4. Act 2: The Honest Tension (Empirical Manual vs AI Comparison) */}
