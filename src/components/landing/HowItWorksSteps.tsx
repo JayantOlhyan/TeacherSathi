@@ -5,7 +5,7 @@ import { BookOpen, Sparkles, Edit3, MonitorPlay } from "lucide-react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-export default function HowItWorksSteps() {
+export default function HowItWorksSteps({ hi = false }: { hi?: boolean }) {
   const containerRef = useRef<HTMLDivElement>(null);
   const pathRef = useRef<SVGPathElement>(null);
 
@@ -50,30 +50,30 @@ export default function HowItWorksSteps() {
 
   const steps = [
     {
-      stage: "Curriculum",
-      title: "Choose Chapter",
-      desc: "Select your class (6 to 10), subject, and official NCERT chapter.",
+      stage: hi ? "पाठ्यक्रम" : "Curriculum",
+      title: hi ? "अध्याय चुनें" : "Choose Chapter",
+      desc: hi ? "अपनी कक्षा, विषय और एनसीईआरटी का अध्याय चुनें।" : "Select your class (6 to 10), subject, and official NCERT chapter.",
       icon: BookOpen,
       offset: "translate-y-0"
     },
     {
-      stage: "Synthesis",
-      title: "Generate Kit",
-      desc: "Instantly synthesize slides, video, mind map, quiz, and print worksheet in 30 seconds.",
+      stage: hi ? "सामग्री" : "Synthesis",
+      title: hi ? "पाठ तैयार करें" : "Generate Kit",
+      desc: hi ? "स्लाइड, माइंड मैप, प्रश्नोत्तरी या अभ्यास पत्र तैयार करें।" : "Instantly synthesize slides, video, mind map, quiz, and print worksheet in 30 seconds.",
       icon: Sparkles,
       offset: "translate-y-8"
     },
     {
-      stage: "Tailoring",
-      title: "Review & Customize",
-      desc: "Adjust questions and toggle Hindi or English to match your classroom's pace.",
+      stage: hi ? "समीक्षा" : "Tailoring",
+      title: hi ? "सवाल जाँचें" : "Review & Customize",
+      desc: hi ? "सवाल हल करके देखें। बच्चों के स्तर के अनुसार भाषा और उदाहरण बदलें।" : "Adjust questions and toggle Hindi or English to match your classroom's pace.",
       icon: Edit3,
       offset: "translate-y-0"
     },
     {
-      stage: "Delivery",
-      title: "Teach on Smartboard",
-      desc: "Open on any 75-inch smart screen, laptop, or mobile, or print physical test sheets.",
+      stage: hi ? "कक्षा" : "Delivery",
+      title: hi ? "पढ़ाएँ और समझ जाँचें" : "Teach on Smartboard",
+      desc: hi ? "स्मार्ट बोर्ड पर उदाहरण दिखाएँ। अंत में बच्चों से एक सवाल कागज़ पर हल करवाएँ।" : "Open on any 75-inch smart screen, laptop, or mobile, or print physical test sheets.",
       icon: MonitorPlay,
       offset: "translate-y-8"
     }
@@ -84,13 +84,13 @@ export default function HowItWorksSteps() {
       <div className="text-center mb-16 relative z-10 max-w-xl mx-auto space-y-3">
         <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 text-xs font-black uppercase tracking-wider">
           <Sparkles className="w-3.5 h-3.5 text-emerald-700" />
-          Pedagogical Workflow
+          {hi ? "चार चरण" : "Pedagogical Workflow"}
         </div>
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#1A2E20] tracking-tight">
-          How Teacher Sathi Works
+          {hi ? "Teacher Sathi कैसे काम करता है?" : "How Teacher Sathi Works"}
         </h2>
         <p className="text-[#4A5D52] font-semibold text-sm sm:text-base">
-          From selecting an NCERT chapter to delivering an interactive smartboard lesson in 30 seconds.
+          {hi ? "अध्याय चुनने से लेकर कक्षा में बच्चों की समझ जाँचने तक की तैयारी करें।" : "From selecting an NCERT chapter to delivering an interactive smartboard lesson in 30 seconds."}
         </p>
       </div>
 
