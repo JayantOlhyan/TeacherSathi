@@ -45,7 +45,7 @@ export function publicRedirect(request: NextRequest, path: string) {
   }
   // Only permanent public aliases. Let next-intl handle sessions and private routes.
   if (/^\/en(?:\/|$)/.test(url.pathname) &&
-      /^(?:\/?|\/(?:content|resources|support|for|compare|pricing|terms|privacy)(?:\/.*)?|\/ncert-class-[\w-]+)$/.test(path)) {
+      (publicPages.some(page => page.path === path) || /^(?:\/?|\/(?:content|resources|support|for|compare|pricing|terms|privacy)(?:\/.*)?|\/ncert-class-[\w-]+)$/.test(path))) {
     url.pathname = path || "/";
     return NextResponse.redirect(url, 308);
   }

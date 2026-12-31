@@ -9,10 +9,10 @@ export default function SitemapPage() {
       {/* Sitemap Header */}
       <div className="max-w-6xl mx-auto px-6 pt-16 pb-12 border-b border-[#DCE4D7]">
         <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-[#166534] leading-tight">
-          TeacherSathi Site Map – AI Educator Directory
+          TeacherSathi teaching guides and site map
         </h1>
         <p className="text-lg text-[#3C4B3A]/80 mt-4 max-w-2xl leading-relaxed">
-          Use the TeacherSathi sitemap to navigate our complete directory of AI lesson plans, NCERT quiz tools, classroom features, and resources for Indian government schools.
+          Start with a lesson plan, try a quiz or compare classroom tools. The guides below are open to everyone. Sign in to use the chapter library.
         </p>
       </div>
 
@@ -54,6 +54,8 @@ export default function SitemapPage() {
                 <li><Link href="/resources/lesson-plans" className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">AI Lesson Plans</Link></li>
                 <li><Link href="/resources/mind-maps" className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">Interactive Mind Maps</Link></li>
                 <li><Link href="/resources/quiz-generator" className="text-[#5E6C5A] hover:text-[#166534] hover:underline text-sm font-medium transition-colors">Quiz Generator</Link></li>
+                <li lang="hi"><a className="text-[#166534] underline" href="/hi">TeacherSathi हिंदी में</a></li>
+                <li lang="hi"><a className="text-[#166534] underline" href="/hi/resources/lesson-plans">हिंदी पाठ योजना और खाली प्रारूप</a></li>
               </ul>
             </section>
           </div>

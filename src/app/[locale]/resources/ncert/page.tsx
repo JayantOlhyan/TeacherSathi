@@ -112,7 +112,7 @@ export default function NcertPage() {
         {/* Bookshelf Render */}
         <div className="lg:col-span-6 flex flex-col justify-between bg-[#EEF2EA] border border-[#DCE4D7] rounded-3xl p-8 shadow-sm">
           <h2 className="text-xl font-bold text-[#1C2B1C] mb-6 text-center lg:text-left">
-            {"Interactive Bookshelf (Pick a book) 📚"}
+            {isHi ? "विषय चुनें" : "Choose a subject"}
           </h2>
           
           <div className="flex justify-center items-end gap-2 h-[280px] border-b-[14px] border-[#cbd5e1] pb-1 px-4 relative">
@@ -127,7 +127,7 @@ export default function NcertPage() {
                   }`}
                   style={{ height: sub.id === "science" ? "92%" : sub.id === "maths" ? "88%" : sub.id === "social" ? "90%" : sub.id === "english" ? "84%" : "86%" }}
                 >
-                  {sub.title}
+                  {isHi ? sub.titleHi : sub.title}
                 </button>
               );
             })}
@@ -148,14 +148,14 @@ export default function NcertPage() {
                 <BookOpen className="w-6 h-6" />
               </div>
               <div>
-                <h3 className="text-2xl font-bold text-[#1C2B1C]">{currentSubject.title}</h3>
+                <h3 className="text-2xl font-bold text-[#1C2B1C]">{isHi ? currentSubject.titleHi : currentSubject.title}</h3>
                 <span className="text-xs text-[#5E6C5A] uppercase tracking-wider font-semibold">NCERT Class 10 Syllabus</span>
               </div>
             </div>
 
             <div className="space-y-4">
               <h4 className="text-sm font-bold uppercase tracking-wider text-[#166534]">
-                {"Featured Chapter Index"}
+                {isHi ? "अध्यायों के उदाहरण" : "Sample chapters"}
               </h4>
               
               <div className="space-y-3">
@@ -200,29 +200,15 @@ export default function NcertPage() {
 
       </section>
 
-      {/* Feature Grid Details */}
-      <section className="max-w-[900px] mx-auto px-4 mt-20 space-y-8">
-        <h2 className="text-2xl font-black text-center text-[#166534]">
-          {"Ready for Classroom Smart Screens"}
-        </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-          <div className="bg-white border border-[#DCE4D7] rounded-2xl p-6 space-y-2">
-            <h3 className="font-bold text-base text-[#1C2B1C]">{"15-Foot Legibility"}</h3>
-            <p className="text-sm text-[#5E6C5A] leading-relaxed">
-              {isHi 
-                ? "Plus Jakarta Sans और Mukta फॉन्ट संयोजन के कारण कक्षा में पीछे बैठे छात्रों को भी स्क्रीन साफ दिखती है।"
-                : "Big-screen optimized layouts combined with custom robust typography scale cleanly on 75-inch smart screens."}
-            </p>
-          </div>
-          <div className="bg-white border border-[#DCE4D7] rounded-2xl p-6 space-y-2">
-            <h3 className="font-bold text-base text-[#1C2B1C]">{"Instant Language Swap"}</h3>
-            <p className="text-sm text-[#5E6C5A] leading-relaxed">
-              {isHi 
-                ? "बिना किसी पेज रीलोड के पूरे व्याख्यान, प्रश्नोत्तरी और नोट्स को तुरंत हिंदी से अंग्रेज़ी में बदलें।"
-                : "Swap the entire page context, mind map nodes, and video subtitles between Hindi and English instantly."}
-            </p>
-          </div>
-        </div>
+      <section className="mx-auto max-w-[900px] px-4 mt-16 space-y-4 leading-7 [&_a]:underline">
+        <h2 className="text-2xl font-bold text-[#166534]">{isHi ? "कक्षा 10 विज्ञान में अम्ल और क्षार कैसे पढ़ाएँ?" : "How can you teach acids and bases in Class 10?"}</h2>
+        <p>{isHi
+          ? "अपनी किताब के संस्करण में अम्ल, क्षारक और लवण का पाठ खोजें। बोर्ड पर तीन काल्पनिक नमूनों के पीएच मान 3, 7 और 9 लिखें। 25°C पर कौन सा नमूना अम्लीय है? बच्चों से पहले अकेले जवाब लिखवाएँ और फिर जोड़ी में तर्क पूछें।"
+          : "Find Acids, Bases and Salts in your edition. Write three fictional pH readings on the board, 3, 7 and 9. Which sample is acidic at 25°C? Ask students to decide individually, then defend their choice to a partner."}</p>
+        <p>{isHi
+          ? "पीएच 3 अम्लीय, 7 उदासीन और 9 क्षारीय है। अगर किसी ने 9 चुना तो पूछें कि पीएच बढ़ने पर अम्लीयता बढ़ती है या घटती है। अंत में पीएच 5 और 6 में अधिक अम्लीय नमूना चुनने को कहें। सही उत्तर 5 है।"
+          : "At 25°C, pH 3 is acidic, 7 neutral and 9 basic. If a student chooses 9, ask which way acidity changes as pH rises. Finish by asking which is more acidic, pH 5 or 6. The answer is pH 5."}</p>
+        <p><Link href="/resources/lesson-plans">{isHi ? "खाली पाठ योजना में गतिविधि जोड़ें" : "Add the activity to a blank lesson plan"}</Link> · <Link href="/resources/quiz-generator">{isHi ? "विज्ञान प्रश्नोत्तरी आज़माएँ" : "Try the science quiz"}</Link></p>
       </section>
 
       <SEOAuthorityLinks />

@@ -26,8 +26,25 @@ describe("public page indexing", () => {
       expect(html).toContain(`rel="canonical" href="${host}${expected}"`);
       expect(html).not.toContain(host + "/en/");
       expect(html).not.toContain(host + "/hi//");
-      if (pathname.startsWith("/hi/")) expect(html).toContain(host + chapter);
+      if (pathname.includes(chapter)) expect(html).not.toContain('rel="alternate"');
     });
+  it("only advertises translated public pages and uses the same pairs in XML", () => {
+    const urls = sitemap().map(entry => entry.url);
+    expect(urls.filter(url => url.startsWith(host + "/hi"))).toHaveLength(8);
+    for (const url of urls.filter(url => !url.startsWith(host + "/hi"))) {
+      const path = url.slice(host.length).replace(/\/$/, "");
+      const hindi = host + "/hi" + path;
+      const translated = urls.includes(hindi);
+      for (const variant of [url,hindi]) {
+        vi.mocked(usePathname).mockReturnValue(new URL(variant).pathname);
+        const html = renderToStaticMarkup(<SEOLinks/>);
+        expect(html).toContain(`rel="canonical" href="${translated ? variant : url}"`);
+        expect(html.includes(`hrefLang="hi" href="${hindi}"`)).toBe(translated);
+        expect(html.includes(`hrefLang="en" href="${url}"`)).toBe(translated);
+      }
+      expect(redirect("/en"+path)?.headers.get("location")).toBe(url);
+    }
+  });
   it("lists canonical public routes once, excluding every teaching pack and grade", () => {
     const entries = sitemap();
     const urls = new Set(entries.map(entry => entry.url));
@@ -53,7 +70,7 @@ describe("public page indexing", () => {
     const legacy = "https://teachersathi.netlify.app";
     for (const {url} of sitemap()) {
       const path = new URL(url).pathname;
-      const result = publicRedirect(new NextRequest(legacy + path + "?ref=li"), path);
+      const result = publicRedirect(new NextRequest(legacy + path + "?ref=li"), path.replace(/^\/hi(?=\/|$)/, ""));
       expect(result?.status).toBe(308);
       expect(result?.headers.get("location")).toBe(url + "?ref=li");
     }

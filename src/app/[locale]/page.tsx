@@ -79,7 +79,7 @@ export default function Home() {
               
               <p className="hero-element text-base sm:text-lg text-[#2C4A35] font-semibold leading-relaxed max-w-lg">
                 {hi ? (<>
-                  कक्षा 6 से 10 तक का कोई <a className="underline underline-offset-4" href="/resources/ncert">एनसीईआरटी अध्याय</a> चुनें। हिंदी या अंग्रेज़ी में <a className="underline underline-offset-4" href="/hi/resources/lesson-plans">पाठ योजना</a>, प्रिंट करने योग्य अभ्यास पत्र और <a className="underline underline-offset-4" href="/resources/quiz-generator">प्रश्नोत्तरी</a> तैयार करें।
+                  कक्षा 6 से 10 तक का कोई <a className="underline underline-offset-4" href="/hi/resources/ncert">एनसीईआरटी अध्याय</a> चुनें। हिंदी या अंग्रेज़ी में <a className="underline underline-offset-4" href="/hi/resources/lesson-plans">पाठ योजना</a>, प्रिंट करने योग्य अभ्यास पत्र और <a className="underline underline-offset-4" href="/hi/resources/quiz-generator">प्रश्नोत्तरी</a> तैयार करें।
                 </>) : (<>
                   Turn an <a className="underline underline-offset-4" href="/resources/ncert">NCERT chapter</a> for Classes 6–10 into a <a className="underline underline-offset-4" href="/resources/lesson-plans">lesson plan</a>, printable worksheets and a <a className="underline underline-offset-4" href="/resources/quiz-generator">classroom quiz</a>. Teach in Hindi or English, on a smartboard or on paper.
                 </>)}
@@ -113,7 +113,7 @@ export default function Home() {
             </div>
 
             <p className="hero-element text-sm font-semibold text-brand">
-              <a className="underline underline-offset-4" href="/about">{hi ? "Teacher Sathi के बारे में" : "About Teacher Sathi"}</a> · <a className="underline underline-offset-4" href="/pricing">{hi ? "शिक्षकों और स्कूलों के लिए शुल्क" : "Plans for teachers and schools"}</a>
+              <a className="underline underline-offset-4" href={hi ? "/" : "/hi"} lang={hi ? "en" : "hi"}>{hi ? "English" : "हिंदी में पढ़ें"}</a> · <a className="underline underline-offset-4" href="/about">{hi ? "Teacher Sathi के बारे में" : "About Teacher Sathi"}</a> · <a className="underline underline-offset-4" href="/pricing">{hi ? "शिक्षकों और स्कूलों के लिए शुल्क" : "Plans for teachers and schools"}</a>
             </p>
 
             {/* Hardware Compatibility & Low Bandwidth Micro-copy */}

@@ -1,5 +1,6 @@
 "use client";
 
+import { publicPages } from "@/lib/publicPages";
 import { usePathname } from "next/navigation";
 
 export default function SEOLinks() {
@@ -11,8 +12,12 @@ export default function SEOLinks() {
 
   const enUrl = `${baseUrl}${cleanPath || "/"}`;
   const hiUrl = `${baseUrl}/hi${cleanPath}`;
-  // The server rewrite includes /en, but public English URLs never do.
+  const page = publicPages.find(entry => entry.path === cleanPath);
+  // Translated navigation alone does not make an English article a Hindi edition.
+  if (page && !page.hindi) return <link rel="canonical" href={enUrl} />;
   const currentUrl = /^\/hi(?:\/|$)/.test(pathname) ? hiUrl : enUrl;
+
+  if (!page) return <link rel="canonical" href={currentUrl} />;
 
   return (
     <>

@@ -12,6 +12,8 @@ export const routing = defineRouting({
   localePrefix: 'as-needed',
 
   // Disable automatic browser language detection to enforce English as default
+  // SEOLinks publishes reciprocal language links only for translated content.
+  alternateLinks: false,
   localeDetection: false
 });
  

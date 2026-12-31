@@ -6,7 +6,6 @@ import { useLocale } from "next-intl";
 import SEOAuthorityLinks from "@/components/SEOAuthorityLinks";
 import { 
   ArrowLeft, 
-  Wand2, 
   Sparkles, 
   CheckCircle2, 
   XCircle, 
@@ -14,7 +13,6 @@ import {
   HelpCircle, 
   Settings, 
   Trophy, 
-  Loader2,
   ChevronRight,
   BookOpen
 } from "lucide-react";
@@ -32,8 +30,8 @@ interface QuizQuestion {
 
 const scienceQuestions: QuizQuestion[] = [
   {
-    qEn: "Which of the following is a raw material required for photosynthesis?",
-    qHi: "निम्नलिखित में से कौन सा प्रकाश संश्लेषण के लिए आवश्यक कच्चा माल है?",
+    qEn: "Which combination supplies the raw materials and energy for photosynthesis?",
+    qHi: "प्रकाश संश्लेषण के लिए कच्ची सामग्री और ऊर्जा का स्रोत मिलकर किस विकल्प में दिए गए हैं?",
     optionsEn: ["Carbon Dioxide", "Water", "Sunlight", "All of the above"],
     optionsHi: ["कार्बन डाइऑक्साइड", "पानी", "सूर्य का प्रकाश", "उपरोक्त सभी"],
     answerIndex: 3,
@@ -96,13 +94,7 @@ export default function QuizGeneratorPage() {
 
   // Sidebar parameters
   const [subject, setSubject] = useState("science");
-  const [grade, setGrade] = useState("10");
-  const [difficulty, setDifficulty] = useState("medium");
-  const [questionsCount, setQuestionsCount] = useState("5");
-
-  // State machine for generator loading
-  const [loading, setLoading] = useState(false);
-  const [quizQuestions, setQuizQuestions] = useState<QuizQuestion[]>(scienceQuestions);
+  const quizQuestions = subject === "maths" ? mathsQuestions : scienceQuestions;
 
   // Playable quiz states
   const [currentIdx, setCurrentIdx] = useState(0);
@@ -110,25 +102,6 @@ export default function QuizGeneratorPage() {
   const [isChecked, setIsChecked] = useState(false);
   const [score, setScore] = useState(0);
   const [quizDone, setQuizDone] = useState(false);
-
-  const handleGenerate = () => {
-    setLoading(true);
-    setTimeout(() => {
-      setLoading(false);
-      // Swap question pool based on selected subject
-      if (subject === "maths") {
-        setQuizQuestions(mathsQuestions);
-      } else {
-        setQuizQuestions(scienceQuestions);
-      }
-      // Reset quiz state
-      setCurrentIdx(0);
-      setSelectedOpt(null);
-      setIsChecked(false);
-      setScore(0);
-      setQuizDone(false);
-    }, 1200);
-  };
 
   const handleOptionSelect = (optIdx: number) => {
     if (isChecked) return; // Prevent changing after checking
@@ -180,15 +153,15 @@ export default function QuizGeneratorPage() {
       {/* Hero */}
       <section className="max-w-[900px] mx-auto px-4 py-12 text-center space-y-4">
         <div className="inline-flex items-center gap-2 bg-[#166534]/5 border border-[#166534]/10 px-4 py-1.5 rounded-full text-xs font-bold text-[#166534] uppercase tracking-wider">
-          <Sparkles className="w-4 h-4 text-emerald-600 animate-pulse-slow" /> Interactive Evaluator
+          <Sparkles className="w-4 h-4 text-emerald-600 animate-pulse-slow" /> {isHi ? "तीन प्रश्न" : "Three questions"}
         </div>
         <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-[#166534] leading-tight">
-          {isHi ? "TeacherSathi AI परीक्षा प्रश्नोत्तरी (Quiz Generator)" : "TeacherSathi AI Quiz Generator"}
+          {isHi ? "कक्षा 10 की विज्ञान और गणित प्रश्नोत्तरी" : "Class 10 science and maths quiz demo"}
         </h1>
         <p className="text-lg text-[#3C4B3A]/80 max-w-2xl mx-auto leading-relaxed">
-          {isHi 
-            ? "कक्षा के लिए तुरंत प्रश्न और हल तैयार करें। भारतीय सरकारी स्कूलों के शिक्षकों हेतु बहुविकल्पीय प्रश्न (MCQ) और योग्यता-आधारित प्रश्न, सभी पूरी तरह से NCERT मानकों के अनुरूप।"
-            : "Generate curriculum-aligned CBSE and NCERT quizzes and diagnostic worksheets in seconds. Built for Indian government school teachers with instant scoring for interactive smart boards or printable PDFs."}
+          {isHi
+            ? "विज्ञान या गणित चुनें। तीन सवालों के जवाब दें और हर सवाल की व्याख्या पढ़ें। विषय बदलने पर अंक फिर से शून्य हो जाएँगे।"
+            : "Choose science or maths for a three-question practice quiz. Check each answer and read the explanation. Switching subjects resets your score."}
         </p>
       </section>
 
@@ -209,98 +182,22 @@ export default function QuizGeneratorPage() {
             </label>
             <select 
               value={subject} 
-              onChange={(e) => setSubject(e.target.value)}
+              aria-label={isHi ? "विषय" : "Subject"}
+              onChange={(e) => {
+                setSubject(e.target.value);
+                handleRestart();
+              }}
               className="w-full bg-[#EEF2EA]/60 border border-[#DCE4D7] rounded-xl px-3 py-2.5 text-sm font-semibold focus:outline-none focus:border-[#166534] text-ink"
             >
               <option value="science">Science / विज्ञान</option>
               <option value="maths">Mathematics / गणित</option>
-              <option value="social">Social Science / सामाजिक विज्ञान</option>
-              <option value="english">English / अंग्रेज़ी</option>
             </select>
           </div>
-
-          {/* Class Grade */}
-          <div className="space-y-2">
-            <label className="text-xs font-bold uppercase tracking-wider text-[#5E6C5A] block">
-              {isHi ? "कक्षा" : "Class / Grade"}
-            </label>
-            <select 
-              value={grade} 
-              onChange={(e) => setGrade(e.target.value)}
-              className="w-full bg-[#EEF2EA]/60 border border-[#DCE4D7] rounded-xl px-3 py-2.5 text-sm font-semibold focus:outline-none focus:border-[#166534] text-ink"
-            >
-              <option value="10">Class 10 / कक्षा 10</option>
-              <option value="9">Class 9 / कक्षा 9</option>
-              <option value="8">Class 8 / कक्षा 8</option>
-              <option value="7">Class 7 / कक्षा 7</option>
-              <option value="6">Class 6 / कक्षा 6</option>
-            </select>
-          </div>
-
-          {/* Question Type & Count */}
-          <div className="grid grid-cols-2 gap-4">
-            <div className="space-y-2">
-              <label className="text-xs font-bold uppercase tracking-wider text-[#5E6C5A] block">
-                {isHi ? "प्रश्नों की संख्या" : "Questions"}
-              </label>
-              <select 
-                value={questionsCount} 
-                onChange={(e) => setQuestionsCount(e.target.value)}
-                className="w-full bg-[#EEF2EA]/60 border border-[#DCE4D7] rounded-xl px-3 py-2.5 text-sm font-semibold focus:outline-none focus:border-[#166534] text-ink"
-              >
-                <option value="3">3 Qs</option>
-                <option value="5">5 Qs</option>
-                <option value="10">10 Qs</option>
-                <option value="20">20 Qs</option>
-              </select>
-            </div>
-            <div className="space-y-2">
-              <label className="text-xs font-bold uppercase tracking-wider text-[#5E6C5A] block">
-                {isHi ? "कठिनाई स्तर" : "Difficulty"}
-              </label>
-              <select 
-                value={difficulty} 
-                onChange={(e) => setDifficulty(e.target.value)}
-                className="w-full bg-[#EEF2EA]/60 border border-[#DCE4D7] rounded-xl px-3 py-2.5 text-sm font-semibold focus:outline-none focus:border-[#166534] text-ink"
-              >
-                <option value="easy">Easy / आसान</option>
-                <option value="medium">Medium / मध्यम</option>
-                <option value="hard">Hard / कठिन</option>
-              </select>
-            </div>
-          </div>
-
-          <Button 
-            className="w-full bg-[#16A34A] hover:bg-[#128A3E] text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2"
-            onClick={handleGenerate}
-            disabled={loading}
-          >
-            {loading ? (
-              <>
-                <Loader2 className="w-5 h-5 animate-spin" />
-                {isHi ? "AI जनरेट कर रहा है..." : "Saathi AI compiling..."}
-              </>
-            ) : (
-              <>
-                <Wand2 className="w-5 h-5" />
-                {isHi ? "लाइव क्विज़ बनाएं" : "Generate Live Quiz"}
-              </>
-            )}
-          </Button>
+          <p className="leading-7">{isHi ? "पहले सभी बच्चों से कागज़ पर उत्तर लिखवाएँ। फिर एक विकल्प चुनें और उत्तर जाँचें।" : "Ask everyone to write down an answer before you select an option and check it together."}</p>
         </div>
 
-        {/* Live Quiz Playground Area */}
         <div className="lg:col-span-8 bg-white border border-[#DCE4D7] rounded-3xl p-8 shadow-card min-h-[440px] flex flex-col justify-between relative overflow-hidden">
           
-          {loading && (
-            <div className="absolute inset-0 bg-[#F7F9F4]/75 backdrop-blur-xs z-20 flex flex-col items-center justify-center space-y-4">
-              <div className="w-12 h-12 rounded-full border-4 border-brand border-t-transparent animate-spin"></div>
-              <p className="text-sm font-bold text-brand animate-pulse">
-                {isHi ? "NCERT पाठ्यपुस्तक से प्रश्न संरेखित किए जा रहे हैं..." : "Synthesizing CBSE Board exam-style questions..."}
-              </p>
-            </div>
-          )}
-
           {!quizDone ? (
             <div className="space-y-6 flex-1 flex flex-col justify-between">
               
@@ -447,7 +344,7 @@ export default function QuizGeneratorPage() {
                   : "Perfect for testing student comprehension on large displays in real-time or creating exit slips."}
               </p>
 
-              <div className="flex gap-4 pt-4 w-full justify-center sm:w-auto">
+              <div className="flex flex-wrap gap-4 pt-4 w-full justify-center sm:w-auto">
                 <Button
                   onClick={handleRestart}
                   className="bg-white border border-[#DCE4D7] text-brand hover:bg-[#EEF2EA]/40 px-6 py-3 rounded-xl font-bold flex items-center justify-center gap-2"
@@ -471,33 +368,15 @@ export default function QuizGeneratorPage() {
 
       </section>
 
-      {/* Feature Grid Details */}
-      <section className="max-w-[900px] mx-auto px-4 mt-20 space-y-8">
-        <h2 className="text-2xl font-black text-center text-[#166534]">
-          {isHi ? "क्विज़ इंजन की विशेषताएं" : "Engineered for Classroom Excellence"}
-        </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-          <div className="bg-white border border-[#DCE4D7] rounded-2xl p-6 space-y-2">
-            <h3 className="font-bold text-base text-[#1C2B1C]">
-              {isHi ? "प्रिंट करने योग्य वर्कशीट निर्यात" : "One-Click PDF Worksheets"}
-            </h3>
-            <p className="text-sm text-[#5E6C5A] leading-relaxed">
-              {isHi 
-                ? "केवल एक क्लिक में पूरी उत्तर कुंजी और व्याख्या सहित क्विज़ को सुंदर प्रिंट करने योग्य पीडीएफ में बदलें।"
-                : "Convert any generated quiz instantly into a high-contrast printable handout with answer keys for written assessments."}
-            </p>
-          </div>
-          <div className="bg-white border border-[#DCE4D7] rounded-2xl p-6 space-y-2">
-            <h3 className="font-bold text-base text-[#1C2B1C]">
-              {isHi ? "योग्यता और Bloom के शिक्षाशास्त्र पर आधारित" : "CBSE Competency Aligned"}
-            </h3>
-            <p className="text-sm text-[#5E6C5A] leading-relaxed">
-              {isHi 
-                ? "सभी प्रश्न नवीनतम सीबीएसई योग्यता-आधारित और केस-स्टडी दिशानिर्देशों का कड़ाई से पालन करते हैं।"
-                : "Questions explicitly follow CBSE competency rules and include analytical case-based formats for smart boards."}
-            </p>
-          </div>
-        </div>
+      <section className="mx-auto max-w-[900px] px-4 mt-16 space-y-4 leading-7">
+        <h2 className="text-2xl font-bold text-[#166534]">{isHi ? "उत्तर जाँचने के बाद क्या पूछें?" : "What should you ask after checking the answer?"}</h2>
+        <p>{isHi
+          ? "विज्ञान में पूछें कि क्या सूर्य का प्रकाश भी पानी की तरह कच्ची सामग्री है। प्रकाश ऊर्जा देता है। पानी और कार्बन डाइऑक्साइड से पौधा शर्करा बनाता है।"
+          : "For science, ask whether sunlight is a raw material like water. Light provides energy. Water and carbon dioxide supply the materials the plant uses to make sugar."}</p>
+        <p>{isHi
+          ? "गणित में पूछें कि क्या 8 और 9 सह-अभाज्य हैं। दोनों भाज्य हैं, फिर भी 1 के अलावा उनका कोई उभयनिष्ठ गुणनखंड नहीं है।"
+          : "For maths, ask whether 8 and 9 are co-prime. Both numbers are composite, yet their only common factor is 1. Ask the class to find another such pair."}</p>
+        <Link className="underline" href="/resources/lesson-plans">{isHi ? "पाठ योजना के अंत में एक सवाल जोड़ें" : "Add a final question to your lesson plan"}</Link>
       </section>
 
       <SEOAuthorityLinks />

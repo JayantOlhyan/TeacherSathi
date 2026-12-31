@@ -507,40 +507,17 @@ export default function MindMapsPage() {
       </section>
 
       <section className="mx-auto mt-10 max-w-[900px] px-4">
-        <h2 className="mb-3 text-2xl font-semibold text-[#14532D]">NCERT chapter concept maps</h2>
+        <h2 className="mb-3 text-2xl font-semibold text-[#14532D]">{isHi ? "प्रकाश संश्लेषण का माइंड मैप कैसे बनाएँ?" : "How to draw a photosynthesis concept map"}</h2>
+        <p className="mb-4 leading-7">{isHi
+          ? "बीच में प्रकाश संश्लेषण लिखें। बाईं ओर जल और कार्बन डाइऑक्साइड से केंद्र की तरफ तीर बनाएँ। दाईं ओर केंद्र से शर्करा और ऑक्सीजन की ओर तीर बनाएँ। ऊपर सूर्य का प्रकाश लिखकर उसे ऊर्जा का स्रोत बताएँ।"
+          : "Write photosynthesis in the centre. Draw arrows from water and carbon dioxide into the centre, then arrows out to sugar and oxygen. Put sunlight above the centre and label it as the energy source."}</p>
+        <p className="mb-4 leading-7">{isHi
+          ? "अब ऑक्सीजन वाला तीर उलटा बनाएँ। बच्चों से गलती खोजने को कहें। पूछें कि पौधा प्रकाश संश्लेषण के दौरान कौन सी गैस छोड़ता है और श्वसन में कौन सी गैस लेता है। दोनों का उत्तर ऑक्सीजन है।"
+          : "Reverse the oxygen arrow on purpose. Ask students to correct it and explain how a plant can release oxygen during photosynthesis and also use oxygen during aerobic respiration."}</p>
         <ul className="space-y-2 text-[#14532D] underline underline-offset-4">
-          <li><Link href="/resources/lesson-plans">Use a concept map in a lesson plan</Link></li>
-          <li><Link href="/resources/quiz-generator">Turn key concepts into quiz questions</Link></li>
+          <li><Link href="/resources/lesson-plans">{isHi ? "पाठ योजना में माइंड मैप जोड़ें" : "Use a concept map in a lesson plan"}</Link></li>
+          <li><Link href="/resources/quiz-generator">{isHi ? "विज्ञान के प्रश्न हल करें" : "Try the science quiz"}</Link></li>
         </ul>
-      </section>
-
-      {/* Feature Grid Details */}
-      <section className="max-w-[900px] mx-auto px-4 mt-20 space-y-8">
-        <h2 className="text-2xl font-black text-center text-[#166534]">
-          {"Optimized for High-Impact Classrooms"}
-        </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-          <div className="bg-white border border-[#DCE4D7] rounded-2xl p-6 space-y-2">
-            <h3 className="font-bold text-base text-[#1C2B1C]">
-              {"Stylus & Smart Board Compatible"}
-            </h3>
-            <p className="text-sm text-[#5E6C5A] leading-relaxed">
-              {isHi 
-                ? "हमारे माइंड मैप्स बड़े डिस्प्ले पर ड्रा करने, ज़ूम करने और स्टायलस पेन से नोट्स लिखने के लिए पूरी तरह से प्रतिक्रियाशील हैं।"
-                : "Optimized for interactive screen overlays. Write directly onto the node paths using board pen systems or project to screens cleanly."}
-            </p>
-          </div>
-          <div className="bg-white border border-[#DCE4D7] rounded-2xl p-6 space-y-2">
-            <h3 className="font-bold text-base text-[#1C2B1C]">
-              {"Bilingual Nodes Switching"}
-            </h3>
-            <p className="text-sm text-[#5E6C5A] leading-relaxed">
-              {isHi 
-                ? "बिना किसी विकृति के सभी वैज्ञानिक शब्दावली को तुरंत हिंदी और अंग्रेज़ी अनुवाद में टॉगल करें।"
-                : "Toggle advanced scientific terminology between Hindi (with Devnagari annotations) and English instantly for multilingual classrooms."}
-            </p>
-          </div>
-        </div>
       </section>
 
       <SEOAuthorityLinks />
